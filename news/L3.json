@@ -1,149 +1,68 @@
 {
     "layer":  3,
     "name":  "AI Servers \u0026 Data Movement",
-    "model":  "gpt-6.2-astra",
-    "provider":  "codex",
-    "account":  "Codex (ChatGPT)",
-    "generatedAt":  "2026-11-24T16:38:34Z",
+    "model":  "gemini-4-neon-medium",
+    "provider":  "antigravity",
+    "account":  "Antigravity (Google)",
+    "generatedAt":  "2026-12-11T06:29:42Z",
     "period":  [
-                   "2026-11-10",
-                   "2026-11-24"
+                   "2026-11-27",
+                   "2026-12-11"
                ],
     "costUsd":  null,
     "brief":  {
-                  "en":  "NVIDIA began shipping Vera Rubin NVL72 racks as quarterly data-center revenue rose 110% year over year. Demand also showed up in networking and optics: Cisco raised its FY2027 forecast for AI infrastructure sales to hyperscalers to $9 billion, and AAOI secured $2.2 billion in minimum purchase commitments. Higher memory costs and new U.S. controls on remote access to advanced chips could complicate some server orders.",
-                  "th":  "NVIDIA เริ่มส่งมอบแร็ก Vera Rubin NVL72 ขณะที่รายได้ศูนย์ข้อมูลโต 110% จากปีก่อน ส่วนฝั่งเครือข่ายและออปติก Cisco เพิ่มคาดการณ์ยอดขายโครงสร้างพื้นฐาน AI ให้ผู้ให้บริการคลาวด์รายใหญ่ในปีบัญชี 2027 เป็น 9 พันล้านดอลลาร์ และ AAOI ได้สัญญาที่ลูกค้าผูกพันซื้อขั้นต่ำ 2.2 พันล้านดอลลาร์ ต้นทุนหน่วยความจำที่สูงขึ้นและกฎใหม่ของสหรัฐฯ ที่ควบคุมการเข้าถึงชิปขั้นสูงจากระยะไกลอาจกระทบคำสั่งซื้อเซิร์ฟเวอร์บางส่วน"
+                  "en":  "AI server, networking, optics, and storage demand accelerated sharply across the layer, led by Broadcom\u0027s $22.3B AI chip quarter, Marvell\u0027s raised $22B+ FY28 target, and Dell\u0027Oro\u0027s report of a 95% YoY jump in Q3 global data center capex. Optical and connectivity suppliers such as Ciena, Credo, and NetApp posted 33%–102% revenue growth with record backlogs, though investors scrutinized margin mix shifts and legacy write-downs. On the risk side, a U.S. DOJ chip-smuggling indictment tied to Megaspeed intensified export-control and compliance pressure on NVIDIA.",
+                  "th":  "ความต้องการเซิร์ฟเวอร์ AI ระบบเครือข่าย ออปติกส์ และสตอเรจเร่งตัวแรงทั้งเลเยอร์ นำโดย Broadcom ที่รายได้ชิป AI พุ่งแตะ $22.3B, Marvell ที่ปรับเป้ารายได้ปีงบ 2028 ขึ้นเกิน $22B และรายงาน Dell\u0027Oro ที่ชี้ว่างบลงทุนดาต้าเซ็นเตอร์โลก Q3 โต 95% YoY ขณะที่กลุ่มออปติกส์และเชื่อมต่ออย่าง Ciena, Credo และ NetApp รายได้โต 33%–102% พร้อมแบ็กล็อกสูงสุดเป็นประวัติการณ์ แม้ตลาดยังจับตาแรงกดดันมาร์จิ้นจากสัดส่วนสินค้าใหม่ ส่วนด้านความเสี่ยง กระทรวงยุติธรรมสหรัฐฯ (DOJ) ตั้งข้อหาลักลอบส่งออกชิปที่เชื่อมโยงกับ Megaspeed ซึ่งเพิ่มแรงกดดันด้านการควบคุมส่งออกต่อ NVIDIA อย่างมาก"
               },
     "themes":  {
                    "en":  [
-                              "Vera Rubin shipments",
-                              "AI networking demand",
-                              "Optical purchase commitments",
-                              "Export licensing"
+                              "Surging Hyperscaler Capex",
+                              "Custom ASIC \u0026 Optics Boom",
+                              "Export Control Scrutiny",
+                              "Margin Mix Shifts"
                           ],
                    "th":  [
-                              "การส่งมอบแร็ก Vera Rubin",
-                              "ความต้องการเครือข่าย AI",
-                              "สัญญาซื้ออุปกรณ์ออปติก",
-                              "ใบอนุญาตส่งออกชิป"
+                              "งบลงทุนไฮเปอร์สเกลเลอร์พุ่งแรง",
+                              "ชิป ASIC และออปติกส์โตก้าวกระโดด",
+                              "แรงกดดันกฎหมายควบคุมส่งออก",
+                              "มาร์จิ้นผันผวนตามสัดส่วนสินค้า"
                           ]
                },
     "items":  [
                   {
-                      "date":  "2026-11-17",
-                      "publisher":  "NVIDIA",
-                      "url":  "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
-                      "tickers":  [
-                                      "NVDA"
-                                  ],
+                      "date":  "2026-12-09",
                       "impact":  "positive",
-                      "title_en":  "NVIDIA ships Vera Rubin racks as data-center revenue reaches $107.6 billion",
-                      "title_th":  "NVIDIA เริ่มส่งแร็ก Vera Rubin รายได้ศูนย์ข้อมูลแตะ 107.6 พันล้านดอลลาร์",
-                      "why_en":  "Quarterly data-center revenue rose 110% year over year, and Vera Rubin NVL72 racks were already running at five cloud providers, including Microsoft Azure and Google Cloud.",
-                      "why_th":  "รายได้ศูนย์ข้อมูลประจำไตรมาสโต 110% จากปีก่อน และผู้ให้บริการคลาวด์อย่างน้อย 5 ราย รวมถึง Microsoft Azure และ Google Cloud เริ่มใช้งานแร็ก Vera Rubin NVL72 แล้ว"
+                      "publisher":  "PR Newswire",
+                      "tickers":  [
+                                      "AVGO"
+                                  ],
+                      "title_en":  "Broadcom Q4 revenue jumps 97% as AI chip forecast rises to $125B",
+                      "title_th":  "Broadcom รายได้ Q4 พุ่ง 97% พร้อมปรับเป้ารายได้ชิป AI ปีหน้าเป็น $125B",
+                      "url":  "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-303011406.html",
+                      "why_en":  "AI semiconductor revenue surged 245% YoY to $22.3B and Q1 guidance of $26.0B confirms hyperscaler custom ASIC and Ethernet switching demand is still accelerating.",
+                      "why_th":  "รายได้ชิป AI โตถึง 245% YoY แตะ $22.3B และคาดการณ์ Q1 ที่ $26.0B ยืนยันว่าคำสั่งซื้อชิป ASIC และสวิตช์ Ethernet จากไฮเปอร์สเกลเลอร์ยังเร่งตัวต่อเนื่อง"
                   },
                   {
-                      "date":  "2026-11-12",
-                      "publisher":  "Cisco",
-                      "url":  "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-reports-first-quarter-earnings.html",
-                      "tickers":  [
-                                      "CSCO"
-                                  ],
-                      "impact":  "positive",
-                      "title_en":  "Cisco raises FY2027 hyperscaler AI infrastructure revenue forecast to $9 billion",
-                      "title_th":  "Cisco เพิ่มเป้ายอดขายโครงสร้างพื้นฐาน AI ให้ลูกค้าคลาวด์รายใหญ่เป็น 9 พันล้านดอลลาร์",
-                      "why_en":  "Cisco now expects more than double its FY2026 AI infrastructure sales to hyperscalers, after first-quarter networking revenue rose 43% year over year.",
-                      "why_th":  "Cisco คาดว่ายอดขายโครงสร้างพื้นฐาน AI ให้ผู้ให้บริการคลาวด์รายใหญ่ในปีบัญชี 2027 จะสูงกว่าปีก่อนกว่าเท่าตัว หลังรายได้ธุรกิจเครือข่ายไตรมาสแรกโต 43% เมื่อเทียบกับปีก่อน"
-                  },
-                  {
-                      "date":  "2026-11-24",
-                      "publisher":  "Applied Optoelectronics",
-                      "url":  "https://investors.ao-inc.com/2026-11-24-AOI-Announces-Multi-Year-Long-Term-Agreement-with-Tier-1-Hyperscale-Datacenter-Customer",
-                      "tickers":  [
-                                      "AAOI"
-                                  ],
-                      "impact":  "positive",
-                      "title_en":  "AAOI secures $2.2 billion in minimum optics purchases from a hyperscaler",
-                      "title_th":  "AAOI ได้สัญญาซื้ออุปกรณ์ออปติกขั้นต่ำ 2.2 พันล้านดอลลาร์จากลูกค้าคลาวด์รายใหญ่",
-                      "why_en":  "An existing customer committed to about $1.5 billion of 800G transceivers in 2027 and $700 million of laser diodes in 2028–2029, giving AAOI a basis for expanding production.",
-                      "why_th":  "ลูกค้าเดิมตกลงซื้อโมดูลรับส่งสัญญาณ 800G ราว 1.5 พันล้านดอลลาร์ในปี 2027 และเลเซอร์ไดโอดราว 700 ล้านดอลลาร์ในปี 2028–2029 ทำให้ AAOI วางแผนเพิ่มกำลังผลิตได้ชัดขึ้น"
-                  },
-                  {
-                      "date":  "2026-11-19",
-                      "publisher":  "Federal Register",
-                      "url":  "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
-                      "tickers":  [
-                                      "NVDA",
-                                      "AVGO",
-                                      "MRVL",
-                                      "DELL",
-                                      "HPE",
-                                      "SMCI",
-                                      "CSCO",
-                                      "CLS",
-                                      "JBL",
-                                      "SANM"
-                                  ],
+                      "date":  "2026-12-08",
                       "impact":  "negative",
-                      "title_en":  "U.S. export rule covers remote access to advanced chips through overseas data centers",
-                      "title_th":  "สหรัฐฯ ขยายกฎส่งออกชิป ครอบคลุมการเข้าถึงผ่านศูนย์ข้อมูลในต่างประเทศ",
-                      "why_en":  "Suppliers need a license for covered chips and servers when they know the destination data center will provide substantial compute access to entities based in China or other restricted destinations.",
-                      "why_th":  "ผู้ขายต้องขอใบอนุญาตสำหรับชิปและเซิร์ฟเวอร์ที่เข้าข่าย หากทราบว่าศูนย์ข้อมูลปลายทางจะเปิดให้องค์กรในจีนหรือพื้นที่อื่นที่ถูกจำกัดเข้าถึงกำลังประมวลผลในปริมาณมาก"
-                  },
-                  {
-                      "date":  "2026-11-23",
-                      "publisher":  "NVIDIA",
-                      "url":  "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/default.aspx",
+                      "publisher":  "Associated Press",
                       "tickers":  [
                                       "NVDA"
                                   ],
-                      "impact":  "mixed",
-                      "title_en":  "NVIDIA reinstates Jensen Huang as CEO while board investigation continues",
-                      "title_th":  "Jensen Huang กลับเป็น CEO ของ NVIDIA ขณะที่คณะกรรมการยังเดินหน้าสอบสวน",
-                      "why_en":  "Huang resumes leadership during the Vera Rubin rollout, while independent directors continue their investigation and NVIDIA seeks a chief compliance officer.",
-                      "why_th":  "Huang กลับมาบริหารในช่วงเร่งส่งมอบ Vera Rubin ขณะที่กรรมการอิสระยังสอบสวนต่อ และ NVIDIA เริ่มสรรหาผู้บริหารมาดูแลงานกำกับการปฏิบัติตามกฎโดยตรง"
+                      "title_en":  "DOJ links Megaspeed to multi-billion-dollar Nvidia AI chip smuggling scheme",
+                      "title_th":  "DOJ ชี้คดีลักลอบส่งออกชิป AI ของ Nvidia มูลค่าหลายพันล้านดอลลาร์เชื่อมโยง Megaspeed",
+                      "url":  "https://apnews.com/article/nvidia-megaspeed-justice-department-chips-china-ef76dec4b1af77cf44e47e33f066f6d",
+                      "why_en":  "Federal indictments alleging billions in diverted Nvidia GPUs heighten export-control enforcement, compliance costs, and potential penalty risks across NVIDIA\u0027s Asian distribution channels.",
+                      "why_th":  "การตั้งข้อหาของอัยการสหรัฐฯ กรณีลักลอบส่งต่อ GPU มูลค่าหลายพันล้านดอลลาร์เพิ่มความเสี่ยงด้านการบังคับใช้กฎหมายส่งออก ต้นทุนการตรวจสอบ และค่าปรับต่อช่องทางจำหน่ายของ NVIDIA ในเอเชีย"
                   },
                   {
-                      "date":  "2026-11-16",
-                      "publisher":  "Lambda",
-                      "url":  "https://lambda.com/blog/worlds-first-large-scale-deployment-of-nvidia-photonics-switches-with-cpo",
-                      "tickers":  [
-                                      "NVDA"
-                                  ],
+                      "date":  "2026-12-10",
                       "impact":  "positive",
-                      "title_en":  "Lambda connects over 10,000 GPUs with NVIDIA co-packaged optical switches",
-                      "title_th":  "Lambda เชื่อม GPU กว่า 10,000 ตัวด้วยสวิตช์ออปติกแบบรวมแพ็กเกจของ NVIDIA",
-                      "why_en":  "Lambda measured 10.1% lower latency across a full pod than with conventional pluggable optics at the same throughput, giving NVIDIA a production reference for its optical switches.",
-                      "why_th":  "เมื่อทดสอบทั้งกลุ่มแร็ก Lambda วัดความหน่วงได้ต่ำกว่าโมดูลออปติกแบบเสียบ 10.1% ที่อัตรารับส่งข้อมูลเท่ากัน ทำให้ NVIDIA มีผลจากระบบที่ใช้งานจริงไว้อ้างอิงกับลูกค้า"
-                  },
-                  {
-                      "date":  "2026-11-23",
-                      "publisher":  "Tom\u0027s Hardware",
-                      "url":  "https://www.tomshardware.com/tech-industry/big-tech/ai-server-makers-hike-prices-up-to-45-percent-months-after-contracts-are-signed-as-ram-shortage-triples-memory-heavy-cpu-node-costs-financial-firms-still-pay-up-as-the-compute-is-valuable",
-                      "tickers":  [
-                                      "DELL",
-                                      "SMCI",
-                                      "HPE",
-                                      "CSCO",
-                                      "CLS",
-                                      "JBL",
-                                      "SANM"
-                                  ],
-                      "impact":  "mixed",
-                      "title_en":  "Financial firms report server price increases of up to 45% after signing",
-                      "title_th":  "ลูกค้ากลุ่มการเงินเจอราคาเซิร์ฟเวอร์เพิ่มสูงสุด 45% หลังเซ็นสัญญา",
-                      "why_en":  "Reported GPU server price increases of 20–30% suggest builders can pass on some memory costs, though the higher prices also stretch customers’ hardware budgets.",
-                      "why_th":  "ราคาเซิร์ฟเวอร์ GPU ที่มีรายงานว่าขึ้น 20–30% สะท้อนว่าผู้ผลิตผลักภาระต้นทุนหน่วยความจำให้ลูกค้าได้บางส่วน แต่ลูกค้าก็ซื้อเครื่องได้น้อยลงหากใช้งบเท่าเดิม"
-                  },
-                  {
-                      "date":  "2026-11-23",
-                      "publisher":  "Axios",
-                      "url":  "https://www.axios.com/2026/11/23/ai-spending-slowdown",
+                      "publisher":  "PR Newswire",
                       "tickers":  [
                                       "NVDA",
                                       "ANET",
                                       "AVGO",
-                                      "CSCO",
                                       "DELL",
                                       "SMCI",
                                       "HPE",
@@ -153,119 +72,161 @@
                                       "COHR",
                                       "LITE",
                                       "FN",
-                                      "CIEN",
-                                      "MTSI",
-                                      "AAOI",
                                       "ALAB",
                                       "CRDO",
                                       "MRVL",
                                       "APH",
-                                      "TEL",
-                                      "KEYS",
-                                      "GLW",
-                                      "SITM",
-                                      "NTAP"
+                                      "GLW"
                                   ],
+                      "title_en":  "Dell\u0027Oro: Global data center capex surged 95% YoY in Q3 2026",
+                      "title_th":  "Dell\u0027Oro เผยงบลงทุนดาต้าเซ็นเตอร์ทั่วโลก Q3 2026 พุ่งแรง 95% YoY",
+                      "url":  "https://www.prnewswire.com/news-releases/data-center-capex-surged-95-percent-in-3q-2026-as-ai-infrastructure-investments-broadened-according-to-delloro-group-302962652.html",
+                      "why_en":  "Top four U.S. cloud providers lifted capex 85% YoY and rack-scale GPU systems nearly tripled server ASPs, directly lifting revenue across AI server, networking, and optical suppliers.",
+                      "why_th":  "คลาวด์รายใหญ่ 4 แห่งของสหรัฐฯ เพิ่มงบลงทุน 85% YoY และระบบ GPU แบบแร็กดันราคาขายเฉลี่ยเซิร์ฟเวอร์เกือบ 3 เท่า หนุนรายได้ทั้งกลุ่มผู้ผลิตเซิร์ฟเวอร์ ระบบเครือข่าย และออปติกส์โดยตรง"
+                  },
+                  {
+                      "date":  "2026-12-01",
+                      "impact":  "positive",
+                      "publisher":  "Business Wire",
+                      "tickers":  [
+                                      "MRVL",
+                                      "LITE"
+                                  ],
+                      "title_en":  "Marvell Q3 data center revenue jumps 75%, raises FY28 outlook above $22B",
+                      "title_th":  "Marvell รายได้ดาต้าเซ็นเตอร์ Q3 โต 75% พร้อมปรับเป้ารายได้ปีงบ 2028 เกิน $22B",
+                      "url":  "https://www.businesswire.com/news/home/20261201290356/en/Marvell-Technology-Inc.-Reports-Third-Quarter-of-Fiscal-Year-2027-Financial-Results-and-Provides-Update-on-Lumentum-Transaction",
+                      "why_en":  "Data center sales hit $2.65B with Q4 revenue guided to $3.90B, while the pending all-stock Lumentum acquisition aims to pair Marvell\u0027s optical DSPs with in-house lasers.",
+                      "why_th":  "ยอดขายดาต้าเซ็นเตอร์แตะ $2.65B พร้อมคาดการณ์รายได้ Q4 ที่ $3.90B ขณะที่ดีลควบรวม Lumentum ด้วยหุ้นทั้งหมดจะช่วยผสานชิป DSP ของ Marvell เข้ากับเลเซอร์ของ Lumentum ได้ครบวงจรยิ่งขึ้น"
+                  },
+                  {
+                      "date":  "2026-12-10",
                       "impact":  "mixed",
-                      "title_en":  "Analysts hold spending forecasts steady for five major cloud buyers",
-                      "title_th":  "นักวิเคราะห์คงประมาณการลงทุนของผู้ซื้อโครงสร้างพื้นฐานคลาวด์รายใหญ่ 5 ราย",
-                      "why_en":  "FactSet estimates for Amazon, Alphabet, Microsoft, Meta and Oracle leveled off after earnings, giving rack, networking and component suppliers less reason to expect another increase in buyer budgets.",
-                      "why_th":  "หลังประกาศงบ ประมาณการรายจ่ายลงทุนของ Amazon, Alphabet, Microsoft, Meta และ Oracle ที่ FactSet รวบรวมไว้ทรงตัว ผู้ขายแร็ก อุปกรณ์เครือข่าย และชิ้นส่วนจึงมีเหตุรองรับน้อยลงที่จะคาดว่าลูกค้าจะเพิ่มงบอีกรอบ"
-                  },
-                  {
-                      "date":  "2026-11-16",
-                      "publisher":  "NVIDIA",
-                      "url":  "https://nvidianews.nvidia.com/news/nvidia-expands-vera-cpu-platform-to-accelerate-scientific-discovery",
-                      "tickers":  [
-                                      "NVDA",
-                                      "DELL",
-                                      "HPE",
-                                      "SMCI"
-                                  ],
-                      "impact":  "positive",
-                      "title_en":  "Dell, HPE and Supermicro plan to offer NVIDIA Vera CPU racks",
-                      "title_th":  "Dell, HPE และ Supermicro เตรียมขายแร็ก Vera CPU ของ NVIDIA",
-                      "why_en":  "The 192-CPU rack is due from server partners in early 2027, and Germany’s climate computing center has already selected Vera CPUs for its next supercomputer.",
-                      "why_th":  "พันธมิตรผู้ผลิตเซิร์ฟเวอร์คาดว่าจะเริ่มขายแร็กที่ติดตั้ง CPU 192 ตัวได้ต้นปี 2027 และศูนย์คอมพิวเตอร์ด้านภูมิอากาศของเยอรมนีเลือกใช้ Vera CPU ในซูเปอร์คอมพิวเตอร์เครื่องถัดไปแล้ว"
-                  },
-                  {
-                      "date":  "2026-11-19",
-                      "publisher":  "Keysight Technologies",
-                      "url":  "https://investor.keysight.com/investor-news-and-events/financial-press-releases/press-release-details/2026/Keysight-Technologies-Reports-Fourth-Quarter-and-Fiscal-Year-2026-Results/default.aspx",
-                      "tickers":  [
-                                      "KEYS"
-                                  ],
-                      "impact":  "positive",
-                      "title_en":  "Keysight’s commercial communications revenue rises 73%",
-                      "title_th":  "รายได้กลุ่มสื่อสารเชิงพาณิชย์ของ Keysight โต 73%",
-                      "why_en":  "Commercial communications helped lift quarterly revenue to $1.99 billion from $1.42 billion a year earlier, and Keysight expects $2.04–2.06 billion next quarter.",
-                      "why_th":  "ธุรกิจสื่อสารเชิงพาณิชย์ช่วยดันรายได้รวมรายไตรมาสจาก 1.42 พันล้านดอลลาร์ปีก่อนเป็น 1.99 พันล้านดอลลาร์ และ Keysight คาดว่าไตรมาสหน้าจะทำได้ 2.04–2.06 พันล้านดอลลาร์"
-                  },
-                  {
-                      "date":  "2026-11-17",
-                      "publisher":  "Arista Networks",
-                      "url":  "https://www.arista.com/company/news/press-release/25174-pr-20261117",
-                      "tickers":  [
-                                      "ANET"
-                                  ],
-                      "impact":  "positive",
-                      "title_en":  "Arista expands Etherlink routing for AI inference across data centers",
-                      "title_th":  "Arista เพิ่มรุ่นเราเตอร์ Etherlink สำหรับงาน AI inference ข้ามศูนย์ข้อมูล",
-                      "why_en":  "The new 7280R4 supports encrypted 400G and 800G optical links, expanding what Arista can sell to operators running AI inference across multiple sites.",
-                      "why_th":  "รุ่น 7280R4 รองรับลิงก์ออปติกเข้ารหัสที่ความเร็ว 400G และ 800G ทำให้ Arista มีอุปกรณ์เครือข่ายเพิ่มสำหรับลูกค้าที่กระจายงานประมวลผล AI ไปหลายศูนย์ข้อมูล"
-                  },
-                  {
-                      "date":  "2026-11-16",
-                      "publisher":  "Astera Labs",
-                      "url":  "https://ir.asteralabs.com/news-releases/news-release-details/hyve-solutions-and-astera-labs-collaborate-bring-ai-inference",
-                      "tickers":  [
-                                      "ALAB"
-                                  ],
-                      "impact":  "positive",
-                      "title_en":  "Hyve selects Astera’s Orion boards and switches for Apex inference racks",
-                      "title_th":  "Hyve เลือกบอร์ดและสวิตช์ Orion ของ Astera สำหรับแร็ก Apex",
-                      "why_en":  "Hyve expects to offer Orion-based Apex racks in Q1 2027, giving Astera a route to cloud and enterprise customers that need air-cooled systems.",
-                      "why_th":  "Hyve คาดว่าจะเริ่มขายแร็ก Apex ที่ใช้ Orion ในไตรมาส 1 ปี 2027 ทำให้ Astera เข้าถึงลูกค้าคลาวด์และองค์กรที่ต้องการใช้ระบบระบายความร้อนด้วยอากาศได้มากขึ้น"
-                  },
-                  {
-                      "date":  "2026-11-10",
-                      "publisher":  "NetApp",
-                      "url":  "https://www.netapp.com/newsroom/press-releases/news-rel-20261110-964363/",
-                      "tickers":  [
-                                      "NTAP"
-                                  ],
-                      "impact":  "positive",
-                      "title_en":  "Nebul becomes first AI cloud provider to adopt NetApp Novus",
-                      "title_th":  "Nebul เป็นผู้ให้บริการคลาวด์ AI เฉพาะทางรายแรกที่เลือกใช้ NetApp Novus",
-                      "why_en":  "Nebul gives NetApp a European cloud customer for its newly available storage architecture, designed to feed GPU clusters at up to 100 TB/s in aggregate.",
-                      "why_th":  "NetApp ได้ลูกค้าคลาวด์ในยุโรปสำหรับระบบจัดเก็บข้อมูลที่เพิ่งเปิดขาย โดย Novus ออกแบบให้ส่งข้อมูลรวมไปยังคลัสเตอร์ GPU ได้สูงสุด 100 TB/s"
-                  },
-                  {
-                      "date":  "2026-11-17",
-                      "publisher":  "Credo Technology",
-                      "url":  "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Reaches-Settlement-in-Patent-Dispute/default.aspx",
-                      "tickers":  [
-                                      "CRDO",
-                                      "MRVL"
-                                  ],
-                      "impact":  "mixed",
-                      "title_en":  "Credo and Marvell settle active electrical cable patent dispute",
-                      "title_th":  "Credo และ Marvell ตกลงยุติข้อพิพาทสิทธิบัตรสายเชื่อมต่อไฟฟ้าแบบแอ็กทีฟ",
-                      "why_en":  "The agreement resolves Marvell’s challenges to Credo’s cable patents, reducing legal uncertainty for both suppliers while leaving the financial terms confidential.",
-                      "why_th":  "ข้อตกลงยุติการที่ Marvell ยื่นคัดค้านสิทธิบัตรสายเคเบิลของ Credo ช่วยลดความไม่แน่นอนทางกฎหมายของทั้งสองบริษัท ส่วนเงื่อนไขทางการเงินยังเป็นความลับ"
-                  },
-                  {
-                      "date":  "2026-11-17",
-                      "publisher":  "Ciena",
-                      "url":  "https://www.ciena.com/about/newsroom/press-releases/ciena-and-internet2-reach-industry-record-for-longest-terrestrial-800-gbs-coherent-pluggable-link",
+                      "publisher":  "Business Wire",
                       "tickers":  [
                                       "CIEN"
                                   ],
+                      "title_en":  "Ciena Q4 revenue grows 33% on record $10.9B backlog; inventory charge hits EPS",
+                      "title_th":  "Ciena รายได้ Q4 โต 33% แบ็กล็อกทำสถิติ $10.9B แต่ถูกกดดันจากค่าตัดจำหน่ายสต็อก",
+                      "url":  "https://www.businesswire.com/news/home/20261210058715/en/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results",
+                      "why_en":  "Cloud demand drove a $10.9B backlog, $8.60B FY27 revenue guidance, and a $5B buyback, though a $128M non-cash legacy inventory write-down weighed on quarterly profit.",
+                      "why_th":  "ดีมานด์จากคลาวด์หนุนแบ็กล็อกพุ่งแตะ $10.9B คาดการณ์รายได้ปีงบ 2027 ที่ $8.60B และโครงการซื้อหุ้นคืน $5B แม้กำไรไตรมาสนี้จะถูกกดดันจากค่าตัดจำหน่ายสินค้าค้างเก่าที่ไม่ใช่เงินสด $128M"
+                  },
+                  {
+                      "date":  "2026-12-01",
+                      "impact":  "mixed",
+                      "publisher":  "Business Wire",
+                      "tickers":  [
+                                      "CRDO"
+                                  ],
+                      "title_en":  "Credo Q2 revenue doubles to $540.2M as ZeroFlap optics scale rapidly",
+                      "title_th":  "Credo รายได้ Q2 โตเท่าตัวแตะ $540.2M รับแรงหนุนกลุ่มออปติกส์ ZeroFlap ขยายตัวเร็ว",
+                      "url":  "https://www.businesswire.com/news/home/20261201389851/en/Credo-Technology-Group-Holding-Ltd-Reports-Second-Quarter-of-Fiscal-Year-2027-Financial-Results",
+                      "why_en":  "Q3 revenue guidance of $645M–$655M highlights surging AI interconnect adoption, though a slight non-GAAP gross margin step-down to 65%–67% reflects faster optical product mix growth.",
+                      "why_th":  "คาดการณ์รายได้ Q3 ที่ $645M–$655M สะท้อนความต้องการอุปกรณ์เชื่อมต่อ AI ที่โตแรง แต่อัตรากำไรขั้นต้น non-GAAP ที่คาดว่าจะชะลอลงเล็กน้อยเป็น 65%–67% มาจากสัดส่วนสินค้าออปติกส์ที่เพิ่มขึ้นเร็ว"
+                  },
+                  {
+                      "date":  "2026-12-01",
                       "impact":  "positive",
-                      "title_en":  "Ciena and Internet2 demonstrate an 800G optical link over 2,104 kilometers",
-                      "title_th":  "Ciena และ Internet2 ทดสอบลิงก์ออปติก 800G ได้ไกล 2,104 กิโลเมตร",
-                      "why_en":  "The live-network trial shows Ciena’s compact WaveLogic 6 Nano modules can serve longer routes, widening their potential use in networks that connect data centers.",
-                      "why_th":  "การทดสอบบนเครือข่ายที่ใช้งานจริงแสดงว่าโมดูล WaveLogic 6 Nano ขนาดกะทัดรัดรองรับเส้นทางไกลได้ เพิ่มโอกาสที่ลูกค้าจะเลือกใช้เชื่อมศูนย์ข้อมูลที่อยู่ห่างกัน"
+                      "publisher":  "Business Wire",
+                      "tickers":  [
+                                      "NTAP"
+                                  ],
+                      "title_en":  "NetApp posts record $2.30B Q2 revenue and raises full-year FY27 guidance",
+                      "title_th":  "NetApp ทำสถิติรายได้ Q2 ที่ $2.30B พร้อมปรับเพิ่มคาดการณ์ทั้งปีงบ 2027",
+                      "url":  "https://www.businesswire.com/news/home/20261201889813/en/NetApp-Reports-Second-Quarter-of-Fiscal-Year-2027-Results",
+                      "why_en":  "All-flash array revenue jumped 45% YoY to $1.48B alongside the launch of NetApp Novus for large GPU clusters, lifting FY27 revenue guidance to $8.925B–$9.175B.",
+                      "why_th":  "รายได้กลุ่ม All-Flash พุ่ง 45% YoY แตะ $1.48B ควบคู่กับการเปิดตัว NetApp Novus สำหรับคลัสเตอร์ GPU ขนาดใหญ่ ส่งผลให้บริษัทปรับเป้ารายได้ทั้งปีงบ 2027 ขึ้นเป็น $8.925B–$9.175B"
+                  },
+                  {
+                      "date":  "2026-12-10",
+                      "impact":  "mixed",
+                      "publisher":  "Arista Networks",
+                      "tickers":  [
+                                      "ANET"
+                                  ],
+                      "title_en":  "Arista reaffirms $7B 2027 AI networking target as overall growth moderates",
+                      "title_th":  "Arista ย้ำเป้ารายได้เครือข่าย AI ปี 2027 แตะ $7B แต่ภาพรวมการเติบโตเริ่มชะลอลง",
+                      "url":  "https://investors.arista.com/events/event-details/barclays-24th-annual-global-technology-conference-0",
+                      "why_en":  "Management reaffirmed AI networking revenue doubling to roughly $7B in 2027, while guiding total revenue growth to normalize to 38%–40% from about 50% in 2026.",
+                      "why_th":  "ผู้บริหารยืนยันเป้ารายได้เครือข่าย AI ที่จะโตเท่าตัวเป็นราว $7B ในปี 2027 แต่ประเมินว่าการเติบโตของรายได้รวมจะชะลอสู่ระดับปกติที่ 38%–40% จากราว 50% ในปี 2026"
+                  },
+                  {
+                      "date":  "2026-12-10",
+                      "impact":  "positive",
+                      "publisher":  "PR Newswire",
+                      "tickers":  [
+                                      "SMCI"
+                                  ],
+                      "title_en":  "Supermicro unifies DCBBS and SuperCloud to guarantee 99.9% AI cluster uptime",
+                      "title_th":  "Supermicro ผสาน DCBBS กับ SuperCloud การันตีความเสถียรระบบ AI 99.9%",
+                      "url":  "https://www.prnewswire.com/news-releases/supermicro-unifies-dcbbs-proactive-services-with-supercloud-software-suite-and-ai-driven-operations-to-deliver-guaranteed-999-gpu-and-ai-infrastructure-uptime-302329712.html",
+                      "why_en":  "Bundling proactive lifecycle services and management software with a 99.9% uptime SLA helps Supermicro defend rack-scale AI margins against OEM and ODM server rivals.",
+                      "why_th":  "การรวมบริการดูแลเชิงรุกและซอฟต์แวร์บริหารจัดการพร้อมการันตีความเสถียร 99.9% ช่วยให้ Supermicro สร้างความแตกต่างและรักษามาร์จิ้นท่ามกลางการแข่งขันในตลาดเซิร์ฟเวอร์ AI แบบแร็ก"
+                  },
+                  {
+                      "date":  "2026-12-01",
+                      "impact":  "positive",
+                      "publisher":  "Investing.com",
+                      "tickers":  [
+                                      "SANM"
+                                  ],
+                      "title_en":  "Sanmina sees acquired ZT Systems AI rack business growing over 60% in FY27",
+                      "title_th":  "Sanmina คาดธุรกิจแร็ก AI จาก ZT Systems โตเกิน 60% ในปีงบ 2027",
+                      "url":  "https://www.investing.com/news/stock-market-news/sanmina-at-ubs-tech-conference-zt-deal-drives-ai-growth-932CH-4416049",
+                      "why_en":  "Strong hyperscaler and AI lab orders are driving over 60% projected growth at ZT Systems, underpinning Sanmina\u0027s FY27 revenue outlook of $17.5B–$19.5B.",
+                      "why_th":  "คำสั่งซื้อจากไฮเปอร์สเกลเลอร์และแล็บ AI หนุนให้ธุรกิจ ZT Systems คาดว่าจะโตเกิน 60% และเป็นแรงขับเคลื่อนหลักของเป้ารายได้ปีงบ 2027 ที่ $17.5B–$19.5B"
+                  },
+                  {
+                      "date":  "2026-12-09",
+                      "impact":  "positive",
+                      "publisher":  "GuruFocus",
+                      "tickers":  [
+                                      "ALAB"
+                                  ],
+                      "title_en":  "Canaccord initiates Astera Labs at Buy as substrate supply lags AI demand",
+                      "title_th":  "Canaccord เริ่มจัดอันดับ Astera Labs ที่ Buy ขณะที่ดีมานด์ AI แซงกำลังผลิตซับสเตรต",
+                      "url":  "https://www.gurufocus.com/news/2902640/alab-initiated-by-canaccord-genuity-at-buy-300-target",
+                      "why_en":  "Analysts highlighted Scorpio fabric switch adoption and backlog visibility through 2027, while management noted at the Barclays conference that substrate supply remains the primary constraint.",
+                      "why_th":  "นักวิเคราะห์ชูการเติบโตของสวิตช์ Scorpio และแบ็กล็อกที่เห็นชัดถึงปี 2027 สอดคล้องกับผู้บริหารที่ระบุในงาน Barclays ว่าคอขวดหลักอยู่ที่ซัพพลายซับสเตรต ไม่ใช่ความต้องการจากลูกค้า"
+                  },
+                  {
+                      "date":  "2026-12-09",
+                      "impact":  "mixed",
+                      "publisher":  "Reuters via TradingView",
+                      "tickers":  [
+                                      "COHR"
+                                  ],
+                      "title_en":  "Coherent chief accounting officer to step down; CFO assumes interim duties",
+                      "title_th":  "หัวหน้าฝ่ายบัญชี Coherent ลาออก โดย CFO เข้ารับหน้าที่ชั่วคราว",
+                      "url":  "https://www.tradingview.com/news/reuters.com,2026-12-09:newsml_WNYS0BLQ1:0/",
+                      "why_en":  "Chief Accounting Officer Ilaria Mocciaro exits executive duties December 11 without any disclosed accounting disagreements, while Coherent continues expanding 6-inch InP laser capacity toward a 45%+ gross margin goal.",
+                      "why_th":  "Ilaria Mocciaro พ้นตำแหน่งผู้บริหารฝ่ายบัญชีวันที่ 11 ธ.ค. โดยไม่มีความขัดแย้งทางบัญชี ขณะที่ Coherent ยังเดินหน้าขยายกำลังผลิตเลเซอร์ InP ขนาด 6 นิ้วเพื่อมุ่งสู่เป้ามาร์จิ้นเกิน 45%"
+                  },
+                  {
+                      "date":  "2026-12-09",
+                      "impact":  "positive",
+                      "publisher":  "GlobeNewswire",
+                      "tickers":  [
+                                      "OSS"
+                                  ],
+                      "title_en":  "One Stop Systems partners with Panmnesia on PCIe 6.4–CXL 3.2 switch tray",
+                      "title_th":  "One Stop Systems จับมือ Panmnesia พัฒนาถาดสวิตช์ PCIe 6.4–CXL 3.2 สำหรับดาต้าเซ็นเตอร์ AI",
+                      "url":  "https://www.globenewswire.com/news-release/2026/12/09/3005476/0/en/One-Stop-Systems-Announces-Collaboration-with-Panmnesia-to-Develop-Advanced-AI-Data-Center-Solutions.html",
+                      "why_en":  "Co-developing a rack-scale CXL 3.2 memory-pooling switch tray opens a new enterprise AI data center market beyond OSS\u0027s core rugged defense and edge business.",
+                      "why_th":  "การร่วมพัฒนาถาดสวิตช์ CXL 3.2 เพื่อแชร์หน่วยความจำระดับแร็กช่วยเปิดตลาดดาต้าเซ็นเตอร์ AI องค์กร นอกเหนือจากธุรกิจเดิมด้านเอดจ์และกลาโหมของ OSS"
+                  },
+                  {
+                      "date":  "2026-11-30",
+                      "impact":  "positive",
+                      "publisher":  "Cisco Newsroom",
+                      "tickers":  [
+                                      "CSCO"
+                                  ],
+                      "title_en":  "Cisco launches Splunk SecOps on AWS for enterprise agentic AI workloads",
+                      "title_th":  "Cisco เปิดตัว Splunk SecOps บน AWS รองรับความปลอดภัยเวิร์กโหลด Agentic AI",
+                      "url":  "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-launches-security-operations-solution-with-aws.html",
+                      "why_en":  "Launching Splunk SecOps on AWS at re:Invent deepens Cisco\u0027s cloud security integration and supports recurring software growth alongside its AI networking hardware.",
+                      "why_th":  "การเปิดตัว Splunk SecOps บน AWS ในงาน re:Invent ช่วยเสริมความแข็งแกร่งด้านความปลอดภัยคลาวด์และหนุนรายได้ซอฟต์แวร์ต่อเนื่องควบคู่กับฮาร์ดแวร์เครือข่าย AI ของ Cisco"
                   }
               ]
 }

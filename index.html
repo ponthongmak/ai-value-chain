@@ -61,6 +61,11 @@ section{padding:44px 0 8px}
 
 .badge{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;white-space:nowrap}
 .b-1{background:var(--t1s);color:var(--t1)} .b-2{background:var(--t2s);color:var(--t2)} .b-3{background:var(--t3s);color:var(--t3)} .b-4{background:var(--t4s);color:var(--t4)} .b-5{background:var(--t5s);color:var(--t5)}
+.ucard{border:1px solid var(--border);border-radius:var(--radius);padding:12px 14px;margin:0 0 12px}
+.ucard .uhead{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.ucard .upick{max-height:150px;overflow:auto;padding:2px}
+.ubtns{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.uadv{margin-top:6px} .uadv>summary{cursor:pointer;font-size:13px;color:var(--muted)}
 .b-pass{background:var(--pass-soft);color:var(--pass)} .b-later{background:var(--warn-soft);color:var(--warn)} .b-fail{background:var(--fail-soft);color:var(--fail)} .b-neutral{background:var(--surface-2);color:var(--muted)}
 .tk{display:inline-flex;align-items:center;gap:5px;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:12.5px;font-weight:650;padding:3px 9px;border-radius:7px;border:1px solid transparent;cursor:pointer;transition:transform .12s ease,box-shadow .12s ease}
 .tk:hover{transform:translateY(-1px);box-shadow:var(--shadow)}
@@ -354,6 +359,22 @@ html[lang="th"] .mcard dt{letter-spacing:0}
 .mcard li{margin:2px 0}
 .g-biz{background:var(--t2s);color:var(--t2)} .g-price{background:var(--t3s);color:var(--t3)}
 .subh{margin:28px 0 10px;font-size:17px}
+
+/* drawer: company profile ("What the company does") */
+.pfone{font-size:15.5px;font-weight:650;line-height:1.45;margin:0 0 10px}
+.pfrow{display:grid;grid-template-columns:132px minmax(0,1fr);gap:4px 12px;padding:7px 0;border-top:1px solid var(--border)}
+.pfrow > span{font-size:12px;font-weight:600;color:var(--muted);padding-top:2px}
+.pfrow p{margin:0;font-size:14px;line-height:1.5}
+@media (max-width:520px){ .pfrow{grid-template-columns:1fr} }
+.pflv{display:inline-block;font-size:11px;font-weight:650;border-radius:999px;padding:1px 8px;margin:0 4px 2px 0;vertical-align:1px}
+.pflv-core,.pflv-large{background:var(--accent-soft);color:var(--accent)}
+.pflv-part{background:color-mix(in srgb,var(--warn) 16%,transparent);color:var(--warn)}
+.pflv-small{background:var(--surface-2);color:var(--muted)}
+.pflay{border-top:1px solid var(--border);padding-top:8px;margin-top:2px}
+.pflay > b{display:block;color:var(--muted);margin-bottom:2px}
+.pfby{margin-top:8px}
+.pfsrc{font-size:11.5px;color:var(--muted);white-space:nowrap}
+.pfsrc::before{content:'↗ '}
 
 /* drawer: scores, peers */
 .spanel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:10px}
@@ -669,6 +690,7 @@ html[lang="th"] .help-b h4{letter-spacing:0}
 <script src="fundamentals.js"></script>
 <script src="glossary.js"></script>
 <script src="judgments.js"></script>
+<script src="profiles.js"></script>
 
 <script>
 /* =====================================================================
@@ -1773,6 +1795,10 @@ const UI = {
     mixEst:fy => `Approximate split of ${fy} revenue from company segment or end-market reports, at most 5 parts. Which parts count as AI-driven is a judgement.`,
     mixFromAI:(fy, m) => `${fy} revenue split from the AI analysis by ${m}`, role:'Role in the AI value chain', explain:n => `Explain layer ${n} in the flow chart`,
     moatH:'Economic moat', oppH:'AI opportunity', scoresH:'Scores', peersH:n => `Compared with ${n} peers`, newsH:'Latest news',
+    mcapCol:'Market cap', moatCol:'Moat', peerSortNote:'Click a column title to sort; click again to reverse.',
+    pfSells:'What it sells', pfBuyers:'Who buys it', pfMoney:'How it makes money', pfAI:'How it’s tied to AI', pfLayers:'In each layer of the AI chain',
+    pfLevel:{core:'AI is the core business', large:'AI is a large part', part:'AI is one part', small:'AI is a small part'},
+    pfBy:(steps, d) => `Written by AI: ${steps}${d ? ' · ' + d : ''}`, pfDraft:'drafted by', pfRevise:'revised by', pfCheck:'checked by', pfNotChecked:'not fact-checked yet', pfIssues:n => `${n} fix${n > 1 ? 'es' : ''} by the checker`,
     partial:'partial: some figures are missing', noFund:'No financial figures yet. Click “Refresh figures” (needs start.cmd) or run tools\\fundamentals.ps1 -All.',
     fundAsOf:d => `Figures from Yahoo Finance · ${d}`, refreshFund:'Refresh figures', refreshing:'Refreshing…',
     median:'Sector median', goAI:'AI Analysis →', goTV:'TradingView →',
@@ -1807,6 +1833,10 @@ const UI = {
     mixEst:fy => `สัดส่วนรายได้โดยประมาณของปี ${fy} จากรายงานแยกตามธุรกิจหรือตลาดของบริษัท ไม่เกิน 5 ส่วน การจัดว่าส่วนใดขับเคลื่อนด้วย AI เป็นการประเมิน`,
     mixFromAI:(fy, m) => `สัดส่วนรายได้ปี ${fy} จากบทวิเคราะห์ AI โดย ${m}`, role:'บทบาทในห่วงโซ่ AI', explain:n => `ดูคำอธิบายชั้น ${n} ในแผนภาพ`,
     moatH:'คูเมืองทางเศรษฐกิจ', oppH:'โอกาสจาก AI', scoresH:'คะแนน', peersH:n => `เทียบกับคู่แข่ง ${n} ราย`, newsH:'ข่าวล่าสุด',
+    mcapCol:'มูลค่าตลาด', moatCol:'คูเมือง', peerSortNote:'คลิกหัวคอลัมน์เพื่อเรียง คลิกอีกครั้งเพื่อกลับลำดับ',
+    pfSells:'ขายอะไร', pfBuyers:'ใครเป็นผู้ซื้อ', pfMoney:'ทำเงินอย่างไร', pfAI:'เกี่ยวกับ AI อย่างไร', pfLayers:'บทบาทในแต่ละชั้นของห่วงโซ่ AI',
+    pfLevel:{core:'AI คือธุรกิจหลัก', large:'AI เป็นส่วนใหญ่', part:'AI เป็นส่วนหนึ่ง', small:'AI เป็นส่วนเล็ก'},
+    pfBy:(steps, d) => `เขียนโดย AI: ${steps}${d ? ' · ' + d : ''}`, pfDraft:'ร่างโดย', pfRevise:'ปรับโดย', pfCheck:'ตรวจโดย', pfNotChecked:'ยังไม่ได้ตรวจข้อเท็จจริง', pfIssues:n => `ผู้ตรวจแก้ ${n} จุด`,
     partial:'ไม่ครบ: ตัวเลขบางส่วนยังไม่มี', noFund:'ยังไม่มีตัวเลขทางการเงิน คลิก “อัปเดตตัวเลข” (ต้องเปิดผ่าน start.cmd) หรือรัน tools\\fundamentals.ps1 -All',
     fundAsOf:d => `ตัวเลขจาก Yahoo Finance · ${d}`, refreshFund:'อัปเดตตัวเลข', refreshing:'กำลังอัปเดต…',
     median:'ค่ากลางของกลุ่ม', goAI:'AI วิเคราะห์ →', goTV:'TradingView →',
@@ -2403,19 +2433,42 @@ function copyCsv(pk, btn){
   const done = () => { btn.textContent = ui('copied'); setTimeout(() => { btn.textContent = ui('copy'); }, 1500); };
   (navigator.clipboard ? navigator.clipboard.writeText(csv) : Promise.reject()).then(done, () => { const ta = document.createElement('textarea'); ta.value = csv; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch(e){} ta.remove(); });
 }
+/* Peer table: click a header to sort (again to reverse). The order is kept when another stock is opened. */
+let peerSort = {k:'overall', dir:-1};
+const peerMode = k => { const m = SUBK[k]; return m.mode || PILLARS.find(p => p.k === m.p).mode; };
+function peerVal(k, x){
+  if (k === 'ticker') return lab(x);
+  if (k === 'mcap'){ const F = FSTOCKS()[x]; return F && F.marketCap != null ? F.marketCap : null; }
+  if (k === 'moat') return score(x);
+  if (k === 'overall') return sVal(x, 'overall');
+  const r = MV[x] && MV[x][k]; if (!r) return null;
+  const v = peerMode(k) === 'slope' ? r.slope : r.avg;
+  return v == null || !isFinite(v) ? null : v;
+}
 function peerTable(t){
   const lens = CO[t].lens, sec = SECTOR[lens];
   if (!sec) return '';
-  const peers = TICKERS.filter(x => CO[x].lens === lens).sort((a, b) => (sVal(b, 'overall') || 0) - (sVal(a, 'overall') || 0));
-  const cell = (k, x) => { const m = SUBK[k], r = MV[x] && MV[x][k]; if (!r) return '—'; const mode = m.mode || PILLARS.find(p => p.k === m.p).mode;
-    return mode === 'slope' ? (fmtSlope(m, r.slope) || '—') : `${fmtV(m.f, r.avg)} <span class="${(m.hi === 0 ? r.slope > 0 : r.slope < 0) ? 'wr' : 'bt'}">${r.slope == null ? '' : (r.slope >= 0 ? '↑' : '↓')}</span>`; };
+  return `<div class="dsec" id="peerBox">${peerInner(t)}</div>`;
+}
+function peerInner(t){
+  const lens = CO[t].lens, sec = SECTOR[lens], {k:sk, dir} = peerSort;
+  const peers = TICKERS.filter(x => CO[x].lens === lens).sort((a, b) => {
+    const va = peerVal(sk, a), vb = peerVal(sk, b);
+    if (va == null || vb == null) return va == null && vb == null ? 0 : va == null ? 1 : -1;   // empty values always last
+    return (typeof va === 'string' ? va.localeCompare(vb) : va - vb) * dir;
+  });
+  const cell = (k, x) => { const m = SUBK[k], r = MV[x] && MV[x][k]; if (!r) return '—';
+    return peerMode(k) === 'slope' ? (fmtSlope(m, r.slope) || '—') : `${fmtV(m.f, r.avg)} <span class="${(m.hi === 0 ? r.slope > 0 : r.slope < 0) ? 'wr' : 'bt'}">${r.slope == null ? '' : (r.slope >= 0 ? '↑' : '↓')}</span>`; };
   const ptsOf = (k, x) => SC[x] && SC[x].pts ? SC[x].pts[k] : null;
   const med = {}; PEER_COLS.forEach(k => { const v = peers.map(x => ptsOf(k, x)).filter(v => v != null).sort((a, b) => a - b), n = v.length; med[k] = n ? (n % 2 ? v[(n - 1) / 2] : (v[n / 2 - 1] + v[n / 2]) / 2) : null; });
-  return `<div class="dsec"><h4>${ui('peersH', peers.length - 1)} · ${esc(L(sec, 's'))}</h4>
-    <div class="peerwrap"><table class="peer"><thead><tr><th>${esc(ui('stockCol'))}</th>${PEER_COLS.map(k => `<th>${esc(mName(k))}${help(k)}</th>`).join('')}</tr></thead><tbody>
-      ${peers.map(x => `<tr class="${x === t ? 'me' : ''}"><td>${x === t ? `<b>${lab(x)}</b>` : tkBtn(x)}</td>${PEER_COLS.map(k => { const pp = ptsOf(k, x); const c = x === t && pp != null && med[k] != null && pp !== med[k] ? (pp > med[k] ? 'bt' : 'wr') : ''; return `<td class="${c}">${cell(k, x)}</td>`; }).join('')}</tr>`).join('')}
+  const th = (k, label, hk) => `<th class="sortable" data-psort="${k}" ${sk === k ? `aria-sort="${dir < 0 ? 'descending' : 'ascending'}"` : ''}>${esc(label)}${hk ? help(hk) : ''}${sk === k ? (dir < 0 ? ' ▼' : ' ▲') : ''}</th>`;
+  const moatCell = x => { const id = tierOf(x); return `<span style="color:${tierVar(id)};font-weight:650" title="${esc(tierName(id))}">${score(x)}</span>`; };
+  const ov = x => { const v = sVal(x, 'overall'); return v == null ? '—' : v; };
+  return `<h4>${ui('peersH', peers.length - 1)} · ${esc(L(sec, 's'))}</h4>
+    <div class="peerwrap"><table class="peer"><thead><tr>${th('ticker', ui('stockCol'))}${th('mcap', ui('mcapCol'))}${th('moat', ui('moatCol'), 'moat')}${th('overall', pShort(COMPOSITES[0]), 'overall')}${PEER_COLS.map(k => th(k, mName(k), k)).join('')}</tr></thead><tbody>
+      ${peers.map(x => `<tr class="${x === t ? 'me' : ''}"><td>${x === t ? `<b>${lab(x)}</b>` : tkBtn(x)}</td><td>${money(peerVal('mcap', x))}</td><td>${moatCell(x)}</td><td>${ov(x)}</td>${PEER_COLS.map(k => { const pp = ptsOf(k, x); const c = x === t && pp != null && med[k] != null && pp !== med[k] ? (pp > med[k] ? 'bt' : 'wr') : ''; return `<td class="${c}">${cell(k, x)}</td>`; }).join('')}</tr>`).join('')}
     </tbody></table></div>
-    <p class="small muted" style="margin-top:8px">${ui('peerNote')} ${esc(L(sec, 'also'))}</p></div>`;
+    <p class="small muted" style="margin-top:8px">${ui('peerSortNote')} ${ui('peerNote')} ${esc(L(sec, 'also'))}</p>`;
 }
 /* Revenue mix: a sourced revenueMix from the AI analysis wins over the hand estimate in MIX. */
 function mixOf(t){
@@ -2455,13 +2508,34 @@ function mixHTML(t){
     <div class="mixsum">${sum}</div><p class="small muted" style="margin-top:6px">${note}</p></details>`;
 }
 
+/* "What the company does": the plain-language profile (tools/profile.ps1: one model drafts, one revises, one checks the
+   facts) when there is one, otherwise the short hand-written line in CO. Multi-layer companies get one part per layer. */
+function profileOf(t){ const P = window.PROFILES || {}, s = P[CO[t].lens]; return s && s.stocks && s.stocks[t] && s.stocks[t].en ? s.stocks[t] : null; }
+function doesHTML(t){
+  const p = profileOf(t);
+  if (!p) return `<p>${esc(L(CO[t], 'does'))}</p>`;
+  const x = LANG === 'th' && p.th && p.th.oneLine ? p.th : p.en;
+  // Sources come as markdown links [name](https://...): shown as small links, everything else as plain text.
+  const md = s => esc(s).replace(/\[([^\]]{1,80})\]\((https?:\/\/[^\s)]+)\)/g, (m, a, u) => `<a class="pfsrc" href="${u}" target="_blank" rel="noopener">${a}</a>`);
+  const row = (k, v, pre) => v ? `<div class="pfrow"><span>${ui(k)}</span><p>${pre || ''}${md(v)}</p></div>` : '';
+  const lv = (ui('pfLevel') || {})[p.aiLevel];
+  const lays = layersOf(t).length > 1 ? (x.layers || []).filter(l => l && l.text).sort((a, b) => a.n - b.n) : [];
+  const layHTML = lays.length ? `<div class="pflay"><b class="small">${ui('pfLayers')}</b><ul>${lays.map(l => { const Ly = LAYERS.find(y => y.n === l.n);
+    return `<li><span class="lnb">L${l.n}</span><span><b>${Ly ? esc(L(Ly, 'short')) : ''}</b><br><span class="small">${md(l.text)}</span></span></li>`; }).join('')}</ul></div>` : '';
+  const by = p.by || {}, steps = [[by.draft, 'pfDraft'], [by.revise, 'pfRevise'], [by.check, 'pfCheck']].filter(s => s[0]).map(s => `${ui(s[1])} ${esc(prettyModel(s[0]))}`).join(', ');
+  const iss = (p.issues || []).filter(Boolean);
+  return `<p class="pfone">${md(x.oneLine)}</p>
+    ${row('pfSells', x.sells)}${row('pfBuyers', x.buyers)}${row('pfMoney', x.money)}${row('pfAI', x.ai, lv ? `<span class="pflv pflv-${esc(p.aiLevel)}">${esc(lv)}</span>` : '')}
+    ${layHTML}
+    <p class="small muted pfby">${ui('pfBy', steps + (p.checked ? '' : ' · ' + ui('pfNotChecked')), p.at ? fmtDate(p.at) : '')}${iss.length ? ` · <span title="${esc(iss.join('\n'))}" style="text-decoration:underline dotted;cursor:help">${ui('pfIssues', iss.length)}</span>` : ''}</p>`;
+}
 function renderOverview(t){
   const c = CO[t], tid = tierOf(t), sc = score(t), S = SC[t] || {}, firstL = layersOf(t)[0], F = FSTOCKS()[t];
   const parts = (list, arr, color, pre) => `<div class="compbars">${list.map((p, i) => `<span>${L(p, 'n')}${help(pre + '_' + p.k)}</span><span class="track"><i style="width:${arr[i] * 5}%;background:${color}"></i></span><b>${arr[i]}/20</b>`).join('')}</div>`;
   const comp = c2 => `<div class="${c2.k === 'overall' ? 'main' : ''}"><span>${esc(pName(c2))}${help(c2.k)}</span><b>${S[c2.k] == null ? '—' : S[c2.k]}</b>${partMark(S.part && S.part[c2.k])}</div>`;
   const news = newsItems({tk:t}).slice(0, 8);
   $('#dBody').innerHTML = `
-    <div class="dsec"><h4>${ui('does')}</h4><p>${esc(L(c, 'does'))}</p>${c.listing ? `<p class="small muted" style="margin-top:6px">${L(c, 'listing')}</p>` : ''}${mixHTML(t)}</div>
+    <div class="dsec"><h4>${ui('does')}</h4>${doesHTML(t)}${c.listing ? `<p class="small muted" style="margin-top:6px">${L(c, 'listing')}</p>` : ''}${mixHTML(t)}</div>
     <div class="dsec"><h4>${ui('scoresH')}</h4>
       <div class="spanel">${COMPOSITES.map(comp).join('')}</div>
       ${PILLARS.map(p => { const v = S[p.k]; return `<div class="prow"><span>${esc(pName(p))}${help(p.k)}</span><span class="track"><i style="width:${v || 0}%;background:${p.c}"></i></span><b>${v == null ? '—' : v}</b></div>`; }).join('')}
@@ -2654,6 +2728,7 @@ document.addEventListener('click', e => {
   const hc = e.target.closest('[data-hcat]'); if (hc){ helpCat(hc.dataset.hcat); return; }
   const dt = e.target.closest('[data-dtable]'); if (dt){ toggleDataTable(dt.dataset.dtable); return; }
   const cp = e.target.closest('[data-copy]'); if (cp){ copyCsv(cp.dataset.copy, cp); return; }
+  const ps = e.target.closest('th[data-psort]'); if (ps && openTicker){ const k = ps.dataset.psort; if (peerSort.k === k) peerSort.dir *= -1; else peerSort = {k, dir: k === 'ticker' ? 1 : -1}; const box = $('#peerBox'); if (box) box.innerHTML = peerInner(openTicker); return; }
   const tr = e.target.closest('[data-trend]'); if (tr && openTicker){ trendMode = tr.dataset.trend; $$('#trendSeg button').forEach(b => b.setAttribute('aria-pressed', b === tr)); $('#trendBox').innerHTML = trendCharts(openTicker); return; }
   if (e.target.id === 'helpBtn' || e.target.closest('#helpBtn')){ helpCat(''); return; }
   const g = e.target.closest('[data-gotab]'); if (g){ setTab(g.dataset.gotab); return; }
@@ -2687,11 +2762,31 @@ const AIUI = {
     addNote:'A new Claude or Codex account gets its own sign-in folder, so several accounts stay signed in side by side. Antigravity uses the Google account signed in to Antigravity.',
     opened:'Opened a sign-in window', defModel:'(default model)',
     updH:'Update', uScope:'What to update', sc_all:'All', sc_layer:'By layer', sc_sector:'By sector', sc_stock:'By stock', sc_figures:'Financial data only',
-    uTarget:'Choose', uTargetOpt:'Choose stocks (none = all)', uParts:'Parts', p_figures:'Financial figures', p_news:'News', p_analysis:'AI analysis', p_judge:'AI judgment (moat & opportunity panel)', uAi:'AI account and model',
+    uTarget:'Choose', uTargetOpt:'Choose stocks (none = all)', uParts:'Parts', p_figures:'Financial figures', p_news:'News', p_analysis:'AI analysis', p_judge:'AI judgment (moat & opportunity panel)', p_profile:'Company profiles (plain-language descriptions)', uAi:'AI account and model',
     uPreview:(f, n, a, who) => `Will run: ${f} figure updates · ${n} news layer(s) · ${a} analyses${who && (n || a) ? ' with ' + who : ''}.`,
     uJudge:(n, m) => `Plus ${n} judging run(s) by the AI panel (${m}).`, judgesH:'AI judging panel (moat & AI opportunity)', judgesNote:'Each signed-in model scores the moat and opportunity sub-scores; the page uses their weighted average. Models that are not signed in are skipped. Weights are in ai-accounts.json (judges).', weight:'weight',
-    uRun:'Run update', uNote:'Runs 3 AI jobs at a time; figures use Yahoo Finance and no AI. A usage-limit error stops that job; nothing is retried automatically.',
+    uRun:'Run update', uNote:'Runs 3 AI jobs at a time; figures use Yahoo Finance and no AI. If an AI account runs out of usage, the work moves to your other signed-in accounts; it stops only when all of them are out (never into paid extra usage).',
     uActive:'In progress', qd:'queued', uQueued:n => `Queued ${n} job(s). Progress also shows in each tab.`,
+    uForce:'Rerun AI results that are still fresh (uses more tokens)', uSkipped:n => ` Skipped ${n} AI job(s) whose results are still fresh.`,
+    uMin:m => `~${m} min`, uHr:h => `~${h} h`, never:'never', today:'today', daysAgo:n => `${n} day${n === 1 ? '' : 's'} ago`,
+    ages:(f, n, a, j, p) => `Last updated: figures ${f} · news ${n} · oldest analysis ${a} · judgment ${j} · profiles ${p}`,
+    quickH:'Quick update', cheap:'fast · no or light AI', quickNote:'Financial figures (Yahoo, no AI) and news for all 7 layers. Parts that are still fresh are skipped. Fine to run every day.',
+    quickRun:'Run quick update', quickNone:'Everything is up to date', qFig:n => `figures for ${n} stocks`, qFigSkip:'figures up to date', qNews:n => `news for ${n} layer(s)`, qNewsSkip:'news up to date',
+    costlyH:'Long, token-heavy updates', heavy:'slow · heavy AI', recommended:'Recommended:', perStock:t => `${t} per stock`,
+    anaNote:a => `Each stock is a long web search plus an English and Thai write-up, so this uses the most tokens. Oldest analysis: ${a}.`,
+    anaRec:'update only the stocks you follow. Pick them below (or use the button on a stock\'s AI tab).',
+    anaPick:n => n ? `Analyze ${n} selected` : 'Pick stocks first', anaOldest:n => `Refresh the ${n} oldest`, anaAll:n => `Update all ${n}`,
+    judH:'AI judgment & company profiles', judSched:'Suggested: scores every month · company profiles every 3 months',
+    judNote:(a, d) => `Scores: moat and AI-opportunity scores from the AI panel. They change slowly; every ${d} days is enough. Last run: ${a}.`,
+    profNote:(a, d, steps) => `Company profiles: the plain-language “What the company does” on each stock. ${steps}. Every ${d} days (about 3 months) is enough. Last run: ${a}.`,
+    stepDraft:m => `${m} drafts`, stepRevise:m => `${m} revises`, stepCheck:m => `${m} checks the facts`,
+    judRec:t => `one sector at a time. Pick sectors below (scores ${t} per sector).`, judPick:n => n ? `Score ${n} sector(s)` : 'Pick a sector first', judAll:n => `Score all sectors (${n} runs)`,
+    profPick:n => n ? `Rewrite profiles for ${n} sector(s)` : 'Pick a sector first', profAll:n => `Rewrite all profiles (${n} sectors)`,
+    nAna:n => `${n} AI analyses`, nJud:n => `${n} AI judging runs`, nProf:n => `company profiles for ${n} sector(s)`,
+    confOne:(w, t) => `${w} will take ${t} and use many tokens. Start?`,
+    conf1:(w, t) => `${w}: ${t} and many tokens.\n\nUpdating single stocks or one sector is much cheaper. Continue anyway?`,
+    conf2:t => `Last check: this runs for ${t}. If one AI account runs out of usage, the others carry on; it stops by itself only when all are out. Start now?`,
+    advanced:'Advanced: choose scope and parts yourself',
     cliHint:s => `To create or refresh it, run <code>/ai-analysis ${s}</code> in Claude Code in this folder, or open the page through <b>start.cmd</b> to use the button here.`,
     notLogged:'Claude Code is not signed in on this computer. Run <code>claude auth login</code> once, then try again.',
     disclaimer:'Written by AI (Claude) for research only. Not a recommendation to buy or sell, and no guarantee of future returns. Check other sources before you decide.',
@@ -2727,11 +2822,31 @@ const AIUI = {
     addNote:'บัญชี Claude หรือ Codex ที่เพิ่มใหม่จะมีโฟลเดอร์ลงชื่อเข้าใช้แยก จึงลงชื่อเข้าใช้ไว้หลายบัญชีพร้อมกันได้ ส่วน Antigravity ใช้บัญชี Google ที่ลงชื่อเข้าใช้ในแอป Antigravity',
     opened:'เปิดหน้าต่างลงชื่อเข้าใช้แล้ว', defModel:'(โมเดลเริ่มต้น)',
     updH:'อัปเดต', uScope:'อัปเดตอะไร', sc_all:'ทั้งหมด', sc_layer:'ตามชั้น', sc_sector:'ตามกลุ่มอุตสาหกรรม', sc_stock:'ตามหุ้น', sc_figures:'ข้อมูลการเงินเท่านั้น',
-    uTarget:'เลือก', uTargetOpt:'เลือกหุ้น (ไม่เลือก = ทั้งหมด)', uParts:'ส่วนที่อัปเดต', p_figures:'ตัวเลขการเงิน', p_news:'ข่าว', p_analysis:'บทวิเคราะห์ AI', p_judge:'การประเมินโดย AI (คณะกรรมการคูเมืองและโอกาส)', uAi:'บัญชีและโมเดล AI',
+    uTarget:'เลือก', uTargetOpt:'เลือกหุ้น (ไม่เลือก = ทั้งหมด)', uParts:'ส่วนที่อัปเดต', p_figures:'ตัวเลขการเงิน', p_news:'ข่าว', p_analysis:'บทวิเคราะห์ AI', p_judge:'การประเมินโดย AI (คณะกรรมการคูเมืองและโอกาส)', p_profile:'โปรไฟล์บริษัท (คำอธิบายภาษาง่าย)', uAi:'บัญชีและโมเดล AI',
     uPreview:(f, n, a, who) => `จะรัน: อัปเดตตัวเลข ${f} หุ้น · ข่าว ${n} ชั้น · บทวิเคราะห์ ${a} ตัว${who && (n || a) ? ' ด้วย ' + who : ''}`,
     uJudge:(n, m) => `และการให้คะแนนโดยคณะกรรมการ AI ${n} งาน (${m})`, judgesH:'คณะกรรมการ AI (คูเมืองและโอกาสจาก AI)', judgesNote:'แต่ละโมเดลที่ลงชื่อเข้าใช้จะให้คะแนนย่อยของคูเมืองและโอกาส หน้าเว็บใช้ค่าเฉลี่ยถ่วงน้ำหนัก โมเดลที่ไม่ได้ลงชื่อเข้าใช้จะถูกข้าม น้ำหนักตั้งได้ใน ai-accounts.json (judges)', weight:'น้ำหนัก',
-    uRun:'เริ่มอัปเดต', uNote:'รันงาน AI ครั้งละ 3 งาน ตัวเลขการเงินมาจาก Yahoo Finance ไม่ใช้ AI หากเจอข้อจำกัดการใช้งาน งานนั้นจะหยุดและไม่ลองซ้ำอัตโนมัติ',
+    uRun:'เริ่มอัปเดต', uNote:'รันงาน AI ครั้งละ 3 งาน ตัวเลขการเงินมาจาก Yahoo Finance ไม่ใช้ AI หากบัญชี AI ใดใช้งานครบโควตา งานจะย้ายไปใช้บัญชีอื่นที่ลงชื่อเข้าใช้ไว้ และจะหยุดก็ต่อเมื่อทุกบัญชีครบโควตาแล้ว (ไม่ใช้โควตาเสริมแบบเสียเงิน)',
     uActive:'กำลังทำงาน', qd:'รอคิว', uQueued:n => `เข้าคิวแล้ว ${n} งาน ดูความคืบหน้าได้ในแต่ละแท็บด้วย`,
+    uForce:'รันผล AI ที่ยังใหม่อยู่ซ้ำ (ใช้โทเคนมากขึ้น)', uSkipped:n => ` ข้าม ${n} งาน AI ที่ผลยังใหม่อยู่`,
+    uMin:m => `~${m} นาที`, uHr:h => `~${h} ชม.`, never:'ยังไม่เคย', today:'วันนี้', daysAgo:n => `${n} วันก่อน`,
+    ages:(f, n, a, j, p) => `อัปเดตล่าสุด: ตัวเลข ${f} · ข่าว ${n} · บทวิเคราะห์เก่าสุด ${a} · การประเมิน ${j} · โปรไฟล์ ${p}`,
+    quickH:'อัปเดตด่วน', cheap:'เร็ว · ไม่ใช้หรือใช้ AI น้อย', quickNote:'ตัวเลขการเงิน (Yahoo ไม่ใช้ AI) และข่าวทั้ง 7 ชั้น ส่วนที่ยังใหม่อยู่จะถูกข้าม รันได้ทุกวัน',
+    quickRun:'เริ่มอัปเดตด่วน', quickNone:'ข้อมูลเป็นปัจจุบันแล้ว', qFig:n => `ตัวเลข ${n} หุ้น`, qFigSkip:'ตัวเลขเป็นปัจจุบัน', qNews:n => `ข่าว ${n} ชั้น`, qNewsSkip:'ข่าวเป็นปัจจุบัน',
+    costlyH:'อัปเดตที่ใช้เวลานานและใช้โทเคนมาก', heavy:'ช้า · ใช้ AI มาก', recommended:'แนะนำ:', perStock:t => `${t} ต่อหุ้น`,
+    anaNote:a => `แต่ละหุ้นต้องค้นเว็บนานและเขียนบทวิเคราะห์ทั้งไทยและอังกฤษ จึงใช้โทเคนมากที่สุด บทวิเคราะห์เก่าสุด: ${a}`,
+    anaRec:'อัปเดตเฉพาะหุ้นที่คุณติดตาม เลือกด้านล่าง (หรือใช้ปุ่มในแท็บ AI ของหุ้นนั้น)',
+    anaPick:n => n ? `วิเคราะห์ ${n} หุ้นที่เลือก` : 'เลือกหุ้นก่อน', anaOldest:n => `รีเฟรช ${n} ตัวที่เก่าที่สุด`, anaAll:n => `อัปเดตทั้งหมด ${n} ตัว`,
+    judH:'การให้คะแนนโดย AI และโปรไฟล์บริษัท', judSched:'แนะนำ: คะแนนทุกเดือน · โปรไฟล์บริษัททุก 3 เดือน',
+    judNote:(a, d) => `คะแนน: คะแนนคูเมืองและโอกาสจาก AI โดยคณะกรรมการ AI เปลี่ยนช้า ทุก ${d} วันก็พอ รันล่าสุด: ${a}`,
+    profNote:(a, d, steps) => `โปรไฟล์บริษัท: คำอธิบาย “บริษัททำอะไร” แบบภาษาง่ายของหุ้นแต่ละตัว ${steps} ทุก ${d} วัน (ราว 3 เดือน) ก็พอ รันล่าสุด: ${a}`,
+    stepDraft:m => `${m} ร่าง`, stepRevise:m => `${m} ปรับแก้`, stepCheck:m => `${m} ตรวจข้อเท็จจริง`,
+    judRec:t => `ทีละกลุ่มอุตสาหกรรม เลือกกลุ่มด้านล่าง (คะแนน ${t} ต่อกลุ่ม)`, judPick:n => n ? `ให้คะแนน ${n} กลุ่ม` : 'เลือกกลุ่มก่อน', judAll:n => `ให้คะแนนทุกกลุ่ม (${n} งาน)`,
+    profPick:n => n ? `เขียนโปรไฟล์ใหม่ ${n} กลุ่ม` : 'เลือกกลุ่มก่อน', profAll:n => `เขียนโปรไฟล์ใหม่ทั้งหมด (${n} กลุ่ม)`,
+    nAna:n => `บทวิเคราะห์ AI ${n} ตัว`, nJud:n => `การประเมินโดย AI ${n} งาน`, nProf:n => `โปรไฟล์บริษัท ${n} กลุ่ม`,
+    confOne:(w, t) => `${w} จะใช้เวลา ${t} และใช้โทเคนมาก เริ่มเลยไหม?`,
+    conf1:(w, t) => `${w}: ${t} และใช้โทเคนมาก\n\nอัปเดตทีละหุ้นหรือทีละกลุ่มจะประหยัดกว่ามาก ยังต้องการทำต่อไหม?`,
+    conf2:t => `ยืนยันครั้งสุดท้าย: งานนี้ใช้เวลา ${t} หากบัญชี AI ใดครบโควตา บัญชีอื่นจะทำงานต่อ และจะหยุดเองเมื่อทุกบัญชีครบโควตา เริ่มเลยไหม?`,
+    advanced:'ขั้นสูง: เลือกขอบเขตและส่วนที่อัปเดตเอง',
     cliHint:s => `สร้างหรืออัปเดตได้โดยพิมพ์ <code>/ai-analysis ${s}</code> ใน Claude Code ที่โฟลเดอร์นี้ หรือเปิดหน้านี้ผ่าน <b>start.cmd</b> เพื่อใช้ปุ่มด้านล่าง`,
     notLogged:'Claude Code ในเครื่องนี้ยังไม่ได้ลงชื่อเข้าใช้ ให้รัน <code>claude auth login</code> หนึ่งครั้งแล้วลองใหม่',
     disclaimer:'บทวิเคราะห์นี้เขียนโดย AI (Claude) เพื่อใช้ประกอบการศึกษาเท่านั้น ไม่ใช่คำแนะนำให้ซื้อหรือขายหลักทรัพย์ และไม่รับประกันผลตอบแทนในอนาคต โปรดตรวจสอบข้อมูลจากแหล่งอื่นก่อนตัดสินใจ',
@@ -2894,8 +3009,9 @@ async function pollJobs(){
     const prev = JOBS; JOBS = await (await api('/api/jobs')).json();
     const changed = Object.keys({...prev, ...JOBS}).filter(k => JSON.stringify(prev[k]) !== JSON.stringify(JOBS[k]));
     const finished = Object.keys(prev).filter(k => isActive(prev[k]) && JOBS[k] && !isActive(JOBS[k]));
-    const fin = {news:finished.filter(isNewsKey), fund:finished.includes('FUND'), judge:finished.filter(k => /^J-/.test(k)), ai:finished.filter(k => !isNewsKey(k) && k !== 'FUND' && !/^J-/.test(k))};
+    const fin = {news:finished.filter(isNewsKey), fund:finished.includes('FUND'), judge:finished.filter(k => /^J-/.test(k)), prof:finished.filter(k => /^P-/.test(k)), ai:finished.filter(k => !isNewsKey(k) && k !== 'FUND' && !/^[JP]-/.test(k))};
     if (fin.judge.length){ await reloadScript('judgments.js'); rescore(); renderKPIs(); }
+    if (fin.prof.length){ await reloadScript('profiles.js'); if (openTicker && activeTab === 'ov') renderOverview(openTicker); }
     if (fin.ai.length){ await reloadAnalysis(); fin.ai.forEach(rerenderAIIfOpen); renderKPIs(); }
     if (fin.news.length) await reloadScript('ai-news.js');
     if (fin.fund) { await reloadScript('fundamentals.js'); rescore(); }
@@ -2908,15 +3024,26 @@ async function pollJobs(){
   clearTimeout(jobTimer); if (anyRunning) jobTimer = setTimeout(pollJobs, 4000);
 }
 /* ----- Manual updates: one route (/api/update) for every scope ----- */
+let UPD_SKIPPED = 0;   // AI jobs the server skipped on the last update because their results are still fresh
+const fmtMin = m => !m ? '' : m < 60 ? aiT('uMin', Math.round(m)) : aiT('uHr', (m / 60).toFixed(1));
+// Two confirmations before a long, token-heavy run (the server refuses a costly plan without confirm).
+const costlyOk = (what, minutes) => confirm(aiT('conf1', what, fmtMin(minutes))) && confirm(aiT('conf2', fmtMin(minutes)));
 async function runUpdate(req){
   const r = await api('/api/update', req), j = await r.json();
+  if (r.status === 409 && j.needConfirm){
+    const p = j.plan || {}, what = [p.analysis && p.analysis.length ? aiT('nAna', p.analysis.length) : '', p.judge && p.judge.length ? aiT('nJud', p.judge.length) : '', p.profile && p.profile.length ? aiT('nProf', p.profile.length) : ''].filter(Boolean).join(' + ');
+    if (!costlyOk(what, p.totalMinutes)) return [];
+    return runUpdate({...req, confirm:true});
+  }
   if (!r.ok) throw new Error(j.error || r.status);
+  setTimeout(loadUpdateInfo, 1500);
+  UPD_SKIPPED = (j.skipped || []).length;
   (j.queued || []).forEach(k => { JOBS[k] = {ticker:k, state:k === 'FUND' ? 'running' : 'queued', message:''}; });
   renderNewsAll(); $('#fundMeta').innerHTML = fundMetaHTML(); if (openTicker) rerenderAIIfOpen(openTicker); pollJobs();
   return j.queued || [];
 }
 const jobErr = (k, e) => { JOBS[k] = {ticker:k, state:'error', message:String(e.message || e)}; };
-const startNews = n => runUpdate(n === 'all' ? {scope:'all', parts:['news']} : {scope:'layer', target:[String(n)], parts:['news']}).catch(e => { jobErr(n === 'all' ? 'L1' : 'L' + n, e); renderNewsAll(); });
+const startNews = n => runUpdate(n === 'all' ? {scope:'all', parts:['news'], force:true} : {scope:'layer', target:[String(n)], parts:['news'], force:true}).catch(e => { jobErr(n === 'all' ? 'L1' : 'L' + n, e); renderNewsAll(); });
 const startFund = () => runUpdate({scope:'figures'}).catch(e => { jobErr('FUND', e); $('#fundMeta').innerHTML = fundMetaHTML() + `<span class="ai-err" style="margin:0">${esc(JOBS.FUND.message)}</span>`; });
 const startAnalysis = t => runUpdate({scope:'stock', target:[t], parts:['analysis']}).catch(e => { jobErr(t, e); rerenderAIIfOpen(t); });
 
@@ -2982,7 +3109,7 @@ async function openUpdate(){
   if (!SERVED || !BACKEND){ box.innerHTML = `<div class="chat-off">${aiT('offline')}</div>`; return; }
   if (!ACC){ box.innerHTML = '<span class="spin"></span>'; try { await loadAccounts(); } catch(e){} }
   if (ACC && !uSt.account){ uSt.account = ACC.tasks.analysis.profile; uSt.model = ACC.tasks.analysis.model; }
-  renderUpdatePanel();
+  renderUpdatePanel(); loadUpdateInfo();
 }
 function updPlan(){   // same expansion rules as the server (/api/update) and tools/update.ps1
   const s = uSt.scope, T = uSt.target; let tick = [], lays = [];
@@ -2998,6 +3125,86 @@ function updPlan(){   // same expansion rules as the server (/api/update) and to
   return {fig:P.includes('figures') ? tick.length : 0, news:P.includes('news') ? lays : [], ana:P.includes('analysis') ? tick : [],
     jud:P.includes('judge') && s !== 'figures' ? lens.length * activeJ.length : 0, judges:activeJ.map(j => prettyModel(j.model))};
 }
+/* Update panel: QUICK (one button: figures + news, cheap) on top; COSTLY (AI analysis, AI judgment) below with
+   estimates, single-stock / single-sector first, "all" behind two confirmations; the free-form controls under Advanced.
+   Estimates and ages come from the bridge (/api/update-info), which reads the time each past job took. */
+let UINFO = null;
+const uPick = {stocks:[], sectors:[]};
+async function loadUpdateInfo(){
+  if (!SERVED || !BACKEND) return;
+  try { const r = await api('/api/update-info'); if (r.ok) UINFO = await r.json(); } catch(e){}
+  renderUpdatePanel();
+}
+const ageTxt = d => d == null ? aiT('never') : d < 1 ? aiT('today') : aiT('daysAgo', Math.round(d));
+const quickTxt = q => {
+  if (!q) return '<span class="spin"></span>';
+  const e = q.estimate || {}, parts = [];
+  parts.push(e.figures ? aiT('qFig', q.figures) : aiT('qFigSkip'));
+  parts.push(e.news ? aiT('qNews', q.news.length) : aiT('qNewsSkip'));
+  return parts.join(' · ') + (q.totalMinutes ? ' · ' + fmtMin(q.totalMinutes) : '');
+};
+function updCostlyHTML(){
+  const I = UINFO, jm = I ? I.jobMinutes : {analysis:8, judge:8}, at = I ? I.jobsAtOnce : 3, nJ = I ? Math.max(1, I.judges.length) : 3;
+  const est = (n, per) => fmtMin(Math.ceil(n / at) * per);
+  const pickChip = (attr, v, label, on) => `<button class="chip" ${attr}="${v}" aria-pressed="${on}">${esc(label)}</button>`;
+  const stocks = [...updTickers()].sort((a, b) => lab(a).localeCompare(lab(b))).map(t => pickChip('data-upk', t, lab(t), uPick.stocks.includes(t))).join('');
+  const sectors = Object.entries(SECTOR).map(([k, x]) => pickChip('data-ujs', k, L(x, 's'), uPick.sectors.includes(k))).join('');
+  const nS = uPick.stocks.length, nSec = uPick.sectors.length, F = I ? I.freshness : {};
+  const old = I ? I.analysisOldest : null, all = I ? I.analysisAll : null, jall = I ? I.judgeAll : null, pall = I ? I.profileAll : null;
+  // Profile jobs run one sector each ($JobsAtOnce at a time), so the time follows the biggest sector picked.
+  const profEst = secs => { const per = jm.profileStock || 2.5, n = secs.map(k => (I && I.sectorSizes && I.sectorSizes[k]) || TICKERS.filter(t => CO[t].lens === k).length);
+    return fmtMin(Math.max(n.reduce((a, b) => a + b, 0) * per / at, Math.max(0, ...n) * per)); };
+  const stepWord = {draft:'stepDraft', revise:'stepRevise', check:'stepCheck'};
+  const profSteps = (I && I.profileSteps ? I.profileSteps : [{role:'draft', model:'gpt-6.2-astra'}, {role:'revise', model:'claude-opus-5-5'}, {role:'check', model:'gemini-4-neon-high'}])
+    .map(s => aiT(stepWord[s.role] || 'stepDraft', prettyModel(s.model))).join(' → ');
+  return `
+    <div class="ucard">
+      <div class="uhead"><b>${aiT('p_analysis')}</b><span class="badge b-fail">${aiT('heavy')}</span><span class="small muted">${aiT('perStock', fmtMin(jm.analysis))}</span></div>
+      <p class="small" style="margin:4px 0">${aiT('anaNote', ageTxt(F.analysis))}</p>
+      <p class="small"><b>${aiT('recommended')}</b> ${aiT('anaRec')}</p>
+      <div class="chips upick">${stocks}</div>
+      <div class="ubtns">
+        <button class="btn primary" data-uana="pick" ${nS ? '' : 'disabled'}>${aiT('anaPick', nS)}${nS ? ' · ' + est(nS, jm.analysis) : ''}</button>
+        ${old && old.analysis.length ? `<button class="btn" data-uana="oldest">${aiT('anaOldest', old.analysis.length)} · ${fmtMin(old.totalMinutes)}</button>` : ''}
+        ${all ? `<button class="linkbtn" data-uana="all">${aiT('anaAll', all.analysis.length)} · ${fmtMin(all.totalMinutes)}…</button>` : ''}
+      </div>
+    </div>
+    <div class="ucard">
+      <div class="uhead"><b>${aiT('judH')}</b><span class="badge b-fail">${aiT('heavy')}</span></div>
+      <p class="small muted" style="margin:4px 0">${aiT('judSched')}</p>
+      <p class="small" style="margin:4px 0">${aiT('judNote', ageTxt(F.judge), I ? I.freshDays.judge : 30)}</p>
+      <p class="small" style="margin:4px 0">${aiT('profNote', ageTxt(F.profile), I && I.freshDays.profile ? I.freshDays.profile : 90, profSteps)}</p>
+      <p class="small"><b>${aiT('recommended')}</b> ${aiT('judRec', est(nJ, jm.judge))}</p>
+      <div class="chips">${sectors}</div>
+      <div class="ubtns">
+        <button class="btn primary" data-ujud="pick" ${nSec ? '' : 'disabled'}>${aiT('judPick', nSec)}${nSec ? ' · ' + est(nSec * nJ, jm.judge) : ''}</button>
+        <button class="btn" data-uprof="pick" ${nSec ? '' : 'disabled'}>${aiT('profPick', nSec)}${nSec ? ' · ' + profEst(uPick.sectors) : ''}</button>
+      </div>
+      <div class="ubtns">
+        ${jall && jall.judge.length ? `<button class="linkbtn" data-ujud="all">${aiT('judAll', jall.judge.length)} · ${fmtMin(jall.totalMinutes)}…</button>` : ''}
+        ${pall && pall.profile && pall.profile.length ? `<button class="linkbtn" data-uprof="all">${aiT('profAll', pall.profile.length)} · ${fmtMin(pall.totalMinutes)}…</button>` : ''}
+      </div>
+    </div>`;
+}
+async function updAction(kind, how, btn){
+  const base = {account:uSt.account, model:uSt.model};
+  let req = null;
+  if (kind === 'quick') req = {scope:'quick'};
+  if (kind === 'ana' && how === 'pick') req = {...base, scope:'stock', target:uPick.stocks, parts:['analysis']};
+  if (kind === 'ana' && how === 'oldest'){ const o = UINFO.analysisOldest; if (!confirm(aiT('confOne', aiT('nAna', o.analysis.length), fmtMin(o.totalMinutes)))) return; req = {...base, scope:'all', parts:['analysis'], oldest:UINFO.oldestLimit}; }
+  if (kind === 'ana' && how === 'all') req = {...base, scope:'all', parts:['analysis'], force:true};   // the server asks for two confirmations
+  if (kind === 'jud' && how === 'pick') req = {scope:'sector', target:uPick.sectors, parts:['judge'], force:true};
+  if (kind === 'jud' && how === 'all') req = {scope:'all', parts:['judge'], force:true};
+  if (kind === 'prof' && how === 'pick') req = {scope:'sector', target:uPick.sectors, parts:['profile'], force:true};   // more than one sector: the server asks twice
+  if (kind === 'prof' && how === 'all') req = {scope:'all', parts:['profile'], force:true};
+  if (!req) return;
+  btn.disabled = true;
+  try {
+    const q = await runUpdate(req);
+    if (q.length || UPD_SKIPPED){ if (kind === 'ana') uPick.stocks = []; if (kind === 'jud' || kind === 'prof') uPick.sectors = []; }
+    renderUpdatePanel(); if (q.length || UPD_SKIPPED) $('#sideB').insertAdjacentHTML('afterbegin', `<div class="ai-run" style="margin:0 0 10px">${aiT('uQueued', q.length)}${UPD_SKIPPED ? aiT('uSkipped', UPD_SKIPPED) : ''}</div>`);
+  } catch(e){ btn.disabled = false; sideErr(e.message); }
+}
 function renderUpdatePanel(){
   if (sideKind !== 'upd') return;
   const s = uSt.scope, pl = updPlan(), chip = (v, label) => `<button class="chip" data-ut="${v}" aria-pressed="${uSt.target.includes(String(v))}">${esc(label)}</button>`;
@@ -3007,23 +3214,36 @@ function renderUpdatePanel(){
   const gap = syncGap();
   const lbl = ACC ? (ACC.profiles.find(p => p.id === uSt.account) || {}).label : '';
   const active = Object.values(JOBS).filter(isActive);
+  const F = UINFO ? UINFO.freshness : null, q = UINFO ? UINFO.quick : null;
   $('#sideB').innerHTML = `
     ${gap ? `<p class="small" style="margin:0 0 10px;padding:8px 10px;border-radius:8px;background:var(--warn-soft);color:var(--warn)">${LANG === 'th' ? `หน้านี้ล้าสมัย (${gap.here} หุ้น ส่วนแผนที่บนเครื่องมี ${gap.local}) เปิด <a href="${BRIDGE_URL}/" target="_blank" rel="noopener">แผนที่บนเครื่อง</a> เพื่ออัปเดตครบทุกหุ้น` : `This page is out of date (${gap.here} stocks; your local map has ${gap.local}). Open the <a href="${BRIDGE_URL}/" target="_blank" rel="noopener">local map</a> to update every stock.`}</p>` : ''}
-    <h4 style="margin-top:0">${aiT('uScope')}</h4>
+    ${F ? `<p class="small muted" style="margin:0 0 10px">${aiT('ages', ageTxt(F.figures), ageTxt(F.news), ageTxt(F.analysis), ageTxt(F.judge), ageTxt(F.profile))}</p>` : ''}
+    <div class="ucard">
+      <div class="uhead"><b>${aiT('quickH')}</b><span class="badge b-pass">${aiT('cheap')}</span></div>
+      <p class="small" style="margin:4px 0">${aiT('quickNote')}</p>
+      <p class="uprev">${quickTxt(q)}</p>
+      <button class="btn primary" data-uquick="1" ${q && !q.totalMinutes ? 'disabled' : ''}>${q && !q.totalMinutes ? aiT('quickNone') : aiT('quickRun')}</button>
+    </div>
+    <h4>${aiT('costlyH')}</h4>
+    ${ACC ? `<div class="trow"><span class="small">${aiT('uAi')}</span><select id="uAcc">${profOpts(uSt.account)}</select><select id="uModel">${modelOpts(provOf(uSt.account), uSt.model)}</select></div>` : ''}
+    ${updCostlyHTML()}
+    ${active.length ? `<h4>${aiT('uActive')}</h4><ul class="hl">${active.map(j => `<li>${esc(j.ticker)} · ${j.state === 'queued' ? esc(jobMsg(j, aiT('qd'))) : '<span class="spin"></span> ' + esc(jobMsg(j, ''))}</li>`).join('')}</ul>` : ''}
+    <details class="uadv" ${uSt.adv ? 'open' : ''}><summary>${aiT('advanced')}</summary>
+    <h4 style="margin-top:8px">${aiT('uScope')}</h4>
     <div class="seg">${['all', 'layer', 'sector', 'stock', 'figures'].map(k => `<button data-us="${k}" aria-pressed="${s === k}">${aiT('sc_' + k)}</button>`).join('')}</div>
     ${target ? `<h4>${aiT(s === 'figures' ? 'uTargetOpt' : 'uTarget')}</h4><div class="chips">${target}</div>` : ''}
-    ${s !== 'figures' ? `<h4>${aiT('uParts')}</h4><div class="chips">${['figures', 'news', 'analysis', 'judge'].map(p => `<label class="check"><input type="checkbox" data-up="${p}" ${uSt.parts.includes(p) ? 'checked' : ''} ${p === 'news' && s === 'stock' ? 'disabled' : ''}> ${aiT('p_' + p)}</label>`).join('')}</div>
-      <h4>${aiT('uAi')}</h4>${ACC ? `<div class="trow"><select id="uAcc">${profOpts(uSt.account)}</select><select id="uModel">${modelOpts(provOf(uSt.account), uSt.model)}</select></div>` : ''}` : ''}
+    ${s !== 'figures' ? `<h4>${aiT('uParts')}</h4><div class="chips">${['figures', 'news', 'analysis', 'judge', 'profile'].map(p => `<label class="check"><input type="checkbox" data-up="${p}" ${uSt.parts.includes(p) ? 'checked' : ''} ${p === 'news' && s === 'stock' ? 'disabled' : ''}> ${aiT('p_' + p)}</label>`).join('')}</div>
+      ${s !== 'stock' ? `<label class="check small"><input type="checkbox" data-uforce="1" ${uSt.force ? 'checked' : ''}> ${aiT('uForce')}</label>` : ''}` : ''}
     <p class="uprev">${aiT('uPreview', pl.fig, pl.news.length, pl.ana.length, s === 'figures' ? '' : lbl + (uSt.model ? ' · ' + prettyModel(uSt.model) : ''))}${pl.jud ? ' ' + aiT('uJudge', pl.jud, pl.judges.join(', ')) : ''}</p>
     <button class="btn primary" data-urun="1" ${pl.fig + pl.news.length + pl.ana.length + pl.jud ? '' : 'disabled'}>${aiT('uRun')}</button>
-    <p class="small muted" style="margin-top:8px">${aiT('uNote')}</p>
-    ${active.length ? `<h4>${aiT('uActive')}</h4><ul class="hl">${active.map(j => `<li>${esc(j.ticker)} · ${j.state === 'queued' ? esc(jobMsg(j, aiT('qd'))) : '<span class="spin"></span> ' + esc(jobMsg(j, ''))}</li>`).join('')}</ul>` : ''}`;
+    </details>
+    <p class="small muted" style="margin-top:8px">${aiT('uNote')}</p>`;
 }
 async function updRun(btn){
   btn.disabled = true;
   try {
-    const q = await runUpdate({scope:uSt.scope, target:uSt.target, parts:uSt.scope === 'figures' ? ['figures'] : uSt.parts, account:uSt.scope === 'figures' ? '' : uSt.account, model:uSt.scope === 'figures' ? '' : uSt.model});
-    renderUpdatePanel(); $('#sideB').insertAdjacentHTML('afterbegin', `<div class="ai-run" style="margin:0 0 10px">${aiT('uQueued', q.length)}</div>`);
+    const q = await runUpdate({scope:uSt.scope, target:uSt.target, parts:uSt.scope === 'figures' ? ['figures'] : uSt.parts, account:uSt.scope === 'figures' ? '' : uSt.account, model:uSt.scope === 'figures' ? '' : uSt.model, force:!!uSt.force});
+    renderUpdatePanel(); $('#sideB').insertAdjacentHTML('afterbegin', `<div class="ai-run" style="margin:0 0 10px">${aiT('uQueued', q.length)}${UPD_SKIPPED ? aiT('uSkipped', UPD_SKIPPED) : ''}</div>`);
   } catch(e){ btn.disabled = false; sideErr(e.message); }
 }
 document.addEventListener('click', e => {
@@ -3031,11 +3251,19 @@ document.addEventListener('click', e => {
   const us = e.target.closest('[data-us]'); if (us){ uSt.scope = us.dataset.us; uSt.target = []; renderUpdatePanel(); return; }
   const ut = e.target.closest('[data-ut]'); if (ut){ const v = ut.dataset.ut; uSt.target = uSt.target.includes(v) ? uSt.target.filter(x => x !== v) : [...uSt.target, v]; renderUpdatePanel(); return; }
   const ur = e.target.closest('[data-urun]'); if (ur){ updRun(ur); return; }
+  if (e.target.closest('.uadv > summary')){ uSt.adv = !uSt.adv; return; }
+  const uq = e.target.closest('[data-uquick]'); if (uq){ updAction('quick', '', uq); return; }
+  const upk = e.target.closest('[data-upk]'); if (upk){ const t = upk.dataset.upk; uPick.stocks = uPick.stocks.includes(t) ? uPick.stocks.filter(x => x !== t) : [...uPick.stocks, t]; renderUpdatePanel(); return; }
+  const ujs = e.target.closest('[data-ujs]'); if (ujs){ const k = ujs.dataset.ujs; uPick.sectors = uPick.sectors.includes(k) ? uPick.sectors.filter(x => x !== k) : [...uPick.sectors, k]; renderUpdatePanel(); return; }
+  const ua = e.target.closest('[data-uana]'); if (ua){ updAction('ana', ua.dataset.uana, ua); return; }
+  const uj = e.target.closest('[data-ujud]'); if (uj){ updAction('jud', uj.dataset.ujud, uj); return; }
+  const upf = e.target.closest('[data-uprof]'); if (upf){ updAction('prof', upf.dataset.uprof, upf); return; }
   if (e.target.closest('#accBtn')){ openAccounts(false); return; }
   if (e.target.closest('#updBtn')){ openUpdate(); return; }
 });
 document.addEventListener('change', e => {
   if (e.target.matches('[data-task]')) saveTask(e.target);
+  else if (e.target.matches('[data-uforce]')){ uSt.force = e.target.checked; }
   else if (e.target.matches('[data-up]')){ const p = e.target.dataset.up; uSt.parts = e.target.checked ? [...new Set([...uSt.parts, p])] : uSt.parts.filter(x => x !== p); renderUpdatePanel(); }
   else if (e.target.id === 'uAcc'){ uSt.account = e.target.value; uSt.model = (ACC.models[provOf(uSt.account)] || [''])[0]; renderUpdatePanel(); }
   else if (e.target.id === 'uModel'){ uSt.model = e.target.value; renderUpdatePanel(); }
@@ -3208,7 +3436,7 @@ function renderConn(){
       const r = await fetch(BRIDGE_URL + '/api/status', {signal:AbortSignal.timeout(2500)});
       if (r.ok){
         BRIDGE = BRIDGE_URL; SERVED = true;
-        await Promise.all(['ai-analysis.js', 'ai-news.js', 'fundamentals.js', 'judgments.js'].map(reloadScript));   // the visitor's own, newer data
+        await Promise.all(['ai-analysis.js', 'ai-news.js', 'fundamentals.js', 'judgments.js', 'profiles.js'].map(reloadScript));   // the visitor's own, newer data
         renderAll();
       }
     } catch(e){ /* no bridge: read-only */ }

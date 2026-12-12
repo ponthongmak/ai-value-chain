@@ -1,252 +1,235 @@
 {
     "layer":  1,
     "name":  "Power \u0026 Physical Infrastructure",
-    "model":  "gpt-6.2-astra",
-    "provider":  "codex",
-    "account":  "Codex (ChatGPT)",
-    "generatedAt":  "2026-11-24T16:38:21Z",
+    "model":  "gemini-4-neon-medium",
+    "provider":  "antigravity",
+    "account":  "Antigravity (Google)",
+    "generatedAt":  "2026-12-11T06:29:28Z",
     "period":  [
-                   "2026-11-10",
-                   "2026-11-24"
+                   "2026-11-27",
+                   "2026-12-11"
                ],
     "costUsd":  null,
     "brief":  {
-                  "en":  "Data-center demand turned into contracted revenue for power suppliers. Talen expects about $100 million a year from a seven-year capacity sale, and Forgent said orders already cover its higher fiscal 2027 revenue outlook. The biggest uncertainty is who pays for future capacity in the US PJM power market, where consumer advocates want data-center demand handled in a separate auction.",
-                  "th":  "ความต้องการไฟฟ้าของศูนย์ข้อมูลเริ่มสะท้อนในยอดสั่งซื้ออุปกรณ์ โดย Forgent มีงานในมือครอบคลุมเป้ารายได้ปีบัญชี 2027 ที่เพิ่งปรับขึ้น ส่วน Talen ล็อกรายได้จากการสำรองกำลังผลิตได้ราว 100 ล้านดอลลาร์ต่อปีเป็นเวลา 7 ปี ประเด็นที่ยังถกเถียงกันในตลาดไฟฟ้า PJM ของสหรัฐฯ คือใครควรจ่ายค่ากำลังผลิตเพิ่ม หลังตัวแทนผู้ใช้ไฟเสนอให้แยกประมูลส่วนของศูนย์ข้อมูล"
+                  "en":  "Data-center cooling and power equipment dominated the past two weeks, headlined by Samsung Electronics\u0027 $14.5 billion cash deal to acquire Modexus Solutions (MOD), GE Vernova\u0027s $250 billion 2027 backlog target, and Carrier\u0027s $3 billion 2027 data-center sales outlook. On the power-generation side, Vistra signed a $2.3 billion West Texas AI campus partnership, Eaton and NextEra cleared key M\u0026A milestones, and PJM opened its 2029/2030 capacity auction. Meanwhile, nuclear and power-chip execution risks resurfaced as Romania reopened vendor selection for NuScale\u0027s SMR project and Renesas filed patent counterclaims against Navitas.",
+                  "th":  "ช่วง 2 สัปดาห์ที่ผ่านมา กลุ่มระบบทำความเย็นและอุปกรณ์ไฟฟ้าสำหรับดาต้าเซ็นเตอร์โดดเด่นที่สุด นำโดยดีลที่ Samsung Electronics เข้าซื้อ Modexus Solutions (MOD) มูลค่า $14.5 billion ด้วยเงินสด เป้าหมาย Backlog ปี 2027 ที่ $250 billion ของ GE Vernova และคาดการณ์ยอดขายดาต้าเซ็นเตอร์ปี 2027 ที่ $3 billion ของ Carrier ด้านผู้ผลิตไฟฟ้าและโครงข่าย Vistra เปิดตัวความร่วมมือโครงการไฟฟ้ารองรับ AI มูลค่า $2.3 billion ใน West Texas ขณะที่ Eaton และ NextEra ผ่านหมุดหมายสำคัญของดีลควบรวม และ PJM เปิดการประมูลกำลังผลิตไฟฟ้ารอบปี 2029/2030 ส่วนฝั่งนิวเคลียร์และชิปพลังงานมีความเสี่ยงด้านการดำเนินงานเพิ่มขึ้น หลังโรมาเนียเปิดคัดเลือกเทคโนโลยี SMR ใหม่ซึ่งกระทบ NuScale และ Renesas ยื่นฟ้องแย้งด้านสิทธิบัตรต่อ Navitas"
               },
     "themes":  {
                    "en":  [
-                              "Power capacity contracts",
-                              "Grid cost allocation",
-                              "Electrical equipment orders",
-                              "Data-center cooling"
+                              "Data-Center Cooling M\u0026A",
+                              "Record Power Equipment Backlogs",
+                              "Behind-the-Meter Gas \u0026 Fuel Cells",
+                              "PJM Auction \u0026 Regulatory Milestones"
                           ],
                    "th":  [
-                              "สัญญาสำรองกำลังผลิต",
-                              "การแบ่งภาระค่าไฟ",
-                              "คำสั่งซื้ออุปกรณ์ไฟฟ้า",
-                              "ระบบทำความเย็นศูนย์ข้อมูล"
+                              "ดีลควบรวมระบบทำความเย็นดาต้าเซ็นเตอร์",
+                              "Backlog อุปกรณ์ไฟฟ้าทำสถิติสูงสุด",
+                              "ไฟฟ้าหน้างานก๊าซและ Fuel Cell",
+                              "ประมูล PJM และปลดล็อกกฎระเบียบ"
                           ]
                },
     "items":  [
                   {
-                      "date":  "2026-11-11",
-                      "publisher":  "Talen Energy",
-                      "url":  "https://ir.talenenergy.com/news-releases/news-release-details/talen-signs-750-mw-long-term-capacity-agreement",
-                      "tickers":  [
-                                      "TLN"
-                                  ],
+                      "date":  "2026-12-09",
                       "impact":  "positive",
-                      "title_en":  "Talen signs seven-year deal for 750 MW of PJM capacity",
-                      "title_th":  "Talen ทำสัญญาสำรองกำลังผลิต 750 MW ในตลาด PJM นาน 7 ปี",
-                      "why_en":  "Talen expects the Guernsey plant to earn about $100 million annually under the contract starting in the 2029/30 delivery year, reducing its exposure to auction prices.",
-                      "why_th":  "ตั้งแต่รอบส่งมอบปี 2029/30 โรงไฟฟ้า Guernsey คาดว่าจะมีรายได้ตามสัญญาราว 100 ล้านดอลลาร์ต่อปี ทำให้รายได้ขึ้นกับราคาประมูลน้อยลง"
-                  },
-                  {
-                      "date":  "2026-11-12",
-                      "publisher":  "Forgent Power Solutions",
-                      "url":  "https://ir.forgentpower.com/news-events/press-releases/detail/110/forgent-reports-fiscal-first-quarter-2027-results-above-high-end-of-guidance-raises-full-year-outlook-on-strong-commercial-and-operational-execution",
-                      "tickers":  [
-                                      "FPS"
-                                  ],
-                      "impact":  "positive",
-                      "title_en":  "Forgent raises fiscal 2027 sales outlook as quarterly revenue grows 69%",
-                      "title_th":  "Forgent เพิ่มเป้ารายได้ปีบัญชี 2027 หลังยอดขายไตรมาสแรกโต 69%",
-                      "why_en":  "Forgent said its backlog already covers its new $2.45–2.65 billion revenue forecast, making the pace of production and delivery central to meeting the target.",
-                      "why_th":  "Forgent ระบุว่าคำสั่งซื้อในมือครอบคลุมเป้ารายได้ใหม่ที่ 2,450–2,650 ล้านดอลลาร์แล้ว การทำได้ตามเป้าจึงขึ้นอยู่กับความเร็วในการผลิตและส่งมอบ"
-                  },
-                  {
-                      "date":  "2026-11-19",
-                      "publisher":  "International Energy Agency",
-                      "url":  "https://www.iea.org/files/1027b259-ce5a-4f0d-8d03-3ba0338eaa18/WorldEnergyOutlook2026.pdf",
-                      "tickers":  [
-                                      "CEG",
-                                      "VST",
-                                      "TLN",
-                                      "NRG",
-                                      "NEE",
-                                      "GEV",
-                                      "BE",
-                                      "CAT",
-                                      "CMI",
-                                      "GNRC",
-                                      "ETN",
-                                      "FPS",
-                                      "HUBB",
-                                      "VRT",
-                                      "NVT",
-                                      "PWR",
-                                      "EME",
-                                      "FIX"
-                                  ],
-                      "impact":  "mixed",
-                      "title_en":  "IEA projects global data-center electricity use will double by 2030",
-                      "title_th":  "IEA คาดศูนย์ข้อมูลทั่วโลกจะใช้ไฟเพิ่มเป็นสองเท่าภายในปี 2030",
-                      "why_en":  "Under stated policies, demand reaches 1,000 TWh a year by 2030, with AI driving about three-quarters of the increase while grid connections and equipment supply constrain construction.",
-                      "why_th":  "หากนโยบายเป็นไปตามที่ประกาศไว้ ศูนย์ข้อมูลจะใช้ไฟ 1,000 TWh ต่อปีภายในปี 2030 โดย AI คิดเป็นราวสามในสี่ของความต้องการที่เพิ่มขึ้น แต่การรอเชื่อมโครงข่ายและรออุปกรณ์ยังจำกัดความเร็วในการก่อสร้าง"
-                  },
-                  {
-                      "date":  "2026-11-18",
-                      "publisher":  "Maryland Office of People\u0027s Counsel",
-                      "url":  "https://content.govdelivery.com/accounts/MDOPC/bulletins/43354ce",
-                      "tickers":  [
-                                      "CEG",
-                                      "VST",
-                                      "TLN",
-                                      "NRG",
-                                      "NEE"
-                                  ],
-                      "impact":  "mixed",
-                      "title_en":  "Consumer advocates seek delay to PJM auction over data-center costs",
-                      "title_th":  "ตัวแทนผู้ใช้ไฟขอให้ PJM เลื่อนประมูลและแยกต้นทุนส่วนของศูนย์ข้อมูล",
-                      "why_en":  "The market monitor estimates that including forecast data-center demand could add $5–10 billion to 2029/30 capacity charges, putting the auction timetable and a source of generator revenue in question.",
-                      "why_th":  "ผู้ตรวจสอบตลาดประเมินว่าการรวมความต้องการไฟที่คาดไว้ของศูนย์ข้อมูลอาจเพิ่มค่ากำลังผลิตปี 2029/30 ถึง 5,000–10,000 ล้านดอลลาร์ ทำให้ทั้งกำหนดประมูลและรายได้ส่วนนี้ของผู้ผลิตไฟฟ้ายังไม่แน่นอน"
-                  },
-                  {
-                      "date":  "2026-11-19",
-                      "publisher":  "U.S. Department of Justice",
-                      "url":  "https://www.justice.gov/opa/pr/justice-departments-statement-closing-its-investigation-nexteras-acquisition-dominion",
-                      "tickers":  [
-                                      "NEE"
-                                  ],
-                      "impact":  "positive",
-                      "title_en":  "US Justice Department closes review of NextEra’s Dominion acquisition",
-                      "title_th":  "กระทรวงยุติธรรมสหรัฐฯ ปิดการสอบสวนดีล NextEra ซื้อ Dominion",
-                      "why_en":  "The $66.8 billion deal cleared an antitrust hurdle after the companies agreed to limits on plant closures in New England, while federal energy regulator FERC continues its review.",
-                      "why_th":  "ดีลมูลค่า 66,800 ล้านดอลลาร์ผ่านขั้นตอนตรวจสอบการแข่งขัน หลังทั้งสองบริษัทยอมจำกัดสิทธิในการปิดโรงไฟฟ้าในนิวอิงแลนด์ โดยยังต้องรอผลจาก FERC ซึ่งกำกับดูแลตลาดพลังงานสหรัฐฯ"
-                  },
-                  {
-                      "date":  "2026-11-12",
-                      "publisher":  "Centrus Energy",
-                      "url":  "https://www.centrusenergy.com/news/oklo-centrus-secure-fuel-supply-for-aurora-powerhouse-deployment-in-ohio/",
-                      "tickers":  [
-                                      "OKLO"
-                                  ],
-                      "impact":  "positive",
-                      "title_en":  "Oklo secures fuel for first phase of Meta-backed Ohio nuclear campus",
-                      "title_th":  "Oklo ทำสัญญาจัดหาเชื้อเพลิงระยะแรกให้โครงการนิวเคลียร์ในโอไฮโอที่ Meta สนับสนุน",
-                      "why_en":  "Deliveries from Centrus are scheduled to start in 2029 and cover up to five Aurora plants for several years, securing fuel for the first phase of Oklo’s planned 1.2 GW campus.",
-                      "why_th":  "Centrus มีกำหนดเริ่มส่งเชื้อเพลิงในปี 2029 โดยปริมาณตามสัญญาเพียงพอให้โรงไฟฟ้า Aurora สูงสุด 5 โรงเดินเครื่องได้หลายปี รองรับระยะแรกของโครงการขนาด 1.2 GW"
-                  },
-                  {
-                      "date":  "2026-11-24",
-                      "publisher":  "Analog Devices",
-                      "url":  "https://www.analog.com/en/newsroom/press-releases/2026/11-24-26-adi-reports-record-4th-qtr-and-fiscal-2026-financial-results.html",
-                      "tickers":  [
-                                      "ADI"
-                                  ],
-                      "impact":  "positive",
-                      "title_en":  "Data centers and industrial customers lead Analog Devices’ record quarter",
-                      "title_th":  "ศูนย์ข้อมูลและลูกค้าอุตสาหกรรมหนุนรายได้รายไตรมาสของ Analog Devices ทำสถิติ",
-                      "why_en":  "Fiscal fourth-quarter revenue reached $4.37 billion, and management expects $4.4 billion at the midpoint next quarter, keeping sales close to the record level.",
-                      "why_th":  "รายได้ไตรมาส 4 ของปีบัญชีแตะ 4,370 ล้านดอลลาร์ และค่ากลางของประมาณการไตรมาสถัดไปอยู่ที่ 4,400 ล้านดอลลาร์ สะท้อนว่าบริษัทคาดว่ายอดขายจะทรงตัวใกล้ระดับสูงสุด"
-                  },
-                  {
-                      "date":  "2026-11-18",
-                      "publisher":  "Modexus Solutions",
-                      "url":  "https://investors.modexussolutions.com/news/news-details/2026/Modexus-Solutions-Outlines-Next-Phase-of-Growth-and-Introduces-New-Long-Term-Financial-Targets-at-2026-Investor-Day-2026-9bH5Nmf-_7/default.aspx",
+                      "publisher":  "Samsung Newsroom",
                       "tickers":  [
                                       "MOD"
                                   ],
-                      "impact":  "positive",
-                      "title_en":  "Modexus targets 60–80% annual data-center revenue growth through fiscal 2029",
-                      "title_th":  "Modexus ตั้งเป้ารายได้จากศูนย์ข้อมูลโตเฉลี่ยปีละ 60–80% ถึงปีบัญชี 2029",
-                      "why_en":  "Management expects data-center cooling to drive companywide compound annual revenue growth of 40–55% from fiscal 2026 to 2029.",
-                      "why_th":  "บริษัทคาดว่าระบบทำความเย็นสำหรับศูนย์ข้อมูลจะเป็นแรงขับหลักให้รายได้รวมโตเฉลี่ยทบต้นปีละ 40–55% จากปีบัญชี 2026 ถึง 2029"
+                      "title_en":  "Samsung agrees to acquire Modexus Solutions for $14.5 billion in cash",
+                      "title_th":  "Samsung ตกลงเข้าซื้อ Modexus Solutions มูลค่า $14.5 billion ด้วยเงินสด",
+                      "url":  "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+                      "why_en":  "Samsung\u0027s largest acquisition ever values the newly rebranded pure-play AI data-center cooling supplier at $14.5 billion in cash, underscoring strategic demand for thermal-management assets.",
+                      "why_th":  "ดีลเข้าซื้อกิจการที่ใหญ่ที่สุดในประวัติศาสตร์ของ Samsung ประเมินมูลค่าธุรกิจระบบทำความเย็นดาต้าเซ็นเตอร์ AI ของ Modexus สูงถึง $14.5 billion สะท้อนมูลค่าเชิงกลยุทธ์ของกลุ่ม Thermal Management ทั้งเลเยอร์"
                   },
                   {
-                      "date":  "2026-11-13",
-                      "publisher":  "Spezia",
-                      "url":  "https://spezia.ai/blog/data-center-gas-turbines-by-maker",
+                      "date":  "2026-12-03",
+                      "impact":  "positive",
+                      "publisher":  "Reuters",
                       "tickers":  [
-                                      "GEV",
-                                      "BE",
-                                      "CAT"
+                                      "GEV"
                                   ],
-                      "impact":  "positive",
-                      "title_en":  "GE Vernova leads named suppliers in US data-center power project survey",
-                      "title_th":  "GE Vernova มีกำลังผลิตรวมสูงสุดในกลุ่มซัพพลายเออร์ที่ระบุชื่อในโครงการไฟฟ้าศูนย์ข้อมูลสหรัฐฯ",
-                      "why_en":  "Records for 24 projects identify 5.2 GW of GE Vernova equipment, 2.3 GW of Bloom fuel cells and nearly 0.8 GW of turbines from Caterpillar’s Solar Turbines unit.",
-                      "why_th":  "เอกสารของ 24 โครงการระบุอุปกรณ์ GE Vernova รวม 5.2 GW เซลล์เชื้อเพลิงของ Bloom รวม 2.3 GW และกังหันจาก Solar Turbines ในเครือ Caterpillar เกือบ 0.8 GW"
+                      "title_en":  "GE Vernova CEO projects order backlog topping $250 billion by end-2027",
+                      "title_th":  "ซีอีโอ GE Vernova คาด Backlog ทะลุ $250 billion ภายในสิ้นปี 2027",
+                      "url":  "https://www.reuters.com/markets/us/ge-vernova-sees-backlog-topping-250-billion-2027-ceo-says-2026-12-03/",
+                      "why_en":  "Raising the backlog outlook to at least $250 billion from $197 billion in Q3 2026 highlights multi-year visibility and pricing power across gas turbines and grid equipment.",
+                      "why_th":  "การคาดการณ์ Backlog อย่างน้อย $250 billion จาก $197 billion ในไตรมาส 3 ปี 2026 สะท้อนความชัดเจนของรายได้ระยะยาวและอำนาจการตั้งราคาของธุรกิจกังหันก๊าซและอุปกรณ์โครงข่ายไฟฟ้า"
                   },
                   {
-                      "date":  "2026-11-13",
-                      "publisher":  "EMCOR Group",
-                      "url":  "https://emcorgroup.com/investor-relations/press-releases/2026-news/emcor-group-inc-announces-agreement-to-acquire-p1-construction-llc",
+                      "date":  "2026-12-02",
+                      "impact":  "positive",
+                      "publisher":  "PR Newswire",
                       "tickers":  [
-                                      "EME"
+                                      "VST"
                                   ],
-                      "impact":  "positive",
-                      "title_en":  "EMCOR agrees to acquire Midwest electrical and mechanical contractor P1 Construction",
-                      "title_th":  "EMCOR ตกลงซื้อ P1 Construction ผู้รับเหมาระบบไฟฟ้าและเครื่องกลในมิดเวสต์",
-                      "why_en":  "P1 brings hyperscale data-center construction experience and expected 2026 revenue of $600–650 million, with closing targeted for the first quarter of 2027.",
-                      "why_th":  "P1 มีประสบการณ์ก่อสร้างศูนย์ข้อมูลขนาดใหญ่และคาดว่าจะมีรายได้ 600–650 ล้านดอลลาร์ในปี 2026 โดย EMCOR ตั้งเป้าปิดดีลในไตรมาสแรกปี 2027"
+                      "title_en":  "Vistra, Diamondback and Helix launch $2.3B West Texas AI power project",
+                      "title_th":  "Vistra จับมือ Diamondback และ Helix ลุยโครงการไฟฟ้าดาต้าเซ็นเตอร์ AI $2.3B ใน West Texas",
+                      "url":  "https://www.prnewswire.com/news-releases/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas-302319349.html",
+                      "why_en":  "The $2.3 billion modular gas-and-storage partnership expands Vistra\u0027s dedicated AI data-center power footprint in Texas alongside its long-term hyperscaler nuclear contracts.",
+                      "why_th":  "ความร่วมมือสร้างโรงไฟฟ้าก๊าซแบบโมดูลาร์และระบบกักเก็บพลังงานมูลค่า $2.3 billion ช่วยขยายฐานลูกค้าดาต้าเซ็นเตอร์ AI ของ Vistra ในเท็กซัสเสริมจากสัญญานิวเคลียร์ระยะยาวกับกลุ่ม Hyperscaler"
                   },
                   {
-                      "date":  "2026-11-23",
-                      "publisher":  "Westinghouse Electric Company",
-                      "url":  "https://info.westinghousenuclear.com/en-ca/news-insights/westinghouse-canada-awards-bwxt-ap1000-manufacturing-qualification-contracts",
+                      "date":  "2026-12-09",
+                      "impact":  "mixed",
+                      "publisher":  "PJM Inside Lines",
                       "tickers":  [
-                                      "BWXT",
-                                      "CCJ"
+                                      "CEG",
+                                      "VST",
+                                      "TLN",
+                                      "NRG"
                                   ],
-                      "impact":  "positive",
-                      "title_en":  "Westinghouse orders test components from BWXT for AP1000 reactors",
-                      "title_th":  "Westinghouse สั่ง BWXT ผลิตชิ้นงานทดสอบสำหรับเตาปฏิกรณ์ AP1000",
-                      "why_en":  "Orders at two plants start the qualification process for steam-generator and reactor-vessel components, giving Cameco-backed Westinghouse a potential additional supplier for future builds.",
-                      "why_th":  "คำสั่งซื้อที่โรงงาน 2 แห่งเปิดทางให้ BWXT เข้ารับการรับรองผลิตชิ้นส่วนเครื่องกำเนิดไอน้ำและชิ้นส่วนภายในถังปฏิกรณ์ ซึ่งอาจเพิ่มทางเลือกด้านซัพพลายเออร์ให้ Westinghouse ที่ Cameco ร่วมถือหุ้น"
+                      "title_en":  "PJM opens 2029/2030 capacity auction with clearing results due December 22",
+                      "title_th":  "PJM เปิดประมูลกำลังผลิตไฟฟ้ารอบปี 2029/2030 เตรียมประกาศผลวันที่ 22 ธันวาคม",
+                      "url":  "https://insidelines.pjm.com/pjm-capacity-auction-for-2029-2030-delivery-year-opens/",
+                      "why_en":  "Clearing prices in the 2029/2030 Base Residual Auction will directly shape forward capacity revenues for major PJM generators amid surging data-center load and regulatory pressure.",
+                      "why_th":  "ราคาปิดประมูลในรอบ Base Residual Auction ปี 2029/2030 จะเป็นตัวกำหนดรายได้ค่าความพร้อมจ่ายล่วงหน้าของผู้ผลิตไฟฟ้ารายใหญ่ในตลาด PJM ท่ามกลางความต้องการไฟจากดาต้าเซ็นเตอร์ที่ตึงตัวและแรงจับตาจากภาครัฐ"
                   },
                   {
-                      "date":  "2026-11-11",
-                      "publisher":  "Johnson Controls",
-                      "url":  "https://www.johnsoncontrols.com/media-center/news/press-releases/2026/11/11/armada-and-johnson-controls-launch-galleon-forge-two-in-dublin",
+                      "date":  "2026-12-08",
+                      "impact":  "positive",
+                      "publisher":  "Business Wire",
+                      "tickers":  [
+                                      "NEE"
+                                  ],
+                      "title_en":  "NextEra and Dominion reach $499M South Carolina settlement to advance merger",
+                      "title_th":  "NextEra และ Dominion บรรลุข้อตกลง $499M ใน South Carolina เดินหน้าดีลควบรวมกิจการ",
+                      "url":  "https://www.businesswire.com/news/home/20261208753232/en/NextEra-Energy-and-Dominion-Energy-reach-South-Carolina-Agreement-and-Stipulation-of-Settlement-to-end-V.C.-Summer-surcharge-early-and-restore-SCEandampG",
+                      "why_en":  "The $499 million shareholder-funded package clears a major regulatory hurdle for the proposed merger by accelerating the elimination of South Carolina\u0027s V.C. Summer nuclear surcharge.",
+                      "why_th":  "แพ็กเกจมูลค่า $499 million ที่ผู้ถือหุ้นร่วมรับภาระช่วยปลดล็อกอุปสรรคสำคัญด้านกฎระเบียบของดีลควบรวม โดยเร่งยกเลิกค่าธรรมเนียมโครงการนิวเคลียร์ V.C. Summer ให้ผู้ใช้ไฟฟ้าเร็วขึ้น"
+                  },
+                  {
+                      "date":  "2026-12-07",
+                      "impact":  "positive",
+                      "publisher":  "PR Newswire",
+                      "tickers":  [
+                                      "ETN"
+                                  ],
+                      "title_en":  "Dana stockholders approve $5.1B merger with Eaton\u0027s Mobility business",
+                      "title_th":  "ผู้ถือหุ้น Dana อนุมัติควบรวมธุรกิจ Mobility ของ Eaton มูลค่า $5.1B",
+                      "url":  "https://www.prnewswire.com/news-releases/dana-stockholders-approve-combination-with-eatons-mobility-business-302324564.html",
+                      "why_en":  "With 84.59% shareholder approval and closing targeted for late Q1 2027, Eaton is one regulatory clearance away from exiting vehicle components to focus on higher-margin electrical and data-center power.",
+                      "why_th":  "คะแนนเสียงเห็นชอบ 84.59% และเป้าหมายปิดดีลช่วงปลายไตรมาส 1 ปี 2027 ทำให้ Eaton เหลือการอนุมัติจากหน่วยงานกำกับดูแลอีกเพียงแห่งเดียวก่อนแยกธุรกิจยานยนต์ออกไป เพื่อโฟกัสธุรกิจไฟฟ้าและดาต้าเซ็นเตอร์ที่มีอัตรากำไรสูงกว่า"
+                  },
+                  {
+                      "date":  "2026-12-09",
+                      "impact":  "positive",
+                      "publisher":  "PR Newswire",
                       "tickers":  [
                                       "JCI"
                                   ],
-                      "impact":  "positive",
-                      "title_en":  "Johnson Controls and Armada complete first Dublin-built modular data center",
-                      "title_th":  "Johnson Controls และ Armada ผลิตศูนย์ข้อมูลแบบโมดูลาร์ชุดแรกในดับลินสำเร็จ",
-                      "why_en":  "Norway’s Fossefall ordered five Leviathan units totaling more than 9 MW, giving the Dublin operation a customer for its first production run with delivery scheduled by the first quarter of 2027.",
-                      "why_th":  "Fossefall ของนอร์เวย์สั่ง Leviathan 5 ชุด รวมกว่า 9 MW ทำให้โรงงานดับลินมีลูกค้ารองรับการผลิตชุดแรก โดยมีกำหนดส่งครบภายในไตรมาสแรกปี 2027"
+                      "title_en":  "Johnson Controls authorizes $9 billion share repurchase program",
+                      "title_th":  "Johnson Controls อนุมัติโครงการซื้อหุ้นคืนมูลค่า $9 billion",
+                      "url":  "https://www.prnewswire.com/news-releases/johnson-controls-announces-9-billion-share-repurchase-program-302962391.html",
+                      "why_en":  "The $9 billion buyback authorization signals strong free cash flow backed by a record $23 billion backlog and a 44% jump in data-center-driven HVAC orders.",
+                      "why_th":  "การอนุมัติซื้อหุ้นคืนมูลค่า $9 billion สะท้อนกระแสเงินสดอิสระที่แข็งแกร่ง โดยมีแรงหนุนจาก Backlog สูงสุดเป็นประวัติการณ์ที่ $23 billion และยอดสั่งซื้อ HVAC จากดาต้าเซ็นเตอร์ที่พุ่งขึ้น 44%"
                   },
                   {
-                      "date":  "2026-11-17",
+                      "date":  "2026-12-03",
+                      "impact":  "positive",
+                      "publisher":  "TradingView / Reuters",
+                      "tickers":  [
+                                      "CARR"
+                                  ],
+                      "title_en":  "Carrier projects data-center cooling sales topping $3 billion in 2027",
+                      "title_th":  "Carrier คาดยอดขายระบบทำความเย็นดาต้าเซ็นเตอร์ทะลุ $3 billion ในปี 2027",
+                      "url":  "https://www.tradingview.com/news/reuters.com,2026-12-03:USnL8N3N31U3:0-carrier-sees-data-center-sales-topping-3b-in-2027-as-cost-pressures-persist/",
+                      "why_en":  "Management\u0027s forecast of at least $3 billion in 2027 data-center revenue—up from about $2 billion in 2026—adds roughly four percentage points to companywide growth despite ongoing cost pressures.",
+                      "why_th":  "ผู้บริหารคาดรายได้จากดาต้าเซ็นเตอร์ในปี 2027 อย่างน้อย $3 billion เพิ่มขึ้นจากราว $2 billion ในปี 2026 ซึ่งช่วยหนุนการเติบโตของรายได้รวมบริษัทร่าว 4 จุดเปอร์เซ็นต์แม้ยังมีแรงกดดันด้านต้นทุน"
+                  },
+                  {
+                      "date":  "2026-12-08",
+                      "impact":  "positive",
                       "publisher":  "Vertiv",
-                      "url":  "https://investors.vertiv.com/news/news-details/2026/Vertiv-Advances-800-VDC-Power-Architectures-to-Support-Growing-AI-Data-Center-Demands/default.aspx",
                       "tickers":  [
                                       "VRT"
                                   ],
-                      "impact":  "positive",
-                      "title_en":  "Vertiv unveils three 800-volt DC power designs for AI data centers",
-                      "title_th":  "Vertiv เปิดตัวระบบจ่ายไฟกระแสตรง 800 โวลต์ 3 รูปแบบสำหรับศูนย์ข้อมูล AI",
-                      "why_en":  "Vertiv can supply both retrofits and new facilities, with a rack-level design that frees 8–16 rack units for computing and a 5 MW transformer for larger sites.",
-                      "why_th":  "Vertiv มีอุปกรณ์รองรับทั้งการปรับปรุงศูนย์เดิมและการสร้างศูนย์ใหม่ โดยแบบติดตั้งระดับแร็กคืนพื้นที่ให้เซิร์ฟเวอร์ได้ 8–16 ยูนิต ส่วนศูนย์ขนาดใหญ่มีหม้อแปลงขนาด 5 MW เป็นทางเลือก"
+                      "title_en":  "Vertiv opens second UAE plant, lifting regional busbar capacity by 120%",
+                      "title_th":  "Vertiv เปิดโรงงานแห่งที่ 2 ใน UAE เพิ่มกำลังผลิต Busbar ในภูมิภาคอีก 120%",
+                      "url":  "https://www.vertiv.com/en-us/about/news-and-events/news-releases/2026/vertiv-expands-uae-power-manufacturing-capacity-to-support-growing-ai-and-digital-infrastructure-demand/",
+                      "why_en":  "The automated Ras Al Khaimah facility expands regional Vertiv PowerBar busbar production by 120% to serve accelerating hyperscale AI data-center deployments across EMEA.",
+                      "why_th":  "โรงงานอัตโนมัติแห่งใหม่ใน Ras Al Khaimah เพิ่มกำลังการผลิตระบบจ่ายไฟ Vertiv PowerBar busbar ขึ้น 120% เพื่อรองรับการขยายดาต้าเซ็นเตอร์ AI ระดับ Hyperscale ในภูมิภาค EMEA"
                   },
                   {
-                      "date":  "2026-11-16",
-                      "publisher":  "nVent Electric",
-                      "url":  "https://investors.nvent.com/press-releases/press-release-details/2026/nVent-Features-Expanded-Liquid-Cooling-and-Power-Portfolio-at-SC26/default.aspx",
+                      "date":  "2026-12-10",
+                      "impact":  "negative",
+                      "publisher":  "Business Wire",
                       "tickers":  [
-                                      "NVT"
+                                      "SMR"
                                   ],
-                      "impact":  "positive",
-                      "title_en":  "nVent reports preorders for its 2.3 MW liquid-cooling unit",
-                      "title_th":  "nVent ได้รับคำสั่งซื้อล่วงหน้าสำหรับชุดจ่ายน้ำหล่อเย็นขนาด 2.3 MW",
-                      "why_en":  "Customers have placed orders for the CX121 ahead of its planned late-2026 production start, providing an early indication of demand for higher-capacity cooling.",
-                      "why_th":  "ลูกค้าสั่ง CX121 ก่อนกำหนดเริ่มผลิตช่วงปลายปี 2026 สะท้อนว่าระบบระบายความร้อนกำลังสูงรุ่นนี้มีความต้องการซื้อแล้ว"
+                      "title_en":  "Romania restarts SMR vendor selection, clouding NuScale\u0027s Doicești project",
+                      "title_th":  "โรมาเนียเปิดคัดเลือกเทคโนโลยี SMR ใหม่ เพิ่มความไม่แน่นอนให้โครงการ Doicești ของ NuScale",
+                      "url":  "https://www.businesswire.com/news/home/20261210829511/en/NuScale-Power-Comments-on-Doice%C8%99ti-SMR-Project-Status",
+                      "why_en":  "RoPower and Nuclearelectrica\u0027s move to reopen technology selection delays NuScale\u0027s flagship European commercial reactor opportunity even though NuScale states it met its engineering obligations.",
+                      "why_th":  "การที่ RoPower และ Nuclearelectrica กลับมาเปิดกระบวนการคัดเลือกผู้ขายเทคโนโลยีใหม่อาจทำให้โครงการเชิงพาณิชย์หลักในยุโรปของ NuScale ล่าช้าออกไป แม้บริษัทยืนยันว่าได้ส่งมอบงานวิศวกรรมตามสัญญาครบถ้วนแล้ว"
                   },
                   {
-                      "date":  "2026-11-24",
-                      "publisher":  "Freeport-McMoRan",
-                      "url":  "https://www.sec.gov/Archives/edgar/data/831259/000083125926000055/fcx-20261124.htm",
+                      "date":  "2026-12-05",
+                      "impact":  "positive",
+                      "publisher":  "The Motley Fool",
+                      "tickers":  [
+                                      "BE"
+                                  ],
+                      "title_en":  "SpaceX 4.3 GW Starbase fuel-cell air permit spotlights off-grid AI demand for Bloom",
+                      "title_th":  "คำขอใบอนุญาต Fuel Cell ขนาด 4.3 GW ของ SpaceX ที่ Starbase ตอกย้ำดีมานด์ไฟฟ้า Off-grid ให้ Bloom Energy",
+                      "url":  "https://www.fool.com/investing/2026/12/05/elon-musks-spacex-just-gave-bloom-energy-investors/",
+                      "why_en":  "Although no supply contract is confirmed, SpaceX\u0027s Texas air permit for up to 4.3 GW of on-site fuel cells underscores growing hyperscaler interest in bypassing multi-year grid queues.",
+                      "why_th":  "แม้จะยังไม่มีการยืนยันสัญญาจัดซื้ออย่างเป็นทางการ แต่คำขอใบอนุญาตด้านอากาศในเท็กซัสสำหรับ Fuel Cell สูงสุด 4.3 GW ของ SpaceX สะท้อนกระแสการหันมาใช้ไฟฟ้าหน้างานเพื่อเลี่ยงคิวเชื่อมต่อสายส่งที่ยาวนานหลายปี"
+                  },
+                  {
+                      "date":  "2026-12-10",
+                      "impact":  "negative",
+                      "publisher":  "Business Wire",
+                      "tickers":  [
+                                      "NVTS"
+                                  ],
+                      "title_en":  "Renesas files patent counterclaims against Navitas over GaN and power modules",
+                      "title_th":  "Renesas ยื่นฟ้องแย้งด้านสิทธิบัตรต่อ Navitas ในเทคโนโลยี GaN และ Power Module",
+                      "url":  "https://www.businesswire.com/news/home/20261210878436/en/Renesas-Files-Counterclaims-Against-Navitas-to-Protect-Foundational-Innovations-in-GaN-and-Advanced-Power-Module-Technologies",
+                      "why_en":  "Escalating IP litigation and injunction requests from a major rival add legal expenses and execution risk as Navitas pivots toward 800-volt AI data-center power chips.",
+                      "why_th":  "ข้อพิพาทด้านสิทธิบัตรที่ขยายวงและคำขอสั่งห้ามนำเข้า/ผลิตจากคู่แข่งรายใหญ่เพิ่มต้นทุนทางกฎหมายและความเสี่ยงในการดำเนินงาน ระหว่างที่ Navitas กำลังเปลี่ยนผ่านสู่ชิปพลังงาน 800V สำหรับดาต้าเซ็นเตอร์ AI"
+                  },
+                  {
+                      "date":  "2026-12-07",
+                      "impact":  "positive",
+                      "publisher":  "Business Wire",
+                      "tickers":  [
+                                      "OKLO"
+                                  ],
+                      "title_en":  "Oklo signs commercial Am-241 isotope supply agreement with Zeno Power",
+                      "title_th":  "Oklo ลงนามสัญญาจัดส่งไอโซโทป Am-241 เชิงพาณิชย์กับ Zeno Power",
+                      "url":  "https://www.businesswire.com/news/home/20261207319180/en/",
+                      "why_en":  "The commercial isotope offtake creates a nearer-term revenue stream from Oklo\u0027s fuel-recycling capabilities ahead of Aurora fission plant deployments for data centers.",
+                      "why_th":  "สัญญาจัดส่งไอโซโทปเชิงพาณิชย์ฉบับนี้ช่วยเปิดช่องทางสร้างรายได้ระยะใกล้จากเทคโนโลยีรีไซเคิลเชื้อเพลิงของ Oklo ก่อนที่โรงไฟฟ้านิวเคลียร์ขนาดเล็ก Aurora สำหรับดาต้าเซ็นเตอร์จะเริ่มเดินเครื่อง"
+                  },
+                  {
+                      "date":  "2026-12-10",
+                      "impact":  "mixed",
+                      "publisher":  "Investing.com",
                       "tickers":  [
                                       "FCX"
                                   ],
+                      "title_en":  "Morgan Stanley upgrades Freeport-McMoRan to Overweight amid Grasberg ramp-up",
+                      "title_th":  "Morgan Stanley ปรับคำแนะนำ Freeport-McMoRan ขึ้นเป็น Overweight ท่ามกลางการฟื้นตัวของเหมือง Grasberg",
+                      "url":  "https://www.investing.com/news/stock-market-news/morgan-stanley-upgrades-freeportmcmoran-stock-rating-cuts-price-target-to-70-4322313",
+                      "why_en":  "The upgrade reflects constructive long-term copper fundamentals for grid and data-center electrification, even as gradual Grasberg recovery trims near-term 2026 copper sales forecasts.",
+                      "why_th":  "การปรับคำแนะนำขึ้นสะท้อนปัจจัยพื้นฐานระยะยาวของทองแดงที่ยังแข็งแกร่งจากการขยายโครงข่ายไฟฟ้าและดาต้าเซ็นเตอร์ แม้การฟื้นตัวแบบค่อยเป็นค่อยไปของเหมือง Grasberg จะทำให้ประมาณการยอดขายทองแดงปี 2026 ลดลงในระยะสั้นก็ตาม"
+                  },
+                  {
+                      "date":  "2026-12-09",
                       "impact":  "mixed",
-                      "title_en":  "Freeport Indonesia issues $750 million in bonds to refinance 2027 debt",
-                      "title_th":  "Freeport Indonesia ออกหุ้นกู้ 750 ล้านดอลลาร์เพื่อรีไฟแนนซ์หนี้ครบกำหนดปี 2027",
-                      "why_en":  "The copper producer plans to redeem its 4.763% notes due in 2027 using new 6.90% notes due in 2033, extending its repayment schedule at a higher interest cost.",
-                      "why_th":  "ผู้ผลิตทองแดงรายนี้เตรียมไถ่ถอนหุ้นกู้ดอกเบี้ย 4.763% ที่ครบกำหนดปี 2027 ด้วยเงินจากหุ้นกู้ใหม่อายุถึงปี 2033 จึงมีเวลาชำระหนี้นานขึ้นแต่ต้องจ่ายดอกเบี้ยสูงขึ้นเป็น 6.90%"
+                      "publisher":  "MIT News",
+                      "tickers":  [
+                                      "GEV",
+                                      "CAT",
+                                      "CMI",
+                                      "GNRC",
+                                      "BE"
+                                  ],
+                      "title_en":  "MIT study finds AI data-center gas generator pollution detectable from space",
+                      "title_th":  "งานวิจัย MIT พบมลพิษจากเครื่องปั่นไฟก๊าซของดาต้าเซ็นเตอร์ AI ตรวจจับได้จากอวกาศ",
+                      "url":  "https://news.mit.edu/2026/data-centers-can-produce-pollution-that-is-detectable-from-space-mit-study-finds",
+                      "why_en":  "Satellite-detected nitrogen-oxide plumes from behind-the-meter gas turbines and gensets could tighten local permitting for fossil backup gear while favoring lower-emission fuel-cell alternatives.",
+                      "why_th":  "การตรวจพบกลุ่มควันไนโตรเจนออกไซด์จากกังหันก๊าซและเครื่องปั่นไฟหน้างานผ่านดาวเทียมอาจทำให้การขอใบอนุญาตด้านสิ่งแวดล้อมสำหรับเครื่องกำเนิดไฟฟ้าฟอสซิลเข้มงวดขึ้น แต่เป็นบวกต่อทางเลือกมลพิษต่ำอย่าง Fuel Cell"
                   }
               ]
 }

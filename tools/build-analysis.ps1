@@ -4,6 +4,8 @@
     analysis\*.json        -> ai-analysis.js   (window.AI_ANALYSIS)
     news\L*.json           -> ai-news.js       (window.AI_NEWS)
     data\fundamentals.json -> fundamentals.js  (window.FUND)
+    data\judge\*.json      -> judgments.js     (window.JUDGE)
+    data\profiles\*.json   -> profiles.js      (window.PROFILES)
 #>
 $ErrorActionPreference = 'Stop'
 . (Join-Path $PSScriptRoot 'common.ps1')
@@ -41,4 +43,7 @@ $jr = Get-Parts (Join-Path $DataDir 'judge') '*.json'
 $panel = @(Get-Judges | ForEach-Object { [ordered]@{ profile = $_.profile; model = $_.model; effort = $_.effort; weight = $_.weight } }) | ConvertTo-Json -Depth 4 -Compress
 if (-not $panel) { $panel = '[]' } elseif (-not $panel.StartsWith('[')) { $panel = "[$panel]" }
 Write-Bundle 'judgments.js' ($head + "window.JUDGE = {panel:$panel, runs:{" + ($jr -join ",`n") + "}};`n")
-Write-Host "ai-analysis.js: $($a.Count) stock(s) | ai-news.js: $($n.Count) layer(s) | fundamentals.js: $(if ($f -ne 'null') { 'yes' } else { 'none' }) | judgments.js: $($jr.Count) run(s)"
+# Company profiles (plain-language "What the company does"), one file per sector.
+$pr = Get-Parts (Join-Path $DataDir 'profiles') '*.json'
+Write-Bundle 'profiles.js' ($head + "window.PROFILES = {" + ($pr -join ",`n") + "};`n")
+Write-Host "ai-analysis.js: $($a.Count) stock(s) | ai-news.js: $($n.Count) layer(s) | fundamentals.js: $(if ($f -ne 'null') { 'yes' } else { 'none' }) | judgments.js: $($jr.Count) run(s) | profiles.js: $($pr.Count) sector(s)"

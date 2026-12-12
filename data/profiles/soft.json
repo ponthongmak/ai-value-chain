@@ -1,0 +1,1276 @@
+{
+    "sector":  "soft",
+    "generatedAt":  "2026-12-11T20:38:08Z",
+    "durationSec":  4065,
+    "secPerStock":  123,
+    "tokens":  737692,
+    "complete":  true,
+    "steps":  [
+                  {
+                      "role":  "draft",
+                      "account":  "codex",
+                      "model":  "gpt-6.2-astra",
+                      "sec":  839,
+                      "tokens":  1181876,
+                      "calls":  7,
+                      "errors":  [
+
+                                 ]
+                  },
+                  {
+                      "role":  "revise",
+                      "account":  "claude",
+                      "model":  "claude-opus-5-5",
+                      "sec":  815,
+                      "tokens":  858653,
+                      "calls":  7,
+                      "errors":  [
+
+                                 ]
+                  },
+                  {
+                      "role":  "check",
+                      "account":  "antigravity",
+                      "model":  "gemini-4-neon-high",
+                      "sec":  2980,
+                      "tokens":  null,
+                      "calls":  14,
+                      "errors":  [
+
+                                 ]
+                  }
+              ],
+    "stocks":  {
+                   "AAPL":  {
+                                "aiLevel":  "part",
+                                "en":  {
+                                           "oneLine":  "Makes iPhones, Mac computers and watches, and sells apps, music and online storage for them.",
+                                           "sells":  "iPhone smartphones bring in about half of sales. Next come services such as the App Store (for downloading apps), iCloud+ (online storage) and Apple Music, then Mac computers, wearables such as Apple Watch and AirPods, and iPads.",
+                                           "buyers":  "Consumers, businesses and schools, who buy directly from Apple or through phone carriers and shops.",
+                                           "money":  "Most of Apple\u0027s money comes from one-off device sales. It also earns recurring income from subscriptions and a cut of some App Store purchases. The iPhone alone made up about 53% of sales in fiscal 2026, the year to September 2026. [Annual report](https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm)",
+                                           "ai":  "Apple brings AI to users through its devices. It designs the chips that run Apple Intelligence, its set of AI features, which can, for example, summarise long emails right on the phone. Under a deal announced in January 2026, its newer AI models are built on Google\u0027s Gemini. AI makes Apple\u0027s devices more useful, but Apple does not report AI sales separately. [Google–Apple statement](https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ผลิต iPhone คอมพิวเตอร์ Mac และนาฬิกา พร้อมขายแอป เพลง และพื้นที่เก็บข้อมูลออนไลน์ให้ผู้ใช้อุปกรณ์เหล่านี้",
+                                           "sells":  "สมาร์ตโฟน iPhone ทำยอดขายราวครึ่งหนึ่งของทั้งบริษัท รองลงมาคือกลุ่มบริการ เช่น App Store (ร้านดาวน์โหลดแอป) iCloud+ (พื้นที่เก็บข้อมูลออนไลน์) และ Apple Music ตามด้วยคอมพิวเตอร์ Mac อุปกรณ์สวมใส่อย่าง Apple Watch และ AirPods และ iPad",
+                                           "buyers":  "ผู้บริโภค ธุรกิจ และสถานศึกษา ซึ่งซื้อจาก Apple โดยตรง หรือผ่านค่ายมือถือและร้านค้าปลีก",
+                                           "money":  "รายได้ส่วนใหญ่ของ Apple มาจากการขายอุปกรณ์แบบครั้งเดียว นอกจากนี้ยังมีรายได้ต่อเนื่องจากค่าสมาชิกบริการต่าง ๆ และส่วนแบ่งจากการซื้อบางรายการใน App Store โดย iPhone เพียงอย่างเดียวคิดเป็นราว 53% ของยอดขายในปีบัญชี 2026 (สิ้นสุดเดือนกันยายน 2026) [รายงานประจำปี](https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm)",
+                                           "ai":  "Apple นำ AI ไปถึงมือผู้ใช้ผ่านอุปกรณ์ของตัวเอง บริษัทออกแบบชิปที่ใช้รัน Apple Intelligence ซึ่งเป็นชุดฟีเจอร์ AI ของ Apple เช่น สรุปอีเมลยาว ๆ ได้บนตัวเครื่องเลย และภายใต้ข้อตกลงที่ประกาศเมื่อมกราคม 2026 โมเดล AI รุ่นใหม่ของ Apple พัฒนาบนพื้นฐานของ Gemini จาก Google ทั้งนี้ AI ช่วยให้อุปกรณ์ใช้งานได้ดีขึ้น แต่ Apple ไม่ได้แยกรายงานยอดขายจาก AI [แถลงการณ์ร่วม Google–Apple](https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Reordered wearables ahead of iPads in sells to match FY2026 revenue ranking.",
+                                               "Updated the Google Gemini partnership tense in ai because the newer models began rolling out in late 2026."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T01:08:51Z"
+                            },
+                   "ADBE":  {
+                                "aiLevel":  "part",
+                                "en":  {
+                                           "oneLine":  "Makes software for editing photos and videos, handling PDF documents and running marketing campaigns.",
+                                           "sells":  "Creative Cloud apps such as Photoshop (editing images) and Premiere Pro (editing video), and Acrobat (editing and signing PDF files). It also sells marketing software that helps companies run campaigns and track the results.",
+                                           "buyers":  "Designers, video makers, office workers and students, plus ad agencies and the marketing teams of large companies such as IBM. [IBM story](https://blog.adobe.com/en/publish/2024/03/06/ibm-reimagines-content-creation-digital-marketing-adobe-firefly-generative-ai)",
+                                           "money":  "Almost all revenue comes from subscriptions: customers pay monthly or yearly fees to keep using the software. Subscriptions were about 97% of revenue in fiscal 2026, the year to late November 2026. [Q4 results](https://news.adobe.com/news/2026/12/adobe-q4fy26-financial-results)",
+                                           "ai":  "Adobe builds AI tools into its software, mainly Firefly, which creates or changes images and video from typed instructions and also offers AI models from partners such as Google and OpenAI. For example, a designer can ask Firefly to remove one object from a photo and keep the rest. AI is a growing part of what customers pay for, but most of the business is still everyday editing and document software. [Firefly update](https://news.adobe.com/news/2026/11/adobe-firefly-expands)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ทำซอฟต์แวร์สำหรับแต่งภาพ ตัดต่อวิดีโอ จัดการเอกสาร PDF และทำแคมเปญการตลาด",
+                                           "sells":  "โปรแกรมในชุด Creative Cloud เช่น Photoshop (แต่งภาพ) และ Premiere Pro (ตัดต่อวิดีโอ) รวมถึง Acrobat (แก้ไขและเซ็นเอกสาร PDF) นอกจากนี้ยังขายซอฟต์แวร์การตลาดที่ช่วยบริษัทต่าง ๆ ทำแคมเปญและติดตามผลลัพธ์",
+                                           "buyers":  "นักออกแบบ คนทำวิดีโอ พนักงานออฟฟิศ และนักเรียนนักศึกษา รวมถึงเอเจนซีโฆษณาและทีมการตลาดของบริษัทใหญ่อย่าง IBM [กรณีศึกษา IBM](https://blog.adobe.com/en/publish/2024/03/06/ibm-reimagines-content-creation-digital-marketing-adobe-firefly-generative-ai)",
+                                           "money":  "รายได้เกือบทั้งหมดมาจากค่าสมาชิก โดยลูกค้าจ่ายรายเดือนหรือรายปีเพื่อใช้ซอฟต์แวร์ต่อเนื่อง ค่าสมาชิกคิดเป็นราว 97% ของรายได้ในปีบัญชี 2026 (สิ้นสุดปลายเดือนพฤศจิกายน 2026) [ผลประกอบการไตรมาส 4](https://news.adobe.com/news/2026/12/adobe-q4fy26-financial-results)",
+                                           "ai":  "Adobe ใส่เครื่องมือ AI ไว้ในซอฟต์แวร์ของตัวเอง ตัวหลักคือ Firefly ซึ่งสร้างหรือแก้ไขภาพและวิดีโอตามคำสั่งที่พิมพ์ และยังเปิดให้ใช้โมเดล AI ของพันธมิตรอย่าง Google และ OpenAI ด้วย เช่น นักออกแบบสั่งให้ Firefly ลบวัตถุชิ้นหนึ่งออกจากภาพถ่ายโดยส่วนอื่นยังเหมือนเดิม AI เป็นส่วนที่ลูกค้าจ่ายเงินให้มากขึ้นเรื่อย ๆ แต่ธุรกิจส่วนใหญ่ยังเป็นซอฟต์แวร์แต่งภาพและจัดการเอกสารที่ใช้กันทุกวัน [อัปเดต Firefly](https://news.adobe.com/news/2026/11/adobe-firefly-expands)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T01:08:51Z"
+                            },
+                   "AI":  {
+                              "aiLevel":  "core",
+                              "en":  {
+                                         "oneLine":  "Sells software that helps companies and governments build AI apps from their own data.",
+                                         "sells":  "C3 Code, now its only product, lets customers describe the AI app they need in plain words, then builds, tests and launches it. It includes ready-made building blocks for jobs such as spotting equipment faults early or forecasting demand.",
+                                         "buyers":  "Large organizations such as oil company Shell, plus manufacturers, utilities and US government agencies, including the military.",
+                                         "money":  "Customers pay recurring subscription fees, about 95% of revenue in the latest quarter, and C3 AI is moving toward charging by how much customers use. The company still loses money and withdrew its full-year sales forecast in December 2026. [Quarterly results](https://www.c3.ai/news/c3-ai-announces-fiscal-second-quarter-2027-results)",
+                                         "ai":  "AI software is C3 AI\u0027s whole business: it sits near the end of the chain, turning AI into tools that organizations use in daily work. For example, Shell uses C3 AI Reliability (a pre-built tool now folded into C3 Code) to watch more than 13,000 pieces of equipment and warn teams before something breaks. [Shell agreement](https://www.c3.ai/news/c3-ai-and-shell-expand-collaboration-scaling-reliability-ai-deployment-across-global-asset-operations)",
+                                         "layers":  [
+
+                                                    ]
+                                     },
+                              "th":  {
+                                         "oneLine":  "ขายซอฟต์แวร์ที่ช่วยบริษัทและหน่วยงานรัฐสร้างแอป AI จากข้อมูลของตัวเอง",
+                                         "sells":  "C3 Code ซึ่งตอนนี้เป็นสินค้าเพียงตัวเดียวของบริษัท ให้ลูกค้าอธิบายแอป AI ที่ต้องการด้วยภาษาธรรมดา แล้วระบบจะสร้าง ทดสอบ และเปิดใช้งานแอปนั้นให้ โดยมีชิ้นส่วนสำเร็จรูปสำหรับงานอย่างการตรวจจับความผิดปกติของเครื่องจักรตั้งแต่เนิ่น ๆ หรือการคาดการณ์ความต้องการสินค้า",
+                                         "buyers":  "องค์กรขนาดใหญ่อย่างบริษัทน้ำมัน Shell รวมถึงผู้ผลิตสินค้า ผู้ให้บริการสาธารณูปโภค และหน่วยงานรัฐบาลสหรัฐฯ ซึ่งรวมถึงกองทัพ",
+                                         "money":  "ลูกค้าจ่ายค่าสมาชิกต่อเนื่อง ซึ่งคิดเป็นราว 95% ของรายได้ในไตรมาสล่าสุด และ C3 AI กำลังเปลี่ยนไปคิดเงินตามปริมาณการใช้งานมากขึ้น บริษัทยังขาดทุนอยู่ และถอนประมาณการยอดขายทั้งปีเมื่อเดือนธันวาคม 2026 [ผลประกอบการรายไตรมาส](https://www.c3.ai/news/c3-ai-announces-fiscal-second-quarter-2027-results)",
+                                         "ai":  "ซอฟต์แวร์ AI คือธุรกิจทั้งหมดของ C3 AI โดยบริษัทอยู่ช่วงปลายของห่วงโซ่ ทำหน้าที่เปลี่ยน AI ให้เป็นเครื่องมือที่องค์กรใช้ทำงานประจำวัน ตัวอย่างเช่น Shell ใช้ C3 AI Reliability (เครื่องมือสำเร็จรูปที่ตอนนี้รวมอยู่ใน C3 Code แล้ว) เฝ้าดูอุปกรณ์กว่า 13,000 ชิ้น และเตือนทีมงานก่อนที่อุปกรณ์จะเสีย [ข้อตกลงกับ Shell](https://www.c3.ai/news/c3-ai-and-shell-expand-collaboration-scaling-reliability-ai-deployment-across-global-asset-operations)",
+                                         "layers":  [
+
+                                                    ]
+                                     },
+                              "issues":  [
+                                             "Clarified in ai that C3 AI Reliability is a pre-built tool now folded into C3 Code so it does not contradict sells."
+                                         ],
+                              "checked":  true,
+                              "by":  {
+                                         "draft":  "gpt-6.2-astra",
+                                         "revise":  "claude-opus-5-5",
+                                         "check":  "gemini-4-neon-high"
+                                     },
+                              "at":  "2026-12-12T01:08:51Z"
+                          },
+                   "AMZN":  {
+                                "aiLevel":  "part",
+                                "en":  {
+                                           "oneLine":  "Runs a huge online shop and rents computing power over the internet to businesses.",
+                                           "sells":  "Its online stores sell goods directly, and it charges outside sellers for listing, storage and delivery, plus advertisers for ads on its sites. Amazon Web Services (AWS) rents out computing power and storage over the internet and made up about 18% of sales in 2025.",
+                                           "buyers":  "Shoppers, outside sellers and advertisers, plus AWS cloud customers ranging from start-ups to large companies and AI developers such as Anthropic.",
+                                           "money":  "Much of its revenue is one-off sales of goods, plus recurring income from seller fees, ads, Prime memberships and AWS. AWS customers pay for what they use, often under multi-year contracts, and AWS earns a large share of Amazon\u0027s profit despite its smaller share of sales. [Annual report](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm)",
+                                           "ai":  "Amazon rents out AI computing power through AWS, builds its own AI models and offers other companies\u0027 models to developers. It also designs its own AI chips, called Trainium; for example, Anthropic trains its Claude models on them. AI is a fast-growing driver of AWS, but most of Amazon\u0027s sales still come from shopping. [Amazon results](https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon.com-Announces-Fourth-Quarter-Results/default.aspx)",
+                                           "layers":  [
+                                                          {
+                                                              "n":  4,
+                                                              "text":  "AWS owns and runs data centers and rents customers the computing power to train AI models and to run them afterwards. It offers Nvidia GPUs (chips that do the heavy maths for AI) as well as its own Trainium chips."
+                                                          },
+                                                          {
+                                                              "n":  5,
+                                                              "text":  "Amazon builds Nova, its own family of AI models that can work with text, images and video. It is also a large shareholder in Anthropic, the maker of Claude."
+                                                          },
+                                                          {
+                                                              "n":  6,
+                                                              "text":  "Amazon Bedrock is a service where developers can pick AI models from Amazon, Anthropic and other companies and plug them into their own apps."
+                                                          }
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "เปิดร้านค้าออนไลน์ขนาดใหญ่ และให้ธุรกิจเช่ากำลังประมวลผลคอมพิวเตอร์ผ่านอินเทอร์เน็ต",
+                                           "sells":  "ร้านค้าออนไลน์ของ Amazon ขายสินค้าเอง และเก็บค่าบริการจากร้านค้าภายนอกสำหรับการลงขาย เก็บสินค้า และจัดส่ง รวมถึงขายพื้นที่โฆษณาบนเว็บไซต์ ส่วน Amazon Web Services (AWS) ให้เช่ากำลังประมวลผลและพื้นที่เก็บข้อมูลผ่านอินเทอร์เน็ต คิดเป็นราว 18% ของยอดขายในปี 2025",
+                                           "buyers":  "ผู้ซื้อสินค้า ร้านค้าภายนอก และผู้ลงโฆษณา รวมถึงลูกค้าคลาวด์ของ AWS ตั้งแต่สตาร์ทอัพ บริษัทใหญ่ ไปจนถึงผู้พัฒนา AI อย่าง Anthropic",
+                                           "money":  "รายได้ก้อนใหญ่มาจากการขายสินค้าแบบครั้งเดียว บวกกับรายได้ต่อเนื่องจากค่าบริการร้านค้า ค่าโฆษณา ค่าสมาชิก Prime และ AWS ลูกค้า AWS จ่ายตามที่ใช้จริง และมักทำสัญญาหลายปี แม้ AWS จะมีสัดส่วนยอดขายน้อยกว่า แต่ทำกำไรให้ Amazon เป็นสัดส่วนสูง [รายงานประจำปี](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm)",
+                                           "ai":  "Amazon ให้เช่ากำลังประมวลผลสำหรับงาน AI ผ่าน AWS พัฒนาโมเดล AI ของตัวเอง และเปิดให้นักพัฒนาเลือกใช้โมเดลของบริษัทอื่น นอกจากนี้ยังออกแบบชิป AI เองชื่อ Trainium เช่น Anthropic ใช้ชิปนี้ฝึกโมเดล Claude ของตน AI เป็นแรงขับที่โตเร็วของ AWS แต่ยอดขายส่วนใหญ่ของ Amazon ยังมาจากธุรกิจค้าปลีก [ผลประกอบการ Amazon](https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon.com-Announces-Fourth-Quarter-Results/default.aspx)",
+                                           "layers":  [
+                                                          {
+                                                              "n":  4,
+                                                              "text":  "AWS เป็นเจ้าของและดูแลศูนย์ข้อมูล ให้ลูกค้าเช่ากำลังประมวลผลทั้งสำหรับฝึกโมเดล AI และใช้งานโมเดลหลังฝึกเสร็จ โดยมีทั้ง GPU ของ Nvidia (ชิปที่ทำงานคำนวณหนัก ๆ ให้ AI) และชิป Trainium ของตัวเอง"
+                                                          },
+                                                          {
+                                                              "n":  5,
+                                                              "text":  "Amazon พัฒนาโมเดล AI ตระกูล Nova ของตัวเอง ซึ่งทำงานได้ทั้งกับข้อความ ภาพ และวิดีโอ และยังเป็นผู้ถือหุ้นรายใหญ่ใน Anthropic ผู้พัฒนา Claude"
+                                                          },
+                                                          {
+                                                              "n":  6,
+                                                              "text":  "Amazon Bedrock เป็นบริการที่ให้นักพัฒนาเลือกโมเดล AI จาก Amazon, Anthropic และบริษัทอื่น ๆ แล้วนำไปเชื่อมกับแอปของตัวเอง"
+                                                          }
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Fixed the Amazon results URL in ai to use Amazon.com instead of Amazon-com so it points to the live press release."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T01:08:51Z"
+                            },
+                   "APP":  {
+                               "aiLevel":  "core",
+                               "en":  {
+                                          "oneLine":  "Uses AI to choose which ads people see in mobile apps, helping advertisers find new customers.",
+                                          "sells":  "AppLovin Ads, which places advertisers\u0027 ads inside mobile apps and games, brings in nearly all revenue. Smaller tools include MAX, which runs auctions so app owners can sell their ad space, and Adjust, which shows advertisers which campaigns brought in users.",
+                                          "buyers":  "Mobile game studios and other app makers, plus a growing number of online shops, who pay to win new players and customers.",
+                                          "money":  "Advertisers pay when people see an ad or take an agreed action, such as installing an app. AppLovin counts only its own cut as revenue, after paying the app that showed the ad. It sold its own games business in 2025, so it is now almost purely an ad business. [Quarterly filing](https://www.sec.gov/Archives/edgar/data/1751008/000175100826000069/app-20260930.htm)",
+                                          "ai":  "AI is the core of the business: its Axon AI system predicts which ad each person is most likely to act on and how much to bid for each ad slot. For example, while someone plays a puzzle game, Axon can pick an ad for another game they are likely to install. AppLovin does not build general AI models; it uses AI to sell ads.",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "ใช้ AI เลือกว่าคนจะเห็นโฆษณาอะไรในแอปมือถือ เพื่อช่วยผู้ลงโฆษณาหาลูกค้าใหม่",
+                                          "sells":  "AppLovin Ads ซึ่งนำโฆษณาของลูกค้าไปลงในแอปและเกมบนมือถือ ทำรายได้เกือบทั้งหมดของบริษัท ส่วนเครื่องมือที่เล็กกว่าได้แก่ MAX ซึ่งจัดประมูลให้เจ้าของแอปขายพื้นที่โฆษณา และ Adjust ซึ่งบอกผู้ลงโฆษณาว่าแคมเปญไหนดึงผู้ใช้เข้ามาได้",
+                                          "buyers":  "สตูดิโอเกมมือถือและผู้พัฒนาแอปอื่น ๆ รวมถึงร้านค้าออนไลน์ที่เข้ามาใช้มากขึ้น ซึ่งจ่ายเงินเพื่อหาผู้เล่นและลูกค้าใหม่",
+                                          "money":  "ผู้ลงโฆษณาจ่ายเงินเมื่อมีคนเห็นโฆษณาหรือทำตามที่ตกลงไว้ เช่น ติดตั้งแอป AppLovin นับเป็นรายได้เฉพาะส่วนแบ่งของตัวเองหลังจ่ายให้แอปที่แสดงโฆษณาแล้ว บริษัทขายธุรกิจเกมของตัวเองออกไปในปี 2025 ตอนนี้จึงเป็นธุรกิจโฆษณาเกือบล้วน ๆ [รายงานรายไตรมาส](https://www.sec.gov/Archives/edgar/data/1751008/000175100826000069/app-20260930.htm)",
+                                          "ai":  "AI คือหัวใจของธุรกิจ ระบบ AI ชื่อ Axon คาดการณ์ว่าแต่ละคนน่าจะตอบสนองต่อโฆษณาชิ้นไหนมากที่สุด และควรเสนอราคาซื้อพื้นที่โฆษณาเท่าไร เช่น ขณะที่ใครสักคนเล่นเกมปริศนา Axon อาจเลือกโฆษณาเกมอื่นที่คนนั้นมีแนวโน้มจะติดตั้ง ทั้งนี้ AppLovin ไม่ได้สร้างโมเดล AI ทั่วไป แต่ใช้ AI เพื่อขายโฆษณา",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-12T01:08:51Z"
+                           },
+                   "AXON":  {
+                                "aiLevel":  "part",
+                                "en":  {
+                                           "oneLine":  "Makes TASER devices and body cameras for police, plus software to store evidence and write reports.",
+                                           "sells":  "Software and cloud services such as Axon Evidence (online storage for videos and other evidence) are now its largest single product line, while its connected hardware still brings in just over half of sales. That hardware includes TASER devices, which use an electric shock to briefly stop a person from moving, body cameras, and newer gear such as drones and in-car cameras.",
+                                           "buyers":  "Police departments and other public safety agencies pay for its products, mostly in the US, along with federal agencies and police forces abroad.",
+                                           "money":  "Agencies usually sign multiyear plans that bundle devices, replacements and software into regular payments. In the third quarter of 2026, software and services made up about 48% of revenue. [Quarterly results](https://www.sec.gov/Archives/edgar/data/1069183/000162828026071086/axon-20261105xex991.htm)",
+                                           "ai":  "Axon sells AI tools that run on the videos and recordings police already store with it. For example, Draft One turns body-camera audio into a first draft of an incident report, which an officer then checks. AI is still a small but fast-growing part: AI products brought in over $100 million a year in recurring revenue in late 2026, out of about $1.75 billion in total recurring revenue. [Quarterly results](https://www.sec.gov/Archives/edgar/data/1069183/000162828026071086/axon-20261105xex991.htm)",
+                                           "layers":  [
+                                                          {
+                                                              "n":  6,
+                                                              "text":  "Axon Evidence links officers\u0027 cameras and devices to one online system. That gives agencies one place to use AI tools on the recordings they collect."
+                                                          },
+                                                          {
+                                                              "n":  7,
+                                                              "text":  "Axon builds the AI tools themselves. Draft One writes first drafts of reports, and other tools turn speech into text or blur faces before footage is shared."
+                                                          }
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ผลิตอุปกรณ์ TASER และกล้องติดตัวสำหรับตำรวจ พร้อมซอฟต์แวร์เก็บหลักฐานและช่วยเขียนรายงาน",
+                                           "sells":  "ตอนนี้กลุ่มผลิตภัณฑ์เดี่ยวที่ใหญ่ที่สุดคือซอฟต์แวร์และบริการคลาวด์ เช่น Axon Evidence ที่ใช้เก็บวิดีโอและหลักฐานอื่นบนระบบออนไลน์ ขณะที่อุปกรณ์ฮาร์ดแวร์รวมกันยังทำรายได้เกินครึ่งเล็กน้อย ได้แก่ TASER ซึ่งปล่อยกระแสไฟฟ้าให้คนหยุดเคลื่อนไหวชั่วคราว กล้องติดตัว และอุปกรณ์ใหม่อย่างโดรนกับกล้องติดรถ",
+                                           "buyers":  "ลูกค้าคือหน่วยงานตำรวจและหน่วยงานด้านความปลอดภัยสาธารณะอื่น ๆ ส่วนใหญ่อยู่ในสหรัฐฯ รวมถึงหน่วยงานรัฐบาลกลางและตำรวจในต่างประเทศ",
+                                           "money":  "หน่วยงานส่วนใหญ่ทำสัญญาหลายปีที่รวมอุปกรณ์ การเปลี่ยนเครื่อง และซอฟต์แวร์ไว้ในการจ่ายเงินเป็นงวด ในไตรมาส 3 ปี 2026 ซอฟต์แวร์และบริการคิดเป็นราว 48% ของรายได้ [ผลประกอบการรายไตรมาส](https://www.sec.gov/Archives/edgar/data/1069183/000162828026071086/axon-20261105xex991.htm)",
+                                           "ai":  "Axon ขายเครื่องมือ AI ที่ทำงานกับวิดีโอและไฟล์เสียงที่ตำรวจเก็บไว้ในระบบของบริษัทอยู่แล้ว ตัวอย่างคือ Draft One ที่นำเสียงจากกล้องติดตัวมาร่างรายงานเหตุการณ์ให้เจ้าหน้าที่ตรวจทาน AI ยังเป็นส่วนเล็กแต่โตเร็ว ช่วงปลายปี 2026 รายได้ประจำจากผลิตภัณฑ์ AI เกิน 100 ล้านดอลลาร์ต่อปี จากรายได้ประจำทั้งหมดราว 1.75 พันล้านดอลลาร์ [ผลประกอบการรายไตรมาส](https://www.sec.gov/Archives/edgar/data/1069183/000162828026071086/axon-20261105xex991.htm)",
+                                           "layers":  [
+                                                          {
+                                                              "n":  6,
+                                                              "text":  "Axon Evidence เชื่อมกล้องและอุปกรณ์ของเจ้าหน้าที่เข้ากับระบบออนไลน์เดียว หน่วยงานจึงใช้เครื่องมือ AI กับไฟล์บันทึกทั้งหมดได้จากที่เดียว"
+                                                          },
+                                                          {
+                                                              "n":  7,
+                                                              "text":  "Axon พัฒนาเครื่องมือ AI เอง Draft One ช่วยร่างรายงาน ส่วนเครื่องมืออื่นแปลงเสียงพูดเป็นข้อความหรือเบลอใบหน้าก่อนส่งต่อวิดีโอ"
+                                                          }
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Clarified in sells that software and cloud services are Axon\u0027s largest single product line while connected hardware still brings in just over half of revenue, resolving the contradiction with the 48% software share in money."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T01:21:21Z"
+                            },
+                   "CRM":  {
+                               "aiLevel":  "part",
+                               "en":  {
+                                          "oneLine":  "Makes online software that helps businesses track sales, answer customers and keep customer records in one place.",
+                                          "sells":  "Sales Cloud helps sales teams track deals, and Service Cloud organizes customer questions and complaints. Slack is a chat app for teams at work, and Data 360 pulls customer information from different systems into one place.",
+                                          "buyers":  "Businesses of all sizes buy it for their sales, service and marketing teams, including publisher Wiley and airline Finnair. [Salesforce customer examples](https://www.salesforce.com/service/ai/customer-service-agents/)",
+                                          "money":  "Most revenue comes from yearly software subscriptions, usually priced per user. Customers can also pay based on how much they use its AI, and pay for help setting the software up.",
+                                          "ai":  "Agentforce lets businesses build AI agents, meaning AI helpers that can carry out tasks using the company\u0027s customer records, such as answering a question about an order. AI is still a small share of a much larger business. By July 2026, Agentforce and related AI products brought in more than $1.5 billion a year in recurring revenue, about 3% of Salesforce\u0027s roughly $46 billion in expected yearly sales. [Quarterly results](https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Second-Quarter-Fiscal-2027-Results/default.aspx)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "ทำซอฟต์แวร์ออนไลน์ที่ช่วยธุรกิจติดตามงานขาย ตอบคำถามลูกค้า และเก็บข้อมูลลูกค้าไว้ในที่เดียว",
+                                          "sells":  "Sales Cloud ช่วยทีมขายติดตามดีลต่าง ๆ ส่วน Service Cloud ช่วยจัดการคำถามและคำร้องเรียนของลูกค้า Slack เป็นแอปแชตสำหรับทีมในที่ทำงาน และ Data 360 ดึงข้อมูลลูกค้าจากหลายระบบมารวมไว้ในที่เดียว",
+                                          "buyers":  "ธุรกิจทุกขนาดซื้อไปให้ฝ่ายขาย ฝ่ายบริการลูกค้า และฝ่ายการตลาดใช้ ตัวอย่างลูกค้าคือสำนักพิมพ์ Wiley และสายการบิน Finnair [ตัวอย่างลูกค้าของ Salesforce](https://www.salesforce.com/service/ai/customer-service-agents/)",
+                                          "money":  "รายได้ส่วนใหญ่มาจากค่าสมาชิกซอฟต์แวร์รายปี โดยมักคิดตามจำนวนผู้ใช้ ลูกค้ายังจ่ายเพิ่มตามปริมาณการใช้ AI และจ่ายค่าบริการช่วยติดตั้งวางระบบได้",
+                                          "ai":  "Agentforce ช่วยให้ธุรกิจสร้าง AI agent หรือผู้ช่วย AI ที่ลงมือทำงานแทนได้โดยใช้ข้อมูลลูกค้าของบริษัท เช่น ตอบคำถามเรื่องคำสั่งซื้อ AI ยังเป็นสัดส่วนเล็กในธุรกิจที่ใหญ่กว่ามาก ณ เดือนกรกฎาคม 2026 Agentforce และผลิตภัณฑ์ AI ที่เกี่ยวข้องสร้างรายได้ประจำเกิน 1.5 พันล้านดอลลาร์ต่อปี หรือราว 3% ของยอดขายทั้งปีที่คาดไว้ประมาณ 4.6 หมื่นล้านดอลลาร์ [ผลประกอบการรายไตรมาส](https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Second-Quarter-Fiscal-2027-Results/default.aspx)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+                                              "Clarified in ai that the roughly $46 billion revenue figure is Salesforce\u0027s expected yearly sales for fiscal 2027 rather than past full-year sales (FY2026 was $41.5 billion)."
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-12T01:21:21Z"
+                           },
+                   "CRWD":  {
+                                "aiLevel":  "part",
+                                "en":  {
+                                           "oneLine":  "Helps organizations spot and stop hackers on their computers, online systems and employee accounts.",
+                                           "sells":  "Falcon is security software that protects computers and cloud systems and flags strange use of employee logins. Falcon Complete adds a CrowdStrike team that watches for attacks and responds for the customer. In November 2026 it agreed to buy Zscaler, which secures internet traffic, in a $43.9 billion all-stock deal that has not closed yet. [Deal announcement](https://www.sec.gov/Archives/edgar/data/0001713683/000119312526471211/d115803dex991.htm)",
+                                           "buyers":  "Businesses and government agencies buy it, with customers including the Mercedes-AMG Petronas Formula One Team. [Customer story](https://www.crowdstrike.com/customers/mercedes-amg-petronas/)",
+                                           "money":  "About 95% of revenue comes from subscriptions. Customers often add more Falcon tools over time or pay CrowdStrike to investigate a break-in. [Quarterly results](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-reports-third-quarter-fiscal-year-2027-financial/)",
+                                           "ai":  "AI sits inside Falcon: it learns from activity across many customers\u0027 systems to spot attacks. For example, it can flag a program behaving like harmful software even if nobody has seen that program before. CrowdStrike also sells tools that protect companies\u0027 own AI apps, but most revenue still comes from general security subscriptions.",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ช่วยองค์กรตรวจจับและหยุดแฮกเกอร์ที่บุกรุกคอมพิวเตอร์ ระบบออนไลน์ และบัญชีพนักงาน",
+                                           "sells":  "Falcon เป็นซอฟต์แวร์รักษาความปลอดภัยที่ปกป้องคอมพิวเตอร์และระบบคลาวด์ และแจ้งเตือนเมื่อบัญชีพนักงานถูกใช้งานผิดปกติ ส่วน Falcon Complete มีทีมของ CrowdStrike คอยเฝ้าระวังและรับมือการโจมตีแทนลูกค้า เดือนพฤศจิกายน 2026 บริษัทตกลงซื้อ Zscaler ผู้ให้บริการรักษาความปลอดภัยการใช้งานอินเทอร์เน็ต ด้วยการแลกหุ้นมูลค่า 4.39 หมื่นล้านดอลลาร์ ซึ่งดีลยังไม่เสร็จสิ้น [ประกาศดีล](https://www.sec.gov/Archives/edgar/data/0001713683/000119312526471211/d115803dex991.htm)",
+                                           "buyers":  "ลูกค้าคือธุรกิจและหน่วยงานรัฐ เช่น ทีมแข่ง Mercedes-AMG Petronas Formula One Team [กรณีศึกษาลูกค้า](https://www.crowdstrike.com/customers/mercedes-amg-petronas/)",
+                                           "money":  "รายได้ราว 95% มาจากค่าสมาชิก ลูกค้ามักเพิ่มเครื่องมือใน Falcon ไปเรื่อย ๆ หรือจ่ายให้ CrowdStrike ช่วยสืบสวนเมื่อระบบถูกบุกรุก [ผลประกอบการรายไตรมาส](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-reports-third-quarter-fiscal-year-2027-financial/)",
+                                           "ai":  "AI ฝังอยู่ใน Falcon โดยเรียนรู้จากการใช้งานในระบบของลูกค้าจำนวนมากเพื่อจับการโจมตี เช่น แจ้งเตือนเมื่อโปรแกรมมีพฤติกรรมคล้ายซอฟต์แวร์อันตราย แม้ยังไม่เคยมีใครพบโปรแกรมนั้นมาก่อน CrowdStrike ยังขายเครื่องมือปกป้องแอป AI ของบริษัทลูกค้าด้วย แต่รายได้ส่วนใหญ่ยังมาจากค่าสมาชิกด้านความปลอดภัยทั่วไป",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Updated the Mercedes-AMG Petronas customer story link in buyers from an outdated 2020 PDF path to CrowdStrike\u0027s current customer story page."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T01:21:21Z"
+                            },
+                   "DDOG":  {
+                                "aiLevel":  "part",
+                                "en":  {
+                                           "oneLine":  "Warns tech teams when their apps slow down or break, and helps them find out why.",
+                                           "sells":  "Infrastructure Monitoring checks the computers that run an app, and Application Performance Monitoring shows where a user\u0027s request gets stuck. Log Management lets teams search records of what happened, and Cloud Security flags suspicious activity.",
+                                           "buyers":  "Software companies, banks, government agencies and other organizations buy it for their tech teams, including the team that runs Samsung Account. [Samsung case study](https://dash.datadoghq.com/sessions/the-journey-to-achieving-hyperscale-availability-with-ai-driven-prediction/)",
+                                           "money":  "Customers pay recurring fees based on which tools they use and how much, so bills grow as they watch more computers or send in more data. A few large AI companies spend heavily, and a cut in usage by its largest customer in the third quarter of 2026 may slow growth. [Quarterly report](https://www.sec.gov/Archives/edgar/data/0001561550/000162828026070292/ddog-20260930.htm)",
+                                           "ai":  "Datadog is tied to AI in two ways: AI companies are a fast-growing group of customers, and other businesses use it to watch their own AI tools. For example, its AI monitoring tools show developers how long an AI assistant takes to reply and help them check the quality of its answers. By late 2026, about one-third of Datadog\u0027s customers used at least one of its AI products.",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "แจ้งเตือนทีมเทคนิคเมื่อแอปช้าหรือล่ม และช่วยหาว่าเกิดจากอะไร",
+                                           "sells":  "Infrastructure Monitoring ตรวจสภาพเครื่องคอมพิวเตอร์ที่ใช้รันแอป ส่วน Application Performance Monitoring ชี้ว่าคำขอของผู้ใช้ติดอยู่ที่ขั้นตอนไหน Log Management ช่วยค้นบันทึกเหตุการณ์ย้อนหลัง และ Cloud Security ตรวจจับกิจกรรมที่น่าสงสัย",
+                                           "buyers":  "บริษัทซอฟต์แวร์ ธนาคาร หน่วยงานรัฐ และองค์กรอื่น ๆ ซื้อไปให้ทีมเทคนิคใช้ ตัวอย่างหนึ่งคือทีมที่ดูแล Samsung Account [กรณีศึกษาของ Samsung](https://dash.datadoghq.com/sessions/the-journey-to-achieving-hyperscale-availability-with-ai-driven-prediction/)",
+                                           "money":  "ลูกค้าจ่ายค่าบริการต่อเนื่องตามเครื่องมือที่ใช้และปริมาณการใช้งาน ยิ่งติดตามเครื่องมากขึ้นหรือส่งข้อมูลมามากขึ้น ค่าบริการก็ยิ่งสูงขึ้น บริษัท AI รายใหญ่ไม่กี่รายใช้จ่ายสูง และการที่ลูกค้ารายใหญ่ที่สุดลดการใช้งานในไตรมาส 3 ปี 2026 อาจทำให้การเติบโตชะลอลง [รายงานรายไตรมาส](https://www.sec.gov/Archives/edgar/data/0001561550/000162828026070292/ddog-20260930.htm)",
+                                           "ai":  "Datadog เกี่ยวข้องกับ AI สองทาง คือบริษัทที่พัฒนา AI เป็นกลุ่มลูกค้าที่โตเร็ว และธุรกิจอื่นก็ใช้ Datadog ติดตามเครื่องมือ AI ของตัวเอง ตัวอย่างคือเครื่องมือติดตาม AI ที่ให้นักพัฒนาเห็นว่าผู้ช่วย AI ใช้เวลาตอบนานแค่ไหน และช่วยตรวจคุณภาพคำตอบ ช่วงปลายปี 2026 ลูกค้าราวหนึ่งในสามของ Datadog ใช้ผลิตภัณฑ์ AI ของบริษัทอย่างน้อยหนึ่งรายการ",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Changed the timing of the largest customer\u0027s usage cut in money from late 2026 to the third quarter of 2026 to match the cited Q3 2026 Form 10-Q."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T01:21:21Z"
+                            },
+                   "DOCN":  {
+                                "aiLevel":  "large",
+                                "en":  {
+                                           "oneLine":  "Rents out computers and storage over the internet so developers can run websites, apps and AI tools.",
+                                           "sells":  "Droplets are computers customers rent online, Spaces stores files, and Managed Databases keeps an app\u0027s data organized and backed up. GPU Droplets rent out GPUs, the chips that do the heavy maths for AI.",
+                                           "buyers":  "Customers range from independent developers and small businesses to AI companies such as Character.ai, which runs its chat service on DigitalOcean. [Customer example](https://investors.digitalocean.com/news/news-details/2026/DigitalOceans-Inference-Cloud-Platform-Powered-by-AMD-Instinct-GPUs-Delivers-2X-Production-Inference-Performance-for-Character-ai/default.aspx)",
+                                           "money":  "Customers pay for the computing time, storage and other services they use, usually month by month. Larger customers can sign up to rent capacity for longer periods.",
+                                           "ai":  "DigitalOcean rents computing power to businesses that run AI for their users. Its Inference Engine lets a developer send a question to an AI model and get an answer back without managing the computers behind it. In the third quarter of 2026, customers that use its AI services made up about 29% of revenue, counting all the cloud services they buy. [Quarterly results](https://investors.digitalocean.com/news/news-details/2026/DigitalOcean-Announces-Third-Quarter-2026-Financial-Results/default.aspx)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ให้เช่าเครื่องคอมพิวเตอร์และพื้นที่เก็บข้อมูลผ่านอินเทอร์เน็ต เพื่อให้นักพัฒนาเปิดเว็บไซต์ แอป และเครื่องมือ AI ได้",
+                                           "sells":  "Droplets คือเครื่องคอมพิวเตอร์ที่ลูกค้าเช่าใช้ผ่านอินเทอร์เน็ต Spaces ใช้เก็บไฟล์ และ Managed Databases ช่วยจัดระเบียบและสำรองข้อมูลของแอป ส่วน GPU Droplets ให้เช่า GPU ซึ่งเป็นชิปที่ทำงานคำนวณหนัก ๆ ให้ AI",
+                                           "buyers":  "ลูกค้ามีตั้งแต่นักพัฒนาอิสระและธุรกิจขนาดเล็ก ไปจนถึงบริษัท AI อย่าง Character.ai ที่ใช้ระบบของ DigitalOcean ให้บริการแชต [ตัวอย่างลูกค้า](https://investors.digitalocean.com/news/news-details/2026/DigitalOceans-Inference-Cloud-Platform-Powered-by-AMD-Instinct-GPUs-Delivers-2X-Production-Inference-Performance-for-Character-ai/default.aspx)",
+                                           "money":  "ลูกค้าจ่ายตามเวลาที่ใช้เครื่อง พื้นที่เก็บข้อมูล และบริการอื่นที่ใช้จริง ส่วนใหญ่จ่ายเป็นรายเดือน ส่วนลูกค้ารายใหญ่ทำสัญญาเช่ากำลังประมวลผลระยะยาวได้",
+                                           "ai":  "DigitalOcean ให้เช่ากำลังประมวลผลแก่ธุรกิจที่นำ AI ไปให้บริการผู้ใช้ ตัวอย่างคือ Inference Engine ที่ให้นักพัฒนาส่งคำถามไปยังโมเดล AI แล้วรับคำตอบกลับมาได้ โดยไม่ต้องดูแลเครื่องเอง ในไตรมาส 3 ปี 2026 ลูกค้าที่ใช้บริการ AI ของบริษัทสร้างรายได้ราว 29% ของรายได้ทั้งหมด โดยนับรวมบริการคลาวด์อื่นที่ลูกค้ากลุ่มนี้ใช้ด้วย [ผลประกอบการรายไตรมาส](https://investors.digitalocean.com/news/news-details/2026/DigitalOcean-Announces-Third-Quarter-2026-Financial-Results/default.aspx)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T01:21:21Z"
+                            },
+                   "DUOL":  {
+                                "aiLevel":  "part",
+                                "en":  {
+                                           "oneLine":  "Duolingo helps people learn languages through short lessons that feel like games.",
+                                           "sells":  "Super Duolingo is a paid plan with no ads and extra practice. Duolingo also sells ads in its free app, extras inside the app, and the Duolingo English Test, an online exam that universities accept for admission.",
+                                           "buyers":  "Learners and families pay for subscriptions, advertisers pay to reach free users, and students pay to take the English test.",
+                                           "money":  "Most revenue comes from monthly or yearly subscriptions. Ads, in-app purchases and test fees bring in the rest.",
+                                           "ai":  "Duolingo uses AI to help write lessons and to give learners someone to talk to. For example, in Video Call learners practise speaking with Lily, an AI-powered character in the app. Duolingo is putting unlimited Video Call into its main Super plan and retiring its separate, pricier Max plan, so AI practice is becoming part of the main subscription. [Shareholder letter](https://www.sec.gov/Archives/edgar/data/0001562088/000162828026069474/q3fy26duolingo9-30x26share.htm)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "Duolingo ช่วยให้คนเรียนภาษาผ่านบทเรียนสั้น ๆ ที่สนุกเหมือนเล่นเกม",
+                                           "sells":  "Super Duolingo เป็นแพ็กเกจแบบเสียเงินที่ไม่มีโฆษณาและมีแบบฝึกหัดเสริม นอกจากนี้บริษัทยังขายพื้นที่โฆษณาในแอปเวอร์ชันฟรี ไอเทมเสริมในแอป และ Duolingo English Test ซึ่งเป็นข้อสอบภาษาอังกฤษออนไลน์ที่มหาวิทยาลัยใช้ประกอบการรับสมัคร",
+                                           "buyers":  "ผู้เรียนและครอบครัวจ่ายค่าสมาชิก ผู้ลงโฆษณาจ่ายเงินเพื่อเข้าถึงผู้ใช้เวอร์ชันฟรี ส่วนนักเรียนจ่ายค่าสอบภาษาอังกฤษ",
+                                           "money":  "รายได้ส่วนใหญ่มาจากค่าสมาชิกรายเดือนหรือรายปี ที่เหลือมาจากโฆษณา การซื้อไอเทมในแอป และค่าสอบ",
+                                           "ai":  "Duolingo ใช้ AI ช่วยเขียนบทเรียนและเป็นคู่สนทนาให้ผู้เรียน เช่น ในฟีเจอร์ Video Call ผู้เรียนจะฝึกพูดกับ Lily ตัวละครในแอปที่ขับเคลื่อนด้วย AI ขณะนี้บริษัทกำลังเปิดให้สมาชิก Super ใช้ Video Call ได้ไม่จำกัด และยกเลิกแพ็กเกจ Max ที่แพงกว่า การฝึกพูดกับ AI จึงกลายเป็นส่วนหนึ่งของแพ็กเกจสมาชิกหลัก [จดหมายถึงผู้ถือหุ้น](https://www.sec.gov/Archives/edgar/data/0001562088/000162828026069474/q3fy26duolingo9-30x26share.htm)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T01:31:55Z"
+                            },
+                   "FTNT":  {
+                                "aiLevel":  "part",
+                                "en":  {
+                                           "oneLine":  "Fortinet makes equipment and software that keep computer networks safe from hackers.",
+                                           "sells":  "FortiGate firewalls, boxes that check traffic going in and out of a network and block anything unsafe, run on chips Fortinet designs itself. FortiGuard subscriptions keep those defences updated against new threats, and FortiCare provides technical support.",
+                                           "buyers":  "Businesses, government agencies and internet providers buy Fortinet products, mostly through resellers supplied by distributors such as Ingram Micro and TD SYNNEX. [Annual report](https://investor.fortinet.com/static-files/7129a65e-6459-44d8-ae16-accec62a0772#page=9)",
+                                           "money":  "Customers buy the equipment once, then keep paying to renew security updates and support. These ongoing services bring in most of Fortinet\u0027s revenue.",
+                                           "ai":  "Fortinet uses AI to spot attacks in network traffic and sells protection for companies whose staff use AI tools. For example, a new FortiGuard service checks what employees send to AI apps and can stop sensitive data from leaking. AI companies also buy its firewalls for their data centers, but AI is still one part of a much wider security business. [Quarterly results](https://investor.fortinet.com/news-releases/news-release-details/fortinet-reports-strong-third-quarter-2026-financial-results/)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "Fortinet ผลิตอุปกรณ์และซอฟต์แวร์ที่ช่วยปกป้องเครือข่ายคอมพิวเตอร์จากแฮกเกอร์",
+                                           "sells":  "FortiGate คือไฟร์วอลล์ อุปกรณ์ที่ตรวจข้อมูลเข้าออกเครือข่ายและบล็อกสิ่งที่ไม่ปลอดภัย โดยใช้ชิปที่ Fortinet ออกแบบเอง ส่วนบริการสมาชิก FortiGuard ช่วยอัปเดตระบบป้องกันให้รับมือภัยใหม่ ๆ และ FortiCare ให้บริการช่วยเหลือด้านเทคนิค",
+                                           "buyers":  "ลูกค้าได้แก่ธุรกิจ หน่วยงานรัฐ และผู้ให้บริการอินเทอร์เน็ต ส่วนใหญ่ซื้อผ่านตัวแทนจำหน่ายที่รับสินค้าจากผู้จัดจำหน่ายอย่าง Ingram Micro และ TD SYNNEX [รายงานประจำปี](https://investor.fortinet.com/static-files/7129a65e-6459-44d8-ae16-accec62a0772#page=9)",
+                                           "money":  "ลูกค้าซื้ออุปกรณ์ครั้งเดียว แล้วจ่ายค่าต่ออายุบริการอัปเดตระบบป้องกันและบริการช่วยเหลือไปเรื่อย ๆ ค่าบริการต่อเนื่องเหล่านี้คือรายได้ส่วนใหญ่ของ Fortinet",
+                                           "ai":  "Fortinet ใช้ AI ตรวจจับการโจมตีในข้อมูลที่วิ่งผ่านเครือข่าย และขายระบบป้องกันให้องค์กรที่พนักงานใช้เครื่องมือ AI เช่น บริการใหม่ของ FortiGuard ที่ตรวจสิ่งที่พนักงานส่งเข้าแอป AI และสกัดไม่ให้ข้อมูลสำคัญรั่วไหล บริษัท AI ยังซื้อไฟร์วอลล์ของ Fortinet ไปใช้ในศูนย์ข้อมูล แต่ AI ยังเป็นเพียงส่วนหนึ่งของธุรกิจความปลอดภัยที่กว้างกว่ามาก [ผลประกอบการรายไตรมาส](https://investor.fortinet.com/news-releases/news-release-details/fortinet-reports-strong-third-quarter-2026-financial-results/)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T01:31:55Z"
+                            },
+                   "GOOGL":  {
+                                 "aiLevel":  "large",
+                                 "en":  {
+                                            "oneLine":  "Alphabet runs Google Search and YouTube, rents out computing power and builds the Gemini AI.",
+                                            "sells":  "Google sells ads on Search and YouTube, plus subscriptions such as YouTube Premium for ad-free viewing. Google Cloud rents out computing power and storage over the internet and sells work tools such as Gmail and Docs to organizations.",
+                                            "buyers":  "Advertisers buy ads, consumers buy subscriptions, and businesses pay for Google Cloud, including AI developer Anthropic, which rents Google\u0027s AI chips. [Anthropic announcement](https://www.anthropic.com/news/expanding-our-use-of-google-cloud-tpus-and-services)",
+                                            "money":  "Advertising brings in most revenue, with advertisers paying for clicks or views. Google also collects subscription fees and charges cloud customers for the computing they use.",
+                                            "ai":  "Google builds AI at almost every step: its own AI chips, cloud data centers, the Gemini models and apps people use. AI is a big and fast-growing part of the business: Google Cloud revenue roughly doubled in a year to about $30.7 billion in Q3 2026, driven by AI demand. For example, Gemini writes the AI summaries that appear at the top of Google Search results. [Quarterly results](https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000080/googexhibit991q32026.htm)",
+                                            "layers":  [
+                                                           {
+                                                               "n":  4,
+                                                               "text":  "Google Cloud rents out computing power in Google\u0027s data centers, including TPUs, chips Google designed to train and run AI."
+                                                           },
+                                                           {
+                                                               "n":  5,
+                                                               "text":  "Google DeepMind builds the Gemini family of AI models, which can understand text, images and audio."
+                                                           },
+                                                           {
+                                                               "n":  6,
+                                                               "text":  "Gemini Enterprise Agent Platform gives developers tools to build and manage AI assistants that do tasks across a company\u0027s software. [Google Cloud](https://cloud.google.com/blog/products/ai-machine-learning/introducing-gemini-enterprise-agent-platform)"
+                                                           },
+                                                           {
+                                                               "n":  7,
+                                                               "text":  "People can ask questions in the Gemini app, have Gemini draft a reply in Gmail, or read an AI summary in Google Search."
+                                                           }
+                                                       ]
+                                        },
+                                 "th":  {
+                                            "oneLine":  "Alphabet ให้บริการ Google Search และ YouTube ให้เช่ากำลังประมวลผล และพัฒนา AI ชื่อ Gemini",
+                                            "sells":  "Google ขายโฆษณาบน Search และ YouTube รวมถึงแพ็กเกจสมาชิกอย่าง YouTube Premium ที่ดูวิดีโอได้โดยไม่มีโฆษณา ส่วน Google Cloud ให้เช่ากำลังประมวลผลและพื้นที่เก็บข้อมูลผ่านอินเทอร์เน็ต และขายเครื่องมือทำงานอย่าง Gmail และ Docs ให้องค์กร",
+                                            "buyers":  "ผู้ลงโฆษณาซื้อพื้นที่โฆษณา ผู้บริโภคจ่ายค่าสมาชิก และธุรกิจจ่ายค่าบริการ Google Cloud รวมถึง Anthropic ผู้พัฒนา AI ที่เช่าชิป AI ของ Google [ประกาศของ Anthropic](https://www.anthropic.com/news/expanding-our-use-of-google-cloud-tpus-and-services)",
+                                            "money":  "รายได้ส่วนใหญ่มาจากโฆษณา โดยผู้ลงโฆษณาจ่ายตามจำนวนคลิกหรือยอดชม Google ยังเก็บค่าสมาชิก และคิดค่าบริการคลาวด์ตามปริมาณการใช้งานของลูกค้า",
+                                            "ai":  "Google ทำ AI แทบทุกขั้น ตั้งแต่ชิป AI ของตัวเอง ศูนย์ข้อมูลคลาวด์ โมเดล Gemini ไปจนถึงแอปที่คนทั่วไปใช้ AI เป็นส่วนสำคัญที่เติบโตเร็วของธุรกิจ โดยรายได้ Google Cloud ในไตรมาส 3 ปี 2026 เพิ่มขึ้นราวเท่าตัวจากปีก่อนเป็นประมาณ 30,700 ล้านดอลลาร์ จากความต้องการด้าน AI ตัวอย่างเช่น Gemini เป็นผู้เขียนสรุปคำตอบด้วย AI ที่แสดงอยู่ด้านบนของผลการค้นหา Google [ผลประกอบการรายไตรมาส](https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000080/googexhibit991q32026.htm)",
+                                            "layers":  [
+                                                           {
+                                                               "n":  4,
+                                                               "text":  "Google Cloud ให้ลูกค้าเช่ากำลังประมวลผลในศูนย์ข้อมูลของ Google รวมถึง TPU ซึ่งเป็นชิปที่ Google ออกแบบเองเพื่อฝึกและใช้งาน AI"
+                                                           },
+                                                           {
+                                                               "n":  5,
+                                                               "text":  "Google DeepMind พัฒนาโมเดล AI ตระกูล Gemini ที่เข้าใจได้ทั้งข้อความ ภาพ และเสียง"
+                                                           },
+                                                           {
+                                                               "n":  6,
+                                                               "text":  "Gemini Enterprise Agent Platform มีเครื่องมือให้นักพัฒนาสร้างและดูแลผู้ช่วย AI ที่ทำงานข้ามซอฟต์แวร์ต่าง ๆ ขององค์กรได้ [Google Cloud](https://cloud.google.com/blog/products/ai-machine-learning/introducing-gemini-enterprise-agent-platform)"
+                                                           },
+                                                           {
+                                                               "n":  7,
+                                                               "text":  "ผู้ใช้ถามคำถามในแอป Gemini ให้ Gemini ช่วยร่างอีเมลตอบกลับใน Gmail หรืออ่านสรุปจาก AI ใน Google Search ได้"
+                                                           }
+                                                       ]
+                                        },
+                                 "issues":  [
+                                                "Fixed Thai translation in ai where \u0027ส่วนใหญ่\u0027 meant \u0027majority of the business\u0027 instead of \u0027a big part of the business\u0027."
+                                            ],
+                                 "checked":  true,
+                                 "by":  {
+                                            "draft":  "gpt-6.2-astra",
+                                            "revise":  "claude-opus-5-5",
+                                            "check":  "gemini-4-neon-high"
+                                        },
+                                 "at":  "2026-12-12T01:31:55Z"
+                             },
+                   "IBM":  {
+                               "aiLevel":  "part",
+                               "en":  {
+                                          "oneLine":  "IBM sells software, big computers and expert advice that help large organizations run their technology.",
+                                          "sells":  "Red Hat software lets companies run the same apps on their own computers and in the cloud, while watsonx helps them build and manage AI tools. IBM also sells consulting and IBM Z mainframes, large computers that process huge numbers of transactions.",
+                                          "buyers":  "Large companies and government agencies, including banks such as Garanti BBVA, which runs on IBM mainframes. [IBM customer story](https://www.ibm.com/case-studies/garanti-bbva-data-ai-ibm-z)",
+                                          "money":  "IBM earns recurring software subscription and support fees, sells hardware, and bills clients for consulting work. Software is its biggest business, at almost half of revenue. [Quarterly results](https://newsroom.ibm.com/2026-10-21-IBM-RELEASES-THIRD-QUARTER-RESULTS)",
+                                          "ai":  "IBM sells AI software and helps big organizations connect AI to the systems they already use. AI is a meaningful part of its software and consulting work, but much of IBM\u0027s revenue still comes from other software, hardware and services. For example, watsonx Orchestrate can suggest the next step to a customer service worker during a call. [IBM product announcement](https://www.ibm.com/new/announcements/introducing-agent-assist-in-watsonx-orchestrate-to-transform-contact-center-performance)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "IBM ขายซอฟต์แวร์ คอมพิวเตอร์ขนาดใหญ่ และบริการที่ปรึกษา ที่ช่วยให้องค์กรใหญ่ดูแลระบบไอทีของตัวเอง",
+                                          "sells":  "ซอฟต์แวร์ Red Hat ช่วยให้องค์กรใช้แอปเดียวกันได้ทั้งบนคอมพิวเตอร์ของตัวเองและบนคลาวด์ ส่วน watsonx ช่วยสร้างและดูแลเครื่องมือ AI นอกจากนี้ IBM ยังขายบริการที่ปรึกษา และ IBM Z ซึ่งเป็นเมนเฟรม หรือคอมพิวเตอร์ขนาดใหญ่ที่ประมวลผลธุรกรรมจำนวนมหาศาลได้",
+                                          "buyers":  "บริษัทขนาดใหญ่และหน่วยงานรัฐ รวมถึงธนาคารอย่าง Garanti BBVA ที่ใช้เมนเฟรมของ IBM [กรณีศึกษาลูกค้า IBM](https://www.ibm.com/case-studies/garanti-bbva-data-ai-ibm-z)",
+                                          "money":  "IBM มีรายได้ต่อเนื่องจากค่าสมาชิกซอฟต์แวร์และค่าบริการดูแลระบบ รวมทั้งรายได้จากการขายฮาร์ดแวร์และค่าที่ปรึกษา ซอฟต์แวร์เป็นธุรกิจที่ใหญ่ที่สุด คิดเป็นเกือบครึ่งหนึ่งของรายได้ [ผลประกอบการรายไตรมาส](https://newsroom.ibm.com/2026-10-21-IBM-RELEASES-THIRD-QUARTER-RESULTS)",
+                                          "ai":  "IBM ขายซอฟต์แวร์ AI และช่วยองค์กรใหญ่เชื่อม AI เข้ากับระบบที่ใช้อยู่เดิม AI เป็นส่วนสำคัญของงานซอฟต์แวร์และที่ปรึกษา แต่รายได้จำนวนมากของ IBM ยังมาจากซอฟต์แวร์อื่น ฮาร์ดแวร์ และบริการ ตัวอย่างเช่น watsonx Orchestrate ช่วยแนะนำพนักงานบริการลูกค้าว่าควรทำอะไรต่อระหว่างคุยสาย [ประกาศผลิตภัณฑ์ของ IBM](https://www.ibm.com/new/announcements/introducing-agent-assist-in-watsonx-orchestrate-to-transform-contact-center-performance)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-12T01:31:55Z"
+                           },
+                   "INTU":  {
+                                "aiLevel":  "part",
+                                "en":  {
+                                           "oneLine":  "Intuit helps people file taxes, small businesses keep their books, and consumers find loans and credit cards.",
+                                           "sells":  "QuickBooks handles bookkeeping, payroll and payments for businesses, TurboTax helps people file taxes, and Credit Karma shows consumers their credit scores and loan or card offers. Intuit has agreed to sell Mailchimp, its email marketing tool, to Bending Spoons. [Quarterly filing](https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000045/intu-20261031.htm)",
+                                           "buyers":  "Small businesses, accountants and individual taxpayers pay for Intuit\u0027s tools, while banks, lenders and card issuers pay Credit Karma when it sends them customers.",
+                                           "money":  "Intuit collects software subscriptions, payment processing fees and fees for filing tax returns, with tax income bunched in the US tax season. Credit Karma is free for consumers and earns fees from financial companies.",
+                                           "ai":  "Intuit builds AI helpers into its accounting and tax software to do routine work. Customers mostly pay for AI as part of the products they already use, so it is one feature among many rather than a separate business. For example, QuickBooks can suggest how to sort a bank transaction for a bookkeeper to check. [QuickBooks Accounting AI](https://quickbooks.intuit.com/global/ai-agents/accounting/)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "Intuit ช่วยให้คนยื่นภาษี ธุรกิจขนาดเล็กทำบัญชี และผู้บริโภคหาสินเชื่อกับบัตรเครดิต",
+                                           "sells":  "QuickBooks ช่วยธุรกิจทำบัญชี จ่ายเงินเดือน และรับชำระเงิน TurboTax ช่วยคนยื่นภาษี ส่วน Credit Karma ให้ผู้บริโภคดูคะแนนเครดิตและข้อเสนอสินเชื่อหรือบัตรเครดิต นอกจากนี้ Intuit ได้ตกลงขาย Mailchimp ซึ่งเป็นเครื่องมือส่งอีเมลการตลาด ให้ Bending Spoons แล้ว [รายงานรายไตรมาส](https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000045/intu-20261031.htm)",
+                                           "buyers":  "ธุรกิจขนาดเล็ก นักบัญชี และผู้เสียภาษีบุคคลธรรมดาจ่ายค่าเครื่องมือของ Intuit ส่วนธนาคาร ผู้ให้สินเชื่อ และผู้ออกบัตรเครดิตจ่ายเงินให้ Credit Karma เมื่อแนะนำลูกค้าไปให้",
+                                           "money":  "Intuit มีรายได้จากค่าสมาชิกซอฟต์แวร์ ค่าธรรมเนียมรับชำระเงิน และค่ายื่นแบบภาษี โดยรายได้ด้านภาษีจะกระจุกอยู่ช่วงฤดูยื่นภาษีของสหรัฐฯ ผู้บริโภคใช้ Credit Karma ได้ฟรี โดยบริษัทการเงินเป็นฝ่ายจ่ายค่าธรรมเนียม",
+                                           "ai":  "Intuit ใส่ผู้ช่วย AI ไว้ในซอฟต์แวร์บัญชีและภาษีเพื่อทำงานประจำแทนผู้ใช้ ลูกค้าส่วนใหญ่จ่ายค่า AI รวมอยู่ในค่าบริการที่ใช้อยู่แล้ว AI จึงเป็นฟีเจอร์หนึ่งในหลายอย่าง ไม่ใช่ธุรกิจแยกต่างหาก ตัวอย่างเช่น QuickBooks ช่วยแนะนำว่ารายการเดินบัญชีธนาคารควรจัดอยู่หมวดใด แล้วให้ผู้ทำบัญชีตรวจทาน [QuickBooks Accounting AI](https://quickbooks.intuit.com/global/ai-agents/accounting/)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T01:31:55Z"
+                            },
+                   "ISRG":  {
+                                "aiLevel":  "small",
+                                "en":  {
+                                           "oneLine":  "Makes robots that surgeons control to operate through small cuts in the body.",
+                                           "sells":  "The da Vinci robot lets a surgeon steer a camera and tiny tools inside the patient from a control desk. Intuitive also sells the instruments and accessories used in each operation, and services the robots.",
+                                           "buyers":  "Hospitals, hospital groups and outpatient surgery centers buy or lease the robots.",
+                                           "money":  "Instruments and accessories bring in more than half of revenue, because they have limited uses and hospitals must keep replacing them as they do more operations. The rest comes from selling or leasing robots and from yearly service contracts. [Quarterly filing](https://isrg.intuitive.com/static-files/42b1fa2c-4c6e-4dd7-90b9-acceda8baded)",
+                                           "ai":  "AI is a small part of the business today, mostly in software that helps surgeons look back at their work. For some operations, a tool called Case Insights marks the steps in the video recording, so a surgeon can jump straight to the part they want to review. [Case Insights guide](https://info.intuitive.com/rs/901-UBE-883/images/MAT06567_Case%20Insights_%20Media_Capture_and_Review_Guide_%28Global%29.pdf#page=11)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ผลิตหุ่นยนต์ที่ศัลยแพทย์ควบคุมเพื่อผ่าตัดผ่านแผลขนาดเล็กบนร่างกาย",
+                                           "sells":  "หุ่นยนต์ da Vinci ช่วยให้ศัลยแพทย์บังคับกล้องและเครื่องมือขนาดเล็กภายในร่างกายผู้ป่วยจากแผงควบคุม นอกจากนี้ Intuitive ยังขายเครื่องมือและอุปกรณ์เสริมที่ใช้ในการผ่าตัดแต่ละครั้ง และให้บริการดูแลรักษาหุ่นยนต์",
+                                           "buyers":  "ลูกค้าคือโรงพยาบาล เครือโรงพยาบาล และศูนย์ผ่าตัดผู้ป่วยนอก ซึ่งซื้อหรือเช่าหุ่นยนต์ไปใช้",
+                                           "money":  "รายได้มากกว่าครึ่งมาจากเครื่องมือและอุปกรณ์เสริม เพราะใช้งานได้จำกัดจำนวนครั้งและโรงพยาบาลต้องสั่งซื้อทดแทนอยู่เรื่อย ๆ เมื่อผ่าตัดมากขึ้น รายได้ส่วนที่เหลือมาจากการขายหรือให้เช่าหุ่นยนต์ และสัญญาบริการรายปี [Quarterly filing](https://isrg.intuitive.com/static-files/42b1fa2c-4c6e-4dd7-90b9-acceda8baded)",
+                                           "ai":  "ปัจจุบัน AI ยังเป็นส่วนเล็ก ๆ ของธุรกิจ โดยส่วนใหญ่อยู่ในซอฟต์แวร์ที่ช่วยศัลยแพทย์ย้อนดูการผ่าตัดของตัวเอง สำหรับการผ่าตัดบางประเภท เครื่องมือชื่อ Case Insights จะระบุขั้นตอนต่าง ๆ ในวิดีโอที่บันทึกไว้ ศัลยแพทย์จึงกดข้ามไปดูช่วงที่ต้องการได้ทันที [Case Insights guide](https://info.intuitive.com/rs/901-UBE-883/images/MAT06567_Case%20Insights_%20Media_Capture_and_Review_Guide_%28Global%29.pdf#page=11)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Clarified in money that instruments and accessories have limited uses and must be replaced over time, rather than being reordered for every single operation."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T01:43:47Z"
+                            },
+                   "MDB":  {
+                               "aiLevel":  "part",
+                               "en":  {
+                                          "oneLine":  "Makes software that stores, updates and searches the information companies\u0027 apps rely on.",
+                                          "sells":  "MongoDB Atlas runs a customer\u0027s database (an organised store of app data) online and handles upkeep such as backups. Enterprise Advanced gives companies the software and support to run the database on their own computers.",
+                                          "buyers":  "Customers range from startups to large businesses such as Adobe, Cisco and publisher Condé Nast. [Investor presentation](https://investors.mongodb.com/static-files/91da6b3d-27ba-4065-8a9f-26197ae3eb67#page=131)",
+                                          "money":  "Atlas brings in most of the revenue and charges by how much computing power and storage each customer uses. Companies that run Enterprise Advanced themselves pay a yearly subscription.",
+                                          "ai":  "MongoDB supplies the place where AI apps keep and look up their data; most use is still everyday work such as storing customer records. Atlas Vector Search finds items that are similar in meaning or look, not just exact word matches. Condé Nast uses it to recommend related articles to readers. [Condé Nast case study](https://www.mongodb.com/solutions/customer-case-studies/conde-nast)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "ทำซอฟต์แวร์ที่ช่วยจัดเก็บ อัปเดต และค้นหาข้อมูลที่แอปของบริษัทต่าง ๆ ต้องใช้",
+                                          "sells":  "MongoDB Atlas ให้บริการฐานข้อมูล (ที่เก็บข้อมูลของแอปอย่างเป็นระบบ) แบบออนไลน์ พร้อมดูแลงานจุกจิกอย่างการสำรองข้อมูลให้ ส่วน Enterprise Advanced ให้ซอฟต์แวร์และบริการสนับสนุนแก่บริษัทที่ต้องการติดตั้งฐานข้อมูลบนเครื่องของตัวเอง",
+                                          "buyers":  "ลูกค้ามีตั้งแต่สตาร์ตอัปไปจนถึงบริษัทใหญ่อย่าง Adobe, Cisco และสำนักพิมพ์ Condé Nast [Investor presentation](https://investors.mongodb.com/static-files/91da6b3d-27ba-4065-8a9f-26197ae3eb67#page=131)",
+                                          "money":  "รายได้ส่วนใหญ่มาจาก Atlas ซึ่งคิดเงินตามกำลังประมวลผลและพื้นที่จัดเก็บที่ลูกค้าแต่ละรายใช้จริง ส่วนบริษัทที่ใช้ Enterprise Advanced ดูแลระบบเองจะจ่ายค่าสมาชิกรายปี",
+                                          "ai":  "MongoDB เป็นที่เก็บและค้นหาข้อมูลให้แอป AI แต่การใช้งานส่วนใหญ่ยังเป็นงานทั่วไป เช่น เก็บประวัติลูกค้า บริการ Atlas Vector Search ค้นหาสิ่งที่มีความหมายหรือหน้าตาใกล้เคียงกันได้ ไม่ใช่แค่คำที่ตรงกันเป๊ะ โดย Condé Nast นำไปใช้แนะนำบทความที่เกี่ยวข้องให้ผู้อ่าน [Condé Nast case study](https://www.mongodb.com/solutions/customer-case-studies/conde-nast)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-12T01:43:47Z"
+                           },
+                   "META":  {
+                                "aiLevel":  "large",
+                                "en":  {
+                                           "oneLine":  "Runs Facebook, Instagram, WhatsApp and Threads, and sells ads shown to the people using them.",
+                                           "sells":  "Meta sells ad space, mainly on Facebook and Instagram. It also charges businesses to send certain WhatsApp messages, and sells smart glasses and Quest virtual reality headsets.",
+                                           "buyers":  "Small businesses and global brands buy ads, companies pay to message their customers, and consumers buy the glasses and headsets.",
+                                           "money":  "Advertisers bid to reach a chosen audience and pay when ads are shown or when people act, for example by clicking. Ads made up about 98% of revenue in the quarter ended September 2026, so Meta depends almost entirely on ad spending. [Quarterly results](https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx)",
+                                           "ai":  "AI is central to the ad business: it picks which posts and ads each person sees, which keeps people scrolling and helps ads work better. For example, Instagram uses AI to choose the next Reel a viewer is likely to watch. Meta also builds its own AI models and spends heavily on data centers to train and run them.",
+                                           "layers":  [
+                                                          {
+                                                              "n":  5,
+                                                              "text":  "Meta Superintelligence Labs builds AI models, the trained programs behind chatbots and assistants. They include Muse Spark (April 2026) and the more powerful Muse Wonder (October 2026), which developers can also pay to use. [Meta AI research](https://ai.meta.com/research)"
+                                                          },
+                                                          {
+                                                              "n":  7,
+                                                              "text":  "Meta puts AI into products people use directly, such as the Meta AI assistant in its apps. Its Muse personal agent can do tasks like sending emails or booking travel, and asks for approval before sensitive steps. [Introducing Muse](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/)"
+                                                          }
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ให้บริการ Facebook, Instagram, WhatsApp และ Threads และขายโฆษณาที่แสดงต่อผู้ใช้แอปเหล่านี้",
+                                           "sells":  "Meta ขายพื้นที่โฆษณาเป็นหลัก โดยเฉพาะบน Facebook และ Instagram นอกจากนี้ยังเก็บค่าบริการเมื่อธุรกิจส่งข้อความบางประเภทผ่าน WhatsApp และขายแว่นตาอัจฉริยะกับแว่นเสมือนจริง Quest",
+                                           "buyers":  "ผู้ซื้อโฆษณามีตั้งแต่ธุรกิจรายย่อยไปจนถึงแบรนด์ระดับโลก บริษัทต่าง ๆ จ่ายเงินเพื่อส่งข้อความถึงลูกค้า ส่วนผู้บริโภคซื้อแว่นตาและแว่นเสมือนจริง",
+                                           "money":  "ผู้ลงโฆษณาประมูลเพื่อเข้าถึงกลุ่มเป้าหมายที่เลือกไว้ และจ่ายเงินเมื่อโฆษณาถูกแสดงหรือเมื่อผู้ใช้ตอบสนอง เช่น กดคลิก โฆษณาคิดเป็นราว 98% ของรายได้ในไตรมาสที่สิ้นสุดเดือนกันยายน 2026 แปลว่า Meta พึ่งพาเงินโฆษณาเกือบทั้งหมด [Quarterly results](https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx)",
+                                           "ai":  "AI เป็นหัวใจของธุรกิจโฆษณา เพราะเป็นตัวเลือกว่าผู้ใช้แต่ละคนจะเห็นโพสต์และโฆษณาอะไร ซึ่งช่วยให้คนใช้แอปนานขึ้นและโฆษณาได้ผลดีขึ้น ตัวอย่างเช่น Instagram ใช้ AI เลือกคลิป Reels ถัดไปที่ผู้ชมน่าจะดู นอกจากนี้ Meta ยังสร้างโมเดล AI ของตัวเอง และทุ่มเงินจำนวนมากสร้างศูนย์ข้อมูลเพื่อฝึกและรันโมเดลเหล่านี้",
+                                           "layers":  [
+                                                          {
+                                                              "n":  5,
+                                                              "text":  "Meta Superintelligence Labs สร้างโมเดล AI ซึ่งเป็นโปรแกรมที่ผ่านการฝึกแล้วและอยู่เบื้องหลังแชตบอตและผู้ช่วย AI เช่น Muse Spark (เมษายน 2026) และ Muse Wonder ที่เก่งกว่า (ตุลาคม 2026) ซึ่งนักพัฒนาภายนอกจ่ายเงินเพื่อใช้งานได้ด้วย [Meta AI research](https://ai.meta.com/research)"
+                                                          },
+                                                          {
+                                                              "n":  7,
+                                                              "text":  "Meta ใส่ AI ลงในผลิตภัณฑ์ที่คนใช้โดยตรง เช่น ผู้ช่วย Meta AI ในแอปต่าง ๆ ส่วนผู้ช่วยส่วนตัว Muse ทำงานแทนผู้ใช้ได้ เช่น ส่งอีเมลหรือจองการเดินทาง และจะขออนุญาตก่อนทำขั้นตอนที่อ่อนไหว [Introducing Muse](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/)"
+                                                          }
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T01:43:47Z"
+                            },
+                   "MSFT":  {
+                                "aiLevel":  "large",
+                                "en":  {
+                                           "oneLine":  "Makes Windows and office apps, rents out computing power online and sells AI assistants.",
+                                           "sells":  "Azure rents out computing power and storage over the internet. Microsoft 365 provides work apps such as Word, Excel and Teams, Windows runs most PCs, and Xbox sells games and game subscriptions.",
+                                           "buyers":  "Businesses, governments, schools and households pay for Microsoft products, and OpenAI, the maker of ChatGPT, has agreed to buy a further $250 billion of Azure services. [Microsoft blog](https://blogs.microsoft.com/blog/2025/10/28/the-next-chapter-of-the-microsoft-openai-partnership/)",
+                                           "money":  "Most income is recurring: companies pay for Microsoft 365 per user each month or year, and for Azure by how much they use. PC makers also pay to put Windows on the computers they sell.",
+                                           "ai":  "AI is a large and fast-growing part of Microsoft, from renting AI computers on Azure to selling AI assistants, and it is one of the biggest buyers of AI chips and data centers. For example, a company can pay for Microsoft 365 Copilot to turn a Teams meeting into a short summary and a to-do list.",
+                                           "layers":  [
+                                                          {
+                                                              "n":  4,
+                                                              "text":  "Azure rents out computers fitted with GPUs, the chips that do the heavy maths for AI. Companies use them to train AI models and run them for their own customers."
+                                                          },
+                                                          {
+                                                              "n":  5,
+                                                              "text":  "Microsoft trains its own AI models alongside its OpenAI partnership. One is MAI Thinking 1 (August 2026), which works through maths and coding problems step by step. [Microsoft AI](https://microsoft.ai/news/introducing-mai-thinking-1/)"
+                                                          },
+                                                          {
+                                                              "n":  6,
+                                                              "text":  "Microsoft Foundry is an online toolkit where developers pick models from Microsoft, OpenAI and others, test them and build them into their own apps."
+                                                          },
+                                                          {
+                                                              "n":  7,
+                                                              "text":  "Microsoft 365 Copilot helps office workers draft documents and summarise meetings. GitHub Copilot helps programmers write and check code."
+                                                          }
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ทำ Windows และแอปสำนักงาน ให้เช่ากำลังประมวลผลผ่านอินเทอร์เน็ต และขายผู้ช่วย AI",
+                                           "sells":  "Azure ให้เช่ากำลังประมวลผลและพื้นที่จัดเก็บข้อมูลผ่านอินเทอร์เน็ต Microsoft 365 รวมแอปทำงานอย่าง Word, Excel และ Teams ส่วน Windows เป็นระบบปฏิบัติการของพีซีส่วนใหญ่ และ Xbox ขายเกมกับบริการสมาชิกสำหรับเล่นเกม",
+                                           "buyers":  "ลูกค้ามีทั้งภาคธุรกิจ หน่วยงานรัฐ สถานศึกษา และครัวเรือน โดย OpenAI ผู้สร้าง ChatGPT ตกลงซื้อบริการ Azure เพิ่มอีก 250,000 ล้านดอลลาร์ [Microsoft blog](https://blogs.microsoft.com/blog/2025/10/28/the-next-chapter-of-the-microsoft-openai-partnership/)",
+                                           "money":  "รายได้ส่วนใหญ่เป็นรายได้ต่อเนื่อง บริษัทจ่ายค่า Microsoft 365 ตามจำนวนผู้ใช้เป็นรายเดือนหรือรายปี และจ่ายค่า Azure ตามปริมาณที่ใช้จริง ส่วนผู้ผลิตพีซีจ่ายค่าลิขสิทธิ์เพื่อติดตั้ง Windows ในเครื่องที่ขาย",
+                                           "ai":  "AI เป็นธุรกิจที่ใหญ่และโตเร็วของ Microsoft ตั้งแต่การให้เช่าคอมพิวเตอร์สำหรับงาน AI บน Azure ไปจนถึงการขายผู้ช่วย AI และบริษัทยังเป็นหนึ่งในผู้ซื้อชิป AI และศูนย์ข้อมูลรายใหญ่ที่สุด ตัวอย่างเช่น บริษัทที่จ่ายค่า Microsoft 365 Copilot ใช้สรุปการประชุมใน Teams พร้อมทำรายการงานที่ต้องทำต่อได้",
+                                           "layers":  [
+                                                          {
+                                                              "n":  4,
+                                                              "text":  "Azure ให้เช่าคอมพิวเตอร์ที่ติดตั้ง GPU ซึ่งเป็นชิปที่ทำงานคำนวณหนัก ๆ ให้ AI บริษัทต่าง ๆ ใช้เครื่องเหล่านี้ฝึกโมเดล AI และรันโมเดลเพื่อให้บริการลูกค้าของตัวเอง"
+                                                          },
+                                                          {
+                                                              "n":  5,
+                                                              "text":  "Microsoft ฝึกโมเดล AI ของตัวเองควบคู่กับการเป็นพันธมิตรกับ OpenAI หนึ่งในนั้นคือ MAI Thinking 1 (สิงหาคม 2026) ที่คิดแก้โจทย์คณิตศาสตร์และโจทย์เขียนโปรแกรมทีละขั้นได้ [Microsoft AI](https://microsoft.ai/news/introducing-mai-thinking-1/)"
+                                                          },
+                                                          {
+                                                              "n":  6,
+                                                              "text":  "Microsoft Foundry เป็นชุดเครื่องมือออนไลน์ที่ให้นักพัฒนาเลือกโมเดลจาก Microsoft, OpenAI และรายอื่น มาทดสอบแล้วนำไปใส่ในแอปของตัวเอง"
+                                                          },
+                                                          {
+                                                              "n":  7,
+                                                              "text":  "Microsoft 365 Copilot ช่วยพนักงานออฟฟิศร่างเอกสารและสรุปการประชุม ส่วน GitHub Copilot ช่วยโปรแกรมเมอร์เขียนและตรวจโค้ด"
+                                                          }
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T01:43:47Z"
+                            },
+                   "NET":  {
+                               "aiLevel":  "part",
+                               "en":  {
+                                          "oneLine":  "Makes websites load faster, blocks online attacks and lets developers run apps on its worldwide network.",
+                                          "sells":  "Cloudflare keeps copies of websites on servers near visitors, filters out harmful traffic and controls who can reach a company\u0027s internal apps. Cloudflare Workers lets developers run their own code on that same network.",
+                                          "buyers":  "Customers range from individual developers and small businesses to large companies such as Shopify, which uses Cloudflare to protect its online stores. [Shopify case study](https://www.cloudflare.com/case-studies/shopify/)",
+                                          "money":  "Most customers pay monthly or sign yearly contracts for security and network services, while developer tools can add usage fees that rise with how often the code runs or how much computing power it uses. Cloudflare is still not profitable under standard accounting, posting a $102.3 million net loss in 2025 as it spends heavily on growth. [Annual report](https://www.sec.gov/Archives/edgar/data/1477333/000147733326000016/cloud-20251231.htm)",
+                                          "ai":  "AI is one part of a much broader network and security business. Workers AI lets developers run ready-made AI models on Cloudflare\u0027s machines close to their users. For example, an app can use OpenAI\u0027s Whisper model on Cloudflare to turn an audio recording into text. [Workers AI documentation](https://developers.cloudflare.com/workers-ai/models/whisper/)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "ช่วยให้เว็บไซต์โหลดเร็วขึ้น กันการโจมตีออนไลน์ และให้นักพัฒนารันแอปบนเครือข่ายทั่วโลก",
+                                          "sells":  "Cloudflare เก็บสำเนาเว็บไซต์ไว้บนเซิร์ฟเวอร์ที่อยู่ใกล้ผู้เข้าชม คัดกรองการเชื่อมต่อที่เป็นอันตราย และควบคุมว่าใครเข้าถึงแอปภายในของบริษัทได้บ้าง ส่วน Cloudflare Workers ให้นักพัฒนานำโค้ดของตัวเองมารันบนเครือข่ายเดียวกันนี้",
+                                          "buyers":  "ลูกค้ามีตั้งแต่นักพัฒนารายบุคคลและธุรกิจขนาดเล็ก ไปจนถึงบริษัทใหญ่อย่าง Shopify ที่ใช้ Cloudflare ปกป้องร้านค้าออนไลน์ [Shopify case study](https://www.cloudflare.com/case-studies/shopify/)",
+                                          "money":  "ลูกค้าส่วนใหญ่จ่ายรายเดือนหรือทำสัญญารายปีสำหรับบริการด้านความปลอดภัยและเครือข่าย ขณะที่เครื่องมือสำหรับนักพัฒนาอาจมีค่าใช้จ่ายเพิ่มตามจำนวนครั้งที่โค้ดทำงานหรือกำลังประมวลผลที่ใช้ ปัจจุบัน Cloudflare ยังไม่มีกำไรตามมาตรฐานบัญชี โดยขาดทุนสุทธิ 102.3 ล้านดอลลาร์ในปี 2025 เนื่องจากลงทุนขยายธุรกิจอย่างหนัก [Annual report](https://www.sec.gov/Archives/edgar/data/1477333/000147733326000016/cloud-20251231.htm)",
+                                          "ai":  "AI เป็นเพียงส่วนหนึ่งของธุรกิจเครือข่ายและความปลอดภัยที่กว้างกว่ามาก บริการ Workers AI ให้นักพัฒนารันโมเดล AI สำเร็จรูปบนเครื่องของ Cloudflare ที่อยู่ใกล้ผู้ใช้ ตัวอย่างเช่น แอปสามารถใช้โมเดล Whisper ของ OpenAI บน Cloudflare เพื่อถอดเสียงจากไฟล์บันทึกเป็นข้อความ [Workers AI documentation](https://developers.cloudflare.com/workers-ai/models/whisper/)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+                                              "Added Cloudflare\u0027s GAAP net loss ($102.3 million in 2025) to the money field with a link to its FY2025 Form 10-K so beginners know the company is not yet profitable under standard accounting."
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-12T01:43:47Z"
+                           },
+                   "NOW":  {
+                               "aiLevel":  "part",
+                               "en":  {
+                                          "oneLine":  "Makes software that sends employee and customer requests to the right team and tracks them until they\u0027re solved.",
+                                          "sells":  "IT Service Management: logging computer problems and tracking repairs. HR Service Delivery: handling employee requests such as onboarding. Customer Service Management: helping service teams solve customer cases.",
+                                          "buyers":  "Large companies and government agencies, such as Siemens, which runs its employee service desk on ServiceNow. [Siemens customer story](https://www.servicenow.com/customers/siemens-ag.html)",
+                                          "money":  "About 97% of revenue comes from recurring subscriptions (typically lasting one to three years), and customers often add more teams and products over time. The rest comes from fees for setup and training. [Q3 2026 results](https://investor.servicenow.com/news/news-details/2026/ServiceNow-Reports-Third-Quarter-2026-Financial-Results/default.aspx)",
+                                          "ai":  "ServiceNow sells AI assistants and AI agents (programs that can carry out tasks on their own) that work inside the software its customers already use. For example, an IT technician taking over a long support case can ask the AI to summarize it first. AI is small but growing fast: the company targets about $1.7 billion in yearly AI contracts for 2026, compared with nearly $16 billion in total subscription sales.",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "ทำซอฟต์แวร์ที่ส่งคำขอของพนักงานและลูกค้าไปยังทีมที่รับผิดชอบ แล้วติดตามจนแก้ปัญหาเสร็จ",
+                                          "sells":  "IT Service Management ใช้รับแจ้งปัญหาคอมพิวเตอร์และติดตามงานซ่อม HR Service Delivery ใช้จัดการคำขอของพนักงาน เช่น การรับพนักงานใหม่ ส่วน Customer Service Management ช่วยทีมบริการแก้ปัญหาให้ลูกค้า",
+                                          "buyers":  "บริษัทขนาดใหญ่และหน่วยงานรัฐ เช่น Siemens ที่ใช้ ServiceNow เป็นช่องทางบริการพนักงาน [กรณีศึกษา Siemens](https://www.servicenow.com/customers/siemens-ag.html)",
+                                          "money":  "รายได้ราว 97% มาจากค่าสมาชิกแบบต่อเนื่อง (โดยทั่วไปสัญญามีอายุ 1 ถึง 3 ปี) และลูกค้ามักเพิ่มทีมผู้ใช้หรือซื้อผลิตภัณฑ์เพิ่มเมื่อเวลาผ่านไป รายได้ที่เหลือมาจากค่าติดตั้งระบบและฝึกอบรม [ผลประกอบการไตรมาส 3 ปี 2026](https://investor.servicenow.com/news/news-details/2026/ServiceNow-Reports-Third-Quarter-2026-Financial-Results/default.aspx)",
+                                          "ai":  "ServiceNow ขายผู้ช่วย AI และเอเจนต์ AI (โปรแกรมที่ทำงานต่าง ๆ ได้เอง) ซึ่งทำงานอยู่ในซอฟต์แวร์ที่ลูกค้าใช้อยู่แล้ว เช่น เจ้าหน้าที่ไอทีที่รับเคสยาว ๆ ต่อจากคนอื่น สั่งให้ AI สรุปเรื่องให้ก่อนได้ ธุรกิจ AI ยังเล็กแต่โตเร็ว บริษัทตั้งเป้ามูลค่าสัญญา AI รายปีไว้ราว 1.7 พันล้านดอลลาร์ในปี 2026 เทียบกับรายได้ค่าสมาชิกทั้งหมดเกือบ 1.6 หมื่นล้านดอลลาร์",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+                                              "Corrected ServiceNow\u0027s subscription contract length in money from annual renewals to typically one-to-three-year recurring subscriptions."
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-12T01:55:39Z"
+                           },
+                   "ORCL":  {
+                                "aiLevel":  "large",
+                                "en":  {
+                                           "oneLine":  "Makes software that stores business records and runs company finances, and rents powerful computers to AI developers.",
+                                           "sells":  "Oracle Database: storing and finding business records. Fusion Cloud Applications and NetSuite: software for accounting, purchasing and other daily work. Oracle Cloud Infrastructure (OCI): renting computing power and storage over the internet.",
+                                           "buyers":  "Businesses and government agencies buy its software, while AI companies such as OpenAI rent its computing power. [OpenAI on the Abilene site](https://openai.com/index/mrc-supercomputer-networking/)",
+                                           "money":  "Oracle earns recurring fees from cloud subscriptions, usage-based cloud rental and yearly support on software licenses, plus some one-off license sales. Beginners should note that it is spending very heavily, partly with borrowed money, to build data centers, and much of its future cloud business is promised by a few AI companies led by OpenAI. [Q1 FY2027 results](https://investor.oracle.com/files/content_files/1q27-pressrelease-September_FINAL.pdf)",
+                                           "ai":  "Renting computers to AI companies is now Oracle\u0027s main source of growth. For example, OCI built a Stargate supercomputer in Abilene, Texas, that OpenAI uses to train its models. Oracle also adds AI features to its database and business software, but these are a smaller part of the AI story.",
+                                           "layers":  [
+                                                          {
+                                                              "n":  4,
+                                                              "text":  "OCI links huge numbers of GPUs, the chips that do the heavy maths for AI, into giant computers. AI developers rent them to train and run their models."
+                                                          },
+                                                          {
+                                                              "n":  6,
+                                                              "text":  "Oracle builds AI into its database and business apps. For example, its database can search records by meaning, so an AI assistant finds the right information even when a question uses different words."
+                                                          }
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ทำซอฟต์แวร์เก็บข้อมูลและจัดการการเงินให้ธุรกิจ และให้ผู้พัฒนา AI เช่าคอมพิวเตอร์กำลังสูง",
+                                           "sells":  "Oracle Database ใช้เก็บและค้นหาข้อมูลธุรกิจ Fusion Cloud Applications และ NetSuite เป็นซอฟต์แวร์ทำบัญชี จัดซื้อ และงานประจำวันอื่น ๆ ส่วน Oracle Cloud Infrastructure (OCI) ให้เช่ากำลังประมวลผลและพื้นที่เก็บข้อมูลผ่านอินเทอร์เน็ต",
+                                           "buyers":  "ภาคธุรกิจและหน่วยงานรัฐซื้อซอฟต์แวร์ ส่วนบริษัท AI เช่น OpenAI เช่ากำลังประมวลผลจาก Oracle [OpenAI เล่าถึงศูนย์ที่ Abilene](https://openai.com/index/mrc-supercomputer-networking/)",
+                                           "money":  "Oracle มีรายได้ต่อเนื่องจากค่าสมาชิกคลาวด์ ค่าเช่าคลาวด์ตามการใช้งาน และค่าบริการดูแลซอฟต์แวร์รายปี รวมถึงรายได้ครั้งเดียวจากการขายสิทธิ์ใช้ซอฟต์แวร์ สิ่งที่มือใหม่ควรรู้คือ บริษัทใช้เงินมหาศาลสร้างศูนย์ข้อมูล ส่วนหนึ่งมาจากการกู้ยืม และสัญญาคลาวด์ในอนาคตจำนวนมากมาจากบริษัท AI เพียงไม่กี่ราย โดยมี OpenAI เป็นรายใหญ่ [ผลประกอบการไตรมาส 1 ปีงบ 2027](https://investor.oracle.com/files/content_files/1q27-pressrelease-September_FINAL.pdf)",
+                                           "ai":  "การให้บริษัท AI เช่าคอมพิวเตอร์กลายเป็นแหล่งการเติบโตหลักของ Oracle ในตอนนี้ ตัวอย่างคือ OCI สร้างซูเปอร์คอมพิวเตอร์ Stargate ที่เมือง Abilene รัฐเท็กซัส ซึ่ง OpenAI ใช้ฝึกโมเดล Oracle ยังใส่ความสามารถ AI ไว้ในฐานข้อมูลและซอฟต์แวร์ธุรกิจด้วย แต่ส่วนนี้มีบทบาทน้อยกว่า",
+                                           "layers":  [
+                                                          {
+                                                              "n":  4,
+                                                              "text":  "OCI เชื่อม GPU ซึ่งเป็นชิปที่รับงานคำนวณหนักของ AI จำนวนมหาศาลเข้าด้วยกันเป็นคอมพิวเตอร์ขนาดยักษ์ ผู้พัฒนา AI เช่าไปใช้ฝึกและรันโมเดล"
+                                                          },
+                                                          {
+                                                              "n":  6,
+                                                              "text":  "Oracle ใส่ AI ไว้ในฐานข้อมูลและแอปธุรกิจ เช่น ฐานข้อมูลค้นหาข้อมูลตามความหมายได้ ผู้ช่วย AI จึงหาข้อมูลที่ถูกต้องเจอแม้คำถามจะใช้คำต่างจากที่บันทึกไว้"
+                                                          }
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T01:55:39Z"
+                            },
+                   "PANW":  {
+                                "aiLevel":  "part",
+                                "en":  {
+                                           "oneLine":  "Makes tools that block suspicious network traffic and help security teams spot and investigate attacks.",
+                                           "sells":  "Firewalls: devices and software that filter traffic coming in and out of a company network. Prisma Access: protecting staff when they connect to apps from anywhere. Cortex: helping security teams find and investigate attacks. Idira: controlling which people, programs and AI agents can enter company systems.",
+                                           "buyers":  "Businesses and government agencies, such as construction group VINCI, car retailer AutoNation and IT services firm Wipro. [Customer stories](https://www.paloaltonetworks.com/customers)",
+                                           "money":  "Most revenue is recurring: subscriptions (typically lasting one to five years) to security services and technical support. Customers also pay one-off for firewall equipment and software licenses. [FY2026 results](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-reports-fiscal-fourth-quarter-and-fiscal-year-2026-financial-results)",
+                                           "ai":  "Palo Alto Networks uses AI inside its security products and also sells tools that protect customers\u0027 own AI apps and AI agents. For example, Cortex uses AI to group many related alerts into one incident, so an analyst checks one case instead of hundreds. AI is one part of a broader security business: the company does not break out total AI sales, though its product for protecting AI apps (Prisma AIRS) has reached nearly $170 million in yearly recurring contracts, still small beside about $14.5 billion in expected yearly revenue.",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ทำเครื่องมือที่บล็อกการรับส่งข้อมูลน่าสงสัย และช่วยทีมรักษาความปลอดภัยตรวจจับและสืบสวนการโจมตี",
+                                           "sells":  "ไฟร์วอลล์ คืออุปกรณ์และซอฟต์แวร์ที่คัดกรองข้อมูลเข้าออกเครือข่ายของบริษัท Prisma Access ปกป้องพนักงานเมื่อเชื่อมต่อแอปจากที่ไหนก็ได้ Cortex ช่วยทีมรักษาความปลอดภัยค้นหาและสืบสวนการโจมตี ส่วน Idira ควบคุมว่าคน โปรแกรม และเอเจนต์ AI ใดเข้าระบบของบริษัทได้บ้าง",
+                                           "buyers":  "ภาคธุรกิจและหน่วยงานรัฐ เช่น VINCI กลุ่มบริษัทก่อสร้าง AutoNation ผู้ค้ารถยนต์ และ Wipro บริษัทบริการด้านไอที [กรณีศึกษาลูกค้า](https://www.paloaltonetworks.com/customers)",
+                                           "money":  "รายได้ส่วนใหญ่เป็นรายได้ต่อเนื่อง จากค่าสมาชิกบริการรักษาความปลอดภัย (โดยทั่วไปสัญญามีอายุ 1 ถึง 5 ปี) และค่าบริการดูแลทางเทคนิค ลูกค้ายังจ่ายครั้งเดียวเพื่อซื้ออุปกรณ์ไฟร์วอลล์และสิทธิ์ใช้ซอฟต์แวร์ด้วย [ผลประกอบการปีงบ 2026](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-reports-fiscal-fourth-quarter-and-fiscal-year-2026-financial-results)",
+                                           "ai":  "Palo Alto Networks ใช้ AI ในผลิตภัณฑ์รักษาความปลอดภัย และขายเครื่องมือปกป้องแอป AI และเอเจนต์ AI ของลูกค้าเองด้วย เช่น Cortex ใช้ AI รวมสัญญาณเตือนที่เกี่ยวข้องกันจำนวนมากให้เป็นเหตุการณ์เดียว เจ้าหน้าที่จึงตรวจสอบเพียงเรื่องเดียวแทนที่จะไล่ดูหลายร้อยรายการ AI เป็นเพียงส่วนหนึ่งของธุรกิจรักษาความปลอดภัยโดยรวม บริษัทไม่ได้แยกรายงานยอดขายด้าน AI ทั้งหมด แต่ผลิตภัณฑ์ปกป้องแอป AI (Prisma AIRS) ทำมูลค่าสัญญาต่อเนื่องรายปีได้เกือบ 170 ล้านดอลลาร์ ซึ่งยังเล็กเมื่อเทียบกับรายได้ต่อปีที่คาดไว้ราว 1.45 หมื่นล้านดอลลาร์",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Corrected Palo Alto Networks\u0027 subscription term in money from yearly subscriptions to subscriptions typically lasting one to five years.",
+                                               "Updated ai to note that while Palo Alto Networks does not break out total AI revenue, it reported nearly $170 million in yearly recurring contracts for its AI security product (Prisma AIRS) in Q1 FY2027."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T01:55:39Z"
+                            },
+                   "PATH":  {
+                                "aiLevel":  "part",
+                                "en":  {
+                                           "oneLine":  "Makes software that does repetitive office tasks, such as copying invoice details into an accounting system.",
+                                           "sells":  "UiPath Studio: where teams set up the steps of a task. UiPath Robots: programs that carry out those steps in business apps. Document Understanding: reading forms and invoices. Maestro: coordinating work between people, robots and AI agents (programs that can decide the next step themselves).",
+                                           "buyers":  "Banks, insurers and other organizations with large back offices, such as India\u0027s Federal Bank. [Federal Bank customer story](https://www.uipath.com/resources/automation-case-studies/federal-bank)",
+                                           "money":  "Customers pay recurring fees for cloud access and ongoing support, or buy time-limited licenses to run UiPath on their own computers; in the latest quarter, those subscription services were about 59% of sales and licenses about 37%. Setup and consulting make up only about 4%. [Q3 FY2027 results](https://ir.uipath.com/news/detail/485/uipath-reports-third-quarter-fiscal-2027-financial-results)",
+                                           "ai":  "AI lets UiPath automate messier office work than its older robots, which only follow fixed rules. For example, AI can read an invoice with an unfamiliar layout and pass the amount to a robot that types it into the accounting system. UiPath does not break out AI sales in its quarterly reports, though it told investors in September 2026 that AI-related recurring contracts had passed $250 million a year, out of nearly $2 billion in total recurring business.",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ทำซอฟต์แวร์ที่ทำงานสำนักงานซ้ำ ๆ แทนคน เช่น คัดลอกข้อมูลจากใบแจ้งหนี้เข้าระบบบัญชี",
+                                           "sells":  "UiPath Studio ใช้กำหนดขั้นตอนของงาน UiPath Robots คือโปรแกรมที่ทำตามขั้นตอนเหล่านั้นในแอปธุรกิจ Document Understanding อ่านแบบฟอร์มและใบแจ้งหนี้ ส่วน Maestro ประสานงานระหว่างคน โรบอต และเอเจนต์ AI (โปรแกรมที่ตัดสินใจขั้นตอนถัดไปได้เอง)",
+                                           "buyers":  "ธนาคาร บริษัทประกัน และองค์กรอื่นที่มีงานหลังบ้านจำนวนมาก เช่น Federal Bank ของอินเดีย [กรณีศึกษา Federal Bank](https://www.uipath.com/resources/automation-case-studies/federal-bank)",
+                                           "money":  "ลูกค้าจ่ายค่าบริการต่อเนื่องสำหรับการใช้งานบนคลาวด์และการดูแลสนับสนุน หรือซื้อสิทธิ์ใช้แบบมีกำหนดเวลาเพื่อติดตั้งบนคอมพิวเตอร์ของตนเอง ในไตรมาสล่าสุด ค่าบริการสมาชิกดังกล่าวคิดเป็นราว 59% ของยอดขาย และค่าสิทธิ์ใช้ราว 37% ส่วนค่าติดตั้งและให้คำปรึกษามีเพียงราว 4% [ผลประกอบการไตรมาส 3 ปีงบ 2027](https://ir.uipath.com/news/detail/485/uipath-reports-third-quarter-fiscal-2027-financial-results)",
+                                           "ai":  "AI ช่วยให้ UiPath ทำงานสำนักงานที่ยุ่งยากกว่าที่โรบอตรุ่นเดิมทำได้ เพราะโรบอตเดิมทำตามกฎตายตัวเท่านั้น เช่น AI อ่านใบแจ้งหนี้ที่จัดหน้าแปลกตา แล้วส่งยอดเงินให้โรบอตกรอกลงระบบบัญชี UiPath ไม่ได้แยกยอดขายด้าน AI ในงบรายไตรมาส แต่เปิดเผยกับนักลงทุนในเดือนกันยายน 2026 ว่าสัญญาบริการต่อเนื่องที่เกี่ยวข้องกับ AI มีมูลค่าเกิน 250 ล้านดอลลาร์ต่อปี จากมูลค่าสัญญาต่อเนื่องทั้งหมดเกือบ 2 พันล้านดอลลาร์",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Clarified in money that the 59% subscription services share includes ongoing software support as well as cloud access, not only online service fees.",
+                                               "Updated ai to note UiPath\u0027s September 2026 disclosure that AI-related recurring contracts exceeded $250 million a year out of nearly $2 billion total, instead of saying its size is not public."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T01:55:39Z"
+                            },
+                   "PLTR":  {
+                                "aiLevel":  "core",
+                                "en":  {
+                                           "oneLine":  "Connects records from different systems so governments and businesses can use AI to plan and run daily work.",
+                                           "sells":  "Foundry: pulling a company\u0027s scattered records into one place. Gotham: helping government and defense teams combine and analyze information. AIP: connecting AI models to those records and to the actions staff can take. Apollo: keeping the software updated on every customer system.",
+                                           "buyers":  "Government agencies, including the U.S. military, and large businesses such as aircraft maker Airbus. [Airbus agreement](https://www.businesswire.com/news/home/20260210301221/en/Palantir-and-Airbus-Extend-Strategic-Collaboration/)",
+                                           "money":  "Customers sign contracts, often for several years, that cover software use, maintenance and support. In Q3 2026, sales nearly doubled from a year earlier to $2.3 billion, and U.S. business customers paid more than the U.S. government for the first time. [Q3 2026 results](https://www.sec.gov/Archives/edgar/data/0001321655/000132165526000045/a2026q3ex991pressrelease.htm)",
+                                           "ai":  "Helping customers put AI to work on their own data is now the center of Palantir\u0027s business, and AIP is the main driver of its recent growth. For example, a factory planner can ask which orders a parts shortage puts at risk and review suggested schedule changes. Palantir does not report AIP sales separately.",
+                                           "layers":  [
+                                                          {
+                                                              "n":  6,
+                                                              "text":  "Foundry and AIP are the platform that links AI models to a company\u0027s records and tools, while making sure each user only sees what they are allowed to see."
+                                                          },
+                                                          {
+                                                              "n":  7,
+                                                              "text":  "Palantir also builds ready-to-use tools for frontline staff. Airbus runs Skywise on Palantir software, which aviation teams use to plan production and aircraft maintenance."
+                                                          }
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "เชื่อมข้อมูลจากหลายระบบ เพื่อให้หน่วยงานรัฐและธุรกิจใช้ AI วางแผนและบริหารงานประจำวัน",
+                                           "sells":  "Foundry รวบรวมข้อมูลที่กระจัดกระจายของบริษัทไว้ในที่เดียว Gotham ช่วยหน่วยงานรัฐและฝ่ายความมั่นคงรวมและวิเคราะห์ข้อมูล AIP เชื่อมโมเดล AI เข้ากับข้อมูลและงานที่เจ้าหน้าที่ทำได้ ส่วน Apollo ดูแลให้ซอฟต์แวร์ในทุกระบบของลูกค้าอัปเดตอยู่เสมอ",
+                                           "buyers":  "หน่วยงานรัฐ รวมถึงกองทัพสหรัฐฯ และบริษัทขนาดใหญ่ เช่น Airbus ผู้ผลิตเครื่องบิน [ข้อตกลงกับ Airbus](https://www.businesswire.com/news/home/20260210301221/en/Palantir-and-Airbus-Extend-Strategic-Collaboration/)",
+                                           "money":  "ลูกค้าเซ็นสัญญาซึ่งมักยาวหลายปี ครอบคลุมการใช้ซอฟต์แวร์ การบำรุงรักษา และบริการช่วยเหลือ ในไตรมาส 3 ปี 2026 ยอดขายเพิ่มขึ้นเกือบเท่าตัวจากปีก่อนเป็น 2.3 พันล้านดอลลาร์ และรายได้จากลูกค้าธุรกิจในสหรัฐฯ สูงกว่ารายได้จากรัฐบาลสหรัฐฯ เป็นครั้งแรก [ผลประกอบการไตรมาส 3 ปี 2026](https://www.sec.gov/Archives/edgar/data/0001321655/000132165526000045/a2026q3ex991pressrelease.htm)",
+                                           "ai":  "การช่วยลูกค้านำ AI มาใช้กับข้อมูลของตนเองคือหัวใจของธุรกิจ Palantir ในตอนนี้ และ AIP เป็นแรงขับเคลื่อนหลักของการเติบโตช่วงหลัง เช่น ผู้วางแผนการผลิตในโรงงานถามได้ว่าหากชิ้นส่วนขาด คำสั่งซื้อใดเสี่ยงล่าช้า แล้วดูทางเลือกในการปรับตารางผลิตที่ระบบเสนอ Palantir ไม่ได้แยกรายงานยอดขาย AIP",
+                                           "layers":  [
+                                                          {
+                                                              "n":  6,
+                                                              "text":  "Foundry และ AIP เป็นแพลตฟอร์มที่เชื่อมโมเดล AI เข้ากับข้อมูลและเครื่องมือของบริษัท โดยให้ผู้ใช้แต่ละคนเห็นเฉพาะข้อมูลที่ตนมีสิทธิ์"
+                                                          },
+                                                          {
+                                                              "n":  7,
+                                                              "text":  "Palantir ยังสร้างเครื่องมือพร้อมใช้ให้พนักงานหน้างาน เช่น Airbus ใช้ซอฟต์แวร์ของ Palantir ในระบบ Skywise ซึ่งทีมงานด้านการบินใช้วางแผนการผลิตและซ่อมบำรุงเครื่องบิน"
+                                                          }
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T01:55:39Z"
+                            },
+                   "RDDT":  {
+                                "aiLevel":  "small",
+                                "en":  {
+                                           "oneLine":  "Runs online forums where people share advice on almost any topic, paid for mostly by ads.",
+                                           "sells":  "Ads: paid posts shown in people\u0027s feeds and next to discussions. Data licensing: letting other companies, including AI developers, use Reddit\u0027s public posts and comments.",
+                                           "buyers":  "Brands and ad agencies buy the ads, while tech companies such as Google and OpenAI have deals to use Reddit content.",
+                                           "money":  "Advertisers pay when their ads are seen or clicked, and data partners pay under licensing contracts. Ads made about 95% of revenue in the third quarter of 2026 ($847 million of $895 million). [Quarterly results](https://investor.redditinc.com/news-events/news-releases/news-details/2026/Reddit-Reports-Third-Quarter-2026-Results/)",
+                                           "ai":  "Reddit supplies raw material for AI: millions of real conversations that AI developers use to train and improve their models. This licensing sits in a small \u0027other revenue\u0027 line, about 5% of sales, so AI is a minor money-maker today. Reddit also uses AI itself, for example Reddit Answers, which sums up discussions on a question and links to the original posts. [Reddit Answers](https://redditinc.com/news/introducing-reddit-answers)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "เปิดเว็บบอร์ดออนไลน์ให้คนมาแลกเปลี่ยนคำแนะนำแทบทุกเรื่อง โดยมีรายได้หลักจากโฆษณา",
+                                           "sells":  "โฆษณา: โพสต์แบบเสียเงินที่แสดงในฟีดและข้างกระทู้สนทนา การให้สิทธิ์ใช้ข้อมูล: อนุญาตให้บริษัทอื่น รวมถึงผู้พัฒนา AI นำโพสต์และความคิดเห็นสาธารณะบน Reddit ไปใช้",
+                                           "buyers":  "แบรนด์และเอเจนซีโฆษณาเป็นผู้ซื้อโฆษณา ส่วนบริษัทเทคโนโลยีอย่าง Google และ OpenAI ทำข้อตกลงเพื่อใช้เนื้อหาบน Reddit",
+                                           "money":  "ผู้ลงโฆษณาจ่ายเงินเมื่อโฆษณาถูกมองเห็นหรือถูกคลิก ส่วนพันธมิตรด้านข้อมูลจ่ายตามสัญญาให้สิทธิ์ใช้ข้อมูล ในไตรมาส 3 ปี 2026 โฆษณาคิดเป็นราว 95% ของรายได้ (847 ล้านดอลลาร์ จาก 895 ล้านดอลลาร์) [ผลประกอบการรายไตรมาส](https://investor.redditinc.com/news-events/news-releases/news-details/2026/Reddit-Reports-Third-Quarter-2026-Results/)",
+                                           "ai":  "Reddit เป็นแหล่งวัตถุดิบให้ AI คือบทสนทนาจริงนับล้านที่ผู้พัฒนา AI ใช้ฝึกและปรับปรุงโมเดล รายได้ส่วนนี้อยู่ในหมวด \u0027รายได้อื่น\u0027 ซึ่งมีสัดส่วนเพียงราว 5% ของยอดขาย AI จึงยังเป็นแหล่งรายได้เล็ก ๆ ในวันนี้ นอกจากนี้ Reddit ยังใช้ AI เอง เช่น Reddit Answers ที่สรุปกระทู้ที่ตอบคำถามของผู้ใช้ พร้อมลิงก์กลับไปยังโพสต์ต้นทาง [Reddit Answers](https://redditinc.com/news/introducing-reddit-answers)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T02:05:37Z"
+                            },
+                   "RXRX":  {
+                                "aiLevel":  "core",
+                                "en":  {
+                                           "oneLine":  "Uses AI and robot-run labs to search for new medicines, then tests the most promising ones in patients.",
+                                           "sells":  "Research partnerships: Recursion uses its labs and AI to find drug ideas for large drugmakers, which can then pay for the rights to develop the best ones. It also develops its own drug candidates, but has no approved medicine on sale yet.",
+                                           "buyers":  "Large drugmakers pay for research partnerships, mainly Sanofi and Roche, including Roche\u0027s Genentech unit. [Company update](https://ir.recursion.com/news-releases/news-release-details/recursion-reports-third-quarter-2026-financial-results-and)",
+                                           "money":  "Partners pay upfront and then extra \u0027milestone\u0027 payments when a project hits an agreed goal, such as a $10 million payment from Sanofi in the third quarter of 2026. These payments jump around from quarter to quarter, and the company still loses money (a $119 million loss that quarter), relying on cash raised from investors. [Company update](https://ir.recursion.com/news-releases/news-release-details/recursion-reports-third-quarter-2026-financial-results-and)",
+                                           "ai":  "Recursion sits at the application end of the chain: it uses AI to turn millions of lab images and data points into choices about which drugs to test. AI is the core of how the whole company works, for its partners and its own drugs. For example, AI analysis of cell images helped it pick REC-4881 for human trials in an inherited disease that causes many growths in the bowel. [Research presentation](https://ir.recursion.com/static-files/810dcc5d-59a2-44fe-b7c1-58fabcb9268b#page=42)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ใช้ AI และห้องแล็บที่ทำงานด้วยหุ่นยนต์ค้นหายาใหม่ แล้วนำตัวที่มีแววที่สุดไปทดสอบในผู้ป่วย",
+                                           "sells":  "ความร่วมมือด้านวิจัย: Recursion ใช้ห้องแล็บและ AI ค้นหาแนวทางพัฒนายาให้บริษัทยารายใหญ่ ซึ่งสามารถจ่ายเงินซื้อสิทธิ์นำตัวที่ดีที่สุดไปพัฒนาต่อ บริษัทยังพัฒนายาของตัวเองด้วย แต่ยังไม่มียาที่ได้รับอนุมัติวางขาย",
+                                           "buyers":  "ผู้จ่ายเงินคือบริษัทยารายใหญ่ที่ร่วมวิจัย หลัก ๆ ได้แก่ Sanofi และ Roche รวมถึง Genentech ในเครือ Roche [รายงานความคืบหน้าของบริษัท](https://ir.recursion.com/news-releases/news-release-details/recursion-reports-third-quarter-2026-financial-results-and)",
+                                           "money":  "พันธมิตรจ่ายเงินก้อนแรกเมื่อเริ่มสัญญา และจ่ายเพิ่มเป็นค่า \u0027ไมล์สโตน\u0027 เมื่อโครงการบรรลุเป้าหมายที่ตกลงกันไว้ เช่น เงิน 10 ล้านดอลลาร์จาก Sanofi ในไตรมาส 3 ปี 2026 รายรับแบบนี้จึงขึ้นลงมากในแต่ละไตรมาส และบริษัทยังขาดทุนอยู่ (ขาดทุน 119 ล้านดอลลาร์ในไตรมาสนั้น) โดยอาศัยเงินที่ระดมจากนักลงทุน [รายงานความคืบหน้าของบริษัท](https://ir.recursion.com/news-releases/news-release-details/recursion-reports-third-quarter-2026-financial-results-and)",
+                                           "ai":  "Recursion อยู่ปลายห่วงโซ่ฝั่งการนำ AI ไปใช้งาน โดยใช้ AI แปลงภาพจากห้องแล็บและข้อมูลนับล้านชิ้นให้เป็นการตัดสินใจว่าจะทดสอบยาตัวใด AI จึงเป็นหัวใจของการทำงานทั้งบริษัท ทั้งในโครงการกับพันธมิตรและยาของตัวเอง ตัวอย่างเช่น การใช้ AI วิเคราะห์ภาพเซลล์ช่วยให้บริษัทเลือก REC-4881 มาทดสอบในผู้ป่วยโรคทางพันธุกรรมที่ทำให้เกิดติ่งเนื้อจำนวนมากในลำไส้ [เอกสารนำเสนอผลงานวิจัย](https://ir.recursion.com/static-files/810dcc5d-59a2-44fe-b7c1-58fabcb9268b#page=42)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T02:05:37Z"
+                            },
+                   "SNOW":  {
+                                "aiLevel":  "part",
+                                "en":  {
+                                           "oneLine":  "Stores companies\u0027 business data online so they can study it and build AI tools on it.",
+                                           "sells":  "AI Data Cloud: an online service where companies store, combine and analyze their data, now with built-in AI tools. Professional services: experts who help customers move their data and set things up, a small share of sales.",
+                                           "buyers":  "Thousands of businesses such as banks, retailers and tech firms; 906 customers each spent more than $1 million over the past year. [Quarterly results](https://investors.snowflake.com/financials/quarterly-results/default.aspx)",
+                                           "money":  "Customers mostly pay for the computing power and storage they actually use, often after committing to spend a set amount. So revenue grows when customers run more work, and can slow if they cut back.",
+                                           "ai":  "Snowflake is a platform where companies connect their own data to AI models made by other firms and build AI assistants on top. AI is a fast-growing part of a business that is still mostly about storing and analyzing data. For example, more than 8,500 customer accounts use Snowflake CoWork, an AI assistant that answers staff questions in everyday words, such as which products shoppers return most. [Quarterly results](https://investors.snowflake.com/financials/quarterly-results/default.aspx)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "เก็บข้อมูลธุรกิจของบริษัทต่าง ๆ ไว้บนออนไลน์ ให้วิเคราะห์และนำไปสร้างเครื่องมือ AI ได้",
+                                           "sells":  "AI Data Cloud: บริการออนไลน์ที่บริษัทใช้จัดเก็บ รวบรวม และวิเคราะห์ข้อมูล ซึ่งตอนนี้มีเครื่องมือ AI ในตัว บริการให้คำปรึกษา: ผู้เชี่ยวชาญช่วยลูกค้าย้ายข้อมูลและตั้งค่าระบบ ซึ่งเป็นสัดส่วนเล็กของยอดขาย",
+                                           "buyers":  "ลูกค้าเป็นธุรกิจหลายพันราย เช่น ธนาคาร ผู้ค้าปลีก และบริษัทเทคโนโลยี โดยมี 906 รายที่ใช้จ่ายรายละกว่า 1 ล้านดอลลาร์ในรอบปีที่ผ่านมา [ผลประกอบการรายไตรมาส](https://investors.snowflake.com/financials/quarterly-results/default.aspx)",
+                                           "money":  "ลูกค้าส่วนใหญ่จ่ายตามปริมาณการประมวลผลและพื้นที่จัดเก็บที่ใช้จริง โดยมักตกลงล่วงหน้าว่าจะใช้จ่ายเป็นวงเงินเท่าใด รายได้จึงเพิ่มขึ้นเมื่อลูกค้าใช้งานมากขึ้น และอาจชะลอลงหากลูกค้าลดการใช้งาน",
+                                           "ai":  "Snowflake เป็นแพลตฟอร์มที่บริษัทใช้เชื่อมข้อมูลของตัวเองเข้ากับโมเดล AI ของบริษัทอื่น และสร้างผู้ช่วย AI ต่อยอดขึ้นมา AI เป็นส่วนที่เติบโตเร็วของธุรกิจที่ยังเน้นการจัดเก็บและวิเคราะห์ข้อมูลเป็นหลัก ตัวอย่างเช่น ลูกค้ากว่า 8,500 บัญชีใช้ Snowflake CoWork ผู้ช่วย AI ที่ตอบคำถามของพนักงานด้วยภาษาพูดทั่วไป เช่น สินค้าใดที่ลูกค้าส่งคืนบ่อยที่สุด [ผลประกอบการรายไตรมาส](https://investors.snowflake.com/financials/quarterly-results/default.aspx)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Updated Snowflake\u0027s platform name from Data Cloud to its current official name, AI Data Cloud."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T02:05:37Z"
+                            },
+                   "SOUN":  {
+                                "aiLevel":  "core",
+                                "en":  {
+                                           "oneLine":  "Makes voice AI that takes drive-through orders, answers customer calls and follows drivers\u0027 spoken commands.",
+                                           "sells":  "AI assistants that answer customer-service calls and chats, boosted by its September 2026 purchase of chat-software firm LivePerson. It also sells AI that takes restaurant orders by phone or drive-through, and voice assistants for cars and devices.",
+                                           "buyers":  "Carmakers, device makers, restaurant chains such as White Castle, and companies with customer-service centers. [White Castle partnership](https://www.soundhound.com/newsroom/soundhound-and-white-castle-commit-to-expand-successful-drive-thru-ai-partnership)",
+                                           "money":  "Businesses pay subscriptions or usage fees, such as per request handled, and makers of cars and devices pay a fee for each unit shipped with its software. Sales are growing fast, but the company still loses money: a $46 million loss in the third quarter of 2026. [Quarterly results](https://www.sec.gov/Archives/edgar/data/0001840856/000184085626000025/soun-20261105ex991earnings.htm)",
+                                           "ai":  "SoundHound builds and sells AI products directly to businesses, so AI that understands speech and text is its whole business. At a White Castle drive-through, for example, its assistant listens to a customer\u0027s spoken order and sends it straight to the kitchen.",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "พัฒนา AI สั่งงานด้วยเสียงที่รับออร์เดอร์ไดรฟ์ทรู รับสายลูกค้า และทำตามคำสั่งเสียงของคนขับรถ",
+                                           "sells":  "ผู้ช่วย AI ที่รับสายและตอบแชตลูกค้าแทนศูนย์บริการ ซึ่งขยายตัวขึ้นหลังซื้อกิจการ LivePerson บริษัทซอฟต์แวร์แชตกับลูกค้าในเดือนกันยายน 2026 นอกจากนี้ยังขาย AI รับออร์เดอร์อาหารทางโทรศัพท์และไดรฟ์ทรู รวมถึงผู้ช่วยสั่งงานด้วยเสียงสำหรับรถยนต์และอุปกรณ์ต่าง ๆ",
+                                           "buyers":  "ผู้ผลิตรถยนต์ ผู้ผลิตอุปกรณ์ เครือร้านอาหารอย่าง White Castle และบริษัทที่มีศูนย์บริการลูกค้า [ความร่วมมือกับ White Castle](https://www.soundhound.com/newsroom/soundhound-and-white-castle-commit-to-expand-successful-drive-thru-ai-partnership)",
+                                           "money":  "ธุรกิจจ่ายค่าบริการรายเดือนหรือรายปี หรือจ่ายตามปริมาณการใช้งาน เช่น ต่อจำนวนคำขอที่ระบบจัดการ ส่วนผู้ผลิตรถและอุปกรณ์จ่ายค่าลิขสิทธิ์ตามจำนวนเครื่องที่ติดตั้งซอฟต์แวร์ ยอดขายเติบโตเร็ว แต่บริษัทยังขาดทุน โดยขาดทุน 46 ล้านดอลลาร์ในไตรมาส 3 ปี 2026 [ผลประกอบการรายไตรมาส](https://www.sec.gov/Archives/edgar/data/0001840856/000184085626000025/soun-20261105ex991earnings.htm)",
+                                           "ai":  "SoundHound พัฒนาและขายผลิตภัณฑ์ AI ให้ธุรกิจโดยตรง AI ที่เข้าใจทั้งคำพูดและข้อความจึงเป็นธุรกิจทั้งหมดของบริษัท ตัวอย่างเช่น ที่ไดรฟ์ทรูของ White Castle ผู้ช่วย AI จะฟังลูกค้าสั่งอาหารแล้วส่งรายการเข้าครัวทันที",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T02:05:37Z"
+                            },
+                   "SYM":  {
+                               "aiLevel":  "large",
+                               "en":  {
+                                          "oneLine":  "Builds robot systems that store boxes in warehouses and stack them neatly for delivery to stores.",
+                                          "sells":  "Warehouse systems: robots, storage racks and control software installed in a customer\u0027s distribution center, which make up most of sales. It also sells software support and runs the systems for some customers.",
+                                          "buyers":  "Large retailers and wholesalers; Walmart alone made up about 87% of revenue in fiscal 2026 and about 47% of the $22.3 billion of signed future work at fiscal year-end, before adding a new $6 billion commitment in October 2026. [Annual report](https://ir.symbotic.com/static-files/84f81582-e836-4c1c-8e21-b9cfc9f21065)",
+                                          "money":  "Most revenue comes from building and installing big systems, counted bit by bit as each project moves forward. Software support and contracts to run the systems add smaller recurring fees, and dependence on one customer, Walmart, is very high.",
+                                          "ai":  "Symbotic uses AI as the \u0027brain\u0027 that directs its robots, and sells it as part of a full warehouse system rather than on its own. AI is built into almost everything it sells, but customers pay mainly for the robots and racks. For example, its software works out how to stack different-sized boxes so each store gets a stable load.",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "สร้างระบบหุ่นยนต์ที่เก็บกล่องสินค้าในคลัง และจัดเรียงซ้อนกันอย่างเป็นระเบียบเพื่อส่งไปยังร้านค้า",
+                                          "sells":  "ระบบคลังสินค้า: หุ่นยนต์ ชั้นเก็บสินค้า และซอฟต์แวร์ควบคุมที่ติดตั้งในศูนย์กระจายสินค้าของลูกค้า ซึ่งเป็นรายได้ส่วนใหญ่ บริษัทยังขายบริการดูแลซอฟต์แวร์และรับเดินระบบให้ลูกค้าบางราย",
+                                          "buyers":  "ผู้ค้าปลีกและผู้ค้าส่งรายใหญ่ โดย Walmart เพียงรายเดียวคิดเป็นราว 87% ของรายได้ในปีงบประมาณ 2026 และราว 47% ของงานที่เซ็นสัญญาแล้วรอส่งมอบมูลค่า 22,300 ล้านดอลลาร์ ณ สิ้นปีงบประมาณ ก่อนจะทำข้อตกลงสั่งซื้อเพิ่มอีก 6,000 ล้านดอลลาร์ในเดือนตุลาคม 2026 [รายงานประจำปี](https://ir.symbotic.com/static-files/84f81582-e836-4c1c-8e21-b9cfc9f21065)",
+                                          "money":  "รายได้ส่วนใหญ่มาจากการสร้างและติดตั้งระบบขนาดใหญ่ โดยทยอยรับรู้รายได้ตามความคืบหน้าของแต่ละโครงการ ส่วนบริการดูแลซอฟต์แวร์และสัญญาเดินระบบให้รายได้ต่อเนื่องในสัดส่วนที่เล็กกว่า และบริษัทพึ่งพาลูกค้ารายเดียวคือ Walmart สูงมาก",
+                                          "ai":  "Symbotic ใช้ AI เป็น \u0027สมอง\u0027 ที่สั่งการหุ่นยนต์ และขายรวมเป็นส่วนหนึ่งของระบบคลังสินค้าทั้งชุด ไม่ได้ขายแยก AI จึงฝังอยู่ในแทบทุกสิ่งที่บริษัทขาย แต่ลูกค้าจ่ายเงินหลัก ๆ เพื่อหุ่นยนต์และชั้นเก็บสินค้า ตัวอย่างเช่น ซอฟต์แวร์จะคำนวณว่าควรซ้อนกล่องขนาดต่าง ๆ อย่างไรให้สินค้าที่ส่งถึงแต่ละร้านมั่นคงไม่ล้ม",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+                                              "Clarified in buyers that Walmart\u0027s 47% share of the $22.3 billion backlog was as of fiscal 2026 year-end, before Walmart\u0027s October 2026 $6 billion commitment, and removed the page anchor so the annual report link covers both disclosures."
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-12T02:05:37Z"
+                           },
+                   "TEM":  {
+                               "aiLevel":  "part",
+                               "en":  {
+                                          "oneLine":  "Tests patients\u0027 genes to guide cancer care and helps drug researchers learn from medical records.",
+                                          "sells":  "Tumor tests look for gene changes that can help doctors pick a cancer treatment. Other tests check for inherited disease risk. Tempus also licenses gene and medical data, with names and personal details removed, to drug researchers.",
+                                          "buyers":  "Health insurers and patients pay for tests that doctors order, while drugmakers such as Bristol Myers Squibb pay for data and research tools. [Q3 2026 results](https://www.sec.gov/Archives/edgar/data/0001717115/000119312526442619/tem-ex99_1.htm)",
+                                          "money":  "Tempus earns a fee for each test and signs data deals that run for several years. In the third quarter of 2026, testing brought in about 74% of revenue, and data and software brought in the rest. [Q3 2026 results](https://www.sec.gov/Archives/edgar/data/0001717115/000119312526442619/tem-ex99_1.htm)",
+                                          "ai":  "Tempus uses AI to turn patient records and test results into tools for doctors and drug researchers, but testing is still its biggest business. For example, its TIME software compares a cancer patient\u0027s records with the entry rules of clinical trials (studies of new treatments) and flags possible matches for a nurse to check. [TIME study](https://www.tempus.com/publications/impact-of-the-taylor-cancer-research-center-tcrc-and-tempus-ai-time-partnership-on-clinical-trial-start-up-and-accrual/)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "ตรวจยีนผู้ป่วยเพื่อช่วยแพทย์เลือกวิธีรักษามะเร็ง และช่วยนักวิจัยยาเรียนรู้จากเวชระเบียน",
+                                          "sells":  "บริการตรวจยีนในก้อนมะเร็งช่วยหาความผิดปกติของยีนที่แพทย์ใช้ประกอบการเลือกวิธีรักษา ส่วนการตรวจอีกกลุ่มช่วยประเมินความเสี่ยงโรคที่ถ่ายทอดทางพันธุกรรม นอกจากนี้ Tempus ยังขายสิทธิใช้ข้อมูลพันธุกรรมและเวชระเบียนที่ลบชื่อและข้อมูลส่วนตัวออกแล้วให้นักวิจัยยา",
+                                          "buyers":  "บริษัทประกันสุขภาพและผู้ป่วยจ่ายค่าตรวจตามที่แพทย์สั่ง ส่วนบริษัทยาอย่าง Bristol Myers Squibb จ่ายค่าใช้ข้อมูลและเครื่องมือวิจัย [ผลประกอบการไตรมาส 3 ปี 2026](https://www.sec.gov/Archives/edgar/data/0001717115/000119312526442619/tem-ex99_1.htm)",
+                                          "money":  "Tempus เก็บค่าตรวจเป็นรายครั้ง และทำสัญญาขายสิทธิใช้ข้อมูลที่มีอายุหลายปี ในไตรมาส 3 ปี 2026 ธุรกิจตรวจทำรายได้ราว 74% ของรายได้รวม ส่วนที่เหลือมาจากข้อมูลและซอฟต์แวร์ [ผลประกอบการไตรมาส 3 ปี 2026](https://www.sec.gov/Archives/edgar/data/0001717115/000119312526442619/tem-ex99_1.htm)",
+                                          "ai":  "Tempus ใช้ AI เปลี่ยนเวชระเบียนและผลตรวจของผู้ป่วยให้เป็นเครื่องมือสำหรับแพทย์และนักวิจัยยา แต่ธุรกิจตรวจยังเป็นแหล่งรายได้ใหญ่ที่สุด ตัวอย่างเช่น ซอฟต์แวร์ TIME จะเทียบเวชระเบียนของผู้ป่วยมะเร็งกับเกณฑ์รับผู้เข้าร่วมการทดลองทางคลินิก (การศึกษาวิธีรักษาใหม่) แล้วแจ้งโครงการที่อาจเข้าข่ายให้พยาบาลตรวจสอบ [งานวิจัยเกี่ยวกับ TIME](https://www.tempus.com/publications/impact-of-the-taylor-cancer-research-center-tcrc-and-tempus-ai-time-partnership-on-clinical-trial-start-up-and-accrual/)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-12T02:14:38Z"
+                           },
+                   "TSLA":  {
+                                "aiLevel":  "part",
+                                "en":  {
+                                           "oneLine":  "Makes electric cars and big batteries, and builds AI software that can help drive the car.",
+                                           "sells":  "Model Y and Model 3 are its main electric cars, and Tesla also earns from charging and repairs. Powerwall stores electricity for homes, and Megapack stores it in bulk for the power grid.",
+                                           "buyers":  "Individuals and businesses buy its cars, while homeowners, power companies and energy project developers buy its batteries.",
+                                           "money":  "Most revenue comes from one-off car sales. Tesla also earns from car leases, charging fees, battery sales, and monthly subscription fees for its driving software after ending one-off purchases in most markets in 2026.",
+                                           "ai":  "Full Self-Driving (Supervised) uses AI to steer, speed up and brake, but the driver must keep watching the road. Tesla said about 1.74 million active customers were on paid plans, upfront or monthly, at the end of September 2026, yet car sales still bring in most revenue. Tesla trains this AI on its own large computers, runs a Robotaxi ride service, and is developing Optimus, a human-shaped robot. [Q3 2026 update](https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ผลิตรถยนต์ไฟฟ้าและแบตเตอรี่ขนาดใหญ่ และพัฒนาซอฟต์แวร์ AI ที่ช่วยขับรถ",
+                                           "sells":  "Model Y และ Model 3 เป็นรถยนต์ไฟฟ้ารุ่นหลัก และ Tesla ยังมีรายได้จากบริการชาร์จไฟและซ่อมรถ ส่วน Powerwall เป็นแบตเตอรี่เก็บไฟสำหรับบ้าน และ Megapack เป็นแบตเตอรี่เก็บไฟปริมาณมากสำหรับโครงข่ายไฟฟ้า",
+                                           "buyers":  "ผู้ซื้อรถมีทั้งบุคคลทั่วไปและธุรกิจ ส่วนผู้ซื้อแบตเตอรี่มีทั้งเจ้าของบ้าน บริษัทไฟฟ้า และผู้พัฒนาโครงการพลังงาน",
+                                           "money":  "รายได้ส่วนใหญ่มาจากการขายรถเป็นครั้ง ๆ นอกจากนี้ยังมีรายได้จากการให้เช่ารถ ค่าชาร์จไฟ การขายแบตเตอรี่ และค่าสมาชิกรายเดือนสำหรับซอฟต์แวร์ช่วยขับ หลังยกเลิกการซื้อแบบจ่ายครั้งเดียวในตลาดส่วนใหญ่ในปี 2026",
+                                           "ai":  "Full Self-Driving (Supervised) ใช้ AI บังคับพวงมาลัย เร่งความเร็ว และเบรก แต่ผู้ขับต้องคอยดูถนนตลอดเวลา Tesla รายงานว่า ณ สิ้นเดือนกันยายน 2026 มีลูกค้าที่ใช้งานแบบเสียเงินอยู่ราว 1.74 ล้านราย ทั้งแบบจ่ายครั้งเดียวและรายเดือน แต่รายได้ส่วนใหญ่ยังมาจากการขายรถ Tesla ฝึก AI นี้ด้วยคอมพิวเตอร์ขนาดใหญ่ของตัวเอง ให้บริการรถรับส่ง Robotaxi และกำลังพัฒนา Optimus หุ่นยนต์รูปร่างคล้ายมนุษย์ [รายงานไตรมาส 3 ปี 2026](https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Updated money to reflect that Tesla ended one-off Full Self-Driving purchases in most markets in 2026 and now sells it by monthly subscription there (and removed the Thai claim that buyers can choose either).",
+                                               "Clarified in ai that the 1.74 million figure refers to active paid FSD customers as of September 30, 2026, rather than cumulative buyers."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T02:14:38Z"
+                            },
+                   "ZS":  {
+                              "aiLevel":  "part",
+                              "en":  {
+                                         "oneLine":  "Helps employees use websites and work apps safely, wherever they work.",
+                                         "sells":  "Zscaler Internet Access checks employees\u0027 web traffic for threats such as harmful downloads. Zscaler Private Access checks who is connecting and lets each person open only the company apps they are allowed to use.",
+                                         "buyers":  "Large companies such as Siemens, plus government bodies, pay to protect their staff\u0027s connections. [Siemens case study](https://www.zscaler.com/customers/siemens)",
+                                         "money":  "Almost all revenue comes from subscriptions, with contracts typically lasting one to five years, and no single customer makes up more than 10% of sales. Customers can pay more to add users or extra protections. [Annual report](https://www.sec.gov/Archives/edgar/data/1713683/000171368326000157/zs-20260731.htm)",
+                                         "ai":  "Zscaler uses AI to spot threats and sells tools that let employers control how staff use AI apps. This is one part of a much broader security business. For example, a company can let staff ask ChatGPT questions while blocking uploads of confidential files. [AI security controls](https://www.zscaler.com/products-and-solutions/securing-generative-ai)",
+                                         "layers":  [
+
+                                                    ]
+                                     },
+                              "th":  {
+                                         "oneLine":  "ช่วยให้พนักงานเข้าเว็บไซต์และใช้แอปของบริษัทได้อย่างปลอดภัย ไม่ว่าจะทำงานที่ไหน",
+                                         "sells":  "Zscaler Internet Access ตรวจข้อมูลที่พนักงานรับส่งผ่านเว็บเพื่อหาภัยคุกคาม เช่น ไฟล์ดาวน์โหลดที่เป็นอันตราย ส่วน Zscaler Private Access ตรวจสอบว่าใครกำลังเชื่อมต่อ และเปิดให้แต่ละคนใช้เฉพาะแอปของบริษัทที่ได้รับอนุญาต",
+                                         "buyers":  "บริษัทขนาดใหญ่อย่าง Siemens รวมถึงหน่วยงานภาครัฐ จ่ายค่าบริการเพื่อให้การเชื่อมต่อของพนักงานปลอดภัย [กรณีศึกษา Siemens](https://www.zscaler.com/customers/siemens)",
+                                         "money":  "รายได้เกือบทั้งหมดมาจากค่าสมาชิก โดยสัญญามักมีอายุหนึ่งถึงห้าปี และไม่มีลูกค้ารายใดสร้างรายได้เกิน 10% ของยอดขาย ลูกค้าจ่ายเพิ่มได้เมื่อต้องการเพิ่มจำนวนผู้ใช้หรือบริการป้องกันเสริม [รายงานประจำปี](https://www.sec.gov/Archives/edgar/data/1713683/000171368326000157/zs-20260731.htm)",
+                                         "ai":  "Zscaler ใช้ AI ตรวจจับภัยคุกคาม และขายเครื่องมือที่ช่วยให้องค์กรควบคุมการใช้แอป AI ของพนักงาน ส่วนนี้เป็นเพียงส่วนหนึ่งของธุรกิจความปลอดภัยที่กว้างกว่ามาก ตัวอย่างเช่น บริษัทอาจให้พนักงานถามคำถามใน ChatGPT ได้ แต่ปิดกั้นการอัปโหลดไฟล์ลับ [เครื่องมือควบคุมการใช้ AI](https://www.zscaler.com/products-and-solutions/securing-generative-ai)",
+                                         "layers":  [
+
+                                                    ]
+                                     },
+                              "issues":  [
+
+                                         ],
+                              "checked":  true,
+                              "by":  {
+                                         "draft":  "gpt-6.2-astra",
+                                         "revise":  "claude-opus-5-5",
+                                         "check":  "gemini-4-neon-high"
+                                     },
+                              "at":  "2026-12-12T02:14:38Z"
+                          }
+               }
+}

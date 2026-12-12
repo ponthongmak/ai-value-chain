@@ -1,0 +1,379 @@
+{
+    "sector":  "gpu",
+    "generatedAt":  "2026-12-11T18:53:36Z",
+    "durationSec":  1509,
+    "secPerStock":  151,
+    "tokens":  674560,
+    "complete":  true,
+    "steps":  [
+                  {
+                      "role":  "draft",
+                      "account":  "codex",
+                      "model":  "gpt-6.2-astra",
+                      "sec":  272,
+                      "tokens":  420852,
+                      "calls":  2,
+                      "errors":  [
+
+                                 ]
+                  },
+                  {
+                      "role":  "revise",
+                      "account":  "claude",
+                      "model":  "claude-opus-5-5",
+                      "sec":  240,
+                      "tokens":  253708,
+                      "calls":  2,
+                      "errors":  [
+
+                                 ]
+                  },
+                  {
+                      "role":  "check",
+                      "account":  "antigravity",
+                      "model":  "gemini-4-neon-high",
+                      "sec":  991,
+                      "tokens":  null,
+                      "calls":  4,
+                      "errors":  [
+
+                                 ]
+                  }
+              ],
+    "stocks":  {
+                   "APLD":  {
+                                "aiLevel":  "core",
+                                "en":  {
+                                           "oneLine":  "Builds data centers in the US and rents them to AI and tech companies and bitcoin miners.",
+                                           "sells":  "Its biggest business is renting out data center buildings with power and cooling for AI computers, and fitting out each hall for the tenant. It also houses bitcoin miners\u0027 machines, and its ChronoScale unit rents out AI computing power directly.",
+                                           "buyers":  "CoreWeave, Meta and at least one large cloud company it does not name rent its AI buildings, and bitcoin miners pay to house their machines.",
+                                           "money":  "Tenants sign long leases and pay rent every month. But in the quarter to August 2026, one-off fees for fitting out halls ($183.5M) were much larger than rent ($65.8M), so revenue can jump around while new buildings are finished. [Quarterly results](https://ir.applieddigital.com/news-events/press-releases/detail/163/applied-digital-reports-fiscal-first-quarter-2027-results)",
+                                           "ai":  "It supplies the buildings, power and cooling that AI cloud companies fill with their computers. Housing AI computers brought in about 77% of revenue in the quarter to August 2026, and ChronoScale added about 12% more from AI computing and AI chip sales. For example, CoreWeave runs its AI cloud at Applied Digital\u0027s Polaris Forge 1 campus in North Dakota.",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "สร้างศูนย์ข้อมูลในสหรัฐฯ แล้วให้บริษัท AI บริษัทเทคโนโลยี และผู้ขุดบิตคอยน์เช่า",
+                                           "sells":  "ธุรกิจหลักคือให้เช่าอาคารศูนย์ข้อมูลพร้อมไฟฟ้าและระบบระบายความร้อนสำหรับคอมพิวเตอร์ AI และตกแต่งพื้นที่แต่ละห้องให้พร้อมสำหรับผู้เช่า นอกจากนี้ยังรับวางเครื่องขุดบิตคอยน์ของลูกค้า และมีบริษัทลูกชื่อ ChronoScale ที่ให้เช่ากำลังประมวลผล AI โดยตรง",
+                                           "buyers":  "CoreWeave, Meta และผู้ให้บริการคลาวด์รายใหญ่อีกอย่างน้อยหนึ่งรายที่บริษัทไม่เปิดเผยชื่อเช่าอาคารสำหรับ AI ส่วนผู้ขุดบิตคอยน์จ่ายค่าวางเครื่องขุด",
+                                           "money":  "ผู้เช่าทำสัญญาเช่าระยะยาวและจ่ายค่าเช่าทุกเดือน แต่ในไตรมาสที่สิ้นสุดเดือนสิงหาคม 2026 รายได้ครั้งเดียวจากการตกแต่งพื้นที่ให้ผู้เช่า (183.5 ล้านดอลลาร์) สูงกว่าค่าเช่ามาก (65.8 ล้านดอลลาร์) รายได้จึงอาจขึ้นลงแรงในช่วงที่อาคารใหม่ทยอยสร้างเสร็จ [ผลประกอบการรายไตรมาส](https://ir.applieddigital.com/news-events/press-releases/detail/163/applied-digital-reports-fiscal-first-quarter-2027-results)",
+                                           "ai":  "บริษัทจัดหาอาคาร ไฟฟ้า และระบบระบายความร้อน ให้บริษัทคลาวด์ AI นำคอมพิวเตอร์ของตัวเองเข้ามาติดตั้ง ในไตรมาสที่สิ้นสุดเดือนสิงหาคม 2026 การให้เช่าพื้นที่สำหรับคอมพิวเตอร์ AI ทำรายได้ราว 77% ของรายได้รวม และ ChronoScale เพิ่มอีกราว 12% จากการให้เช่ากำลังประมวลผล AI และการขายชิป AI ตัวอย่างเช่น CoreWeave ใช้ศูนย์ Polaris Forge 1 ของ Applied Digital ในรัฐนอร์ทดาโคตาเดินระบบคลาวด์ AI",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Broadened oneLine from North Dakota to the US and included tech companies, as Applied Digital is also building a major Louisiana campus for Meta.",
+                                               "Updated buyers to name Meta (disclosed in a December 2026 SEC filing as the Delta Forge 1 tenant) alongside CoreWeave and at least one unnamed cloud company, and removed the October results link that did not name Meta.",
+                                               "Clarified in ai that ChronoScale\u0027s 12% revenue share included AI chip hardware sales alongside AI computing."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-11T18:42:18Z"
+                            },
+                   "CIFR":  {
+                                "aiLevel":  "part",
+                                "en":  {
+                                           "oneLine":  "Mines bitcoin in Texas and is turning its sites into data centers rented to AI companies.",
+                                           "sells":  "Bitcoin mining: running its own computers to process bitcoin transactions and earn new bitcoin as a reward. Data center leases: renting out buildings with power and cooling where tenants run their AI computers.",
+                                           "buyers":  "Data center tenants include Amazon Web Services and Fluidstack, an AI cloud company whose rent Google has partly guaranteed. [Company announcement](https://investors.cipherdigital.com/news-releases/news-release-details/cipher-mining-provides-third-quarter-2025-business-update)",
+                                           "money":  "Mining income rises and falls with the price of bitcoin and how much it mines. Leases bring steady monthly rent for many years, but most of that rent only starts once new halls are finished.",
+                                           "ai":  "It supplies data center space, power and cooling to cloud and AI companies. AI leasing is still small: about 22% of revenue in the quarter to September 2026, its first quarter of rent, with bitcoin mining bringing in the rest. For example, at its Black Pearl site in Texas it handed over the first space in August 2026, two months early. [Quarterly filing](https://www.sec.gov/Archives/edgar/data/1819989/000181998926000050/cifr-20260930.htm)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ขุดบิตคอยน์ในรัฐเท็กซัส และกำลังเปลี่ยนพื้นที่เหล่านั้นเป็นศูนย์ข้อมูลให้บริษัท AI เช่า",
+                                           "sells":  "ธุรกิจขุดบิตคอยน์ คือใช้คอมพิวเตอร์ของตัวเองประมวลผลธุรกรรมบิตคอยน์ แล้วได้บิตคอยน์ใหม่เป็นผลตอบแทน ส่วนธุรกิจให้เช่าศูนย์ข้อมูล คือให้เช่าอาคารพร้อมไฟฟ้าและระบบระบายความร้อนให้ผู้เช่านำคอมพิวเตอร์ AI มาติดตั้ง",
+                                           "buyers":  "ผู้เช่าศูนย์ข้อมูลมีทั้ง Amazon Web Services และ Fluidstack บริษัทคลาวด์ AI ที่มี Google ช่วยค้ำประกันค่าเช่าบางส่วน [ประกาศบริษัท](https://investors.cipherdigital.com/news-releases/news-release-details/cipher-mining-provides-third-quarter-2025-business-update)",
+                                           "money":  "รายได้จากการขุดขึ้นลงตามราคาบิตคอยน์และปริมาณที่ขุดได้ ส่วนสัญญาเช่าสร้างรายได้ค่าเช่าที่สม่ำเสมอทุกเดือนไปอีกหลายปี แต่ค่าเช่าส่วนใหญ่จะเริ่มเข้ามาก็ต่อเมื่อพื้นที่ใหม่สร้างเสร็จ",
+                                           "ai":  "บริษัทจัดหาพื้นที่ศูนย์ข้อมูล ไฟฟ้า และระบบระบายความร้อนให้บริษัทคลาวด์และบริษัท AI ปัจจุบันรายได้ส่วนนี้ยังมีสัดส่วนน้อย คือราว 22% ของรายได้ในไตรมาสที่สิ้นสุดเดือนกันยายน 2026 ซึ่งเป็นไตรมาสแรกที่มีค่าเช่า ส่วนที่เหลือมาจากการขุดบิตคอยน์ ตัวอย่างเช่น ที่โครงการ Black Pearl ในรัฐเท็กซัส บริษัทส่งมอบพื้นที่ชุดแรกในเดือนสิงหาคม 2026 เร็วกว่ากำหนดสองเดือน [รายงานรายไตรมาส](https://www.sec.gov/Archives/edgar/data/1819989/000181998926000050/cifr-20260930.htm)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-11T18:42:18Z"
+                            },
+                   "CORZ":  {
+                                "aiLevel":  "core",
+                                "en":  {
+                                           "oneLine":  "Turns old bitcoin mining sites into data centers that power and cool AI computers for CoreWeave and AMD.",
+                                           "sells":  "Colocation: renting out space with electricity and cooling where a customer installs its own AI computers. It is winding down two smaller businesses: mining bitcoin for itself and housing other people\u0027s mining machines.",
+                                           "buyers":  "CoreWeave, a company that rents out AI computing power, is by far its biggest paying customer today, while chipmaker AMD signed long-term leases starting in 2027 and a few bitcoin miners still house machines. [Quarterly filing](https://investors.corescientific.com/sec-filings/all-sec-filings/content/0001839341-26-000030/core-20260930.htm)",
+                                           "money":  "CoreWeave pays recurring fees under long contracts, and the bill grows as more space is finished and handed over. A beginner should note that this single customer still brings in most of the money today, until leases with AMD start paying in 2027.",
+                                           "ai":  "It supplies buildings, power and cooling for AI computers. In the quarter to September 2026, this work brought in about 92% of revenue ($215M of $233M). For example, at its Denton site in Texas it runs the power and cooling for CoreWeave\u0027s AI computers. [Quarterly presentation](https://investors.corescientific.com/sec-filings/all-sec-filings/content/0001839341-26-000028/q3fy26earningsdeckvfinal.htm)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "เปลี่ยนเหมืองขุดบิตคอยน์เดิมเป็นศูนย์ข้อมูลที่จ่ายไฟและระบายความร้อนให้คอมพิวเตอร์ AI ของ CoreWeave และ AMD",
+                                           "sells":  "ธุรกิจหลักคือบริการโคโลเคชัน (colocation) หรือการให้เช่าพื้นที่พร้อมไฟฟ้าและระบบระบายความร้อน ให้ลูกค้านำคอมพิวเตอร์ AI ของตัวเองมาติดตั้ง บริษัทกำลังทยอยปิดธุรกิจขนาดเล็กอีกสองส่วน คือการขุดบิตคอยน์เอง และการรับวางเครื่องขุดให้ผู้อื่น",
+                                           "buyers":  "CoreWeave บริษัทที่ให้เช่ากำลังประมวลผล AI เป็นลูกค้าที่จ่ายเงินรายใหญ่ที่สุดในปัจจุบัน ขณะที่ผู้ผลิตชิปอย่าง AMD ทำสัญญาเช่าระยะยาวที่จะเริ่มในปี 2027 และยังมีผู้ขุดบิตคอยน์ไม่กี่รายที่วางเครื่องขุดอยู่ [รายงานรายไตรมาส](https://investors.corescientific.com/sec-filings/all-sec-filings/content/0001839341-26-000030/core-20260930.htm)",
+                                           "money":  "CoreWeave จ่ายค่าบริการเป็นงวดตามสัญญาระยะยาว และยอดเรียกเก็บจะเพิ่มขึ้นเมื่อบริษัทสร้างพื้นที่เสร็จและส่งมอบได้มากขึ้น สิ่งที่นักลงทุนมือใหม่ควรรู้คือ ปัจจุบันรายได้ส่วนใหญ่ยังมาจากลูกค้ารายเดียวนี้ จนกว่าสัญญาเช่ากับ AMD จะเริ่มรับรู้รายได้ในปี 2027",
+                                           "ai":  "บริษัทจัดหาอาคาร ไฟฟ้า และระบบระบายความร้อนสำหรับคอมพิวเตอร์ AI ในไตรมาสที่สิ้นสุดเดือนกันยายน 2026 ธุรกิจนี้ทำรายได้ราว 92% ของรายได้รวม (215 ล้านดอลลาร์ จาก 233 ล้านดอลลาร์) ตัวอย่างเช่น ที่ศูนย์ในเมืองเดนตัน รัฐเท็กซัส บริษัทดูแลระบบไฟฟ้าและระบบระบายความร้อนให้คอมพิวเตอร์ AI ของ CoreWeave [เอกสารนำเสนอผลประกอบการ](https://investors.corescientific.com/sec-filings/all-sec-filings/content/0001839341-26-000028/q3fy26earningsdeckvfinal.htm)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Added AMD alongside CoreWeave in oneLine to reflect the July 2026 15-year colocation agreement with AMD.",
+                                               "Added AMD\u0027s long-term leases starting in 2027 to buyers while noting that CoreWeave remains the largest paying customer today.",
+                                               "Clarified in money that CoreWeave brings in most revenue today until the AMD leases begin paying in 2027."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-11T18:42:18Z"
+                            },
+                   "CRWV":  {
+                                "aiLevel":  "core",
+                                "en":  {
+                                           "oneLine":  "Rents out powerful AI computers over the internet to companies that build and run AI.",
+                                           "sells":  "GPU cloud: renting access to large groups of computers built with NVIDIA GPUs, the chips that do the heavy maths for AI. It also sells data storage and software that helps customers run AI work across thousands of chips.",
+                                           "buyers":  "AI labs such as OpenAI and large tech companies such as Microsoft and Meta rent its computing power. [Investor results](https://investors.coreweave.com/financials/quarterly-results/)",
+                                           "money":  "Most revenue comes from contracts in which customers reserve computing power for several years, and a few big customers bring in much of it. It is still losing money ($709M net loss in the quarter to September 2026) and owed about $47B of debt, mostly taken on to buy chips and build data centers. [Investor results](https://investors.coreweave.com/financials/quarterly-results/)",
+                                           "ai":  "It buys AI chips and servers, puts them in data centers, and rents the computing power to companies building AI. AI is essentially its whole business. For example, OpenAI uses CoreWeave\u0027s cloud to train its models and to run them when users ask questions.",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ให้บริษัทต่าง ๆ เช่าคอมพิวเตอร์ AI กำลังสูงผ่านอินเทอร์เน็ต เพื่อสร้างและใช้งาน AI",
+                                           "sells":  "ธุรกิจหลักคือคลาวด์ GPU หรือการให้เช่าใช้คอมพิวเตอร์จำนวนมากที่ติดตั้ง GPU ของ NVIDIA ซึ่งเป็นชิปที่รับงานคำนวณหนัก ๆ ของ AI นอกจากนี้ยังขายพื้นที่เก็บข้อมูล และซอฟต์แวร์ที่ช่วยให้ลูกค้ากระจายงาน AI ไปยังชิปนับพันตัว",
+                                           "buyers":  "ลูกค้าที่เช่ากำลังประมวลผลมีทั้งบริษัทพัฒนา AI อย่าง OpenAI และบริษัทเทคโนโลยีขนาดใหญ่อย่าง Microsoft และ Meta [ผลประกอบการบริษัท](https://investors.coreweave.com/financials/quarterly-results/)",
+                                           "money":  "รายได้ส่วนใหญ่มาจากสัญญาที่ลูกค้าจองกำลังประมวลผลล่วงหน้าหลายปี และลูกค้ารายใหญ่เพียงไม่กี่รายสร้างรายได้เป็นสัดส่วนสูง บริษัทยังขาดทุนอยู่ (ขาดทุนสุทธิ 709 ล้านดอลลาร์ในไตรมาสที่สิ้นสุดเดือนกันยายน 2026) และมีหนี้ราว 47,000 ล้านดอลลาร์ ซึ่งส่วนใหญ่กู้มาซื้อชิปและสร้างศูนย์ข้อมูล [ผลประกอบการบริษัท](https://investors.coreweave.com/financials/quarterly-results/)",
+                                           "ai":  "บริษัทซื้อชิปและเซิร์ฟเวอร์ AI มาติดตั้งในศูนย์ข้อมูล แล้วให้บริษัทที่พัฒนา AI เช่ากำลังประมวลผล ธุรกิจแทบทั้งหมดจึงเกี่ยวกับ AI ตัวอย่างเช่น OpenAI ใช้คลาวด์ของ CoreWeave ฝึกโมเดล และใช้รันโมเดลเพื่อตอบคำถามของผู้ใช้",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-11T18:42:18Z"
+                            },
+                   "DLR":  {
+                               "aiLevel":  "part",
+                               "en":  {
+                                          "oneLine":  "Rents out space in its data centers around the world, where companies keep and connect their computers.",
+                                          "sells":  "It leases whole data halls to cloud giants and large firms, and smaller shared spaces (colocation) to many companies in one building. It also sells interconnection: direct cable links that let customers swap data with each other and with cloud providers.",
+                                          "buyers":  "Cloud providers such as Oracle, big companies such as JPMorgan Chase, and internet and network firms rent space and connections. [Customer breakdown](https://investor.digitalrealty.com/static-files/a1b4b805-5d45-4b5d-add6-e75f995fe809#page=24)",
+                                          "money":  "Almost all revenue is recurring rent under multi-year leases for space with power and cooling, plus monthly fees for connections. It is a REIT, a property company that must pay out most of its taxable profit as dividends.",
+                                          "ai":  "It supplies buildings, power and cooling that cloud and AI companies fill with their computers. AI is one source of demand among several, next to cloud services and everyday business computing. For example, its Singapore lab lets customers test liquid cooling for tightly packed AI computers. [Singapore lab announcement](https://www.digitalrealty.com/about/newsroom/press-releases/3404269/digital-realty-innovation-lab-dril-launches-in-singapore-enabling-asia-pacific-enterprises-to-validate-and-scale-ai-ready-infrastructure)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "ให้เช่าพื้นที่ในศูนย์ข้อมูลทั่วโลก ให้บริษัทต่าง ๆ วางคอมพิวเตอร์และเชื่อมต่อเครือข่าย",
+                                          "sells":  "บริษัทให้ผู้ให้บริการคลาวด์รายใหญ่และบริษัทขนาดใหญ่เช่าพื้นที่ศูนย์ข้อมูลทั้งห้อง และแบ่งพื้นที่ขนาดเล็กให้หลายบริษัทเช่าร่วมกันในอาคารเดียว (colocation) นอกจากนี้ยังขายบริการเชื่อมต่อ (interconnection) คือสายเชื่อมตรงที่ให้ลูกค้าแลกเปลี่ยนข้อมูลกันเองและกับผู้ให้บริการคลาวด์",
+                                          "buyers":  "ผู้เช่าพื้นที่และผู้ใช้บริการเชื่อมต่อมีทั้งผู้ให้บริการคลาวด์อย่าง Oracle บริษัทขนาดใหญ่อย่าง JPMorgan Chase รวมถึงบริษัทอินเทอร์เน็ตและผู้ให้บริการเครือข่าย [ข้อมูลลูกค้า](https://investor.digitalrealty.com/static-files/a1b4b805-5d45-4b5d-add6-e75f995fe809#page=24)",
+                                          "money":  "รายได้เกือบทั้งหมดเป็นค่าเช่าที่เก็บเป็นประจำตามสัญญาเช่าหลายปี สำหรับพื้นที่พร้อมไฟฟ้าและระบบระบายความร้อน บวกค่าบริการเชื่อมต่อรายเดือน บริษัทเป็น REIT หรือกองทรัสต์อสังหาริมทรัพย์ ที่ต้องจ่ายกำไรส่วนใหญ่ที่ต้องเสียภาษีออกเป็นเงินปันผล",
+                                          "ai":  "บริษัทจัดหาอาคาร ไฟฟ้า และระบบระบายความร้อน ให้บริษัทคลาวด์และบริษัท AI นำคอมพิวเตอร์ของตัวเองเข้ามาติดตั้ง AI เป็นหนึ่งในหลายแหล่งความต้องการ ควบคู่กับบริการคลาวด์และงานคอมพิวเตอร์ทั่วไปของธุรกิจ ตัวอย่างเช่น ห้องทดสอบของบริษัทในสิงคโปร์เปิดให้ลูกค้าทดลองระบบหล่อเย็นด้วยของเหลว สำหรับคอมพิวเตอร์ AI ที่วางชิดกันหนาแน่น [ประกาศเปิดห้องทดสอบในสิงคโปร์](https://www.digitalrealty.com/about/newsroom/press-releases/3404269/digital-realty-innovation-lab-dril-launches-in-singapore-enabling-asia-pacific-enterprises-to-validate-and-scale-ai-ready-infrastructure)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+                                              "Changed Thai ai phrasing from \u0027merely one source\u0027 to \u0027one of several sources\u0027 to match the English without downplaying AI demand."
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-11T18:42:18Z"
+                           },
+                   "EQIX":  {
+                                "aiLevel":  "part",
+                                "en":  {
+                                           "oneLine":  "Rents space where companies keep their computers and connect them directly to clouds and other networks.",
+                                           "sells":  "Colocation: renting secure space with electricity and cooling where customers put their own computers. Interconnection: private cables and online links (Equinix Fabric) that connect customers to each other and to clouds.",
+                                           "buyers":  "Cloud providers such as Nebius, telecom companies, banks and other businesses that need fast, reliable connections.",
+                                           "money":  "Most revenue comes from recurring monthly fees for space, power and connections, usually under multi-year contracts. No single customer is large: the biggest made up about 2% of recurring revenue in the September 2026 quarter. [Quarterly filing](https://investor.equinix.com/sec-filings/all-sec-filings/content/0001101239-26-000180/eqix-20260930.htm)",
+                                           "ai":  "Equinix supplies the buildings and network links where AI computers are placed and connected. AI is a growing source of demand, but most of the business still serves everyday cloud and network needs. For example, Nebius runs NVIDIA AI chips in an Equinix data center near Paris to serve European customers. [Nebius case study](https://www.equinix.com/insights/case-studies/nebius)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ให้เช่าพื้นที่วางคอมพิวเตอร์ ที่บริษัทต่าง ๆ เชื่อมต่อกับคลาวด์และเครือข่ายอื่นได้โดยตรง",
+                                           "sells":  "บริการ Colocation คือให้เช่าพื้นที่ที่ปลอดภัย พร้อมไฟฟ้าและระบบระบายความร้อน ให้ลูกค้านำคอมพิวเตอร์ของตัวเองมาวาง ส่วนบริการ Interconnection คือสายเชื่อมต่อส่วนตัวและการเชื่อมต่อแบบออนไลน์ (Equinix Fabric) ที่เชื่อมลูกค้าเข้าหากันและเข้ากับคลาวด์",
+                                           "buyers":  "ผู้ให้บริการคลาวด์อย่าง Nebius บริษัทโทรคมนาคม ธนาคาร และธุรกิจอื่น ๆ ที่ต้องการการเชื่อมต่อที่รวดเร็วและเสถียร",
+                                           "money":  "รายได้ส่วนใหญ่เป็นค่าบริการรายเดือนสำหรับพื้นที่ ไฟฟ้า และการเชื่อมต่อ ซึ่งมักทำสัญญาหลายปี ลูกค้าไม่กระจุกตัว โดยลูกค้ารายใหญ่ที่สุดคิดเป็นราว 2% ของรายได้ประจำในไตรมาสสิ้นสุดเดือนกันยายน 2026 [รายงานรายไตรมาส](https://investor.equinix.com/sec-filings/all-sec-filings/content/0001101239-26-000180/eqix-20260930.htm)",
+                                           "ai":  "Equinix เป็นผู้จัดหาอาคารและเครือข่ายสำหรับวางและเชื่อมต่อคอมพิวเตอร์ AI ความต้องการจาก AI กำลังเพิ่มขึ้น แต่ธุรกิจส่วนใหญ่ยังมาจากงานคลาวด์และเครือข่ายทั่วไป ตัวอย่างเช่น Nebius ใช้ศูนย์ข้อมูลของ Equinix ใกล้กรุงปารีส ติดตั้งชิป AI ของ NVIDIA เพื่อให้บริการลูกค้าในยุโรป [กรณีศึกษา Nebius](https://www.equinix.com/insights/case-studies/nebius)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-11T18:53:36Z"
+                            },
+                   "IREN":  {
+                                "aiLevel":  "core",
+                                "en":  {
+                                           "oneLine":  "Rents powerful computers to AI companies from its own data centers, and still mines some bitcoin.",
+                                           "sells":  "AI cloud: renting computers with GPUs, chips that do the heavy maths for AI, either as an online service or under multi-year leases. Bitcoin mining: using its own machines to help process bitcoin transactions in return for new bitcoin, a business IREN plans to largely exit by the end of 2026.",
+                                           "buyers":  "Microsoft is its biggest named customer, along with AI companies such as Together AI, Perplexity and Fluidstack. [Contracts announcement](https://iren.gcs-web.com/news-releases/news-release-details/iren-signs-28bn-new-customer-contracts-leading-ai-developers)",
+                                           "money":  "AI customers pay recurring fees under contracts that average about four years, and some pay part upfront. IREN is spending heavily to build capacity and still reported a loss in the September 2026 quarter; mining income rises and falls with the bitcoin price.",
+                                           "ai":  "IREN owns the land, power and buildings and fills them with GPUs that AI companies rent. AI cloud brought in $200 million of its $228 million revenue in the September 2026 quarter. In that quarter its Horizon 1 data center began supplying computing power to Microsoft. [Quarterly results](https://iren.gcs-web.com/news-releases/news-release-details/iren-reports-q1-fy27-results)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ให้บริษัท AI เช่าคอมพิวเตอร์กำลังสูงจากศูนย์ข้อมูลของตัวเอง และยังขุดบิตคอยน์อยู่บ้าง",
+                                           "sells":  "ธุรกิจคลาวด์ AI คือให้เช่าคอมพิวเตอร์ที่มี GPU หรือชิปที่ทำงานคำนวณหนัก ๆ ให้ AI ทั้งแบบบริการออนไลน์และแบบสัญญาเช่าหลายปี ส่วนธุรกิจขุดบิตคอยน์คือใช้เครื่องของบริษัทช่วยประมวลผลธุรกรรมบิตคอยน์ เพื่อรับบิตคอยน์ใหม่เป็นผลตอบแทน ซึ่งเป็นธุรกิจที่ IREN มีแผนทยอยเลิกทำส่วนใหญ่ภายในสิ้นปี 2026",
+                                           "buyers":  "Microsoft เป็นลูกค้ารายใหญ่ที่สุดที่เปิดเผยชื่อ นอกจากนี้ยังมีบริษัท AI อย่าง Together AI, Perplexity และ Fluidstack [ประกาศสัญญาลูกค้า](https://iren.gcs-web.com/news-releases/news-release-details/iren-signs-28bn-new-customer-contracts-leading-ai-developers)",
+                                           "money":  "ลูกค้า AI จ่ายค่าบริการเป็นงวดตามสัญญาที่มีอายุเฉลี่ยราว 4 ปี และบางรายจ่ายล่วงหน้าบางส่วน บริษัทกำลังลงทุนก่อสร้างอย่างหนักและยังขาดทุนในไตรมาสสิ้นสุดเดือนกันยายน 2026 ส่วนรายได้จากการขุดขึ้นลงตามราคาบิตคอยน์",
+                                           "ai":  "IREN เป็นเจ้าของที่ดิน แหล่งไฟฟ้า และอาคาร แล้วติดตั้ง GPU ให้บริษัท AI เช่าใช้ ในไตรมาสสิ้นสุดเดือนกันยายน 2026 คลาวด์ AI ทำรายได้ 200 ล้านดอลลาร์ จากรายได้รวม 228 ล้านดอลลาร์ และในไตรมาสเดียวกัน ศูนย์ข้อมูล Horizon 1 เริ่มให้บริการกำลังประมวลผลแก่ Microsoft [ผลประกอบการรายไตรมาส](https://iren.gcs-web.com/news-releases/news-release-details/iren-reports-q1-fy27-results)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Noted in sells that IREN plans to largely exit bitcoin mining by the end of 2026."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-11T18:53:36Z"
+                            },
+                   "IRM":  {
+                               "aiLevel":  "small",
+                               "en":  {
+                                          "oneLine":  "Stores companies’ paper records, scans documents into digital files and rents space for computers.",
+                                          "sells":  "Records management: storing, retrieving, scanning and securely destroying documents. Data centers: renting space with power and cooling for computers. It also wipes data from old IT equipment before reselling or recycling it.",
+                                          "buyers":  "Banks, hospitals, law firms and government agencies use its records services, while cloud and network companies such as Akamai rent data center space. [Akamai customer story](https://www.ironmountain.com/data-centers/services/green-power-pass)",
+                                          "money":  "Customers pay recurring fees to store boxes or rent data center space, which gives steady income. Extra work such as retrieving files, scanning or shredding is charged separately.",
+                                          "ai":  "Iron Mountain’s link to AI is its data center business, which rents space and power to large cloud companies running AI and other computing. Data centers made up about 14% of group revenue in the September 2026 quarter, so most of the company still has nothing to do with AI. In that quarter it signed leases for about 102 megawatts, a measure of how much power the computers can draw. [Quarterly results](https://www.sec.gov/Archives/edgar/data/0001020569/000102056926000081/q32026earningspressrelea.htm)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "รับฝากเอกสารขององค์กร สแกนเอกสารเป็นไฟล์ดิจิทัล และให้เช่าพื้นที่วางคอมพิวเตอร์",
+                                          "sells":  "ธุรกิจจัดการเอกสาร คือรับฝาก ค้นคืน สแกน และทำลายเอกสารอย่างปลอดภัย ธุรกิจศูนย์ข้อมูล คือให้เช่าพื้นที่พร้อมไฟฟ้าและระบบระบายความร้อนสำหรับวางคอมพิวเตอร์ นอกจากนี้ยังรับลบข้อมูลในอุปกรณ์ไอทีเก่าก่อนนำไปขายต่อหรือรีไซเคิล",
+                                          "buyers":  "ธนาคาร โรงพยาบาล สำนักงานกฎหมาย และหน่วยงานรัฐใช้บริการจัดการเอกสาร ส่วนบริษัทคลาวด์และเครือข่ายอย่าง Akamai เช่าพื้นที่ในศูนย์ข้อมูล [กรณีศึกษา Akamai](https://www.ironmountain.com/data-centers/services/green-power-pass)",
+                                          "money":  "ลูกค้าจ่ายค่าฝากกล่องเอกสารหรือค่าเช่าพื้นที่ศูนย์ข้อมูลเป็นงวด ทำให้มีรายได้สม่ำเสมอ ส่วนงานเพิ่มเติมอย่างการค้นคืนแฟ้ม สแกน หรือทำลายเอกสาร จะคิดค่าบริการแยก",
+                                          "ai":  "Iron Mountain เกี่ยวข้องกับ AI ผ่านธุรกิจศูนย์ข้อมูล ซึ่งให้บริษัทคลาวด์รายใหญ่เช่าพื้นที่และไฟฟ้าเพื่อรันงาน AI และงานประมวลผลอื่น ๆ ในไตรมาสสิ้นสุดเดือนกันยายน 2026 ศูนย์ข้อมูลคิดเป็นราว 14% ของรายได้ทั้งกลุ่ม ธุรกิจส่วนใหญ่จึงยังไม่เกี่ยวกับ AI ในไตรมาสเดียวกัน บริษัทเซ็นสัญญาเช่าใหม่ราว 102 เมกะวัตต์ ซึ่งเป็นหน่วยวัดว่าคอมพิวเตอร์ใช้ไฟได้มากแค่ไหน [ผลประกอบการรายไตรมาส](https://www.sec.gov/Archives/edgar/data/0001020569/000102056926000081/q32026earningspressrelea.htm)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-11T18:53:36Z"
+                           },
+                   "NBIS":  {
+                                "aiLevel":  "core",
+                                "en":  {
+                                           "oneLine":  "Rents powerful computers over the internet and gives developers tools to build and run AI.",
+                                           "sells":  "AI cloud: renting large groups of computers with GPUs, chips that do the heavy maths for AI, plus storage for customers’ data. Token Factory: a service that lets developers plug ready-made AI models into their apps.",
+                                           "buyers":  "AI developers, startups and large tech companies, with Microsoft and Meta as the biggest named customers. [Shareholder letter](https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm)",
+                                           "money":  "Customers pay for what they use, or reserve computing power under contracts lasting years. A few giant deals with Microsoft and Meta make up much of its future revenue, and it is spending very heavily to build data centers.",
+                                           "ai":  "Nebius is an AI company through and through: AI cloud brought in about 99% of its revenue in the September 2026 quarter. It rents out the computing power that others use to train and run AI models. For example, an app maker can send a question to a model through Token Factory and get an answer back without running any computers itself. [Quarterly update](https://assets.nebius.com/assets/5bc733ff-bed7-415c-af10-74ce7881a764/Nebius-SHL-2026-Q3.pdf)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ให้เช่าคอมพิวเตอร์กำลังสูงผ่านอินเทอร์เน็ต พร้อมเครื่องมือให้นักพัฒนาสร้างและใช้งาน AI",
+                                           "sells":  "ธุรกิจคลาวด์ AI คือให้เช่ากลุ่มคอมพิวเตอร์ขนาดใหญ่ที่มี GPU หรือชิปที่ทำงานคำนวณหนัก ๆ ให้ AI พร้อมพื้นที่เก็บข้อมูล ส่วน Token Factory เป็นบริการที่ให้นักพัฒนานำโมเดล AI สำเร็จรูปไปใช้ในแอปของตัวเองได้",
+                                           "buyers":  "นักพัฒนา AI สตาร์ทอัพ และบริษัทเทคโนโลยีรายใหญ่ โดยมี Microsoft และ Meta เป็นลูกค้ารายใหญ่ที่สุดที่เปิดเผยชื่อ [จดหมายถึงผู้ถือหุ้น](https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm)",
+                                           "money":  "ลูกค้าจ่ายตามการใช้งานจริง หรือทำสัญญาจองกำลังประมวลผลยาวหลายปี ดีลขนาดใหญ่กับ Microsoft และ Meta เพียงไม่กี่ดีลคิดเป็นสัดส่วนสูงของรายได้ในอนาคต และบริษัทกำลังใช้เงินลงทุนสร้างศูนย์ข้อมูลจำนวนมหาศาล",
+                                           "ai":  "Nebius เป็นบริษัท AI เต็มตัว โดยคลาวด์ AI ทำรายได้ราว 99% ของรายได้ทั้งหมดในไตรมาสสิ้นสุดเดือนกันยายน 2026 บริษัทให้เช่ากำลังประมวลผลที่ผู้อื่นใช้ฝึกและรันโมเดล AI ตัวอย่างเช่น ผู้พัฒนาแอปส่งคำถามให้โมเดลผ่าน Token Factory แล้วได้คำตอบกลับมา โดยไม่ต้องดูแลคอมพิวเตอร์เองเลย [รายงานรายไตรมาส](https://assets.nebius.com/assets/5bc733ff-bed7-415c-af10-74ce7881a764/Nebius-SHL-2026-Q3.pdf)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-11T18:53:36Z"
+                            },
+                   "WULF":  {
+                                "aiLevel":  "core",
+                                "en":  {
+                                           "oneLine":  "Rents out buildings with power and cooling for AI computers, and still mines some bitcoin.",
+                                           "sells":  "Data center leasing: renting buildings that supply power and cooling for customers’ own AI computers, mainly at its Lake Mariner site in New York. Bitcoin mining: using its own machines to process bitcoin transactions in return for new bitcoin.",
+                                           "buyers":  "AI cloud companies Fluidstack and Core42 rent space at Lake Mariner, and Anthropic, the maker of Claude, signed a 20-year lease for a new campus in Kentucky. [Quarterly results](https://www.sec.gov/Archives/edgar/data/0001083301/000162828026071306/a_wulfearningsreleaseq32026.htm)",
+                                           "money":  "A handful of large tenants pay rent under long leases of 10 years or more, so a few customers make up most income. Its day-to-day business still ran at an operating loss in the September 2026 quarter while it builds new sites; mining income moves with the bitcoin price.",
+                                           "ai":  "TeraWulf supplies the buildings, electricity and cooling that AI cloud companies need to run their chips. Leasing for high-performance computing, mostly AI, made up about 83% of revenue in the September 2026 quarter. For example, Fluidstack runs AI computers in TeraWulf’s Lake Mariner buildings. [Quarterly filing](https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-071671/wulf-20260930.htm)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ให้เช่าอาคารพร้อมไฟฟ้าและระบบระบายความร้อนสำหรับคอมพิวเตอร์ AI และยังขุดบิตคอยน์อยู่บ้าง",
+                                           "sells":  "ธุรกิจให้เช่าศูนย์ข้อมูล คือให้เช่าอาคารที่มีไฟฟ้าและระบบระบายความร้อนสำหรับคอมพิวเตอร์ AI ของลูกค้า ส่วนใหญ่อยู่ที่ Lake Mariner ในรัฐนิวยอร์ก ส่วนธุรกิจขุดบิตคอยน์ คือใช้เครื่องของบริษัทประมวลผลธุรกรรมบิตคอยน์ เพื่อรับบิตคอยน์ใหม่เป็นผลตอบแทน",
+                                           "buyers":  "บริษัทคลาวด์ AI อย่าง Fluidstack และ Core42 เช่าพื้นที่ที่ Lake Mariner ส่วน Anthropic ผู้พัฒนา Claude ได้เซ็นสัญญาเช่า 20 ปีสำหรับศูนย์ข้อมูลแห่งใหม่ในรัฐเคนทักกี [ผลประกอบการรายไตรมาส](https://www.sec.gov/Archives/edgar/data/0001083301/000162828026071306/a_wulfearningsreleaseq32026.htm)",
+                                           "money":  "ผู้เช่ารายใหญ่ไม่กี่รายจ่ายค่าเช่าตามสัญญาระยะยาว 10 ปีขึ้นไป รายได้ส่วนใหญ่จึงมาจากลูกค้าเพียงไม่กี่ราย ในไตรมาสสิ้นสุดเดือนกันยายน 2026 ธุรกิจหลักยังขาดทุนจากการดำเนินงานระหว่างที่สร้างศูนย์ใหม่ ส่วนรายได้จากการขุดขึ้นลงตามราคาบิตคอยน์",
+                                           "ai":  "TeraWulf จัดหาอาคาร ไฟฟ้า และระบบระบายความร้อนที่บริษัทคลาวด์ AI ต้องใช้ในการรันชิป ในไตรมาสสิ้นสุดเดือนกันยายน 2026 ค่าเช่าสำหรับงานประมวลผลกำลังสูงซึ่งส่วนใหญ่เป็นงาน AI คิดเป็นราว 83% ของรายได้ ตัวอย่างเช่น Fluidstack ติดตั้งคอมพิวเตอร์ AI ในอาคารของ TeraWulf ที่ Lake Mariner [รายงานรายไตรมาส](https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-071671/wulf-20260930.htm)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-11T18:53:36Z"
+                            }
+               }
+}

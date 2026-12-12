@@ -82,52 +82,69 @@ function Handle-Static($ctx) {
 }
 
 $JobOpts = @{}   # job key -> extra args (-Account/-Model) for that job
-# POST /api/update {scope, target, parts, account, model}: expand into queued jobs (L1-L7 news, ticker analyses, FUND figures).
+# The page's view of an update plan (Get-UpdatePlan in tools/common.ps1).
+function ConvertTo-PlanView($plan) {
+  [ordered]@{ scope = $plan.scope; figures = @($plan.figures).Count; news = @($plan.news); analysis = @($plan.analysis); analysisTotal = $plan.analysisTotal
+    judge = @($plan.judge | ForEach-Object { $_.key }); judgeSectors = $plan.judgeSectors; profile = @($plan.profile | ForEach-Object { $_.key }); skipped = @($plan.skipped)
+    estimate = $plan.estimate; totalMinutes = $plan.totalMinutes; costly = $plan.costly }
+}
+# POST /api/update {scope, target, parts, account, model, force, oldest, dryRun, confirm}: expand into queued jobs
+# (FUND figures, L1-L7 news, ticker analyses, J-<sector>-<judge> judging, P-<sector> company profiles). scope 'quick' = figures + news.
+# Results newer than $FreshDays are skipped unless force (or a stock scope). dryRun returns the plan and its estimate only.
+# A costly plan (more than 30 analyses, or more than one sector of judging or profiles) is refused with 409 needConfirm unless confirm is set.
 function Handle-Update($ctx) {
   $b = Read-Body $ctx
   $scope = [string]$b.scope; $target = @($b.target | ForEach-Object { "$_" } | Where-Object { $_ })
-  if ($scope -notin 'all', 'layer', 'sector', 'stock', 'figures') { Send-Json $ctx @{ error = 'Bad scope' } 400; return }
-  $all = Get-AllTickers; $layers = Get-Layers
-  $html = [IO.File]::ReadAllText($AiHtml, $Utf8)
-  $lensOf = { param($t) $m = [regex]::Match($html, "(?m)^\s*$([regex]::Escape($t)):\{[^\n]*?lens:'(\w+)'"); if ($m.Success) { $m.Groups[1].Value } }
-  switch ($scope) {
-    'all'     { $tick = $all; $lays = 1..7 }
-    'layer'   { $lays = @($target | Where-Object { $_ -match '^[1-7]$' } | ForEach-Object { [int]$_ }); $tick = @($layers | Where-Object { $lays -contains $_.n } | ForEach-Object { $_.tickers } | Select-Object -Unique) }
-    'sector'  { $tick = @($all | Where-Object { $target -contains (& $lensOf $_) }); $lays = @($layers | Where-Object { @($_.tickers | Where-Object { $tick -contains $_ }).Count } | ForEach-Object { $_.n }) }
-    default   { $tick = @($target | ForEach-Object { $_.ToUpper() } | Where-Object { $all -contains $_ }); if ($scope -eq 'figures' -and -not $target.Count) { $tick = $all }; $lays = @() }
-  }
-  $parts = if ($b.parts) { @($b.parts) } elseif ($scope -eq 'figures') { @('figures') } else { @('figures', 'news', 'analysis', 'judge') }
-  if ($scope -eq 'figures') { $parts = @('figures') }
+  if ($scope -notin 'all', 'layer', 'sector', 'stock', 'figures', 'quick') { Send-Json $ctx @{ error = 'Bad scope' } 400; return }
   $acc = Get-Accounts
   $account = [string]$b.account; $model = [string]$b.model
   if ($account -and -not @($acc.profiles | Where-Object { $_.id -eq $account }).Count) { Send-Json $ctx @{ error = 'Unknown account' } 400; return }
   $opts = @(); if ($account) { $opts += @('-Account', $account) }; if ($model) { if ($model -notmatch '^[\w.\-:/]{1,80}$') { Send-Json $ctx @{ error = 'Bad model' } 400; return }; $opts += @('-Model', $model) }
+  $parts = @($b.parts | ForEach-Object { "$_" } | Where-Object { $_ -in 'figures', 'news', 'analysis', 'judge', 'profile' })
+  $needJudges = $scope -notin 'figures', 'quick' -and (-not $parts.Count -or $parts -contains 'judge')
+  $plan = Get-UpdatePlan -Scope $scope -Target $target -Parts $parts -Force:([bool]$b.force) -Judges $(if ($needJudges) { Get-ActiveJudgesCached } else { @() }) -Oldest ([int]$b.oldest)
+  $view = ConvertTo-PlanView $plan
+  if ($b.dryRun) { Send-Json $ctx $view; return }
+  if ($plan.costly -and -not $b.confirm) { Send-Json $ctx @{ error = "This update takes $(Format-Minutes $plan.totalMinutes) and many tokens. Confirm to start."; needConfirm = $true; plan = $view } 409; return }
+
   $queued = @(); $script:AuthSince = Get-Date   # a new request: give signed-out accounts another chance (you may have signed in again)
-  if ($parts -contains 'figures' -and $tick.Count) {
+  if (@($plan.figures).Count) {
     $p = $Jobs['FUND']
     if (-not ($p -and -not $p.HasExited)) {
       Write-JobStatus 'FUND' 'running' 'Starting'
-      $fa = if ($tick.Count -eq $all.Count) { @('-All') } else { @('-Ticker', ($tick -join ',')) }
+      $fa = $(if ($plan.figuresAll) { @('-All') } else { @('-Ticker', ($plan.figures -join ',')) }) + '-Quiet'
       $Jobs['FUND'] = Start-Process powershell -PassThru -WindowStyle Hidden -ArgumentList (@('-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', "`"$(Join-Path $AiRoot 'tools\fundamentals.ps1')`"") + $fa)
       $queued += 'FUND'
     }
   }
-  $keys = @(); if ($parts -contains 'news') { $keys += @($lays | ForEach-Object { "L$_" }) }; if ($parts -contains 'analysis') { $keys += $tick }
-  $judgeOpts = @{}
-  if ($parts -contains 'judge' -and $tick.Count) {
-    # judging panel: one job per (sector, signed-in judge); a stock scope re-scores only those stocks
-    $lm = Get-LensMap; $lenses = @($tick | ForEach-Object { $lm[$_] } | Where-Object { $_ } | Select-Object -Unique)
-    foreach ($l in $lenses) { foreach ($jd in (Get-ActiveJudgesCached)) { $k = "J-$l-$($jd.profile)"; $keys += $k
-      $judgeOpts[$k] = @('-Sector', $l, '-Judge', $jd.profile) + $(if ($scope -eq 'stock') { @('-Ticker', ($tick -join ',')) } else { @() }) } }
-  }
-  foreach ($k in $keys) {
+  $judgeOpts = @{}; foreach ($j in @($plan.judge) + @($plan.profile)) { $judgeOpts[$j.key] = $j.args }   # judge and profile jobs carry their own arguments
+  foreach ($k in @($plan.news) + @($plan.analysis) + @($plan.judge | ForEach-Object { $_.key }) + @($plan.profile | ForEach-Object { $_.key })) {
     $p = $Jobs[$k]
     if (($p -and -not $p.HasExited) -or $Queue.Contains($k)) { continue }   # already running or queued: keep its own options
-    $who = if ($k -match '^J-') { $null } else { try { Resolve-AiChoice $(if ($k -match '^L[1-7]$') { 'news' } else { 'analysis' }) $account $model } catch { $null } }
-    $JobOpts[$k] = if ($k -match '^J-') { $judgeOpts[$k] } else { $opts }; $Queue.Add($k); Write-JobStatus $k 'queued' $(if ($who) { "Queued: $($who.profile.label) $($who.model)" } else { 'Waiting for a free slot' }); $queued += $k
+    $who = if ($k -match '^[JP]-') { $null } else { try { Resolve-AiChoice $(if ($k -match '^L[1-7]$') { 'news' } else { 'analysis' }) $account $model } catch { $null } }
+    $JobOpts[$k] = if ($k -match '^[JP]-') { $judgeOpts[$k] } else { $opts }; $Queue.Add($k); Write-JobStatus $k 'queued' $(if ($who) { "Queued: $($who.profile.label) $($who.model)" } else { 'Waiting for a free slot' }); $queued += $k
   }
   Start-QueuedJobs
-  Send-Json $ctx @{ started = $true; queued = $queued }
+  if ($plan.skipped.Count) { Write-Host "  skipped (still fresh): $($plan.skipped -join ', ')" }
+  Send-Json $ctx @{ started = $true; queued = $queued; skipped = @($plan.skipped); totalMinutes = $plan.totalMinutes }
+}
+# GET /api/update-info: estimates for the Update panel (quick update, analysis and judging options) and how old each part is.
+function Handle-UpdateInfo($ctx) {
+  $judges = @(Get-ActiveJudgesCached)
+  $min = { param($part) [math]::Round((Get-PartStats $part).jobSec / 60, 1) }
+  $sizes = @{}; foreach ($e in (Get-LensMap).GetEnumerator()) { $sizes[$e.Value] = [int]$sizes[$e.Value] + 1 }   # stocks per sector (profile time)
+  Send-Json $ctx ([ordered]@{
+    quick = ConvertTo-PlanView (Get-UpdatePlan -Scope quick)
+    analysisOldest = ConvertTo-PlanView (Get-UpdatePlan -Scope all -Parts analysis -Oldest $CostlyLimit.analysis)
+    analysisAll = ConvertTo-PlanView (Get-UpdatePlan -Scope all -Parts analysis -Force)
+    judgeAll = ConvertTo-PlanView (Get-UpdatePlan -Scope all -Parts judge -Force -Judges $judges)
+    profileAll = ConvertTo-PlanView (Get-UpdatePlan -Scope all -Parts profile -Force)
+    profileSteps = @(Get-ProfileSteps | ForEach-Object { [ordered]@{ role = $_.role; model = $_.model } })
+    sectorSizes = $sizes
+    jobMinutes = [ordered]@{ news = (& $min 'news'); analysis = (& $min 'analysis'); judge = (& $min 'judge'); profileStock = (& $min 'profile') }
+    jobsAtOnce = $JobsAtOnce; judges = @($judges | ForEach-Object { $_.model }); oldestLimit = $CostlyLimit.analysis
+    freshDays = $FreshDays; freshness = (Get-Freshness)
+  })
 }
 # Signed-in judges, cached for a minute (status checks run each CLI).
 $JudgeCache = @{ at = [datetime]::MinValue; data = @() }
@@ -197,10 +214,13 @@ function Start-QueuedJobs {
   }
   while ($Queue.Count -gt 0 -and $running -lt $MaxParallel) {
     $t = $Queue[0]; $Queue.RemoveAt(0)
+    # Analyses and news switch to another signed-in account by themselves; a judge only uses its own account.
     $p = Get-JobProvider $t (Get-OptAccount $t) ''
-    if ($p -and $dead.ContainsKey($p)) { Write-JobStatus $t 'error' "$($SignInHint[$p]) sign-in expired: open AI accounts, $($SignInHint[$p]), Sign in. Then update again."; continue }
+    if ($t -match '^J-' -and $p -and $dead.ContainsKey($p)) { Write-JobStatus $t 'error' "$($SignInHint[$p]) sign-in expired: open AI accounts, $($SignInHint[$p]), Sign in. Then update again."; continue }
+    if ($t -match '^J-[a-z]+-(.+)$' -and ($note = Get-LimitNote $Matches[1])) { Write-JobStatus $t 'error' "$note; the other judges carry on. Score this sector again after that."; continue }
     Write-JobStatus $t 'running' 'Starting'
     if ($t -match '^J-') { $script = Join-Path $AiRoot 'tools\judge.ps1'; $jobArgs = @() }
+    elseif ($t -match '^P-') { $script = Join-Path $AiRoot 'tools\profile.ps1'; $jobArgs = @() }
     elseif ($t -match '^L([1-7])$') { $script = Join-Path $AiRoot 'tools\news.ps1'; $jobArgs = @('-Layer', $Matches[1]) }
     else { $script = Join-Path $AiRoot 'tools\analyze.ps1'; $jobArgs = @('-Ticker', $t) }
     $jobArgs += @($JobOpts[$t] | Where-Object { $_ })
@@ -336,6 +356,7 @@ try {
           }
           'GET /api/jobs' { Start-QueuedJobs; Send-Json $ctx (Get-JobsState) }
           'POST /api/update' { Handle-Update $ctx }
+          'GET /api/update-info' { Handle-UpdateInfo $ctx }
           'GET /api/accounts' { Handle-Accounts $ctx }
           'POST /api/accounts' { Handle-Accounts $ctx }
           'POST /api/chat' { Write-Host "  chat ($($req.ContentLength64) bytes)"; Handle-Chat $ctx }

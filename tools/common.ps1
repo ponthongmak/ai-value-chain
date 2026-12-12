@@ -16,6 +16,185 @@ $Global:Utf8 = New-Object Text.UTF8Encoding $false
 $Global:NewsDir = Join-Path $AiRoot 'news'
 $Global:DataDir = Join-Path $AiRoot 'data'
 
+# ------------------------------------------------------------------ update planning (shared by update.ps1 and serve.ps1)
+# Quick updates: figures (no AI) + news (light AI). Costly updates: AI analysis and AI judgment.
+# Results newer than $FreshDays are skipped (a stock update, the figures scope or -Force always reruns).
+$Global:FreshDays = @{ figures = 7; news = 1; analysis = 1; judge = 30; profile = 90 }
+# A run bigger than this needs -Yes (terminal) or two confirmations (page): it takes hours and many tokens.
+$Global:CostlyLimit = @{ analysis = 30; judgeSectors = 1; profileSectors = 1 }
+$Global:JobsAtOnce = 3
+# Seconds per job until real durations are saved (from past logs); figures = seconds per stock.
+$Global:DefaultJobSec = @{ figures = 3.2; news = 300; analysis = 500; judge = 480; profile = 150 }   # profile = seconds per stock (3 model calls per round of 5)
+$Global:PartWeight = @{ figures = 'none'; news = 'light'; analysis = 'heavy'; judge = 'heavy'; profile = 'heavy' }
+# Company profiles (plain-language "What the company does"): three models in turn, one sector per job.
+# Override in ai-accounts.json "profileSteps". A step whose account is not signed in is skipped.
+$Global:DefaultProfileSteps = @(
+  [ordered]@{ role = 'draft'; profile = 'codex'; model = 'gpt-6.2-astra'; effort = 'medium' },
+  [ordered]@{ role = 'revise'; profile = 'claude'; model = 'claude-opus-5-5'; effort = 'high' },
+  [ordered]@{ role = 'check'; profile = 'antigravity'; model = 'gemini-4-neon-high'; effort = '' })
+
+# Result file of a job key: FUND = figures, L1-L7 = news, J-<sector>-<judge> = judge run, P-<sector> = company profiles,
+# anything else = a stock's analysis.
+function Get-ResultFile([string]$key) {
+  if ($key -eq 'FUND') { return Join-Path $DataDir 'fundamentals.json' }
+  if ($key -match '^L[1-7]$') { return Join-Path $NewsDir "$key.json" }
+  if ($key -match '^J-([a-z]+)-(.+)$') { return Join-Path $DataDir "judge\$($Matches[1])-$($Matches[2]).json" }
+  if ($key -match '^P-([a-z]+)$') { return Join-Path $DataDir "profiles\$($Matches[1]).json" }
+  return Join-Path $AiDir "$key.json"
+}
+function Get-JobPart([string]$key) { if ($key -eq 'FUND') { 'figures' } elseif ($key -match '^L[1-7]$') { 'news' } elseif ($key -match '^J-') { 'judge' } elseif ($key -match '^P-') { 'profile' } else { 'analysis' } }
+# The first few KB of a file: time stamps, durationSec and tokens sit near the top of every result file,
+# and reading whole files from Google Drive is slow.
+function Read-Head([string]$path, [int]$bytes = 4096) {
+  $fs = [IO.File]::Open($path, 'Open', 'Read', 'ReadWrite')
+  try { $buf = New-Object byte[] ([math]::Min($bytes, $fs.Length)); [void]$fs.Read($buf, 0, $buf.Length); return $Utf8.GetString($buf) } finally { $fs.Close() }
+}
+# Head of a result file, cached until the file changes (the bridge asks for these often).
+$Global:HeadCache = @{}
+function Get-ResultHead([string]$path) {
+  $fi = [IO.FileInfo]$path
+  if (-not $fi.Exists) { return $null }
+  $c = $HeadCache[$path]
+  if ($c -and $c.mt -eq $fi.LastWriteTimeUtc) { return $c.text }
+  $t = Read-Head $path; $HeadCache[$path] = @{ mt = $fi.LastWriteTimeUtc; text = $t }
+  return $t
+}
+# Age in days of a job's last result; very large when there is none. Reads only the time stamp (no full JSON parse).
+function Get-ResultAgeDays([string]$key) {
+  try {
+    $t = Get-ResultHead (Get-ResultFile $key)
+    if (-not $t) { return [double]::MaxValue }
+    $m = [regex]::Match($t, '"(?:generatedAt|fetchedAt)"\s*:\s*"([^"]+)"')
+    if (-not $m.Success) { return [double]::MaxValue }
+    return ((Get-Date).ToUniversalTime() - ([datetime]$m.Groups[1].Value).ToUniversalTime()).TotalDays
+  } catch { return [double]::MaxValue }
+}
+function Test-Fresh([string]$key) { return (Get-ResultAgeDays $key) -lt $FreshDays[(Get-JobPart $key)] }
+
+# Median seconds per job and average tokens per job from saved results (durationSec / tokens), with fallbacks.
+$Global:PartStatsCache = @{}
+function Get-PartStats([string]$part) {
+  if ($PartStatsCache.ContainsKey($part) -and ((Get-Date) - $PartStatsCache[$part].at).TotalSeconds -lt 60) { return $PartStatsCache[$part] }
+  $files = switch ($part) {
+    'analysis' { Get-ChildItem $AiDir -Filter *.json -File -ErrorAction SilentlyContinue }
+    'news' { Get-ChildItem $NewsDir -Filter 'L*.json' -File -ErrorAction SilentlyContinue }
+    'judge' { Get-ChildItem (Join-Path $DataDir 'judge') -Filter *.json -File -ErrorAction SilentlyContinue }
+    'profile' { Get-ChildItem (Join-Path $DataDir 'profiles') -Filter *.json -File -ErrorAction SilentlyContinue }
+    default { @() }
+  }
+  $secs = @(); $toks = @()
+  foreach ($f in $files) {
+    $t = Get-ResultHead $f.FullName
+    $m = [regex]::Match($t, $(if ($part -eq 'profile') { '"secPerStock"\s*:\s*(\d+(?:\.\d+)?)' } else { '"durationSec"\s*:\s*(\d+(?:\.\d+)?)' })); if ($m.Success) { $secs += [double]$m.Groups[1].Value }
+    $m = [regex]::Match($t, '"tokens"\s*:\s*(\d+)'); if ($m.Success) { $toks += [double]$m.Groups[1].Value }
+  }
+  $med = if ($secs.Count) { $s = @($secs | Sort-Object); $s[[int][math]::Floor($s.Count / 2)] } else { $DefaultJobSec[$part] }
+  $r = @{ at = Get-Date; jobSec = [double]$med; measured = $secs.Count; tokens = $(if ($toks.Count) { [int](($toks | Measure-Object -Average).Average) } else { $null }) }
+  $PartStatsCache[$part] = $r
+  return $r
+}
+# Wall-clock minutes for $n jobs of one part ($JobsAtOnce at a time; figures run as one job, a few seconds per stock).
+function Get-PartMinutes([string]$part, [int]$n) {
+  if ($n -le 0) { return 0 }
+  $st = Get-PartStats $part
+  $sec = if ($part -eq 'figures') { [math]::Max(30, $n * $st.jobSec) } else { [math]::Ceiling($n / $JobsAtOnce) * $st.jobSec }
+  return [int][math]::Ceiling($sec / 60)
+}
+
+<#
+  Get-UpdatePlan: expand a scope into jobs. Scopes: all | layer | sector | stock | figures | quick (= figures + news, everything).
+  Returns figures (tickers; FUND job), figuresAll, news (L keys), analysis (tickers, oldest first), judge (@{key; args}),
+  judgeSectors, analysisTotal (before -Oldest), skipped (fresh keys), estimate (per part), costly (needs confirmation).
+#>
+function Get-UpdatePlan([string]$Scope = 'all', [string[]]$Target, [string[]]$Parts, [switch]$Force, $Judges, [int]$Oldest = 0) {
+  $Target = @($Target | ForEach-Object { "$_" -split '[,\s]+' } | Where-Object { $_ })
+  $all = Get-AllTickers; $layers = Get-Layers; $lensMap = Get-LensMap
+  switch ($Scope) {
+    'layer'   { $lays = @($Target | Where-Object { $_ -match '^[1-7]$' } | ForEach-Object { [int]$_ }); $tick = @($layers | Where-Object { $lays -contains $_.n } | ForEach-Object { $_.tickers } | Select-Object -Unique) }
+    'sector'  { $tick = @($all | Where-Object { $Target -contains $lensMap[$_] }); $lays = @($layers | Where-Object { @($_.tickers | Where-Object { $tick -contains $_ }).Count } | ForEach-Object { $_.n }) }
+    'stock'   { $tick = @($Target | ForEach-Object { $_.ToUpper() } | Where-Object { $all -contains $_ }); $lays = @() }
+    'figures' { $tick = if ($Target.Count) { @($Target | ForEach-Object { $_.ToUpper() } | Where-Object { $all -contains $_ }) } else { $all }; $lays = @() }
+    default   { $tick = $all; $lays = 1..7 }   # all, quick
+  }
+  $want = if ($Scope -eq 'figures') { @('figures') } elseif ($Scope -eq 'quick') { @('figures', 'news') }
+          elseif ($Parts) { @($Parts | ForEach-Object { "$_" -split ',' } | Where-Object { $_ }) } else { @('figures', 'news', 'analysis', 'judge', 'profile') }
+  if ($Scope -eq 'stock') { $want = @($want | Where-Object { $_ -ne 'news' }) }
+  $skipFresh = -not $Force -and $Scope -ne 'stock'
+  $skipped = @()
+
+  $fig = @(); $figAll = $false
+  if ($want -contains 'figures' -and $tick.Count) {
+    if ($skipFresh -and $Scope -ne 'figures' -and (Test-Fresh 'FUND')) { $skipped += 'FUND' } else { $fig = $tick; $figAll = $tick.Count -eq $all.Count }
+  }
+  $news = @(if ($want -contains 'news') { $lays | ForEach-Object { "L$_" } })
+  if ($skipFresh) { $news = @($news | Where-Object { if (Test-Fresh $_) { $skipped += $_; $false } else { $true } }) }
+
+  $ana = @()
+  if ($want -contains 'analysis') {
+    $aged = @($tick | ForEach-Object { [pscustomobject]@{ t = $_; age = (Get-ResultAgeDays $_) } } | Sort-Object @{ e = 'age'; Descending = $true }, t)
+    if ($skipFresh) { $aged = @($aged | Where-Object { if ($_.age -lt $FreshDays.analysis) { $skipped += $_.t; $false } else { $true } }) }
+    $ana = @($aged | ForEach-Object { $_.t })
+  }
+  $anaTotal = $ana.Count
+  if ($Oldest -gt 0 -and $ana.Count -gt $Oldest) { $ana = @($ana[0..($Oldest - 1)]) }
+
+  $judge = @()
+  if ($want -contains 'judge') {
+    $lenses = @($tick | ForEach-Object { $lensMap[$_] } | Where-Object { $_ } | Select-Object -Unique)
+    foreach ($l in $lenses) { foreach ($j in @($Judges)) {
+      $k = "J-$l-$($j.profile)"
+      if ($skipFresh -and (Test-Fresh $k)) { $skipped += $k; continue }
+      $judge += @{ key = $k; args = @('-Sector', $l, '-Judge', $j.profile) + $(if ($Scope -eq 'stock') { @('-Ticker', ($tick -join ',')) } else { @() }) }
+    } }
+  }
+  $jSectors = @($judge | ForEach-Object { ($_.key -split '-')[1] } | Select-Object -Unique).Count
+
+  # Company profiles: one job per sector (three models in turn inside the job).
+  $prof = @()
+  if ($want -contains 'profile') {
+    foreach ($l in @($tick | ForEach-Object { $lensMap[$_] } | Where-Object { $_ } | Select-Object -Unique | Sort-Object)) {
+      $k = "P-$l"
+      if ($skipFresh -and (Test-Fresh $k)) { $skipped += $k; continue }
+      $prof += @{ key = $k; args = @('-Sector', $l) + $(if ($Scope -eq 'stock') { @('-Ticker', ($tick -join ',')) } else { @() }) }
+    }
+  }
+
+  $est = [ordered]@{}
+  $counts = [ordered]@{ figures = $fig.Count; news = $news.Count; analysis = $ana.Count; judge = $judge.Count; profile = $prof.Count }
+  foreach ($p in $counts.Keys) { if ($counts[$p]) { $st = Get-PartStats $p; $est[$p] = [ordered]@{ jobs = $counts[$p]; minutes = (Get-PartMinutes $p $counts[$p]); weight = $PartWeight[$p]; tokensPerJob = $st.tokens; measured = $st.measured } } }
+  # Profile jobs differ in size (4 to 30+ stocks): time = stocks x seconds per stock, $JobsAtOnce sectors at a time,
+  # but never less than the biggest sector.
+  if ($est.Contains('profile')) {
+    $sizes = @($prof | ForEach-Object { $l = $_.args[1]; @($tick | Where-Object { $lensMap[$_] -eq $l }).Count })
+    $sec = (Get-PartStats 'profile').jobSec; $sum = ($sizes | Measure-Object -Sum).Sum; $max = ($sizes | Measure-Object -Maximum).Maximum
+    $est.profile.minutes = [int][math]::Ceiling([math]::Max($sum * $sec / $JobsAtOnce, $max * $sec) / 60)
+    $est.profile.stocks = [int]$sum
+  }
+  # figures run alongside the AI jobs, so the total is the AI time (or the figures time if there is no AI work)
+  $aiMin = @('news', 'analysis', 'judge', 'profile' | ForEach-Object { if ($est.Contains($_)) { $est[$_].minutes } else { 0 } } | Measure-Object -Sum).Sum
+  $total = [math]::Max([int]$aiMin, $(if ($est.Contains('figures')) { $est.figures.minutes } else { 0 }))
+  [pscustomobject]@{
+    scope = $Scope; tickers = $tick; figures = $fig; figuresAll = $figAll; news = $news; analysis = $ana; analysisTotal = $anaTotal
+    judge = $judge; judgeSectors = $jSectors; profile = $prof; skipped = $skipped; estimate = $est; totalMinutes = $total
+    costly = ($ana.Count -gt $CostlyLimit.analysis) -or ($jSectors -gt $CostlyLimit.judgeSectors) -or ($prof.Count -gt $CostlyLimit.profileSectors)
+  }
+}
+# Age of the oldest result per part (days), for "last updated" notes.
+function Get-Freshness {
+  $all = Get-AllTickers
+  $old = { param($keys) $a = @($keys | ForEach-Object { Get-ResultAgeDays $_ } | Where-Object { $_ -lt [double]::MaxValue }); if ($a.Count) { [math]::Round(($a | Measure-Object -Maximum).Maximum, 1) } else { $null } }
+  $jf = @(Get-ChildItem (Join-Path $DataDir 'judge') -Filter *.json -File -ErrorAction SilentlyContinue | ForEach-Object { "J-$($_.BaseName)" })
+  $pf = @((Get-LensMap).GetEnumerator() | ForEach-Object { "P-$($_.Value)" } | Select-Object -Unique)
+  $f = Get-ResultAgeDays 'FUND'
+  [ordered]@{
+    figures = $(if ($f -lt [double]::MaxValue) { [math]::Round($f, 1) } else { $null })
+    news = (& $old @(1..7 | ForEach-Object { "L$_" })); analysis = (& $old $all); judge = (& $old $jf); profile = (& $old $pf)
+    missingProfiles = @($pf | Where-Object { -not (Test-Path (Get-ResultFile $_)) }).Count
+    missingAnalyses = @($all | Where-Object { -not (Test-Path (Get-ResultFile $_)) }).Count
+  }
+}
+function Format-Minutes([int]$m) { if ($m -lt 60) { "~$m min" } else { "~{0:0.#} h" -f ($m / 60) } }
+
 # TradingView symbol (NASDAQ:NVDA, EURONEXT:SU, KRX:000660) -> Yahoo symbol (NVDA, SU.PA, 000660.KS).
 function ConvertTo-YahooSymbol([string]$s) {
   if ($s -notmatch ':') { return $s }
@@ -33,15 +212,23 @@ function ConvertTo-YahooSymbol([string]$s) {
   }
 }
 
+# The page's HTML (CO, LAYERS, OPP, MIX tables), cached until index.html changes: it is 400+ KB and read for every stock.
+$Global:PageHtmlCache = @{ mt = $null; text = $null }
+function Get-PageHtml {
+  $mt = ([IO.FileInfo]$AiHtml).LastWriteTimeUtc
+  if ($PageHtmlCache.mt -ne $mt) { $PageHtmlCache.text = [IO.File]::ReadAllText($AiHtml, $Utf8); $PageHtmlCache.mt = $mt }
+  return $PageHtmlCache.text
+}
+
 # Every ticker in the page's CO table, in page order.
 function Get-AllTickers {
-  $html = [IO.File]::ReadAllText($AiHtml, $Utf8)
+  $html = Get-PageHtml
   return @([regex]::Matches($html, "(?m)^  ([A-Z0-9]+):\{(?:label:'[^']*',\s*)?name:'[^']+',\s*tv:'") | ForEach-Object { $_.Groups[1].Value })
 }
 
 # The 7 layers from the page's LAYERS table: number, name, sub-sectors with tickers.
 function Get-Layers {
-  $html = [IO.File]::ReadAllText($AiHtml, $Utf8)
+  $html = Get-PageHtml
   $start = $html.IndexOf('const LAYERS = [')
   $end = $html.IndexOf("`n];", $start)
   $block = $html.Substring($start, $end - $start)
@@ -133,13 +320,19 @@ function Get-Accounts {
 # Judging panel for the judged scores (moat, AI opportunity): each model scores independently; the page takes the
 # weighted average of the models that have results. Models that are not signed in are skipped when scoring.
 $Global:DefaultJudges = @(
-  [ordered]@{ profile = 'claude'; model = 'claude-opus-5-5'; effort = 'max'; weight = 1 },
+  [ordered]@{ profile = 'claude'; model = 'claude-opus-5-5'; effort = 'high'; weight = 1 },   # 'max' costs far more tokens for little change in 0-20 scores
   [ordered]@{ profile = 'antigravity'; model = 'gemini-4-neon-high'; effort = 'high'; weight = 1 },
   [ordered]@{ profile = 'codex'; model = 'gpt-6.2-sol'; effort = 'high'; weight = 1 })
 function Get-Judges {
   $acc = Get-Accounts
   $j = if ($acc.PSObject.Properties['judges'] -and $acc.judges) { @($acc.judges) } else { @($DefaultJudges | ForEach-Object { [pscustomobject]$_ }) }
   return @($j | Where-Object { $p = $_.profile; @($acc.profiles | Where-Object { $_.id -eq $p }).Count })
+}
+# The three company-profile steps (draft, revise, check), from ai-accounts.json "profileSteps" or the defaults.
+function Get-ProfileSteps {
+  $acc = Get-Accounts
+  if ($acc.PSObject.Properties['profileSteps'] -and $acc.profileSteps) { return @($acc.profileSteps) }
+  return @($DefaultProfileSteps | ForEach-Object { [pscustomobject]$_ })
 }
 # Judges whose account is signed in right now.
 function Get-ActiveJudges {
@@ -148,7 +341,7 @@ function Get-ActiveJudges {
 }
 # ticker -> sector key (lens) from the CO table.
 function Get-LensMap {
-  $html = [IO.File]::ReadAllText($AiHtml, $Utf8); $map = @{}
+  $html = Get-PageHtml; $map = @{}
   foreach ($m in [regex]::Matches($html, "(?m)^  ([A-Z0-9]+):\{[^\n]*?lens:'(\w+)'")) { $map[$m.Groups[1].Value] = $m.Groups[2].Value }
   return $map
 }
@@ -207,18 +400,28 @@ function Resolve-AiChoice([string]$Task, [string]$Account, [string]$Model) {
   { text, structured, costUsd, sessionId, provider, model, account }.
 #>
 function Invoke-AI([string]$Task, [string]$Prompt, [string]$SchemaPath, [string]$Account, [string]$Model, [string]$System, [string]$SessionId, [string]$Effort) {
+  # An account that runs out of usage is recorded until it resets, so other jobs skip it (see Set-AccountLimit).
+  try { return Invoke-AICore @PSBoundParameters }
+  catch { $m = $_.Exception.Message; if (Test-LimitError $m) { try { Set-AccountLimit ([string](Resolve-AiChoice $Task $Account $Model).profile.id) $m } catch {} }; throw }
+}
+function Invoke-AICore([string]$Task, [string]$Prompt, [string]$SchemaPath, [string]$Account, [string]$Model, [string]$System, [string]$SessionId, [string]$Effort) {
   $c = Resolve-AiChoice $Task $Account $Model
   $prof = $c.profile; $m = $c.model; $prov = [string]$prof.provider
   $exe = Find-AiExe $prov
   if (-not $exe) { throw "$prov CLI not found on this computer." }
   $env1 = Get-ProfileEnv $prof
-  $out = [pscustomobject]@{ text = ''; structured = $null; costUsd = $null; sessionId = $null; provider = $prov; model = $m; account = $prof.label }
+  $out = [pscustomobject]@{ text = ''; structured = $null; costUsd = $null; tokens = $null; sessionId = $null; provider = $prov; model = $m; account = $prof.label }
+  # tokens = everything the model read and wrote (cache reads included), when the CLI reports it
+  $sumTok = { param($u, [string[]]$f) if (-not $u) { return $null }; $n = 0; foreach ($k in $f) { if ($u.PSObject.Properties[$k] -and $u.$k) { $n += [double]$u.$k } }; if ($n) { [int64]$n } else { $null } }
   # A model name that already ends in an effort level (gemini-4-neon-xhigh) sets the effort itself;
   # adding a different --effort makes the CLI refuse the call.
   if ($m -match '-(low|medium|high|xhigh|max)$') { $Effort = '' }
   switch ($prov) {
     'claude' {
-      $a = @('-p', '--output-format', 'json', '--tools', 'WebSearch,WebFetch', '--allowedTools', 'WebSearch,WebFetch', '--permission-prompts', 'none')
+      # --strict-mcp-config (no --mcp-config) loads no MCP servers and --disable-slash-commands no skills, so their
+      # tool lists and descriptions are not sent as input on every call (fewer tokens). Not --bare: it skips the keychain sign-in.
+      $a = @('-p', '--output-format', 'json', '--tools', 'WebSearch,WebFetch', '--allowedTools', 'WebSearch,WebFetch', '--permission-prompts', 'none',
+        '--strict-mcp-config', '--disable-slash-commands')
       if ($m) { $a += @('--model', $m) }
       if ($Effort) { $a += @('--effort', $Effort) }
       if ($SchemaPath) { $a += @('--json-schema', ([IO.File]::ReadAllText($SchemaPath, $Utf8) | ConvertFrom-Json | ConvertTo-Json -Depth 20 -Compress)) }
@@ -230,6 +433,7 @@ function Invoke-AI([string]$Task, [string]$Prompt, [string]$SchemaPath, [string]
       if (-not $r) { throw "Claude returned no JSON (exit $($p.ExitCode)): $($raw.Substring(0, [math]::Min(300, $raw.Length))) $(Get-AiError $p)" }
       if ($r.is_error) { throw "Claude error: $($r.result)" }
       $out.text = [string]$r.result; $out.structured = $r.structured_output; $out.costUsd = $r.total_cost_usd; $out.sessionId = $r.session_id
+      $out.tokens = & $sumTok $r.usage @('input_tokens', 'cache_creation_input_tokens', 'cache_read_input_tokens', 'output_tokens')
     }
     'codex' {
       $a = @('--search', 'exec')
@@ -246,6 +450,7 @@ function Invoke-AI([string]$Task, [string]$Prompt, [string]$SchemaPath, [string]
         try { $ev = $line | ConvertFrom-Json } catch { continue }
         if ($ev.type -eq 'thread.started') { $out.sessionId = $ev.thread_id }
         elseif ($ev.type -eq 'item.completed' -and $ev.item.type -eq 'agent_message') { $out.text = [string]$ev.item.text }
+        elseif ($ev.type -eq 'turn.completed' -and $ev.usage) { $tk = & $sumTok $ev.usage @('input_tokens', 'output_tokens'); if ($tk) { $out.tokens = [int64]$out.tokens + $tk } }
         elseif ($ev.type -in 'error', 'turn.failed') { throw "Codex error: $(if ($ev.message) { $ev.message } else { $ev.error.message })" }
       }
       if (-not $out.text) { throw "Codex returned no answer (exit $($p.ExitCode)): $(Get-AiError $p)" }
@@ -313,10 +518,94 @@ function Test-LimitError([string]$msg) {
 function Test-AuthError([string]$msg) {
   return $msg -match '(?i)\b401\b|unauthori[sz]ed|not logged in|missing bearer|please (log|sign) ?in|authentication (failed|required)|invalid api key|token (has )?expired'
 }
+# ------------------------------------------------------------------ usage limits: carry on with the other accounts
+# An account that hits its usage limit is recorded here until it resets ("try again at 12:56 PM"; 1 hour when the
+# message gives no time). Every job reads it: analyses and news switch to another signed-in account, the judging
+# panel and the profile steps leave that model out, and the rest carry on. Not *.json: the bridge reads .jobs\*.json as job states.
+$Global:LimitsFile = Join-Path $AiJobs 'limits.state'
+# Short rate limits / overload: fall back for this call, but do not mark the account as out.
+function Test-TransientLimit([string]$msg) { return $msg -match '(?i)overloaded|too many requests|\b429\b|rate[ _-]?limit' -and $msg -notmatch '(?i)usage|quota|try again at|resets?\b|out of|credit|insufficient' }
+function Get-LimitResetTime([string]$msg) {
+  $now = Get-Date
+  $m = [regex]::Match($msg, '(?i)(?:again|reset)[^\n]{0,40}?\b(\d{1,2})(?::(\d{2}))?\s*([ap])\.?m\b')
+  if ($m.Success) {
+    $h = [int]$m.Groups[1].Value % 12; if ($m.Groups[3].Value -match '(?i)p') { $h += 12 }
+    $t = $now.Date.AddHours($h).AddMinutes([int]('0' + $m.Groups[2].Value))
+    if ($t -le $now) { $t = $t.AddDays(1) }
+    return $t
+  }
+  return $now.AddHours(1)
+}
+# profile id -> { until (UTC), message } for accounts still out of usage.
+function Get-AccountLimits {
+  $o = @{}
+  if (Test-Path $LimitsFile) {
+    try { ([IO.File]::ReadAllText($LimitsFile, $Utf8) | ConvertFrom-Json).PSObject.Properties | ForEach-Object { if (([datetime]$_.Value.until).ToUniversalTime() -gt (Get-Date).ToUniversalTime()) { $o[$_.Name] = $_.Value } } } catch {}
+  }
+  return $o
+}
+function Set-AccountLimit([string]$profileId, [string]$msg) {
+  if (-not $profileId -or (Test-TransientLimit $msg)) { return }
+  $o = Get-AccountLimits
+  $o[$profileId] = [ordered]@{ until = (Get-LimitResetTime $msg).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ'); message = $(if ($msg.Length -gt 200) { $msg.Substring(0, 200) } else { $msg }) }
+  if (-not (Test-Path $AiJobs)) { New-Item -ItemType Directory -Force $AiJobs | Out-Null }
+  for ($try = 1; $try -le 5; $try++) { try { [IO.File]::WriteAllText($LimitsFile, ($o | ConvertTo-Json -Depth 3 -Compress), $Utf8); break } catch { Start-Sleep -Milliseconds (200 * $try) } }
+}
+function Test-AccountLimited([string]$profileId) { return (Get-AccountLimits).ContainsKey($profileId) }
+# "Codex (ChatGPT) is out of usage until 12:56" for a limited account, else ''.
+function Get-LimitNote([string]$profileId) {
+  $l = (Get-AccountLimits)[$profileId]; if (-not $l) { return '' }
+  $p = @((Get-Accounts).profiles | Where-Object { $_.id -eq $profileId })[0]
+  return "$(if ($p) { $p.label } else { $profileId }) is out of usage until $(([datetime]$l.until).ToLocalTime().ToString('HH:mm'))"
+}
+
+# Models to use on each other account when a task's own account is out (same class of model).
+$Global:FallbackModels = @{
+  analysis = @{ claude = 'claude-opus-5-5'; codex = 'gpt-6.2-sol'; antigravity = 'gemini-4-neon-high' }
+  news = @{ claude = 'claude-sonnet-5-5'; codex = 'gpt-6.2-astra'; antigravity = 'gemini-4-neon-medium' } }
+# The task's own account and model first, then every other account with its fallback model.
+function Get-AiCandidates([string]$Task, [string]$Account, [string]$Model) {
+  $first = Resolve-AiChoice $Task $Account $Model
+  $list = @($first)
+  $fb = $FallbackModels[$Task]
+  if ($fb) {
+    foreach ($p in @((Get-Accounts).profiles)) {
+      if ($p.id -eq $first.profile.id -or -not $fb.ContainsKey([string]$p.provider)) { continue }
+      $list += [pscustomobject]@{ profile = $p; model = $fb[[string]$p.provider] }
+    }
+  }
+  return $list
+}
+<#
+  Invoke-AIFallback: Invoke-AI on the task's account; when that account is out of usage or signed out, the next
+  signed-in account takes over (skipping accounts already recorded as out). $OnSwitch { param($choice, $why) } is
+  called before a fallback runs. Throws "Every AI account hit a usage limit ..." only when none is left.
+#>
+function Invoke-AIFallback([string]$Task, [string]$Prompt, [string]$SchemaPath, [string]$Account, [string]$Model, [string]$Effort, [scriptblock]$OnSwitch) {
+  $why = @(); $limited = Get-AccountLimits
+  foreach ($c in @(Get-AiCandidates $Task $Account $Model)) {
+    $id = [string]$c.profile.id
+    if ($limited.ContainsKey($id)) { $why += (Get-LimitNote $id); continue }
+    if ($why.Count) {   # a fallback: only a signed-in account, and a prompt that fits (Antigravity takes ~32k characters on its command line)
+      if ($c.profile.provider -eq 'antigravity' -and $Prompt.Length -gt 28000) { continue }
+      if (-not (Get-ProfileStatus $c.profile).signedIn) { continue }
+      if ($OnSwitch) { & $OnSwitch $c ($why -join '; ') }
+    }
+    try { return Invoke-AI -Task $Task -Prompt $Prompt -SchemaPath $SchemaPath -Account $id -Model $c.model -Effort $Effort }
+    catch {
+      $m = $_.Exception.Message
+      if ((Test-LimitError $m) -or (Test-AuthError $m)) { $why += "$($c.profile.label): $m"; continue }
+      throw
+    }
+  }
+  throw "Every AI account hit a usage limit or sign-in problem: $($why -join ' | ')"
+}
+
 # Provider name of a job key: L1-L7 = news task, J-<sector>-<profile> = that judge, anything else = analysis task.
 function Get-JobProvider([string]$key, [string]$Account, [string]$Model) {
   try {
     if ($key -match '^J-[a-z]+-(.+)$') { $id = $Matches[1]; return [string](@((Get-Accounts).profiles | Where-Object { $_.id -eq $id })[0].provider) }
+    if ($key -match '^P-') { return '' }   # profiles use three providers in turn; the job skips a step whose account fails
     return [string](Resolve-AiChoice $(if ($key -match '^L[1-7]$') { 'news' } else { 'analysis' }) $Account $Model).profile.provider
   } catch { return '' }
 }
@@ -333,7 +622,7 @@ function Get-ClaudeAuth {
 
 # Read one company's basics from the CO table in the HTML.
 function Get-Company([string]$Ticker) {
-  $html = [IO.File]::ReadAllText($AiHtml, $Utf8)
+  $html = Get-PageHtml
   $m = [regex]::Match($html, "(?m)^\s*$([regex]::Escape($Ticker)):\{(?:label:'[^']*',\s*)?name:'([^']+)',\s*tv:'([^']+)'")
   if (-not $m.Success) { return $null }
   $chunk = $html.Substring($m.Index, [math]::Min(4000, $html.Length - $m.Index))
@@ -367,5 +656,10 @@ function Get-Company([string]$Ticker) {
 function Write-JobStatus([string]$Ticker, [string]$State, [string]$Message) {
   if (-not (Test-Path $AiJobs)) { New-Item -ItemType Directory -Force $AiJobs | Out-Null }
   $o = [ordered]@{ ticker = $Ticker; state = $State; message = $Message; pid = $PID; at = (Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ') }
-  [IO.File]::WriteAllText((Join-Path $AiJobs "$Ticker.json"), ($o | ConvertTo-Json -Compress), $Utf8)
+  # Google Drive (or another job) can hold the file for a moment: retry instead of crashing the run.
+  $path = Join-Path $AiJobs "$Ticker.json"; $json = $o | ConvertTo-Json -Compress
+  for ($i = 1; $i -le 10; $i++) {
+    try { [IO.File]::WriteAllText($path, $json, $Utf8); return }
+    catch [System.IO.IOException] { if ($i -eq 10) { Write-Warning "Could not write job status $Ticker`: $($_.Exception.Message)"; return }; Start-Sleep -Milliseconds (300 * $i) }
+  }
 }

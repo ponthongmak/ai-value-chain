@@ -1,57 +1,77 @@
 <#
-  update.ps1 — manual update with any AI account. One entry point for every update:
+  update.ps1 — manual update with any AI account. One entry point for every update.
 
-    -Scope all            figures for all stocks, news for layers 1-7, analyses for all stocks (oldest first)
-    -Scope layer  -Target 2         that layer's stocks + its news
-    -Scope sector -Target semi      the stocks in that sector (semi, equip, power, net, gpu, soft, fm) + the layers they are in
-    -Scope stock  -Target NVDA,ANT  those stocks (figures + analysis)
-    -Scope figures [-Target NVDA]   financial figures only (Yahoo, no AI)
-    -Parts figures,news,analysis,judge   limit what runs (default: everything that fits the scope; judge = AI panel scores moat/opportunity)
+  QUICK (fast, cheap; run it daily):
+    -Scope quick                    financial figures (Yahoo, no AI) + news for layers 1-7 (light AI); fresh ones are skipped
+  COSTLY (long, many tokens; update single stocks / one sector first):
+    -Scope stock  -Target NVDA,ANT  analysis (and judging) for those stocks only    <- recommended
+    -Scope sector -Target semi -Parts judge                                          one sector's judging
+    -Scope sector -Target semi -Parts profile                                        one sector's company profiles (3 models)
+    -Scope all -Parts analysis -Oldest 30                                            the 30 oldest analyses (~1.5 h)
+    -Scope all -Parts analysis | judge | profile                                     everything: needs -Yes
+  OTHER:
+    -Scope all | layer -Target 2 | sector -Target semi | figures [-Target NVDA]
+    -Parts figures,news,analysis,judge,profile   limit what runs (judge = AI panel scores moat/opportunity;
+                                    profile = plain-language company descriptions: GPT drafts, Claude revises, Gemini checks)
     -Account codex -Model gpt-...   which AI account/model (default: the task choices in ai-accounts.json)
-    -DryRun                         show the job list only
+    -DryRun                         show the jobs, what is skipped and the time estimate only
+    -Force                          rerun results that are still fresh
+    -Yes                            start a costly run (more than 30 analyses, or more than one sector of judging or profiles)
 
-  Runs 3 AI jobs at a time and STOPS at the first usage-limit / rate-limit error (no paid extra usage).
+  Results newer than $FreshDays (common.ps1: figures 7, news 1, analysis 1, judge 30, profile 90 days) are skipped
+  for all / layer / sector / quick. A stock scope always reruns its stocks.
+  Runs 3 AI jobs at a time. When an account runs out of usage, the work carries on with the other signed-in
+  accounts (no paid extra usage): analyses and news switch account, the judging panel and the profile steps leave
+  that model out. The run stops only when every account is out.
   Log: logs\update-<yyyy-MM-dd-HHmm>.log
 #>
-param([ValidateSet('all', 'layer', 'sector', 'stock', 'figures')][string]$Scope = 'all', [string[]]$Target,
-  [string[]]$Parts, [string]$Account, [string]$Model, [int]$Parallel = 3, [switch]$DryRun)
+param([ValidateSet('all', 'layer', 'sector', 'stock', 'figures', 'quick')][string]$Scope = 'all', [string[]]$Target,
+  [string[]]$Parts, [string]$Account, [string]$Model, [int]$Parallel = 3, [int]$Oldest = 0, [switch]$DryRun, [switch]$Force, [switch]$Yes)
 $ErrorActionPreference = 'Stop'
 . (Join-Path $PSScriptRoot 'common.ps1')
 
-# ---- expand the scope into jobs
-$Target = @($Target | ForEach-Object { $_ -split '[,\s]+' } | Where-Object { $_ })
-$all = Get-AllTickers; $layers = Get-Layers
-$html = [IO.File]::ReadAllText($AiHtml, $Utf8)
-$lensOf = @{}; foreach ($t in $all) { $m = [regex]::Match($html, "(?m)^\s*$([regex]::Escape($t)):\{[^\n]*?lens:'(\w+)'"); if ($m.Success) { $lensOf[$t] = $m.Groups[1].Value } }
-switch ($Scope) {
-  'all'     { $tick = $all; $lays = 1..7 }
-  'layer'   { $lays = @($Target | ForEach-Object { [int]$_ }); $tick = @($layers | Where-Object { $lays -contains $_.n } | ForEach-Object { $_.tickers } | Select-Object -Unique) }
-  'sector'  { $tick = @($all | Where-Object { $Target -contains $lensOf[$_] }); $lays = @($layers | Where-Object { @($_.tickers | Where-Object { $tick -contains $_ }).Count } | ForEach-Object { $_.n }) }
-  'stock'   { $tick = @($Target | ForEach-Object { $_.ToUpper() } | Where-Object { $all -contains $_ }); $lays = @() }
-  'figures' { $tick = if ($Target) { @($Target | ForEach-Object { $_.ToUpper() }) } else { $all }; $lays = @() }
-}
-$want = if ($Parts) { @($Parts | ForEach-Object { $_ -split ',' }) } elseif ($Scope -eq 'figures') { @('figures') } else { @('figures', 'news', 'analysis', 'judge') }
-$doFig = $want -contains 'figures'; $doNews = ($want -contains 'news') -and $lays.Count; $doAna = ($want -contains 'analysis') -and $Scope -ne 'figures'
-# judging panel: one job per (sector, signed-in judge); a stock scope re-scores only those stocks
-$doJudge = ($want -contains 'judge') -and $Scope -ne 'figures'
-$judges = if ($doJudge) { @(Get-ActiveJudges) } else { @() }
-$lensMap = Get-LensMap; $lenses = @($tick | ForEach-Object { $lensMap[$_] } | Where-Object { $_ } | Select-Object -Unique)
-# analyses: oldest first
-$tickAna = @($tick | ForEach-Object { $f = Join-Path $AiDir "$_.json"; $at = [datetime]::MinValue
-  if (Test-Path $f) { try { $at = [datetime](([IO.File]::ReadAllText($f, $Utf8) | ConvertFrom-Json).generatedAt) } catch {} }
-  [pscustomobject]@{ t = $_; at = $at } } | Sort-Object at, t | ForEach-Object { $_.t })
+# ---- expand the scope into jobs (shared with the page's Update panel: Get-UpdatePlan in common.ps1)
+$partList = @($Parts | ForEach-Object { $_ -split ',' } | Where-Object { $_ })
+$needJudges = $Scope -notin 'figures', 'quick' -and (-not $partList.Count -or $partList -contains 'judge')
+$judges = if ($needJudges) { @(Get-ActiveJudges) } else { @() }   # signed-in panel members only (checking runs each CLI)
+$plan = Get-UpdatePlan -Scope $Scope -Target $Target -Parts $partList -Force:$Force -Judges $judges -Oldest $Oldest
 $aiArgs = @(); if ($Account) { $aiArgs += @('-Account', $Account) }; if ($Model) { $aiArgs += @('-Model', $Model) }
+$newsJobs = @($plan.news | ForEach-Object { @{ key = $_; script = 'news.ps1'; args = @('-Layer', $_.Substring(1)) + $aiArgs } })
+$anaJobs = @($plan.analysis | ForEach-Object { @{ key = $_; script = 'analyze.ps1'; args = @('-Ticker', $_) + $aiArgs } })
+$judgeJobs = @($plan.judge | ForEach-Object { @{ key = $_.key; script = 'judge.ps1'; args = $_.args } })
+$profJobs = @($plan.profile | ForEach-Object { @{ key = $_.key; script = 'profile.ps1'; args = $_.args } })
 
-Write-Host "Update: scope=$Scope target=$($Target -join ',') parts=$($want -join ',') account=$(if ($Account) { $Account } else { '(task default)' }) model=$(if ($Model) { $Model } else { '(default)' })"
-Write-Host "  figures: $(if ($doFig) { "$($tick.Count) stocks" } else { '-' }) | news: $(if ($doNews) { 'L' + ($lays -join ', L') } else { '-' }) | analyses: $(if ($doAna) { "$($tickAna.Count) ($($tickAna -join ', '))" } else { '-' }) | judging: $(if ($doJudge) { "$($lenses.Count) sector(s) x $($judges.Count) model(s) [$(($judges | ForEach-Object { $_.model }) -join ', ')]" } else { '-' })"
+$est = $plan.estimate
+Write-Host "Update: scope=$Scope target=$($Target -join ',') account=$(if ($Account) { $Account } else { '(task default)' }) model=$(if ($Model) { $Model } else { '(default)' })"
+$what = @{
+  figures = "$($plan.figures.Count) stocks (Yahoo)"; news = ($plan.news -join ', ')
+  analysis = "$($plan.analysis.Count) stocks$(if ($plan.analysisTotal -gt $plan.analysis.Count) { " (oldest of $($plan.analysisTotal))" })"
+  judge = "$($plan.judge.Count) runs, $($plan.judgeSectors) sector(s)"
+  profile = "$($plan.profile.Count) sector(s), $(if ($est.Contains('profile')) { $est.profile.stocks }) stocks" }
+$weightText = @{ none = 'no AI'; light = 'light AI'; heavy = 'HEAVY AI' }
+foreach ($part in 'figures', 'news', 'analysis', 'judge', 'profile') {
+  if (-not $est.Contains($part)) { continue }
+  $e = $est[$part]; $tk = if ($e.tokensPerJob) { ', ~{0:N0} tokens/job' -f $e.tokensPerJob } else { '' }
+  Write-Host ("  {0,-9} {1,-34} {2,-9} {3}{4}" -f $part, $what[$part], (Format-Minutes $e.minutes), $weightText[$e.weight], $tk)
+}
+if (-not $est.Count) { Write-Host '  nothing to run' } else { Write-Host "  total $(Format-Minutes $plan.totalMinutes)" }
+if ($plan.skipped.Count) { Write-Host "  skipped, still fresh (-Force to rerun): $($plan.skipped.Count) ($(($plan.skipped | Select-Object -First 12) -join ', ')$(if ($plan.skipped.Count -gt 12) { ', ...' }))" }
+if ($plan.costly -and -not $Yes) {
+  Write-Host "`nCOSTLY: $(Format-Minutes $plan.totalMinutes) and many tokens." -ForegroundColor Yellow
+  Write-Host "  Cheaper first: update single stocks (-Scope stock -Target NVDA,AMD), one sector's judging or profiles (-Scope sector -Target semi -Parts judge)," -ForegroundColor Yellow
+  Write-Host "  or the oldest analyses only (-Scope all -Parts analysis -Oldest 30). To run this anyway, add -Yes." -ForegroundColor Yellow
+  return
+}
 if ($DryRun) { return }
 
 $logDir = Join-Path $AiRoot 'logs'; if (-not (Test-Path $logDir)) { New-Item -ItemType Directory -Force $logDir | Out-Null }
 Start-Transcript -Path (Join-Path $logDir ("update-{0}.log" -f (Get-Date -Format 'yyyy-MM-dd-HHmm'))) | Out-Null
-$done = @(); $failed = @(); $stopped = ''
+$done = @(); $failed = @(); $stopped = ''; $outSkipped = @()
 function Get-Status([string]$key) { $f = Join-Path $AiJobs "$key.json"; if (Test-Path $f) { try { return [IO.File]::ReadAllText($f, $Utf8) | ConvertFrom-Json } catch {} }; return $null }
 function Start-Tool([string]$script, [string[]]$a) { Start-Process powershell -PassThru -WindowStyle Hidden -ArgumentList (@('-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', "`"$(Join-Path $PSScriptRoot $script)`"") + $a) }
-# Run jobs (key, script, args) $Parallel at a time; stop at the first usage-limit error.
+# Run jobs (key, script, args) $Parallel at a time. A usage limit stops the run only when every account is out:
+# analysis / news / profile jobs already switch to the remaining accounts, so their limit error means none is left;
+# a judge's limit only leaves that judge's other sectors out.
 $authDead = @{}   # provider -> sign-in error; that provider's remaining jobs are skipped
 function Invoke-Jobs($jobs) {
   $q = [System.Collections.Generic.Queue[object]]::new(); $jobs | ForEach-Object { $q.Enqueue($_) }
@@ -59,7 +79,10 @@ function Invoke-Jobs($jobs) {
     $batch = @()
     while ($q.Count -and $batch.Count -lt $Parallel) {
       $j = $q.Dequeue(); $prov = Get-JobProvider $j.key $Account $Model
-      if ($prov -and $authDead.ContainsKey($prov)) {
+      if ($j.key -match '^J-[a-z]+-(.+)$' -and ($note = Get-LimitNote $Matches[1])) {
+        Write-JobStatus $j.key 'error' "$note; the other judges carry on. Score this sector again after that."; $script:outSkipped += $j.key; continue
+      }
+      if ($j.key -match '^J-' -and $prov -and $authDead.ContainsKey($prov)) {   # analyses / news switch account by themselves
         $m = "$($SignInHint[$prov]) sign-in expired: open AI accounts, $($SignInHint[$prov]), Sign in. Then update again."
         Write-JobStatus $j.key 'error' $m; $script:failed += $j.key; continue
       }
@@ -73,7 +96,9 @@ function Invoke-Jobs($jobs) {
       $s = Get-Status $j.key
       if ($s -and $s.state -eq 'done') { $script:done += $j.key }
       else { $msg = if ($s) { [string]$s.message } else { 'no status' }; $script:failed += $j.key; Write-Warning "$($j.key): $msg"
-        if (Test-LimitError $msg) { $script:stopped = "usage limit at $($j.key): $msg" }
+        if (Test-LimitError $msg) {
+          if ($j.key -match '^J-') { Write-Warning "$($j.key): that judge is out of usage; the others carry on." }
+          else { $script:stopped = "every account is out of usage ($($j.key)): $msg" } }
         elseif ($j.prov -and (Test-AuthError $msg) -and -not $authDead.ContainsKey($j.prov)) {
           $authDead[$j.prov] = $msg; Write-Warning "$($SignInHint[$j.prov]) sign-in failed; skipping its other jobs. Sign in again under AI accounts." } }
     }
@@ -81,19 +106,25 @@ function Invoke-Jobs($jobs) {
   return @($q.ToArray() | ForEach-Object { $_.key })
 }
 $left = @()
-if ($doFig) {
+if ($plan.figures.Count) {
   Write-Host "`n--- figures (Yahoo) ---"
-  $p = Start-Tool 'fundamentals.ps1' $(if ($Scope -eq 'all' -or ($Scope -eq 'figures' -and -not $Target)) { @('-All') } else { @('-Ticker', ($tick -join ',')) }); $p.WaitForExit()
-  if ((Get-Status 'FUND').state -eq 'done') { $done += 'figures' } else { $failed += 'figures' }
+  $p = Start-Tool 'fundamentals.ps1' ($(if ($plan.figuresAll) { @('-All') } else { @('-Ticker', ($plan.figures -join ',')) }) + '-Quiet'); $p.WaitForExit()
+  $fs = Get-Status 'FUND'; if ($fs.state -eq 'done') { $done += 'figures' } else { $failed += 'figures' }; if ($fs) { Write-Host "  $($fs.message)" }
 }
-if ($doNews -and -not $stopped) { Write-Host "`n--- news ---"; $left += Invoke-Jobs @($lays | ForEach-Object { @{ key = "L$_"; script = 'news.ps1'; args = @('-Layer', "$_") + $aiArgs } }) }
-if ($doAna -and -not $stopped) { Write-Host "`n--- analyses ---"; $left += Invoke-Jobs @($tickAna | ForEach-Object { @{ key = $_; script = 'analyze.ps1'; args = @('-Ticker', $_) + $aiArgs } }) }
-elseif ($doAna) { $left += $tickAna }
-if ($doJudge -and $judges.Count -and -not $stopped) { Write-Host "`n--- judging panel ---"; $left += Invoke-Jobs @(foreach ($l in $lenses) { foreach ($j in $judges) { @{ key = "J-$l-$($j.profile)"; script = 'judge.ps1'; args = @('-Sector', $l, '-Judge', $j.profile) + $(if ($Scope -eq 'stock') { @('-Ticker', ($tick -join ',')) } else { @() }) } } }) }
+if ($newsJobs.Count -and -not $stopped) { Write-Host "`n--- news ---"; $left += Invoke-Jobs $newsJobs }
+elseif ($newsJobs.Count) { $left += $newsJobs.key }
+if ($anaJobs.Count -and -not $stopped) { Write-Host "`n--- analyses ---"; $left += Invoke-Jobs $anaJobs }
+elseif ($anaJobs.Count) { $left += $anaJobs.key }
+if ($judgeJobs.Count -and -not $stopped) { Write-Host "`n--- judging panel ---"; $left += Invoke-Jobs $judgeJobs }
+elseif ($judgeJobs.Count) { $left += $judgeJobs.key }
+if ($profJobs.Count -and -not $stopped) { Write-Host "`n--- company profiles (draft > revise > check) ---"; $left += Invoke-Jobs $profJobs }
+elseif ($profJobs.Count) { $left += $profJobs.key }
 
-Write-Host "`n=== done: $($done.Count) | failed: $($failed.Count) ==="
+Write-Host "`n=== done: $($done.Count) | failed: $($failed.Count) | skipped (fresh): $($plan.skipped.Count) ==="
 if ($done) { Write-Host "Updated: $($done -join ', ')" }
 if ($failed) { Write-Host "Failed: $($failed -join ', ')" -ForegroundColor Yellow }
+if ($outSkipped) { Write-Host "Left out (that account is out of usage; run them again later): $($outSkipped -join ', ')" -ForegroundColor Yellow }
+$lim = Get-AccountLimits; foreach ($id in @($lim.get_Keys())) { Write-Host "OUT OF USAGE: $(Get-LimitNote $id). Its work went to the other accounts." -ForegroundColor Yellow }
 if ($stopped) { Write-Host "STOPPED ($stopped). Not reached: $($left -join ', ')" -ForegroundColor Yellow }
 foreach ($p in $authDead.Keys) { Write-Host "SIGN IN AGAIN: $($SignInHint[$p]) (AI accounts, $($SignInHint[$p]), Sign in). Its jobs were skipped." -ForegroundColor Yellow }
 Stop-Transcript | Out-Null

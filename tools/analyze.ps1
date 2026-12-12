@@ -36,6 +36,7 @@ foreach ($t in $Ticker) {
   $i++; Write-Host "`n=== $i / $(@($Ticker).Count): $t ===" -ForegroundColor Cyan
   if ($SkipExisting -and (Test-Path (Join-Path $AiDir "$t.json"))) { Write-Host "[$t] already done elsewhere, skipping."; continue }
   try {
+    $sw = [Diagnostics.Stopwatch]::StartNew()   # saved as durationSec: the Update panel's time estimates use it
     $co = Get-Company $t
     if (-not $co) { throw "Ticker $t is not in the CO table of the page." }
     Write-Host "[$t] fetching prices and indicators..."
@@ -44,7 +45,7 @@ foreach ($t in $Ticker) {
     if ($LASTEXITCODE -ne 0 -or -not $indJson) { throw "Indicator download failed for $($co.tv)" }
     $ind = ($indJson | Out-String) | ConvertFrom-Json
     # The model doesn't need the 120-day series; keep the prompt small.
-    $indForModel = $ind | Select-Object * -ExcludeProperty spark, sparkEma50 | ConvertTo-Json -Depth 5
+    $indForModel = $ind | Select-Object * -ExcludeProperty spark, sparkEma50, fetchedAt | ConvertTo-Json -Depth 5 -Compress
 
     $promptText = @"
 $prompt
@@ -65,7 +66,9 @@ $indForModel
     $who = Resolve-AiChoice 'analysis' $Account $Model
     Write-Host "[$t] asking $($who.profile.label) $($who.model) (web research + evaluation, usually 2-5 minutes)..."
     Write-JobStatus $t 'running' "$($who.profile.label) $($who.model) is researching news and writing the evaluation"
-    $res = Invoke-AI -Task analysis -Prompt $promptText -SchemaPath $schemaPath -Account $Account -Model $Model -Effort $Effort
+    # Out of usage on that account: the next signed-in account takes over (the result records which model wrote it).
+    $switch = { param($c, $why) Write-Warning "[$t] $why; using $($c.profile.label) $($c.model)"; Write-JobStatus $t 'running' "$why. $($c.profile.label) $($c.model) is writing the evaluation instead" }
+    $res = Invoke-AIFallback -Task analysis -Prompt $promptText -SchemaPath $schemaPath -Account $Account -Model $Model -Effort $Effort -OnSwitch $switch
     $body = $res.structured
     if (-not $body -or -not $body.en -or -not $body.th) { throw 'The AI answered, but not in the expected analysis format.' }
 
@@ -73,7 +76,7 @@ $indForModel
       ticker = $t; name = $co.name; symbol = $co.tv
       model = $(if ($res.model) { $res.model } else { $res.provider }); provider = $res.provider; account = $res.account; effort = $Effort
       generatedAt = (Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ')
-      costUsd = $res.costUsd
+      costUsd = $res.costUsd; durationSec = [int]$sw.Elapsed.TotalSeconds; tokens = $res.tokens
       stance = $body.stance; thesis = $body.thesis
       indicators = $ind; en = $body.en; th = $body.th; sources = $body.sources
       revenueMix = $body.revenueMix
@@ -81,7 +84,8 @@ $indForModel
     [IO.File]::WriteAllText((Join-Path $AiDir "$t.json"), ($out | ConvertTo-Json -Depth 10), $Utf8)
     & (Join-Path $PSScriptRoot 'build-analysis.ps1')
     Write-JobStatus $t 'done' 'Analysis updated'
-    Write-Host "[$t] done."
+    $head = ([string]$body.en.summary -split '(?<=[.!?])\s')[0]
+    Write-Host "[$t] done: stance $($body.stance), thesis $($body.thesis) | $head"
   } catch {
     $failed += $t
     Write-JobStatus $t 'error' $_.Exception.Message

@@ -7,17 +7,24 @@
   trend. ALL MONEY IS IN USD, converted at today's exchange rate (the same rate for every year,
   so currency moves do not distort the trends).
 
+  Yahoo renames statement fields now and then (TotalRevenue, EBITDA and DilutedAverageShares
+  stopped returning data in late 2026), so each item lists several field names and the first
+  one with data wins. If Yahoo returns no history for a stock, the history saved earlier is kept
+  and the stock is marked "stale" instead of being wiped.
+
   Usage:
     powershell -NoProfile -ExecutionPolicy Bypass -File tools\fundamentals.ps1 -All
     powershell -NoProfile -ExecutionPolicy Bypass -File tools\fundamentals.ps1 -Ticker NVDA,ANT
+    add -Quiet to print only the summary (no line per stock)
   Writes data\fundamentals.json (merged) and rebuilds fundamentals.js.
 #>
-param([string[]]$Ticker, [switch]$All)
+param([string[]]$Ticker, [switch]$All, [switch]$Quiet)
 $ErrorActionPreference = 'Stop'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 . (Join-Path $PSScriptRoot 'common.ps1')
 
-if ($All -or -not $Ticker) { $Ticker = Get-AllTickers }
+$full = $All -or -not $Ticker
+if ($full) { $Ticker = Get-AllTickers }
 $Ticker = @($Ticker | ForEach-Object { $_ -split '[,\s]+' } | Where-Object { $_ } | ForEach-Object { $_.ToUpper() })
 Write-JobStatus 'FUND' 'running' "Downloading figures for $($Ticker.Count) stocks"
 
@@ -51,24 +58,44 @@ function Get-Fit([double[]]$x, [double[]]$y) {
   return @{ slope = $b; r2 = $(if ($syy -gt 0) { ($sxy * $sxy) / ($sxx * $syy) } else { 0 }) }
 }
 
-$items = [ordered]@{ rev = 'TotalRevenue'; gp = 'GrossProfit'; oi = 'OperatingIncome'; ni = 'NetIncome'; fcf = 'FreeCashFlow'; ebitda = 'EBITDA'
-  assets = 'TotalAssets'; equity = 'StockholdersEquity'; debt = 'TotalDebt'; cash = 'CashAndCashEquivalents'; shares = 'DilutedAverageShares' }
-$flowKeys = 'rev', 'gp', 'oi', 'ni', 'fcf', 'ebitda', 'shares'        # TTM comes from trailing*; balance items from the latest quarter
-$types = @(foreach ($v in $items.Values) { "annual$v"; "quarterly$v" }) + @(foreach ($k in $flowKeys) { "trailing$($items[$k])" })
+# Each item: Yahoo field names to try, in order; the first with data wins.
+$items = [ordered]@{
+  rev = @('OperatingRevenue', 'TotalRevenue'); gp = @('GrossProfit'); oi = @('OperatingIncome'); ni = @('NetIncome'); fcf = @('FreeCashFlow')
+  ebitda = @('NormalizedEBITDA', 'EBITDA'); assets = @('TotalAssets'); equity = @('StockholdersEquity'); debt = @('TotalDebt')
+  cash = @('CashAndCashEquivalents'); shares = @('DilutedAverageShares', 'OrdinarySharesNumber', 'ShareIssued') }
+$flowKeys = 'rev', 'gp', 'oi', 'ni', 'fcf', 'ebitda'   # TTM comes from trailing*; balance items and share counts from the latest quarter
+$names = @(@($items.Values | ForEach-Object { $_ }) + @('EBIT', 'DepreciationAndAmortization') | Select-Object -Unique)
+$types = @(foreach ($v in $names) { "annual$v"; "quarterly$v"; "trailing$v" })
 $p1 = [DateTimeOffset]::new([datetime]'2018-01-01').ToUnixTimeSeconds(); $p2 = [DateTimeOffset]::UtcNow.ToUnixTimeSeconds()
+
+# One item's points for one period kind (annual / quarterly / trailing), from the first field name with data.
+function Get-Points([hashtable]$raw, [string]$k, [string]$p) {
+  foreach ($n in $items[$k]) { $key = "$p$n"; if ($raw.ContainsKey($key) -and $raw[$key].Count) { return $raw[$key] } }
+  if ($k -eq 'ebitda' -and $raw.ContainsKey("${p}EBIT") -and $raw.ContainsKey("${p}DepreciationAndAmortization")) {
+    # last resort: EBIT + depreciation & amortization on matching dates
+    $da = $raw["${p}DepreciationAndAmortization"]
+    return @(foreach ($e in $raw["${p}EBIT"]) { $h = @($da | Where-Object { $_.d -eq $e.d }); if ($h.Count) { [pscustomobject]@{ d = $e.d; v = $e.v + $h[0].v } } })
+  }
+  return @()
+}
+function Get-Val($pts, [string]$d) { $hit = @($pts | Where-Object { $_.d -eq $d }); if ($hit.Count) { return $hit[0].v }; return $null }
+function Get-Last($pts) { $a = @($pts | Where-Object { $_ } | Sort-Object d); if ($a.Count) { return $a[-1] }; return $null }
 
 $file = Join-Path $DataDir 'fundamentals.json'
 if (-not (Test-Path $DataDir)) { New-Item -ItemType Directory -Force $DataDir | Out-Null }
 $db = [ordered]@{ fetchedAt = $null; source = 'Yahoo Finance'; currency = 'USD'; stocks = [ordered]@{} }
 if (Test-Path $file) { try { ([IO.File]::ReadAllText($file, $Utf8) | ConvertFrom-Json).stocks.PSObject.Properties | ForEach-Object { $db.stocks[$_.Name] = $_.Value } } catch {} }
+# Drop stocks no longer on the page. get_Keys(), not .Keys: the ticker KEYS would shadow the .Keys property.
+if ($full) { foreach ($old in @($db.stocks.get_Keys())) { if ($Ticker -notcontains $old) { $db.stocks.Remove($old) } } }
 
-$i = 0; $ok = 0
+$i = 0; $ok = 0; $noHist = @(); $failed = @()
+$today = (Get-Date).ToString('yyyy-MM-dd')
 foreach ($t in $Ticker) {
   $i++
   $co = Get-Company $t
-  if (-not $co) { Write-Warning "[$t] not in the CO table"; continue }
+  if (-not $co) { Write-Warning "[$t] not in the CO table"; $failed += $t; continue }
   $y = ConvertTo-YahooSymbol $co.tv; $ye = [uri]::EscapeDataString($y)
-  Write-Host "[$i/$($Ticker.Count)] $t ($y)"
+  if (-not $Quiet) { Write-Host "[$i/$($Ticker.Count)] $t ($y)" }
   try {
     $r = (Get-Json "https://query2.finance.yahoo.com/v10/finance/quoteSummary/$ye`?modules=financialData,defaultKeyStatistics,summaryDetail,earningsTrend,price&crumb=$cq").quoteSummary.result[0]
     if (-not $r) { throw 'no quoteSummary result' }
@@ -81,26 +108,26 @@ foreach ($t in $Ticker) {
     $ts = (Get-Json "https://query2.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/$ye`?type=$($types -join ',')&period1=$p1&period2=$p2&crumb=$cq").timeseries.result
     $raw = @{}
     foreach ($res in $ts) { $ty = $res.meta.type[0]; $raw[$ty] = @($res.$ty | Where-Object { $_ -and $_.reportedValue } | ForEach-Object { [pscustomobject]@{ d = [string]$_.asOfDate; v = [double]$_.reportedValue.raw } }) }
-    $years = @($raw["annual$($items.rev)"] | ForEach-Object { $_.d } | Sort-Object -Unique | Select-Object -Last 4)
-    $val = { param($ty, $d) $hit = @($raw[$ty] | Where-Object { $_.d -eq $d }); if ($hit.Count) { $hit[0].v } else { $null } }
-    $last = { param($ty) $a = @($raw[$ty] | Sort-Object d); if ($a.Count) { $a[-1] } else { $null } }
+    $P = @{}; foreach ($k in $items.Keys) { foreach ($pk in 'annual', 'quarterly', 'trailing') { $P["$pk.$k"] = @(Get-Points $raw $k $pk) } }
+    # Fiscal years from revenue; companies without revenue fall back to net income or assets dates.
+    $ysrc = $P['annual.rev']; if (-not $ysrc.Count) { $ysrc = $P['annual.ni'] }; if (-not $ysrc.Count) { $ysrc = $P['annual.assets'] }
+    $years = @($ysrc | ForEach-Object { $_.d } | Sort-Object -Unique | Select-Object -Last 4)
     $ser = [ordered]@{ t = @() }; foreach ($k in $items.Keys) { $ser[$k] = @() }
     foreach ($d in $years) {
       $ser.t += $d
-      foreach ($k in $items.Keys) { $v = & $val "annual$($items[$k])" $d; $ser[$k] += $(if ($k -eq 'shares') { $v } else { Mul $v $kFin }) }
+      foreach ($k in $items.Keys) { $v = Get-Val $P["annual.$k"] $d; $ser[$k] += $(if ($k -eq 'shares') { $v } else { Mul $v $kFin }) }
     }
-    $ttmRev = & $last "trailing$($items.rev)"
-    if ($ttmRev -and (-not $years.Count -or $ttmRev.d -gt $years[-1])) {
+    $ttmRef = Get-Last $P['trailing.rev']; if (-not $ttmRef) { $ttmRef = Get-Last $P['trailing.ni'] }
+    if ($ttmRef -and (-not $years.Count -or $ttmRef.d -gt $years[-1])) {
       $ser.t += 'TTM'
       foreach ($k in $items.Keys) {
-        $src = if ($flowKeys -contains $k) { & $last "trailing$($items[$k])" } else { & $last "quarterly$($items[$k])" }
-        if ($k -eq 'shares' -and -not $src) { $src = & $last "quarterly$($items[$k])" }
+        $src = if ($flowKeys -contains $k) { Get-Last $P["trailing.$k"] } else { Get-Last $P["quarterly.$k"] }
         $v = if ($src) { $src.v } else { $null }
         $ser[$k] += $(if ($k -eq 'shares') { $v } else { Mul $v $kFin })
       }
     }
-    $qd = @($raw["quarterly$($items.rev)"] | ForEach-Object { $_.d } | Sort-Object -Unique | Select-Object -Last 5)
-    $q = [ordered]@{ t = $qd; rev = @($qd | ForEach-Object { Mul (& $val "quarterly$($items.rev)" $_) $kFin }); ni = @($qd | ForEach-Object { Mul (& $val "quarterly$($items.ni)" $_) $kFin }) }
+    $qd = @($P['quarterly.rev'] | ForEach-Object { $_.d } | Sort-Object -Unique | Select-Object -Last 5)
+    $q = [ordered]@{ t = $qd; rev = @($qd | ForEach-Object { Mul (Get-Val $P['quarterly.rev'] $_) $kFin }); ni = @($qd | ForEach-Object { Mul (Get-Val $P['quarterly.ni'] $_) $kFin }) }
 
     # Market cap per year = today's market cap × (price then ÷ price now) × (shares then ÷ shares now).
     $mon = (Get-Json "https://query1.finance.yahoo.com/v8/finance/chart/$ye`?range=5y&interval=1mo").chart.result[0]
@@ -114,7 +141,10 @@ foreach ($t in $Ticker) {
       $sh = $ser.shares[$j]
       if ($p -and $pxNow -and $mcap -and $sh -and $shNow) { $mcap * ($p / $pxNow) * ($sh / $shNow) } else { $null }
     })
-    $price5y = @(for ($m = 0; $m -lt $mt.Count; $m++) { if ($null -ne $mc[$m]) { ,@([DateTimeOffset]::FromUnixTimeSeconds($mt[$m]).UtcDateTime.ToString('yyyy-MM'), [math]::Round([double]$mc[$m] * $kPx, 2)) } })
+    # Monthly closes; Yahoo repeats the current month as a last extra bar, so keep one point per month (the latest).
+    $pm = [ordered]@{}
+    for ($m = 0; $m -lt $mt.Count; $m++) { if ($null -ne $mc[$m]) { $pm[[DateTimeOffset]::FromUnixTimeSeconds($mt[$m]).UtcDateTime.ToString('yyyy-MM')] = [math]::Round([double]$mc[$m] * $kPx, 2) } }
+    $price5y = @(foreach ($k in $pm.Keys) { ,@($k, $pm[$k]) })
 
     # 12-1 month price trend: fit ln(price) over the last year, skipping the latest ~21 trading days.
     $day = (Get-Json "https://query1.finance.yahoo.com/v8/finance/chart/$ye`?range=1y&interval=1d").chart.result[0]
@@ -127,15 +157,28 @@ foreach ($t in $Ticker) {
     }
 
     $nextY = $null; foreach ($tr in @($r.earningsTrend.trend)) { if ($tr.period -eq '+1y') { $nextY = Raw $tr.revenueEstimate.growth } }
-    $db.stocks[$t] = [ordered]@{
-      symbol = $y; asOf = (Get-Date).ToString('yyyy-MM-dd'); priceCurrency = $cur; statementCurrency = $fin
+    $entry = [ordered]@{
+      symbol = $y; asOf = $today; histAsOf = $today; priceCurrency = $cur; statementCurrency = $fin
       usdRate = [ordered]@{ price = $kPx; statements = $kFin }
       price = Mul (Raw $r.financialData.currentPrice) $kPx; marketCap = $mcap
       forwardPE = Raw $r.summaryDetail.forwardPE; trailingPE = Raw $r.summaryDetail.trailingPE; revGrowthNextY = $nextY; roe = Raw $r.financialData.returnOnEquity
       ser = $ser; q = $q; price5y = $price5y; px12 = $px12
     }
-    $ok++
+    if ($ser.t.Count) { $ok++ }
+    else {
+      # No statement history this time: keep what we had rather than wiping the scores.
+      $noHist += $t
+      $old = if ($db.stocks.Contains($t)) { $db.stocks[$t] } else { $null }
+      if ($old -and $old.ser -and @($old.ser.t).Count) {
+        $entry.ser = $old.ser; $entry.q = $old.q
+        $entry.histAsOf = if ($old.PSObject.Properties['histAsOf'] -and $old.histAsOf) { $old.histAsOf } else { $old.asOf }
+        $entry.stale = "Yahoo returned no statement history on $today; showing history from $($entry.histAsOf)"
+      } else { $entry.histAsOf = $null }
+      Write-Warning "[$t] no statement history from Yahoo$(if ($entry.Contains('stale')) { ' (kept the saved history)' })"
+    }
+    $db.stocks[$t] = $entry
   } catch {
+    $failed += $t
     Write-Warning "[$t] $($_.Exception.Message)"
     if (-not $db.stocks.Contains($t)) { $db.stocks[$t] = [ordered]@{ symbol = $y; error = $_.Exception.Message } }
   }
@@ -144,6 +187,10 @@ foreach ($t in $Ticker) {
 $db.fetchedAt = (Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ')
 $db.rates = $fx
 [IO.File]::WriteAllText($file, ($db | ConvertTo-Json -Depth 8 -Compress), $Utf8)
-& (Join-Path $PSScriptRoot 'build-analysis.ps1')
-Write-JobStatus 'FUND' 'done' "Figures updated for $ok of $($Ticker.Count) stocks"
-Write-Host "fundamentals: $ok of $($Ticker.Count) stocks updated (USD)"
+if ($Quiet) { & (Join-Path $PSScriptRoot 'build-analysis.ps1') | Out-Null } else { & (Join-Path $PSScriptRoot 'build-analysis.ps1') }
+$msg = "Figures updated for $ok of $($Ticker.Count) stocks"
+if ($noHist.Count) { $msg += "; no statement history: $($noHist -join ', ')" }
+if ($failed.Count) { $msg += "; failed: $($failed -join ', ')" }
+# Mostly missing history means Yahoo changed something: show it as an error on the page, not "done".
+Write-JobStatus 'FUND' $(if ($ok -ge [math]::Ceiling($Ticker.Count / 2)) { 'done' } else { 'error' }) $msg
+Write-Host "fundamentals: $msg (USD)"

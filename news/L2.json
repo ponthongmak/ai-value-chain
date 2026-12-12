@@ -1,243 +1,234 @@
 {
     "layer":  2,
     "name":  "AI Semiconductors \u0026 Manufacturing",
-    "model":  "gpt-6.2-astra",
-    "provider":  "codex",
-    "account":  "Codex (ChatGPT)",
-    "generatedAt":  "2026-11-24T16:38:13Z",
+    "model":  "gemini-4-neon-medium",
+    "provider":  "antigravity",
+    "account":  "Antigravity (Google)",
+    "generatedAt":  "2026-12-11T06:29:38Z",
     "period":  [
-                   "2026-11-10",
-                   "2026-11-24"
+                   "2026-11-27",
+                   "2026-12-11"
                ],
     "costUsd":  null,
     "brief":  {
-                  "en":  "NVIDIA’s data-center revenue rose 110% year over year to $107.6 billion as Vera Rubin racks began shipping. TSMC approved $40.93 billion for capacity and related investment, while Applied Materials reported 53% sales growth as chipmakers bought more equipment. New U.S. licensing requirements added a hurdle for advanced-chip shipments to five markets, including Thailand.",
-                  "th":  "รายได้ศูนย์ข้อมูลของ NVIDIA โต 110% จากปีก่อนเป็น 107.6 พันล้านดอลลาร์ ขณะที่บริษัทเริ่มส่งมอบแร็ก Vera Rubin ฝั่งการผลิต TSMC อนุมัติวงเงิน 40.93 พันล้านดอลลาร์สำหรับขยายกำลังผลิตและลงทุนด้านอื่น ส่วนยอดขายของ Applied Materials โต 53% ตามการลงทุนซื้อเครื่องจักรของผู้ผลิตชิป สหรัฐฯ ยังเพิ่มเงื่อนไขใบอนุญาตสำหรับการส่งชิปขั้นสูงไปยัง 5 ประเทศ รวมถึงไทย"
+                  "en":  "AI semiconductor demand stayed red-hot over the past two weeks, led by blowout earnings from Broadcom, Marvell, and Synopsys alongside a 63.5% YoY November revenue jump at TSMC. At the same time, U.S. export-control pressure escalated sharply: NVIDIA unveiled a lifetime-ownership model for overseas neoclouds to curb smuggling, while ASML warned against Congress\u0027s MATCH Act targeting China tool sales and servicing. Elsewhere, NVIDIA and Cerebras struck a landmark inference partnership, Micron unlocked its $35.16B buyback as CHIPS Act curbs expired, and GlobalFoundries secured $300M in U.S. photonics funding.",
+                  "th":  "ช่วง 2 สัปดาห์ที่ผ่านมา ดีมานด์ชิป AI ยังโตแรงต่อเนื่อง นำโดยงบที่พุ่งเกินคาดของ Broadcom, Marvell และ Synopsys รวมถึงยอดขายเดือน พ.ย. ของ TSMC ที่โตถึง 63.5% YoY แต่ฝั่งกฎระเบียบส่งออกสหรัฐฯ กลับตึงเครียดขึ้นมาก โดย NVIDIA ต้องปรับโมเดลมาถือครองกรรมสิทธิ์ระบบ AI เองสำหรับลูกค้า neocloud นอกสหรัฐฯ เพื่อสกัดการลักลอบส่งไปจีน ขณะที่ ASML ออกโรงเตือนร่างกฎหมาย MATCH Act ที่อาจจำกัดทั้งการขายและซ่อมบำรุงเครื่องจักรในจีน ด้านอื่นที่น่าสนใจคือดีลความร่วมมือด้าน inference ระหว่าง NVIDIA กับ Cerebras, การปลดล็อกวงเงินซื้อหุ้นคืน $35.16B ของ Micron หลังครบกำหนดข้อจำกัด CHIPS Act และเงินทุน $300M ของ GlobalFoundries สำหรับศูนย์วิจัยโฟโตนิกส์ในสหรัฐฯ"
               },
     "themes":  {
                    "en":  [
-                              "AI accelerator demand",
-                              "Foundry capacity expansion",
-                              "Chip export controls",
-                              "Cloud server CPUs"
+                              "Blowout Custom AI Silicon",
+                              "Tighter China Export Curbs",
+                              "NVIDIA-Cerebras Inference Pact",
+                              "Memory Capital Allocation Shifts"
                           ],
                    "th":  [
-                              "ความต้องการชิปเร่ง AI",
-                              "การขยายกำลังผลิตชิป",
-                              "ข้อจำกัดการส่งออกชิป",
-                              "ซีพียูสำหรับคลาวด์"
+                              "ชิป Custom AI โตทะลุเป้า",
+                              "สหรัฐฯ จ่อคุมส่งออกจีนเข้มขึ้น",
+                              "ดีล Inference ระหว่าง NVIDIA-Cerebras",
+                              "ปรับทิศลงทุนและซื้อหุ้นคืนกลุ่มเมมโมรี"
                           ]
                },
     "items":  [
                   {
-                      "date":  "2026-11-17",
-                      "publisher":  "NVIDIA",
-                      "url":  "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
-                      "tickers":  [
-                                      "NVDA"
-                                  ],
+                      "date":  "2026-12-09",
                       "impact":  "positive",
-                      "title_en":  "NVIDIA data-center revenue doubles as Vera Rubin racks begin shipping",
-                      "title_th":  "รายได้ศูนย์ข้อมูล NVIDIA โตเกินเท่าตัว พร้อมเริ่มส่งมอบแร็ก Vera Rubin",
-                      "why_en":  "Data-center sales rose 110% year over year to $107.6 billion, and NVIDIA forecast $130 billion in total quarterly revenue, plus or minus 3%, excluding any data-center compute sales to China.",
-                      "why_th":  "ยอดขายธุรกิจศูนย์ข้อมูลโต 110% จากปีก่อนเป็น 107.6 พันล้านดอลลาร์ และ NVIDIA คาดรายได้รวมไตรมาสถัดไปที่ 130 พันล้านดอลลาร์ บวกลบ 3% โดยยังไม่นับยอดขายชิปประมวลผลสำหรับศูนย์ข้อมูลในจีน"
+                      "publisher":  "Broadcom",
+                      "tickers":  [
+                                      "AVGO"
+                                  ],
+                      "title_en":  "Broadcom Q4 revenue jumps 97% to $35.44B as AI chip outlook rises to $125B",
+                      "title_th":  "Broadcom รายได้ Q4 พุ่ง 97% แตะ $35.44B พร้อมปรับเป้าชิป AI ปีหน้าขึ้นเป็น $125B",
+                      "url":  "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026",
+                      "why_en":  "AI semiconductor revenue surged 245% year-over-year to $22.3B and management raised its FY2027 AI chip forecast from $115B to $125B, confirming rapid hyperscaler adoption of custom silicon.",
+                      "why_th":  "รายได้ชิป AI โตกระโดด 245% YoY แตะ $22.3B และผู้บริหารปรับเพิ่มเป้ารายได้ชิป AI ปีงบ 2027 จาก $115B เป็น $125B ตอกย้ำว่ากลุ่ม hyperscaler เร่งใช้ชิป custom ASIC อย่างต่อเนื่อง"
                   },
                   {
-                      "date":  "2026-11-19",
-                      "publisher":  "U.S. Bureau of Industry and Security",
-                      "url":  "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
-                      "tickers":  [
-                                      "NVDA",
-                                      "AMD",
-                                      "CBRS",
-                                      "INTC",
-                                      "AVGO",
-                                      "MRVL"
-                                  ],
-                      "impact":  "negative",
-                      "title_en":  "US adds advanced-chip licensing requirements for Thailand and four other markets",
-                      "title_th":  "สหรัฐฯ เพิ่มเงื่อนไขใบอนุญาตส่งชิปขั้นสูงไปไทยและอีก 4 ประเทศ",
-                      "why_en":  "Covered shipments to Thailand, Singapore, Malaysia, Indonesia and Brazil now require licenses, though qualifying U.S.-headquartered buyers or their subsidiaries can receive chips under a reporting exception.",
-                      "why_th":  "การส่งชิปที่เข้าเกณฑ์ไปไทย สิงคโปร์ มาเลเซีย อินโดนีเซีย และบราซิลต้องขอใบอนุญาต โดยผู้รับที่มีสำนักงานใหญ่หรือบริษัทแม่สูงสุดอยู่ในสหรัฐฯ ยังใช้ข้อยกเว้นได้หากปฏิบัติตามเงื่อนไขการรายงาน"
-                  },
-                  {
-                      "date":  "2026-11-10",
-                      "publisher":  "TSMC (SEC filing)",
-                      "url":  "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000797/tsm-boardx202611xx.htm",
-                      "tickers":  [
-                                      "TSM",
-                                      "ASML",
-                                      "AMAT",
-                                      "LRCX",
-                                      "KLAC",
-                                      "ONTO",
-                                      "MKSI",
-                                      "ENTG"
-                                  ],
-                      "impact":  "positive",
-                      "title_en":  "TSMC approves $40.93 billion for manufacturing, packaging and research",
-                      "title_th":  "TSMC อนุมัติวงเงิน 40.93 พันล้านดอลลาร์สำหรับการผลิต แพ็กเกจชิป และงานวิจัย",
-                      "why_en":  "The authorization covers advanced chipmaking, packaging upgrades and fab construction, supporting demand for lithography, deposition and inspection tools as well as fab materials.",
-                      "why_th":  "วงเงินนี้ครอบคลุมทั้งสายการผลิตชิปขั้นสูง การยกระดับงานแพ็กเกจชิป และการสร้างโรงงาน จึงหนุนความต้องการเครื่องพิมพ์ลายวงจร เครื่องเคลือบฟิล์ม เครื่องตรวจสอบ และวัสดุที่ใช้ในโรงงาน"
-                  },
-                  {
-                      "date":  "2026-11-23",
-                      "publisher":  "NVIDIA",
-                      "url":  "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/default.aspx",
-                      "tickers":  [
-                                      "NVDA"
-                                  ],
+                      "date":  "2026-12-10",
                       "impact":  "mixed",
-                      "title_en":  "NVIDIA reinstates Jensen Huang as CEO while independent inquiry continues",
-                      "title_th":  "Jensen Huang กลับเป็น CEO ของ NVIDIA ขณะกรรมการอิสระเดินหน้าสอบสวน",
-                      "why_en":  "Huang’s return ends the interim leadership period during the Vera Rubin rollout, while independent directors continue investigating reports that he was targeted by a foreign intelligence effort.",
-                      "why_th":  "การกลับมาของ Huang ทำให้ NVIDIA มีผู้นำถาวรอีกครั้งในช่วงส่งมอบ Vera Rubin ขณะที่กรรมการอิสระยังสอบสวนรายงานที่ว่าเขาตกเป็นเป้าของหน่วยข่าวกรองต่างชาติ"
-                  },
-                  {
-                      "date":  "2026-11-12",
-                      "publisher":  "Applied Materials",
-                      "url":  "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026",
+                      "publisher":  "TechCrunch",
                       "tickers":  [
-                                      "AMAT"
+                                      "NVDA"
                                   ],
-                      "impact":  "positive",
-                      "title_en":  "Applied Materials revenue rises 53% as chipmakers expand production",
-                      "title_th":  "รายได้ Applied Materials โต 53% ตามการขยายกำลังผลิตชิป",
-                      "why_en":  "Fiscal fourth-quarter revenue reached $10.41 billion, and management forecast $11.1 billion, plus or minus $500 million, for the next quarter.",
-                      "why_th":  "รายได้ไตรมาส 4 ตามปีบัญชีอยู่ที่ 10.41 พันล้านดอลลาร์ และบริษัทคาดว่าไตรมาสถัดไปจะเพิ่มเป็น 11.1 พันล้านดอลลาร์ บวกลบ 500 ล้านดอลลาร์"
+                      "title_en":  "NVIDIA to retain ownership of overseas neocloud AI systems to curb chip diversion",
+                      "title_th":  "NVIDIA ปรับโมเดลถือกรรมสิทธิ์ระบบ AI เองสำหรับ neocloud ต่างประเทศเพื่อสกัดการส่งต่อให้จีน",
+                      "url":  "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+                      "why_en":  "Testifying before the House Intelligence Committee, CEO Jensen Huang outlined lifetime hardware ownership, physical inspections, and Fleet Intelligence tracking for non-U.S. cloud buyers, reshaping NVIDIA\u0027s international sales model to meet U.S. export rules.",
+                      "why_th":  "CEO Jensen Huang แถลงต่อคณะกรรมาธิการข่าวกรองสภาผู้แทนฯ ว่าจะเปลี่ยนจากการขายขาดมาเป็นการถือกรรมสิทธิ์ตลอดอายุใช้งาน พร้อมตรวจสถานที่จริงและใช้ซอฟต์แวร์ Fleet Intelligence ติดตามชิป ซึ่งช่วยลดความเสี่ยงถูกคุมเข้มเพิ่มแต่เปลี่ยนโครงสร้างการรับรู้รายได้ในตลาดต่างประเทศ"
                   },
                   {
-                      "date":  "2026-11-18",
-                      "publisher":  "Intel",
-                      "url":  "https://www.intel.com/content/www/us/en/newsroom/news/corporate/microsoft-azure-infrastructure-collaboration.html",
-                      "tickers":  [
-                                      "INTC"
-                                  ],
+                      "date":  "2026-12-10",
                       "impact":  "positive",
-                      "title_en":  "Microsoft secures multiyear Xeon supply and selects Intel packaging for Azure chips",
-                      "title_th":  "Microsoft จองกำลังผลิต Xeon หลายปี และเลือก Intel แพ็กชิปที่ออกแบบเองสำหรับ Azure",
-                      "why_en":  "The agreement covers next-generation Diamond Rapids CPUs and makes Microsoft the first customer to publicly confirm it will use Intel Foundry’s EMIB packaging for its own chips.",
-                      "why_th":  "ข้อตกลงครอบคลุมซีพียู Diamond Rapids รุ่นถัดไป และทำให้ Microsoft เป็นลูกค้ารายแรกที่เปิดเผยว่าจะใช้เทคโนโลยีแพ็กเกจ EMIB ของ Intel Foundry กับชิปที่ออกแบบเอง"
-                  },
-                  {
-                      "date":  "2026-11-12",
-                      "publisher":  "Cerebras Systems (SEC filing)",
-                      "url":  "https://www.sec.gov/Archives/edgar/data/2021728/000162828026073366/cbrsannouncesfinancialresu.htm",
-                      "tickers":  [
-                                      "CBRS"
-                                  ],
-                      "impact":  "positive",
-                      "title_en":  "Cerebras revenue grows 55% as its inference cloud expands",
-                      "title_th":  "รายได้ Cerebras โต 55% ตามการขยายตัวของคลาวด์สำหรับประมวลผลโมเดล AI",
-                      "why_en":  "Quarterly GAAP revenue reached $210.8 million, with cloud and other services up 265% year over year to $141.9 million and remaining performance obligations at $26.1 billion.",
-                      "why_th":  "รายได้ตาม GAAP อยู่ที่ 210.8 ล้านดอลลาร์ โดยรายได้คลาวด์และบริการอื่นโต 265% จากปีก่อนเป็น 141.9 ล้านดอลลาร์ และมูลค่างานตามสัญญาที่ยังต้องส่งมอบอยู่ที่ 26.1 พันล้านดอลลาร์"
-                  },
-                  {
-                      "date":  "2026-11-10",
-                      "publisher":  "TSMC (SEC filing)",
-                      "url":  "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000796/tsm-revenue20261110.htm",
+                      "publisher":  "SEC / TSMC",
                       "tickers":  [
                                       "TSM"
                                   ],
-                      "impact":  "positive",
-                      "title_en":  "TSMC October revenue rises nearly 60% year over year",
-                      "title_th":  "รายได้เดือนตุลาคมของ TSMC โตเกือบ 60% จากปีก่อน",
-                      "why_en":  "Revenue reached NT$586.89 billion, up 59.7% year over year and 14.7% from September, giving TSMC a strong start to the fourth quarter.",
-                      "why_th":  "TSMC เริ่มไตรมาส 4 ด้วยรายได้เดือนตุลาคม 586.89 พันล้านดอลลาร์ไต้หวัน เพิ่มขึ้น 59.7% จากปีก่อนและ 14.7% จากเดือนกันยายน"
+                      "title_en":  "TSMC November revenue climbs 63.5% year-over-year to NT$561.91B",
+                      "title_th":  "TSMC รายได้เดือน พ.ย. โต 63.5% YoY แตะ NT$561.91B",
+                      "url":  "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm",
+                      "why_en":  "Cumulative Jan–Nov 2026 revenue reached NT$5,047.52B (+45.3% YoY), underscoring sustained full-utilization demand for 2nm/3nm logic and AI chip packaging despite a 4.3% dip from October\u0027s record.",
+                      "why_th":  "ยอดขายสะสม 11 เดือนแรกของปี 2026 แตะ NT$5,047.52B (+45.3% YoY) สะท้อนกำลังการผลิตโหนด 2nm/3nm และแพ็กเกจจิ้งชิป AI ที่ยังแน่นมาก แม้อ่อนตัวลง 4.3% จากสถิติสูงสุดในเดือน ต.ค."
                   },
                   {
-                      "date":  "2026-11-13",
-                      "publisher":  "GlobalFoundries",
-                      "url":  "https://investors.gf.com/news-releases/news-release-details/globalfoundries-breaks-ground-first-new-semiconductor-fab-under",
-                      "tickers":  [
-                                      "GFS"
-                                  ],
-                      "impact":  "positive",
-                      "title_en":  "GlobalFoundries begins construction on $10 billion New York fab",
-                      "title_th":  "GlobalFoundries เริ่มสร้างโรงงานชิปมูลค่าราว 10 พันล้านดอลลาร์ในรัฐนิวยอร์ก",
-                      "why_en":  "The Japan-backed fab is expected to open in 2029 and add capacity for about 900,000 300mm wafers annually at full production, serving automotive, industrial and infrastructure customers.",
-                      "why_th":  "โรงงานที่ได้ทุนสนับสนุนจากญี่ปุ่นคาดว่าจะเปิดในปี 2029 และเมื่อเดินเครื่องเต็มที่จะเพิ่มกำลังผลิตเวเฟอร์ขนาด 300 มม. ได้ราว 900,000 แผ่นต่อปี สำหรับลูกค้ายานยนต์ อุตสาหกรรม และโครงสร้างพื้นฐาน"
-                  },
-                  {
-                      "date":  "2026-11-10",
-                      "publisher":  "AMD",
-                      "url":  "https://ir.amd.com/news-events/press-releases/detail/1305/amd-showcases-6th-gen-amd-epyc-processors-to-lead-next-era-of-ai-and-enterprise-computing",
-                      "tickers":  [
-                                      "AMD"
-                                  ],
-                      "impact":  "positive",
-                      "title_en":  "AMD begins shipping sixth-generation EPYC server processors",
-                      "title_th":  "AMD เริ่มส่งมอบซีพียูเซิร์ฟเวอร์ EPYC รุ่นที่ 6",
-                      "why_en":  "Server vendors are shipping systems with the new Zen 6 CPUs, and planned Microsoft Azure and Oracle Cloud instances give AMD two more channels to reach data-center customers.",
-                      "why_th":  "ผู้ผลิตเซิร์ฟเวอร์เริ่มส่งมอบเครื่องที่ใช้ซีพียู Zen 6 แล้ว ส่วน Microsoft Azure และ Oracle Cloud เตรียมเปิดบริการที่ใช้ชิปรุ่นนี้ เพิ่มช่องทางให้ AMD เข้าถึงลูกค้าศูนย์ข้อมูล"
-                  },
-                  {
-                      "date":  "2026-11-18",
-                      "publisher":  "Tom\u0027s Hardware",
-                      "url":  "https://www.tomshardware.com/pc-components/ssds/ssds-laptops-and-phones-may-get-cheaper-as-consumer-nand-spot-pricing-drops-20-percent-bank-of-america-expects-contract-price-drops-report-cites-oversupply-in-consumer-market-amid-declining-demand-and-growing-chinese-competition",
-                      "tickers":  [
-                                      "SNDK",
-                                      "MU",
-                                      "SKHY"
-                                  ],
+                      "date":  "2026-12-09",
                       "impact":  "negative",
-                      "title_en":  "Consumer NAND spot prices fall 20% in a month",
-                      "title_th":  "ราคา NAND ตลาดจรสำหรับสินค้าอุปโภคบริโภคลดลง 20% ในหนึ่งเดือน",
-                      "why_en":  "Bank of America expects first-quarter 2027 contract prices for PC and smartphone NAND to fall 5–10%, pressuring suppliers’ consumer sales, while enterprise NAND contract prices are expected to hold roughly steady.",
-                      "why_th":  "Bank of America คาดว่าราคา NAND ตามสัญญาสำหรับพีซีและสมาร์ตโฟนจะลดลง 5–10% ในไตรมาส 1 ปี 2027 กดดันยอดขายฝั่งผู้บริโภค ส่วนราคาตามสัญญาฝั่งองค์กรคาดว่าจะใกล้เคียงเดิม"
-                  },
-                  {
-                      "date":  "2026-11-17",
-                      "publisher":  "Arm",
-                      "url":  "https://newsroom.arm.com/news/arm-microsoft-azure-cobalt-200",
+                      "publisher":  "Reuters",
                       "tickers":  [
-                                      "ARM"
+                                      "ASML",
+                                      "AMAT",
+                                      "LRCX",
+                                      "KLAC"
                                   ],
-                      "impact":  "positive",
-                      "title_en":  "Microsoft opens Arm-based Cobalt 200 virtual machines to Azure customers",
-                      "title_th":  "Microsoft เปิดให้ลูกค้า Azure ใช้เครื่องเสมือน Cobalt 200 ที่ใช้เทคโนโลยี Arm",
-                      "why_en":  "Microsoft expects Cobalt 200, built on Arm Neoverse CSS V3, to account for a significant share of new Azure compute capacity from 2027, expanding the opportunity for Arm royalties.",
-                      "why_th":  "Microsoft คาดว่า Cobalt 200 ซึ่งใช้ Arm Neoverse CSS V3 จะเป็นสัดส่วนสำคัญของกำลังประมวลผลใหม่บน Azure ตั้งแต่ปี 2027 จึงเพิ่มโอกาสที่ Arm จะได้ค่าลิขสิทธิ์จากชิปเซิร์ฟเวอร์"
+                      "title_en":  "ASML warns against U.S. MATCH Act expanding China chip-tool and servicing curbs",
+                      "title_th":  "ASML เตือนร่างกฎหมาย MATCH Act ของสหรัฐฯ จ่อคุมเข้มขายและซ่อมเครื่องจักรชิปในจีนเพิ่ม",
+                      "url":  "https://www.reuters.com/world/china/asml-warns-us-bill-that-could-curb-its-china-sales-2026-12-09/",
+                      "why_en":  "The defense-bill provision could restrict less-advanced DUV tool sales and require licenses to service equipment already installed in China, threatening high-margin recurring service and tool revenue across wafer-fab equipment makers.",
+                      "why_th":  "ข้อบัญญัติในร่างงบกลาโหมสหรัฐฯ อาจขยายการคุมเข้มไปถึงเครื่อง DUV รุ่นรองและบังคับขอใบอนุญาตซ่อมบำรุงเครื่องที่ติดตั้งในจีนแล้ว ซึ่งเป็นความเสี่ยงต่อรายได้บริการมาร์จิ้นสูงของกลุ่มผู้ผลิตเครื่องจักรเวเฟอร์ทั้งแผง"
                   },
                   {
-                      "date":  "2026-11-10",
-                      "publisher":  "Forbes",
-                      "url":  "https://www.forbes.com/sites/tomcoughlin/2026/11/10/third-quarter-2026-hard-disk-drive-industry-update/",
+                      "date":  "2026-12-01",
+                      "impact":  "positive",
+                      "publisher":  "Cerebras Systems",
                       "tickers":  [
-                                      "WDC",
-                                      "STX"
+                                      "NVDA",
+                                      "CBRS"
                                   ],
-                      "impact":  "positive",
-                      "title_en":  "Hard-drive industry revenue grows faster than shipped capacity",
-                      "title_th":  "รายได้อุตสาหกรรมฮาร์ดดิสก์โตเร็วกว่าความจุที่ส่งมอบ",
-                      "why_en":  "Estimated third-quarter industry revenue rose 16.7% sequentially as shipped capacity grew 4.7%, with nearline drives accounting for about 90% of the capacity shipped by both Western Digital and Seagate.",
-                      "why_th":  "รายได้อุตสาหกรรมไตรมาส 3 เพิ่มขึ้นราว 16.7% จากไตรมาสก่อน ขณะที่ความจุรวมที่ส่งมอบโต 4.7% โดยฮาร์ดดิสก์แบบ nearline สำหรับศูนย์ข้อมูลคิดเป็นราว 90% ของความจุที่ Western Digital และ Seagate ส่งมอบในแต่ละบริษัท"
+                      "title_en":  "NVIDIA and Cerebras partner to pair GB300 GPUs with CS-3 wafer-scale systems",
+                      "title_th":  "NVIDIA จับมือ Cerebras ผสานชิป GB300 กับระบบ CS-3 เร่งสปีด AI inference",
+                      "url":  "https://investors.cerebras.ai/news-releases/news-release-details/cerebras-and-nvidia-collaborate-accelerate-agentic-inference",
+                      "why_en":  "Splitting AI inference between NVIDIA GB300 NVL72 racks for prefill and Cerebras CS-3 systems for decode—extending to Vera Rubin and CS-4/CS-5 in 2027—positions Cerebras as a complementary accelerator inside NVIDIA\u0027s ecosystem.",
+                      "why_th":  "การแบ่งงาน inference ให้ NVIDIA GB300 NVL72 ทำ prefill และ Cerebras CS-3 ทำ decode พร้อมต่อยอดสู่ Vera Rubin และ CS-4/CS-5 ในปี 2027 ช่วยยกระดับ Cerebras จากคู่แข่งมาเป็นพาร์ตเนอร์ในอีโคซิสเต็มของ NVIDIA"
                   },
                   {
-                      "date":  "2026-11-16",
+                      "date":  "2026-12-04",
+                      "impact":  "positive",
+                      "publisher":  "TSMC",
+                      "tickers":  [
+                                      "TSM",
+                                      "AMD",
+                                      "AVGO"
+                                  ],
+                      "title_en":  "TSMC breaks ground on fifth Arizona fab and expanded South Campus",
+                      "title_th":  "TSMC วางศิลาฤกษ์โรงงานแห่งที่ 5 ในรัฐแอริโซนาและขยายพื้นที่ South Campus",
+                      "url":  "https://pr.tsmc.com/english/news/3201",
+                      "why_en":  "Joined by AMD and Broadcom executives, TSMC\u0027s expansion targets high-volume U.S. production across 4nm, 3nm, 2nm, and future A14 nodes, increasing domestic leading-edge capacity for U.S. AI chip designers.",
+                      "why_th":  "การขยายฐานผลิตในสหรัฐฯ ซึ่งมีผู้บริหาร AMD และ Broadcom ร่วมงาน ตั้งเป้าผลิตเชิงพาณิชย์ระดับ 4nm, 3nm, 2nm ไปจนถึง A14 ช่วยเพิ่มกำลังผลิตชิปล้ำสมัยในอเมริกาให้ลูกค้าออกแบบชิป AI รายใหญ่"
+                  },
+                  {
+                      "date":  "2026-12-08",
+                      "impact":  "positive",
+                      "publisher":  "PR Newswire / Synopsys",
+                      "tickers":  [
+                                      "SNPS"
+                                  ],
+                      "title_en":  "Synopsys Q4 revenue hits record $2.612B as backlog surges to $14B",
+                      "title_th":  "Synopsys รายได้ Q4 ทำสถิติใหม่ $2.612B ดันแบ็กล็อกพุ่งแตะ $14B",
+                      "url":  "https://www.prnewswire.com/news-releases/synopsys-posts-financial-results-for-fourth-quarter-and-fiscal-year-2026-302327096.html",
+                      "why_en":  "Backlog jumped more than $3B sequentially on multi-year AI chip design and IP commitments, supporting FY2027 revenue guidance of $11.10B–$11.20B after integrating Ansys.",
+                      "why_th":  "แบ็กล็อกเพิ่มขึ้นกว่า $3B จากไตรมาสก่อนตามสัญญาระยะยาวด้านออกแบบชิป AI และ IP ช่วยหนุนเป้ารายได้ปีงบ 2027 ที่ $11.10B–$11.20B หลังควบรวม Ansys เรียบร้อย"
+                  },
+                  {
+                      "date":  "2026-12-01",
+                      "impact":  "positive",
                       "publisher":  "Marvell Technology",
-                      "url":  "https://www.marvell.com/company/newsroom/marvell-penguin-solutions-data-center-ai-memory-inference.html",
                       "tickers":  [
                                       "MRVL"
                                   ],
-                      "impact":  "positive",
-                      "title_en":  "Penguin Solutions selects Marvell controllers for AI server memory expansion",
-                      "title_th":  "Penguin Solutions เลือกชิปควบคุมของ Marvell เพื่อเพิ่มหน่วยความจำให้เซิร์ฟเวอร์ AI",
-                      "why_en":  "Penguin expects cards using Marvell’s Structera X controllers to be available by year-end 2026, allowing data centers to reuse DDR4 memory from retired servers.",
-                      "why_th":  "Penguin คาดว่าการ์ดที่ใช้ชิปควบคุม Structera X ของ Marvell จะพร้อมให้ลูกค้าใช้ภายในสิ้นปี 2026 ช่วยให้ศูนย์ข้อมูลนำหน่วยความจำ DDR4 จากเซิร์ฟเวอร์ที่ปลดระวางแล้วกลับมาใช้ได้"
+                      "title_en":  "Marvell Q3 revenue rises 52% to record $3.155B on 75% data center surge",
+                      "title_th":  "Marvell รายได้ Q3 โต 52% แตะสถิติ $3.155B หลังธุรกิจดาต้าเซ็นเตอร์พุ่ง 75%",
+                      "url":  "https://investor.marvell.com/news-and-events/press-releases/2026/12-01-2026-021950153",
+                      "why_en":  "Accelerating demand for custom AI silicon and optical interconnects drove record quarterly sales and raised multi-year growth expectations, reinforcing Marvell\u0027s AI infrastructure momentum.",
+                      "why_th":  "ดีมานด์ชิป custom AI และอุปกรณ์เชื่อมต่อออปติคอลที่เร่งตัวช่วยดันยอดขายทำสถิติสูงสุด พร้อมหนุนผู้บริหารปรับเพิ่มมุมมองการเติบโตระยะหลายปี"
                   },
                   {
-                      "date":  "2026-11-10",
-                      "publisher":  "Cadence Design Systems",
-                      "url":  "https://newsroom.cadence.com/press-releases/press-release-details/2026/Cadence-OrCAD-Xplore-Design-Platform-Unifies-Design-Component-Intelligence-and-Procurement-to-Accelerate-Electronics-System-Development/default.aspx",
-                      "tickers":  [
-                                      "CDNS"
-                                  ],
+                      "date":  "2026-12-10",
                       "impact":  "positive",
-                      "title_en":  "Cadence launches OrCAD Xplore for electronics design and component sourcing",
-                      "title_th":  "Cadence เปิดตัว OrCAD Xplore สำหรับออกแบบวงจรและจัดหาชิ้นส่วน",
-                      "why_en":  "Combining component selection, design and procurement gives individual engineers and small teams an entry point into Cadence’s broader electronics design software.",
-                      "why_th":  "การรวมงานเลือกชิ้นส่วน ออกแบบวงจร และจัดซื้อไว้ในเครื่องมือเดียว ช่วยให้ Cadence เข้าถึงวิศวกรอิสระและทีมออกแบบขนาดเล็กที่อาจขยับไปใช้ซอฟต์แวร์อื่นของบริษัท"
+                      "publisher":  "Investing.com",
+                      "tickers":  [
+                                      "MU"
+                                  ],
+                      "title_en":  "Micron CHIPS Act buyback restriction expires, unlocking $35.16B repurchase program",
+                      "title_th":  "Micron พ้นเกณฑ์ห้ามซื้อหุ้นคืนจาก CHIPS Act ปลดล็อกวงเงินซื้อคืน $35.16B",
+                      "url":  "https://www.investing.com/news/stock-market-news/micron-ends-over-11-higher-as-35-billion-buyback-authorization-becomes-available-93CH-3932822",
+                      "why_en":  "With over 75% of 2027 output committed under multi-year contracts and strong free cash flow, regaining access to its $35.16B buyback authorization expands Micron\u0027s capital-return capacity.",
+                      "why_th":  "เมื่อกำลังการผลิตปี 2027 กว่า 75% มีสัญญาระยะยาวรองรับและกระแสเงินสดอิสระแข็งแกร่ง การกลับมาใช้วงเงินซื้อหุ้นคืน $35.16B ได้อีกครั้งช่วยเพิ่มความยืดหยุ่นในการคืนเงินทุนให้ผู้ถือหุ้น"
+                  },
+                  {
+                      "date":  "2026-12-04",
+                      "impact":  "mixed",
+                      "publisher":  "CNBC",
+                      "tickers":  [
+                                      "SKHY"
+                                  ],
+                      "title_en":  "SK hynix unit Solidigm cancels $45B New York NAND factory plan",
+                      "title_th":  "Solidigm บริษัทลูก SK hynix ยกเลิกแผนสร้างโรงงาน NAND มูลค่า $45B ในนิวยอร์ก",
+                      "url":  "https://www.cnbc.com/2026/12/04/sk-hynix-drops-45-billion-factory-plan-in-upstate-new-york.html",
+                      "why_en":  "Dropping the Marcy Nanocenter fab option reflects sluggish NAND demand and stalled China upgrade licenses, keeping SK hynix\u0027s capital focused on higher-margin HBM and DRAM expansion.",
+                      "why_th":  "การถอนสิทธิสร้างโรงงานที่ Marcy Nanocenter สะท้อนตลาด NAND ที่ยังซบเซาและปัญหาใบอนุญาตอัปเกรดเครื่องจักรในจีน แต่ช่วยรักษาวินัยการลงทุนให้ SK hynix โฟกัสกับ HBM และ DRAM ที่มาร์จิ้นสูงกว่า"
+                  },
+                  {
+                      "date":  "2026-12-09",
+                      "impact":  "positive",
+                      "publisher":  "NIST / U.S. Dept. of Commerce",
+                      "tickers":  [
+                                      "GFS"
+                                  ],
+                      "title_en":  "GlobalFoundries finalizes $300M CHIPS R\u0026D award for U.S. Photonics Technology Center",
+                      "title_th":  "GlobalFoundries ปิดดีลรับทุนวิจัย CHIPS $300M ตั้งศูนย์เทคโนโลยีโฟโตนิกส์ในสหรัฐฯ",
+                      "url":  "https://www.nist.gov/news-events/news/2026/12/department-commerce-announces-finalization-chips-rd-award-globalfoundries",
+                      "why_en":  "The five-year milestone-based funding backs domestic silicon photonics and co-packaged optics manufacturing aimed at 5x higher energy efficiency for AI data-center interconnects.",
+                      "why_th":  "เงินทุนระยะ 5 ปีตามเป้าหมายความคืบหน้าจะหนุนการพัฒนาและผลิตซิลิคอนโฟโตนิกส์กับ co-packaged optics ในสหรัฐฯ โดยตั้งเป้าเพิ่มประสิทธิภาพพลังงานการเชื่อมต่อในดาต้าเซ็นเตอร์ AI ขึ้น 5 เท่า"
+                  },
+                  {
+                      "date":  "2026-12-08",
+                      "impact":  "positive",
+                      "publisher":  "AMD",
+                      "tickers":  [
+                                      "AMD"
+                                  ],
+                      "title_en":  "AMD reorganizes leadership to unify AI GPU, silicon, and systems engineering",
+                      "title_th":  "AMD ปรับโครงสร้างผู้บริหารระดับสูง รวมทีม AI GPU ซิลิคอน และระบบเข้าด้วยกัน",
+                      "url":  "https://ir.amd.com/news-events/press-releases/detail/7308/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth",
+                      "why_en":  "Promoting Mark Papermaster to President and CTO, Dan McNamara to EVP Data Center Solutions, and Vamsi Boppana to lead an expanded AI Group streamlines execution ahead of its 2027 Helios rack rollout.",
+                      "why_th":  "การเลื่อนตำแหน่ง Mark Papermaster เป็น President และ CTO, Dan McNamara คุมกลุ่ม Data Center Solutions และ Vamsi Boppana คุม AI Group ที่ขยายขอบเขต ช่วยให้การพัฒนาแร็ก Helios สำหรับปี 2027 คล่องตัวขึ้น"
+                  },
+                  {
+                      "date":  "2026-12-08",
+                      "impact":  "mixed",
+                      "publisher":  "Nasdaq",
+                      "tickers":  [
+                                      "INTC"
+                                  ],
+                      "title_en":  "Intel projects PC shipments to fall 12% in 2026 and 10% in 2027",
+                      "title_th":  "Intel คาดยอดขาย PC หดตัว 12% ในปี 2026 และอีก 10% ในปี 2027",
+                      "url":  "https://www.nasdaq.com/articles/intel-sees-pc-weakness-into-2027-as-server-demand-outruns-supply",
+                      "why_en":  "At the Wells Fargo TMT Summit, Intel flagged tight memory supplies and higher component costs depressing client PC volumes even as server demand continues to outstrip supply.",
+                      "why_th":  "ผู้บริหาร Intel ระบุในงาน Wells Fargo TMT Summit ว่าภาวะหน่วยความจำตึงตัวและต้นทุนชิ้นส่วนที่สูงขึ้นกำลังกดดันยอดขาย PC ต่อเนื่อง แม้ความต้องการชิปเซิร์ฟเวอร์จะยังสูงกว่ากำลังผลิตก็ตาม"
+                  },
+                  {
+                      "date":  "2026-12-08",
+                      "impact":  "positive",
+                      "publisher":  "Marvell Technology",
+                      "tickers":  [
+                                      "MRVL"
+                                  ],
+                      "title_en":  "Marvell launches Active Electrical Cable line for AI data center copper interconnects",
+                      "title_th":  "Marvell เปิดตัวสาย Active Electrical Cable รุกตลาดเชื่อมต่อทองแดงในแร็ก AI",
+                      "url":  "https://investor.marvell.com/news-events/press-releases/detail/1046/marvell-introduces-industry-leading-active-electrical-cable-product-line-to-extend-copper-reach-for-ai-infrastructure",
+                      "why_en":  "Expanding into active copper interconnects extends Marvell\u0027s reach inside AI server racks alongside its optical DSP business, opening a new high-growth connectivity market.",
+                      "why_th":  "การขยายไลน์สู่สายทองแดงแบบแอคทีฟช่วยต่อยอดจากธุรกิจ optical DSP เดิม ทำให้ Marvell เจาะตลาดการเชื่อมต่อความเร็วสูงภายในแร็กเซิร์ฟเวอร์ AI ได้ครบวงจรยิ่งขึ้น"
+                  },
+                  {
+                      "date":  "2026-12-01",
+                      "impact":  "positive",
+                      "publisher":  "Aehr Test Systems",
+                      "tickers":  [
+                                      "AEHR"
+                                  ],
+                      "title_en":  "Aehr wins first FOX-XP burn-in order from OpenLight for AI silicon photonics",
+                      "title_th":  "Aehr คว้าออเดอร์เครื่องทดสอบ FOX-XP ล็อตแรกจาก OpenLight สำหรับซิลิคอนโฟโตนิกส์ AI",
+                      "url":  "https://www.aehr.com/press-releases/aehr-test-systems-receives-first-fox-xp-production-wafer-level-burn-in-order-from-openlight-photonics/",
+                      "why_en":  "Securing a production multi-wafer burn-in order scheduled for Q2 2027 installation validates Aehr\u0027s pivot into testing silicon photonics for AI optical interconnects.",
+                      "why_th":  "ออเดอร์เครื่องทดสอบระดับเวเฟอร์สำหรับส่งมอบติดตั้งใน Q2 2027 ช่วยยืนยันความคืบหน้าของ Aehr ในการขยายตลาดจากชิป SiC ไปสู่การทดสอบซิลิคอนโฟโตนิกส์สำหรับดาต้าเซ็นเตอร์ AI"
                   }
               ]
 }

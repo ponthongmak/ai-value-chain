@@ -12,6 +12,7 @@ $ErrorActionPreference = 'Stop'
 . (Join-Path $PSScriptRoot 'common.ps1')
 $key = "J-$Sector-$Judge"
 try {
+  $sw = [Diagnostics.Stopwatch]::StartNew()   # saved as durationSec: the Update panel's time estimates use it
   $cfg = @(Get-Judges | Where-Object { $_.profile -eq $Judge })[0]
   if (-not $cfg) { throw "No judge '$Judge' in the panel (ai-accounts.json judges)." }
   $lens = Get-LensMap
@@ -50,7 +51,8 @@ try {
   }
   if (-not $got) { throw 'No complete scores in the answer.' }
   $out = [ordered]@{ sector = $Sector; judge = $Judge; provider = $res.provider; model = $(if ($res.model) { $res.model } else { $res.provider }); effort = $cfg.effort
-    account = $res.account; generatedAt = (Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ'); costUsd = $res.costUsd; stocks = $stocks }
+    account = $res.account; generatedAt = (Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ'); costUsd = $res.costUsd
+    durationSec = [int]$sw.Elapsed.TotalSeconds; tokens = $res.tokens; stocks = $stocks }
   [IO.File]::WriteAllText($file, ($out | ConvertTo-Json -Depth 6), $Utf8)
   & (Join-Path $PSScriptRoot 'build-analysis.ps1')
   $miss = @($tick | Where-Object { -not $stocks.Contains($_) })

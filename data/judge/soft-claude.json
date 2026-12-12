@@ -5,26 +5,602 @@
     "model":  "claude-opus-5-5",
     "effort":  "max",
     "account":  "Claude",
-    "generatedAt":  "2026-11-24T16:32:32Z",
-    "costUsd":  0.46543129999999994,
+    "generatedAt":  "2026-12-11T03:27:32Z",
+    "costUsd":  2.6910710999999994,
     "stocks":  {
+                   "AAPL":  {
+                                "m":  [
+                                          17,
+                                          19,
+                                          17,
+                                          19,
+                                          20
+                                      ],
+                                "o":  [
+                                          6,
+                                          12,
+                                          12,
+                                          12,
+                                          13
+                                      ],
+                                "why_en":  "Ecosystem lock-in across 2B+ devices and custom silicon give an elite moat; AI upside is indirect, relying on Gemini-powered Siri and device distribution rather than AI revenue.",
+                                "why_th":  "ระบบนิเวศที่ล็อกผู้ใช้บนอุปกรณ์กว่า 2 พันล้านเครื่องและชิปที่ออกแบบเองสร้างคูเมืองระดับยอดเยี่ยม แต่โอกาสจาก AI เป็นทางอ้อม พึ่งพา Siri ที่ใช้ Gemini และการเป็นช่องทางเข้าถึงผู้ใช้ มากกว่ารายได้ AI โดยตรง"
+                            },
+                   "ADBE":  {
+                                "m":  [
+                                          15,
+                                          15,
+                                          14,
+                                          14,
+                                          18
+                                      ],
+                                "o":  [
+                                          9,
+                                          13,
+                                          12,
+                                          6,
+                                          11
+                                      ],
+                                "why_en":  "Creative-standard formats and decades of high margins support a strong moat; AI-first ARR is small (~$650M) and generative rivals pressure pricing, limiting opportunity.",
+                                "why_th":  "รูปแบบไฟล์และเวิร์กโฟลว์ที่เป็นมาตรฐานงานสร้างสรรค์ และอัตรากำไรสูงต่อเนื่องหลายสิบปีหนุนคูเมืองที่แข็งแรง แต่ ARR จาก AI โดยตรงยังเล็ก (~650 ล้านดอลลาร์) และคู่แข่ง Generative AI กดดันอำนาจตั้งราคา จึงจำกัดโอกาส"
+                            },
+                   "AI":  {
+                              "m":  [
+                                        7,
+                                        7,
+                                        4,
+                                        3,
+                                        1
+                                    ],
+                              "o":  [
+                                        15,
+                                        14,
+                                        4,
+                                        2,
+                                        6
+                                    ],
+                              "why_en":  "Revenue fell to ~$250M with persistent losses and leadership churn, so the moat is minimal; pure AI exposure is offset by a weak, shrinking position versus hyperscalers and Palantir.",
+                              "why_th":  "รายได้ลดลงเหลือราว 250 ล้านดอลลาร์ ขาดทุนต่อเนื่องและผู้บริหารเปลี่ยนบ่อย คูเมืองจึงต่ำมาก แม้รายได้เป็น AI ทั้งหมด แต่สถานะในตลาดอ่อนแอและหดตัวเมื่อเทียบกับไฮเปอร์สเกลเลอร์และ Palantir"
+                          },
+                   "AMZN":  {
+                                "m":  [
+                                          16,
+                                          17,
+                                          17,
+                                          20,
+                                          15
+                                      ],
+                                "o":  [
+                                          12,
+                                          18,
+                                          16,
+                                          14,
+                                          17
+                                      ],
+                                "why_en":  "AWS scale, marketplace network and Prime lock-in form a wide moat; AWS growth re-accelerating to 39%, Trainium demand and the Anthropic stake drive a large AI opportunity.",
+                                "why_th":  "ขนาดของ AWS เครือข่ายมาร์เก็ตเพลซ และการล็อกสมาชิก Prime สร้างคูเมืองกว้าง ส่วนการเติบโตของ AWS ที่เร่งขึ้นเป็น 39% ความต้องการชิป Trainium และหุ้นใน Anthropic หนุนโอกาสด้าน AI ขนาดใหญ่"
+                            },
+                   "APP":  {
+                               "m":  [
+                                         15,
+                                         11,
+                                         15,
+                                         15,
+                                         12
+                                     ],
+                               "o":  [
+                                         16,
+                                         14,
+                                         16,
+                                         9,
+                                         14
+                                     ],
+                               "why_en":  "Axon\u0027s ML engine and MAX mediation data flywheel give a solid but young moat; nearly all revenue is AI-driven, with e-commerce ads growing triple digits.",
+                               "why_th":  "เอนจิน ML ของ Axon และวงจรข้อมูลจากแพลตฟอร์ม MAX ให้คูเมืองที่ดีแต่ยังมีประวัติสั้น รายได้เกือบทั้งหมดขับเคลื่อนด้วย AI และโฆษณาอีคอมเมิร์ซเติบโตกว่า 100%"
+                           },
+                   "AXON":  {
+                                "m":  [
+                                          15,
+                                          17,
+                                          13,
+                                          13,
+                                          14
+                                      ],
+                                "o":  [
+                                          7,
+                                          12,
+                                          17,
+                                          8,
+                                          14
+                                      ],
+                                "why_en":  "TASER and body-camera dominance with Evidence.com bundles create sticky agency lock-in; AI (Draft One, ~$100M ARR) is still small but extends a leading public-safety position.",
+                                "why_th":  "ความเป็นผู้นำด้าน TASER และกล้องติดตัวพร้อมแพ็กเกจ Evidence.com ทำให้หน่วยงานตำรวจเปลี่ยนผู้ให้บริการยาก ส่วนรายได้ AI (Draft One ราว 100 ล้านดอลลาร์ ARR) ยังเล็ก แต่ต่อยอดสถานะผู้นำด้านความปลอดภัยสาธารณะ"
+                            },
+                   "CRM":  {
+                               "m":  [
+                                         13,
+                                         18,
+                                         15,
+                                         16,
+                                         14
+                                     ],
+                               "o":  [
+                                         6,
+                                         14,
+                                         13,
+                                         8,
+                                         11
+                                     ],
+                               "why_en":  "Deep CRM switching costs and AppExchange ecosystem sustain a strong moat; Agentforce remains a small share of revenue and seat-based pricing faces AI-agent disruption risk.",
+                               "why_th":  "ต้นทุนการเปลี่ยนระบบ CRM ที่สูงและระบบนิเวศ AppExchange ค้ำจุนคูเมืองที่แข็งแรง แต่ Agentforce ยังเป็นสัดส่วนรายได้เล็ก และโมเดลคิดราคาต่อผู้ใช้เสี่ยงถูก AI agent เข้ามาทดแทน"
+                           },
+                   "CRWD":  {
+                                "m":  [
+                                          16,
+                                          15,
+                                          15,
+                                          13,
+                                          12
+                                      ],
+                                "o":  [
+                                          9,
+                                          15,
+                                          16,
+                                          8,
+                                          15
+                                      ],
+                                "why_en":  "Single-agent Falcon platform and threat-data scale give a strong moat despite thin GAAP profits; accelerating ARR and the Zscaler deal widen AI-era security optionality.",
+                                "why_th":  "แพลตฟอร์ม Falcon แบบเอเจนต์เดียวและข้อมูลภัยคุกคามขนาดใหญ่สร้างคูเมืองที่แข็งแรง แม้กำไรตามบัญชียังบาง ARR ที่เร่งตัวขึ้นและดีลซื้อ Zscaler ช่วยขยายโอกาสด้านความปลอดภัยในยุค AI"
+                            },
+                   "DDOG":  {
+                                "m":  [
+                                          14,
+                                          14,
+                                          11,
+                                          13,
+                                          12
+                                      ],
+                                "o":  [
+                                          11,
+                                          15,
+                                          15,
+                                          6,
+                                          13
+                                      ],
+                                "why_en":  "Unified observability platform gives moderate switching costs; AI-native customers (~11% of revenue) boost growth but bring concentration and repricing risk, as early renewals showed.",
+                                "why_th":  "แพลตฟอร์ม observability แบบรวมศูนย์ให้ต้นทุนการเปลี่ยนระดับปานกลาง ลูกค้า AI-native (~11% ของรายได้) เร่งการเติบโต แต่มีความเสี่ยงด้านการกระจุกตัวและการถูกต่อรองราคา ดังที่เห็นจากการต่อสัญญาก่อนกำหนด"
+                            },
+                   "DOCN":  {
+                                "m":  [
+                                          8,
+                                          10,
+                                          9,
+                                          6,
+                                          9
+                                      ],
+                                "o":  [
+                                          13,
+                                          17,
+                                          9,
+                                          5,
+                                          12
+                                      ],
+                                "why_en":  "Developer-friendly niche cloud has little scale or tech moat; AI customer ARR (~29% of total, up 288%) puts it in a fast-growing inference market where it remains small.",
+                                "why_th":  "คลาวด์เฉพาะกลุ่มที่นักพัฒนาชื่นชอบ แต่มีคูเมืองด้านขนาดและเทคโนโลยีน้อย ARR จากลูกค้า AI (~29% ของทั้งหมด โต 288%) อยู่ในตลาด inference ที่โตเร็ว แต่บริษัทยังเป็นผู้เล่นรายเล็ก"
+                            },
+                   "DUOL":  {
+                                "m":  [
+                                          11,
+                                          9,
+                                          10,
+                                          13,
+                                          11
+                                      ],
+                                "o":  [
+                                          8,
+                                          9,
+                                          13,
+                                          3,
+                                          11
+                                      ],
+                                "why_en":  "Habit-forming brand and gamified content scale give a modest moat; AI cuts content costs and powers Max, but general chatbots threaten language learning, limiting upside.",
+                                "why_th":  "แบรนด์ที่สร้างนิสัยการเรียนและคอนเทนต์แบบเกมขนาดใหญ่ให้คูเมืองระดับปานกลาง AI ช่วยลดต้นทุนคอนเทนต์และขับเคลื่อนแพ็กเกจ Max แต่แชตบอตทั่วไปคุกคามตลาดเรียนภาษา จึงจำกัดโอกาส"
+                            },
+                   "FTNT":  {
+                                "m":  [
+                                          15,
+                                          14,
+                                          10,
+                                          15,
+                                          16
+                                      ],
+                                "o":  [
+                                          6,
+                                          11,
+                                          14,
+                                          7,
+                                          10
+                                      ],
+                                "why_en":  "Custom security ASICs and low-cost scale deliver durable high margins; AI exposure is limited to AI-driven SecOps and data-center firewalls, so the opportunity is moderate.",
+                                "why_th":  "ชิปความปลอดภัยที่ออกแบบเองและต้นทุนต่ำจากขนาดทำให้มีอัตรากำไรสูงอย่างยั่งยืน แต่ประโยชน์จาก AI จำกัดอยู่ที่ SecOps ที่ใช้ AI และไฟร์วอลล์ศูนย์ข้อมูล โอกาสจึงอยู่ในระดับปานกลาง"
+                            },
+                   "GOOGL":  {
+                                 "m":  [
+                                           20,
+                                           14,
+                                           19,
+                                           20,
+                                           18
+                                       ],
+                                 "o":  [
+                                           16,
+                                           18,
+                                           19,
+                                           17,
+                                           19
+                                       ],
+                                 "why_en":  "Gemini, TPUs, Search and YouTube data form a world-class full-stack moat; Cloud up 103% with $561B backlog, TPU sales and Waymo give the largest AI opportunity.",
+                                 "why_th":  "Gemini, TPU, Search และข้อมูล YouTube สร้างคูเมืองครบวงจรระดับโลก ขณะที่ Google Cloud โต 103% พร้อม backlog 561 พันล้านดอลลาร์ ยอดขาย TPU และ Waymo ทำให้มีโอกาสด้าน AI สูงที่สุดในกลุ่ม"
+                             },
+                   "IBM":  {
+                               "m":  [
+                                         15,
+                                         17,
+                                         11,
+                                         12,
+                                         12
+                                     ],
+                               "o":  [
+                                         9,
+                                         13,
+                                         9,
+                                         6,
+                                         14
+                                     ],
+                               "why_en":  "Mainframe and Red Hat lock-in sustain a solid moat with modest growth; AI gains come mainly via consulting and watsonx, with quantum computing as the main optionality.",
+                               "why_th":  "การล็อกลูกค้าด้วยเมนเฟรมและ Red Hat ค้ำจุนคูเมืองที่มั่นคงแต่โตช้า ประโยชน์จาก AI มาจากงานที่ปรึกษาและ watsonx เป็นหลัก โดยมีควอนตัมคอมพิวติงเป็นโอกาสเสริมสำคัญ"
+                           },
+                   "INTU":  {
+                                "m":  [
+                                          13,
+                                          17,
+                                          15,
+                                          15,
+                                          17
+                                      ],
+                                "o":  [
+                                          5,
+                                          11,
+                                          13,
+                                          8,
+                                          11
+                                      ],
+                                "why_en":  "TurboTax and QuickBooks lock-in plus the accountant network give a durable moat; AI agents add features but little direct revenue, and AI discovery is hurting Credit Karma.",
+                                "why_th":  "การล็อกผู้ใช้ TurboTax และ QuickBooks รวมถึงเครือข่ายนักบัญชีสร้างคูเมืองที่ยั่งยืน AI agent เพิ่มฟีเจอร์แต่สร้างรายได้ตรงน้อย และการค้นหาสินค้าผ่าน AI เริ่มกระทบ Credit Karma"
+                            },
+                   "ISRG":  {
+                                "m":  [
+                                          18,
+                                          18,
+                                          13,
+                                          16,
+                                          19
+                                      ],
+                                "o":  [
+                                          2,
+                                          10,
+                                          18,
+                                          6,
+                                          11
+                                      ],
+                                "why_en":  "da Vinci installed base, surgeon training and recurring instruments create an elite moat; AI is an add-on for surgical data, not a revenue driver, so opportunity is limited.",
+                                "why_th":  "ฐานติดตั้งหุ่นยนต์ da Vinci การฝึกศัลยแพทย์ และรายได้เครื่องมือที่เกิดซ้ำสร้างคูเมืองระดับยอดเยี่ยม แต่ AI เป็นเพียงส่วนเสริมด้านข้อมูลการผ่าตัด ไม่ใช่ตัวขับเคลื่อนรายได้ โอกาสจึงจำกัด"
+                            },
+                   "MDB":  {
+                               "m":  [
+                                         13,
+                                         15,
+                                         14,
+                                         10,
+                                         9
+                                     ],
+                               "o":  [
+                                         8,
+                                         14,
+                                         12,
+                                         6,
+                                         12
+                                     ],
+                               "why_en":  "Developer-favored document database with migration lock-in gives a moderate moat; vector search and Atlas support AI apps, but Postgres and hyperscaler rivals cap its position.",
+                               "why_th":  "ฐานข้อมูลแบบเอกสารที่นักพัฒนานิยมและย้ายออกยากให้คูเมืองระดับปานกลาง การค้นหาแบบเวกเตอร์และ Atlas รองรับแอป AI แต่คู่แข่งอย่าง Postgres และไฮเปอร์สเกลเลอร์จำกัดสถานะในตลาด"
+                           },
+                   "META":  {
+                                "m":  [
+                                          16,
+                                          12,
+                                          20,
+                                          19,
+                                          17
+                                      ],
+                                "o":  [
+                                          13,
+                                          14,
+                                          15,
+                                          10,
+                                          15
+                                      ],
+                                "why_en":  "Network effects across 3.5B+ users and massive data and compute give a wide moat; AI-ranked ads drive 26% growth, though frontier models and Muse remain unproven.",
+                                "why_th":  "เอฟเฟกต์เครือข่ายจากผู้ใช้กว่า 3.5 พันล้านคน รวมถึงข้อมูลและกำลังประมวลผลมหาศาลสร้างคูเมืองกว้าง โฆษณาที่จัดอันดับด้วย AI ผลักดันการเติบโต 26% แต่โมเดลระดับแนวหน้าและ Muse ยังต้องพิสูจน์"
+                            },
+                   "MSFT":  {
+                                "m":  [
+                                          17,
+                                          20,
+                                          18,
+                                          20,
+                                          20
+                                      ],
+                                "o":  [
+                                          15,
+                                          18,
+                                          18,
+                                          14,
+                                          17
+                                      ],
+                                "why_en":  "Enterprise switching costs, cloud scale and decades of high returns form a top moat; Azure growing 48% and Copilot, GitHub and the OpenAI stake give large AI upside.",
+                                "why_th":  "ต้นทุนการเปลี่ยนระบบในองค์กร ขนาดคลาวด์ และผลตอบแทนสูงต่อเนื่องหลายทศวรรษสร้างคูเมืองระดับสูงสุด ส่วน Azure ที่โต 48% พร้อม Copilot, GitHub และหุ้นใน OpenAI ให้โอกาสด้าน AI สูงมาก"
+                            },
                    "NET":  {
                                "m":  [
                                          15,
-                                         12,
+                                         13,
                                          16,
-                                         14,
-                                         8
+                                         15,
+                                         9
                                      ],
                                "o":  [
-                                         10,
-                                         15,
+                                         9,
+                                         16,
                                          13,
-                                         10,
+                                         12,
                                          15
                                      ],
-                               "why_en":  "Edge network spanning 330+ cities with developer and threat-data network effects gives a solid moat, but GAAP losses persist; AI-agent traffic, Workers and crawl-payment optionality drive opportunity.",
-                               "why_th":  "เครือข่าย edge กว่า 330 เมือง ผนวกกับเอฟเฟกต์เครือข่ายจากนักพัฒนาและข้อมูลภัยคุกคาม ทำให้มีคูเมืองที่แข็งแรง แต่ยังขาดทุนตาม GAAP ต่อเนื่อง ส่วนโอกาสด้าน AI มาจากทราฟฟิกของเอเจนต์ AI แพลตฟอร์ม Workers และศักยภาพการเก็บค่าครอว์ลข้อมูล"
-                           }
+                               "why_en":  "Global edge network with security data effects gives a solid moat, though GAAP losses persist; agent traffic, Workers AI and AI-crawler control give strong optionality.",
+                               "why_th":  "เครือข่าย edge ทั่วโลกที่ได้ประโยชน์จากข้อมูลความปลอดภัยสร้างคูเมืองที่ดี แม้ยังขาดทุนตามบัญชี ส่วนทราฟฟิกจาก AI agent, Workers AI และการควบคุม AI crawler ให้โอกาสเติบโตที่ดี"
+                           },
+                   "NOW":  {
+                               "m":  [
+                                         14,
+                                         18,
+                                         13,
+                                         14,
+                                         16
+                                     ],
+                               "o":  [
+                                         9,
+                                         15,
+                                         16,
+                                         8,
+                                         13
+                                     ],
+                               "why_en":  "Workflow system-of-record switching costs and consistent growth give a strong moat; AI ACV heading to $1.7B makes it a leading enterprise agent platform, though still ~10% of subscriptions.",
+                               "why_th":  "ต้นทุนการเปลี่ยนระบบเวิร์กโฟลว์หลักขององค์กรและการเติบโตสม่ำเสมอสร้างคูเมืองที่แข็งแรง AI ACV ที่มุ่งสู่ 1.7 พันล้านดอลลาร์ทำให้เป็นแพลตฟอร์ม AI agent ชั้นนำ แม้ยังคิดเป็นราว 10% ของรายได้สมาชิก"
+                           },
+                   "ORCL":  {
+                                "m":  [
+                                          15,
+                                          18,
+                                          11,
+                                          15,
+                                          14
+                                      ],
+                                "o":  [
+                                          14,
+                                          18,
+                                          14,
+                                          10,
+                                          13
+                                      ],
+                                "why_en":  "Database and ERP lock-in anchor the moat, but debt-funded capex weakens durability; OCI up 121% with $664B RPO gives large AI exposure, concentrated on few AI labs.",
+                                "why_th":  "การล็อกลูกค้าด้วยฐานข้อมูลและ ERP เป็นแกนของคูเมือง แต่การลงทุนที่พึ่งพาหนี้ลดความยั่งยืน OCI โต 121% พร้อม RPO 664 พันล้านดอลลาร์ทำให้มีสัดส่วนรายได้ AI สูง แต่กระจุกตัวในแล็บ AI ไม่กี่ราย"
+                            },
+                   "PANW":  {
+                                "m":  [
+                                          15,
+                                          16,
+                                          13,
+                                          17,
+                                          14
+                                      ],
+                                "o":  [
+                                          9,
+                                          15,
+                                          17,
+                                          8,
+                                          14
+                                      ],
+                                "why_en":  "Largest security vendor with platform consolidation and scale gives a strong moat; AI security, XSIAM and CyberArk agent identity offer solid but partly indirect AI upside.",
+                                "why_th":  "ผู้ให้บริการความปลอดภัยรายใหญ่ที่สุดที่รวมแพลตฟอร์มและมีขนาดได้เปรียบสร้างคูเมืองที่แข็งแรง ความปลอดภัยสำหรับ AI, XSIAM และการยืนยันตัวตน AI agent จาก CyberArk ให้โอกาสที่ดี แต่บางส่วนเป็นทางอ้อม"
+                            },
+                   "PATH":  {
+                                "m":  [
+                                          11,
+                                          13,
+                                          10,
+                                          9,
+                                          8
+                                      ],
+                                "o":  [
+                                          10,
+                                          15,
+                                          10,
+                                          4,
+                                          11
+                                      ],
+                                "why_en":  "RPA installed base gives modest switching costs but thin profits and slow 12% growth; agentic automation is relevant, yet hyperscalers and AI labs contest its position.",
+                                "why_th":  "ฐานลูกค้า RPA ให้ต้นทุนการเปลี่ยนระดับปานกลาง แต่กำไรบางและโตช้าเพียง 12% ระบบอัตโนมัติแบบ agentic เกี่ยวข้องกับ AI โดยตรง แต่ไฮเปอร์สเกลเลอร์และแล็บ AI แข่งขันชิงตำแหน่ง"
+                            },
+                   "PLTR":  {
+                                "m":  [
+                                          17,
+                                          17,
+                                          12,
+                                          13,
+                                          13
+                                      ],
+                                "o":  [
+                                          18,
+                                          17,
+                                          17,
+                                          11,
+                                          16
+                                      ],
+                                "why_en":  "Ontology-based deployments and government accreditation create high switching costs; AIP-driven revenue nearly doubling and US commercial up 148% give a top-tier AI opportunity.",
+                                "why_th":  "การติดตั้งระบบที่อิง Ontology และการรับรองความปลอดภัยของรัฐบาลทำให้ต้นทุนการเปลี่ยนสูง รายได้ที่ขับเคลื่อนด้วย AIP โตเกือบเท่าตัว และธุรกิจเอกชนสหรัฐโต 148% ทำให้มีโอกาสด้าน AI ระดับแถวหน้า"
+                            },
+                   "RDDT":  {
+                                "m":  [
+                                          7,
+                                          8,
+                                          16,
+                                          10,
+                                          7
+                                      ],
+                                "o":  [
+                                          7,
+                                          12,
+                                          12,
+                                          11,
+                                          12
+                                      ],
+                                "why_en":  "Community network effects give a real but young moat; unique human conversation data has licensing value, but licensing is small and AI search is eroding referral traffic.",
+                                "why_th":  "เอฟเฟกต์เครือข่ายของชุมชนสร้างคูเมืองจริงแต่ยังใหม่ ข้อมูลบทสนทนาของมนุษย์มีมูลค่าในการขายสิทธิ์ แต่รายได้ส่วนนี้ยังเล็ก และการค้นหาด้วย AI กำลังลดทราฟฟิกที่ส่งต่อมา"
+                            },
+                   "RXRX":  {
+                                "m":  [
+                                          10,
+                                          3,
+                                          6,
+                                          6,
+                                          1
+                                      ],
+                                "o":  [
+                                          13,
+                                          13,
+                                          9,
+                                          4,
+                                          11
+                                      ],
+                                "why_en":  "Large phenomics dataset and automated labs are the only moat amid heavy losses; AI drug discovery offers optionality but remains clinically unproven with minimal revenue.",
+                                "why_th":  "ชุดข้อมูล phenomics ขนาดใหญ่และห้องแล็บอัตโนมัติเป็นคูเมืองเดียวท่ามกลางการขาดทุนหนัก การค้นพบยาด้วย AI ให้โอกาสในอนาคต แต่ยังไม่พิสูจน์ทางคลินิกและมีรายได้น้อยมาก"
+                            },
+                   "SNOW":  {
+                                "m":  [
+                                          14,
+                                          15,
+                                          13,
+                                          12,
+                                          8
+                                      ],
+                                "o":  [
+                                          11,
+                                          16,
+                                          14,
+                                          9,
+                                          14
+                                      ],
+                                "why_en":  "Data gravity and sharing network give a moderate moat, offset by heavy GAAP losses; AI products drove product revenue growth to 45%, making it a key enterprise AI data platform.",
+                                "why_th":  "แรงดึงดูดของข้อมูลและเครือข่ายการแชร์ข้อมูลให้คูเมืองระดับปานกลาง แต่ถูกหักล้างด้วยการขาดทุนตามบัญชีที่สูง ผลิตภัณฑ์ AI ผลักดันการเติบโตของรายได้ผลิตภัณฑ์เป็น 45% ทำให้เป็นแพลตฟอร์มข้อมูลสำหรับ AI ที่สำคัญขององค์กร"
+                            },
+                   "SOUN":  {
+                                "m":  [
+                                          10,
+                                          9,
+                                          5,
+                                          4,
+                                          1
+                                      ],
+                                "o":  [
+                                          15,
+                                          15,
+                                          7,
+                                          3,
+                                          9
+                                      ],
+                                "why_en":  "Voice-AI technology lacks scale and profits, so the moat is thin; revenue is all AI and growing ~50%, but big-tech and startup rivals limit its position.",
+                                "why_th":  "เทคโนโลยี Voice AI ยังขาดขนาดและกำไร คูเมืองจึงบาง รายได้ทั้งหมดมาจาก AI และโตราว 50% แต่คู่แข่งทั้งบริษัทเทคยักษ์ใหญ่และสตาร์ทอัพจำกัดสถานะในตลาด"
+                            },
+                   "SYM":  {
+                               "m":  [
+                                         14,
+                                         15,
+                                         6,
+                                         11,
+                                         6
+                                     ],
+                               "o":  [
+                                         9,
+                                         13,
+                                         15,
+                                         6,
+                                         13
+                                     ],
+                               "why_en":  "Embedded warehouse robotics create high switching costs, but customers are concentrated and profits new; a $22B+ Walmart-heavy backlog supports growth driven more by automation than AI.",
+                               "why_th":  "ระบบหุ่นยนต์ที่ฝังอยู่ในศูนย์กระจายสินค้าทำให้เปลี่ยนผู้ให้บริการยาก แต่ลูกค้ากระจุกตัวและเพิ่งเริ่มมีกำไร backlog กว่า 2.2 หมื่นล้านดอลลาร์ที่พึ่งพา Walmart หนุนการเติบโต ซึ่งมาจากระบบอัตโนมัติมากกว่า AI"
+                           },
+                   "TEM":  {
+                               "m":  [
+                                         12,
+                                         10,
+                                         13,
+                                         11,
+                                         3
+                                     ],
+                               "o":  [
+                                         12,
+                                         14,
+                                         13,
+                                         9,
+                                         13
+                                     ],
+                               "why_en":  "Growing clinical-genomic data library gives an early data moat but no profit record; data and AI revenue up 33% and AI diagnostics give solid healthcare-AI opportunity.",
+                               "why_th":  "คลังข้อมูลทางคลินิกและจีโนมที่เติบโตให้คูเมืองด้านข้อมูลในระยะเริ่มต้น แต่ยังไม่มีประวัติกำไร รายได้ด้านข้อมูลและ AI โต 33% และการวินิจฉัยด้วย AI ให้โอกาสที่ดีในตลาด AI ด้านสุขภาพ"
+                           },
+                   "TSLA":  {
+                                "m":  [
+                                          16,
+                                          8,
+                                          12,
+                                          15,
+                                          8
+                                      ],
+                                "o":  [
+                                          7,
+                                          17,
+                                          13,
+                                          7,
+                                          18
+                                      ],
+                                "why_en":  "EV scale and fleet data support the moat, but margins collapsed and switching costs are low; robotaxi and Optimus give huge optionality while current AI revenue is small.",
+                                "why_th":  "ขนาดการผลิต EV และข้อมูลจากรถจำนวนมากหนุนคูเมือง แต่อัตรากำไรลดลงมากและต้นทุนการเปลี่ยนแบรนด์ต่ำ Robotaxi และ Optimus ให้โอกาสในอนาคตสูงมาก ขณะที่รายได้จาก AI ในปัจจุบันยังเล็ก"
+                            },
+                   "ZS":  {
+                              "m":  [
+                                        14,
+                                        15,
+                                        13,
+                                        14,
+                                        10
+                                    ],
+                              "o":  [
+                                        8,
+                                        14,
+                                        14,
+                                        7,
+                                        12
+                                    ],
+                              "why_en":  "Largest zero-trust cloud with inline traffic scale gives a solid moat despite GAAP losses; securing employee AI use adds opportunity, now tied to CrowdStrike\u0027s pending acquisition.",
+                              "why_th":  "คลาวด์ Zero Trust ที่ใหญ่ที่สุดซึ่งตรวจทราฟฟิกแบบ inline ปริมาณมหาศาลสร้างคูเมืองที่ดี แม้ยังขาดทุนตามบัญชี การรักษาความปลอดภัยการใช้ AI ของพนักงานเพิ่มโอกาส และขณะนี้อยู่ระหว่างถูก CrowdStrike เข้าซื้อ"
+                          }
                }
 }

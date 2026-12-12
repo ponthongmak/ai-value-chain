@@ -68,7 +68,11 @@ powershell -NoProfile -ExecutionPolicy Bypass -File tools\update.ps1 -Scope figu
 powershell -NoProfile -ExecutionPolicy Bypass -File tools\update.ps1 -Scope stock -Target NVDA,ANT -DryRun
 ```
 - Figures come from Yahoo Finance and use no AI.
-- AI jobs run 3 at a time. A usage-limit error stops a job; nothing retries into paid extra usage.
+- AI jobs run 3 at a time. When an account runs out of usage, it is left out until it resets and the work carries on
+  with your other signed-in accounts:
+  - Analyses and news switch to another account. The fallback models are `$FallbackModels` in `tools/common.ps1`.
+  - The judging panel and the profile steps leave that model out.
+  - The run stops only when every account is out. Nothing retries into paid extra usage.
 - Logs are written to `logs\`.
 
 In Claude Code you can also use the `/ai-analysis NVDA` and `/layer-news 3` slash commands.

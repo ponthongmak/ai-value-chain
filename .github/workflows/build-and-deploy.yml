@@ -38,7 +38,7 @@ jobs:
         shell: powershell
         run: |
           New-Item -ItemType Directory -Force _site | Out-Null
-          Copy-Item index.html, ai-analysis.js, ai-news.js, fundamentals.js, judgments.js, glossary.js, .nojekyll -Destination _site
+          Copy-Item index.html, ai-analysis.js, ai-news.js, fundamentals.js, judgments.js, profiles.js, glossary.js, .nojekyll -Destination _site
 
       - uses: actions/upload-pages-artifact@v3
         with:

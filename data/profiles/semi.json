@@ -1,0 +1,1030 @@
+{
+    "sector":  "semi",
+    "generatedAt":  "2026-12-11T19:53:51Z",
+    "durationSec":  1407,
+    "secPerStock":  117,
+    "tokens":  217402,
+    "complete":  true,
+    "steps":  [
+                  {
+                      "role":  "draft",
+                      "account":  "codex",
+                      "model":  "gpt-6.2-astra",
+                      "sec":  292,
+                      "tokens":  396349,
+                      "calls":  3,
+                      "errors":  [
+
+                                 ]
+                  },
+                  {
+                      "role":  "revise",
+                      "account":  "claude",
+                      "model":  "claude-opus-5-5",
+                      "sec":  416,
+                      "tokens":  345121,
+                      "calls":  3,
+                      "errors":  [
+
+                                 ]
+                  },
+                  {
+                      "role":  "check",
+                      "account":  "antigravity",
+                      "model":  "gemini-4-neon-high",
+                      "sec":  1083,
+                      "tokens":  null,
+                      "calls":  5,
+                      "errors":  [
+
+                                 ]
+                  }
+              ],
+    "stocks":  {
+                   "AVGO":  {
+                                "aiLevel":  "large",
+                                "en":  {
+                                           "oneLine":  "Designs custom AI chips and networking chips for big tech firms, and sells software that runs data centers.",
+                                           "sells":  "Custom AI chips: processors Broadcom designs to order for one customer\u0027s AI work. Networking chips: chips that move data between computers. It also sells wireless chips for phones, and VMware software, which lets one server act like many separate computers.",
+                                           "buyers":  "Large cloud and AI companies such as Google, Meta and OpenAI buy its AI chips. Phone and network equipment makers buy its other chips, and big businesses buy VMware.",
+                                           "money":  "Chips are sold per order, and a handful of very large cloud customers buy most of the AI chips. VMware customers pay recurring subscription fees; software was about a quarter of sales in the last quarter of fiscal 2026. [Quarterly results](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm)",
+                                           "ai":  "Broadcom supplies AI chips and the networking that links them to the companies building AI data centers. AI chip sales were $22.3 billion, about 63% of revenue, in the quarter ending November 2026, and grew about 245% in a year. Its best-known example is Google\u0027s TPU, an AI chip Broadcom helps Google design and build. [Quarterly results](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm)",
+                                           "layers":  [
+                                                          {
+                                                              "n":  2,
+                                                              "text":  "Broadcom works with each big customer to design an AI chip built for how that customer trains and runs its AI models, then has the chip made and delivers it."
+                                                          },
+                                                          {
+                                                              "n":  3,
+                                                              "text":  "Its Ethernet switch chips act like traffic controllers, moving data between thousands of AI chips across many server racks so they can work on one job together."
+                                                          }
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ออกแบบชิป AI ตามสั่งและชิปเครือข่ายให้บริษัทเทคโนโลยีรายใหญ่ พร้อมขายซอฟต์แวร์ที่ใช้บริหารศูนย์ข้อมูล",
+                                           "sells":  "ชิป AI ตามสั่ง คือชิปประมวลผลที่ Broadcom ออกแบบให้เหมาะกับงาน AI ของลูกค้าแต่ละราย ส่วนชิปเครือข่ายทำหน้าที่รับส่งข้อมูลระหว่างคอมพิวเตอร์ นอกจากนี้ยังขายชิปสื่อสารไร้สายสำหรับโทรศัพท์ และซอฟต์แวร์ VMware ที่ทำให้เซิร์ฟเวอร์เครื่องเดียวทำงานเหมือนคอมพิวเตอร์หลายเครื่องแยกกัน",
+                                           "buyers":  "บริษัทคลาวด์และบริษัท AI รายใหญ่อย่าง Google, Meta และ OpenAI ซื้อชิป AI ส่วนผู้ผลิตโทรศัพท์และอุปกรณ์เครือข่ายซื้อชิปประเภทอื่น และองค์กรขนาดใหญ่ซื้อ VMware",
+                                           "money":  "ชิปขายตามคำสั่งซื้อ โดยชิป AI ส่วนใหญ่ขายให้ลูกค้าคลาวด์รายใหญ่เพียงไม่กี่ราย ส่วนลูกค้า VMware จ่ายค่าสมาชิกต่อเนื่อง ซอฟต์แวร์คิดเป็นราวหนึ่งในสี่ของยอดขายในไตรมาสสุดท้ายของปีบัญชี 2026 [ผลประกอบการรายไตรมาส](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm)",
+                                           "ai":  "Broadcom ป้อนชิป AI และระบบเครือข่ายที่เชื่อมชิปเหล่านั้นให้บริษัทที่สร้างศูนย์ข้อมูล AI ในไตรมาสที่สิ้นสุดเดือนพฤศจิกายน 2026 ยอดขายชิป AI อยู่ที่ 22.3 พันล้านดอลลาร์ คิดเป็นราว 63% ของรายได้ และโตราว 245% จากปีก่อน ตัวอย่างที่รู้จักกันดีคือ TPU ของ Google ซึ่งเป็นชิป AI ที่ Broadcom ช่วย Google ออกแบบและผลิต [ผลประกอบการรายไตรมาส](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm)",
+                                           "layers":  [
+                                                          {
+                                                              "n":  2,
+                                                              "text":  "Broadcom ร่วมออกแบบชิป AI กับลูกค้ารายใหญ่แต่ละราย ให้เหมาะกับวิธีที่ลูกค้าฝึกและใช้งานโมเดล AI จากนั้นดูแลการผลิตและส่งมอบชิป"
+                                                          },
+                                                          {
+                                                              "n":  3,
+                                                              "text":  "ชิปสวิตช์ Ethernet ทำหน้าที่เหมือนตำรวจจราจร คอยส่งข้อมูลระหว่างชิป AI นับพันตัวที่อยู่ในตู้เซิร์ฟเวอร์หลายตู้ ให้ทำงานชิ้นเดียวกันร่วมกันได้"
+                                                          }
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-11T19:16:53Z"
+                            },
+                   "NVDA":  {
+                                "aiLevel":  "core",
+                                "en":  {
+                                           "oneLine":  "Designs the chips that train and run AI, plus the systems that link thousands of them together.",
+                                           "sells":  "Its main products are GPUs, chips that do thousands of calculations at once, sold alone or in full server racks such as Vera Rubin NVL72, plus the network gear that links racks together. A much smaller business sells GeForce chips that draw the images in PC games.",
+                                           "buyers":  "Cloud giants such as Microsoft, Google and Amazon, AI companies and large businesses, often buying through server makers and distributors.",
+                                           "money":  "Almost all revenue comes from one-off sales of chips and systems, with software and support fees as a small extra. Sales are concentrated: three direct customers made up 36% of revenue in the quarter ended October 25, 2026. [Quarterly filing](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)",
+                                           "ai":  "AI is NVIDIA\u0027s main business: it supplies the computing power that cloud companies and AI labs use to build and run AI models. Its data center unit made about 93% of sales in the quarter ended October 25, 2026. For example, Google Cloud rents out computing power on NVIDIA\u0027s Vera Rubin systems so its customers can train and run their own AI models. [Quarterly results](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/)",
+                                           "layers":  [
+                                                          {
+                                                              "n":  2,
+                                                              "text":  "NVIDIA designs GPUs such as Rubin, which do the maths to train AI models and produce their answers, and factories such as TSMC make them. Its CUDA software gives programmers the tools to put these chips to work."
+                                                          },
+                                                          {
+                                                              "n":  3,
+                                                              "text":  "Its Vera Rubin NVL72 system packs 72 GPUs into one server rack that works like one big computer. NVIDIA also sells network switches and links that connect many racks for bigger AI jobs."
+                                                          }
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ออกแบบชิปที่ใช้ฝึกและใช้งาน AI พร้อมระบบที่เชื่อมชิปนับพันตัวให้ทำงานร่วมกัน",
+                                           "sells":  "สินค้าหลักคือ GPU หรือชิปที่คำนวณได้หลายพันอย่างพร้อมกัน ขายทั้งแบบเป็นชิปและแบบติดตั้งครบในตู้เซิร์ฟเวอร์ เช่น Vera Rubin NVL72 รวมถึงอุปกรณ์เครือข่ายที่เชื่อมตู้เหล่านี้เข้าด้วยกัน ส่วนธุรกิจที่เล็กกว่ามากคือชิป GeForce ที่ใช้สร้างภาพในเกมบนคอมพิวเตอร์",
+                                           "buyers":  "ผู้ให้บริการคลาวด์ยักษ์ใหญ่อย่าง Microsoft, Google และ Amazon บริษัท AI และองค์กรขนาดใหญ่ ซึ่งมักซื้อผ่านผู้ผลิตเซิร์ฟเวอร์และผู้จัดจำหน่าย",
+                                           "money":  "รายได้เกือบทั้งหมดมาจากการขายชิปและระบบเป็นครั้ง ๆ ส่วนค่าซอฟต์แวร์และค่าบริการสนับสนุนเป็นรายได้เสริมเพียงเล็กน้อย ยอดขายกระจุกตัวอยู่กับลูกค้าไม่กี่ราย โดยในไตรมาสที่สิ้นสุดวันที่ 25 ตุลาคม 2026 ลูกค้าที่ซื้อโดยตรงสามรายคิดเป็น 36% ของรายได้ [รายงานรายไตรมาส](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)",
+                                           "ai":  "AI คือธุรกิจหลักของ NVIDIA บริษัทจัดหากำลังประมวลผลที่บริษัทคลาวด์และห้องแล็บ AI ใช้สร้างและใช้งานโมเดล AI ในไตรมาสที่สิ้นสุดวันที่ 25 ตุลาคม 2026 ธุรกิจศูนย์ข้อมูลทำรายได้ราว 93% ของยอดขายทั้งหมด ตัวอย่างเช่น Google Cloud เปิดให้ลูกค้าเช่ากำลังประมวลผลจากระบบ Vera Rubin ของ NVIDIA เพื่อฝึกและใช้งานโมเดล AI ของตัวเอง [ผลประกอบการรายไตรมาส](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/)",
+                                           "layers":  [
+                                                          {
+                                                              "n":  2,
+                                                              "text":  "NVIDIA ออกแบบ GPU อย่าง Rubin ที่ทำงานคำนวณทั้งตอนฝึกโมเดล AI และตอนที่โมเดลสร้างคำตอบ โดยมีโรงงานอย่าง TSMC เป็นผู้ผลิต ส่วนซอฟต์แวร์ CUDA ให้เครื่องมือแก่นักพัฒนาในการสั่งงานชิปเหล่านี้"
+                                                          },
+                                                          {
+                                                              "n":  3,
+                                                              "text":  "ระบบ Vera Rubin NVL72 บรรจุ GPU 72 ตัวไว้ในตู้เซิร์ฟเวอร์เดียวที่ทำงานเหมือนคอมพิวเตอร์ขนาดใหญ่เครื่องเดียว NVIDIA ยังขายสวิตช์และอุปกรณ์เชื่อมต่อเครือข่ายที่เชื่อมหลายตู้เข้าด้วยกันเพื่อรองรับงาน AI ที่ใหญ่ขึ้น"
+                                                          }
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-11T18:16:01Z"
+                            },
+                   "ADI":  {
+                               "aiLevel":  "part",
+                               "en":  {
+                                          "oneLine":  "Makes chips that help machines sense the world around them and manage the electricity they use.",
+                                          "sells":  "Signal chips turn real-world readings, such as temperature or sound, into numbers a computer can use. Power chips adjust the voltage so each part of a device gets the right amount of electricity.",
+                                          "buyers":  "Makers of factory equipment, cars, telecom and data center gear, and consumer gadgets, often buying through electronics distributors.",
+                                          "money":  "Analog Devices earns money each time it sells a chip, either directly or through distributors. In fiscal 2026, industrial customers such as factories made up about half of sales, and cars about a quarter. [Annual report](https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm)",
+                                          "ai":  "Its power chips keep the voltage steady inside AI servers, even when the processors suddenly draw more electricity. Data center sales sit inside its communications business, which made up about 16% of fiscal 2026 sales. The company said more than two-thirds of its fiscal 2026 growth came from markets not centered on AI. [Fiscal 2026 results](https://investor.analog.com/news-releases/news-release-details/analog-devices-reports-record-fourth-quarter-and-fiscal-2026)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "ผลิตชิปที่ช่วยให้เครื่องจักรรับรู้สิ่งรอบตัว และจัดการไฟฟ้าที่ใช้",
+                                          "sells":  "ชิปด้านสัญญาณแปลงค่าที่วัดจากโลกจริง เช่น อุณหภูมิหรือเสียง ให้เป็นตัวเลขที่คอมพิวเตอร์ใช้ได้ ส่วนชิปด้านพลังงานปรับแรงดันไฟฟ้าให้ชิ้นส่วนแต่ละชิ้นในอุปกรณ์ได้รับไฟในปริมาณที่พอดี",
+                                          "buyers":  "ผู้ผลิตอุปกรณ์โรงงาน รถยนต์ อุปกรณ์โทรคมนาคมและศูนย์ข้อมูล และสินค้าอิเล็กทรอนิกส์สำหรับผู้บริโภค ซึ่งมักซื้อผ่านผู้จัดจำหน่ายชิ้นส่วนอิเล็กทรอนิกส์",
+                                          "money":  "Analog Devices มีรายได้ทุกครั้งที่ขายชิป ทั้งขายตรงและขายผ่านผู้จัดจำหน่าย ในปีบัญชี 2026 ลูกค้ากลุ่มอุตสาหกรรม เช่น โรงงาน คิดเป็นราวครึ่งหนึ่งของยอดขาย และกลุ่มรถยนต์ราวหนึ่งในสี่ [รายงานประจำปี](https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm)",
+                                          "ai":  "ชิปด้านพลังงานของบริษัทช่วยรักษาแรงดันไฟฟ้าในเซิร์ฟเวอร์ AI ให้คงที่ แม้ชิปประมวลผลจะดึงไฟเพิ่มขึ้นอย่างฉับพลัน ยอดขายกลุ่มศูนย์ข้อมูลอยู่ในธุรกิจสื่อสาร โดยธุรกิจสื่อสารคิดเป็นราว 16% ของยอดขายปีบัญชี 2026 บริษัทระบุว่ากว่าสองในสามของการเติบโตในปีบัญชี 2026 มาจากตลาดที่ไม่ได้เน้น AI [ผลประกอบการปีบัญชี 2026](https://investor.analog.com/news-releases/news-release-details/analog-devices-reports-record-fourth-quarter-and-fiscal-2026)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+                                              "Clarified in the AI section that the 16% share refers to the communications business rather than data center sales alone."
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-11T19:04:36Z"
+                           },
+                   "AMBQ":  {
+                                "aiLevel":  "core",
+                                "en":  {
+                                           "oneLine":  "Designs chips that let watches and other small gadgets run AI on very little battery power.",
+                                           "sells":  "Apollo chips process sound, motion and other sensor data inside the device itself, using very little power. Artasie chips keep track of time while the rest of the device sleeps to save battery.",
+                                           "buyers":  "Makers of smartwatches, fitness trackers, health monitors and smart home devices, such as Garmin and Google, often buying through distributors. [IPO prospectus](https://www.sec.gov/Archives/edgar/data/1500412/000119312525155270/d377490ds1.htm)",
+                                           "money":  "Ambiq earns money on each chip it sells for the devices its customers build. Sales are concentrated: the largest end customer made up about 36% of 2025 sales, and the company still lost money that year. [Annual report](https://www.sec.gov/Archives/edgar/data/1500412/000119312526094004/ambq-20251231.htm)",
+                                           "ai":  "Ambiq’s business is about running AI on the device itself, instead of sending data to a distant data center. For example, a wearable can use its chips to work out sleep stages from sensor readings. Ambiq says over 80% of the chips it shipped in 2025 ran AI software. [Shareholder letter](https://www.sec.gov/Archives/edgar/data/1500412/000119312526170387/2025_ambq_-_ars.pdf)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ออกแบบชิปที่ทำให้นาฬิกาและอุปกรณ์ขนาดเล็กใช้ AI ได้ โดยกินแบตเตอรี่น้อยมาก",
+                                           "sells":  "ชิป Apollo ประมวลผลเสียง การเคลื่อนไหว และข้อมูลจากเซ็นเซอร์อื่น ๆ ภายในตัวอุปกรณ์เอง โดยใช้ไฟน้อยมาก ส่วนชิป Artasie ทำหน้าที่นับเวลาขณะที่ส่วนอื่นของอุปกรณ์พักการทำงานเพื่อประหยัดแบตเตอรี่",
+                                           "buyers":  "ผู้ผลิตสมาร์ตวอทช์ อุปกรณ์ติดตามการออกกำลังกาย เครื่องติดตามสุขภาพ และอุปกรณ์บ้านอัจฉริยะ เช่น Garmin และ Google ซึ่งมักซื้อผ่านผู้จัดจำหน่าย [หนังสือชี้ชวน IPO](https://www.sec.gov/Archives/edgar/data/1500412/000119312525155270/d377490ds1.htm)",
+                                           "money":  "Ambiq มีรายได้จากชิปแต่ละตัวที่ขายให้ลูกค้านำไปใส่ในอุปกรณ์ ยอดขายกระจุกตัวสูง โดยลูกค้าปลายทางรายใหญ่ที่สุดคิดเป็นราว 36% ของยอดขายปี 2025 และบริษัทยังขาดทุนในปีนั้น [รายงานประจำปี](https://www.sec.gov/Archives/edgar/data/1500412/000119312526094004/ambq-20251231.htm)",
+                                           "ai":  "ธุรกิจของ Ambiq คือการทำให้ AI ทำงานบนตัวอุปกรณ์เอง แทนการส่งข้อมูลไปประมวลผลที่ศูนย์ข้อมูลที่อยู่ไกลออกไป ตัวอย่างเช่น อุปกรณ์สวมใส่ใช้ชิปของบริษัทวิเคราะห์ข้อมูลจากเซ็นเซอร์เพื่อแยกระยะการนอนหลับได้ Ambiq ระบุว่ากว่า 80% ของชิปที่ส่งมอบในปี 2025 ใช้รันซอฟต์แวร์ AI [จดหมายถึงผู้ถือหุ้น](https://www.sec.gov/Archives/edgar/data/1500412/000119312526170387/2025_ambq_-_ars.pdf)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-11T19:04:36Z"
+                            },
+                   "AMD":  {
+                               "aiLevel":  "large",
+                               "en":  {
+                                          "oneLine":  "Designs the chips inside computers, game consoles and the big machines that run AI.",
+                                          "sells":  "Instinct GPUs (chips that do many calculations at once) train and run AI, and EPYC processors run everyday work on servers. Ryzen and Radeon chips power PCs and games, and Helios is a full rack of AI servers.",
+                                          "buyers":  "Cloud and AI companies such as Microsoft, Meta, OpenAI and Oracle, plus PC makers and game console makers.",
+                                          "money":  "AMD earns most of its money from one-off chip sales, including custom chips for game consoles. Sales rise and fall with how many chips large customers order, so a few big AI buyers matter a lot.",
+                                          "ai":  "AMD supplies AI chips to cloud companies and AI labs that build and run AI models; Meta, Microsoft, OpenAI and Oracle are already using its first Helios racks. AI is a large, fast-growing business: in Q3 2026 its data center unit, which also includes regular server processors, brought in $8.5 billion of $13.4 billion total sales. Data center sales were almost double a year earlier. [Q3 2026 results](https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "ออกแบบชิปที่ใช้ในคอมพิวเตอร์ เครื่องเกม และเครื่องขนาดใหญ่ที่ใช้รัน AI",
+                                          "sells":  "ชิป Instinct GPU (ชิปที่คำนวณได้หลายอย่างพร้อมกัน) ใช้ฝึกและรัน AI ส่วนชิป EPYC ใช้รันงานทั่วไปบนเซิร์ฟเวอร์ ชิป Ryzen และ Radeon ใช้ในคอมพิวเตอร์ส่วนบุคคลและเกม และ Helios คือตู้เซิร์ฟเวอร์ AI ครบชุดทั้งตู้",
+                                          "buyers":  "บริษัทคลาวด์และบริษัท AI เช่น Microsoft, Meta, OpenAI และ Oracle รวมถึงผู้ผลิตคอมพิวเตอร์และผู้ผลิตเครื่องเกม",
+                                          "money":  "รายได้ส่วนใหญ่ของ AMD มาจากการขายชิปเป็นครั้ง ๆ รวมถึงชิปที่ออกแบบเฉพาะให้เครื่องเกม ยอดขายขึ้นลงตามจำนวนชิปที่ลูกค้ารายใหญ่สั่งซื้อ ลูกค้า AI รายใหญ่ไม่กี่รายจึงมีผลต่อรายได้มาก",
+                                          "ai":  "AMD ขายชิป AI ให้บริษัทคลาวด์และบริษัท AI ที่สร้างและรันโมเดล AI โดย Meta, Microsoft, OpenAI และ Oracle ใช้งานตู้ Helios ชุดแรกแล้ว AI เป็นธุรกิจขนาดใหญ่ที่โตเร็ว ในไตรมาส 3 ปี 2026 ธุรกิจศูนย์ข้อมูลซึ่งรวมชิปเซิร์ฟเวอร์ทั่วไปด้วย ทำยอดขาย 8.5 พันล้านดอลลาร์ จากยอดขายรวม 13.4 พันล้านดอลลาร์ ยอดขายกลุ่มศูนย์ข้อมูลเพิ่มขึ้นเกือบเท่าตัวจากปีก่อน [ผลประกอบการไตรมาส 3 ปี 2026](https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+                                              "Clarified in the AI section that data center sales, not total sales, almost doubled year over year."
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-11T19:04:36Z"
+                           },
+                   "AMKR":  {
+                                "aiLevel":  "part",
+                                "en":  {
+                                           "oneLine":  "Packages and tests other companies’ chips so they can go into phones, cars and computers.",
+                                           "sells":  "Packaging: wrapping fragile chips in a protective case with connections to a circuit board, including advanced packages that join several chips together. Testing: checking that finished chips work properly.",
+                                           "buyers":  "Chip designers and electronics companies, with Apple and Qualcomm the largest.",
+                                           "money":  "Amkor charges a fee for the chips it packages and tests. Apple and Qualcomm together made up about 41% of its 2025 sales, so a few customers matter a lot. [Annual report](https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm)",
+                                           "ai":  "Amkor packages chips designed by others, including some used for AI, but phones are still its largest business. In 2025 its computing sales rose 16%, helped by PCs that run AI and by networking equipment. It is also building a plant in Arizona to package advanced chips, including AI chips. [Annual report](https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "รับบรรจุและทดสอบชิปให้บริษัทอื่น ก่อนนำไปใส่ในโทรศัพท์ รถยนต์ และคอมพิวเตอร์",
+                                           "sells":  "งานบรรจุชิป คือการหุ้มชิปที่เสียหายง่ายด้วยวัสดุป้องกันและทำขั้วต่อกับแผงวงจร รวมถึงการบรรจุขั้นสูงที่รวมชิปหลายตัวไว้ในชุดเดียว ส่วนงานทดสอบ คือการตรวจว่าชิปที่เสร็จแล้วทำงานได้ถูกต้อง",
+                                           "buyers":  "บริษัทออกแบบชิปและบริษัทอิเล็กทรอนิกส์ โดยมี Apple และ Qualcomm เป็นลูกค้ารายใหญ่ที่สุด",
+                                           "money":  "Amkor เก็บค่าบริการตามจำนวนชิปที่บรรจุและทดสอบ ในปี 2025 Apple และ Qualcomm รวมกันคิดเป็นราว 41% ของยอดขาย ลูกค้าไม่กี่รายจึงมีผลต่อรายได้มาก [รายงานประจำปี](https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm)",
+                                           "ai":  "Amkor บรรจุชิปที่บริษัทอื่นออกแบบ รวมถึงชิปบางส่วนที่ใช้กับ AI แต่ธุรกิจโทรศัพท์ยังเป็นส่วนที่ใหญ่ที่สุด ในปี 2025 ยอดขายกลุ่มคอมพิวเตอร์เพิ่มขึ้น 16% จากความต้องการคอมพิวเตอร์ที่รัน AI ได้ในตัวและอุปกรณ์เครือข่าย บริษัทยังกำลังสร้างโรงงานในรัฐแอริโซนาเพื่อบรรจุชิปขั้นสูง รวมถึงชิป AI [รายงานประจำปี](https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-11T19:04:36Z"
+                            },
+                   "ARM":  {
+                               "aiLevel":  "part",
+                               "en":  {
+                                          "oneLine":  "Designs the processor blueprints used in most smartphones and charges chipmakers to use them.",
+                                          "sells":  "Licences: ready-made processor designs, or the rulebook that lets companies design their own chips that run the same software. Arm has also started selling its own server chip, the Arm AGI CPU.",
+                                          "buyers":  "Chip designers and tech companies, such as Amazon for its Graviton server chips; Meta is the lead customer for the Arm AGI CPU. [Arm announcement](https://newsroom.arm.com/blog/introducing-arm-agi-cpu)",
+                                          "money":  "Customers pay a fee to use a design, then usually a royalty on every chip they ship, so old designs keep earning for years. In the quarter to September 2026, licensing brought in $773 million and royalties $670 million. [Quarterly results](https://newsroom.arm.com/news/arm-q2-fye27-results)",
+                                          "ai":  "Arm designs are increasingly used for the main processors in AI data centers, which direct the work of the AI chips. Its data center royalties doubled from a year earlier in the September 2026 quarter, though phones are still its biggest market. For example, Arm and Meta designed the Arm AGI CPU to work alongside Meta’s own AI chips, with first deliveries expected in early 2027. [Quarterly results](https://newsroom.arm.com/news/arm-q2-fye27-results)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "ออกแบบพิมพ์เขียวหน่วยประมวลผลที่ใช้ในสมาร์ตโฟนส่วนใหญ่ และเก็บค่าใช้งานจากผู้ผลิตชิป",
+                                          "sells":  "บริษัทให้สิทธิ์ใช้แบบหน่วยประมวลผลสำเร็จรูป หรือชุดกติกาที่ให้บริษัทอื่นออกแบบชิปของตัวเองให้รันซอฟต์แวร์เดียวกันได้ Arm ยังเริ่มขายชิปเซิร์ฟเวอร์ของตัวเองในชื่อ Arm AGI CPU",
+                                          "buyers":  "บริษัทออกแบบชิปและบริษัทเทคโนโลยี เช่น Amazon ที่ใช้แบบของ Arm ทำชิปเซิร์ฟเวอร์ Graviton ส่วน Meta เป็นลูกค้าหลักของ Arm AGI CPU [ประกาศของ Arm](https://newsroom.arm.com/blog/introducing-arm-agi-cpu)",
+                                          "money":  "ลูกค้าจ่ายค่าธรรมเนียมเพื่อใช้แบบชิป แล้วโดยทั่วไปยังจ่ายค่าสิทธิ (royalty) ทุกครั้งที่ส่งมอบชิป แบบที่ขายสิทธิ์ไปหลายปีก่อนจึงยังสร้างรายได้ต่อเนื่อง ในไตรมาสที่สิ้นสุดเดือนกันยายน 2026 รายได้ค่าสิทธิ์ใช้แบบอยู่ที่ 773 ล้านดอลลาร์ และค่า royalty 670 ล้านดอลลาร์ [ผลประกอบการรายไตรมาส](https://newsroom.arm.com/news/arm-q2-fye27-results)",
+                                          "ai":  "แบบชิปของ Arm ถูกใช้เป็นหน่วยประมวลผลหลักในศูนย์ข้อมูล AI มากขึ้น โดยทำหน้าที่สั่งงานชิป AI ในไตรมาสที่สิ้นสุดเดือนกันยายน 2026 ค่า royalty จากศูนย์ข้อมูลเพิ่มขึ้นเท่าตัวจากปีก่อน แม้สมาร์ตโฟนยังเป็นตลาดใหญ่ที่สุด ตัวอย่างเช่น Arm และ Meta ร่วมกันออกแบบ Arm AGI CPU ให้ทำงานคู่กับชิป AI ของ Meta เอง และคาดว่าจะเริ่มส่งมอบชุดแรกในช่วงต้นปี 2027 [ผลประกอบการรายไตรมาส](https://newsroom.arm.com/news/arm-q2-fye27-results)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+                                              "Fixed awkward Thai phrasing in oneLine (\u0027ค่าใช้\u0027 to \u0027ค่าใช้งาน\u0027) to clearly convey usage fees."
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-11T19:04:36Z"
+                           },
+                   "CBRS":  {
+                                "aiLevel":  "core",
+                                "en":  {
+                                           "oneLine":  "Builds AI computers around one giant chip and rents out their power over the internet.",
+                                           "sells":  "Cloud service: customers pay to run AI models on Cerebras machines over the internet; this is now most of its sales. Hardware: computers built around the Wafer Scale Engine, a single chip almost as big as a whole silicon disc.",
+                                           "buyers":  "AI developers such as OpenAI, technology groups such as G42, large cloud companies and research labs buy machines or computing time.",
+                                           "money":  "It earns usage fees from its cloud, plus hardware sales and multi-year service deals. Two customers made up about 72% of revenue in the third quarter of 2026, and the company still reports a net loss. [Quarterly filing](https://www.sec.gov/Archives/edgar/data/2021728/000162828026073494/cbrs-20260930.htm)",
+                                           "ai":  "AI is the whole business: Cerebras makes the chips and also runs them as a cloud for AI companies. Most use today is inference, meaning a trained model answering requests, where its chip is built to reply very fast. For example, OpenAI signed a multi-year deal for 750 megawatts of Cerebras systems to make its AI models answer much faster. [OpenAI announcement](https://openai.com/index/cerebras-partnership/)",
+                                           "layers":  [
+                                                          {
+                                                              "n":  2,
+                                                              "text":  "Cerebras designs a giant chip that puts many computing cores and their memory side by side, so data travels a short distance and answers come out faster."
+                                                          },
+                                                          {
+                                                              "n":  4,
+                                                              "text":  "Cerebras runs its machines in data centers and rents out their power. Developers send requests over the internet and get answers without buying any hardware."
+                                                          }
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "สร้างคอมพิวเตอร์ AI ที่ใช้ชิปขนาดยักษ์เพียงตัวเดียว และให้เช่ากำลังประมวลผลผ่านอินเทอร์เน็ต",
+                                           "sells":  "บริการคลาวด์ ลูกค้าจ่ายเงินเพื่อรันโมเดล AI บนเครื่องของ Cerebras ผ่านอินเทอร์เน็ต ซึ่งตอนนี้เป็นรายได้ส่วนใหญ่ของบริษัท และฮาร์ดแวร์ คือคอมพิวเตอร์ที่ใช้ Wafer Scale Engine ชิปตัวเดียวที่ใหญ่เกือบเท่าแผ่นซิลิคอนทั้งแผ่น",
+                                           "buyers":  "ผู้พัฒนา AI อย่าง OpenAI กลุ่มเทคโนโลยีอย่าง G42 บริษัทคลาวด์รายใหญ่ และห้องวิจัย ซื้อเครื่องหรือเช่าเวลาประมวลผล",
+                                           "money":  "รายได้มาจากค่าใช้บริการคลาวด์ การขายเครื่อง และสัญญาบริการหลายปี ในไตรมาสสามปี 2026 ลูกค้าเพียงสองรายคิดเป็นราว 72% ของรายได้ และบริษัทยังขาดทุนสุทธิอยู่ [รายงานรายไตรมาส](https://www.sec.gov/Archives/edgar/data/2021728/000162828026073494/cbrs-20260930.htm)",
+                                           "ai":  "AI คือธุรกิจทั้งหมดของบริษัท Cerebras ผลิตชิปเองและนำมาเปิดเป็นบริการคลาวด์ให้บริษัท AI งานส่วนใหญ่ตอนนี้เป็นงานอินเฟอเรนซ์ คือการให้โมเดลที่ฝึกเสร็จแล้วตอบคำขอ ซึ่งชิปของบริษัทออกแบบมาให้ตอบได้เร็วมาก ตัวอย่างเช่น OpenAI ทำสัญญาหลายปีเพื่อใช้ระบบของ Cerebras ขนาด 750 เมกะวัตต์ เพื่อให้โมเดล AI ของตนตอบได้เร็วขึ้นมาก [ประกาศจาก OpenAI](https://openai.com/index/cerebras-partnership/)",
+                                           "layers":  [
+                                                          {
+                                                              "n":  2,
+                                                              "text":  "Cerebras ออกแบบชิปยักษ์ที่วางหน่วยประมวลผลจำนวนมากไว้ข้างหน่วยความจำ ข้อมูลจึงเดินทางระยะสั้นและได้คำตอบเร็วขึ้น"
+                                                          },
+                                                          {
+                                                              "n":  4,
+                                                              "text":  "Cerebras ตั้งเครื่องของตนในศูนย์ข้อมูลแล้วให้เช่ากำลังประมวลผล นักพัฒนาส่งคำขอผ่านอินเทอร์เน็ตและรับคำตอบได้โดยไม่ต้องซื้อเครื่องเอง"
+                                                          }
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Replaced the retired GPT-5.3-Codex-Spark example in ai (retired September 2026) with OpenAI\u0027s active 750-megawatt multi-year Cerebras partnership and updated the source URL and Thai translation."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-11T19:16:53Z"
+                            },
+                   "CDNS":  {
+                                "aiLevel":  "part",
+                                "en":  {
+                                           "oneLine":  "Makes the software engineers use to design computer chips and test them before they are built.",
+                                           "sells":  "Design software (most of sales): programs for drawing chip circuits and checking they work. It also sells ready-made circuit blocks for chips, Palladium machines that imitate an unbuilt chip for testing, and software to simulate whole electronic systems.",
+                                           "buyers":  "Chip designers such as NVIDIA, and tech companies that design their own chips or electronics, buy its tools.",
+                                           "money":  "Most revenue is recurring: customers usually sign software licenses lasting several years. Cadence also sells testing machines and, for some circuit blocks, earns royalties when customers\u0027 chips sell. [Quarterly filing](https://www.sec.gov/Archives/edgar/data/813672/000081367226000121/cdns-20260930.htm)",
+                                           "ai":  "Cadence sits at the start of the chain: almost every AI chip is designed with tools like its own. AI chip projects are a fast-growing source of demand, but phones, cars and other electronics are still a big share. Cadence also adds AI to its tools, such as AI agents that do parts of the design work for engineers.",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ทำซอฟต์แวร์ที่วิศวกรใช้ออกแบบชิปคอมพิวเตอร์ และทดสอบชิปก่อนผลิตจริง",
+                                           "sells":  "ซอฟต์แวร์ออกแบบชิป ซึ่งเป็นรายได้ส่วนใหญ่ ใช้วาดวงจรและตรวจว่าชิปทำงานถูกต้อง นอกจากนี้ยังขายแบบวงจรสำเร็จรูปสำหรับใส่ในชิป เครื่อง Palladium ที่จำลองการทำงานของชิปที่ยังไม่ได้ผลิตเพื่อใช้ทดสอบ และซอฟต์แวร์จำลองระบบอิเล็กทรอนิกส์ทั้งระบบ",
+                                           "buyers":  "ลูกค้าคือบริษัทออกแบบชิปอย่าง NVIDIA และบริษัทเทคโนโลยีที่ออกแบบชิปหรืออุปกรณ์อิเล็กทรอนิกส์เอง",
+                                           "money":  "รายได้ส่วนใหญ่เป็นรายได้ต่อเนื่อง เพราะลูกค้ามักทำสัญญาใช้ซอฟต์แวร์หลายปี Cadence ยังขายเครื่องทดสอบ และได้ค่าส่วนแบ่งจากยอดขายชิปของลูกค้าสำหรับแบบวงจรบางชนิด [รายงานรายไตรมาส](https://www.sec.gov/Archives/edgar/data/813672/000081367226000121/cdns-20260930.htm)",
+                                           "ai":  "Cadence อยู่จุดเริ่มต้นของห่วงโซ่ เพราะชิป AI แทบทุกตัวออกแบบด้วยเครื่องมือแบบที่ Cadence ขาย โครงการชิป AI เป็นแหล่งความต้องการที่โตเร็ว แต่ชิปสำหรับโทรศัพท์ รถยนต์ และอุปกรณ์อิเล็กทรอนิกส์อื่นยังเป็นสัดส่วนใหญ่ Cadence ยังนำ AI มาใส่ในเครื่องมือของตัวเองด้วย เช่น AI agent ที่ช่วยทำงานออกแบบบางขั้นแทนวิศวกร",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-11T19:16:53Z"
+                            },
+                   "GFS":  {
+                               "aiLevel":  "small",
+                               "en":  {
+                                          "oneLine":  "Makes chips designed by other companies, mostly for phones, cars, factories and network equipment.",
+                                          "sells":  "Contract chip manufacturing: it builds chips that handle wireless signals in phones, manage power in cars and machines, or send data using light. It also connects finished chips to other parts, called packaging.",
+                                          "buyers":  "Chip designers such as Qualcomm, and device makers that design their own chips, pay it to make them. [Qualcomm deal](https://www.qualcomm.com/news/releases/2022/08/globalfoundries-and-qualcomm-announce-extension-of-long-term-agr)",
+                                          "money":  "It is paid per wafer, the silicon disc on which many chips are made at once. Some customers sign deals years ahead to reserve factory space; the company is normally profitable, though a one-time accounting charge from issuing shares to the U.S. government caused a net loss in the third quarter of 2026.",
+                                          "ai":  "GlobalFoundries does not make the main AI processors; its AI link is the chips that help move data between AI servers. Communications and data center chips were about 17% of sales in the third quarter of 2026, and only part of that is AI. Its main AI example is silicon photonics, chips that send data as light through fiber cables, which it expects to bring in about $0.5 billion in 2026. [Q3 2026 results](https://www.sec.gov/Archives/edgar/data/1709048/000170904826000259/globalfoundries3q2026earni.htm)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "รับผลิตชิปตามแบบของบริษัทอื่น ส่วนใหญ่ใช้ในโทรศัพท์ รถยนต์ โรงงาน และอุปกรณ์เครือข่าย",
+                                          "sells":  "บริการรับจ้างผลิตชิป เช่น ชิปรับส่งสัญญาณไร้สายในโทรศัพท์ ชิปควบคุมไฟฟ้าในรถยนต์และเครื่องจักร และชิปที่ส่งข้อมูลด้วยแสง นอกจากนี้ยังรับงานแพ็กเกจจิ้ง คือการประกอบชิปเข้ากับชิ้นส่วนอื่น",
+                                          "buyers":  "บริษัทออกแบบชิปอย่าง Qualcomm และผู้ผลิตอุปกรณ์ที่ออกแบบชิปเอง จ้าง GlobalFoundries ผลิตชิปให้ [ข้อตกลงกับ Qualcomm](https://www.qualcomm.com/news/releases/2022/08/globalfoundries-and-qualcomm-announce-extension-of-long-term-agr)",
+                                          "money":  "บริษัทได้เงินตามจำนวนเวเฟอร์ หรือแผ่นซิลิคอนที่ผลิตชิปได้หลายตัวพร้อมกัน ลูกค้าบางรายทำสัญญาล่วงหน้าหลายปีเพื่อจองกำลังผลิต โดยปกติบริษัทมีกำไร แต่ในไตรมาสสามปี 2026 มีผลขาดทุนสุทธิจากค่าใช้จ่ายทางบัญชีครั้งเดียวในการออกหุ้นให้รัฐบาลสหรัฐฯ",
+                                          "ai":  "GlobalFoundries ไม่ได้ผลิตชิปประมวลผล AI หลัก แต่เชื่อมกับ AI ผ่านชิปที่ช่วยส่งข้อมูลระหว่างเซิร์ฟเวอร์ AI ในไตรมาสสามปี 2026 ชิปสื่อสารและศูนย์ข้อมูลคิดเป็นราว 17% ของยอดขาย และมีเพียงบางส่วนที่เกี่ยวกับ AI ตัวอย่างหลักคือซิลิคอนโฟโตนิกส์ ชิปที่ส่งข้อมูลเป็นแสงผ่านสายใยแก้วนำแสง ซึ่งบริษัทคาดว่าจะทำรายได้ราว 0.5 พันล้านดอลลาร์ในปี 2026 [ผลประกอบการไตรมาส 3 ปี 2026](https://www.sec.gov/Archives/edgar/data/1709048/000170904826000259/globalfoundries3q2026earni.htm)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+                                              "Clarified in money that GlobalFoundries is normally profitable and its Q3 2026 net loss came from a one-time accounting charge for shares issued to the U.S. government, and updated the Thai phrasing that had implied ongoing losses."
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-11T19:16:53Z"
+                           },
+                   "INTC":  {
+                                "aiLevel":  "part",
+                                "en":  {
+                                           "oneLine":  "Designs and makes the main chips inside PCs and servers, and makes chips for other companies too.",
+                                           "sells":  "Core processors: the main chip that runs programs in PCs. Xeon processors: the main chip in servers. Intel Foundry makes chips and does packaging, joining several chip pieces so they work as one.",
+                                           "buyers":  "PC makers such as Dell, HP and Lenovo, cloud companies and businesses buying servers, and a small but growing group of chip designers using Intel Foundry. [Annual report](https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm)",
+                                           "money":  "Most money comes from selling processors as customers order them. Its factories mostly make Intel\u0027s own chips, so outside manufacturing customers are still a small share.",
+                                           "ai":  "In AI servers, Xeon chips prepare data and direct the work, while GPUs, chips that do the heavy maths for AI, do the main calculations. Data center and AI sales rose 78% to $7.3 billion in the third quarter of 2026, but that figure also includes ordinary servers. Intel also builds AI features into its PC chips and is developing its own AI GPUs. [Quarterly results](https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ออกแบบและผลิตชิปหลักในพีซีและเซิร์ฟเวอร์ และรับผลิตชิปให้บริษัทอื่นด้วย",
+                                           "sells":  "ชิป Core คือชิปหลักที่รันโปรแกรมในพีซี ชิป Xeon คือชิปหลักในเซิร์ฟเวอร์ ส่วน Intel Foundry รับผลิตชิปและทำแพ็กเกจจิ้ง คือการประกอบชิปหลายชิ้นให้ทำงานร่วมกันเป็นตัวเดียว",
+                                           "buyers":  "ผู้ผลิตพีซีอย่าง Dell, HP และ Lenovo บริษัทคลาวด์และองค์กรที่ซื้อเซิร์ฟเวอร์ รวมถึงบริษัทออกแบบชิปกลุ่มเล็กแต่กำลังเพิ่มขึ้นที่จ้าง Intel Foundry ผลิต [รายงานประจำปี](https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm)",
+                                           "money":  "รายได้ส่วนใหญ่มาจากการขายชิปประมวลผลตามคำสั่งซื้อ โรงงานส่วนใหญ่ยังผลิตชิปให้ Intel เอง ลูกค้าภายนอกที่จ้างผลิตจึงยังเป็นสัดส่วนเล็ก",
+                                           "ai":  "ในเซิร์ฟเวอร์ AI ชิป Xeon ทำหน้าที่เตรียมข้อมูลและสั่งงาน ส่วน GPU ซึ่งเป็นชิปที่ทำการคำนวณหนัก ๆ ให้ AI รับหน้าที่คำนวณหลัก ในไตรมาสสามปี 2026 ยอดขายกลุ่มศูนย์ข้อมูลและ AI โต 78% เป็น 7.3 พันล้านดอลลาร์ แต่ตัวเลขนี้รวมเซิร์ฟเวอร์ทั่วไปด้วย นอกจากนี้ Intel ยังใส่ความสามารถด้าน AI ในชิปพีซี และกำลังพัฒนา GPU สำหรับ AI ของตัวเอง [ผลประกอบการรายไตรมาส](https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-11T19:16:53Z"
+                            },
+                   "IONQ":  {
+                                "aiLevel":  "small",
+                                "en":  {
+                                           "oneLine":  "Builds quantum computers, which calculate using single atoms, and rents them out over the internet.",
+                                           "sells":  "Its main product is quantum computers, machines that use electrically charged atoms to tackle certain very hard maths problems. Customers can buy a whole machine or rent time on one online. IonQ also sells equipment that links quantum devices together, and SkyWater, a chip factory it bought in 2026, makes chips for other companies.",
+                                           "buyers":  "Government agencies, companies and research institutes, including South Korea\u0027s national research institute KISTI, which ordered a Tempo quantum computer. [KISTI agreement](https://ionq.com/news/ionq-and-kisti-finalize-agreement-to-deliver-100-qubit-quantum-system-in-south-korea)",
+                                           "money":  "Customers buy whole machines, pay per job to use its computers over the internet, or pay SkyWater to make chips. A few large machine sales can make revenue jump or fall from one quarter to the next, and the company still loses money on its operations. [Quarterly results](https://investors.ionq.com/financials/quarterly-results/)",
+                                           "ai":  "IonQ is not an AI company. Quantum computing is a separate technology that sits next to AI, and AI is only a small, experimental use of its machines today. For example, researchers ran a program on an IonQ computer that recognised handwritten digits about 8 times out of 10. [IonQ experiment](https://www.ionq.com/resources/machine-learning-algorithms-on-ionq-computers)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "สร้างคอมพิวเตอร์ควอนตัมที่ใช้อะตอมเดี่ยว ๆ ในการคำนวณ และเปิดให้เช่าใช้งานผ่านอินเทอร์เน็ต",
+                                           "sells":  "สินค้าหลักคือคอมพิวเตอร์ควอนตัม ซึ่งใช้อะตอมที่มีประจุไฟฟ้าแก้โจทย์คณิตศาสตร์บางประเภทที่ยากมาก ลูกค้าซื้อเครื่องทั้งระบบหรือเช่าเวลาใช้งานผ่านอินเทอร์เน็ตก็ได้ IonQ ยังขายอุปกรณ์เชื่อมต่ออุปกรณ์ควอนตัมเข้าด้วยกัน และมี SkyWater โรงงานผลิตชิปที่ซื้อกิจการมาในปี 2026 รับผลิตชิปให้บริษัทอื่น",
+                                           "buyers":  "ลูกค้าเป็นหน่วยงานรัฐ บริษัทเอกชน และสถาบันวิจัย รวมถึง KISTI สถาบันวิจัยระดับชาติของเกาหลีใต้ ซึ่งสั่งซื้อคอมพิวเตอร์ควอนตัมรุ่น Tempo [ข้อตกลงกับ KISTI](https://ionq.com/news/ionq-and-kisti-finalize-agreement-to-deliver-100-qubit-quantum-system-in-south-korea)",
+                                           "money":  "ลูกค้าซื้อเครื่องทั้งระบบ จ่ายค่าใช้งานตามแต่ละงานผ่านอินเทอร์เน็ต หรือจ้าง SkyWater ผลิตชิป ดีลขายเครื่องขนาดใหญ่ไม่กี่ดีลอาจทำให้รายได้แต่ละไตรมาสพุ่งขึ้นหรือลดลงได้มาก และบริษัทยังขาดทุนจากการดำเนินงานอยู่ [ผลประกอบการรายไตรมาส](https://investors.ionq.com/financials/quarterly-results/)",
+                                           "ai":  "IonQ ไม่ใช่บริษัท AI โดยตรง คอมพิวเตอร์ควอนตัมเป็นเทคโนโลยีอีกแขนงที่อยู่ใกล้เคียงกับ AI และปัจจุบัน AI เป็นเพียงงานทดลองส่วนเล็ก ๆ บนเครื่องของบริษัท ตัวอย่างเช่น นักวิจัยเคยรันโปรแกรมบนคอมพิวเตอร์ของ IonQ ให้อ่านตัวเลขที่เขียนด้วยลายมือ ซึ่งอ่านถูกราว 8 ใน 10 ครั้ง [งานทดลองของ IonQ](https://www.ionq.com/resources/machine-learning-algorithms-on-ionq-computers)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Added in money (EN and TH) that IonQ still loses money on its operations.",
+                                               "Fixed unclear Thai translation in money where \u0027เป็นรายงาน\u0027 read like \u0027report\u0027 instead of \u0027per job\u0027."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-11T19:28:13Z"
+                            },
+                   "LSCC":  {
+                                "aiLevel":  "part",
+                                "en":  {
+                                           "oneLine":  "Designs small, low-power chips that customers can reprogram, plus software that starts up and protects servers.",
+                                           "sells":  "Its main product is FPGAs, low-power chips that can be reprogrammed after they are made. They do jobs such as switching on server parts in the right order and checking for tampering. Its AMI unit, bought in 2026, makes software that starts up computers, checks their security and lets staff manage them remotely.",
+                                           "buyers":  "Makers of servers, networking gear, factory equipment, cars and consumer electronics buy its chips and software, often through distributors.",
+                                           "money":  "Lattice earns money each time it sells a chip. It also collects software licence fees, royalties and service fees. [Quarterly filing](https://www.sec.gov/Archives/edgar/data/855658/000119312526445613/d34154d10q.htm)",
+                                           "ai":  "AI is one meaningful part of Lattice\u0027s business, alongside industrial, car and consumer products. AI servers are a growing market because they need chips to control start-up and check security. Lattice also helps devices run AI on their own: for example, its sensAI tools let a camera spot a person without sending video to a server. [Camera demonstration](https://www.latticesemi.com/About/Newsroom/VideoLibrary)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ออกแบบชิปขนาดเล็กประหยัดไฟที่ลูกค้าตั้งโปรแกรมใหม่ได้ และซอฟต์แวร์ช่วยเปิดเครื่องและป้องกันเซิร์ฟเวอร์",
+                                           "sells":  "สินค้าหลักคือ FPGA ชิปประหยัดไฟที่ตั้งโปรแกรมใหม่ได้หลังผลิตเสร็จ ใช้ทำงานอย่างการสั่งเปิดชิ้นส่วนของเซิร์ฟเวอร์ตามลำดับที่ถูกต้อง และตรวจว่ามีใครแอบแก้ไขระบบหรือไม่ ส่วน AMI ซึ่งบริษัทซื้อกิจการมาในปี 2026 ทำซอฟต์แวร์ที่ช่วยเปิดเครื่องคอมพิวเตอร์ ตรวจความปลอดภัย และให้เจ้าหน้าที่ดูแลเครื่องจากระยะไกลได้",
+                                           "buyers":  "ผู้ผลิตเซิร์ฟเวอร์ อุปกรณ์เครือข่าย เครื่องจักรในโรงงาน รถยนต์ และเครื่องใช้ไฟฟ้า ซื้อชิปและซอฟต์แวร์ของบริษัท ซึ่งมักซื้อผ่านตัวแทนจำหน่าย",
+                                           "money":  "Lattice มีรายได้ทุกครั้งที่ขายชิป และยังเก็บค่าลิขสิทธิ์ซอฟต์แวร์ ค่ารอยัลตี้ และค่าบริการ [รายงานรายไตรมาส](https://www.sec.gov/Archives/edgar/data/855658/000119312526445613/d34154d10q.htm)",
+                                           "ai":  "AI เป็นส่วนสำคัญส่วนหนึ่งของธุรกิจ Lattice ควบคู่กับสินค้ากลุ่มอุตสาหกรรม รถยนต์ และเครื่องใช้ไฟฟ้า เซิร์ฟเวอร์ AI เป็นตลาดที่โตขึ้น เพราะต้องมีชิปคอยควบคุมการเปิดเครื่องและตรวจความปลอดภัย Lattice ยังช่วยให้อุปกรณ์ประมวลผล AI ได้ในตัวเอง เช่น เครื่องมือ sensAI ช่วยให้กล้องตรวจจับคนได้โดยไม่ต้องส่งวิดีโอไปที่เซิร์ฟเวอร์ [ตัวอย่างการใช้กับกล้อง](https://www.latticesemi.com/About/Newsroom/VideoLibrary)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-11T19:28:13Z"
+                            },
+                   "MPWR":  {
+                                "aiLevel":  "large",
+                                "en":  {
+                                           "oneLine":  "Designs chips that feed just the right amount of electricity to computer processors, cars and gadgets.",
+                                           "sells":  "It sells power chips that turn electricity into the exact voltage a processor needs, and ready-made power modules that sit right next to processors in servers and networking gear. It also sells chips that manage batteries and drive electric motors.",
+                                           "buyers":  "Makers of servers, networking equipment, cars, factory machines and consumer electronics buy its parts, directly or through distributors.",
+                                           "money":  "It earns money each time it sells a chip or module. Once a manufacturer picks a part for a product, it usually keeps reordering it for as long as that product is made.",
+                                           "ai":  "Monolithic Power supplies the power parts that sit beside AI chips in data center servers, and AI servers are its biggest source of growth. Its enterprise data business, which covers AI and other servers, made up 42% of sales in the third quarter of 2026. For example, a power module next to an AI processor keeps the power steady as the chip\u0027s workload jumps up and down. [Q3 2026 results](https://www.sec.gov/Archives/edgar/data/0001280452/000162828026068202/mpwr-20260930xexx991.htm)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ออกแบบชิปที่จ่ายไฟฟ้าในปริมาณพอดีให้ชิปประมวลผลในคอมพิวเตอร์ รถยนต์ และอุปกรณ์อิเล็กทรอนิกส์",
+                                           "sells":  "บริษัทขายชิปจัดการพลังงานที่แปลงไฟฟ้าให้ได้แรงดันตรงกับที่ชิปประมวลผลต้องการ และชุดจ่ายไฟสำเร็จรูปที่ติดตั้งข้างชิปประมวลผลในเซิร์ฟเวอร์และอุปกรณ์เครือข่าย นอกจากนี้ยังขายชิปจัดการแบตเตอรี่และชิปขับมอเตอร์ไฟฟ้า",
+                                           "buyers":  "ผู้ผลิตเซิร์ฟเวอร์ อุปกรณ์เครือข่าย รถยนต์ เครื่องจักรในโรงงาน และเครื่องใช้ไฟฟ้า ซื้อชิ้นส่วนของบริษัท ทั้งซื้อตรงและผ่านตัวแทนจำหน่าย",
+                                           "money":  "บริษัทมีรายได้ทุกครั้งที่ขายชิปหรือชุดจ่ายไฟ เมื่อผู้ผลิตเลือกใช้ชิ้นส่วนใดในสินค้ารุ่นหนึ่งแล้ว มักสั่งซื้อซ้ำไปตลอดอายุการผลิตของสินค้ารุ่นนั้น",
+                                           "ai":  "Monolithic Power จำหน่ายชิ้นส่วนจ่ายไฟที่ติดตั้งอยู่ข้างชิป AI ในเซิร์ฟเวอร์ของศูนย์ข้อมูล และเซิร์ฟเวอร์ AI เป็นแหล่งการเติบโตที่ใหญ่ที่สุดของบริษัท กลุ่มธุรกิจระบบข้อมูลสำหรับองค์กร ซึ่งรวมเซิร์ฟเวอร์ AI และเซิร์ฟเวอร์ทั่วไป คิดเป็น 42% ของยอดขายในไตรมาส 3 ปี 2026 ตัวอย่างเช่น ชุดจ่ายไฟที่อยู่ข้างชิป AI ช่วยให้ไฟคงที่ แม้ภาระงานของชิปจะขึ้นลงตลอดเวลา [ผลประกอบการไตรมาส 3 ปี 2026](https://www.sec.gov/Archives/edgar/data/0001280452/000162828026068202/mpwr-20260930xexx991.htm)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-11T19:28:13Z"
+                            },
+                   "MRVL":  {
+                                "aiLevel":  "large",
+                                "en":  {
+                                           "oneLine":  "Designs custom AI chips for cloud companies and chips that move data quickly between computers.",
+                                           "sells":  "Its biggest products are custom chips built to one customer\u0027s design, such as AI processors for cloud companies, and optical and electrical chips that keep data clear as it travels between servers over fiber or copper cables. It also sells network chips that direct data traffic, and chips that control storage drives.",
+                                           "buyers":  "Large cloud providers such as Amazon Web Services (AWS), plus makers of networking and storage equipment. [AWS agreement](https://www.marvell.com/company/newsroom/marvell-expands-strategic-collaboration-aws-enable-accelerated-infrastructure-ai-cloud.html)",
+                                           "money":  "Customers pay for design work on custom chips, then buy the chips in large volumes. Data centers made up 84% of sales in the quarter to October 2026, so a handful of big cloud customers drive most of the business. Marvell also plans to buy Lumentum, a maker of optical parts. [Quarterly results](https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction)",
+                                           "ai":  "Marvell supplies the chips that cloud companies use to build AI data centers, and AI is the main force behind its growth. For example, under its AWS agreement it supplies both custom AI chips and the chips that link machines working on the same AI job.",
+                                           "layers":  [
+                                                          {
+                                                              "n":  2,
+                                                              "text":  "Marvell helps cloud companies design their own AI chips, tuned for the calculations their AI models repeat most often."
+                                                          },
+                                                          {
+                                                              "n":  3,
+                                                              "text":  "Its optical and electrical chips let servers swap data at very high speed over fiber or copper cables, and its network chips send that data to the right machine."
+                                                          }
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ออกแบบชิป AI เฉพาะงานให้บริษัทคลาวด์ และชิปที่รับส่งข้อมูลระหว่างคอมพิวเตอร์ได้รวดเร็ว",
+                                           "sells":  "สินค้าหลักคือชิปที่ออกแบบตามความต้องการของลูกค้าแต่ละราย เช่น ชิปประมวลผล AI สำหรับบริษัทคลาวด์ และชิปด้านแสงกับชิปไฟฟ้าที่ช่วยให้ข้อมูลยังชัดเจนขณะวิ่งระหว่างเซิร์ฟเวอร์ผ่านสายใยแก้วนำแสงหรือสายทองแดง นอกจากนี้ยังขายชิปเครือข่ายที่กำหนดเส้นทางข้อมูล และชิปควบคุมไดรฟ์จัดเก็บข้อมูล",
+                                           "buyers":  "ลูกค้าคือผู้ให้บริการคลาวด์รายใหญ่ เช่น Amazon Web Services (AWS) รวมถึงผู้ผลิตอุปกรณ์เครือข่ายและอุปกรณ์จัดเก็บข้อมูล [ข้อตกลงกับ AWS](https://www.marvell.com/company/newsroom/marvell-expands-strategic-collaboration-aws-enable-accelerated-infrastructure-ai-cloud.html)",
+                                           "money":  "ลูกค้าจ่ายค่าออกแบบชิปเฉพาะงาน แล้วจึงสั่งซื้อชิปจำนวนมาก ธุรกิจศูนย์ข้อมูลคิดเป็น 84% ของยอดขายในไตรมาสที่สิ้นสุดเดือนตุลาคม 2026 รายได้ส่วนใหญ่จึงมาจากลูกค้าคลาวด์รายใหญ่เพียงไม่กี่ราย นอกจากนี้ Marvell ยังมีแผนเข้าซื้อกิจการ Lumentum ผู้ผลิตชิ้นส่วนด้านแสง [ผลประกอบการรายไตรมาส](https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction)",
+                                           "ai":  "Marvell ขายชิปให้บริษัทคลาวด์นำไปสร้างศูนย์ข้อมูล AI และ AI คือแรงขับเคลื่อนหลักของการเติบโต ตัวอย่างเช่น ข้อตกลงกับ AWS ครอบคลุมทั้งชิป AI ที่ออกแบบเฉพาะ และชิปที่เชื่อมเครื่องหลายเครื่องที่ช่วยกันประมวลผลงาน AI ชิ้นเดียวกัน",
+                                           "layers":  [
+                                                          {
+                                                              "n":  2,
+                                                              "text":  "Marvell ช่วยบริษัทคลาวด์ออกแบบชิป AI ของตัวเอง ให้เหมาะกับการคำนวณที่โมเดล AI ของลูกค้าต้องทำซ้ำบ่อยที่สุด"
+                                                          },
+                                                          {
+                                                              "n":  3,
+                                                              "text":  "ชิปด้านแสงและชิปไฟฟ้าของบริษัทช่วยให้เซิร์ฟเวอร์รับส่งข้อมูลได้เร็วมากผ่านสายใยแก้วนำแสงหรือสายทองแดง ส่วนชิปเครือข่ายช่วยส่งข้อมูลไปยังเครื่องปลายทางที่ถูกต้อง"
+                                                          }
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Clarified in sells and layer 3 that Marvell uses electrical chips alongside optical chips, since optical chips run over fiber rather than copper cables.",
+                                               "Changed \u0027merge with Lumentum\u0027 to \u0027buy Lumentum\u0027 in money to reflect that Marvell is acquiring Lumentum in an all-stock deal."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-11T19:28:13Z"
+                            },
+                   "MU":  {
+                              "aiLevel":  "large",
+                              "en":  {
+                                         "oneLine":  "Makes memory chips that let computers and phones hold data while working and store files.",
+                                         "sells":  "DRAM is short-term memory that holds the data a processor is working on. HBM is DRAM stacked in layers that feeds data to AI chips extra fast. NAND flash is long-term storage that keeps files when the power is off, and Micron also sells it built into storage drives called SSDs.",
+                                         "buyers":  "Cloud providers, AI chip makers such as NVIDIA, and makers of servers, PCs, phones and car electronics.",
+                                         "money":  "Micron earns money by selling chips and drives, partly under supply deals that last several years. Its profits can swing sharply: memory prices rise when chips are scarce and fall when factories make more than customers need.",
+                                         "ai":  "Micron supplies the memory that AI chips need, because AI systems must reach huge amounts of data very quickly. AI data centers are now its main source of growth. For example, it is mass-producing HBM4, its newest stacked memory, for NVIDIA\u0027s Vera Rubin AI systems. [Micron HBM4 announcement](https://investors.micron.com/news/press-release/2026/Micron-in-High-Volume-Production-of-HBM4-Designed-for-NVIDIA-Vera-Rubin-PCIe-Gen6-SSD-and-SOCAMM2-03-16-2026/default.aspx)",
+                                         "layers":  [
+
+                                                    ]
+                                     },
+                              "th":  {
+                                         "oneLine":  "ผลิตชิปหน่วยความจำที่ให้คอมพิวเตอร์และมือถือพักข้อมูลขณะทำงาน และเก็บไฟล์ไว้",
+                                         "sells":  "DRAM คือหน่วยความจำระยะสั้นที่พักข้อมูลซึ่งชิปประมวลผลกำลังใช้งาน HBM คือ DRAM ที่ซ้อนกันหลายชั้นเพื่อป้อนข้อมูลให้ชิป AI ได้เร็วเป็นพิเศษ ส่วน NAND flash คือหน่วยเก็บข้อมูลระยะยาวที่เก็บไฟล์ไว้ได้แม้ปิดเครื่อง และ Micron ยังนำไปประกอบเป็นไดรฟ์จัดเก็บข้อมูลที่เรียกว่า SSD",
+                                         "buyers":  "ลูกค้าคือผู้ให้บริการคลาวด์ ผู้ผลิตชิป AI อย่าง NVIDIA และผู้ผลิตเซิร์ฟเวอร์ พีซี โทรศัพท์มือถือ และระบบอิเล็กทรอนิกส์ในรถยนต์",
+                                         "money":  "Micron มีรายได้จากการขายชิปและไดรฟ์ บางส่วนเป็นสัญญาจัดหาสินค้าระยะหลายปี กำไรขึ้นลงได้แรง เพราะราคาหน่วยความจำจะสูงขึ้นเมื่อชิปขาดตลาด และร่วงลงเมื่อโรงงานผลิตออกมามากเกินความต้องการ",
+                                         "ai":  "Micron จัดหาหน่วยความจำที่ชิป AI ต้องใช้ เพราะระบบ AI ต้องดึงข้อมูลปริมาณมหาศาลได้อย่างรวดเร็ว ปัจจุบันศูนย์ข้อมูล AI เป็นแหล่งการเติบโตหลักของบริษัท ตัวอย่างเช่น Micron กำลังผลิต HBM4 หน่วยความจำแบบซ้อนชั้นรุ่นล่าสุด ในปริมาณมากสำหรับระบบ AI รุ่น Vera Rubin ของ NVIDIA [ประกาศ HBM4 ของ Micron](https://investors.micron.com/news/press-release/2026/Micron-in-High-Volume-Production-of-HBM4-Designed-for-NVIDIA-Vera-Rubin-PCIe-Gen6-SSD-and-SOCAMM2-03-16-2026/default.aspx)",
+                                         "layers":  [
+
+                                                    ]
+                                     },
+                              "issues":  [
+
+                                         ],
+                              "checked":  true,
+                              "by":  {
+                                         "draft":  "gpt-6.2-astra",
+                                         "revise":  "claude-opus-5-5",
+                                         "check":  "gemini-4-neon-high"
+                                     },
+                              "at":  "2026-12-11T19:28:13Z"
+                          },
+                   "NVTS":  {
+                                "aiLevel":  "large",
+                                "en":  {
+                                           "oneLine":  "Makes chips that help data centers, power grids and factory machines waste less electricity.",
+                                           "sells":  "GaNFast chips, made from gallium nitride (GaN), switch power on and off very fast, so power supplies can be smaller. GeneSiC chips, made from silicon carbide, handle the high voltages in industrial equipment and power grids, and Claros, bought in October 2026, adds power parts that sit right next to AI processors.",
+                                           "buyers":  "Makers of power supplies for data centers, industrial equipment and power grids, often reached through distributors; a few key customers and distributors bring in much of its sales.",
+                                           "money":  "Navitas makes money by selling chips, one order at a time. It is still small and loses money: in the third quarter of 2026 it had about $14 million in sales and a $37 million net loss, and it is dropping its low-priced phone-charger business. [Q3 results](https://www.sec.gov/Archives/edgar/data/1821769/000162828026069489/exhibit991-navitassemicond.htm)",
+                                           "ai":  "Navitas sells power chips to companies that build power equipment for AI data centers. For example, it worked with NVIDIA on a board that steps 800-volt power down to the 12 volts that server parts use. The company expects AI data centers and grid and energy equipment to make up more than 40% of its sales by the end of 2026.",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ผลิตชิปที่ช่วยให้ศูนย์ข้อมูล โครงข่ายไฟฟ้า และเครื่องจักรในโรงงานสูญเสียไฟฟ้าน้อยลง",
+                                           "sells":  "ชิป GaNFast ทำจากแกลเลียมไนไตรด์ (GaN) เปิดปิดกระแสไฟได้เร็วมาก จึงทำให้แหล่งจ่ายไฟมีขนาดเล็กลงได้ ส่วนชิป GeneSiC ทำจากซิลิคอนคาร์ไบด์ รองรับแรงดันไฟสูงในเครื่องจักรอุตสาหกรรมและโครงข่ายไฟฟ้า และ Claros ที่ซื้อกิจการมาเมื่อเดือนตุลาคม 2026 ช่วยเพิ่มชิ้นส่วนจ่ายไฟที่ติดตั้งอยู่ข้างชิปประมวลผล AI โดยตรง",
+                                           "buyers":  "ผู้ผลิตแหล่งจ่ายไฟสำหรับศูนย์ข้อมูล เครื่องจักรอุตสาหกรรม และโครงข่ายไฟฟ้า ซึ่งมักซื้อผ่านตัวแทนจำหน่าย โดยลูกค้าและตัวแทนจำหน่ายไม่กี่รายสร้างยอดขายสัดส่วนสูง",
+                                           "money":  "Navitas มีรายได้จากการขายชิปตามคำสั่งซื้อแต่ละครั้ง บริษัทยังเล็กและยังขาดทุน ในไตรมาส 3 ปี 2026 มียอดขายราว 14 ล้านดอลลาร์ และขาดทุนสุทธิ 37 ล้านดอลลาร์ ขณะเดียวกันก็กำลังเลิกทำตลาดชิปสำหรับเครื่องชาร์จมือถือราคาถูก [ผลประกอบการไตรมาส 3](https://www.sec.gov/Archives/edgar/data/1821769/000162828026069489/exhibit991-navitassemicond.htm)",
+                                           "ai":  "Navitas ขายชิปจัดการพลังงานให้บริษัทที่ผลิตอุปกรณ์ไฟฟ้าสำหรับศูนย์ข้อมูล AI ตัวอย่างเช่น บริษัทร่วมกับ NVIDIA พัฒนาแผงวงจรที่ลดแรงดันไฟจาก 800 โวลต์ลงเหลือ 12 โวลต์ที่ชิ้นส่วนเซิร์ฟเวอร์ใช้ได้ บริษัทคาดว่าศูนย์ข้อมูล AI และอุปกรณ์โครงข่ายไฟฟ้าและพลังงานจะคิดเป็นมากกว่า 40% ของยอดขายภายในสิ้นปี 2026",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Replaced chargers with power grids in oneLine to reflect Navitas\u0027s exit from low-end mobile chargers by late 2026.",
+                                               "Clarified in ai that the 40%+ year-end sales figure covers broader grid and energy equipment rather than only grid gear feeding AI data centers, and matched the company\u0027s year-end timing."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T01:47:25Z"
+                            },
+                   "ON":  {
+                              "aiLevel":  "part",
+                              "en":  {
+                                         "oneLine":  "Makes chips that control electricity in cars, factories and AI servers, plus image sensors for cameras.",
+                                         "sells":  "Power chips and power modules (several chips packed together) control electricity in electric cars, factory machines and server power supplies. It also sells image sensors, the parts that turn light into pictures in car and factory cameras, and chips that turn readings such as voltage into usable data.",
+                                         "buyers":  "Carmakers such as Volkswagen Group, auto parts suppliers, and makers of industrial equipment and server power supplies. [Volkswagen agreement](https://investor.onsemi.com/news-releases/news-release-details/onsemi-selected-power-volkswagen-groups-next-generation-electric)",
+                                         "money":  "onsemi earns money on each chip or module it ships, sometimes under supply deals that last several years. Cars are still its biggest market: about $777 million of its $1.72 billion sales in the third quarter of 2026.",
+                                         "ai":  "Its power chips help turn the electricity coming into an AI server into the low, steady voltage the processors need. AI data center sales were $180 million in the third quarter of 2026, about one-tenth of total sales and almost three times as much as a year earlier. The company expects about $620 million in AI data center sales for all of 2026. [Q3 results](https://www.onsemi.com/company/news-media/press-announcements/en/onsemi-reports-third-quarter-2026-results)",
+                                         "layers":  [
+
+                                                    ]
+                                     },
+                              "th":  {
+                                         "oneLine":  "ผลิตชิปควบคุมไฟฟ้าในรถยนต์ โรงงาน และเซิร์ฟเวอร์ AI รวมถึงเซ็นเซอร์รับภาพสำหรับกล้อง",
+                                         "sells":  "ชิปจัดการพลังงานและโมดูลพลังงาน (ชิปหลายตัวที่รวมไว้ในชิ้นเดียว) ใช้ควบคุมไฟฟ้าในรถยนต์ไฟฟ้า เครื่องจักรในโรงงาน และแหล่งจ่ายไฟของเซิร์ฟเวอร์ บริษัทยังขายเซ็นเซอร์รับภาพที่แปลงแสงเป็นภาพในกล้องติดรถยนต์และกล้องในโรงงาน รวมถึงชิปที่แปลงค่าที่วัดได้ เช่น แรงดันไฟ ให้เป็นข้อมูลที่นำไปใช้ต่อได้",
+                                         "buyers":  "ค่ายรถอย่าง Volkswagen Group ผู้ผลิตชิ้นส่วนรถยนต์ ผู้ผลิตเครื่องจักรอุตสาหกรรม และผู้ผลิตแหล่งจ่ายไฟสำหรับเซิร์ฟเวอร์ [ข้อตกลงกับ Volkswagen](https://investor.onsemi.com/news-releases/news-release-details/onsemi-selected-power-volkswagen-groups-next-generation-electric)",
+                                         "money":  "onsemi มีรายได้ตามจำนวนชิปหรือโมดูลที่ส่งมอบ บางส่วนอยู่ภายใต้สัญญาจัดหาที่ยาวหลายปี รถยนต์ยังเป็นตลาดใหญ่ที่สุด คิดเป็นราว 777 ล้านดอลลาร์จากยอดขายรวม 1,720 ล้านดอลลาร์ในไตรมาส 3 ปี 2026",
+                                         "ai":  "ชิปของบริษัทช่วยแปลงไฟฟ้าที่เข้าสู่เซิร์ฟเวอร์ AI ให้เป็นแรงดันต่ำและคงที่ตามที่ชิปประมวลผลต้องการ ยอดขายให้ศูนย์ข้อมูล AI อยู่ที่ 180 ล้านดอลลาร์ในไตรมาส 3 ปี 2026 หรือราวหนึ่งในสิบของยอดขายทั้งหมด และเกือบสามเท่าของช่วงเดียวกันปีก่อน บริษัทคาดว่ายอดขายส่วนนี้ทั้งปี 2026 จะอยู่ที่ราว 620 ล้านดอลลาร์ [ผลประกอบการไตรมาส 3](https://www.onsemi.com/company/news-media/press-announcements/en/onsemi-reports-third-quarter-2026-results)",
+                                         "layers":  [
+
+                                                    ]
+                                     },
+                              "issues":  [
+
+                                         ],
+                              "checked":  true,
+                              "by":  {
+                                         "draft":  "gpt-6.2-astra",
+                                         "revise":  "claude-opus-5-5",
+                                         "check":  "gemini-4-neon-high"
+                                     },
+                              "at":  "2026-12-12T01:47:25Z"
+                          },
+                   "OSS":  {
+                               "aiLevel":  "large",
+                               "en":  {
+                                          "oneLine":  "Builds tough computers that run AI and process data on planes, ships and vehicles.",
+                                          "sells":  "Rugged servers that keep working through heat, shaking and dust, and fast storage systems that record data from cameras and sensors. It also sells expansion systems that add extra GPUs, the chips that do the heavy maths for AI.",
+                                          "buyers":  "Defense contractors (for example, for the US Navy\u0027s P-8A Poseidon patrol plane), commercial aircraft suppliers, medical imaging makers and makers of self-driving machines. [Q3 results](https://www.sec.gov/Archives/edgar/data/0001394056/000119312526435175/oss-ex99_1.htm)",
+                                          "money":  "OSS sells hardware: a customer often buys a test unit first, then orders more once its own product goes into production. It is small (about $12.6 million in sales in the third quarter of 2026) and near break-even, so the timing of a few large orders can swing results. It sold its German unit, Bressner, in December 2025.",
+                                          "ai":  "OSS packs GPUs and storage into tough boxes, so AI can run where the data is collected rather than in a distant data center. For example, it sells computers for self-driving construction and mining machines that must make sense of sensor data on board. It does not report AI sales separately, and some sales, such as in-flight entertainment systems, have little to do with AI. [Q2 results](https://onestopsystems.com/blogs/press-releases/one-stop-systems-reports-q2-2026-results)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "ผลิตคอมพิวเตอร์ทนทานที่ประมวลผล AI และข้อมูลบนเครื่องบิน เรือ และยานพาหนะ",
+                                          "sells":  "เซิร์ฟเวอร์ทนทานที่ทำงานได้แม้เจอความร้อน แรงสั่น และฝุ่น รวมถึงระบบจัดเก็บข้อมูลความเร็วสูงที่บันทึกข้อมูลจากกล้องและเซ็นเซอร์ บริษัทยังขายระบบขยายที่ช่วยเพิ่ม GPU ซึ่งเป็นชิปที่รับหน้าที่คำนวณหนัก ๆ ให้งาน AI",
+                                          "buyers":  "ผู้รับเหมาด้านกลาโหม (เช่น งานสำหรับเครื่องบินลาดตระเวน P-8A Poseidon ของกองทัพเรือสหรัฐ) ซัพพลายเออร์อากาศยานพาณิชย์ ผู้ผลิตเครื่องถ่ายภาพทางการแพทย์ และผู้ผลิตเครื่องจักรขับเคลื่อนอัตโนมัติ [ผลประกอบการไตรมาส 3](https://www.sec.gov/Archives/edgar/data/0001394056/000119312526435175/oss-ex99_1.htm)",
+                                          "money":  "OSS ขายฮาร์ดแวร์ โดยลูกค้ามักซื้อเครื่องทดลองก่อน แล้วสั่งเพิ่มเมื่อสินค้าของตัวเองเข้าสู่การผลิตจริง บริษัทยังเล็ก (ยอดขายราว 12.6 ล้านดอลลาร์ในไตรมาส 3 ปี 2026) และกำไรขาดทุนใกล้จุดคุ้มทุน จังหวะของคำสั่งซื้อใหญ่ไม่กี่รายการจึงทำให้ผลประกอบการผันผวนได้ บริษัทขายกิจการ Bressner ในเยอรมนีไปเมื่อเดือนธันวาคม 2025",
+                                          "ai":  "OSS นำ GPU และอุปกรณ์จัดเก็บข้อมูลมาบรรจุในเครื่องที่ทนทาน เพื่อให้ AI ทำงานได้ ณ จุดที่เก็บข้อมูล แทนที่จะส่งไปศูนย์ข้อมูลที่อยู่ไกล ตัวอย่างเช่น บริษัทขายคอมพิวเตอร์ให้เครื่องจักรก่อสร้างและเครื่องจักรเหมืองอัตโนมัติที่ต้องวิเคราะห์ข้อมูลเซ็นเซอร์บนตัวเครื่อง บริษัทไม่ได้แยกเปิดเผยยอดขายที่เกี่ยวกับ AI และยอดขายบางส่วน เช่น ระบบความบันเทิงบนเครื่องบิน แทบไม่เกี่ยวกับ AI [ผลประกอบการไตรมาส 2](https://onestopsystems.com/blogs/press-releases/one-stop-systems-reports-q2-2026-results)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-12T01:47:25Z"
+                           },
+                   "QCOM":  {
+                                "aiLevel":  "part",
+                                "en":  {
+                                           "oneLine":  "Designs the chips inside many phones, laptops and cars, and charges fees for its wireless patents.",
+                                           "sells":  "Snapdragon chips act as the brain of a phone, and its modems connect phones to mobile networks; phone chips brought in about $24 billion of its $43 billion revenue in fiscal 2026. It also sells chips for cars (about $6 billion) and for PCs and other connected devices (about $7 billion), and earns about $5.6 billion from licensing its wireless patents. [FY2026 results](https://www.sec.gov/Archives/edgar/data/0000804328/000080432826000127/qcom092726erex991.htm)",
+                                           "buyers":  "Phone makers are its biggest customers, with Apple and Samsung each bringing in at least 10% of fiscal 2026 revenue; it also sells to PC makers and car-parts suppliers. [Annual report](https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm)",
+                                           "money":  "Most of its money comes from selling chips. Patent licensing adds steadier income: device makers pay a royalty, a fee on each phone sold with its technology. The business still depends heavily on phones, and phone chip sales fell 26% in the last quarter of fiscal 2026.",
+                                           "ai":  "Qualcomm brings AI to devices: Snapdragon chips include a part that runs AI on the phone or laptop itself, for example live captions or photo editing without the internet. It is also starting to sell AI chips for data centers, announced a multi-generation product deal with Amazon in September 2026, and targets $5 billion in data center sales in fiscal 2027. Today AI is mostly a selling point inside its phone and PC chips rather than a separate business.",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ออกแบบชิปที่อยู่ในมือถือ แล็ปท็อป และรถยนต์จำนวนมาก และเก็บค่าสิทธิจากสิทธิบัตรด้านการสื่อสารไร้สาย",
+                                           "sells":  "ชิป Snapdragon ทำหน้าที่เป็นสมองของมือถือ ส่วนโมเด็มช่วยเชื่อมมือถือเข้ากับเครือข่ายมือถือ ชิปสำหรับมือถือสร้างรายได้ราว 24,000 ล้านดอลลาร์ จากรายได้รวม 43,000 ล้านดอลลาร์ในปีบัญชี 2026 บริษัทยังขายชิปสำหรับรถยนต์ (ราว 6,000 ล้านดอลลาร์) และสำหรับพีซีและอุปกรณ์เชื่อมต่ออื่น ๆ (ราว 7,000 ล้านดอลลาร์) และมีรายได้จากการให้สิทธิใช้สิทธิบัตรไร้สายราว 5,600 ล้านดอลลาร์ [ผลประกอบการปีบัญชี 2026](https://www.sec.gov/Archives/edgar/data/0000804328/000080432826000127/qcom092726erex991.htm)",
+                                           "buyers":  "ผู้ผลิตมือถือเป็นลูกค้ากลุ่มใหญ่ที่สุด โดย Apple และ Samsung แต่ละรายสร้างรายได้อย่างน้อย 10% ในปีบัญชี 2026 นอกจากนี้ยังขายให้ผู้ผลิตพีซีและซัพพลายเออร์ชิ้นส่วนรถยนต์ [รายงานประจำปี](https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm)",
+                                           "money":  "รายได้ส่วนใหญ่มาจากการขายชิป ส่วนการให้สิทธิใช้สิทธิบัตรเป็นรายได้ที่สม่ำเสมอกว่า โดยผู้ผลิตจ่ายค่าสิทธิตามจำนวนมือถือที่ขายได้ซึ่งใช้เทคโนโลยีของบริษัท ธุรกิจยังพึ่งพามือถือสูง และยอดขายชิปมือถือลดลง 26% ในไตรมาสสุดท้ายของปีบัญชี 2026",
+                                           "ai":  "Qualcomm นำ AI ไปไว้ในอุปกรณ์ ชิป Snapdragon มีส่วนที่ประมวลผล AI ได้บนมือถือหรือแล็ปท็อปเอง เช่น ทำคำบรรยายสดหรือแต่งภาพโดยไม่ต้องต่ออินเทอร์เน็ต บริษัทยังเริ่มขายชิป AI สำหรับศูนย์ข้อมูล ประกาศความร่วมมือด้านผลิตภัณฑ์หลายรุ่นกับ Amazon เมื่อเดือนกันยายน 2026 และตั้งเป้ายอดขายกลุ่มศูนย์ข้อมูล 5,000 ล้านดอลลาร์ในปีบัญชี 2027 แต่ปัจจุบัน AI ยังเป็นจุดขายในชิปมือถือและพีซีมากกว่าจะเป็นธุรกิจที่แยกออกมา",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Corrected the Qualcomm-Amazon product deal date from November 2026 to September 2026 and aligned English wording to multi-generation to match the announcement and Thai text."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T01:47:25Z"
+                            },
+                   "SITM":  {
+                                "aiLevel":  "large",
+                                "en":  {
+                                           "oneLine":  "Makes tiny timing chips that work like a heartbeat, keeping electronic parts working in step.",
+                                           "sells":  "Oscillators and resonators are tiny parts, mostly built with MEMS (microscopic structures carved in silicon), that tick at a very precise rate. Clock chips share that beat across many parts of a server or network switch, and SiTime added more of them by buying Renesas\u0027s timing business for about $1.5 billion in cash plus 3.56 million SiTime shares in July 2026. [Acquisition](https://www.sitime.com/company/newsroom/press-release/sitime-completes-acquisition-renesas-timing-business)",
+                                           "buyers":  "Distributors and equipment makers buy its chips for networks, servers, cars and consumer devices, with Apple its largest end customer in 2025. [Annual report](https://www.sec.gov/Archives/edgar/data/1451809/000145180926000012/sitm-20251231.htm)",
+                                           "money":  "SiTime earns money on each chip it sells; once a chip is designed into a product, it is usually reordered for that product\u0027s whole life. Sales jumped to $298.7 million in the third quarter of 2026 from $83.6 million a year earlier, but about $86 million of that came from the newly bought Renesas business. [Q3 results](https://news.sitime.com/press-releases/press-release-details/2026/SiTime-Reports-Third-Quarter-2026-Financial-Results/default.aspx)",
+                                           "ai":  "SiTime supplies timing chips to makers of AI servers, network switches and optical links (parts that send data as light through fiber). The AI data center build-out is its main growth driver: even excluding the Renesas acquisition, sales to communications, enterprise and data center customers roughly tripled in the third quarter of 2026. For example, its chips keep both ends of a high-speed fiber link in step, so AI servers can swap data without errors.",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ผลิตชิปจับเวลาขนาดจิ๋วที่ทำหน้าที่เหมือนจังหวะหัวใจ ให้ชิ้นส่วนอิเล็กทรอนิกส์ทำงานพร้อมเพรียงกัน",
+                                           "sells":  "ออสซิลเลเตอร์และเรโซเนเตอร์เป็นชิ้นส่วนขนาดจิ๋ว ส่วนใหญ่สร้างด้วยเทคโนโลยี MEMS (โครงสร้างขนาดเล็กมากที่แกะสลักบนซิลิคอน) ซึ่งให้จังหวะที่แม่นยำมาก ส่วนชิปสัญญาณนาฬิกาจะกระจายจังหวะนั้นไปยังชิ้นส่วนต่าง ๆ ในเซิร์ฟเวอร์หรือสวิตช์เครือข่าย และ SiTime ได้ชิปกลุ่มนี้เพิ่มจากการซื้อธุรกิจชิปจับเวลาของ Renesas ด้วยเงินสดราว 1,500 ล้านดอลลาร์ บวกหุ้น SiTime อีก 3.56 ล้านหุ้นเมื่อเดือนกรกฎาคม 2026 [การซื้อกิจการ](https://www.sitime.com/company/newsroom/press-release/sitime-completes-acquisition-renesas-timing-business)",
+                                           "buyers":  "ตัวแทนจำหน่ายและผู้ผลิตอุปกรณ์ซื้อชิปไปใช้ในระบบเครือข่าย เซิร์ฟเวอร์ รถยนต์ และสินค้าอิเล็กทรอนิกส์ โดยในปี 2025 Apple เป็นลูกค้าปลายทางรายใหญ่ที่สุด [รายงานประจำปี](https://www.sec.gov/Archives/edgar/data/1451809/000145180926000012/sitm-20251231.htm)",
+                                           "money":  "SiTime มีรายได้จากชิปแต่ละชิ้นที่ขาย เมื่อชิปถูกเลือกใช้ในสินค้ารุ่นใดแล้ว มักถูกสั่งซื้อซ้ำตลอดอายุการผลิตของสินค้ารุ่นนั้น ยอดขายไตรมาส 3 ปี 2026 พุ่งขึ้นเป็น 298.7 ล้านดอลลาร์ จาก 83.6 ล้านดอลลาร์ในปีก่อน แต่ราว 86 ล้านดอลลาร์มาจากธุรกิจของ Renesas ที่เพิ่งซื้อมา [ผลประกอบการไตรมาส 3](https://news.sitime.com/press-releases/press-release-details/2026/SiTime-Reports-Third-Quarter-2026-Financial-Results/default.aspx)",
+                                           "ai":  "SiTime ขายชิปจับเวลาให้ผู้ผลิตเซิร์ฟเวอร์ AI สวิตช์เครือข่าย และอุปกรณ์เชื่อมต่อทางแสง (ชิ้นส่วนที่ส่งข้อมูลเป็นแสงผ่านสายใยแก้วนำแสง) การสร้างศูนย์ข้อมูล AI เป็นแรงขับเคลื่อนการเติบโตหลัก แม้ไม่รวมธุรกิจที่ซื้อจาก Renesas ยอดขายให้ลูกค้ากลุ่มสื่อสาร องค์กร และศูนย์ข้อมูลก็เพิ่มขึ้นราวสามเท่าในไตรมาส 3 ปี 2026 ตัวอย่างเช่น ชิปของบริษัทช่วยให้ปลายทั้งสองด้านของสายใยแก้วนำแสงความเร็วสูงทำงานตรงจังหวะ เซิร์ฟเวอร์ AI จึงรับส่งข้อมูลกันได้โดยไม่ผิดพลาด",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Clarified in sells that the July 2026 Renesas timing acquisition cost about $1.5 billion in cash plus 3.56 million SiTime shares, not $1.5 billion alone.",
+                                               "Clarified in ai that the roughly threefold Q3 2026 jump in communications, enterprise and data center sales excludes the Renesas acquisition."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T01:47:25Z"
+                            },
+                   "SKHY":  {
+                                "aiLevel":  "large",
+                                "en":  {
+                                           "oneLine":  "Makes memory chips that hold data for phones, computers and the big computers that run AI.",
+                                           "sells":  "Its main products are HBM (high-bandwidth memory), stacks of memory chips that feed data to AI chips very fast; regular DRAM, the short-term working memory in servers, PCs and phones; and NAND flash and SSDs, storage that keeps files when the power is off.",
+                                           "buyers":  "AI chip companies, above all NVIDIA, plus makers of servers, PCs and phones. [NVIDIA partnership](https://news.skhynix.com/en/multi-year-tech-partnership-with-nvidia/)",
+                                           "money":  "SK hynix earns money by selling chips, and big buyers such as NVIDIA often agree on HBM volumes well ahead of time. Memory prices rise and fall in cycles, so profits can swing a lot from year to year.",
+                                           "ai":  "SK hynix supplies the memory that sits right next to AI chips, and research firm IDC ranks it the largest HBM maker, with about 56% of the market in early 2026. [US listing filing](https://www.sec.gov/Archives/edgar/data/0002120882/000119312526299963/d32785d424b4.htm) HBM is a large and fast-growing part of its sales, while its other memory also goes into AI servers. For example, NVIDIA\u0027s Vera Rubin AI system uses SK hynix\u0027s HBM4 chips. [SK hynix](https://news.skhynix.com/en/tsmc-oip-conference-2026/)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ผลิตชิปหน่วยความจำที่เก็บข้อมูลให้โทรศัพท์ คอมพิวเตอร์ และคอมพิวเตอร์ขนาดใหญ่ที่ใช้รัน AI",
+                                           "sells":  "สินค้าหลักคือ HBM (หน่วยความจำแบนด์วิดท์สูง) ซึ่งนำชิปหน่วยความจำมาซ้อนกันเพื่อส่งข้อมูลให้ชิป AI ได้เร็วมาก, DRAM ทั่วไปซึ่งเป็นหน่วยความจำใช้งานชั่วคราวในเซิร์ฟเวอร์ พีซี และโทรศัพท์ และ NAND flash กับ SSD ซึ่งเก็บไฟล์ไว้ได้แม้ปิดเครื่อง",
+                                           "buyers":  "บริษัทผู้ทำชิป AI โดยเฉพาะ NVIDIA รวมถึงผู้ผลิตเซิร์ฟเวอร์ พีซี และโทรศัพท์ [ความร่วมมือกับ NVIDIA](https://news.skhynix.com/en/multi-year-tech-partnership-with-nvidia/)",
+                                           "money":  "SK hynix มีรายได้จากการขายชิป โดยลูกค้ารายใหญ่อย่าง NVIDIA มักตกลงปริมาณ HBM ล่วงหน้าเป็นเวลานาน ราคาหน่วยความจำขึ้นลงเป็นวัฏจักร กำไรจึงอาจผันผวนมากในแต่ละปี",
+                                           "ai":  "SK hynix เป็นผู้ส่งหน่วยความจำที่วางอยู่ติดกับชิป AI และบริษัทวิจัย IDC จัดให้เป็นผู้ผลิต HBM รายใหญ่ที่สุด โดยมีส่วนแบ่งตลาดราว 56% ในช่วงต้นปี 2026 [เอกสารจดทะเบียนในสหรัฐฯ](https://www.sec.gov/Archives/edgar/data/0002120882/000119312526299963/d32785d424b4.htm) HBM เป็นสัดส่วนยอดขายที่ใหญ่และเติบโตเร็ว ขณะที่หน่วยความจำประเภทอื่นของบริษัทก็ถูกใช้ในเซิร์ฟเวอร์ AI ด้วย ตัวอย่างเช่น ระบบ AI รุ่น Vera Rubin ของ NVIDIA ใช้ชิป HBM4 ของ SK hynix [SK hynix](https://news.skhynix.com/en/tsmc-oip-conference-2026/)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T01:58:23Z"
+                            },
+                   "SNDK":  {
+                                "aiLevel":  "large",
+                                "en":  {
+                                           "oneLine":  "Makes flash memory chips, drives and memory cards that store files in phones, computers and data centers.",
+                                           "sells":  "Its biggest business is flash chips and SSDs (solid-state drives, storage with no moving parts) built into phones and PCs, followed by high-capacity SSDs for cloud and AI data centers. It also sells Sandisk memory cards and USB drives to shoppers.",
+                                           "buyers":  "Phone and PC makers, large cloud companies (including three big U.S. cloud firms it does not name) and server makers, plus consumers who buy cards and drives in stores.",
+                                           "money":  "Sandisk earns money from one-off hardware sales, so results depend on how much storage it ships and the price per unit. Flash prices jumped in 2026 as AI demand outran supply, lifting sales about 378% from a year earlier in the latest quarter; these prices have swung sharply in the past. [Quarterly results](https://www.sandisk.com/company/newsroom/press-releases/2026/2026-10-29-sandisk-reports-fiscal-first-quarter-2027-financial-results)",
+                                           "ai":  "Sandisk supplies storage to AI data centers, where SSDs such as the SN861 feed training data to AI servers. Data-center sales made up about 44% of revenue in the quarter ended October 2, 2026, up from about 12% a year earlier, driven largely by AI demand. This figure also includes storage for non-AI uses.",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ผลิตชิปหน่วยความจำแฟลช ไดรฟ์ และการ์ดหน่วยความจำ สำหรับเก็บไฟล์ในโทรศัพท์ คอมพิวเตอร์ และศูนย์ข้อมูล",
+                                           "sells":  "ธุรกิจใหญ่ที่สุดคือชิปแฟลชและ SSD (ไดรฟ์เก็บข้อมูลแบบไม่มีชิ้นส่วนเคลื่อนไหว) ที่ติดตั้งในโทรศัพท์และพีซี รองลงมาคือ SSD ความจุสูงสำหรับศูนย์ข้อมูลคลาวด์และ AI นอกจากนี้ยังขายการ์ดหน่วยความจำและแฟลชไดรฟ์ USB แบรนด์ Sandisk ให้ผู้บริโภค",
+                                           "buyers":  "ผู้ผลิตโทรศัพท์และพีซี บริษัทคลาวด์รายใหญ่ (รวมถึงบริษัทคลาวด์ใหญ่ของสหรัฐฯ 3 รายที่ไม่เปิดเผยชื่อ) และผู้ผลิตเซิร์ฟเวอร์ ตลอดจนผู้บริโภคที่ซื้อการ์ดและไดรฟ์ตามร้านค้า",
+                                           "money":  "Sandisk มีรายได้จากการขายฮาร์ดแวร์เป็นครั้ง ๆ ผลประกอบการจึงขึ้นกับปริมาณความจุที่ส่งมอบและราคาต่อหน่วย ในปี 2026 ราคาแฟลชพุ่งขึ้นเพราะความต้องการจาก AI สูงกว่าปริมาณที่ผลิตได้ ทำให้ยอดขายไตรมาสล่าสุดเพิ่มขึ้นราว 378% จากปีก่อน แต่ในอดีตราคาประเภทนี้เคยขึ้นลงรุนแรง [ผลประกอบการรายไตรมาส](https://www.sandisk.com/company/newsroom/press-releases/2026/2026-10-29-sandisk-reports-fiscal-first-quarter-2027-financial-results)",
+                                           "ai":  "Sandisk ส่งอุปกรณ์เก็บข้อมูลให้ศูนย์ข้อมูล AI โดย SSD อย่างรุ่น SN861 ทำหน้าที่ป้อนข้อมูลฝึกโมเดลให้เซิร์ฟเวอร์ AI ในไตรมาสที่สิ้นสุดวันที่ 2 ตุลาคม 2026 ยอดขายกลุ่มศูนย์ข้อมูลคิดเป็นราว 44% ของรายได้ เพิ่มจากราว 12% เมื่อปีก่อน ส่วนใหญ่มาจากความต้องการด้าน AI ทั้งนี้ตัวเลขดังกล่าวรวมอุปกรณ์เก็บข้อมูลสำหรับงานที่ไม่ใช่ AI ด้วย",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T01:58:23Z"
+                            },
+                   "SNPS":  {
+                                "aiLevel":  "part",
+                                "en":  {
+                                           "oneLine":  "Makes software that engineers use to design chips and test how products will behave before building them.",
+                                           "sells":  "Chip design software (EDA, electronic design automation) lays out circuits and checks them for errors, and ready-made circuit blocks (IP) save designers from building every part from scratch. Its Ansys software simulates how heat, airflow or stress will affect a product.",
+                                           "buyers":  "Chip designers such as NVIDIA buy its design tools, while carmakers, aircraft makers and other manufacturers buy its simulation software. [NVIDIA partnership](https://nvidianews.nvidia.com/news/nvidia-and-synopsys-announce-strategic-partnership-to-revolutionize-engineering-and-design)",
+                                           "money":  "Most revenue is recurring: customers pay for software licenses and support under multiyear contracts. Customers of its circuit blocks pay a license fee and sometimes a royalty, a small fee on each chip they sell.",
+                                           "ai":  "Synopsys sells the tools used to design AI chips, so it sits at the very start of the chip-making chain. AI chips are a growing driver, but its software also serves phone, car and industrial products, so AI is one important part among several. For example, a designer can license a Synopsys circuit block that lets an AI chip read data from high-speed HBM memory.",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "พัฒนาซอฟต์แวร์ให้วิศวกรใช้ออกแบบชิปและทดสอบการทำงานของผลิตภัณฑ์ก่อนสร้างจริง",
+                                           "sells":  "ซอฟต์แวร์ออกแบบชิป (EDA หรือระบบออกแบบอิเล็กทรอนิกส์อัตโนมัติ) ช่วยวางผังวงจรและตรวจหาข้อผิดพลาด ส่วนแบบวงจรสำเร็จรูป (IP) ช่วยให้นักออกแบบไม่ต้องสร้างทุกส่วนเองตั้งแต่ต้น ซอฟต์แวร์ Ansys ใช้จำลองผลของความร้อน การไหลของอากาศ หรือแรงที่กระทำต่อผลิตภัณฑ์",
+                                           "buyers":  "บริษัทออกแบบชิปอย่าง NVIDIA ซื้อเครื่องมือออกแบบ ส่วนผู้ผลิตรถยนต์ ผู้ผลิตเครื่องบิน และผู้ผลิตสินค้าอื่น ๆ ซื้อซอฟต์แวร์จำลองการทำงาน [ความร่วมมือกับ NVIDIA](https://nvidianews.nvidia.com/news/nvidia-and-synopsys-announce-strategic-partnership-to-revolutionize-engineering-and-design)",
+                                           "money":  "รายได้ส่วนใหญ่เป็นรายได้ต่อเนื่อง ลูกค้าจ่ายค่าสิทธิใช้ซอฟต์แวร์และค่าบริการสนับสนุนภายใต้สัญญาหลายปี ส่วนลูกค้าที่ใช้แบบวงจรสำเร็จรูปจ่ายค่าสิทธิ และบางรายจ่ายค่ารอยัลตี้ ซึ่งเป็นค่าธรรมเนียมเล็กน้อยต่อชิปแต่ละตัวที่ขายได้",
+                                           "ai":  "Synopsys ขายเครื่องมือที่ใช้ออกแบบชิป AI จึงอยู่ต้นทางสุดของห่วงโซ่การผลิตชิป ชิป AI เป็นแรงขับเคลื่อนที่กำลังเติบโต แต่ซอฟต์แวร์ของบริษัทยังใช้กับโทรศัพท์ รถยนต์ และผลิตภัณฑ์อุตสาหกรรมด้วย AI จึงเป็นส่วนสำคัญส่วนหนึ่งในหลายส่วน ตัวอย่างเช่น นักออกแบบสามารถซื้อสิทธิใช้แบบวงจรของ Synopsys ที่ช่วยให้ชิป AI อ่านข้อมูลจากหน่วยความจำความเร็วสูง HBM ได้",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T01:58:23Z"
+                            },
+                   "STX":  {
+                               "aiLevel":  "part",
+                               "en":  {
+                                          "oneLine":  "Makes hard drives that cloud companies, businesses and households use to store huge amounts of data.",
+                                          "sells":  "Its main products are high-capacity hard drives, which record data on spinning disks inside data-center servers. It also sells smaller drives, external backup drives and storage systems that combine many drives in one box.",
+                                          "buyers":  "Large cloud companies buy most of its drives, alongside server and storage makers and consumers; Dropbox is one named cloud customer. [Dropbox and Seagate](https://www.seagate.com/blog/powering-ai-at-scale/)",
+                                          "money":  "Seagate earns money from one-off drive sales, but large cloud customers agree on orders well in advance under multiyear supply deals. Because a small group of cloud giants buys much of its output, their spending plans matter a lot.",
+                                          "ai":  "AI raises demand for low-cost bulk storage, because data centers keep huge amounts of training data and AI-made content on hard drives. Seagate\u0027s Mozaic drives use a tiny laser to heat a spot on the disk while writing, fitting up to 44TB in one drive. [Seagate](https://www.seagate.com/ca/en/stories/articles/seagate-delivers-industrys-highest-capacity-hard-drives-with-next-generation-mozaic-4/) AI is a growing reason for demand, but the drives also hold everyday cloud data, backups and video.",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "ผลิตฮาร์ดดิสก์ให้บริษัทคลาวด์ ธุรกิจ และผู้ใช้ตามบ้านใช้เก็บข้อมูลปริมาณมหาศาล",
+                                          "sells":  "สินค้าหลักคือฮาร์ดดิสก์ความจุสูง ซึ่งบันทึกข้อมูลลงบนจานหมุนภายในเซิร์ฟเวอร์ของศูนย์ข้อมูล บริษัทยังขายไดรฟ์ขนาดเล็ก ไดรฟ์ภายนอกสำหรับสำรองข้อมูล และระบบจัดเก็บข้อมูลที่รวมไดรฟ์หลายตัวไว้ในเครื่องเดียว",
+                                          "buyers":  "บริษัทคลาวด์รายใหญ่ซื้อไดรฟ์ส่วนใหญ่ของบริษัท นอกจากนี้ยังมีผู้ผลิตเซิร์ฟเวอร์และอุปกรณ์จัดเก็บข้อมูล และผู้บริโภคทั่วไป โดย Dropbox เป็นลูกค้าคลาวด์รายหนึ่งที่เปิดเผยชื่อ [Dropbox และ Seagate](https://www.seagate.com/blog/powering-ai-at-scale/)",
+                                          "money":  "Seagate มีรายได้จากการขายไดรฟ์เป็นครั้ง ๆ แต่ลูกค้าคลาวด์รายใหญ่ตกลงคำสั่งซื้อล่วงหน้านานผ่านสัญญาจัดหาหลายปี และเนื่องจากบริษัทคลาวด์ยักษ์ใหญ่ไม่กี่รายซื้อสินค้าในสัดส่วนสูง แผนการลงทุนของลูกค้ากลุ่มนี้จึงมีผลต่อบริษัทมาก",
+                                          "ai":  "AI ทำให้ความต้องการพื้นที่เก็บข้อมูลปริมาณมากต้นทุนต่ำเพิ่มขึ้น เพราะศูนย์ข้อมูลต้องเก็บข้อมูลฝึกโมเดลและเนื้อหาที่ AI สร้างขึ้นจำนวนมหาศาลไว้บนฮาร์ดดิสก์ ฮาร์ดดิสก์ Mozaic ของ Seagate ใช้เลเซอร์ขนาดเล็กให้ความร้อนตรงจุดบนจานขณะเขียนข้อมูล ทำให้ไดรฟ์หนึ่งตัวจุได้ถึง 44TB [Seagate](https://www.seagate.com/ca/en/stories/articles/seagate-delivers-industrys-highest-capacity-hard-drives-with-next-generation-mozaic-4/) AI เป็นเหตุผลที่ทำให้ความต้องการเพิ่มขึ้น แต่ไดรฟ์เหล่านี้ยังใช้เก็บข้อมูลคลาวด์ทั่วไป ไฟล์สำรอง และวิดีโอด้วย",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-12T01:58:23Z"
+                           },
+                   "TSM":  {
+                               "aiLevel":  "large",
+                               "en":  {
+                                          "oneLine":  "Makes the chips that other companies design for phones, cars, computers and AI systems.",
+                                          "sells":  "TSMC prints customers\u0027 circuit designs onto thin silicon disks called wafers, each holding many chips. It also sells packaging services such as CoWoS, which places a processor and fast memory side by side so data travels a shorter distance.",
+                                          "buyers":  "Chip designers and device makers such as Apple, NVIDIA, AMD and Broadcom pay TSMC to make their chips.",
+                                          "money":  "TSMC charges customers for each wafer it produces and for extra services such as packaging. Its factories cost tens of billions of dollars to build, so keeping production lines full matters a lot to profits.",
+                                          "ai":  "TSMC manufactures most of the world\u0027s advanced AI chips, such as NVIDIA\u0027s Blackwell processors. Chips for AI, data centers, PCs and game consoles (which TSMC calls high-performance computing) made up 58% of its 2025 revenue, and AI accelerator chips alone were just under one-fifth. [TSMC earnings call](https://investor.tsmc.com/schinese/encrypt/files/encrypt_file/reports/2026-01/51d09df96cd89ac19d65af39032b038dc2896a24/TSMC%204Q25%20Transcript.pdf#page=5) Smartphone chips are still a big business, at 29% of revenue.",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "รับผลิตชิปที่บริษัทอื่นออกแบบ สำหรับโทรศัพท์ รถยนต์ คอมพิวเตอร์ และระบบ AI",
+                                          "sells":  "TSMC สร้างลายวงจรตามแบบของลูกค้าลงบนแผ่นซิลิคอนบางที่เรียกว่าเวเฟอร์ โดยแต่ละแผ่นมีชิปหลายตัว บริษัทยังรับบรรจุและประกอบชิปด้วยเทคโนโลยีอย่าง CoWoS ซึ่งวางชิปประมวลผลไว้ข้างหน่วยความจำความเร็วสูงเพื่อให้ข้อมูลเดินทางสั้นลง",
+                                          "buyers":  "บริษัทออกแบบชิปและผู้ผลิตอุปกรณ์ เช่น Apple, NVIDIA, AMD และ Broadcom ว่าจ้าง TSMC ให้ผลิตชิปตามแบบของตน",
+                                          "money":  "TSMC คิดเงินลูกค้าตามจำนวนเวเฟอร์ที่ผลิตให้ และเก็บค่าบริการเพิ่มเติม เช่น ค่าบรรจุและประกอบชิป โรงงานแต่ละแห่งใช้เงินลงทุนหลายหมื่นล้านดอลลาร์ การรักษาให้สายการผลิตทำงานเต็มกำลังจึงสำคัญต่อกำไรมาก",
+                                          "ai":  "TSMC ผลิตชิป AI ขั้นสูงส่วนใหญ่ของโลก เช่น ชิปประมวลผล Blackwell ของ NVIDIA ชิปสำหรับ AI ศูนย์ข้อมูล พีซี และเครื่องเล่นเกม (ซึ่ง TSMC เรียกว่ากลุ่มคอมพิวเตอร์สมรรถนะสูง) คิดเป็น 58% ของรายได้ปี 2025 โดยเฉพาะชิปเร่งการคำนวณ AI อย่างเดียวคิดเป็นเกือบหนึ่งในห้าของรายได้ [การแถลงผลประกอบการของ TSMC](https://investor.tsmc.com/schinese/encrypt/files/encrypt_file/reports/2026-01/51d09df96cd89ac19d65af39032b038dc2896a24/TSMC%204Q25%20Transcript.pdf#page=5) ขณะที่ชิปสำหรับสมาร์ทโฟนยังเป็นธุรกิจใหญ่ที่ 29% ของรายได้",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+                                              "Clarified that TSMC\u0027s high-performance computing segment (58% of 2025 revenue) includes PCs and game consoles as well as AI and data-center chips."
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-12T01:58:23Z"
+                           },
+                   "TXN":  {
+                               "aiLevel":  "part",
+                               "en":  {
+                                          "oneLine":  "Makes chips that manage electricity, read sensors and control machines in cars, factories, gadgets and data centers.",
+                                          "sells":  "Most of its sales come from analog chips, which manage power (for example, lowering the voltage a device receives) and turn real-world signals such as temperature into data. It also sells embedded processors: small chips that control one job, such as running a motor.",
+                                          "buyers":  "Makers of factory equipment and car electronics buy about two-thirds of its chips, and makers of phones, PCs and data-center equipment buy most of the rest.",
+                                          "money":  "Texas Instruments earns money each time it sells a chip, either directly or through distributors. Once a manufacturer designs a chip into a product, it often keeps buying that chip for years.",
+                                          "ai":  "It sells power chips for AI servers, the computers in data centers that run AI. Data-center sales climbed from about 9% of revenue in 2025 to about 13% in the third quarter of 2026 (up about 95% from a year earlier), and while only part of that is AI, it is a meaningful and fast-growing part of the business. For example, in March 2026 TI and NVIDIA showed a set of TI chips that steps high-voltage power down to the less-than-1-volt level an AI chip needs. [TI news release](https://www.ti.com/en-us/about-ti/newsroom/news-releases/2026/2026-03-16-ti-unveils-complete-800-vdc-power-architecture-for-future-generation-ai-data-centers-with-nvidia)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "ผลิตชิปที่ใช้จัดการไฟฟ้า อ่านค่าจากเซ็นเซอร์ และควบคุมเครื่องจักรในรถยนต์ โรงงาน อุปกรณ์อิเล็กทรอนิกส์ และศูนย์ข้อมูล",
+                                          "sells":  "รายได้ส่วนใหญ่มาจากชิปแอนะล็อก (analog chip) ซึ่งทำหน้าที่จัดการไฟฟ้า เช่น ลดแรงดันไฟให้พอดีกับอุปกรณ์ และแปลงสัญญาณจากโลกจริง เช่น อุณหภูมิ ให้เป็นข้อมูล บริษัทยังขายชิปประมวลผลแบบฝังตัว (embedded processor) ซึ่งเป็นชิปขนาดเล็กที่ควบคุมงานเฉพาะอย่าง เช่น การสั่งให้มอเตอร์หมุน",
+                                          "buyers":  "ผู้ผลิตอุปกรณ์โรงงานและชิ้นส่วนอิเล็กทรอนิกส์ในรถยนต์ซื้อชิปราวสองในสามของยอดขาย ส่วนที่เหลือเกือบทั้งหมดมาจากผู้ผลิตโทรศัพท์ คอมพิวเตอร์ และอุปกรณ์ในศูนย์ข้อมูล",
+                                          "money":  "Texas Instruments มีรายได้ทุกครั้งที่ขายชิป ทั้งขายตรงให้ลูกค้าและขายผ่านตัวแทนจำหน่าย เมื่อผู้ผลิตเลือกใช้ชิปรุ่นใดในสินค้าตั้งแต่ขั้นออกแบบ ก็มักสั่งซื้อชิปรุ่นนั้นต่อเนื่องไปอีกหลายปี",
+                                          "ai":  "บริษัทขายชิปจัดการไฟฟ้าให้เซิร์ฟเวอร์ AI หรือคอมพิวเตอร์ในศูนย์ข้อมูลที่ใช้ประมวลผล AI ยอดขายกลุ่มศูนย์ข้อมูลเพิ่มขึ้นจากราว 9% ของรายได้ในปี 2025 เป็นราว 13% ในไตรมาสที่ 3 ของปี 2026 (เพิ่มขึ้นราว 95% จากช่วงเดียวกันของปีก่อน) แม้จะมีเพียงบางส่วนที่เกี่ยวกับ AI แต่ก็เป็นส่วนที่มีนัยสำคัญและเติบโตเร็วของธุรกิจ ตัวอย่างเช่น ในเดือนมีนาคม 2026 TI และ NVIDIA นำเสนอชุดชิปของ TI ที่ลดไฟแรงดันสูงลงเป็นขั้น ๆ จนเหลือต่ำกว่า 1 โวลต์ตามที่ชิป AI ต้องการ [ข่าวประชาสัมพันธ์ของ TI](https://www.ti.com/en-us/about-ti/newsroom/news-releases/2026/2026-03-16-ti-unveils-complete-800-vdc-power-architecture-for-future-generation-ai-data-centers-with-nvidia)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+                                              "Updated data-center revenue share and growth in ai from 2025-only figures (9%, up 64%) to include Q3 2026 results (about 13% of revenue, up about 95% year over year).",
+                                              "Changed aiLevel from small to part and adjusted the ai summary to match, reflecting that data-center sales nearly doubled in 2026 to about 13% of revenue."
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-12T02:05:34Z"
+                           },
+                   "WDC":  {
+                               "aiLevel":  "large",
+                               "en":  {
+                                          "oneLine":  "Makes large hard drives that store huge amounts of data, mostly for big cloud companies.",
+                                          "sells":  "Its main product is high-capacity hard drives (devices that store data on spinning disks) for data centers, which made up 89% of sales in fiscal 2026. It also sells drives that go inside PCs and external drives for backing up files; its flash-memory business was split off as a separate company, Sandisk, in 2025.",
+                                          "buyers":  "Big cloud companies and newer AI-focused cloud firms buy most of its drives, while PC makers, distributors and stores buy the rest.",
+                                          "money":  "It earns money each time it sells a drive; sales were about $12.9 billion in the fiscal year to early July 2026, up 36%. Sales depend on a few buyers: its three largest customers made up 44% of revenue, and its top ten made up 73%. [Annual report](https://www.sec.gov/Archives/edgar/data/106040/000162828026057139/wdc-20260703.htm)",
+                                          "ai":  "It supplies storage to the data centers that train and run AI. AI creates and uses huge amounts of data, such as image collections for training models and AI-made videos, and hard drives are a cheaper place to keep it than flash memory chips. AI is a big reason cloud demand for its drives has grown, but Western Digital does not report AI sales separately.",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "ผลิตฮาร์ดดิสก์ความจุสูงสำหรับเก็บข้อมูลปริมาณมหาศาล โดยลูกค้าส่วนใหญ่คือบริษัทคลาวด์รายใหญ่",
+                                          "sells":  "สินค้าหลักคือฮาร์ดดิสก์ความจุสูง (อุปกรณ์ที่เก็บข้อมูลบนจานหมุนอยู่ภายใน) สำหรับศูนย์ข้อมูล ซึ่งคิดเป็น 89% ของยอดขายในปีงบประมาณ 2026 นอกจากนี้ยังขายฮาร์ดดิสก์สำหรับติดตั้งในคอมพิวเตอร์และฮาร์ดดิสก์ภายนอกไว้สำรองไฟล์ ส่วนธุรกิจหน่วยความจำแฟลชถูกแยกออกไปเป็นบริษัทใหม่ชื่อ Sandisk ในปี 2025",
+                                          "buyers":  "ผู้ซื้อส่วนใหญ่คือบริษัทคลาวด์รายใหญ่และผู้ให้บริการคลาวด์รายใหม่ที่เน้นงาน AI ส่วนที่เหลือเป็นผู้ผลิตคอมพิวเตอร์ ผู้จัดจำหน่าย และร้านค้าปลีก",
+                                          "money":  "บริษัทมีรายได้ทุกครั้งที่ขายฮาร์ดดิสก์ โดยในปีงบประมาณที่สิ้นสุดต้นเดือนกรกฎาคม 2026 มียอดขายราว 12,900 ล้านดอลลาร์ เพิ่มขึ้น 36% ทั้งนี้รายได้พึ่งพาผู้ซื้อไม่กี่ราย โดยลูกค้ารายใหญ่ที่สุดสามรายคิดเป็น 44% ของรายได้ และสิบรายแรกคิดเป็น 73% [รายงานประจำปี](https://www.sec.gov/Archives/edgar/data/106040/000162828026057139/wdc-20260703.htm)",
+                                          "ai":  "บริษัทขายอุปกรณ์เก็บข้อมูลให้ศูนย์ข้อมูลที่ใช้ฝึกและรัน AI งาน AI ทั้งสร้างและใช้ข้อมูลจำนวนมหาศาล เช่น คลังภาพสำหรับฝึกโมเดล หรือวิดีโอที่ AI สร้างขึ้น และฮาร์ดดิสก์เป็นที่เก็บข้อมูลที่ถูกกว่าชิปหน่วยความจำแฟลช AI จึงเป็นเหตุผลสำคัญที่ลูกค้าคลาวด์ต้องการฮาร์ดดิสก์ของบริษัทมากขึ้น แต่ Western Digital ไม่ได้แยกรายงานยอดขายที่มาจาก AI",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-12T02:05:34Z"
+                           }
+               }
+}

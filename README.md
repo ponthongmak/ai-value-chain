@@ -35,7 +35,20 @@ The site is read-only for visitors. To run the AI features (updates, judging, ch
 Browsers: Chrome or Edge. Safari may block a website from talking to `localhost`.
 
 ## For the owner: updating and publishing
-- **Update locally:** run `start.cmd` → **Update** (all / layer / sector / stock / financial data only; news, AI analysis, AI judgment). Or from a terminal: `tools\update.ps1 -Scope all`.
+- **Update locally:** run `start.cmd` → **Update**. The panel is split by cost:
+
+  | Update | Time | Tokens | How often |
+  |---|---|---|---|
+  | **Quick update** (one button): financial figures + news | ~15 min | none / light | daily (`update-quick.cmd` does the same) |
+  | AI analysis | ~8 min per stock, ~6 h for all 133 | heaviest | single stocks you follow; "30 oldest" for a batch |
+  | AI judgment (moat & opportunity) | ~8 min per run, ~50 min for all 21 | heavy | one sector at a time, about monthly |
+  | Company profiles ("What the company does") | ~2.5 min per stock, ~2 h for all 7 sectors | heavy | one sector at a time, about every 3 months |
+
+  Company profiles explain each company in plain language: one-line summary, what it sells, who buys it, how it makes money and how it is tied to AI, with one part per layer for companies in several layers. Three models write them in turn: GPT-6.2-Astra drafts, Claude Opus 5.5 revises, Gemini 4 Neon checks the facts (`DefaultProfileSteps` in `tools\common.ps1`). A step whose account is not signed in is skipped and the profile says so. They sit in the same card as AI judgment.
+
+  Long updates show their estimate first. "Update all" asks twice; from a terminal it needs `-Yes`. Estimates use the time each past job took (saved as `durationSec`, plus `tokens` when the AI tool reports it).
+- **Terminal:** `tools\update.ps1 -Scope quick` · `-Scope stock -Target NVDA,AMD` · `-Scope sector -Target semi -Parts judge` · `-Scope sector -Target semi -Parts profile` · `-Scope all -Parts analysis -Oldest 30`. Add `-DryRun` to see the jobs and the estimate.
+- **Fresh results are skipped:** figures under 7 days, news under 1 day, analyses under 1 day, judging under 30 days, company profiles under 90 days (`$FreshDays` in `tools\common.ps1`). `-Force`, or **Rerun AI results that are still fresh** under Advanced, redoes them. A stock update always reruns that stock.
 - **Publish:** run `powershell -NoProfile -ExecutionPolicy Bypass -File publish.ps1` (checks for personal data), then commit and push in GitHub Desktop. `.gitignore` keeps local-only files out: your AI account profiles, logs and job status.
 - **Automatic deploys:** GitHub Actions deploys on each push and refreshes the figures on weekdays at 22:30 UTC. That needs Settings → Pages → Source: **GitHub Actions**.
 

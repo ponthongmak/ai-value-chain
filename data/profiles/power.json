@@ -1,0 +1,941 @@
+{
+    "sector":  "power",
+    "generatedAt":  "2026-12-11T20:07:36Z",
+    "durationSec":  2232,
+    "secPerStock":  131,
+    "tokens":  493186,
+    "complete":  true,
+    "steps":  [
+                  {
+                      "role":  "draft",
+                      "account":  "codex",
+                      "model":  "gpt-6.2-astra",
+                      "sec":  431,
+                      "tokens":  670141,
+                      "calls":  4,
+                      "errors":  [
+
+                                 ]
+                  },
+                  {
+                      "role":  "revise",
+                      "account":  "claude",
+                      "model":  "claude-opus-5-5",
+                      "sec":  429,
+                      "tokens":  443632,
+                      "calls":  4,
+                      "errors":  [
+
+                                 ]
+                  },
+                  {
+                      "role":  "check",
+                      "account":  "antigravity",
+                      "model":  "gemini-4-neon-high",
+                      "sec":  1420,
+                      "tokens":  null,
+                      "calls":  7,
+                      "errors":  [
+
+                                 ]
+                  }
+              ],
+    "stocks":  {
+                   "BE":  {
+                              "aiLevel":  "large",
+                              "en":  {
+                                         "oneLine":  "Makes machines that turn natural gas or hydrogen into electricity right at the site that uses it.",
+                                         "sells":  "Its main product is the Bloom Energy Server, a set of fuel cells (devices that make electricity through a chemical reaction instead of burning fuel) that runs on natural gas or hydrogen. Bloom also installs the systems and maintains them for years afterward.",
+                                         "buyers":  "Customers include cloud companies such as Oracle, electric utilities such as American Electric Power, and operators of factories and hospitals. [Annual report](https://www.sec.gov/Archives/edgar/data/1664703/000162828026006516/be-20251231.htm)",
+                                         "money":  "Most revenue comes from selling the equipment: about 87% in the third quarter of 2026. The rest comes from installation, multiyear maintenance contracts and, in some deals, selling the electricity itself. [Q3 2026 results](https://www.bloomenergy.com/news/bloom-energy-reports-record-third-quarter-2026-financial-results-and-raises-full-year-2026-guidance/)",
+                                         "ai":  "Bloom supplies electricity to AI data centers, and they are now its biggest source of growth. A data center can start running on Bloom power in months instead of waiting for a grid connection that can take years. Oracle has agreed to buy up to 2.8 gigawatts of Bloom fuel cells for its AI and cloud data centers, with the first 1.2 gigawatts already being installed. [Oracle agreement](https://investor.bloomenergy.com/press-releases/press-release-details/2026/Bloom-Energy-and-Oracle-Expand-Strategic-Partnership-to-Deploy-up-to-2-8-GW-to-Accelerate-AI-Infrastructure-Build-Out/)",
+                                         "layers":  [
+
+                                                    ]
+                                     },
+                              "th":  {
+                                         "oneLine":  "ผลิตเครื่องที่เปลี่ยนก๊าซธรรมชาติหรือไฮโดรเจนเป็นไฟฟ้า ณ จุดที่ใช้งานจริง",
+                                         "sells":  "สินค้าหลักคือ Bloom Energy Server ซึ่งเป็นชุดเซลล์เชื้อเพลิง (อุปกรณ์ที่ผลิตไฟฟ้าด้วยปฏิกิริยาเคมีแทนการเผาเชื้อเพลิง) ใช้ก๊าซธรรมชาติหรือไฮโดรเจนเป็นเชื้อเพลิง นอกจากนี้ Bloom ยังรับติดตั้งและดูแลบำรุงรักษาระบบต่อเนื่องอีกหลายปี",
+                                         "buyers":  "ลูกค้ามีทั้งผู้ให้บริการคลาวด์อย่าง Oracle บริษัทไฟฟ้าอย่าง American Electric Power รวมถึงผู้ประกอบการโรงงานและโรงพยาบาล [รายงานประจำปี](https://www.sec.gov/Archives/edgar/data/1664703/000162828026006516/be-20251231.htm)",
+                                         "money":  "รายได้ส่วนใหญ่มาจากการขายเครื่อง โดยคิดเป็นราว 87% ของรายได้ในไตรมาส 3 ปี 2026 ส่วนที่เหลือมาจากค่าติดตั้ง สัญญาบำรุงรักษาหลายปี และในบางสัญญาก็มาจากการขายไฟฟ้าให้ลูกค้าโดยตรง [ผลประกอบการไตรมาส 3 ปี 2026](https://www.bloomenergy.com/news/bloom-energy-reports-record-third-quarter-2026-financial-results-and-raises-full-year-2026-guidance/)",
+                                         "ai":  "Bloom จ่ายไฟฟ้าให้ศูนย์ข้อมูล AI ซึ่งตอนนี้กลายเป็นแหล่งการเติบโตที่ใหญ่ที่สุดของบริษัท เพราะศูนย์ข้อมูลเริ่มเดินเครื่องด้วยไฟจาก Bloom ได้ภายในไม่กี่เดือน แทนที่จะรอเชื่อมต่อโครงข่ายไฟฟ้าซึ่งอาจใช้เวลาหลายปี ตัวอย่างคือ Oracle ที่ตกลงซื้อเซลล์เชื้อเพลิงของ Bloom รวมสูงสุด 2.8 กิกะวัตต์สำหรับศูนย์ข้อมูล AI และคลาวด์ โดย 1.2 กิกะวัตต์แรกอยู่ระหว่างติดตั้ง [ข้อตกลงกับ Oracle](https://investor.bloomenergy.com/press-releases/press-release-details/2026/Bloom-Energy-and-Oracle-Expand-Strategic-Partnership-to-Deploy-up-to-2-8-GW-to-Accelerate-AI-Infrastructure-Build-Out/)",
+                                         "layers":  [
+
+                                                    ]
+                                     },
+                              "issues":  [
+
+                                         ],
+                              "checked":  true,
+                              "by":  {
+                                         "draft":  "gpt-6.2-astra",
+                                         "revise":  "claude-opus-5-5",
+                                         "check":  "gemini-4-neon-high"
+                                     },
+                              "at":  "2026-12-11T19:05:31Z"
+                          },
+                   "BWXT":  {
+                                "aiLevel":  "small",
+                                "en":  {
+                                           "oneLine":  "Builds nuclear reactors and fuel for US Navy ships, plus parts for nuclear power plants.",
+                                           "sells":  "Its biggest business is building nuclear reactors and fuel that power US Navy submarines and aircraft carriers. It also makes parts and services for civilian nuclear power plants, and radioactive materials used to diagnose and treat disease.",
+                                           "buyers":  "The US government, mainly through the Navy\u0027s nuclear fleet, is by far the biggest customer; others are nuclear power plant operators and medical companies.",
+                                           "money":  "Most revenue comes from multiyear government contracts that pay as the work gets done, which keeps sales fairly steady. Government work was about two-thirds of sales in the third quarter of 2026. [Quarterly results](https://investors.bwxt.com/static-files/6996c347-c630-4c69-971d-9ec8122e9d9a)",
+                                           "ai":  "BWXT sits at the power end of the AI chain, and AI is a small, indirect part of its business today. Its link is the growing demand from data centers for nuclear power. For example, BWXT and Kairos Power are exploring how to make fuel for Hermes 2, a reactor being built to help supply electricity to Google data centers. [BWXT report](https://www.bwxt.com/wp-content/uploads/2026/03/2026-BWXT-Sustainability-Report.pdf#page=24)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "สร้างเครื่องปฏิกรณ์และเชื้อเพลิงนิวเคลียร์ให้เรือของกองทัพเรือสหรัฐฯ และผลิตชิ้นส่วนให้โรงไฟฟ้านิวเคลียร์",
+                                           "sells":  "ธุรกิจใหญ่ที่สุดคือการสร้างเครื่องปฏิกรณ์และเชื้อเพลิงนิวเคลียร์สำหรับขับเคลื่อนเรือดำน้ำและเรือบรรทุกเครื่องบินของกองทัพเรือสหรัฐฯ นอกจากนี้ยังผลิตชิ้นส่วนและให้บริการแก่โรงไฟฟ้านิวเคลียร์พลเรือน รวมถึงผลิตสารกัมมันตรังสีที่ใช้ตรวจวินิจฉัยและรักษาโรค",
+                                           "buyers":  "ลูกค้ารายใหญ่ที่สุดแบบทิ้งห่างคือรัฐบาลสหรัฐฯ โดยเฉพาะผ่านกองเรือพลังงานนิวเคลียร์ของกองทัพเรือ ส่วนลูกค้ารายอื่นได้แก่ผู้เดินเครื่องโรงไฟฟ้านิวเคลียร์และบริษัทด้านการแพทย์",
+                                           "money":  "รายได้ส่วนใหญ่มาจากสัญญาระยะยาวหลายปีกับภาครัฐ ซึ่งจ่ายเงินตามความคืบหน้าของงาน ทำให้ยอดขายค่อนข้างสม่ำเสมอ โดยงานภาครัฐคิดเป็นราวสองในสามของยอดขายในไตรมาส 3 ปี 2026 [ผลประกอบการรายไตรมาส](https://investors.bwxt.com/static-files/6996c347-c630-4c69-971d-9ec8122e9d9a)",
+                                           "ai":  "BWXT อยู่ฝั่งพลังงานของห่วงโซ่ AI และปัจจุบัน AI เป็นส่วนเล็กและเกี่ยวข้องทางอ้อมกับธุรกิจ โดยเชื่อมโยงผ่านความต้องการไฟฟ้านิวเคลียร์ที่เพิ่มขึ้นจากศูนย์ข้อมูล ตัวอย่างคือ BWXT กับ Kairos Power กำลังศึกษาแนวทางผลิตเชื้อเพลิงให้ Hermes 2 ซึ่งเป็นเครื่องปฏิกรณ์ที่กำลังก่อสร้างเพื่อช่วยจ่ายไฟให้ศูนย์ข้อมูลของ Google [รายงานของ BWXT](https://www.bwxt.com/wp-content/uploads/2026/03/2026-BWXT-Sustainability-Report.pdf#page=24)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Updated Hermes 2 from a planned reactor to one being built after Kairos Power broke ground in April 2026."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-11T19:05:31Z"
+                            },
+                   "CARR":  {
+                                "aiLevel":  "part",
+                                "en":  {
+                                           "oneLine":  "Makes air conditioners, heaters and big cooling machines for homes, offices, data centers and refrigerated trucks.",
+                                           "sells":  "Its biggest line is heating and air conditioning: air conditioners, heat pumps and boilers for homes, and chillers (large machines that chill water to cool whole buildings) for offices and data centers. Carrier Transicold sells refrigeration units for trucks, trailers and shipping containers. [Transport refrigeration](https://www.carrier.com/us/en/cold-chain/)",
+                                           "buyers":  "Distributors and installers buy equipment for homes, while building owners, data center operators and transport fleets buy larger systems.",
+                                           "money":  "Most revenue comes from one-off sales when customers buy new equipment or replace old units. After installation, Carrier keeps earning from replacement parts, repairs and multiyear maintenance contracts.",
+                                           "ai":  "Carrier supplies cooling for data centers, which get very hot when AI chips run. It expects about $2 billion of data center sales in 2026, roughly 8% of its roughly $24 billion total, so heating and air conditioning for homes and buildings is still the main business. Its QuantumLeap line includes systems that pump liquid coolant right up to the chips to carry the heat away. [QuantumLeap cooling](https://www.corporate.carrier.com/news/news-articles/202509_carrier-brings-nextgeneration-quantumleap-thermal-management-solutions-data-centre-world-asia.html)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ผลิตเครื่องปรับอากาศ เครื่องทำความร้อน และเครื่องทำความเย็นขนาดใหญ่ ให้บ้าน อาคาร ศูนย์ข้อมูล และรถขนส่งห้องเย็น",
+                                           "sells":  "สินค้ากลุ่มใหญ่ที่สุดคือระบบทำความร้อนและปรับอากาศ ได้แก่ เครื่องปรับอากาศ ปั๊มความร้อน และหม้อต้มน้ำร้อนสำหรับบ้าน รวมถึงชิลเลอร์ (เครื่องทำน้ำเย็นขนาดใหญ่ที่ใช้ทำความเย็นให้ทั้งอาคาร) สำหรับอาคารสำนักงานและศูนย์ข้อมูล ส่วน Carrier Transicold ขายเครื่องทำความเย็นสำหรับรถบรรทุก รถพ่วง และตู้คอนเทนเนอร์ [ระบบทำความเย็นสำหรับการขนส่ง](https://www.carrier.com/us/en/cold-chain/)",
+                                           "buyers":  "ผู้จัดจำหน่ายและช่างติดตั้งซื้ออุปกรณ์สำหรับบ้าน ส่วนเจ้าของอาคาร ผู้ให้บริการศูนย์ข้อมูล และบริษัทขนส่งซื้อระบบขนาดใหญ่",
+                                           "money":  "รายได้ส่วนใหญ่มาจากการขายครั้งเดียวเมื่อลูกค้าซื้ออุปกรณ์ใหม่หรือเปลี่ยนเครื่องเก่า หลังติดตั้งแล้ว Carrier ยังมีรายได้ต่อเนื่องจากอะไหล่ งานซ่อม และสัญญาบำรุงรักษาหลายปี",
+                                           "ai":  "Carrier จัดหาระบบระบายความร้อนให้ศูนย์ข้อมูล ซึ่งร้อนจัดเมื่อชิป AI ทำงาน บริษัทคาดว่ายอดขายกลุ่มศูนย์ข้อมูลปี 2026 จะอยู่ที่ราว 2 พันล้านดอลลาร์ หรือประมาณ 8% ของยอดขายรวมราว 24 พันล้านดอลลาร์ ธุรกิจหลักจึงยังเป็นระบบทำความร้อนและปรับอากาศสำหรับบ้านและอาคาร สินค้ากลุ่ม QuantumLeap มีระบบที่สูบของเหลวหล่อเย็นเข้าไปถึงตัวชิปเพื่อพาความร้อนออก [ระบบระบายความร้อน QuantumLeap](https://www.corporate.carrier.com/news/news-articles/202509_carrier-brings-nextgeneration-quantumleap-thermal-management-solutions-data-centre-world-asia.html)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Updated Carrier\u0027s 2026 outlook in ai from about $1.5 billion in data center sales and $22 billion total (roughly 7%) to about $2 billion and $24 billion total (roughly 8%) based on Q3 2026 guidance."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-11T19:05:31Z"
+                            },
+                   "CAT":  {
+                               "aiLevel":  "part",
+                               "en":  {
+                                          "oneLine":  "Makes bulldozers, mining trucks, engines and power generators used at building sites, mines and data centers.",
+                                          "sells":  "Its biggest products are construction machines such as excavators (digging machines) and bulldozers, and huge trucks and loaders for mines. Its Power \u0026 Energy arm sells engines, gas turbines and generator sets, which burn fuel to make electricity.",
+                                          "buyers":  "Construction contractors, mining companies, energy companies and data center developers such as Nscale, mostly buying through independent Cat dealers.",
+                                          "money":  "Most revenue comes from one-off sales of machines and engines, so sales rise and fall with construction and mining activity. Because machines run for many years, Caterpillar keeps earning from parts and repairs, and its finance arm earns interest on loans and leases to buyers.",
+                                          "ai":  "Caterpillar sells generators to AI data centers, which need huge amounts of electricity for everyday power and as backup during outages. This is a fast-growing but still smaller part of a company that mostly sells construction and mining machines. In January 2026, American Intelligence \u0026 Power (later acquired by Nscale) ordered 2 gigawatts of Caterpillar natural gas generators for its Monarch Compute Campus, an AI data center project in West Virginia, though Nscale paused construction in December 2026 while finalizing financing. [Monarch project](https://investors.caterpillar.com/news/news-details/2026/American-Intelligence--Power-Forms-Strategic-Alliance-with-Caterpillar-and-Boyd-CAT-to-Deploy-2-Gigawatts-of-Dedicated-Power-for-Hyperscale-AI-Infrastructure/default.aspx)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "ผลิตรถดันดิน รถบรรทุกเหมือง เครื่องยนต์ และเครื่องปั่นไฟ สำหรับไซต์ก่อสร้าง เหมือง และศูนย์ข้อมูล",
+                                          "sells":  "สินค้าหลักคือเครื่องจักรก่อสร้าง เช่น รถขุดและรถดันดิน รวมถึงรถบรรทุกและรถตักขนาดยักษ์สำหรับเหมือง ส่วนธุรกิจ Power \u0026 Energy ขายเครื่องยนต์ กังหันก๊าซ และชุดเครื่องกำเนิดไฟฟ้าที่เผาเชื้อเพลิงเพื่อผลิตไฟฟ้า",
+                                          "buyers":  "ผู้รับเหมาก่อสร้าง บริษัทเหมือง บริษัทพลังงาน และผู้พัฒนาศูนย์ข้อมูลอย่าง Nscale โดยส่วนใหญ่ซื้อผ่านตัวแทนจำหน่าย Cat อิสระ",
+                                          "money":  "รายได้ส่วนใหญ่มาจากการขายเครื่องจักรและเครื่องยนต์แบบครั้งเดียว ยอดขายจึงขึ้นลงตามภาวะงานก่อสร้างและเหมือง แต่เพราะเครื่องจักรใช้งานได้หลายปี Caterpillar จึงมีรายได้ต่อเนื่องจากอะไหล่และงานซ่อม และธุรกิจการเงินของบริษัทยังได้ดอกเบี้ยจากสินเชื่อและสัญญาเช่าที่ให้แก่ผู้ซื้อ",
+                                          "ai":  "Caterpillar ขายเครื่องกำเนิดไฟฟ้าให้ศูนย์ข้อมูล AI ซึ่งต้องใช้ไฟฟ้ามหาศาล ทั้งเป็นไฟหลักในการเดินเครื่องและเป็นไฟสำรองเมื่อไฟดับ ธุรกิจส่วนนี้เติบโตเร็ว แต่ยังเล็กกว่าธุรกิจหลักอย่างเครื่องจักรก่อสร้างและเหมือง ตัวอย่างคือเดือนมกราคม 2026 American Intelligence \u0026 Power (ซึ่งต่อมาถูก Nscale เข้าซื้อกิจการ) สั่งซื้อเครื่องกำเนิดไฟฟ้าก๊าซธรรมชาติของ Caterpillar รวม 2 กิกะวัตต์ สำหรับ Monarch Compute Campus โครงการศูนย์ข้อมูล AI ในรัฐเวสต์เวอร์จิเนีย แม้ Nscale จะพักการก่อสร้างในเดือนธันวาคม 2026 ระหว่างรอสรุปการจัดหาเงินทุน [โครงการ Monarch](https://investors.caterpillar.com/news/news-details/2026/American-Intelligence--Power-Forms-Strategic-Alliance-with-Caterpillar-and-Boyd-CAT-to-Deploy-2-Gigawatts-of-Dedicated-Power-for-Hyperscale-AI-Infrastructure/default.aspx)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+                                              "Updated the renamed Energy \u0026 Transportation segment to Power \u0026 Energy.",
+                                              "Replaced American Intelligence \u0026 Power with its acquirer, Nscale, in buyers.",
+                                              "Added that Nscale acquired American Intelligence \u0026 Power and paused Monarch Compute Campus construction in December 2026 while finalizing financing."
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-11T19:05:31Z"
+                           },
+                   "CCJ":  {
+                               "aiLevel":  "small",
+                               "en":  {
+                                          "oneLine":  "Mines uranium and turns it into fuel for nuclear power plants.",
+                                          "sells":  "Its biggest product is uranium from its mines, mainly in northern Canada. It also processes uranium into a form that fuel makers can use and makes finished fuel for some reactors. Cameco owns 49% of Westinghouse, which designs nuclear reactors and sells fuel, parts and maintenance.",
+                                          "buyers":  "Electric utilities that run nuclear power plants in North America, Europe and Asia.",
+                                          "money":  "Most uranium is sold under contracts that last several years, so changes in the uranium market price reach revenue only slowly. Westinghouse is not counted in Cameco\u0027s sales; instead Cameco records its 49% share of Westinghouse\u0027s profit or loss. [Q3 2026 report](https://www.cameco.com/invest/financial-information/quarterly-reports/2026/q3)",
+                                          "ai":  "Cameco sits at the very start of the power layer: it supplies fuel for nuclear plants, not equipment for data centers. AI is a small, indirect source of demand today, as tech companies and governments back more nuclear power for data centers. In October 2025, the US government, Brookfield and Cameco announced a plan for at least $80 billion of new Westinghouse reactors, partly to power AI data centers; final agreements were still to follow. [Partnership announcement](https://bep.brookfield.com/press-releases/bep/united-states-government-brookfield-and-cameco-announce-transformational)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "ทำเหมืองยูเรเนียมและแปรรูปเป็นเชื้อเพลิงสำหรับโรงไฟฟ้านิวเคลียร์",
+                                          "sells":  "สินค้าหลักคือยูเรเนียมจากเหมืองของบริษัท ซึ่งส่วนใหญ่อยู่ทางตอนเหนือของแคนาดา นอกจากนี้ยังรับแปรรูปยูเรเนียมให้อยู่ในรูปที่ผู้ผลิตเชื้อเพลิงนำไปใช้ได้ และผลิตเชื้อเพลิงพร้อมใช้สำหรับเครื่องปฏิกรณ์บางประเภท Cameco ยังถือหุ้น 49% ใน Westinghouse ซึ่งออกแบบเครื่องปฏิกรณ์นิวเคลียร์ และขายเชื้อเพลิง อะไหล่ และบริการบำรุงรักษา",
+                                          "buyers":  "บริษัทไฟฟ้าที่เดินเครื่องโรงไฟฟ้านิวเคลียร์ในอเมริกาเหนือ ยุโรป และเอเชีย",
+                                          "money":  "ยูเรเนียมส่วนใหญ่ขายภายใต้สัญญาที่มีอายุหลายปี การเปลี่ยนแปลงของราคายูเรเนียมในตลาดจึงสะท้อนมาที่รายได้อย่างช้า ๆ ส่วน Westinghouse ไม่ได้นับรวมในยอดขายของ Cameco แต่ Cameco จะรับรู้ส่วนแบ่งกำไรหรือขาดทุนของ Westinghouse ตามสัดส่วนหุ้น 49% [รายงานไตรมาส 3 ปี 2026](https://www.cameco.com/invest/financial-information/quarterly-reports/2026/q3)",
+                                          "ai":  "Cameco อยู่ต้นทางสุดของชั้นพลังงาน คือขายเชื้อเพลิงให้โรงไฟฟ้านิวเคลียร์ ไม่ได้ขายอุปกรณ์ให้ศูนย์ข้อมูลโดยตรง ปัจจุบัน AI เป็นแหล่งความต้องการส่วนเล็กและเกี่ยวข้องทางอ้อม ผ่านบริษัทเทคโนโลยีและภาครัฐที่หันมาสนับสนุนไฟฟ้านิวเคลียร์เพื่อป้อนศูนย์ข้อมูล ตัวอย่างคือในเดือนตุลาคม 2025 รัฐบาลสหรัฐฯ Brookfield และ Cameco ประกาศแผนสร้างเครื่องปฏิกรณ์ Westinghouse ใหม่มูลค่าอย่างน้อย 80,000 ล้านดอลลาร์ ส่วนหนึ่งเพื่อจ่ายไฟให้ศูนย์ข้อมูล AI โดยยังต้องรอทำสัญญาฉบับสมบูรณ์ [ประกาศความร่วมมือ](https://bep.brookfield.com/press-releases/bep/united-states-government-brookfield-and-cameco-announce-transformational)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-11T19:05:31Z"
+                           },
+                   "CEG":  {
+                               "aiLevel":  "part",
+                               "en":  {
+                                          "oneLine":  "Runs the biggest group of power plants in the US, mostly nuclear and gas, and sells their electricity.",
+                                          "sells":  "Its main product is electricity from nuclear, natural gas and other power plants. It sells this power on wholesale markets and through long-term contracts, and it sells electricity and natural gas directly to businesses and homes. It became the largest US power producer after it bought gas-plant owner Calpine in January 2026. [Company news](https://www.constellationenergy.com/newsroom/2026/01/constellation-completes-calpine-transaction-powering-americas-clean-energy-future.html)",
+                                          "buyers":  "Its buyers are utilities, businesses, government agencies and households, plus tech companies. Microsoft, Meta, Amazon and Google have signed 20-year nuclear power deals, and data center company CyrusOne has signed deals in Texas.",
+                                          "money":  "Customers pay for the power and gas they use, and grid operators also pay it to keep plants ready for times of peak demand. Long-term contracts fix the price on part of its output. Earnings on the rest go up and down with energy prices.",
+                                          "ai":  "Constellation supplies electricity, which AI data centers need around the clock. Deals with tech companies are growing but are still a small share of sales. Most of its power goes to ordinary homes and businesses. For example, Microsoft will buy power for 20 years from the Crane Clean Energy Center once that nuclear plant restarts. [Quarterly filing](https://investors.constellationenergy.com/static-files/7f18203a-80d7-4d8f-9be2-a6174e92a513#page=22)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "เดินเครื่องกลุ่มโรงไฟฟ้าที่ใหญ่ที่สุดในสหรัฐฯ ส่วนใหญ่เป็นนิวเคลียร์และก๊าซ แล้วขายไฟฟ้าที่ผลิตได้",
+                                          "sells":  "สินค้าหลักคือไฟฟ้าจากโรงไฟฟ้านิวเคลียร์ ก๊าซธรรมชาติ และโรงไฟฟ้าประเภทอื่น บริษัทขายไฟในตลาดค้าส่งและผ่านสัญญาระยะยาว และยังขายไฟฟ้าและก๊าซธรรมชาติให้ธุรกิจและบ้านเรือนโดยตรง หลังซื้อ Calpine บริษัทเจ้าของโรงไฟฟ้าก๊าซ เมื่อเดือนมกราคม 2026 Constellation ก็ขึ้นเป็นผู้ผลิตไฟฟ้ารายใหญ่ที่สุดของสหรัฐฯ [ข่าวบริษัท](https://www.constellationenergy.com/newsroom/2026/01/constellation-completes-calpine-transaction-powering-americas-clean-energy-future.html)",
+                                          "buyers":  "ผู้ซื้อมีทั้งบริษัทสาธารณูปโภค ภาคธุรกิจ หน่วยงานรัฐ ครัวเรือน และบริษัทเทคโนโลยี Microsoft, Meta, Amazon และ Google ทำสัญญาซื้อไฟฟ้านิวเคลียร์ 20 ปี ส่วน CyrusOne บริษัทศูนย์ข้อมูล ก็ทำสัญญาซื้อไฟในรัฐเท็กซัส",
+                                          "money":  "ลูกค้าจ่ายเงินตามปริมาณไฟฟ้าและก๊าซที่ใช้ ผู้ดูแลระบบไฟฟ้ายังจ่ายเงินให้บริษัทเตรียมโรงไฟฟ้าไว้ให้พร้อมรับช่วงที่คนใช้ไฟสูง สัญญาระยะยาวช่วยล็อกราคาไว้สำหรับไฟฟ้าส่วนหนึ่ง ส่วนกำไรจากไฟฟ้าที่เหลือจะขึ้นลงตามราคาพลังงาน",
+                                          "ai":  "Constellation ผลิตไฟฟ้าที่ศูนย์ข้อมูล AI ต้องใช้ตลอด 24 ชั่วโมง สัญญากับบริษัทเทคโนโลยีกำลังเพิ่มขึ้น แต่ยังเป็นสัดส่วนเล็กของยอดขาย ไฟฟ้าส่วนใหญ่ยังขายให้บ้านเรือนและธุรกิจทั่วไป ตัวอย่างเช่น Microsoft จะซื้อไฟจากโรงไฟฟ้านิวเคลียร์ Crane Clean Energy Center เป็นเวลา 20 ปีหลังโรงไฟฟ้ากลับมาเดินเครื่อง [รายงานรายไตรมาส](https://investors.constellationenergy.com/static-files/7f18203a-80d7-4d8f-9be2-a6174e92a513#page=22)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+                                              "Added Amazon and Google to buyers to reflect the 20-year nuclear power deals Constellation signed in late 2026.",
+                                              "Removed the June 2025 House testimony link from buyers because it predates the 2026 CyrusOne, Amazon and Google deals."
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-11T19:18:45Z"
+                           },
+                   "CMI":  {
+                               "aiLevel":  "part",
+                               "en":  {
+                                          "oneLine":  "Makes engines for trucks and machines, and generators that keep buildings, including data centers, running during power cuts.",
+                                          "sells":  "Its biggest sellers are diesel and natural gas engines for trucks, buses and construction machines, plus truck parts such as axles, brakes and exhaust-cleaning systems. It also makes power generators, from backup units to large sets. Its service network sells spare parts and does repairs.",
+                                          "buyers":  "Truck and machine makers, fleet owners and data center operators buy from Cummins. Truck maker PACCAR alone made up 13% of 2025 sales. [Annual report](https://www.sec.gov/Archives/edgar/data/26172/000002617226000009/cmi-20251231.htm)",
+                                          "money":  "Most revenue comes from one-time sales of engines, parts and generators. The machines already in use bring repeat income from spare parts, maintenance and repairs. Sales rise and fall with demand for new trucks.",
+                                          "ai":  "Cummins makes backup generators that switch on when grid power fails, and every data center needs them. Data centers are a main growth driver for its power business, but most sales still come from trucks and machines. In the third quarter of 2026, Power Systems sales rose 15%, helped by US data centers. Cummins also won its largest battery storage order yet, for a US data center, to handle sudden power swings from AI work. [Quarterly results](https://investor.cummins.com/news/detail/705/cummins-reports-strong-third-quarter-2026-results)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "ผลิตเครื่องยนต์สำหรับรถบรรทุกและเครื่องจักร และเครื่องปั่นไฟที่จ่ายไฟให้อาคารรวมถึงศูนย์ข้อมูลเมื่อไฟดับ",
+                                          "sells":  "สินค้าขายดีที่สุดคือเครื่องยนต์ดีเซลและก๊าซธรรมชาติสำหรับรถบรรทุก รถโดยสาร และเครื่องจักรก่อสร้าง รวมถึงชิ้นส่วนรถบรรทุก เช่น เพลา เบรก และระบบบำบัดไอเสีย บริษัทยังผลิตเครื่องปั่นไฟ ตั้งแต่เครื่องสำรองไฟไปจนถึงชุดขนาดใหญ่ เครือข่ายศูนย์บริการของบริษัทขายอะไหล่และรับงานซ่อม",
+                                          "buyers":  "ลูกค้ามีทั้งผู้ผลิตรถบรรทุกและเครื่องจักร เจ้าของกองรถ และผู้ให้บริการศูนย์ข้อมูล ผู้ผลิตรถบรรทุก PACCAR รายเดียวคิดเป็น 13% ของยอดขายปี 2025 [รายงานประจำปี](https://www.sec.gov/Archives/edgar/data/26172/000002617226000009/cmi-20251231.htm)",
+                                          "money":  "รายได้ส่วนใหญ่มาจากการขายเครื่องยนต์ ชิ้นส่วน และเครื่องปั่นไฟเป็นครั้ง ๆ ส่วนเครื่องที่ใช้งานอยู่แล้วสร้างรายได้ต่อเนื่องจากอะไหล่ งานบำรุงรักษา และงานซ่อม ยอดขายจะขึ้นลงตามความต้องการรถบรรทุกใหม่",
+                                          "ai":  "Cummins ผลิตเครื่องปั่นไฟสำรองที่เริ่มทำงานทันทีเมื่อไฟจากระบบดับ ซึ่งศูนย์ข้อมูลทุกแห่งต้องมี ศูนย์ข้อมูลเป็นแรงขับเคลื่อนหลักของการเติบโตในธุรกิจพลังงาน แต่ยอดขายส่วนใหญ่ยังมาจากรถบรรทุกและเครื่องจักร ในไตรมาส 3 ปี 2026 ยอดขายกลุ่ม Power Systems เพิ่มขึ้น 15% โดยได้แรงหนุนจากศูนย์ข้อมูลในสหรัฐฯ บริษัทยังได้คำสั่งซื้อระบบแบตเตอรี่กักเก็บพลังงานที่ใหญ่ที่สุดเท่าที่เคยได้ สำหรับศูนย์ข้อมูลแห่งหนึ่งในสหรัฐฯ เพื่อรับมือกับการใช้ไฟที่แกว่งขึ้นลงฉับพลันจากงาน AI [ผลประกอบการรายไตรมาส](https://investor.cummins.com/news/detail/705/cummins-reports-strong-third-quarter-2026-results)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-11T19:18:45Z"
+                           },
+                   "EME":  {
+                               "aiLevel":  "large",
+                               "en":  {
+                                          "oneLine":  "Installs and maintains the electrical, cooling and plumbing systems inside data centers, hospitals, factories and other buildings.",
+                                          "sells":  "Its biggest business is building work: installing wiring, power equipment, heating, cooling and plumbing in new and existing buildings. It also maintains buildings and repairs equipment at factories and oil refineries.",
+                                          "buyers":  "Building owners and the general contractors who run construction projects hire EMCOR for data centers, hospitals, factories and other sites. Its work is in the US after it sold its UK business in December 2025.",
+                                          "money":  "Building projects bring in money step by step as the work gets done, and maintenance contracts bring repeat income. On fixed-price jobs, where the price is agreed upfront, higher labor or material costs cut into profit.",
+                                          "ai":  "EMCOR\u0027s crews install the power wiring and cooling pipes that AI servers need inside data centers. Data centers have become the biggest source of its new work. At September 30, 2026, network and communications projects, mainly data centers, made up nearly half of its $18.6 billion of signed work not yet done. [Quarterly filing](https://www.sec.gov/Archives/edgar/data/0000105634/000010563426000130/eme-20260930.htm)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "ติดตั้งและดูแลระบบไฟฟ้า ระบบทำความเย็น และระบบประปาในศูนย์ข้อมูล โรงพยาบาล โรงงาน และอาคารอื่น ๆ",
+                                          "sells":  "ธุรกิจหลักคืองานติดตั้งในอาคาร ทั้งสายไฟ อุปกรณ์ไฟฟ้า ระบบทำความร้อน ระบบทำความเย็น และระบบประปา ในอาคารใหม่และอาคารเดิม บริษัทยังรับดูแลอาคารและซ่อมอุปกรณ์ในโรงงานและโรงกลั่นน้ำมันด้วย",
+                                          "buyers":  "เจ้าของอาคารและผู้รับเหมาหลักที่คุมงานก่อสร้างจ้าง EMCOR ทำงานในศูนย์ข้อมูล โรงพยาบาล โรงงาน และอาคารอื่น ๆ ปัจจุบันงานของบริษัทอยู่ในสหรัฐฯ หลังขายธุรกิจในสหราชอาณาจักรไปเมื่อเดือนธันวาคม 2025",
+                                          "money":  "บริษัทรับรู้รายได้จากโครงการก่อสร้างทีละส่วนตามความคืบหน้าของงาน และมีรายได้ต่อเนื่องจากสัญญาบำรุงรักษา ในงานแบบราคาเหมาที่ตกลงราคาไว้ล่วงหน้า ถ้าค่าแรงหรือค่าวัสดุสูงขึ้น กำไรจะลดลง",
+                                          "ai":  "ทีมช่างของ EMCOR ติดตั้งสายจ่ายไฟและท่อระบายความร้อนที่เซิร์ฟเวอร์ AI ต้องใช้ในศูนย์ข้อมูล ปัจจุบันศูนย์ข้อมูลกลายเป็นแหล่งงานใหม่ที่ใหญ่ที่สุดของบริษัท ณ วันที่ 30 กันยายน 2026 งานกลุ่มเครือข่ายและการสื่อสาร ซึ่งส่วนใหญ่เป็นศูนย์ข้อมูล คิดเป็นเกือบครึ่งหนึ่งของงานที่เซ็นสัญญาแล้วแต่ยังทำไม่เสร็จ มูลค่ารวม 18.6 พันล้านดอลลาร์ [รายงานรายไตรมาส](https://www.sec.gov/Archives/edgar/data/0000105634/000010563426000130/eme-20260930.htm)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+                                              "Updated buyers to reflect that EMCOR sold its UK business in December 2025 and now operates in the US."
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-11T19:18:45Z"
+                           },
+                   "ETN":  {
+                               "aiLevel":  "large",
+                               "en":  {
+                                          "oneLine":  "Makes equipment that safely moves electricity through data centers, buildings and power grids, plus parts for aircraft.",
+                                          "sells":  "Most sales come from electrical gear. That includes switchgear and circuit breakers, which route power and cut it off when something goes wrong, and UPS systems, which are battery backups that keep power on during outages. Since buying Boyd Thermal in March 2026, it also sells liquid cooling for computer chips. It also makes aircraft fuel and hydraulic systems, and vehicle parts, a business it plans to split off and combine with Dana. [Quarterly results](https://www.sec.gov/Archives/edgar/data/0001551182/000155118226000037/etn09302026exhibit99.htm)",
+                                          "buyers":  "Its customers are data center builders and operators, electric utilities, building contractors, and aircraft and vehicle makers.",
+                                          "money":  "Most revenue comes from one-time equipment sales, which customers often order months in advance. It also earns from spare parts and from servicing equipment after installation.",
+                                          "ai":  "Eaton supplies the power equipment, and now the liquid cooling, that AI servers need inside data centers. Data centers are its biggest growth driver. In the third quarter of 2026, its data center sales rose about 65% from a year earlier, counting both AI and non-AI sites. [Quarterly results](https://www.sec.gov/Archives/edgar/data/0001551182/000155118226000037/etn09302026exhibit99.htm)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "ผลิตอุปกรณ์ที่ช่วยส่งไฟฟ้าอย่างปลอดภัยในศูนย์ข้อมูล อาคาร และโครงข่ายไฟฟ้า รวมถึงชิ้นส่วนเครื่องบิน",
+                                          "sells":  "ยอดขายส่วนใหญ่มาจากอุปกรณ์ไฟฟ้า ได้แก่ สวิตช์เกียร์และเบรกเกอร์ที่ช่วยกระจายไฟและตัดไฟเมื่อเกิดปัญหา และระบบ UPS ซึ่งเป็นแบตเตอรี่สำรองที่จ่ายไฟต่อเมื่อไฟดับ หลังซื้อ Boyd Thermal เมื่อเดือนมีนาคม 2026 บริษัทก็ขายระบบระบายความร้อนด้วยของเหลวสำหรับชิปคอมพิวเตอร์ด้วย นอกจากนี้ยังผลิตระบบเชื้อเพลิงและระบบไฮดรอลิกของเครื่องบิน และชิ้นส่วนยานยนต์ ซึ่งบริษัทมีแผนแยกธุรกิจนี้ออกไปรวมกับ Dana [ผลประกอบการรายไตรมาส](https://www.sec.gov/Archives/edgar/data/0001551182/000155118226000037/etn09302026exhibit99.htm)",
+                                          "buyers":  "ลูกค้าคือผู้สร้างและผู้ให้บริการศูนย์ข้อมูล บริษัทไฟฟ้า ผู้รับเหมาก่อสร้าง และผู้ผลิตเครื่องบินและยานยนต์",
+                                          "money":  "รายได้ส่วนใหญ่มาจากการขายอุปกรณ์เป็นครั้ง ๆ ซึ่งลูกค้ามักสั่งล่วงหน้าหลายเดือน บริษัทยังมีรายได้จากอะไหล่และงานดูแลอุปกรณ์หลังติดตั้ง",
+                                          "ai":  "Eaton จัดหาอุปกรณ์ไฟฟ้า และตอนนี้รวมถึงระบบระบายความร้อนด้วยของเหลว ที่เซิร์ฟเวอร์ AI ต้องใช้ในศูนย์ข้อมูล ศูนย์ข้อมูลเป็นแรงขับเคลื่อนการเติบโตที่ใหญ่ที่สุดของบริษัท ในไตรมาส 3 ปี 2026 ยอดขายให้ศูนย์ข้อมูลเพิ่มขึ้นราว 65% จากปีก่อน โดยนับรวมทั้งศูนย์ข้อมูลสำหรับ AI และงานอื่น [ผลประกอบการรายไตรมาส](https://www.sec.gov/Archives/edgar/data/0001551182/000155118226000037/etn09302026exhibit99.htm)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-11T19:18:45Z"
+                           },
+                   "FCX":  {
+                               "aiLevel":  "small",
+                               "en":  {
+                                          "oneLine":  "Digs copper out of giant mines in Indonesia and the Americas, and also produces gold.",
+                                          "sells":  "Copper is its main product. It sells it as ore concentrate to smelters, as refined copper sheets to factories, and as copper rod to wire makers. It also sells gold, mostly from its Grasberg mine in Indonesia, and molybdenum, a metal added to steel to make it stronger.",
+                                          "buyers":  "Smelters buy copper concentrate to extract the metal, metal factories buy refined copper sheets to make brass, tubes and rod, and wire and cable makers buy copper rod to draw into wire. [Annual report](https://www.sec.gov/Archives/edgar/data/831259/000083125926000012/fcx-20251231.htm)",
+                                          "money":  "Freeport gets paid for each metal shipment, at prices tied to world markets. Copper is its biggest product, so profits can swing with the copper price even when it sells the same amount.",
+                                          "ai":  "Freeport sits at the very start of the chain, because its copper ends up in the wires and cables that carry power into data centers and across the grid. AI is only a small, indirect part of copper demand. Most copper goes into buildings, power grids, cars and electronics, and Freeport does not sell directly to AI companies.",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "ขุดทองแดงจากเหมืองขนาดยักษ์ในอินโดนีเซียและทวีปอเมริกา และผลิตทองคำด้วย",
+                                          "sells":  "ทองแดงเป็นสินค้าหลัก บริษัทขายทองแดงในรูปหัวแร่ให้โรงถลุง ขายเป็นแผ่นทองแดงบริสุทธิ์ให้โรงงาน และขายเป็นทองแดงเส้นให้ผู้ผลิตสายไฟ บริษัทยังขายทองคำ ซึ่งส่วนใหญ่มาจากเหมือง Grasberg ในอินโดนีเซีย และขายโมลิบดีนัม โลหะที่ใช้ผสมในเหล็กกล้าเพื่อให้แข็งแรงขึ้น",
+                                          "buyers":  "โรงถลุงซื้อหัวแร่ไปสกัดเป็นทองแดง โรงงานโลหะซื้อแผ่นทองแดงบริสุทธิ์ไปทำทองเหลือง ท่อ และทองแดงเส้น ส่วนผู้ผลิตสายไฟและสายเคเบิลซื้อทองแดงเส้นไปรีดเป็นลวด [รายงานประจำปี](https://www.sec.gov/Archives/edgar/data/831259/000083125926000012/fcx-20251231.htm)",
+                                          "money":  "Freeport ได้รับเงินจากการส่งมอบโลหะแต่ละล็อต โดยใช้ราคาอ้างอิงตลาดโลก ทองแดงเป็นสินค้าหลัก กำไรจึงแกว่งตามราคาทองแดงได้ แม้ปริมาณขายจะเท่าเดิม",
+                                          "ai":  "Freeport อยู่ต้นทางสุดของห่วงโซ่ เพราะทองแดงของบริษัทจะกลายเป็นสายไฟและสายเคเบิลที่ส่งไฟเข้าศูนย์ข้อมูลและกระจายไฟทั่วโครงข่ายไฟฟ้า AI เป็นเพียงส่วนเล็กและเป็นความต้องการทางอ้อมของทองแดง ทองแดงส่วนใหญ่ใช้ในอาคาร โครงข่ายไฟฟ้า รถยนต์ และเครื่องใช้ไฟฟ้า และ Freeport ไม่ได้ขายให้บริษัท AI โดยตรง",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+                                              "Added metal factories that buy refined copper sheets (a third of 2025 copper sales) to buyers in English and Thai."
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-11T19:18:45Z"
+                           },
+                   "FIX":  {
+                               "aiLevel":  "large",
+                               "en":  {
+                                          "oneLine":  "Installs the cooling, plumbing and electrical systems inside data centers, factories, hospitals and other large buildings.",
+                                          "sells":  "Its biggest business is mechanical work: installing heating, cooling and piping systems; the second is electrical work, wiring buildings for power. It also pre-builds sections of these systems in its own factories so crews can fit them quickly on site.",
+                                          "buyers":  "Building owners and general contractors hire it for projects such as data centers, chip factories, other factories, hospitals and schools.",
+                                          "money":  "Most revenue comes from one-off construction projects, paid as the work moves forward. Maintenance contracts and repair jobs add steadier repeat income.",
+                                          "ai":  "It works at the building stage of AI: it installs the cooling that carries heat away from servers and the wiring that powers them. Technology customers, mostly data centers plus some chip factories, made up 59% of sales in the first nine months of 2026, so this is now its largest market. [Quarterly report](https://www.sec.gov/Archives/edgar/data/1035983/000110465926118159/fix-20260930x10q.htm)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "รับติดตั้งระบบทำความเย็น ระบบประปา และระบบไฟฟ้าในศูนย์ข้อมูล โรงงาน โรงพยาบาล และอาคารขนาดใหญ่อื่น ๆ",
+                                          "sells":  "ธุรกิจที่ใหญ่ที่สุดคืองานระบบเครื่องกล ได้แก่ การติดตั้งระบบทำความร้อน ระบบทำความเย็น และระบบท่อ รองลงมาคืองานระบบไฟฟ้า หรือการเดินสายไฟในอาคาร บริษัทยังประกอบระบบบางส่วนไว้ล่วงหน้าในโรงงานของตัวเอง เพื่อให้ทีมช่างนำไปติดตั้งที่หน้างานได้เร็วขึ้น",
+                                          "buyers":  "เจ้าของอาคารและผู้รับเหมาหลักว่าจ้างบริษัทในโครงการต่าง ๆ เช่น ศูนย์ข้อมูล โรงงานผลิตชิป โรงงานอื่น ๆ โรงพยาบาล และโรงเรียน",
+                                          "money":  "รายได้ส่วนใหญ่มาจากงานก่อสร้างเป็นรายโครงการ ซึ่งได้รับเงินตามความคืบหน้าของงาน ส่วนสัญญาบำรุงรักษาและงานซ่อมช่วยสร้างรายได้ที่ต่อเนื่องและสม่ำเสมอกว่า",
+                                          "ai":  "บริษัทอยู่ในขั้นการก่อสร้างของห่วงโซ่ AI โดยติดตั้งระบบทำความเย็นที่ช่วยระบายความร้อนออกจากเซิร์ฟเวอร์ และเดินสายไฟที่จ่ายไฟให้เครื่องทำงาน กลุ่มลูกค้าเทคโนโลยี ซึ่งส่วนใหญ่เป็นศูนย์ข้อมูลและบางส่วนเป็นโรงงานผลิตชิป คิดเป็น 59% ของยอดขายในช่วงเก้าเดือนแรกของปี 2026 จึงกลายเป็นตลาดที่ใหญ่ที่สุดของบริษัทในตอนนี้ [Quarterly report](https://www.sec.gov/Archives/edgar/data/1035983/000110465926118159/fix-20260930x10q.htm)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-12T01:08:01Z"
+                           },
+                   "FPS":  {
+                               "aiLevel":  "large",
+                               "en":  {
+                                          "oneLine":  "Makes the electrical equipment that takes in power and sends it safely to machines in data centers and factories.",
+                                          "sells":  "About 70% of revenue comes from equipment built to each customer\u0027s design, such as transformers that change voltage, switchgear (large switches that cut power when something goes wrong) and units that hand out power to server racks. About 25% comes from complete systems that combine several of these pieces and arrive ready to connect. [Annual report](https://ir.forgentpower.com/sec-filings/all-sec-filings/content/0002080126-26-000035/fps-20260630.htm)",
+                                          "buyers":  "Data center builders and operators, electric utilities and industrial companies, often buying through contractors, equipment makers and electrical distributors.",
+                                          "money":  "It earns one-off revenue from equipment orders, most of them custom-made. One customer, not named, made up more than 10% of revenue in the year to June 2026, so a few large buyers matter a lot.",
+                                          "ai":  "It supplies the power equipment inside data centers that sits between the incoming power line and the servers. For example, its transformers and distribution units bring power down to the level AI server racks can use. Data centers made up about 59% of revenue in the year to June 2026, a figure that includes regular computing as well as AI. [Annual report](https://ir.forgentpower.com/sec-filings/all-sec-filings/content/0002080126-26-000035/fps-20260630.htm)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "ผลิตอุปกรณ์ไฟฟ้าที่รับไฟเข้ามาแล้วจ่ายต่อให้เครื่องจักรในศูนย์ข้อมูลและโรงงานอย่างปลอดภัย",
+                                          "sells":  "ราว 70% ของรายได้มาจากอุปกรณ์ที่ผลิตตามแบบของลูกค้าแต่ละราย เช่น หม้อแปลงที่ใช้ปรับแรงดันไฟฟ้า สวิตช์เกียร์ (สวิตช์ขนาดใหญ่ที่ตัดไฟเมื่อระบบขัดข้อง) และชุดจ่ายไฟที่กระจายไฟไปยังตู้เซิร์ฟเวอร์ อีกราว 25% มาจากระบบครบชุดที่รวมอุปกรณ์หลายชิ้นไว้ด้วยกันและส่งถึงมือลูกค้าพร้อมต่อใช้งาน [Annual report](https://ir.forgentpower.com/sec-filings/all-sec-filings/content/0002080126-26-000035/fps-20260630.htm)",
+                                          "buyers":  "ผู้สร้างและผู้ให้บริการศูนย์ข้อมูล การไฟฟ้า และบริษัทอุตสาหกรรม ซึ่งมักสั่งซื้อผ่านผู้รับเหมา ผู้ผลิตอุปกรณ์ และผู้จัดจำหน่ายอุปกรณ์ไฟฟ้า",
+                                          "money":  "รายได้มาจากการขายอุปกรณ์ตามคำสั่งซื้อเป็นครั้ง ๆ ซึ่งส่วนใหญ่ผลิตตามสั่ง ในปีบัญชีสิ้นสุดเดือนมิถุนายน 2026 มีลูกค้ารายหนึ่งที่ไม่เปิดเผยชื่อสร้างรายได้เกิน 10% ของรายได้ทั้งหมด แสดงว่าลูกค้ารายใหญ่ไม่กี่รายมีผลต่อบริษัทมาก",
+                                          "ai":  "บริษัทผลิตอุปกรณ์ไฟฟ้าภายในศูนย์ข้อมูลที่อยู่ระหว่างสายไฟที่เข้ามากับตัวเซิร์ฟเวอร์ ตัวอย่างเช่น หม้อแปลงและชุดจ่ายไฟของบริษัทช่วยลดแรงดันไฟให้อยู่ในระดับที่ตู้เซิร์ฟเวอร์ AI ใช้งานได้ ศูนย์ข้อมูลคิดเป็นราว 59% ของรายได้ในปีบัญชีสิ้นสุดเดือนมิถุนายน 2026 โดยตัวเลขนี้รวมทั้งงานประมวลผลทั่วไปและงาน AI [Annual report](https://ir.forgentpower.com/sec-filings/all-sec-filings/content/0002080126-26-000035/fps-20260630.htm)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-12T01:08:01Z"
+                           },
+                   "GEV":  {
+                               "aiLevel":  "part",
+                               "en":  {
+                                          "oneLine":  "Makes machines that generate electricity and equipment that carries it from power plants to users.",
+                                          "sells":  "Its largest business is gas turbines (giant engines that spin generators to make electricity), plus servicing gas, nuclear and hydroelectric plants. It also makes grid equipment such as transformers, which change voltage so power can travel long distances, and wind turbines.",
+                                          "buyers":  "Electric utilities such as Duke Energy, independent power producers and data center developers buy its equipment and services. [Duke Energy agreement](https://www.gevernova.com/news/print/pdf/node/143818)",
+                                          "money":  "It earns money once when it sells a machine, then keeps earning for years, sometimes decades, from spare parts, repairs and long service contracts.",
+                                          "ai":  "It supplies the power-generation and grid equipment that AI data centers need for electricity. AI is a fast-growing source of orders, but it is one part of a much wider business that also serves utilities and wind farms. For example, Crusoe ordered 29 gas turbines, nearly 1 gigawatt of power, for its AI data centers. [Crusoe order](https://www.gevernova.com/news/press-releases/ge-vernova-crusoe-announce-major-29-unit-aeroderivative-gas-turbine-deliver-ai-data-centers)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "ผลิตเครื่องจักรสำหรับผลิตไฟฟ้า และอุปกรณ์ที่ส่งไฟจากโรงไฟฟ้าไปถึงผู้ใช้",
+                                          "sells":  "ธุรกิจที่ใหญ่ที่สุดคือกังหันก๊าซ (เครื่องยนต์ขนาดยักษ์ที่หมุนเครื่องกำเนิดไฟฟ้าเพื่อผลิตไฟ) รวมถึงงานบริการดูแลโรงไฟฟ้าก๊าซ โรงไฟฟ้านิวเคลียร์ และโรงไฟฟ้าพลังน้ำ นอกจากนี้ยังผลิตอุปกรณ์โครงข่ายไฟฟ้า เช่น หม้อแปลงที่ปรับแรงดันเพื่อให้ส่งไฟได้ไกล และผลิตกังหันลม",
+                                          "buyers":  "ผู้ซื้ออุปกรณ์และบริการมีทั้งบริษัทไฟฟ้าอย่าง Duke Energy ผู้ผลิตไฟฟ้าอิสระ และผู้พัฒนาศูนย์ข้อมูล [Duke Energy agreement](https://www.gevernova.com/news/print/pdf/node/143818)",
+                                          "money":  "บริษัทได้รายได้ครั้งแรกเมื่อขายเครื่องจักร จากนั้นยังมีรายได้ต่อเนื่องไปอีกหลายปีหรือหลายสิบปี จากการขายอะไหล่ งานซ่อม และสัญญาบริการระยะยาว",
+                                          "ai":  "บริษัทจัดหาอุปกรณ์ผลิตไฟฟ้าและอุปกรณ์โครงข่ายที่ศูนย์ข้อมูล AI ต้องใช้เพื่อให้มีไฟฟ้าเพียงพอ AI เป็นแหล่งคำสั่งซื้อที่โตเร็ว แต่เป็นเพียงส่วนหนึ่งของธุรกิจที่กว้างกว่ามาก ซึ่งยังให้บริการบริษัทไฟฟ้าและฟาร์มกังหันลมด้วย ตัวอย่างเช่น Crusoe สั่งกังหันก๊าซ 29 เครื่อง กำลังผลิตรวมเกือบ 1 กิกะวัตต์ เพื่อจ่ายไฟให้ศูนย์ข้อมูล AI ของตน [Crusoe order](https://www.gevernova.com/news/press-releases/ge-vernova-crusoe-announce-major-29-unit-aeroderivative-gas-turbine-deliver-ai-data-centers)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+                                              "Clarified in ai that GE Vernova supplies power-generation equipment rather than whole power plants."
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-12T01:08:01Z"
+                           },
+                   "GNRC":  {
+                                "aiLevel":  "part",
+                                "en":  {
+                                           "oneLine":  "Makes generators and batteries that keep homes, businesses and data centers running when the power goes out.",
+                                           "sells":  "Its biggest product is home standby generators, which switch on by themselves during a power cut; it also sells portable generators. For businesses and data centers it sells large backup generators, plus batteries that store electricity for later use.",
+                                           "buyers":  "Homeowners buy through dealers and retailers, while businesses, telecom companies and data center operators such as Amazon buy larger systems. [Quarterly results](https://investors.generac.com/news-releases/news-release-details/generac-reports-third-quarter-2026-results)",
+                                           "money":  "Most revenue comes from one-off equipment sales, with extra income from spare parts and extended warranties. Home generator sales often jump after big storms and outages, so this part of the business can be uneven.",
+                                           "ai":  "Its large backup generators keep AI servers running when the grid fails. Data centers are the fastest-growing part of its business sales, helped by a long-term agreement to supply backup generators for Amazon data centers, but home generators are still its largest business. [Quarterly results](https://investors.generac.com/news-releases/news-release-details/generac-reports-third-quarter-2026-results)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ผลิตเครื่องปั่นไฟและแบตเตอรี่ที่ช่วยให้บ้าน ธุรกิจ และศูนย์ข้อมูลยังมีไฟใช้เมื่อไฟดับ",
+                                           "sells":  "สินค้าหลักคือเครื่องปั่นไฟสำรองประจำบ้านที่ทำงานเองอัตโนมัติเมื่อไฟดับ และยังขายเครื่องปั่นไฟแบบพกพา สำหรับธุรกิจและศูนย์ข้อมูล บริษัทขายเครื่องปั่นไฟสำรองขนาดใหญ่ รวมถึงแบตเตอรี่ที่เก็บไฟไว้ใช้ภายหลัง",
+                                           "buyers":  "เจ้าของบ้านซื้อผ่านตัวแทนจำหน่ายและร้านค้าปลีก ส่วนระบบขนาดใหญ่มีผู้ซื้อเป็นภาคธุรกิจ บริษัทโทรคมนาคม และผู้ให้บริการศูนย์ข้อมูลอย่าง Amazon [Quarterly results](https://investors.generac.com/news-releases/news-release-details/generac-reports-third-quarter-2026-results)",
+                                           "money":  "รายได้ส่วนใหญ่มาจากการขายอุปกรณ์เป็นครั้ง ๆ และมีรายได้เสริมจากอะไหล่และการรับประกันแบบขยายเวลา ยอดขายเครื่องปั่นไฟสำหรับบ้านมักพุ่งขึ้นหลังเกิดพายุใหญ่และไฟดับเป็นวงกว้าง รายได้ส่วนนี้จึงขึ้นลงไม่สม่ำเสมอ",
+                                           "ai":  "เครื่องปั่นไฟสำรองขนาดใหญ่ของบริษัทช่วยให้เซิร์ฟเวอร์ AI ทำงานต่อได้เมื่อไฟจากโครงข่ายดับ ศูนย์ข้อมูลเป็นส่วนที่โตเร็วที่สุดของยอดขายฝั่งลูกค้าธุรกิจ โดยมีแรงหนุนจากสัญญาระยะยาวในการจัดหาเครื่องปั่นไฟสำรองให้ศูนย์ข้อมูลของ Amazon แต่เครื่องปั่นไฟสำหรับบ้านยังเป็นธุรกิจที่ใหญ่ที่สุดของบริษัท [Quarterly results](https://investors.generac.com/news-releases/news-release-details/generac-reports-third-quarter-2026-results)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Changed Generac\u0027s Amazon supply deal from \u0027seven-year\u0027 to \u0027long-term\u0027 in English and Thai because seven years is the stock warrant expiration term rather than the supply contract length stated in the cited Q3 2026 release."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T01:08:01Z"
+                            },
+                   "HUBB":  {
+                                "aiLevel":  "part",
+                                "en":  {
+                                           "oneLine":  "Makes the parts that connect power lines and deliver electricity safely inside buildings.",
+                                           "sells":  "Its largest business sells grid parts to power companies: connectors that join power lines, insulators that stop electricity leaking into poles, and meters that measure usage. Its second business sells electrical products for buildings, factories and data centers, such as plugs, outlets and heavy-duty power connectors.",
+                                           "buyers":  "Electric utilities, electrical distributors, equipment makers and contractors buy its products for grids, factories, buildings and data centers.",
+                                           "money":  "It earns most of its money from selling parts for new projects, repairs and upgrades. Its ten largest customers made up about 42% of 2025 sales. [Annual report](https://investor.hubbell.com/ar2025/docs/HUBB031_2026_Form_10-K_Bookmarked.pdf)",
+                                           "ai":  "It supplies the plugs, connectors and power distribution units that carry electricity to server racks. For example, its PowerGain line, launched in late 2025, delivers high power to AI server racks without hard wiring. Data centers are a fast-growing market, but grid equipment for utilities is still its largest business. [PowerGain](https://www.hubbell.com/wiringdevice-kellems/en/news/wdk-powergain-ready-power-for-ai-and-high-performance-computing-workloads)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ผลิตชิ้นส่วนที่ใช้เชื่อมสายไฟฟ้า และจ่ายไฟภายในอาคารอย่างปลอดภัย",
+                                           "sells":  "ธุรกิจที่ใหญ่ที่สุดคือการขายชิ้นส่วนโครงข่ายไฟฟ้าให้การไฟฟ้า ได้แก่ ขั้วต่อสำหรับเชื่อมสายไฟ ลูกถ้วยฉนวนที่กันไม่ให้ไฟรั่วลงเสา และมิเตอร์วัดการใช้ไฟ ธุรกิจรองลงมาคือผลิตภัณฑ์ไฟฟ้าสำหรับอาคาร โรงงาน และศูนย์ข้อมูล เช่น ปลั๊ก เต้ารับ และหัวต่อไฟฟ้ากำลังสูง",
+                                           "buyers":  "การไฟฟ้า ผู้จัดจำหน่ายอุปกรณ์ไฟฟ้า ผู้ผลิตอุปกรณ์ และผู้รับเหมา ซื้อสินค้าไปใช้ในโครงข่ายไฟฟ้า โรงงาน อาคาร และศูนย์ข้อมูล",
+                                           "money":  "รายได้หลักมาจากการขายชิ้นส่วนสำหรับโครงการใหม่ งานซ่อม และงานปรับปรุงระบบ ลูกค้ารายใหญ่ที่สุด 10 รายรวมกันคิดเป็นราว 42% ของยอดขายปี 2025 [Annual report](https://investor.hubbell.com/ar2025/docs/HUBB031_2026_Form_10-K_Bookmarked.pdf)",
+                                           "ai":  "บริษัทผลิตปลั๊ก หัวต่อ และชุดจ่ายไฟที่ส่งไฟฟ้าไปยังตู้เซิร์ฟเวอร์ ตัวอย่างเช่น ผลิตภัณฑ์กลุ่ม PowerGain ที่เปิดตัวช่วงปลายปี 2025 ใช้จ่ายไฟกำลังสูงให้ตู้เซิร์ฟเวอร์ AI โดยไม่ต้องเดินสายแบบติดตาย ศูนย์ข้อมูลเป็นตลาดที่โตเร็ว แต่อุปกรณ์โครงข่ายสำหรับการไฟฟ้ายังเป็นธุรกิจที่ใหญ่ที่สุดของบริษัท [PowerGain](https://www.hubbell.com/wiringdevice-kellems/en/news/wdk-powergain-ready-power-for-ai-and-high-performance-computing-workloads)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Changed Hubbell\u0027s Thai oneLine from \u0027สายไฟฟ้าแรงสูง\u0027 (high-voltage power lines) to \u0027สายไฟฟ้า\u0027 (power lines) to match the English and cover both distribution and transmission lines."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T01:08:01Z"
+                            },
+                   "JCI":  {
+                               "aiLevel":  "part",
+                               "en":  {
+                                          "oneLine":  "Johnson Controls makes and maintains systems that cool large buildings, control their temperature and protect them from fire.",
+                                          "sells":  "YORK chillers: big machines that chill water, which then carries heat out of a building. It also sells heating and ventilation equipment, controls that adjust a building\u0027s temperature automatically, fire and security systems, and the service work that keeps all of these running.",
+                                          "buyers":  "Data-center operators, hospitals, universities, factories, offices and government agencies.",
+                                          "money":  "Customers pay once for equipment and installation when they build or upgrade a site. Service and maintenance work made up 31% of sales in fiscal 2026 and brings repeat income over the equipment\u0027s life. [Annual report](https://www.sec.gov/Archives/edgar/data/833444/000083344426000108/jci-20260930.htm)",
+                                          "ai":  "Johnson Controls supplies cooling to data centers, where AI chips give off a lot of heat. Data centers are a fast-growing part of a much bigger building business, and their demand drove a sharp rise in new orders in fiscal 2026. One example is its YORK YDAM chiller, built for data centers with several floors and little roof space, with shipments planned from late 2026. [YORK YDAM](https://www.johnsoncontrols.com/building-insights/2026/thought-leadership/vertical-cooling-smaller-footprint-york-ydam)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "Johnson Controls ผลิตและดูแลระบบที่ทำความเย็น ควบคุมอุณหภูมิ และป้องกันอัคคีภัยให้อาคารขนาดใหญ่",
+                                          "sells":  "สินค้าหลักคือเครื่องทำน้ำเย็น YORK ซึ่งเป็นเครื่องจักรขนาดใหญ่ที่ทำให้น้ำเย็นลง แล้วใช้น้ำเย็นนั้นพาความร้อนออกจากอาคาร บริษัทยังขายอุปกรณ์ทำความร้อนและระบายอากาศ ระบบที่ปรับอุณหภูมิในอาคารโดยอัตโนมัติ ระบบป้องกันอัคคีภัยและรักษาความปลอดภัย รวมถึงงานบริการดูแลให้ระบบทั้งหมดทำงานได้ตามปกติ",
+                                          "buyers":  "ลูกค้ามีทั้งผู้ให้บริการศูนย์ข้อมูล โรงพยาบาล มหาวิทยาลัย โรงงาน อาคารสำนักงาน และหน่วยงานรัฐ",
+                                          "money":  "ลูกค้าจ่ายค่าอุปกรณ์และค่าติดตั้งครั้งเดียวเมื่อสร้างหรือปรับปรุงอาคาร ส่วนงานบริการและบำรุงรักษาคิดเป็น 31% ของยอดขายในปีงบประมาณ 2026 และสร้างรายได้ต่อเนื่องตลอดอายุการใช้งานของอุปกรณ์ [รายงานประจำปี](https://www.sec.gov/Archives/edgar/data/833444/000083344426000108/jci-20260930.htm)",
+                                          "ai":  "Johnson Controls จัดหาระบบทำความเย็นให้ศูนย์ข้อมูล ซึ่งมีชิป AI ที่ปล่อยความร้อนสูง ธุรกิจศูนย์ข้อมูลเติบโตเร็ว แต่ยังเป็นเพียงส่วนหนึ่งของธุรกิจระบบอาคารที่ใหญ่กว่ามาก และความต้องการจากศูนย์ข้อมูลทำให้คำสั่งซื้อใหม่เพิ่มขึ้นมากในปีงบประมาณ 2026 ตัวอย่างคือเครื่องทำน้ำเย็น YORK YDAM ที่ออกแบบมาสำหรับศูนย์ข้อมูลหลายชั้นซึ่งมีพื้นที่บนหลังคาน้อย โดยมีแผนเริ่มส่งมอบตั้งแต่ปลายปี 2026 [YORK YDAM](https://www.johnsoncontrols.com/building-insights/2026/thought-leadership/vertical-cooling-smaller-footprint-york-ydam)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-12T01:19:03Z"
+                           },
+                   "MOD":  {
+                               "aiLevel":  "large",
+                               "en":  {
+                                          "oneLine":  "Modexus Solutions, formerly Modine, makes equipment that keeps data centers cool and heats and cools commercial buildings.",
+                                          "sells":  "Data-center cooling: chillers (machines that chill water), air handlers that push cool air through server rooms, and units that pump cooling liquid to servers. It also sells heating, ventilation and refrigeration equipment for commercial buildings.",
+                                          "buyers":  "Large North American cloud companies and other data-center operators buy its cooling systems, while building contractors and equipment makers buy its commercial products.",
+                                          "money":  "Most revenue comes from one-off equipment orders, and much of its growth comes from big data-center projects for large cloud companies. In December 2026 Samsung Electronics agreed to buy the company for about $14.5 billion in cash; the deal needs shareholder and regulator approval and is expected to close in mid-2027. [Samsung announcement](https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth)",
+                                          "ai":  "Modexus supplies cooling equipment to data centers, where AI servers run very hot. Since it spun off its vehicle and industrial parts business in October 2026, data centers have been its biggest business, about 60% of the remaining sales, and data-center sales grew 95% from a year earlier in the quarter to September 2026. For example, its cooling units pump liquid through server racks to carry heat away from tightly packed chips. [Quarterly results](https://investors.modine.com/news/news-details/2026/Modine-Reports-Second-Quarter-Fiscal-2027-Results/default.aspx)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "Modexus Solutions หรือชื่อเดิมคือ Modine ผลิตอุปกรณ์ระบายความร้อนให้ศูนย์ข้อมูล และระบบทำความร้อนและความเย็นให้อาคารพาณิชย์",
+                                          "sells":  "สินค้าหลักคือระบบระบายความร้อนสำหรับศูนย์ข้อมูล ได้แก่ เครื่องทำน้ำเย็น เครื่องส่งลมเย็นไปทั่วห้องเซิร์ฟเวอร์ และชุดปั๊มที่ส่งน้ำยาหล่อเย็นไปยังเซิร์ฟเวอร์ นอกจากนี้บริษัทยังขายอุปกรณ์ทำความร้อน ระบายอากาศ และทำความเย็นสำหรับอาคารพาณิชย์",
+                                          "buyers":  "บริษัทคลาวด์รายใหญ่ในอเมริกาเหนือและผู้ให้บริการศูนย์ข้อมูลรายอื่นซื้อระบบระบายความร้อน ส่วนผู้รับเหมางานอาคารและผู้ผลิตอุปกรณ์ซื้อสินค้าสำหรับอาคารพาณิชย์",
+                                          "money":  "รายได้ส่วนใหญ่มาจากคำสั่งซื้ออุปกรณ์แบบครั้งต่อครั้ง และการเติบโตส่วนใหญ่มาจากโครงการศูนย์ข้อมูลขนาดใหญ่ของบริษัทคลาวด์รายใหญ่ ในเดือนธันวาคม 2026 Samsung Electronics ตกลงซื้อกิจการด้วยเงินสดราว 14,500 ล้านดอลลาร์ ดีลนี้ยังต้องได้รับอนุมัติจากผู้ถือหุ้นและหน่วยงานกำกับ และคาดว่าจะแล้วเสร็จกลางปี 2027 [ประกาศของ Samsung](https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth)",
+                                          "ai":  "Modexus จัดหาอุปกรณ์ระบายความร้อนให้ศูนย์ข้อมูล ซึ่งมีเซิร์ฟเวอร์ AI ที่ร้อนจัด หลังแยกธุรกิจชิ้นส่วนสำหรับยานยนต์และอุตสาหกรรมออกไปในเดือนตุลาคม 2026 ธุรกิจศูนย์ข้อมูลก็กลายเป็นธุรกิจใหญ่ที่สุด คิดเป็นราว 60% ของยอดขายที่เหลืออยู่ และยอดขายกลุ่มศูนย์ข้อมูลในไตรมาสสิ้นสุดเดือนกันยายน 2026 โต 95% จากปีก่อน ตัวอย่างสินค้าคือชุดปั๊มที่ส่งน้ำยาหล่อเย็นผ่านตู้เซิร์ฟเวอร์ เพื่อพาความร้อนออกจากชิปที่ติดตั้งอยู่อย่างหนาแน่น [ผลประกอบการรายไตรมาส](https://investors.modine.com/news/news-details/2026/Modine-Reports-Second-Quarter-Fiscal-2027-Results/default.aspx)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-12T01:19:03Z"
+                           },
+                   "NEE":  {
+                               "aiLevel":  "small",
+                               "en":  {
+                                          "oneLine":  "NextEra Energy supplies electricity in Florida and builds power plants that sell electricity to utilities and big companies.",
+                                          "sells":  "Florida Power \u0026 Light (FPL): delivers electricity to homes and businesses in Florida over its own power lines. NextEra Energy Resources: sells power from wind, solar, gas and nuclear plants, and builds large batteries that store electricity for later use.",
+                                          "buyers":  "Florida households and businesses pay FPL bills, while other utilities and large companies such as Google sign long-term power contracts with NextEra Energy Resources.",
+                                          "money":  "FPL, the larger part of the business, charges prices approved by Florida regulators, which gives steady and predictable income. NextEra Energy Resources sells electricity mostly under long-term contracts that fix prices for many years.",
+                                          "ai":  "NextEra sells electricity, which data centers need to run AI, but AI is still a small part of its business today. Tech companies are signing long-term deals for future power. For example, Google agreed to buy electricity for 25 years from the Duane Arnold nuclear plant in Iowa, which NextEra plans to restart by early 2029 if approvals come through. [NextEra announcement](https://www.investor.nexteraenergy.com/news-and-events/news-releases/2025/10-27-2025-203948689)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "NextEra Energy จ่ายไฟฟ้าให้ผู้ใช้ในรัฐฟลอริดา และสร้างโรงไฟฟ้าเพื่อขายไฟให้บริษัทไฟฟ้าอื่นและบริษัทขนาดใหญ่",
+                                          "sells":  "Florida Power \u0026 Light (FPL) จ่ายไฟให้บ้านเรือนและธุรกิจในฟลอริดาผ่านสายส่งของตัวเอง ส่วน NextEra Energy Resources ขายไฟจากโรงไฟฟ้าพลังงานลม แสงอาทิตย์ ก๊าซธรรมชาติ และนิวเคลียร์ รวมถึงสร้างระบบแบตเตอรี่ขนาดใหญ่ที่เก็บไฟไว้ใช้ภายหลัง",
+                                          "buyers":  "ครัวเรือนและธุรกิจในฟลอริดาจ่ายค่าไฟให้ FPL ส่วนบริษัทไฟฟ้าอื่นและบริษัทขนาดใหญ่อย่าง Google ทำสัญญาซื้อไฟระยะยาวกับ NextEra Energy Resources",
+                                          "money":  "FPL ซึ่งเป็นธุรกิจส่วนที่ใหญ่กว่า เรียกเก็บค่าไฟตามอัตราที่หน่วยงานกำกับของรัฐฟลอริดาอนุมัติ ทำให้มีรายได้สม่ำเสมอและคาดการณ์ได้ ส่วน NextEra Energy Resources ขายไฟฟ้าโดยส่วนใหญ่ผ่านสัญญาระยะยาวที่กำหนดราคาไว้ล่วงหน้าหลายปี",
+                                          "ai":  "NextEra ขายไฟฟ้า ซึ่งศูนย์ข้อมูลต้องใช้ในการประมวลผล AI แต่ปัจจุบัน AI ยังเป็นสัดส่วนเล็กในธุรกิจ บริษัทเทคโนโลยีเริ่มทำสัญญาซื้อไฟล่วงหน้าระยะยาว ตัวอย่างคือ Google ที่ตกลงซื้อไฟเป็นเวลา 25 ปีจากโรงไฟฟ้านิวเคลียร์ Duane Arnold ในรัฐไอโอวา ซึ่ง NextEra วางแผนกลับมาเดินเครื่องภายในต้นปี 2029 หากได้รับอนุมัติ [ประกาศของ NextEra](https://www.investor.nexteraenergy.com/news-and-events/news-releases/2025/10-27-2025-203948689)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-12T01:19:03Z"
+                           },
+                   "NRG":  {
+                               "aiLevel":  "small",
+                               "en":  {
+                                          "oneLine":  "NRG Energy sells electricity and gas to homes and businesses, runs power plants, and monitors home security systems.",
+                                          "sells":  "Electricity and natural gas plans for homes and businesses, under brands such as Reliant and Direct Energy. Power from its own plants, sold to other buyers in wholesale markets. Vivint: connected cameras, alarms and home security monitoring.",
+                                          "buyers":  "Households, businesses, factories and wholesale power buyers pay for its energy, while homeowners subscribe to Vivint.",
+                                          "money":  "Energy customers pay monthly for what they use, and in some markets NRG is also paid to keep power plants ready for times of high demand. Vivint earns money from equipment sales and monthly monitoring fees. [Quarterly report](https://www.sec.gov/Archives/edgar/data/1013871/000101387126000025/nrg-20260930.htm)",
+                                          "ai":  "NRG\u0027s link to AI is selling power to data centers, still a small part of its business today. It has agreed the main terms to build a 1.2-gigawatt gas power plant in Texas, enough for hundreds of thousands of homes, for an unnamed large cloud and AI company. The plant is targeted to start in late 2029. [Utility Dive](https://www.utilitydive.com/news/nrg-nears-12-gw-hyperscaler-deal-amid-Texas-data-center-pause/827212/)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "NRG Energy ขายไฟฟ้าและก๊าซให้บ้านเรือนและธุรกิจ เดินเครื่องโรงไฟฟ้า และให้บริการเฝ้าระวังภัยในบ้าน",
+                                          "sells":  "บริษัทขายแพ็กเกจไฟฟ้าและก๊าซธรรมชาติให้บ้านเรือนและธุรกิจภายใต้แบรนด์อย่าง Reliant และ Direct Energy ขายไฟจากโรงไฟฟ้าของตัวเองให้ผู้ซื้อในตลาดค้าส่ง และมี Vivint ที่ขายกล้องและสัญญาณกันขโมยที่เชื่อมต่ออินเทอร์เน็ต พร้อมบริการเฝ้าระวังภัยในบ้าน",
+                                          "buyers":  "ครัวเรือน ธุรกิจ โรงงาน และผู้ซื้อไฟในตลาดค้าส่งจ่ายค่าพลังงานให้ NRG ส่วนเจ้าของบ้านสมัครเป็นสมาชิกบริการของ Vivint",
+                                          "money":  "ลูกค้าพลังงานจ่ายเงินรายเดือนตามปริมาณที่ใช้ และในบางตลาด NRG ยังได้รับค่าตอบแทนจากการเตรียมโรงไฟฟ้าให้พร้อมจ่ายไฟในช่วงที่ความต้องการสูง ส่วน Vivint มีรายได้จากการขายอุปกรณ์และค่าบริการเฝ้าระวังรายเดือน [รายงานรายไตรมาส](https://www.sec.gov/Archives/edgar/data/1013871/000101387126000025/nrg-20260930.htm)",
+                                          "ai":  "ความเชื่อมโยงกับ AI ของ NRG คือการขายไฟให้ศูนย์ข้อมูล ซึ่งปัจจุบันยังเป็นส่วนเล็กของธุรกิจ บริษัทตกลงเงื่อนไขหลักแล้วในการสร้างโรงไฟฟ้าก๊าซขนาด 1.2 กิกะวัตต์ในรัฐเท็กซัส ซึ่งเพียงพอสำหรับบ้านหลายแสนหลัง ให้บริษัทคลาวด์และ AI รายใหญ่ที่ไม่เปิดเผยชื่อ โดยตั้งเป้าเริ่มเดินเครื่องปลายปี 2029 [Utility Dive](https://www.utilitydive.com/news/nrg-nears-12-gw-hyperscaler-deal-amid-Texas-data-center-pause/827212/)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-12T01:19:03Z"
+                           },
+                   "NVT":  {
+                               "aiLevel":  "large",
+                               "en":  {
+                                          "oneLine":  "nVent makes metal cabinets that protect electrical gear, plus power and liquid-cooling equipment for data centers.",
+                                          "sells":  "Enclosures: metal cabinets that protect electrical equipment. Electrical connections: parts that join and ground cables. For data centers, it sells racks that hold servers, equipment that distributes power, and liquid-cooling units that carry heat away from chips.",
+                                          "buyers":  "Electrical distributors, contractors, equipment makers, utilities and companies that build or run data centers.",
+                                          "money":  "Most revenue comes from one-off equipment sales, either through distributors or directly to customers. Sales rose 44% from a year earlier in the third quarter of 2026, helped by new products and data-center demand. [Quarterly results](https://www.sec.gov/Archives/edgar/data/1720635/000162828026068391/q32026nvtpressrelease.htm)",
+                                          "ai":  "nVent supplies power and cooling equipment to data centers, where tightly packed AI chips use a lot of electricity and get very hot. Data centers are a major source of its growth. For example, it makes liquid-cooling units that pump coolant through server racks, has installed more than four gigawatts of this cooling, and plans to start production at a new factory in Blaine, Minnesota, in 2027. [SC26 press release](https://investors.nvent.com/press-releases/press-release-details/2026/nVent-Features-Expanded-Liquid-Cooling-and-Power-Portfolio-at-SC26/default.aspx)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "nVent ผลิตตู้โลหะที่ปกป้องอุปกรณ์ไฟฟ้า รวมถึงอุปกรณ์จ่ายไฟและระบายความร้อนด้วยของเหลวสำหรับศูนย์ข้อมูล",
+                                          "sells":  "สินค้าหลักคือตู้โลหะสำหรับปกป้องอุปกรณ์ไฟฟ้า และชิ้นส่วนสำหรับต่อสายไฟและสายดิน สำหรับศูนย์ข้อมูล บริษัทขายตู้แร็กสำหรับติดตั้งเซิร์ฟเวอร์ อุปกรณ์กระจายไฟ และชุดระบายความร้อนด้วยของเหลวที่พาความร้อนออกจากชิป",
+                                          "buyers":  "ผู้ซื้อได้แก่ผู้จัดจำหน่ายอุปกรณ์ไฟฟ้า ผู้รับเหมา ผู้ผลิตอุปกรณ์ บริษัทไฟฟ้า และบริษัทที่สร้างหรือดำเนินงานศูนย์ข้อมูล",
+                                          "money":  "รายได้ส่วนใหญ่มาจากการขายอุปกรณ์แบบครั้งต่อครั้ง ทั้งผ่านผู้จัดจำหน่ายและขายตรงให้ลูกค้า ยอดขายไตรมาส 3 ปี 2026 เพิ่มขึ้น 44% จากปีก่อน โดยได้แรงหนุนจากสินค้าใหม่และความต้องการจากศูนย์ข้อมูล [ผลประกอบการรายไตรมาส](https://www.sec.gov/Archives/edgar/data/1720635/000162828026068391/q32026nvtpressrelease.htm)",
+                                          "ai":  "nVent จัดหาอุปกรณ์จ่ายไฟและระบายความร้อนให้ศูนย์ข้อมูล ซึ่งชิป AI ที่ติดตั้งอย่างหนาแน่นใช้ไฟมากและร้อนจัด ศูนย์ข้อมูลจึงเป็นแหล่งการเติบโตสำคัญของบริษัท ตัวอย่างคือชุดระบายความร้อนที่ปั๊มน้ำยาหล่อเย็นผ่านตู้เซิร์ฟเวอร์ ซึ่งบริษัทติดตั้งไปแล้วรวมกว่า 4 กิกะวัตต์ และวางแผนเริ่มผลิตที่โรงงานแห่งใหม่ในเมือง Blaine รัฐมินนิโซตาในปี 2027 [ข่าวประชาสัมพันธ์ SC26](https://investors.nvent.com/press-releases/press-release-details/2026/nVent-Features-Expanded-Liquid-Cooling-and-Power-Portfolio-at-SC26/default.aspx)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+                                              "Updated installed liquid-cooling capacity from more than two gigawatts to more than four gigawatts using nVent\u0027s November 2026 SC26 press release."
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-12T01:19:03Z"
+                           },
+                   "OKLO":  {
+                                "aiLevel":  "small",
+                                "en":  {
+                                           "oneLine":  "Plans to build small nuclear power plants that sell electricity to data centers and factories.",
+                                           "sells":  "Today Oklo earns money from engineering advice and making parts, through companies it bought in 2026. Its main project is Aurora, a small nuclear power plant, plus a way to recycle used nuclear fuel into new fuel.",
+                                           "buyers":  "Industrial and energy companies pay for its engineering and manufacturing work, while tech companies such as Meta have signed up as future buyers of its electricity.",
+                                           "money":  "Sales are still small: about $3.1 million in the first nine months of 2026, and the company is losing money. The plan is to own its plants and sell electricity under long-term contracts. [Quarterly filing](https://www.sec.gov/Archives/edgar/data/1849056/000162828026071319/oklo-20260930.htm)",
+                                           "ai":  "Oklo wants to supply power to AI data centers, which need large amounts of steady electricity around the clock. No Aurora plant is running yet, so AI brings in no revenue yet. In January 2026, Meta agreed to pay in advance for power from a planned 1.2-gigawatt Oklo power campus in Pike County, Ohio, which would serve Meta\u0027s data centers. [Quarterly filing](https://www.sec.gov/Archives/edgar/data/1849056/000162828026071319/oklo-20260930.htm)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "วางแผนสร้างโรงไฟฟ้านิวเคลียร์ขนาดเล็ก เพื่อขายไฟให้ศูนย์ข้อมูลและโรงงาน",
+                                           "sells":  "ปัจจุบัน Oklo มีรายได้จากงานที่ปรึกษาด้านวิศวกรรมและการผลิตชิ้นส่วน ผ่านบริษัทที่ซื้อกิจการมาในปี 2026 โครงการหลักของบริษัทคือ Aurora ซึ่งเป็นโรงไฟฟ้านิวเคลียร์ขนาดเล็ก รวมถึงเทคโนโลยีนำเชื้อเพลิงนิวเคลียร์ที่ใช้แล้วกลับมาทำเป็นเชื้อเพลิงใหม่",
+                                           "buyers":  "บริษัทอุตสาหกรรมและบริษัทพลังงานจ้าง Oklo ทำงานวิศวกรรมและผลิตชิ้นส่วน ส่วนบริษัทเทคโนโลยีอย่าง Meta ได้ตกลงเป็นผู้ซื้อไฟฟ้าของบริษัทในอนาคตแล้ว",
+                                           "money":  "รายได้ยังน้อย โดยอยู่ที่ราว 3.1 ล้านดอลลาร์สหรัฐในเก้าเดือนแรกของปี 2026 และบริษัทยังขาดทุน แผนระยะยาวคือเป็นเจ้าของโรงไฟฟ้าเองและขายไฟตามสัญญาระยะยาว [Quarterly filing](https://www.sec.gov/Archives/edgar/data/1849056/000162828026071319/oklo-20260930.htm)",
+                                           "ai":  "Oklo ต้องการเป็นผู้จ่ายไฟให้ศูนย์ข้อมูล AI ซึ่งต้องใช้ไฟปริมาณมากและสม่ำเสมอตลอดเวลา แต่ยังไม่มีโรงไฟฟ้า Aurora ที่เดินเครื่องได้ จึงยังไม่มีรายได้จาก AI ในเดือนมกราคม 2026 Meta ตกลงจ่ายเงินล่วงหน้าค่าไฟจากโครงการโรงไฟฟ้าขนาด 1.2 กิกะวัตต์ที่ Oklo วางแผนสร้างในเขต Pike County รัฐโอไฮโอ เพื่อป้อนไฟให้ศูนย์ข้อมูลของ Meta [Quarterly filing](https://www.sec.gov/Archives/edgar/data/1849056/000162828026071319/oklo-20260930.htm)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Changed aiLevel from part to small because Oklo has no operating reactors and no AI revenue yet.",
+                                               "Clarified in English ai that AI brings in no revenue yet rather than no money, since Meta has already started prepayment funding toward fuel and the Thai text already says revenue."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T01:30:39Z"
+                            },
+                   "PWR":  {
+                               "aiLevel":  "part",
+                               "en":  {
+                                          "oneLine":  "Builds power lines, substations and the electrical wiring that big buildings like data centers need.",
+                                          "sells":  "Electric power work, which brings in most of its sales: building and repairing power lines, substations (stations that change the voltage so power can travel safely) and electrical wiring inside large buildings. Underground and building work: laying gas pipes and installing cooling and piping inside large buildings.",
+                                          "buyers":  "Mostly electric and gas utilities and power companies (about 70% of 2025 revenue), plus energy companies and technology and manufacturing customers such as data-center builders. [Annual report](https://investors.quantaservices.com/sec-filings/all-sec-filings/content/0001050915-26-000006/pwr-20251231.htm)",
+                                          "money":  "Quanta is paid as projects move forward, either at a fixed price or for the labor and materials used. Utilities also hire its crews under contracts lasting several years for upkeep and repairs, which gives it steadier work.",
+                                          "ai":  "AI data centers need a big connection to the power grid and a lot of wiring inside. Quanta builds the substations and power lines that bring electricity to the site, and it installs the electrical systems inside. Data centers are a fast-growing market for Quanta, but most of its work still comes from utilities upgrading the grid. [Annual report](https://investors.quantaservices.com/sec-filings/all-sec-filings/content/0001050915-26-000006/pwr-20251231.htm)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "สร้างสายส่งไฟฟ้า สถานีไฟฟ้าย่อย และระบบไฟฟ้าที่อาคารใหญ่อย่างศูนย์ข้อมูลต้องใช้",
+                                          "sells":  "งานระบบไฟฟ้า ซึ่งทำรายได้ส่วนใหญ่ของบริษัท คือการสร้างและซ่อมสายส่งไฟฟ้า สถานีไฟฟ้าย่อย (สถานีที่ปรับแรงดันไฟเพื่อให้ส่งไฟได้อย่างปลอดภัย) รวมถึงติดตั้งระบบสายไฟในอาคารขนาดใหญ่ อีกส่วนคืองานใต้ดินและงานในอาคาร ได้แก่ การวางท่อก๊าซ และการติดตั้งระบบทำความเย็นและระบบท่อในอาคารขนาดใหญ่",
+                                          "buyers":  "ลูกค้าส่วนใหญ่เป็นบริษัทสาธารณูปโภคด้านไฟฟ้าและก๊าซ รวมถึงผู้ผลิตไฟฟ้า (ราว 70% ของรายได้ปี 2025) นอกจากนี้ยังมีบริษัทพลังงาน และลูกค้าในกลุ่มเทคโนโลยีและการผลิต เช่น ผู้สร้างศูนย์ข้อมูล [Annual report](https://investors.quantaservices.com/sec-filings/all-sec-filings/content/0001050915-26-000006/pwr-20251231.htm)",
+                                          "money":  "Quanta ได้รับเงินตามความคืบหน้าของโครงการ บางงานตกลงราคาเหมาไว้ล่วงหน้า บางงานคิดตามค่าแรงและค่าวัสดุที่ใช้จริง บริษัทสาธารณูปโภคยังทำสัญญาหลายปีจ้างทีมช่างของบริษัทดูแลและซ่อมระบบ ทำให้มีงานต่อเนื่องสม่ำเสมอ",
+                                          "ai":  "ศูนย์ข้อมูล AI ต้องเชื่อมต่อกับโครงข่ายไฟฟ้าด้วยกำลังไฟสูง และต้องเดินสายไฟภายในจำนวนมาก Quanta สร้างสถานีไฟฟ้าย่อยและสายส่งที่นำไฟเข้าพื้นที่ รวมถึงติดตั้งระบบไฟฟ้าภายในอาคาร ศูนย์ข้อมูลเป็นตลาดที่เติบโตเร็วของบริษัท แต่งานส่วนใหญ่ยังมาจากบริษัทไฟฟ้าที่ลงทุนปรับปรุงโครงข่าย [Annual report](https://investors.quantaservices.com/sec-filings/all-sec-filings/content/0001050915-26-000006/pwr-20251231.htm)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+                                              "Moved inside-building electrical wiring from underground work to electric power work in sells to match Quanta\u0027s 2025 Form 10-K segments.",
+                                              "Added gas utilities to the 70% utility-and-power customer figure in buyers, aligned the Thai utilities wording in money, and linked the 2025 Annual Report directly."
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-12T01:30:39Z"
+                           },
+                   "SMR":  {
+                               "aiLevel":  "small",
+                               "en":  {
+                                          "oneLine":  "Designs small nuclear reactors that can be grouped together to build a power plant.",
+                                          "sells":  "NuScale sells engineering work and the right to use its reactor design, the NuScale Power Module, a small reactor that makes 77 megawatts. Customers can put several modules in one plant to get the size they need.",
+                                          "buyers":  "Power plant developers, utilities and their engineering contractors; its main past project was RoPower Nuclear\u0027s proposed plant in Romania, though the project\u0027s owners ended their collaboration with NuScale in December 2026. [Project update](https://www.nuscalepower.com/press-releases/nuscale-power-comments-on-doice%C8%99ti-smr-project-status)",
+                                          "money":  "It earns engineering and license fees, which rise and fall with project timing. Revenue dropped to about $281,000 in the third quarter of 2026, from $8.2 million a year earlier, and the company is losing money. [Quarterly results](https://www.sec.gov/Archives/edgar/data/0001822966/000182296626000089/pressreleasenuscale2026q.htm)",
+                                          "ai":  "NuScale hopes its reactors will one day power data centers, but none is running yet, so AI brings in almost nothing today. For example, its partner ENTRA1 Energy is offering NuScale-based plants to supply data centers with steady power. [Data-center plans](https://interactive.nuscalepower.com/ai/)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "ออกแบบเตาปฏิกรณ์นิวเคลียร์ขนาดเล็ก ที่นำมาติดตั้งรวมกันหลายเครื่องเป็นโรงไฟฟ้าได้",
+                                          "sells":  "NuScale รับงานวิศวกรรมและขายสิทธิใช้แบบเตาปฏิกรณ์ NuScale Power Module ซึ่งเป็นเตาขนาดเล็กที่ผลิตไฟได้ 77 เมกะวัตต์ ลูกค้าติดตั้งหลายเครื่องรวมกันในโรงไฟฟ้าเดียวได้ เพื่อให้ได้ขนาดตามที่ต้องการ",
+                                          "buyers":  "ผู้พัฒนาโรงไฟฟ้า บริษัทไฟฟ้า และผู้รับเหมาด้านวิศวกรรม โดยโครงการหลักที่ผ่านมาคือแผนโรงไฟฟ้าของ RoPower Nuclear ในโรมาเนีย แต่เจ้าของโครงการยุติความร่วมมือกับ NuScale ในเดือนธันวาคม 2026 [Project update](https://www.nuscalepower.com/press-releases/nuscale-power-comments-on-doice%C8%99ti-smr-project-status)",
+                                          "money":  "บริษัทมีรายได้จากค่าจ้างงานวิศวกรรมและค่าสิทธิใช้แบบ ซึ่งขึ้นลงตามจังหวะของโครงการ รายได้ไตรมาส 3 ปี 2026 ลดลงเหลือราว 281,000 ดอลลาร์สหรัฐ จาก 8.2 ล้านดอลลาร์สหรัฐในช่วงเดียวกันของปีก่อน และบริษัทยังขาดทุน [Quarterly results](https://www.sec.gov/Archives/edgar/data/0001822966/000182296626000089/pressreleasenuscale2026q.htm)",
+                                          "ai":  "NuScale หวังว่าเตาปฏิกรณ์ของบริษัทจะจ่ายไฟให้ศูนย์ข้อมูลได้ในอนาคต แต่ยังไม่มีเตาเครื่องใดเดินเครื่องจริง ปัจจุบันจึงแทบไม่มีรายได้จาก AI ตัวอย่างเช่น ENTRA1 Energy ซึ่งเป็นพันธมิตร กำลังเสนอโรงไฟฟ้าที่ใช้เตาของ NuScale เพื่อจ่ายไฟให้ศูนย์ข้อมูลอย่างสม่ำเสมอ [Data-center plans](https://interactive.nuscalepower.com/ai/)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+                                              "Updated buyers to reflect that RoPower Nuclear and Nuclearelectrica ended their collaboration with NuScale on the Romania project in December 2026."
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-12T01:30:39Z"
+                           },
+                   "TLN":  {
+                               "aiLevel":  "part",
+                               "en":  {
+                                          "oneLine":  "Runs nuclear and gas power plants and sells the electricity, including to Amazon\u0027s data centers.",
+                                          "sells":  "Electricity from its plants, led by the Susquehanna nuclear plant in Pennsylvania plus a fleet of gas plants and a few older coal and oil plants. It also sells capacity, meaning it gets paid for promising to have power ready when the grid needs it.",
+                                          "buyers":  "Wholesale power markets and grid operators buy most of its output, and big users such as Amazon buy power for their Amazon Web Services (AWS) data centers.",
+                                          "money":  "Talen is paid for the electricity it delivers and for keeping its plants ready to run. Wholesale prices move up and down, so long-term contracts like the Amazon deal make part of its income more predictable.",
+                                          "ai":  "Talen supplies nuclear power to Amazon\u0027s data centers in Pennsylvania, which run AI and other cloud services. The contract grows to 1,920 megawatts by 2032 and runs through 2042. Most of Talen\u0027s sales still come from the wholesale power market. [Talen release](https://ir.talenenergy.com/node/8671/pdf)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "เดินเครื่องโรงไฟฟ้านิวเคลียร์และก๊าซ แล้วขายไฟ รวมถึงขายให้ศูนย์ข้อมูลของ Amazon",
+                                          "sells":  "ขายไฟจากโรงไฟฟ้าของบริษัท โดยมีโรงไฟฟ้านิวเคลียร์ Susquehanna ในรัฐเพนซิลเวเนียเป็นหลัก รวมถึงกลุ่มโรงไฟฟ้าก๊าซ และโรงไฟฟ้าถ่านหินกับน้ำมันรุ่นเก่าอีกไม่กี่แห่ง นอกจากนี้ยังขายกำลังผลิตสำรอง คือได้รับเงินจากการรับปากว่าจะมีไฟพร้อมจ่ายเมื่อระบบไฟฟ้าต้องการ",
+                                          "buyers":  "ผลผลิตส่วนใหญ่ขายเข้าตลาดไฟฟ้าขายส่งและผู้ดูแลระบบส่งไฟฟ้า อีกส่วนขายให้ผู้ใช้รายใหญ่ เช่น Amazon ที่ซื้อไฟไปใช้ในศูนย์ข้อมูลของ Amazon Web Services (AWS)",
+                                          "money":  "Talen ได้รับเงินจากไฟที่ส่งมอบ และจากการรักษาโรงไฟฟ้าให้พร้อมเดินเครื่อง ราคาไฟฟ้าขายส่งขึ้นลงได้มาก สัญญาระยะยาวอย่างดีลกับ Amazon จึงช่วยให้รายได้ส่วนหนึ่งคาดการณ์ได้มากขึ้น",
+                                          "ai":  "Talen จ่ายไฟจากโรงไฟฟ้านิวเคลียร์ให้ศูนย์ข้อมูลของ Amazon ในรัฐเพนซิลเวเนีย ซึ่งใช้รันงาน AI และบริการคลาวด์อื่น ๆ ตามสัญญา กำลังไฟที่ส่งมอบจะเพิ่มขึ้นจนถึง 1,920 เมกะวัตต์ภายในปี 2032 และสัญญามีผลถึงปี 2042 อย่างไรก็ตาม รายได้ส่วนใหญ่ของ Talen ยังมาจากตลาดไฟฟ้าขายส่ง [Talen release](https://ir.talenenergy.com/node/8671/pdf)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+                                              "Updated sells to reflect Talen\u0027s expanded gas fleet and its remaining older coal and oil plants."
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-12T01:30:39Z"
+                           },
+                   "TT":  {
+                              "aiLevel":  "part",
+                              "en":  {
+                                         "oneLine":  "Makes heating and cooling systems for buildings, homes and data centers, plus refrigeration for trucks.",
+                                         "sells":  "Trane: heating, air conditioning and control systems for offices, factories and data centers, plus heating and cooling for homes. Thermo King: refrigeration units that keep food and medicine cold in trucks and shipping containers.",
+                                         "buyers":  "Building owners, contractors, home heating and cooling dealers, data-center operators and refrigerated transport fleets.",
+                                         "money":  "Most money comes from selling new or replacement equipment. Repairs, spare parts and service contracts bring steady repeat income from machines already installed.",
+                                         "ai":  "AI chips run hot, so data centers need strong cooling. Trane sells chillers (big machines that chill water to carry heat away), and in March 2026 it bought LiquidStack, which makes liquid cooling that carries heat straight off the chips. Data centers are a fast-growing part of Trane, but most sales still come from ordinary buildings and homes. [LiquidStack deal](https://investors.tranetechnologies.com/news-and-events/news-releases/news-release-details/2026/Trane-Technologies-Completes-Acquisition-of-LiquidStack/default.aspx)",
+                                         "layers":  [
+
+                                                    ]
+                                     },
+                              "th":  {
+                                         "oneLine":  "ผลิตระบบทำความร้อนและความเย็นให้อาคาร บ้าน และศูนย์ข้อมูล รวมถึงเครื่องทำความเย็นสำหรับรถขนส่ง",
+                                         "sells":  "Trane ขายระบบทำความร้อน เครื่องปรับอากาศ และระบบควบคุม สำหรับอาคารสำนักงาน โรงงาน และศูนย์ข้อมูล รวมถึงระบบทำความร้อนและความเย็นสำหรับบ้าน ส่วน Thermo King ขายเครื่องทำความเย็นที่รักษาความเย็นของอาหารและยาในรถบรรทุกและตู้คอนเทนเนอร์",
+                                         "buyers":  "เจ้าของอาคาร ผู้รับเหมา ตัวแทนจำหน่ายเครื่องทำความร้อนและเครื่องปรับอากาศสำหรับบ้าน ผู้ให้บริการศูนย์ข้อมูล และผู้ประกอบการขนส่งสินค้าแบบควบคุมอุณหภูมิ",
+                                         "money":  "รายได้ส่วนใหญ่มาจากการขายเครื่องใหม่หรือเครื่องทดแทนของเดิม ส่วนงานซ่อม อะไหล่ และสัญญาบริการ สร้างรายได้ต่อเนื่องจากเครื่องที่ติดตั้งไปแล้ว",
+                                         "ai":  "ชิป AI ร้อนมาก ศูนย์ข้อมูลจึงต้องมีระบบทำความเย็นที่แรง Trane ขายเครื่องทำน้ำเย็น (เครื่องขนาดใหญ่ที่ทำให้น้ำเย็นเพื่อพาความร้อนออกไป) และในเดือนมีนาคม 2026 ได้ซื้อกิจการ LiquidStack ผู้ผลิตระบบหล่อเย็นด้วยของเหลวที่ดึงความร้อนออกจากตัวชิปโดยตรง ศูนย์ข้อมูลเป็นธุรกิจที่เติบโตเร็วของ Trane แต่ยอดขายส่วนใหญ่ยังมาจากอาคารทั่วไปและบ้านพักอาศัย [LiquidStack deal](https://investors.tranetechnologies.com/news-and-events/news-releases/news-release-details/2026/Trane-Technologies-Completes-Acquisition-of-LiquidStack/default.aspx)",
+                                         "layers":  [
+
+                                                    ]
+                                     },
+                              "issues":  [
+
+                                         ],
+                              "checked":  true,
+                              "by":  {
+                                         "draft":  "gpt-6.2-astra",
+                                         "revise":  "claude-opus-5-5",
+                                         "check":  "gemini-4-neon-high"
+                                     },
+                              "at":  "2026-12-12T01:30:39Z"
+                          },
+                   "VRT":  {
+                               "aiLevel":  "large",
+                               "en":  {
+                                          "oneLine":  "Makes the equipment that keeps data centers powered and stops their computers from overheating.",
+                                          "sells":  "Vertiv sells three main kinds of equipment: backup power units (UPS) that keep computers running during a blackout, gear that carries electricity to every rack of servers, and cooling systems that remove heat using air or liquid. It also installs this equipment and services it for years afterward.",
+                                          "buyers":  "Mostly data center builders and operators, including big cloud companies and rental data center firms such as Compass Datacenters, plus telecom companies and factories.",
+                                          "money":  "Most money comes from one-off equipment sales, which grow when many new data centers are being built. A smaller but steady share comes from repairs and long-term maintenance contracts on equipment already installed. [Annual report](https://s205.q4cdn.com/554782763/files/doc_financials/2025/ar/Vertiv-2025-Annual-Report.pdf)",
+                                          "ai":  "Vertiv supplies power and cooling equipment to the buildings that hold AI computers. AI chips use far more electricity and give off far more heat than normal servers, so AI data centers are now the biggest driver of Vertiv\u0027s growth. For example, it built CoolPhase Flex with Compass Datacenters, so one building can cool AI servers with liquid and other machines with air. [Vertiv announcement](https://investors.vertiv.com/news/news-details/2024/Vertiv-and-Compass-Datacenters-Collaborate-on-Combination-Liquid-and-Air-Cooling-System-To-Accelerate-Deployment-of-Liquid-Cooling-for-AI-Applications/default.aspx)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "ผลิตอุปกรณ์ที่ทำให้ศูนย์ข้อมูลมีไฟใช้ตลอดเวลาและคอมพิวเตอร์ไม่ร้อนจนเกินไป",
+                                          "sells":  "Vertiv ขายอุปกรณ์หลัก 3 กลุ่ม ได้แก่ เครื่องสำรองไฟ (UPS) ที่ทำให้คอมพิวเตอร์ทำงานต่อได้เมื่อไฟดับ อุปกรณ์ที่ส่งไฟไปยังตู้เซิร์ฟเวอร์ทุกตู้ และระบบระบายความร้อนด้วยอากาศหรือของเหลว นอกจากนี้ยังรับติดตั้งและดูแลซ่อมบำรุงอุปกรณ์เหล่านี้ไปอีกหลายปี",
+                                          "buyers":  "ลูกค้าส่วนใหญ่คือผู้สร้างและผู้ดำเนินงานศูนย์ข้อมูล ทั้งบริษัทคลาวด์รายใหญ่และบริษัทที่ให้เช่าพื้นที่ศูนย์ข้อมูลอย่าง Compass Datacenters รวมถึงบริษัทโทรคมนาคมและโรงงานอุตสาหกรรม",
+                                          "money":  "รายได้ส่วนใหญ่มาจากการขายอุปกรณ์แบบครั้งเดียว ซึ่งจะเพิ่มขึ้นเมื่อมีการสร้างศูนย์ข้อมูลใหม่จำนวนมาก ส่วนรายได้ที่เล็กกว่าแต่สม่ำเสมอมาจากค่าซ่อมและสัญญาบำรุงรักษาระยะยาวของอุปกรณ์ที่ติดตั้งไปแล้ว [รายงานประจำปี](https://s205.q4cdn.com/554782763/files/doc_financials/2025/ar/Vertiv-2025-Annual-Report.pdf)",
+                                          "ai":  "Vertiv ขายอุปกรณ์ไฟฟ้าและระบบระบายความร้อนให้อาคารที่ใช้ติดตั้งคอมพิวเตอร์สำหรับ AI ชิป AI กินไฟและปล่อยความร้อนมากกว่าเซิร์ฟเวอร์ทั่วไปหลายเท่า ศูนย์ข้อมูล AI จึงกลายเป็นแรงขับเคลื่อนการเติบโตที่ใหญ่ที่สุดของบริษัท ตัวอย่างเช่น Vertiv พัฒนา CoolPhase Flex ร่วมกับ Compass Datacenters เพื่อให้อาคารเดียวระบายความร้อนเซิร์ฟเวอร์ AI ด้วยของเหลว และระบายความร้อนเครื่องอื่นด้วยอากาศได้พร้อมกัน [ข่าวจาก Vertiv](https://investors.vertiv.com/news/news-details/2024/Vertiv-and-Compass-Datacenters-Collaborate-on-Combination-Liquid-and-Air-Cooling-System-To-Accelerate-Deployment-of-Liquid-Cooling-for-AI-Applications/default.aspx)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-12T01:35:23Z"
+                           },
+                   "VST":  {
+                               "aiLevel":  "small",
+                               "en":  {
+                                          "oneLine":  "Runs power plants and sells electricity to homes and businesses across the United States.",
+                                          "sells":  "Vistra sells electricity in bulk from its gas, nuclear, coal and solar plants to the power grid and to large buyers. It also sells electricity plans straight to homes and businesses through brands such as TXU Energy.",
+                                          "buyers":  "Millions of households and businesses buy power plans, while tech giants such as Amazon Web Services and Meta sign 20-year deals for power from specific nuclear plants. [Vistra results](https://investor.vistracorp.com/2026-02-26-Vistra-Reports-Fourth-Quarter-and-Full-Year-2025-Results)",
+                                          "money":  "Home and business customers pay monthly bills based on how much power they use. Vistra also sells power in bulk, either at market prices that go up and down or at prices fixed in advance, so its profit depends partly on electricity prices.",
+                                          "ai":  "Vistra supplies electricity, the most basic input for data centers that run AI around the clock. Data center contracts are still a small part of its sales today, and the Amazon deal only starts delivering power in late 2027. For example, Meta signed 20-year deals to buy power from Vistra\u0027s nuclear plants, including two plants in Ohio. [Vistra announcement](https://investor.vistracorp.com/2026-01-09-Vistra-and-Meta-Announce-Agreements-to-Support-Nuclear-Plants-in-PJM-and-Add-New-Nuclear-Generation-to-the-Grid)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "เดินเครื่องโรงไฟฟ้าและขายไฟให้บ้านเรือนและธุรกิจทั่วสหรัฐฯ",
+                                          "sells":  "Vistra ขายส่งไฟฟ้าที่ผลิตจากโรงไฟฟ้าก๊าซธรรมชาติ นิวเคลียร์ ถ่านหิน และพลังงานแสงอาทิตย์ ให้กับระบบสายส่งและผู้ซื้อรายใหญ่ นอกจากนี้ยังขายแผนค่าไฟให้บ้านเรือนและธุรกิจโดยตรงผ่านแบรนด์อย่าง TXU Energy",
+                                          "buyers":  "ครัวเรือนและธุรกิจหลายล้านรายซื้อไฟตามแผนค่าไฟ ขณะที่บริษัทเทคโนโลยียักษ์ใหญ่อย่าง Amazon Web Services และ Meta ทำสัญญา 20 ปีเพื่อซื้อไฟจากโรงไฟฟ้านิวเคลียร์ที่ระบุไว้ [ผลประกอบการของ Vistra](https://investor.vistracorp.com/2026-02-26-Vistra-Reports-Fourth-Quarter-and-Full-Year-2025-Results)",
+                                          "money":  "ลูกค้าบ้านเรือนและธุรกิจจ่ายค่าไฟรายเดือนตามปริมาณที่ใช้ ส่วนการขายส่ง Vistra ขายไฟทั้งในราคาตลาดที่ขึ้นลงตลอดเวลา และในราคาที่ล็อกไว้ล่วงหน้า กำไรของบริษัทจึงขึ้นอยู่กับราคาไฟฟ้าส่วนหนึ่ง",
+                                          "ai":  "Vistra เป็นผู้จ่ายไฟฟ้า ซึ่งเป็นปัจจัยพื้นฐานที่สุดของศูนย์ข้อมูลที่รัน AI ตลอด 24 ชั่วโมง แต่ปัจจุบันสัญญากับศูนย์ข้อมูลยังเป็นสัดส่วนเล็กของยอดขาย และสัญญากับ Amazon จะเริ่มส่งไฟจริงช่วงปลายปี 2027 ตัวอย่างเช่น Meta ทำสัญญา 20 ปีเพื่อซื้อไฟจากโรงไฟฟ้านิวเคลียร์ของ Vistra ซึ่งรวมถึงโรงไฟฟ้าสองแห่งในรัฐโอไฮโอ [ข่าวจาก Vistra](https://investor.vistracorp.com/2026-01-09-Vistra-and-Meta-Announce-Agreements-to-Support-Nuclear-Plants-in-PJM-and-Add-New-Nuclear-Generation-to-the-Grid)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-12T01:35:23Z"
+                           }
+               }
+}

@@ -1,0 +1,42 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["stocks"],
+  "properties": {
+    "stocks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["ticker", "aiLevel", "en", "th", "issues"],
+        "properties": {
+          "ticker": { "type": "string" },
+          "aiLevel": { "type": "string", "enum": ["core", "large", "part", "small"] },
+          "en": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["oneLine", "sells", "buyers", "money", "ai", "layers"],
+            "properties": {
+              "oneLine": { "type": "string" }, "sells": { "type": "string" }, "buyers": { "type": "string" },
+              "money": { "type": "string" }, "ai": { "type": "string" },
+              "layers": { "type": "array", "items": { "type": "object", "additionalProperties": false, "required": ["n", "text"],
+                "properties": { "n": { "type": "integer" }, "text": { "type": "string" } } } }
+            }
+          },
+          "th": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["oneLine", "sells", "buyers", "money", "ai", "layers"],
+            "properties": {
+              "oneLine": { "type": "string" }, "sells": { "type": "string" }, "buyers": { "type": "string" },
+              "money": { "type": "string" }, "ai": { "type": "string" },
+              "layers": { "type": "array", "items": { "type": "object", "additionalProperties": false, "required": ["n", "text"],
+                "properties": { "n": { "type": "integer" }, "text": { "type": "string" } } } }
+            }
+          },
+          "issues": { "type": "array", "items": { "type": "string" }, "description": "fact-check step only: one short English sentence per change; empty otherwise" }
+        }
+      }
+    }
+  }
+}

@@ -5,26 +5,44 @@
     "model":  "gemini-4-neon-high",
     "effort":  "high",
     "account":  "Antigravity (Google)",
-    "generatedAt":  "2026-11-24T04:54:36Z",
+    "generatedAt":  "2026-12-11T05:44:24Z",
     "costUsd":  null,
     "stocks":  {
+                   "ADI":  {
+                               "m":  [
+                                         17,
+                                         16,
+                                         10,
+                                         15,
+                                         18
+                                     ],
+                               "o":  [
+                                         10,
+                                         15,
+                                         15,
+                                         12,
+                                         14
+                                     ],
+                               "why_en":  "Premier high-performance analog IP and 40%-plus margins create a wide moat, while surging AI data-center power and optical demand adds meaningful growth beyond core industrial markets.",
+                               "why_th":  "เทคโนโลยีชิปแอนะล็อกประสิทธิภาพสูงและอัตรากำไรกว่า 40% สร้างความได้เปรียบที่แข็งแกร่ง ขณะที่ความต้องการด้านพลังงานและออปติคอลในดาต้าเซ็นเตอร์ AI ช่วยเสริมการเติบโตนอกเหนือจากตลาดอุตสาหกรรมหลัก"
+                           },
                    "AMBQ":  {
                                 "m":  [
-                                          13,
-                                          10,
-                                          7,
+                                          12,
+                                          9,
                                           6,
+                                          5,
                                           5
                                       ],
                                 "o":  [
-                                          12,
+                                          11,
                                           14,
-                                          10,
-                                          6,
-                                          11
+                                          11,
+                                          9,
+                                          12
                                       ],
-                                "why_en":  "Patented sub-threshold SPOT silicon offers real ultra-low-power differentiation, yet tiny scale, breakeven margins, and fierce endpoint-AI rivalry cap both its moat and opportunity.",
-                                "why_th":  "ชิปประหยัดพลังงานพิเศษ SPOT มีเทคโนโลยีเฉพาะตัว แต่ขนาดธุรกิจที่เล็ก อัตรากำไรที่ยังไม่เด่น และคู่แข่งชิป Edge AI รายใหญ่จำกัดทั้งป้อมปราการและโอกาสเติบโต"
+                                "why_en":  "Patented subthreshold ultra-low-power IP offers early edge-AI appeal in wearables, but tiny scale, operating losses, and larger MCU rivals limit both moat and upside.",
+                                "why_th":  "สิทธิบัตรชิปประหยัดพลังงานพิเศษสร้างโอกาสเริ่มต้นในอุปกรณ์สวมใส่ Edge-AI แต่ขนาดธุรกิจที่เล็ก ผลขาดทุนต่อเนื่อง และคู่แข่งรายใหญ่จำกัดทั้งความได้เปรียบและโอกาสเติบโต"
                             },
                    "AMD":  {
                                "m":  [
@@ -36,121 +54,229 @@
                                      ],
                                "o":  [
                                          15,
+                                         18,
+                                         15,
+                                         13,
+                                         16
+                                     ],
+                               "why_en":  "Strong EPYC server CPUs and number-two Instinct AI GPUs drive rapid data-center expansion, though CUDA\u0027s dominance and thinner historical margins keep its moat below NVIDIA.",
+                               "why_th":  "ซีพียูเซิร์ฟเวอร์ EPYC ที่แข็งแกร่งและจีพียู AI อันดับสอง Instinct หนุนดาต้าเซ็นเตอร์โตเร็ว แต่อิทธิพลของ CUDA และอัตรากำไรในอดีตที่ต่ำกว่าทำให้ความได้เปรียบยังเป็นรอง NVIDIA"
+                           },
+                   "AMKR":  {
+                                "m":  [
+                                          12,
+                                          12,
+                                          8,
+                                          14,
+                                          11
+                                      ],
+                                "o":  [
+                                          11,
+                                          17,
+                                          14,
+                                          13,
+                                          12
+                                      ],
+                                "why_en":  "Leading US outsourced packaging scale captures overflowing AI chip packaging demand, yet lower OSAT margins and TSMC\u0027s in-house CoWoS lead cap pricing power and durability.",
+                                "why_th":  "ขนาดธุรกิจรับจ้างบรรจุภัณฑ์ชิปอันดับหนึ่งของสหรัฐฯ รับอานิสงส์งานบรรจุภัณฑ์ชิป AI ที่ล้นตลาด แต่อัตรากำไรธุรกิจ OSAT ที่ต่ำกว่าและความเหนือชั้นของ CoWoS จาก TSMC จำกัดอำนาจต่อรองราคา"
+                            },
+                   "ARM":  {
+                               "m":  [
                                          17,
+                                         18,
+                                         19,
                                          14,
-                                         12,
                                          15
                                      ],
-                               "why_en":  "Leading EPYC server CPUs and number-two Instinct AI GPUs create a solid franchise and strong AI tailwinds, though NVIDIA\u0027s CUDA dominance and custom ASICs limit pricing power.",
-                               "why_th":  "ซีพียูเซิร์ฟเวอร์ EPYC ชั้นนำและจีพียู AI Instinct อันดับสองสร้างฐานธุรกิจและโอกาส AI ที่แข็งแกร่ง แต่ระบบนิเวศ CUDA ของ NVIDIA และชิป ASIC กดดันอำนาจตั้งราคา"
+                               "o":  [
+                                         12,
+                                         16,
+                                         17,
+                                         15,
+                                         17
+                                     ],
+                               "why_en":  "Ubiquitous CPU architecture and software ecosystem create formidable licensing lock-in, with rapid AI data-center CPU and edge-AI royalty growth offsetting mobile maturity.",
+                               "why_th":  "สถาปัตยกรรมซีพียูและระบบนิเวศซอฟต์แวร์ที่แพร่หลายสร้างต้นทุนการเปลี่ยนย้ายสูงมาก โดยค่าลิขสิทธิ์จากซีพียูดาต้าเซ็นเตอร์ AI และ Edge-AI ที่โตเร็วช่วยชดเชยตลาดสมาร์ตโฟนที่อิ่มตัว"
                            },
                    "AVGO":  {
                                 "m":  [
                                           17,
                                           17,
-                                          14,
+                                          13,
                                           18,
                                           18
                                       ],
                                 "o":  [
                                           17,
-                                          18,
-                                          18,
-                                          16,
-                                          15
+                                          19,
+                                          19,
+                                          17,
+                                          16
                                       ],
-                                "why_en":  "Dominant custom AI ASIC design share, high-speed Ethernet switching, and sticky VMware software drive high margins, wide switching costs, and premier 3–5 year AI infrastructure growth.",
-                                "why_th":  "ความเป็นผู้นำชิป AI ASIC เฉพาะทาง ชิปสวิตช์ Ethernet ความเร็วสูง และซอฟต์แวร์ VMware สร้างมาร์จิ้นสูง ต้นทุนการเปลี่ยนย้ายสูง และโอกาสเติบโต AI ระดับแนวหน้า"
+                                "why_en":  "Unmatched hyperscaler custom-ASIC relationships, Ethernet networking, and VMware cash flows build a wide moat powering explosive multi-year AI silicon growth.",
+                                "why_th":  "ความสัมพันธ์ด้านชิป AI เฉพาะทางกับไฮเปอร์สเกลเลอร์ ชิปเครือข่ายอีเทอร์เน็ต และกระแสเงินสดจาก VMware สร้างป้อมปราการแข็งแกร่งที่ขับเคลื่อนรายได้ชิป AI ให้พุ่งทะยานต่อเนื่อง"
                             },
                    "CBRS":  {
                                 "m":  [
-                                          15,
-                                          9,
+                                          14,
                                           8,
+                                          7,
                                           8,
-                                          4
+                                          5
                                       ],
                                 "o":  [
                                           20,
                                           18,
                                           10,
-                                          8,
-                                          12
+                                          9,
+                                          11
                                       ],
-                                "why_en":  "Breakthrough wafer-scale inference speed and a huge OpenAI-led backlog create pure-play AI upside, but heavy GAAP losses, small scale, and easy API switching keep its moat narrow.",
-                                "why_th":  "ชิปขนาดเต็มแผ่นเวเฟอร์สำหรับประมวลผล AI ความเร็วสูงและแบ็กล็อกขนาดใหญ่สร้างโอกาส AI โดยตรง แต่การขาดทุนหนัก ขนาดเล็ก และต้นทุนการย้ายระบบต่ำทำให้ป้อมปราการแคบ"
+                                "why_en":  "Pure-play wafer-scale AI silicon delivers fast inference and surging cloud revenue, but unproven durability, thin ecosystem lock-in, and fierce GPU/ASIC rivals keep its moat narrow.",
+                                "why_th":  "ชิป AI ขนาดเต็มแผ่นเวเฟอร์ให้การประมวลผลอินเฟอเรนซ์ความเร็วสูงและรายได้คลาวด์ที่พุ่งแรง แต่ความยั่งยืนยังไม่พิสูจน์ ระบบนิเวศยังเล็ก และคู่แข่ง GPU/ASIC แข็งแกร่งทำให้ป้อมปราการแคบ"
+                            },
+                   "CDNS":  {
+                                "m":  [
+                                          18,
+                                          19,
+                                          15,
+                                          15,
+                                          19
+                                      ],
+                                "o":  [
+                                          14,
+                                          15,
+                                          18,
+                                          17,
+                                          15
+                                      ],
+                                "why_en":  "Duopoly EDA software and hardware emulation lock in every major AI chip designer with durable margins, offering steady tollbooth upside tied to chip complexity.",
+                                "why_th":  "ซอฟต์แวร์ออกแบบชิปแบบผูกขาดร่วมและระบบจำลองฮาร์ดแวร์สร้างการผูกติดสูงในกลุ่มผู้ออกแบบชิป AI ทุกรายพร้อมอัตรากำไรยั่งยืน เก็บค่าผ่านทางเติบโตตามความซับซ้อนของชิป"
+                            },
+                   "GFS":  {
+                               "m":  [
+                                         12,
+                                         13,
+                                         9,
+                                         13,
+                                         10
+                                     ],
+                               "o":  [
+                                         9,
+                                         15,
+                                         13,
+                                         12,
+                                         12
+                                     ],
+                               "why_en":  "Differentiated specialty processes and a US/European fab footprint provide moderate stickiness, while sold-out silicon photonics for AI optics offsets mature-node exposure and zero leading-edge compute.",
+                               "why_th":  "กระบวนการผลิตเฉพาะทางและฐานโรงงานในสหรัฐฯ และยุโรปสร้างการผูกติดระดับปานกลาง โดยกำลังผลิตซิลิคอนโฟโตนิกส์สำหรับออปติคอล AI ที่เต็มกำลังช่วยชดเชยการไม่มีชิปประมวลผลล้ำสมัย"
+                           },
+                   "INTC":  {
+                                "m":  [
+                                          12,
+                                          14,
+                                          14,
+                                          12,
+                                          6
+                                      ],
+                                "o":  [
+                                          9,
+                                          15,
+                                          9,
+                                          10,
+                                          14
+                                      ],
+                                "why_en":  "Legacy x86 ecosystem still carries switching friction, but eroding share, heavy foundry losses, and unproven 18A external AI adoption weigh heavily on moat and opportunity.",
+                                "why_th":  "ระบบนิเวศ x86 เดิมยังมีแรงเสียดทานในการย้ายออก แต่ส่วนแบ่งตลาดที่ลดลง ผลขาดทุนหนักจากธุรกิจรับจ้างผลิต และการยอมรับโหนด 18A จากลูกค้าภายนอกที่ยังไม่พิสูจน์กดดันทั้งป้อมปราการและโอกาส AI"
                             },
                    "IONQ":  {
                                 "m":  [
                                           12,
                                           7,
-                                          7,
                                           6,
-                                          2
+                                          6,
+                                          3
                                       ],
                                 "o":  [
-                                          4,
-                                          10,
-                                          8,
                                           3,
+                                          11,
+                                          11,
+                                          6,
                                           12
                                       ],
-                                "why_en":  "Trapped-ion quantum IP and acquisitions lifted revenue, yet ballooning operating losses, unsettled quantum competition, and minimal near-term AI data-center relevance weigh heavily on moat and opportunity.",
-                                "why_th":  "เทคโนโลยีควอนตัมแบบ Trapped-ion และการเข้าซื้อกิจการช่วยเพิ่มรายได้ แต่ขาดทุนที่ขยายตัว การแข่งขันที่ยังไม่นิ่ง และความเชื่อมโยงกับ AI ระยะ 3–5 ปีที่ต่ำกดดันคะแนนทั้งสองด้าน"
+                                "why_en":  "Trapped-ion quantum IP offers long-dated optionality, yet heavy operating losses, intense big-tech competition, and minimal near-term AI revenue leave both moat and opportunity weak.",
+                                "why_th":  "เทคโนโลยีควอนตัมแบบ Trapped-ion ให้ทางเลือกในระยะยาว แต่ผลขาดทุนจากการดำเนินงานจำนวนมาก การแข่งขันจากยักษ์ใหญ่เทคโนโลยี และรายได้ AI ระยะสั้นที่แทบไม่มีทำให้คะแนนทั้งสองด้านต่ำ"
                             },
-                   "MPWR":  {
+                   "LSCC":  {
                                 "m":  [
+                                          14,
                                           15,
-                                          13,
-                                          9,
-                                          12,
-                                          16
+                                          10,
+                                          10,
+                                          13
                                       ],
                                 "o":  [
+                                          13,
                                           15,
-                                          16,
                                           15,
                                           12,
                                           13
                                       ],
-                                "why_en":  "Differentiated power-management modules and decade-long margin durability support a solid moat, while surging AI rack power content drives strong growth despite hyperscaler multi-sourcing.",
-                                "why_th":  "โมดูลจัดการพลังงานประสิทธิภาพสูงและมาร์จิ้นที่มั่นคงยาวนานสร้างป้อมปราการแข็งแกร่ง ขณะที่ความต้องการพลังงานในแร็ค AI ที่พุ่งสูงหนุนการเติบโต แม้ลูกค้าจะใช้ผู้ผลิตหลายราย"
+                                "why_en":  "Sticky low-power FPGAs and security firmware anchor a profitable niche benefiting from AI server control demand, though modest scale limits broader bottleneck power.",
+                                "why_th":  "ชิป FPGA พลังงานต่ำและเฟิร์มแวร์ความปลอดภัยที่ลูกค้าเปลี่ยนย้ายยากสร้างตลาดเฉพาะทางที่ทำกำไรได้ดีและได้อานิสงส์จากเซิร์ฟเวอร์ AI แต่ขนาดธุรกิจที่เล็กจำกัดอำนาจการเป็นคอขวดหลัก"
+                            },
+                   "MPWR":  {
+                                "m":  [
+                                          16,
+                                          13,
+                                          9,
+                                          13,
+                                          17
+                                      ],
+                                "o":  [
+                                          14,
+                                          17,
+                                          16,
+                                          14,
+                                          14
+                                      ],
+                                "why_en":  "Differentiated monolithic power modules and strong historical ROIC support a solid moat, while surging AI server power density drives fast data-center growth despite multi-sourcing.",
+                                "why_th":  "โมดูลจัดการพลังงานที่มีความแตกต่างและผลตอบแทนต่อเงินทุนสูงในอดีตสร้างความได้เปรียบที่มั่นคง ขณะที่ความต้องการจ่ายไฟหนาแน่นสูงในเซิร์ฟเวอร์ AI หนุนการเติบโตเร็วแม้ลูกค้าใช้หลายซัพพลายเออร์"
                             },
                    "MRVL":  {
                                 "m":  [
                                           15,
                                           14,
-                                          11,
-                                          12,
-                                          10
+                                          10,
+                                          13,
+                                          11
                                       ],
                                 "o":  [
-                                          16,
+                                          17,
                                           18,
                                           15,
-                                          13,
-                                          15
+                                          14,
+                                          14
                                       ],
-                                "why_en":  "Leading optical DSP interconnects and number-two custom AI ASIC wins provide strong AI exposure and growth, though smaller scale than Broadcom and past losses moderate its moat.",
-                                "why_th":  "ความเป็นผู้นำชิปเชื่อมต่อแสง Optical DSP และชิป AI ASIC อันดับสองหนุนโอกาสเติบโตจาก AI สูง แต่ขนาดที่เล็กกว่า Broadcom และกำไรในอดีตที่ผันผวนจำกัดป้อมปราการ"
+                                "why_en":  "High-speed optical DSPs and hyperscaler custom AI silicon provide heavy AI revenue exposure, though smaller scale and Broadcom competition temper long-term moat durability.",
+                                "why_th":  "ชิปประมวลผลแสงความเร็วสูง DSP และชิป AI เฉพาะทางให้สัดส่วนรายได้ AI สูงมาก แต่ขนาดธุรกิจที่เล็กกว่าและการแข่งขันโดยตรงกับ Broadcom จำกัดความทนทานของป้อมปราการในระยะยาว"
                             },
                    "MU":  {
                               "m":  [
                                         15,
                                         12,
-                                        10,
-                                        16,
+                                        9,
+                                        17,
                                         10
                                     ],
                               "o":  [
-                                        17,
                                         16,
-                                        14,
+                                        18,
+                                        16,
                                         17,
                                         13
                                     ],
-                              "why_en":  "Oligopoly DRAM scale and HBM scarcity drive massive AI earnings and pricing power, though number-three HBM share and historic memory cyclicality temper its long-term moat.",
-                              "why_th":  "ขนาดการผลิตในตลาดผูกขาดน้อยรายและความขาดแคลน HBM หนุนกำไรและอำนาจตั้งราคา AI มหาศาล แต่ส่วนแบ่ง HBM อันดับสามและวัฏจักรความจำจำกัดความยั่งยืนของป้อมปราการ"
+                              "why_en":  "Memory oligopoly scale and rapid HBM ramp unlock massive AI pricing power today, but historically cyclical DRAM/NAND economics restrain long-term moat durability.",
+                              "why_th":  "ขนาดการผลิตในตลาดหน่วยความจำแบบผู้ขายน้อยรายและการขยายกำลังผลิต HBM สร้างอำนาจตั้งราคาจาก AI สูงมากในปัจจุบัน แต่วัฏจักรขึ้นลงรุนแรงของตลาด DRAM/NAND จำกัดความยั่งยืนระยะยาว"
                           },
                    "NVDA":  {
                                 "m":  [
@@ -158,53 +284,53 @@
                                           18,
                                           20,
                                           18,
-                                          17
+                                          16
                                       ],
                                 "o":  [
                                           20,
-                                          17,
-                                          19,
                                           18,
-                                          17
+                                          20,
+                                          19,
+                                          19
                                       ],
-                                "why_en":  "Unrivaled CUDA software lock-in, full-stack rack leadership, and dominant AI accelerator share deliver an exceptional moat and unmatched direct exposure to global AI compute spending.",
-                                "why_th":  "ระบบนิเวศซอฟต์แวร์ CUDA ที่แข็งแกร่งที่สุด ระบบแร็คครบวงจร และส่วนแบ่งชิป AI ที่ทิ้งห่างคู่แข่งสร้างป้อมปราการระดับโลกและรับอานิสงส์งบลงทุน AI โดยตรงสูงสุด"
+                                "why_en":  "Unrivaled full-stack GPUs, networking, and CUDA developer lock-in forge an apex moat that dominates AI compute spend with exceptional pricing power and platform optionality.",
+                                "why_th":  "จีพียูครบวงจร ระบบเครือข่าย และการผูกติดของนักพัฒนาบน CUDA สร้างป้อมปราการระดับสูงสุดที่ครองงบประมวลผล AI พร้อมอำนาจตั้งราคาและโอกาสขยายสู่แพลตฟอร์มใหม่ที่โดดเด่น"
                             },
                    "NVTS":  {
                                 "m":  [
                                           11,
-                                          7,
-                                          6,
-                                          4,
-                                          3
-                                      ],
-                                "o":  [
-                                          6,
-                                          16,
                                           8,
                                           6,
+                                          5,
+                                          4
+                                      ],
+                                "o":  [
+                                          9,
+                                          16,
+                                          10,
+                                          8,
                                           12
                                       ],
-                                "why_en":  "NVIDIA 800V data-center design collaborations offer long-term GaN optionality, but tiny revenue, ongoing losses, and intense competition from large power-chip incumbents leave its moat and near-term AI capture weak.",
-                                "why_th":  "ความร่วมมือออกแบบระบบไฟ 800V กับ NVIDIA เปิดโอกาสระยะยาว แต่รายได้ยังเล็ก ขาดทุนต่อเนื่อง และต้องแข่งกับยักษ์ใหญ่ชิปพลังงานทำให้ป้อมปราการและรายได้ AI ระยะใกล้ยังอ่อนแอ"
+                                "why_en":  "Early GaN and SiC IP plus NVIDIA 800V DC partnerships create future optionality, but tiny revenue, ongoing losses, and entrenched power-chip giants severely limit moat.",
+                                "why_th":  "เทคโนโลยี GaN และ SiC รวมถึงความร่วมมือระบบไฟ 800V DC กับ NVIDIA สร้างโอกาสในอนาคต แต่รายได้ขนาดเล็ก ขาดทุนต่อเนื่อง และคู่แข่งรายใหญ่ในตลาดชิปพลังงานจำกัดความได้เปรียบอย่างมาก"
                             },
                    "ON":  {
                               "m":  [
-                                        12,
+                                        13,
                                         12,
                                         7,
                                         13,
                                         12
                                     ],
                               "o":  [
-                                        9,
-                                        15,
-                                        11,
                                         8,
+                                        15,
+                                        12,
+                                        9,
                                         12
                                     ],
-                              "why_en":  "Vertically integrated silicon-carbide scale supports a moderate moat and fast-growing AI power-supply wins, but heavy automotive exposure and competitive power markets limit overall AI upside.",
-                              "why_th":  "ฐานการผลิตซิลิคอนคาร์ไบด์ครบวงจรช่วยประคองป้อมปราการระดับกลางและหนุนยอดขายชิปพลังงาน AI ที่โตเร็ว แต่การพึ่งพากลุ่มยานยนต์สูงและตลาดที่แข่งขันรุนแรงจำกัดโอกาส AI โดยรวม"
+                              "why_en":  "Vertically integrated SiC and power chips are gaining AI data-center traction, yet intense competition and heavy automotive exposure constrain pricing power and AI share.",
+                              "why_th":  "ชิป SiC และพลังงานแบบครบวงจรเริ่มเติบโตดีในดาต้าเซ็นเตอร์ AI แต่การแข่งขันที่รุนแรงและสัดส่วนรายได้หลักที่ยังอยู่ในอุตสาหกรรมยานยนต์จำกัดอำนาจราคาและสัดส่วน AI โดยรวม"
                           },
                    "OSS":  {
                                "m":  [
@@ -216,13 +342,13 @@
                                      ],
                                "o":  [
                                          11,
-                                         12,
-                                         8,
-                                         5,
-                                         7
+                                         13,
+                                         9,
+                                         7,
+                                         9
                                      ],
-                               "why_en":  "Defense rugged-compute certifications provide modest niche stickiness, yet micro-cap scale, near-zero profits, and reliance on third-party GPUs severely restrict both its moat and AI opportunity.",
-                               "why_th":  "มาตรฐานรับรองระบบคอมพิวเตอร์ทนทานทางทหารสร้างความเหนียวแน่นเฉพาะกลุ่มเล็กน้อย แต่ขนาดธุรกิจจิ๋ว กำไรแทบไม่มี และการพึ่งพาจีพียูจากรายอื่นจำกัดทั้งป้อมปราการและโอกาส AI"
+                               "why_en":  "Defense ruggedized edge-AI systems bring contract stickiness, but micro-cap scale, reliance on third-party GPUs, and lack of silicon IP restrict both moat and opportunity.",
+                               "why_th":  "ระบบคอมพิวเตอร์ Edge-AI ทนทานสูงสำหรับกลาโหมมีความต่อเนื่องของสัญญา แต่ขนาดธุรกิจที่เล็กมาก การพึ่งพาจีพียูจากภายนอก และไม่มีทรัพย์สินทางปัญญาด้านซิลิคอนจำกัดทั้งป้อมปราการและโอกาสเติบโต"
                            },
                    "QCOM":  {
                                 "m":  [
@@ -230,17 +356,17 @@
                                           13,
                                           13,
                                           16,
-                                          15
+                                          14
                                       ],
                                 "o":  [
                                           10,
                                           14,
-                                          12,
-                                          8,
+                                          14,
+                                          10,
                                           15
                                       ],
-                                "why_en":  "Entrenched wireless licensing and leading mobile silicon sustain a strong moat, while automotive and nascent data-center AI accelerators add optionality despite modest near-term AI revenue impact.",
-                                "why_th":  "ลิขสิทธิ์สื่อสารไร้สายและชิปมือถือชั้นนำสร้างป้อมปราการแข็งแกร่ง ขณะที่ชิปยานยนต์และชิป AI ดาต้าเซ็นเตอร์รุ่นใหม่ช่วยเพิ่มโอกาสต่อยอด แม้อานิสงส์รายได้ AI ระยะสั้นยังจำกัด"
+                                "why_en":  "Deep wireless IP and Snapdragon scale sustain a solid mobile moat, while on-device edge AI and nascent data-center silicon offer moderate diversification beyond handsets.",
+                                "why_th":  "สิทธิบัตรไร้สายที่แข็งแกร่งและขนาดของชิป Snapdragon รักษาความได้เปรียบในตลาดมือถือ ขณะที่ AI บนอุปกรณ์และธุรกิจชิปดาต้าเซ็นเตอร์ระยะเริ่มต้นช่วยกระจายโอกาสเติบโตได้ระดับปานกลาง"
                             },
                    "SITM":  {
                                 "m":  [
@@ -248,53 +374,143 @@
                                           13,
                                           8,
                                           10,
+                                          10
+                                      ],
+                                "o":  [
+                                          14,
+                                          16,
+                                          16,
+                                          13,
+                                          13
+                                      ],
+                                "why_en":  "Proprietary MEMS timing chips capture surging AI data-center and optical synchronization demand, though niche scale and thinner GAAP profitability moderate overall moat strength.",
+                                "why_th":  "ชิปกำหนดจังหวะเวลาแบบ MEMS ที่เป็นกรรมสิทธิ์เฉพาะรับกระแสความต้องการในดาต้าเซ็นเตอร์และออปติคอล AI ที่พุ่งแรง แต่ตลาดเฉพาะทางและกำไร GAAP ที่ยังบางทำให้ความแข็งแกร่งโดยรวมอยู่ในระดับกลาง"
+                            },
+                   "SKHY":  {
+                                "m":  [
+                                          16,
+                                          13,
+                                          10,
+                                          17,
+                                          11
+                                      ],
+                                "o":  [
+                                          17,
+                                          18,
+                                          18,
+                                          18,
+                                          13
+                                      ],
+                                "why_en":  "Leading HBM technology and oligopoly scale control a critical AI accelerator bottleneck with huge revenue exposure, though historical memory cyclicality caps durability.",
+                                "why_th":  "ความเป็นผู้นำด้านเทคโนโลยี HBM และขนาดการผลิตในตลาดผู้ขายน้อยรายควบคุมคอขวดสำคัญของชิป AI พร้อมสัดส่วนรายได้ AI สูงมาก แต่วัฏจักรของธุรกิจหน่วยความจำในอดีตจำกัดคะแนนความยั่งยืน"
+                            },
+                   "SNDK":  {
+                                "m":  [
+                                          13,
+                                          10,
+                                          7,
+                                          15,
                                           9
                                       ],
                                 "o":  [
+                                          14,
                                           16,
-                                          16,
-                                          16,
-                                          12,
+                                          13,
+                                          13,
                                           12
                                       ],
-                                "why_en":  "MEMS timing leadership expanded by Renesas\u0027s clocking assets drives rapid AI data-center adoption, though unproven GAAP margin durability and smaller scale keep its moat moderate.",
-                                "why_th":  "ความเป็นผู้นำชิปตั้งเวลา MEMS ที่เสริมทัพด้วยธุรกิจจาก Renesas หนุนการเติบโตในดาต้าเซ็นเตอร์ AI อย่างก้าวกระโดด แต่ความยั่งยืนของกำไรและขนาดธุรกิจยังจำกัดป้อมปราการ"
+                                "why_en":  "Large Kioxia-backed NAND scale captures surging AI enterprise SSD demand, yet fragmented flash competition and cyclical history limit durable moat and pricing power.",
+                                "why_th":  "ขนาดการผลิต NAND ร่วมกับ Kioxia รับแรงหนุนจากความต้องการ SSD องค์กรสำหรับ AI ที่พุ่งสูง แต่การแข่งขันในตลาดแฟลชที่กระจายตัวและวัฏจักรอุตสาหกรรมจำกัดความยั่งยืนและอำนาจราคา"
                             },
+                   "SNPS":  {
+                                "m":  [
+                                          18,
+                                          19,
+                                          15,
+                                          16,
+                                          18
+                                      ],
+                                "o":  [
+                                          13,
+                                          15,
+                                          18,
+                                          17,
+                                          16
+                                      ],
+                                "why_en":  "Leading EDA duopoly, unmatched interface IP, and Ansys simulation create extreme switching costs, capturing durable tollbooth growth across complex AI chip and system designs.",
+                                "why_th":  "ผู้นำตลาด EDA แบบผูกขาดร่วม คลังทรัพย์สินทางปัญญาอินเทอร์เฟซที่ใหญ่ที่สุด และซอฟต์แวร์จำลอง Ansys สร้างต้นทุนเปลี่ยนย้ายสูงลิ่ว เก็บรายได้เติบโตยั่งยืนจากการออกแบบชิปและระบบ AI ที่ซับซ้อน"
+                            },
+                   "STX":  {
+                               "m":  [
+                                         15,
+                                         12,
+                                         7,
+                                         16,
+                                         11
+                                     ],
+                               "o":  [
+                                         14,
+                                         14,
+                                         17,
+                                         15,
+                                         10
+                                     ],
+                               "why_en":  "Hard-drive duopoly scale and a HAMR density lead drive strong AI data-lake storage margins today, though historical cyclicality and SSD competition limit long-term optionality.",
+                               "why_th":  "ขนาดการผลิตในตลาดฮาร์ดดิสก์แบบผูกขาดร่วมและความนำหน้าด้านเทคโนโลยี HAMR หนุนอัตรากำไรจากการเก็บข้อมูล AI Data Lake แข็งแกร่ง แต่วัฏจักรธุรกิจและการแข่งขันจาก SSD จำกัดทางเลือกในระยะยาว"
+                           },
                    "TSM":  {
                                "m":  [
                                          20,
-                                         18,
+                                         17,
                                          16,
                                          20,
                                          18
                                      ],
                                "o":  [
                                          16,
-                                         17,
+                                         18,
                                          20,
                                          20,
-                                         14
+                                         15
                                      ],
-                               "why_en":  "Unmatched leading-edge process and CoWoS packaging dominance give TSMC an extraordinary moat and the ultimate AI supply-chain bottleneck, winning across all major chip designers.",
-                               "why_th":  "ความเป็นผู้นำเทคโนโลยีการผลิตขั้นสูงและบรรจุภัณฑ์ CoWoS ที่ไร้คู่เทียบสร้างป้อมปราการระดับโลกและเป็นคอขวดสำคัญที่สุดของห่วงโซ่ AI ที่ได้ประโยชน์จากนักออกแบบชิปทุกราย"
+                               "why_en":  "Unmatched leading-edge foundry scale, process leadership, and CoWoS packaging form an irreplaceable moat serving as the ultimate physical bottleneck for global AI silicon.",
+                               "why_th":  "ขนาดโรงงานรับจ้างผลิตชิปขั้นสูง ความนำหน้าด้านกระบวนการผลิต และบรรจุภัณฑ์ CoWoS ที่ไร้คู่เทียบสร้างป้อมปราการที่ทดแทนไม่ได้และเป็นคอขวดทางกายภาพสำคัญที่สุดของชิป AI โลก"
                            },
-                   "SKHY":  {
-                                "m":  [
-                                          16,
-                                          13,
-                                          11,
-                                          16,
-                                          11
-                                      ],
-                                "o":  [
-                                          18,
-                                          16,
-                                          18,
-                                          18,
-                                          13
-                                      ],
-                                "why_en":  "Number-one HBM share and tight NVIDIA-TSMC integration make it a core AI memory bottleneck with huge pricing power, though memory cyclicality limits structural moat durability.",
-                                "why_th":  "ส่วนแบ่ง HBM อันดับหนึ่งและความร่วมมือใกล้ชิดกับ NVIDIA และ TSMC ทำให้เป็นคอขวดสำคัญที่มีอำนาจตั้งราคาสูง แต่วัฏจักรธุรกิจหน่วยความจำจำกัดความทนทานของป้อมปราการ"
-                            }
+                   "TXN":  {
+                               "m":  [
+                                         15,
+                                         16,
+                                         10,
+                                         18,
+                                         18
+                                     ],
+                               "o":  [
+                                         8,
+                                         14,
+                                         14,
+                                         10,
+                                         12
+                                     ],
+                               "why_en":  "Broad analog breadth and low-cost 300mm fabs ensure exceptional durability and margins, though modest data-center power mix limits direct AI growth leverage.",
+                               "why_th":  "พอร์ตชิปแอนะล็อกที่ครอบคลุมและโรงงานเวเฟอร์ 300 มม. ต้นทุนต่ำรับประกันความยั่งยืนและอัตรากำไรชั้นยอด แต่สัดส่วนรายได้พลังงานดาต้าเซ็นเตอร์ที่ยังน้อยจำกัดแรงส่งโดยตรงจาก AI"
+                           },
+                   "WDC":  {
+                               "m":  [
+                                         13,
+                                         12,
+                                         7,
+                                         16,
+                                         11
+                                     ],
+                               "o":  [
+                                         14,
+                                         14,
+                                         16,
+                                         14,
+                                         10
+                                     ],
+                               "why_en":  "Nearline hard-drive duopoly scale captures surging hyperscale AI data-lake demand with strong current margins, though trailing HAMR timing and historical cyclicality temper upside.",
+                               "why_th":  "ขนาดการผลิตในตลาดฮาร์ดดิสก์คลาวด์แบบผูกขาดร่วมรับความต้องการจัดเก็บข้อมูล AI ขนาดใหญ่พร้อมอัตรากำไรสูงในปัจจุบัน แต่การเข้าสู่เทคโนโลยี HAMR ที่ช้ากว่าและวัฏจักรธุรกิจชะลอความโดดเด่นระยะยาว"
+                           }
                }
 }

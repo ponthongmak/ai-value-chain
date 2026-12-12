@@ -25,6 +25,7 @@ foreach ($n in $Layer) {
   $key = "L$n"
   $Ly = $layers | Where-Object { $_.n -eq $n }
   try {
+    $sw = [Diagnostics.Stopwatch]::StartNew()   # saved as durationSec: the Update panel's time estimates use it
     if (-not $Ly) { throw "No layer $n on the page." }
     Write-Host "`n=== Layer $n · $($Ly.name) ===" -ForegroundColor Cyan
     $who = Resolve-AiChoice 'news' $Account $Model
@@ -46,7 +47,9 @@ $stocks
 TODAY: $($today.ToString('yyyy-MM-dd'))
 PERIOD: $($today.AddDays(-$Days).ToString('yyyy-MM-dd')) to $($today.ToString('yyyy-MM-dd'))
 "@
-    $res = Invoke-AI -Task news -Prompt $promptText -SchemaPath $schemaPath -Account $Account -Model $Model
+    # Out of usage on that account: the next signed-in account takes over (the result records which model wrote it).
+    $switch = { param($c, $why) Write-Warning "[$key] $why; using $($c.profile.label) $($c.model)"; Write-JobStatus $key 'running' "$why. $($c.profile.label) $($c.model) is gathering the news instead" }
+    $res = Invoke-AIFallback -Task news -Prompt $promptText -SchemaPath $schemaPath -Account $Account -Model $Model -OnSwitch $switch
     $body = $res.structured
     if (-not $body -or -not $body.items) { throw 'The AI answered, but not in the expected news format.' }
 
@@ -61,13 +64,13 @@ PERIOD: $($today.AddDays(-$Days).ToString('yyyy-MM-dd')) to $($today.ToString('y
       layer = $n; name = $Ly.name; model = $(if ($res.model) { $res.model } else { $res.provider }); provider = $res.provider; account = $res.account
       generatedAt = (Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ')
       period = @($today.AddDays(-$Days).ToString('yyyy-MM-dd'), $today.ToString('yyyy-MM-dd'))
-      costUsd = $res.costUsd
+      costUsd = $res.costUsd; durationSec = [int]$sw.Elapsed.TotalSeconds; tokens = $res.tokens
       brief = $body.brief; themes = $body.themes; items = $items
     }
     [IO.File]::WriteAllText((Join-Path $NewsDir "$key.json"), ($out | ConvertTo-Json -Depth 8), $Utf8)
     & (Join-Path $PSScriptRoot 'build-analysis.ps1')
     Write-JobStatus $key 'done' "$($items.Count) news items"
-    Write-Host "[$key] done: $($items.Count) items."
+    Write-Host "[$key] done: $($items.Count) items | $(([string]$body.brief.en -split '(?<=[.!?])\s')[0])"
   } catch {
     $failed += $key
     Write-JobStatus $key 'error' $_.Exception.Message

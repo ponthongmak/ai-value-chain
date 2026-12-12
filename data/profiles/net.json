@@ -1,0 +1,778 @@
+{
+    "sector":  "net",
+    "generatedAt":  "2026-12-11T20:52:55Z",
+    "durationSec":  879,
+    "secPerStock":  126,
+    "tokens":  235678,
+    "complete":  true,
+    "steps":  [
+                  {
+                      "role":  "draft",
+                      "account":  "codex",
+                      "model":  "gpt-6.2-astra",
+                      "sec":  51,
+                      "tokens":  null,
+                      "calls":  1,
+                      "errors":  [
+                                     "Codex error: You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at 12:56 PM."
+                                 ]
+                  },
+                  {
+                      "role":  "draft",
+                      "account":  "claude",
+                      "model":  "claude-opus-5-5",
+                      "sec":  257,
+                      "tokens":  251002,
+                      "calls":  2,
+                      "errors":  [
+
+                                 ]
+                  },
+                  {
+                      "role":  "check",
+                      "account":  "antigravity",
+                      "model":  "gemini-4-neon-high",
+                      "sec":  686,
+                      "tokens":  null,
+                      "calls":  3,
+                      "errors":  [
+
+                                 ]
+                  }
+              ],
+    "stocks":  {
+                   "AAOI":  {
+                                "aiLevel":  "large",
+                                "en":  {
+                                           "oneLine":  "Makes parts that send internet data as flashes of light, plus equipment for cable TV networks.",
+                                           "sells":  "Optical transceivers: small plug-in devices that turn electrical signals into light for fiber cables and back again, built with lasers it makes itself. Cable TV equipment: amplifiers and other gear that boost TV and internet signals on cable networks.",
+                                           "buyers":  "Big data-center operators such as Microsoft, and cable equipment distributors such as Digicomm.",
+                                           "money":  "It earns money by selling hardware one unit at a time. Just two customers, Digicomm and Microsoft, made up about 82% of 2025 sales, so losing either one would hurt a lot. [Annual report](https://www.sec.gov/Archives/edgar/data/1158114/000143774926005875/aaoi20251231_10k.htm)",
+                                           "ai":  "It supplies the links that carry data between AI servers in data centers. Data-center sales were about 43% of revenue in 2025, but rose to about 58% in the third quarter of 2026; cable TV makes up most of the rest. Its 800G transceivers move 800 gigabits of data per second over fiber, so AI chips spread across many servers can share their work. [Quarterly results](https://www.sec.gov/Archives/edgar/data/1158114/000168316826008351/aaoi_ex9901.htm)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ผลิตอุปกรณ์ที่ส่งข้อมูลอินเทอร์เน็ตด้วยแสง และอุปกรณ์สำหรับเครือข่ายเคเบิลทีวี",
+                                           "sells":  "Optical transceiver คืออุปกรณ์ขนาดเล็กแบบเสียบใช้งาน ทำหน้าที่แปลงสัญญาณไฟฟ้าเป็นแสงเพื่อส่งผ่านสายใยแก้วนำแสง แล้วแปลงกลับเป็นสัญญาณไฟฟ้าที่ปลายทาง โดยใช้เลเซอร์ที่บริษัทผลิตเอง อีกกลุ่มคืออุปกรณ์เคเบิลทีวี เช่น ตัวขยายสัญญาณที่ช่วยให้สัญญาณทีวีและอินเทอร์เน็ตบนเครือข่ายเคเบิลแรงขึ้น",
+                                           "buyers":  "ผู้ให้บริการศูนย์ข้อมูลรายใหญ่อย่าง Microsoft และผู้จัดจำหน่ายอุปกรณ์เคเบิลอย่าง Digicomm",
+                                           "money":  "บริษัทมีรายได้จากการขายฮาร์ดแวร์เป็นชิ้น ในปี 2025 ลูกค้าเพียงสองราย คือ Digicomm และ Microsoft คิดเป็นราว 82% ของยอดขายทั้งหมด หากเสียลูกค้ารายใดรายหนึ่งไปจะกระทบรายได้อย่างมาก [รายงานประจำปี](https://www.sec.gov/Archives/edgar/data/1158114/000143774926005875/aaoi20251231_10k.htm)",
+                                           "ai":  "บริษัทผลิตอุปกรณ์เชื่อมต่อที่ใช้ส่งข้อมูลระหว่างเซิร์ฟเวอร์ AI ในศูนย์ข้อมูล ยอดขายกลุ่มศูนย์ข้อมูลคิดเป็นราว 43% ของรายได้ในปี 2025 และเพิ่มเป็นราว 58% ในไตรมาสสามของปี 2026 ส่วนที่เหลือเกือบทั้งหมดมาจากเคเบิลทีวี ตัวอย่างคือ transceiver รุ่น 800G ที่ส่งข้อมูลผ่านใยแก้วนำแสงได้ 800 กิกะบิตต่อวินาที ช่วยให้ชิป AI ที่กระจายอยู่ในเซิร์ฟเวอร์หลายเครื่องทำงานร่วมกันได้ [ผลประกอบการรายไตรมาส](https://www.sec.gov/Archives/edgar/data/1158114/000168316826008351/aaoi_ex9901.htm)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-11T19:05:42Z"
+                            },
+                   "ALAB":  {
+                                "aiLevel":  "core",
+                                "en":  {
+                                           "oneLine":  "Designs chips that help the parts inside AI servers pass data to each other quickly.",
+                                           "sells":  "Aries chips: boost data signals that fade as they travel along circuit boards and cables. Scorpio switches: route data between AI chips and other parts of a server. Taurus modules: keep signals clean in high-speed copper cables.",
+                                           "buyers":  "Big cloud companies such as Amazon, which buy directly or through the factories that build their servers. [Amazon agreement](https://www.sec.gov/Archives/edgar/data/1736297/000110465926012606/tm265461d1_ex10-1.htm)",
+                                           "money":  "It earns money from each chip or module it sells. Sales are very concentrated: three end customers made up about 86% of 2025 revenue, with one alone over 70%. [Annual report](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000010/alab-20251231.htm)",
+                                           "ai":  "Almost all of its sales go into AI and cloud servers, so AI is the heart of the business. It sits between the AI chip makers and the cloud companies, supplying the \u0027plumbing\u0027 that links chips together. For example, a Scorpio switch lets many AI chips in one server rack swap data while they work on the same task. [Quarterly results](https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-reports-third-quarter-2026-financial-results)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ออกแบบชิปที่ช่วยให้ชิ้นส่วนต่าง ๆ ในเซิร์ฟเวอร์ AI ส่งข้อมูลถึงกันได้รวดเร็ว",
+                                           "sells":  "ชิป Aries ช่วยเสริมสัญญาณข้อมูลที่อ่อนลงระหว่างเดินทางผ่านแผงวงจรและสายเคเบิล สวิตช์ Scorpio ทำหน้าที่ส่งข้อมูลระหว่างชิป AI กับชิ้นส่วนอื่นในเซิร์ฟเวอร์ ส่วนโมดูล Taurus ช่วยให้สัญญาณในสายทองแดงความเร็วสูงยังคมชัด",
+                                           "buyers":  "บริษัทคลาวด์รายใหญ่อย่าง Amazon ซึ่งซื้อโดยตรงหรือซื้อผ่านโรงงานที่รับประกอบเซิร์ฟเวอร์ให้ [ข้อตกลงกับ Amazon](https://www.sec.gov/Archives/edgar/data/1736297/000110465926012606/tm265461d1_ex10-1.htm)",
+                                           "money":  "บริษัทมีรายได้จากการขายชิปและโมดูลเป็นชิ้น ยอดขายกระจุกตัวสูงมาก ในปี 2025 ลูกค้าปลายทางเพียงสามรายคิดเป็นราว 86% ของรายได้ทั้งหมด โดยรายเดียวสูงกว่า 70% [รายงานประจำปี](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000010/alab-20251231.htm)",
+                                           "ai":  "ยอดขายเกือบทั้งหมดของบริษัทมาจากเซิร์ฟเวอร์ AI และคลาวด์ AI จึงเป็นหัวใจของธุรกิจ บริษัทอยู่ระหว่างผู้ผลิตชิป AI กับบริษัทคลาวด์ โดยทำหน้าที่เหมือน \u0027ระบบท่อ\u0027 ที่เชื่อมชิปเข้าด้วยกัน ตัวอย่างเช่น สวิตช์ Scorpio ช่วยให้ชิป AI หลายตัวในตู้เซิร์ฟเวอร์เดียวกันแลกเปลี่ยนข้อมูลกันขณะช่วยกันทำงานชิ้นเดียว [ผลประกอบการรายไตรมาส](https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-reports-third-quarter-2026-financial-results)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Added that one end customer alone accounted for over 70% of 2025 revenue in money (English and Thai), since citing only the top three (86%) understated single-customer risk.",
+                                               "Replaced the unverified investor-relations static-file link in money with the verified SEC EDGAR 2025 Form 10-K URL."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-11T19:05:42Z"
+                            },
+                   "ANET":  {
+                                "aiLevel":  "large",
+                                "en":  {
+                                           "oneLine":  "Makes the network switches and software that move data between computers in data centers.",
+                                           "sells":  "Switches: boxes that send data to the right computer inside a network. Routers: link separate networks together. EOS: the software that runs all its equipment, plus CloudVision to watch and update many devices from one screen.",
+                                           "buyers":  "Large cloud and AI companies such as Microsoft and Meta, plus internet providers, banks and other big businesses.",
+                                           "money":  "Most money comes from selling equipment, with steady yearly fees from support contracts and software subscriptions. Two customers made up 26% and 16% of 2025 revenue, so a few buyers matter a lot. [Annual report](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000013/anet-20251231.htm)",
+                                           "ai":  "It supplies the networks that tie thousands of AI chips together in data centers run by cloud companies. Big cloud and AI companies bought about 48% of its 2025 sales, though part of that is for regular cloud services. Its Etherlink switches connect servers training the same AI model so they can share results at every step. [Quarterly results](https://investors.arista.com/Communications/Press-Releases-and-Events/Press-Release-Detail/2026/Arista-Networks-Inc--Reports-Third-Quarter-2026-Financial-Results/default.aspx)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ผลิตสวิตช์เครือข่ายและซอฟต์แวร์ที่ใช้ส่งข้อมูลระหว่างคอมพิวเตอร์ในศูนย์ข้อมูล",
+                                           "sells":  "สวิตช์คืออุปกรณ์ที่ส่งข้อมูลไปยังคอมพิวเตอร์ปลายทางภายในเครือข่าย ส่วนเราเตอร์ใช้เชื่อมเครือข่ายต่าง ๆ เข้าด้วยกัน EOS คือซอฟต์แวร์ที่ควบคุมอุปกรณ์ทั้งหมดของบริษัท และมี CloudVision ไว้ตรวจสอบและอัปเดตอุปกรณ์จำนวนมากได้จากหน้าจอเดียว",
+                                           "buyers":  "บริษัทคลาวด์และ AI รายใหญ่อย่าง Microsoft และ Meta รวมถึงผู้ให้บริการอินเทอร์เน็ต ธนาคาร และธุรกิจขนาดใหญ่อื่น ๆ",
+                                           "money":  "รายได้ส่วนใหญ่มาจากการขายอุปกรณ์ และมีรายได้ต่อเนื่องทุกปีจากสัญญาดูแลอุปกรณ์และค่าสมาชิกซอฟต์แวร์ ในปี 2025 ลูกค้าสองรายคิดเป็น 26% และ 16% ของรายได้ ลูกค้าเพียงไม่กี่รายจึงมีความสำคัญมาก [รายงานประจำปี](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000013/anet-20251231.htm)",
+                                           "ai":  "บริษัทสร้างเครือข่ายที่เชื่อมชิป AI นับพันตัวเข้าด้วยกันในศูนย์ข้อมูลของบริษัทคลาวด์ ในปี 2025 บริษัทคลาวด์และ AI รายใหญ่ซื้อสินค้าคิดเป็นราว 48% ของยอดขาย แม้ส่วนหนึ่งจะใช้กับบริการคลาวด์ทั่วไป ตัวอย่างคือสวิตช์ Etherlink ที่เชื่อมเซิร์ฟเวอร์ซึ่งกำลังฝึกโมเดล AI ตัวเดียวกัน ให้แลกเปลี่ยนผลการคำนวณกันได้ทุกขั้นตอน [ผลประกอบการรายไตรมาส](https://investors.arista.com/Communications/Press-Releases-and-Events/Press-Release-Detail/2026/Arista-Networks-Inc--Reports-Third-Quarter-2026-Financial-Results/default.aspx)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-11T19:05:42Z"
+                            },
+                   "APH":  {
+                               "aiLevel":  "large",
+                               "en":  {
+                                          "oneLine":  "Makes connectors and cables that carry power and data in servers, cars, planes and factory machines.",
+                                          "sells":  "Connectors: plugs and sockets that join electronic parts. Ready-made cable assemblies: copper and fiber cables that carry power or data between devices. Sensors: parts that measure things like temperature and pressure.",
+                                          "buyers":  "Makers of servers and network equipment, carmakers, aircraft and defense manufacturers, and industrial equipment makers.",
+                                          "money":  "It gets paid for each part or cable assembly it ships. Once a manufacturer picks a part for a product, it often keeps reordering it for as long as that product is made.",
+                                          "ai":  "It supplies cables and connectors to the companies that build AI servers and networks. Its biggest market, computer and data-network equipment, is growing fast because of AI, though it also serves regular computing; cars, factories and defense make up most of the rest. In an AI server rack, its copper cables carry data between chips and its power connectors deliver electricity. [Quarterly results](https://investor.amphenol.com/news-and-events/news-details/2026/Amphenol-Reports-Record-Third-Quarter-2026-Results-and-Announces-Dividend-Increase-and-New-Stock-Repurchase-Program/default.aspx)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "ผลิตขั้วต่อและสายเคเบิลที่ส่งไฟและข้อมูลในเซิร์ฟเวอร์ รถยนต์ เครื่องบิน และเครื่องจักรในโรงงาน",
+                                          "sells":  "ขั้วต่อ คือปลั๊กและซ็อกเก็ตที่ใช้เชื่อมชิ้นส่วนอิเล็กทรอนิกส์เข้าด้วยกัน ชุดสายสำเร็จรูป คือสายทองแดงและสายใยแก้วนำแสงที่ใช้ส่งไฟหรือข้อมูลระหว่างอุปกรณ์ และเซนเซอร์ คือชิ้นส่วนที่ใช้วัดค่าต่าง ๆ เช่น อุณหภูมิและความดัน",
+                                          "buyers":  "ผู้ผลิตเซิร์ฟเวอร์และอุปกรณ์เครือข่าย ผู้ผลิตรถยนต์ ผู้ผลิตเครื่องบินและยุทโธปกรณ์ และผู้ผลิตเครื่องจักรอุตสาหกรรม",
+                                          "money":  "บริษัทมีรายได้จากชิ้นส่วนหรือชุดสายแต่ละชิ้นที่ส่งมอบ เมื่อผู้ผลิตเลือกใช้ชิ้นส่วนใดในสินค้ารุ่นหนึ่งแล้ว มักจะสั่งซื้อซ้ำไปตลอดช่วงที่ยังผลิตสินค้ารุ่นนั้น",
+                                          "ai":  "บริษัทป้อนสายเคเบิลและขั้วต่อให้ผู้ผลิตเซิร์ฟเวอร์และเครือข่าย AI ตลาดใหญ่ที่สุดของบริษัท คืออุปกรณ์คอมพิวเตอร์และเครือข่ายข้อมูล กำลังโตเร็วเพราะ AI แม้จะรวมงานคอมพิวเตอร์ทั่วไปด้วย ส่วนที่เหลือส่วนใหญ่มาจากรถยนต์ โรงงาน และกลาโหม ในตู้เซิร์ฟเวอร์ AI สายทองแดงของบริษัทใช้ส่งข้อมูลระหว่างชิป และขั้วต่อไฟใช้จ่ายไฟให้อุปกรณ์ [ผลประกอบการรายไตรมาส](https://investor.amphenol.com/news-and-events/news-details/2026/Amphenol-Reports-Record-Third-Quarter-2026-Results-and-Announces-Dividend-Increase-and-New-Stock-Repurchase-Program/default.aspx)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-11T19:05:42Z"
+                           },
+                   "CIEN":  {
+                                "aiLevel":  "large",
+                                "en":  {
+                                           "oneLine":  "Makes equipment that sends data as light through fiber cables between cities and data centers.",
+                                           "sells":  "Optical systems: equipment that sends many signals at once down a single fiber cable. Routers and switches: steer data between networks. It also sells software to manage networks, and services to install and maintain the equipment.",
+                                           "buyers":  "Cloud companies, telecom companies such as Verizon, and other organizations that run large networks. [Verizon network trial](https://www.ciena.com/about/newsroom/press-releases/verizon-advances-its-fiber-network-for-ai-workloads)",
+                                           "money":  "Most revenue comes from selling equipment when customers build or expand networks; maintenance and software support add recurring fees. Two customers made up about 38% of fiscal 2026 sales, so a few big buyers matter a lot. [Annual results](https://investor.ciena.com/news/news-details/2026/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results/default.aspx)",
+                                           "ai":  "It supplies the high-speed links between data centers that cloud companies need as they build for AI. AI is now a major driver of demand: sales grew 36% to $6.47 billion in fiscal 2026 as cloud companies spent more on networks. Its WaveLogic technology lets operators push more data through fiber they already own, and it is developing plug-in optical parts for links inside AI data centers.",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ผลิตอุปกรณ์ที่ส่งข้อมูลเป็นแสงผ่านสายใยแก้วนำแสง เชื่อมระหว่างเมืองและศูนย์ข้อมูล",
+                                           "sells":  "ระบบส่งสัญญาณแสง คืออุปกรณ์ที่ส่งหลายสัญญาณพร้อมกันบนสายใยแก้วเส้นเดียว ส่วนเราเตอร์และสวิตช์ทำหน้าที่ส่งข้อมูลระหว่างเครือข่าย บริษัทยังขายซอฟต์แวร์จัดการเครือข่าย และบริการติดตั้งและบำรุงรักษาอุปกรณ์",
+                                           "buyers":  "บริษัทคลาวด์ บริษัทโทรคมนาคมอย่าง Verizon และองค์กรอื่นที่ดูแลเครือข่ายขนาดใหญ่ [การทดสอบบนเครือข่าย Verizon](https://www.ciena.com/about/newsroom/press-releases/verizon-advances-its-fiber-network-for-ai-workloads)",
+                                           "money":  "รายได้ส่วนใหญ่มาจากการขายอุปกรณ์เมื่อลูกค้าสร้างหรือขยายเครือข่าย และมีรายได้ต่อเนื่องจากงานบำรุงรักษาและดูแลซอฟต์แวร์ ในปีงบประมาณ 2026 ลูกค้าสองรายคิดเป็นราว 38% ของยอดขาย ลูกค้ารายใหญ่ไม่กี่รายจึงมีความสำคัญมาก [ผลประกอบการประจำปี](https://investor.ciena.com/news/news-details/2026/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results/default.aspx)",
+                                           "ai":  "บริษัทผลิตอุปกรณ์เชื่อมต่อความเร็วสูงระหว่างศูนย์ข้อมูล ซึ่งบริษัทคลาวด์ต้องใช้เมื่อขยายระบบรองรับ AI ปัจจุบัน AI เป็นแรงขับเคลื่อนสำคัญของความต้องการ ในปีงบประมาณ 2026 ยอดขายเติบโต 36% เป็น 6.47 พันล้านดอลลาร์ เพราะบริษัทคลาวด์ลงทุนด้านเครือข่ายมากขึ้น เทคโนโลยี WaveLogic ช่วยให้ลูกค้าส่งข้อมูลได้มากขึ้นผ่านสายใยแก้วที่มีอยู่แล้ว และบริษัทกำลังพัฒนาชิ้นส่วนแสงแบบเสียบใช้งานสำหรับเชื่อมต่อภายในศูนย์ข้อมูล AI ด้วย",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Changed CIEN\u0027s inside-data-center optical parts from currently sold to in development, as its Vesta 200 and 1.6T Coherent-Lite products are still sampling with meaningful revenue not expected until fiscal 2028."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-11T19:05:42Z"
+                            },
+                   "CLS":  {
+                               "aiLevel":  "large",
+                               "en":  {
+                                          "oneLine":  "Builds the big computer cabinets and network boxes that fill data centers, mostly for cloud companies.",
+                                          "sells":  "Its main business builds server racks, tall cabinets packed with computers, and switches, boxes that direct data between those computers. A smaller business makes electronics for aircraft, medical devices and factory equipment.",
+                                          "buyers":  "Large cloud companies, which Celestica does not name, buy most of its data-center gear. Aerospace, medical and industrial firms pay it to build products to their designs.",
+                                          "money":  "Customers pay Celestica to design, build and test hardware, so each order is a one-off sale. A few buyers make up most of its sales: in the quarter ended September 2026, three customers made up about two-thirds of revenue. If one of them cuts orders, sales can drop quickly.",
+                                          "ai":  "Celestica supplies the hardware that cloud companies use to build their AI data centers. AI is its main source of growth: the data-center business brought in about 84% of revenue in the quarter ended September 2026. For example, it designs and builds the switches that let the AI chips in AMD\u0027s Helios rack share data as they work together on one task. [AMD announcement](https://www.amd.com/en/newsroom/press-releases/2026-3-16-amd-and-celestica-announce-collaboration-to-a.html)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "ผลิตตู้คอมพิวเตอร์ขนาดใหญ่และอุปกรณ์เครือข่ายสำหรับศูนย์ข้อมูล ลูกค้าส่วนใหญ่เป็นบริษัทคลาวด์",
+                                          "sells":  "ธุรกิจหลักคือการผลิตเซิร์ฟเวอร์แบบตู้ (rack) ซึ่งเป็นตู้สูงที่บรรจุคอมพิวเตอร์ไว้จำนวนมาก และสวิตช์ ซึ่งเป็นอุปกรณ์ที่คอยส่งข้อมูลระหว่างคอมพิวเตอร์เหล่านั้น อีกธุรกิจที่เล็กกว่าคือการผลิตอุปกรณ์อิเล็กทรอนิกส์สำหรับเครื่องบิน เครื่องมือแพทย์ และเครื่องจักรในโรงงาน",
+                                          "buyers":  "บริษัทคลาวด์รายใหญ่เป็นผู้ซื้ออุปกรณ์ศูนย์ข้อมูลส่วนใหญ่ แต่ Celestica ไม่เปิดเผยชื่อ ส่วนบริษัทด้านการบิน การแพทย์ และอุตสาหกรรมจ้าง Celestica ผลิตสินค้าตามแบบของตน",
+                                          "money":  "ลูกค้าจ่ายเงินให้ Celestica ออกแบบ ประกอบ และทดสอบฮาร์ดแวร์ รายได้จึงมาจากการขายเป็นครั้ง ๆ ตามคำสั่งซื้อ ยอดขายกระจุกอยู่กับลูกค้าไม่กี่ราย ในไตรมาสที่สิ้นสุดเดือนกันยายน 2026 ลูกค้าเพียงสามรายคิดเป็นราวสองในสามของรายได้ หากรายใดลดคำสั่งซื้อ ยอดขายก็อาจลดลงเร็ว",
+                                          "ai":  "Celestica ผลิตฮาร์ดแวร์ที่บริษัทคลาวด์ใช้สร้างศูนย์ข้อมูล AI และ AI คือแหล่งการเติบโตหลักของบริษัท ในไตรมาสที่สิ้นสุดเดือนกันยายน 2026 ธุรกิจศูนย์ข้อมูลทำรายได้ราว 84% ของทั้งหมด ตัวอย่างเช่น Celestica ออกแบบและผลิตสวิตช์ที่ให้ชิป AI ภายในตู้ Helios ของ AMD ส่งข้อมูลถึงกันขณะช่วยกันทำงานชิ้นเดียว [ประกาศของ AMD](https://www.amd.com/en/newsroom/press-releases/2026-3-16-amd-and-celestica-announce-collaboration-to-a.html)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-11T19:17:28Z"
+                           },
+                   "COHR":  {
+                                "aiLevel":  "large",
+                                "en":  {
+                                           "oneLine":  "Makes parts that send data as light through fiber cables, plus lasers used in factories.",
+                                           "sells":  "Its biggest product is optical transceivers, small plug-in devices that turn electrical signals into light and back, used in data centers and telecom networks. It also sells lasers and specialty materials that factories, including chipmakers, use to make electronics.",
+                                           "buyers":  "Cloud companies, makers of network equipment and industrial manufacturers buy from Coherent. NVIDIA has signed a multi-year deal that includes a multibillion-dollar commitment to buy its lasers and optical networking products. [NVIDIA agreement](https://nvidianews.nvidia.com/news/nvidia-and-coherent-announce-strategic-partnership-to-develop-optics-technology-to-scale-next-generation-data-center-architecture)",
+                                           "money":  "Coherent makes money by selling parts and equipment, one order at a time. Some large buyers, such as NVIDIA, have agreed to buy over several years.",
+                                           "ai":  "Coherent\u0027s transceivers let AI servers in different racks swap data quickly over fiber-optic cables. AI is the main driver of its growth: the data-center and communications business, which also serves telecom networks, made up 82% of sales in the quarter ended September 2026. [Quarterly presentation](https://ir.coherent.com/static-files/4c75f2dd-b6ef-4abb-9cf1-df95638a9058)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ผลิตชิ้นส่วนที่ส่งข้อมูลเป็นแสงผ่านสายไฟเบอร์ และเลเซอร์ที่ใช้ในโรงงาน",
+                                           "sells":  "สินค้าหลักคือตัวรับส่งสัญญาณแสง (optical transceiver) อุปกรณ์ขนาดเล็กแบบเสียบที่แปลงสัญญาณไฟฟ้าเป็นแสงและแปลงกลับ ใช้ในศูนย์ข้อมูลและเครือข่ายโทรคมนาคม นอกจากนี้ยังขายเลเซอร์และวัสดุพิเศษที่โรงงาน รวมถึงผู้ผลิตชิป ใช้ผลิตอุปกรณ์อิเล็กทรอนิกส์",
+                                           "buyers":  "ลูกค้ามีทั้งบริษัทคลาวด์ ผู้ผลิตอุปกรณ์เครือข่าย และผู้ผลิตในภาคอุตสาหกรรม ส่วน NVIDIA ได้ทำข้อตกลงหลายปีที่รวมถึงการผูกพันซื้อเลเซอร์และอุปกรณ์เครือข่ายใช้แสงมูลค่าหลายพันล้านดอลลาร์ [ข้อตกลงกับ NVIDIA](https://nvidianews.nvidia.com/news/nvidia-and-coherent-announce-strategic-partnership-to-develop-optics-technology-to-scale-next-generation-data-center-architecture)",
+                                           "money":  "Coherent ทำเงินจากการขายชิ้นส่วนและอุปกรณ์ตามคำสั่งซื้อแต่ละครั้ง ลูกค้ารายใหญ่บางราย เช่น NVIDIA ตกลงซื้อต่อเนื่องเป็นเวลาหลายปี",
+                                           "ai":  "ตัวรับส่งสัญญาณแสงของ Coherent ทำให้เซิร์ฟเวอร์ AI ที่อยู่คนละตู้ส่งข้อมูลถึงกันได้รวดเร็วผ่านสายไฟเบอร์ AI เป็นแรงขับเคลื่อนหลักของการเติบโต ในไตรมาสที่สิ้นสุดเดือนกันยายน 2026 ธุรกิจศูนย์ข้อมูลและการสื่อสาร ซึ่งรวมงานเครือข่ายโทรคมนาคมด้วย คิดเป็น 82% ของยอดขาย [เอกสารผลประกอบการรายไตรมาส](https://ir.coherent.com/static-files/4c75f2dd-b6ef-4abb-9cf1-df95638a9058)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-11T19:17:28Z"
+                            },
+                   "CRDO":  {
+                                "aiLevel":  "core",
+                                "en":  {
+                                           "oneLine":  "Designs cables and chips that let computers in AI data centers send data to each other fast.",
+                                           "sells":  "Its biggest product is active electrical cables, copper cables with small chips inside that keep the signal clean at very high speeds. It also sells chips that clean up signals in fiber-optic links, and licenses its chip designs to other companies.",
+                                           "buyers":  "Large cloud companies, including Amazon, and the equipment makers that build their data-center gear. [Company filing](https://www.sec.gov/Archives/edgar/data/1807794/000162828026014017/crdo-20260131.htm)",
+                                           "money":  "Most revenue comes from selling cables and chips; licensing fees add a smaller amount. Sales depend heavily on very few buyers: in the quarter ended October 2026, three end customers made up 75% of revenue, with one alone at 51%. [Company filing](https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/crdo-20261031.htm)",
+                                           "ai":  "Linking computers inside AI data centers is Credo\u0027s main business, so AI drives almost all of its sales. For example, its HiWire cables plug an AI server into a nearby network switch so it can share its work with other servers. [HiWire AECs](https://credosemi.com/products/hiwire-aec/)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ออกแบบสายสัญญาณและชิปที่ทำให้คอมพิวเตอร์ในศูนย์ข้อมูล AI ส่งข้อมูลถึงกันได้รวดเร็ว",
+                                           "sells":  "สินค้าหลักคือสายทองแดงแบบแอคทีฟ (active electrical cable) ซึ่งมีชิปเล็ก ๆ อยู่ในสายเพื่อรักษาสัญญาณให้ชัดเมื่อส่งข้อมูลด้วยความเร็วสูงมาก บริษัทยังขายชิปที่ช่วยปรับสัญญาณให้ชัดในการเชื่อมต่อผ่านใยแก้วนำแสง และขายสิทธิ์ใช้แบบชิปให้บริษัทอื่น",
+                                           "buyers":  "ผู้ให้บริการคลาวด์รายใหญ่ รวมถึง Amazon และผู้ผลิตอุปกรณ์ที่ผลิตฮาร์ดแวร์ให้ศูนย์ข้อมูลของบริษัทเหล่านี้ [เอกสารที่บริษัทยื่นต่อ ก.ล.ต. สหรัฐฯ](https://www.sec.gov/Archives/edgar/data/1807794/000162828026014017/crdo-20260131.htm)",
+                                           "money":  "รายได้ส่วนใหญ่มาจากการขายสายสัญญาณและชิป ส่วนค่าสิทธิ์ใช้แบบชิปมีสัดส่วนน้อยกว่า ยอดขายพึ่งพาลูกค้าเพียงไม่กี่ราย ในไตรมาสที่สิ้นสุดเดือนตุลาคม 2026 ลูกค้าปลายทางสามรายคิดเป็น 75% ของรายได้ โดยรายใหญ่ที่สุดเพียงรายเดียวคิดเป็น 51% [เอกสารที่บริษัทยื่นต่อ ก.ล.ต. สหรัฐฯ](https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/crdo-20261031.htm)",
+                                           "ai":  "ธุรกิจหลักของ Credo คือการเชื่อมต่อคอมพิวเตอร์ในศูนย์ข้อมูล AI ยอดขายเกือบทั้งหมดจึงมาจาก AI ตัวอย่างเช่น สาย HiWire ใช้เสียบเซิร์ฟเวอร์ AI เข้ากับสวิตช์เครือข่ายที่อยู่ใกล้กัน เพื่อให้เซิร์ฟเวอร์ส่งงานที่คำนวณได้ไปยังเครื่องอื่น [หน้าผลิตภัณฑ์ HiWire AEC](https://credosemi.com/products/hiwire-aec/)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Updated customer concentration in money from the outdated and inaccurate January 2026 figure (two customers at 87%) to the October 2026 Form 10-Q (three end customers at 75%, led by one at 51%).",
+                                               "Replaced the mismatched HiWire CLOS switch-fabric PDF link in ai with Credo\u0027s main HiWire AEC product page, which covers server-to-switch connections."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-11T19:17:28Z"
+                            },
+                   "CSCO":  {
+                                "aiLevel":  "part",
+                                "en":  {
+                                           "oneLine":  "Makes the equipment that links computers into networks, plus software that keeps those networks safe and running.",
+                                           "sells":  "Cisco sells switches, which connect computers within a building or data center, and routers, which move data between networks. It also sells security software, support contracts, and Splunk, software that helps teams spot outages and cyberattacks.",
+                                           "buyers":  "Businesses, governments, telecom companies and large cloud companies such as Meta, which uses Cisco chips in its data-center switches. [Meta deployment](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2021/m11/cisco-and-meta-partner-on-open-compute-project-contribution.html)",
+                                           "money":  "Customers buy network equipment as one-off purchases. They also pay recurring fees for software subscriptions and support contracts, which make up a large, steady part of revenue.",
+                                           "ai":  "Cisco sells the network gear and chips that link AI computers together. AI is a growing but still smaller part of its business: Cisco expects about $9 billion from big cloud companies\u0027 AI projects in the year to July 2027, around 12% of sales. For example, its Silicon One P200 chip powers a router that links AI data centers in different places so they can work as one. [P200 announcement](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2025/m10/cisco-sets-benchmark-with-industry-most-scalable-efficient-51-2t-routing-systems-for-distributed-ai-workloads.html)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ผลิตอุปกรณ์ที่เชื่อมคอมพิวเตอร์เข้าเป็นเครือข่าย และซอฟต์แวร์ที่ดูแลให้เครือข่ายปลอดภัยและทำงานได้ต่อเนื่อง",
+                                           "sells":  "Cisco ขายสวิตช์ซึ่งเชื่อมคอมพิวเตอร์ภายในอาคารหรือศูนย์ข้อมูลเข้าด้วยกัน และเราเตอร์ซึ่งส่งข้อมูลระหว่างเครือข่าย นอกจากนี้ยังขายซอฟต์แวร์รักษาความปลอดภัย สัญญาบริการดูแลระบบ และ Splunk ซอฟต์แวร์ที่ช่วยให้ทีมงานตรวจพบระบบล่มและการโจมตีทางไซเบอร์",
+                                           "buyers":  "ลูกค้ามีทั้งภาคธุรกิจ หน่วยงานรัฐ บริษัทโทรคมนาคม และบริษัทคลาวด์รายใหญ่อย่าง Meta ซึ่งใช้ชิปของ Cisco ในสวิตช์ของศูนย์ข้อมูล [การใช้งานของ Meta](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2021/m11/cisco-and-meta-partner-on-open-compute-project-contribution.html)",
+                                           "money":  "ลูกค้าซื้ออุปกรณ์เครือข่ายเป็นครั้ง ๆ และจ่ายค่าบริการต่อเนื่องสำหรับซอฟต์แวร์แบบสมัครสมาชิกและสัญญาดูแลระบบ ซึ่งเป็นรายได้ก้อนใหญ่ที่ค่อนข้างสม่ำเสมอ",
+                                           "ai":  "Cisco ขายอุปกรณ์เครือข่ายและชิปที่เชื่อมคอมพิวเตอร์ AI เข้าด้วยกัน AI เป็นส่วนที่กำลังโต แต่ยังเป็นสัดส่วนไม่มาก Cisco คาดว่าจะมีรายได้จากโครงการ AI ของบริษัทคลาวด์รายใหญ่ราว 9 พันล้านดอลลาร์ในปีบัญชีที่สิ้นสุดเดือนกรกฎาคม 2027 หรือประมาณ 12% ของยอดขาย ตัวอย่างเช่น ชิป Silicon One P200 ใช้ในเราเตอร์ที่เชื่อมศูนย์ข้อมูล AI ซึ่งตั้งอยู่คนละแห่งให้ทำงานร่วมกันได้เหมือนเป็นที่เดียว [ประกาศเปิดตัว P200](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2025/m10/cisco-sets-benchmark-with-industry-most-scalable-efficient-51-2t-routing-systems-for-distributed-ai-workloads.html)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Changed \u0027minor\u0027 to \u0027smaller\u0027 in en.ai so a 12% revenue share matches aiLevel \u0027part\u0027 and the Thai wording."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-11T19:17:28Z"
+                            },
+                   "DELL":  {
+                                "aiLevel":  "large",
+                                "en":  {
+                                           "oneLine":  "Makes PCs, data storage systems and the powerful server computers that run AI.",
+                                           "sells":  "Dell\u0027s biggest seller is now AI servers, powerful computers built with NVIDIA chips for heavy AI work. It also sells regular servers, storage systems that hold company data, and laptops and desktop PCs.",
+                                           "buyers":  "Consumers, businesses and governments buy Dell products. Cloud companies such as CoreWeave buy whole racks of AI servers. [CoreWeave delivery](https://www.dell.com/en-us/blog/dell-first-to-ship-systems-built-on-nvidia-vera-rubin-platform-to-coreweave)",
+                                           "money":  "Dell makes most of its money from one-off hardware sales. Support and repair contracts bring in steady, recurring revenue after the equipment is installed. AI servers sell for a lot but earn a thinner profit per dollar of sales than regular servers or storage.",
+                                           "ai":  "Dell builds ready-to-plug-in racks of its PowerEdge servers with NVIDIA GPUs, the chips that do the heavy maths for AI, so customers can train and run AI models. AI servers brought in $22 billion, about 40% of Dell\u0027s revenue, in the quarter ended October 2026. [Quarterly results](https://www.dell.com/en-us/newsroom/announcements/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ผลิตคอมพิวเตอร์ส่วนบุคคล ระบบจัดเก็บข้อมูล และเซิร์ฟเวอร์ประสิทธิภาพสูงสำหรับงาน AI",
+                                           "sells":  "สินค้าที่ทำยอดขายสูงสุดของ Dell ตอนนี้คือเซิร์ฟเวอร์ AI คอมพิวเตอร์กำลังสูงที่ใช้ชิป NVIDIA สำหรับงาน AI หนัก ๆ นอกจากนี้ยังขายเซิร์ฟเวอร์ทั่วไป ระบบจัดเก็บข้อมูลขององค์กร รวมถึงโน้ตบุ๊กและคอมพิวเตอร์ตั้งโต๊ะ",
+                                           "buyers":  "ลูกค้ามีทั้งผู้บริโภค ภาคธุรกิจ และหน่วยงานรัฐ ส่วนบริษัทคลาวด์อย่าง CoreWeave ซื้อเซิร์ฟเวอร์ AI แบบยกตู้ [การส่งมอบให้ CoreWeave](https://www.dell.com/en-us/blog/dell-first-to-ship-systems-built-on-nvidia-vera-rubin-platform-to-coreweave)",
+                                           "money":  "รายได้ส่วนใหญ่ของ Dell มาจากการขายฮาร์ดแวร์เป็นครั้ง ๆ หลังติดตั้งแล้ว สัญญาบริการและซ่อมบำรุงสร้างรายได้ต่อเนื่องที่ค่อนข้างสม่ำเสมอ เซิร์ฟเวอร์ AI มีราคาขายสูง แต่กำไรต่อยอดขายแต่ละดอลลาร์บางกว่าเซิร์ฟเวอร์ทั่วไปหรือระบบจัดเก็บข้อมูล",
+                                           "ai":  "Dell ประกอบเซิร์ฟเวอร์ PowerEdge ที่ใช้ GPU ของ NVIDIA ซึ่งเป็นชิปที่ทำงานคำนวณหนัก ๆ ให้ AI เป็นตู้ที่พร้อมเสียบใช้งาน เพื่อให้ลูกค้าใช้ฝึกและใช้งานโมเดล AI ในไตรมาสที่สิ้นสุดเดือนตุลาคม 2026 เซิร์ฟเวอร์ AI ทำรายได้ 2.2 หมื่นล้านดอลลาร์ หรือราว 40% ของรายได้ทั้งหมดของ Dell [ผลประกอบการรายไตรมาส](https://www.dell.com/en-us/newsroom/announcements/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Replaced \u0027PCs\u0027 with \u0027regular servers\u0027 in en.money and th.money because Dell\u0027s AI servers and PCs both earn mid-single-digit operating margins, while regular servers and storage earn much higher margins."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-11T19:17:28Z"
+                            },
+                   "FN":  {
+                              "aiLevel":  "large",
+                              "en":  {
+                                         "oneLine":  "Builds the parts that turn electrical signals into light, so computers can send data through glass fibers.",
+                                         "sells":  "Its biggest product is optical transceivers: small plug-in modules that send and receive data as light, both inside data centers and across long-distance telecom networks. It also builds lasers, sensors and parts for cars and factories, always to its customers\u0027 designs.",
+                                         "buyers":  "Networking and computing companies hire Fabrinet to make their products. The four biggest in fiscal 2026 were Cisco, NVIDIA, Nokia and Amazon. [Annual report](https://www.sec.gov/Archives/edgar/data/0001408710/000140871026000028/fn-20260626.htm)",
+                                         "money":  "Fabrinet is a contract manufacturer: customers pay it to buy parts, assemble and test their products, mostly in factories in Thailand. Sales are concentrated: Cisco (about 20%), NVIDIA (16%), Nokia (11%) and Amazon (11%) made up about 57% of fiscal 2026 sales.",
+                                         "ai":  "AI is Fabrinet\u0027s biggest growth driver. Thousands of AI chips training one model must swap data very fast, and the optical modules Fabrinet builds carry that data between servers. For example, it makes high-speed transceivers for NVIDIA\u0027s AI systems. Part of its optical sales still goes to ordinary telecom networks that have nothing to do with AI.",
+                                         "layers":  [
+
+                                                    ]
+                                     },
+                              "th":  {
+                                         "oneLine":  "ผลิตชิ้นส่วนที่แปลงสัญญาณไฟฟ้าเป็นแสง เพื่อให้คอมพิวเตอร์ส่งข้อมูลผ่านสายใยแก้วได้",
+                                         "sells":  "สินค้าหลักคือ optical transceiver หรือโมดูลขนาดเล็กแบบเสียบที่รับส่งข้อมูลด้วยแสง ใช้ทั้งภายในศูนย์ข้อมูลและในเครือข่ายโทรคมนาคมระยะไกล นอกจากนี้ยังผลิตเลเซอร์ เซ็นเซอร์ และชิ้นส่วนสำหรับรถยนต์และโรงงาน โดยผลิตตามแบบที่ลูกค้าออกแบบมาทั้งหมด",
+                                         "buyers":  "ลูกค้าคือบริษัทด้านเครือข่ายและคอมพิวเตอร์ที่จ้าง Fabrinet ผลิตสินค้า โดยลูกค้ารายใหญ่สุดสี่รายในปีบัญชี 2026 คือ Cisco, NVIDIA, Nokia และ Amazon [รายงานประจำปี](https://www.sec.gov/Archives/edgar/data/0001408710/000140871026000028/fn-20260626.htm)",
+                                         "money":  "Fabrinet เป็นผู้รับจ้างผลิต ลูกค้าจ่ายเงินให้บริษัทจัดหาชิ้นส่วน ประกอบ และทดสอบสินค้า โดยโรงงานส่วนใหญ่อยู่ในประเทศไทย รายได้กระจุกตัวอยู่กับลูกค้าไม่กี่ราย คือ Cisco (ราว 20%) NVIDIA (16%) Nokia (11%) และ Amazon (11%) รวมกันราว 57% ของยอดขายปีบัญชี 2026",
+                                         "ai":  "AI คือแรงขับเคลื่อนการเติบโตที่ใหญ่ที่สุดของ Fabrinet เพราะชิป AI นับพันตัวที่ช่วยกันฝึกโมเดลเดียวกันต้องแลกข้อมูลกันเร็วมาก และโมดูลแสงที่ Fabrinet ผลิตคือตัวส่งข้อมูลระหว่างเซิร์ฟเวอร์ ตัวอย่างเช่น บริษัทผลิต transceiver ความเร็วสูงให้ระบบ AI ของ NVIDIA อย่างไรก็ดี ยอดขายอุปกรณ์แสงส่วนหนึ่งยังมาจากเครือข่ายโทรคมนาคมทั่วไปที่ไม่เกี่ยวกับ AI",
+                                         "layers":  [
+
+                                                    ]
+                                     },
+                              "issues":  [
+
+                                         ],
+                              "checked":  true,
+                              "by":  {
+                                         "draft":  "gpt-6.2-astra",
+                                         "revise":  "claude-opus-5-5",
+                                         "check":  "gemini-4-neon-high"
+                                     },
+                              "at":  "2026-12-11T19:29:28Z"
+                          },
+                   "GLW":  {
+                               "aiLevel":  "part",
+                               "en":  {
+                                          "oneLine":  "Makes the glass fibers that carry internet data, plus tough glass for phones, TVs and cars.",
+                                          "sells":  "Its largest businesses are optical fiber, cables and connectors that carry data as light, and glass sheets for TV and computer screens. It also sells Gorilla Glass for phone screens, ceramic filters that clean car exhaust, and materials for solar panels and lab equipment.",
+                                          "buyers":  "Telecom companies, data center owners such as Meta, screen and phone makers, and carmakers. [Meta agreement](https://investor.corning.com/news-and-events/news/news-details/2026/Corning-and-Meta-Announce-Multiyear-up-to-6-Billion-Agreement-to-Accelerate-US-Data-Center-Buildout/)",
+                                          "money":  "Corning makes money by selling the products it manufactures. Some big customers sign supply deals that last several years and order more as they build new data centers or factories.",
+                                          "ai":  "Corning supplies the fiber and connectors that link AI servers inside data centers. AI is a fast-growing but still minority part of the company: in Q3 2026, sales of products for generative AI (AI that creates text or images) more than doubled from a year earlier. For example, Meta signed a multiyear deal worth up to $6 billion for Corning fiber in its US data centers. [Quarterly results](https://www.sec.gov/Archives/edgar/data/24741/000002474126000273/glw-20261027xex99xq32026.htm)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "ผลิตสายใยแก้วที่ใช้ส่งข้อมูลอินเทอร์เน็ต และกระจกเนื้อแข็งสำหรับโทรศัพท์ ทีวี และรถยนต์",
+                                          "sells":  "ธุรกิจใหญ่ที่สุดคือใยแก้วนำแสง สายเคเบิล และหัวต่อที่ส่งข้อมูลด้วยแสง และแผ่นกระจกสำหรับจอทีวีและจอคอมพิวเตอร์ นอกจากนี้ยังขาย Gorilla Glass สำหรับหน้าจอโทรศัพท์ ไส้กรองเซรามิกที่ช่วยกรองไอเสียรถยนต์ และวัสดุสำหรับแผงโซลาร์เซลล์และอุปกรณ์ห้องแล็บ",
+                                          "buyers":  "ผู้ให้บริการโทรคมนาคม เจ้าของศูนย์ข้อมูลอย่าง Meta ผู้ผลิตจอและโทรศัพท์ และผู้ผลิตรถยนต์ [ข้อตกลงกับ Meta](https://investor.corning.com/news-and-events/news/news-details/2026/Corning-and-Meta-Announce-Multiyear-up-to-6-Billion-Agreement-to-Accelerate-US-Data-Center-Buildout/)",
+                                          "money":  "Corning ทำเงินจากการขายสินค้าที่ผลิตเอง ลูกค้ารายใหญ่บางรายทำสัญญาซื้อระยะยาวหลายปี และสั่งเพิ่มเมื่อสร้างศูนย์ข้อมูลหรือโรงงานใหม่",
+                                          "ai":  "Corning ขายใยแก้วและหัวต่อที่ใช้เชื่อมเซิร์ฟเวอร์ AI ภายในศูนย์ข้อมูล AI เป็นส่วนที่โตเร็วแต่ยังเป็นสัดส่วนส่วนน้อยของบริษัท ในไตรมาสสามปี 2026 ยอดขายสินค้าสำหรับ generative AI (AI ที่สร้างข้อความหรือภาพได้) เพิ่มขึ้นกว่าเท่าตัวจากปีก่อน ตัวอย่างเช่น Meta ทำสัญญาหลายปีมูลค่าสูงสุด 6 พันล้านดอลลาร์ เพื่อซื้อใยแก้วของ Corning ไปใช้ในศูนย์ข้อมูลในสหรัฐฯ [ผลประกอบการรายไตรมาส](https://www.sec.gov/Archives/edgar/data/24741/000002474126000273/glw-20261027xex99xq32026.htm)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-11T19:29:28Z"
+                           },
+                   "HPE":  {
+                               "aiLevel":  "part",
+                               "en":  {
+                                          "oneLine":  "Builds the computers and networks that businesses use to run programs, store data and train AI.",
+                                          "sells":  "HPE\u0027s biggest products are servers (powerful computers that run programs) and networking gear that connects devices, which grew much larger after it bought Juniper Networks in 2025. It also sells storage systems that hold data, and GreenLake, a service that lets customers pay for computing as they use it.",
+                                          "buyers":  "Companies, cloud providers, telecom operators, governments and research labs.",
+                                          "money":  "Customers can buy equipment outright, lease it, or pay over time based on use. HPE also earns recurring fees for software and technical support.",
+                                          "ai":  "HPE puts AI chips, networking and cooling together into complete systems that train and run AI models. AI systems brought in $5.8 billion in fiscal 2026, up 28%, which is roughly an eighth of HPE\u0027s total sales. For example, HPE Private Cloud AI lets a company run AI on its own equipment instead of renting from a cloud. [Earnings call](https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q4-2026/q4-2026-earnings-transcript.pdf#page=8)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "ผลิตคอมพิวเตอร์และระบบเครือข่ายที่องค์กรใช้รันโปรแกรม เก็บข้อมูล และฝึก AI",
+                                          "sells":  "สินค้าหลักคือเซิร์ฟเวอร์ (คอมพิวเตอร์กำลังสูงที่ใช้รันโปรแกรม) และอุปกรณ์เครือข่ายที่เชื่อมอุปกรณ์ต่าง ๆ เข้าด้วยกัน ซึ่งขยายตัวมากหลังซื้อกิจการ Juniper Networks ในปี 2025 นอกจากนี้ยังขายระบบจัดเก็บข้อมูล และบริการ GreenLake ที่ให้ลูกค้าจ่ายค่าประมวลผลตามที่ใช้จริง",
+                                          "buyers":  "ภาคธุรกิจ ผู้ให้บริการคลาวด์ ผู้ให้บริการโทรคมนาคม หน่วยงานรัฐ และห้องแล็บวิจัย",
+                                          "money":  "ลูกค้าเลือกได้ว่าจะซื้ออุปกรณ์ขาด เช่า หรือทยอยจ่ายตามการใช้งาน HPE ยังมีรายได้ประจำจากค่าซอฟต์แวร์และบริการสนับสนุนทางเทคนิค",
+                                          "ai":  "HPE นำชิป AI อุปกรณ์เครือข่าย และระบบระบายความร้อนมาประกอบเป็นระบบสำเร็จรูปสำหรับฝึกและใช้งานโมเดล AI ปีบัญชี 2026 ยอดขายระบบ AI อยู่ที่ 5.8 พันล้านดอลลาร์ เพิ่มขึ้น 28% หรือราวหนึ่งในแปดของยอดขายทั้งบริษัท ตัวอย่างคือ HPE Private Cloud AI ที่ให้องค์กรใช้งาน AI บนเครื่องของตัวเองได้โดยไม่ต้องเช่าคลาวด์ [การแถลงผลประกอบการ](https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q4-2026/q4-2026-earnings-transcript.pdf#page=8)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-11T19:29:28Z"
+                           },
+                   "JBL":  {
+                               "aiLevel":  "large",
+                               "en":  {
+                                          "oneLine":  "Builds products for other companies, from cabinets full of AI computers to medical devices and car parts.",
+                                          "sells":  "Its largest business designs and assembles servers, racks (tall cabinets packed with servers) and networking gear for data centers. It also makes medical devices, car electronics and consumer gadgets for other brands.",
+                                          "buyers":  "Cloud providers and networking companies, plus makers of medical devices, cars and consumer electronics.",
+                                          "money":  "Jabil is a contract manufacturer: customers pay it to buy parts and build their products in large batches. One unnamed customer made up 20% of fiscal 2026 sales, so changes in that customer\u0027s orders can move the whole company. [Annual report](https://www.sec.gov/Archives/edgar/data/898293/000162828026067038/jbl-20260831.htm)",
+                                          "ai":  "Jabil builds and tests complete racks of AI servers for data centers, including the parts that deliver power and remove heat. AI is now its main source of growth: the company says AI demand drove much of its sales increase in fiscal 2026. Its healthcare, car and consumer businesses are not tied to AI. [Shareholder filing](https://www.sec.gov/Archives/edgar/data/898293/000162828026078411/jbl-20261209.htm)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "รับผลิตสินค้าให้บริษัทอื่น ตั้งแต่ตู้คอมพิวเตอร์ AI ไปจนถึงอุปกรณ์การแพทย์และชิ้นส่วนรถยนต์",
+                                          "sells":  "ธุรกิจใหญ่ที่สุดคือออกแบบและประกอบเซิร์ฟเวอร์ แร็ก (ตู้สูงที่บรรจุเซิร์ฟเวอร์หลายเครื่อง) และอุปกรณ์เครือข่ายสำหรับศูนย์ข้อมูล นอกจากนี้ยังรับผลิตอุปกรณ์การแพทย์ ชิ้นส่วนอิเล็กทรอนิกส์ในรถยนต์ และแกดเจ็ตสำหรับผู้บริโภคให้แบรนด์ต่าง ๆ",
+                                          "buyers":  "ผู้ให้บริการคลาวด์และบริษัทอุปกรณ์เครือข่าย รวมถึงผู้ผลิตอุปกรณ์การแพทย์ รถยนต์ และเครื่องใช้อิเล็กทรอนิกส์",
+                                          "money":  "Jabil เป็นผู้รับจ้างผลิต ลูกค้าจ่ายเงินให้บริษัทจัดหาชิ้นส่วนและผลิตสินค้าเป็นล็อตใหญ่ ลูกค้ารายหนึ่งที่ไม่เปิดเผยชื่อคิดเป็น 20% ของยอดขายปีบัญชี 2026 หากลูกค้ารายนี้เพิ่มหรือลดคำสั่งซื้อ ก็กระทบทั้งบริษัทได้ [รายงานประจำปี](https://www.sec.gov/Archives/edgar/data/898293/000162828026067038/jbl-20260831.htm)",
+                                          "ai":  "Jabil ประกอบและทดสอบแร็กเซิร์ฟเวอร์ AI ทั้งตู้สำหรับศูนย์ข้อมูล รวมถึงระบบจ่ายไฟและระบายความร้อน ปัจจุบัน AI เป็นแหล่งการเติบโตหลัก โดยบริษัทระบุว่าความต้องการด้าน AI เป็นตัวขับเคลื่อนยอดขายที่เพิ่มขึ้นส่วนใหญ่ในปีบัญชี 2026 ส่วนธุรกิจการแพทย์ รถยนต์ และสินค้าผู้บริโภคไม่เกี่ยวกับ AI [เอกสารสำหรับผู้ถือหุ้น](https://www.sec.gov/Archives/edgar/data/898293/000162828026078411/jbl-20261209.htm)",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "gpt-6.2-astra",
+                                          "revise":  "claude-opus-5-5",
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-11T19:29:28Z"
+                           },
+                   "KEYS":  {
+                                "aiLevel":  "part",
+                                "en":  {
+                                           "oneLine":  "Makes tools that check whether chips, cables and networks send signals correctly.",
+                                           "sells":  "Its main products are test instruments that measure electronic and radio signals, and design software that lets engineers simulate chips and networks before building them. It also repairs and recalibrates (re-checks the accuracy of) test equipment.",
+                                           "buyers":  "Chip and network equipment makers, cloud companies, carmakers, aerospace and defense companies, and government labs.",
+                                           "money":  "Most money comes from selling test instruments and software licenses. Software subscriptions, repairs and regular accuracy checks bring in recurring revenue after the first sale.",
+                                           "ai":  "Keysight sells the testing tools used to build AI networks. This is a fast-growing part of the business, alongside testing for phones, cars and aircraft. For example, manufacturers use its instruments to check that copper and fiber links between AI servers can reliably carry 1.6 trillion bits per second (called 1.6T). [Earnings remarks](https://s22.q4cdn.com/444849635/files/doc_earnings/2026/q4/transcript/Q4-FY2026-Prepared-Remarks.pdf#page=3)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ผลิตเครื่องมือที่ใช้ตรวจว่าชิป สายสัญญาณ และเครือข่ายส่งสัญญาณได้ถูกต้องหรือไม่",
+                                           "sells":  "สินค้าหลักคือเครื่องมือทดสอบที่วัดสัญญาณไฟฟ้าและสัญญาณวิทยุ และซอฟต์แวร์ออกแบบที่ให้วิศวกรจำลองการทำงานของชิปและเครือข่ายก่อนสร้างจริง บริษัทยังรับซ่อมและสอบเทียบ (ตรวจความแม่นยำซ้ำ) เครื่องมือทดสอบด้วย",
+                                           "buyers":  "ผู้ผลิตชิปและอุปกรณ์เครือข่าย บริษัทคลาวด์ ผู้ผลิตรถยนต์ บริษัทด้านการบิน อวกาศ และกลาโหม และห้องแล็บของรัฐ",
+                                           "money":  "รายได้ส่วนใหญ่มาจากการขายเครื่องมือทดสอบและค่าลิขสิทธิ์ซอฟต์แวร์ หลังการขายยังมีรายได้ต่อเนื่องจากค่าสมาชิกซอฟต์แวร์ ค่าซ่อม และค่าสอบเทียบเครื่องมือตามรอบ",
+                                           "ai":  "Keysight ขายเครื่องมือทดสอบที่ใช้ในการสร้างเครือข่าย AI ซึ่งเป็นธุรกิจส่วนที่โตเร็ว ควบคู่กับงานทดสอบโทรศัพท์ รถยนต์ และอากาศยาน ตัวอย่างเช่น ผู้ผลิตใช้เครื่องมือของ Keysight ตรวจว่าสายทองแดงและสายใยแก้วที่เชื่อมเซิร์ฟเวอร์ AI ส่งข้อมูลได้เสถียรที่ความเร็ว 1.6 ล้านล้านบิตต่อวินาที (เรียกว่า 1.6T) [เอกสารแถลงผลประกอบการ](https://s22.q4cdn.com/444849635/files/doc_earnings/2026/q4/transcript/Q4-FY2026-Prepared-Remarks.pdf#page=3)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "gpt-6.2-astra",
+                                           "revise":  "claude-opus-5-5",
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-11T19:29:28Z"
+                            },
+                   "LITE":  {
+                                "aiLevel":  "core",
+                                "en":  {
+                                           "oneLine":  "Makes the lasers and light-based parts that let AI computers in data centers send data to each other quickly.",
+                                           "sells":  "Laser chips and other optical parts that turn electrical data into light. It sells them to companies that build transceivers (plug-in modules that send data over fiber-optic cables). It also sells its own complete transceivers and optical circuit switches (OCS, boxes that redirect beams of light between servers), plus smaller product lines for telecom networks and lasers for factories and consumer devices.",
+                                           "buyers":  "Big cloud companies building AI data centers, transceiver makers, Nvidia (which signed a multibillion-dollar purchase commitment in 2026) and telecom equipment makers. [Nvidia](https://nvidianews.nvidia.com/news/nvidia-announces-strategic-partnership-with-lumentum-to-develop-state-of-the-art-optics-technology)",
+                                           "money":  "Mostly one-off sales of components and equipment, and a few very large cloud customers drive much of it. Revenue rose 83% to about $3.0 billion in the year to June 2026. Under official accounting rules it reported a huge loss, caused by a one-time charge of about $7.8 billion on its convertible debt that involved no cash. Its adjusted profit was positive. [FY2026 results](https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-Fourth-Quarter-and-Full-Fiscal-Year-2026-Results/default.aspx)",
+                                           "ai":  "Lumentum\u0027s lasers and optics carry data between GPUs (the chips that do the heavy maths for AI) and between servers in AI data centers. Cloud and AI products now make up most of its sales, and they drove the near-doubling of revenue. For example, Nvidia invested $2 billion in Lumentum in 2026 to expand capacity for high-power lasers used in co-packaged optics, a design that puts the optics right next to the network switch chip. In November 2026, chipmaker Marvell Technology agreed to buy Lumentum in an all-stock deal expected to close in the first half of 2028. [Marvell deal](https://www.businesswire.com/news/home/20261102374788/en/)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ผลิตเลเซอร์และชิ้นส่วนที่ใช้แสง เพื่อให้คอมพิวเตอร์ AI ในดาต้าเซ็นเตอร์ส่งข้อมูลหากันได้รวดเร็ว",
+                                           "sells":  "ชิปเลเซอร์และชิ้นส่วนออปติคัลอื่น ๆ ที่แปลงข้อมูลไฟฟ้าให้เป็นแสง บริษัทขายให้ผู้ผลิต transceiver (โมดูลเสียบที่ใช้ส่งข้อมูลผ่านสายใยแก้วนำแสง) นอกจากนี้ยังขาย transceiver สำเร็จรูปของตัวเองและ optical circuit switch (OCS อุปกรณ์ที่สลับเส้นทางลำแสงระหว่างเซิร์ฟเวอร์) รวมถึงสินค้ากลุ่มเล็กกว่าสำหรับเครือข่ายโทรคมนาคม และเลเซอร์สำหรับโรงงานและอุปกรณ์ผู้บริโภค",
+                                           "buyers":  "บริษัทคลาวด์รายใหญ่ที่กำลังสร้างดาต้าเซ็นเตอร์ AI, ผู้ผลิต transceiver, Nvidia (ซึ่งเซ็นข้อตกลงสั่งซื้อมูลค่าหลายพันล้านดอลลาร์ในปี 2026) และผู้ผลิตอุปกรณ์โทรคมนาคม [Nvidia](https://nvidianews.nvidia.com/news/nvidia-announces-strategic-partnership-with-lumentum-to-develop-state-of-the-art-optics-technology)",
+                                           "money":  "รายได้ส่วนใหญ่มาจากการขายชิ้นส่วนและอุปกรณ์แบบครั้งต่อครั้ง และลูกค้าคลาวด์รายใหญ่ไม่กี่รายเป็นแหล่งรายได้หลัก ในปีงบประมาณที่สิ้นสุดเดือนมิถุนายน 2026 รายได้เพิ่มขึ้น 83% เป็นราว 3,000 ล้านดอลลาร์ ตามมาตรฐานบัญชีทางการ บริษัทขาดทุนก้อนใหญ่ เพราะมีค่าใช้จ่ายครั้งเดียวราว 7,800 ล้านดอลลาร์จากหุ้นกู้แปลงสภาพ ซึ่งไม่ได้เป็นเงินสดที่จ่ายออกไปจริง ส่วนกำไรแบบปรับปรุงแล้วยังเป็นบวก [ผลประกอบการ FY2026](https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-Fourth-Quarter-and-Full-Fiscal-Year-2026-Results/default.aspx)",
+                                           "ai":  "เลเซอร์และชิ้นส่วนออปติคัลของ Lumentum ทำหน้าที่ส่งข้อมูลระหว่าง GPU (ชิปที่ทำงานคำนวณหนัก ๆ ให้ AI) และระหว่างเซิร์ฟเวอร์ในดาต้าเซ็นเตอร์ AI ตอนนี้สินค้ากลุ่มคลาวด์และ AI เป็นยอดขายส่วนใหญ่ของบริษัท และเป็นตัวผลักให้รายได้เกือบเพิ่มเป็นสองเท่า ตัวอย่างเช่น Nvidia ลงทุน 2,000 ล้านดอลลาร์ใน Lumentum ในปี 2026 เพื่อขยายกำลังการผลิตเลเซอร์กำลังสูงสำหรับ co-packaged optics ซึ่งเป็นการออกแบบที่วางชิ้นส่วนออปติคัลไว้ติดกับชิปสวิตช์เครือข่าย และในเดือนพฤศจิกายน 2026 บริษัทชิป Marvell Technology ตกลงเข้าซื้อกิจการ Lumentum ด้วยการแลกหุ้นทั้งหมด โดยคาดว่าจะปิดดีลในครึ่งแรกของปี 2028 [ดีล Marvell](https://www.businesswire.com/news/home/20261102374788/en/)",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Updated Nvidia\u0027s March 2026 $2 billion investment in the AI section to past tense and clarified that it funds capacity expansion.",
+                                               "Added Marvell Technology\u0027s November 2026 agreement to acquire Lumentum in an all-stock deal expected to close in the first half of 2028."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "claude-opus-5-5",
+                                           "revise":  null,
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T02:18:28Z"
+                            },
+                   "MTSI":  {
+                                "aiLevel":  "large",
+                                "en":  {
+                                           "oneLine":  "Makes chips that strengthen and control signals in fiber-optic links, military radar and telecom networks.",
+                                           "sells":  "Analog chips that drive lasers and boost weak light signals inside data-center optical transceivers (plug-in modules that send data over fiber-optic cables), plus some lasers and light detectors. It also sells radio-frequency chips (chips that send and receive radio signals) for military radar and communications, and chips for telecom and cable networks.",
+                                           "buyers":  "Makers of optical transceivers and network equipment that supply cloud companies, defense contractors and government programs, and telecom equipment makers.",
+                                           "money":  "It makes money from one-off chip sales, spread across many customers in three markets: data center, industrial and defense, and telecom. Revenue grew 37% to about $1.33 billion in the fiscal year to October 2026, and the company made a profit.",
+                                           "ai":  "MACOM supplies chips for the optical links that connect AI servers, so AI data-center spending drives its fastest-growing market. Data-center sales grew about 74% in fiscal 2026 and were about 44% of revenue in the latest quarter, with industrial, defense and telecom making up the rest. Management says its chips for 1.6T transceivers (modules that move 1.6 terabits of data per second) are the main driver of its data-center growth.",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ผลิตชิปที่ช่วยขยายและควบคุมสัญญาณในสายใยแก้วนำแสง เรดาร์ทางทหาร และเครือข่ายโทรคมนาคม",
+                                           "sells":  "ชิปแอนะล็อกที่ใช้ขับเลเซอร์และขยายสัญญาณแสงที่อ่อนให้แรงขึ้น ซึ่งอยู่ใน optical transceiver (โมดูลเสียบที่ใช้ส่งข้อมูลผ่านสายใยแก้วนำแสง) ของดาต้าเซ็นเตอร์ รวมถึงเลเซอร์และตัวรับแสงบางส่วน นอกจากนี้ยังขายชิปคลื่นวิทยุ (ชิปที่รับส่งสัญญาณวิทยุ) สำหรับเรดาร์และการสื่อสารทางทหาร และชิปสำหรับเครือข่ายโทรคมนาคมและเคเบิล",
+                                           "buyers":  "ผู้ผลิต optical transceiver และอุปกรณ์เครือข่ายที่ส่งของให้บริษัทคลาวด์, ผู้รับเหมาด้านกลาโหมและโครงการของรัฐ และผู้ผลิตอุปกรณ์โทรคมนาคม",
+                                           "money":  "รายได้มาจากการขายชิปแบบครั้งต่อครั้ง กระจายไปยังลูกค้าจำนวนมากในสามตลาด ได้แก่ ดาต้าเซ็นเตอร์ อุตสาหกรรมและกลาโหม และโทรคมนาคม ในปีงบประมาณที่สิ้นสุดเดือนตุลาคม 2026 รายได้เพิ่มขึ้น 37% เป็นราว 1,330 ล้านดอลลาร์ และบริษัทมีกำไร",
+                                           "ai":  "MACOM ขายชิปสำหรับลิงก์ออปติคัลที่เชื่อมเซิร์ฟเวอร์ AI เข้าด้วยกัน การลงทุนสร้างดาต้าเซ็นเตอร์ AI จึงเป็นตัวขับเคลื่อนตลาดที่โตเร็วที่สุดของบริษัท ยอดขายกลุ่มดาต้าเซ็นเตอร์โตราว 74% ในปีงบประมาณ 2026 และคิดเป็นราว 44% ของรายได้ในไตรมาสล่าสุด ที่เหลือมาจากอุตสาหกรรม กลาโหม และโทรคมนาคม ผู้บริหารระบุว่าชิปสำหรับ transceiver ความเร็ว 1.6T (โมดูลที่ส่งข้อมูลได้ 1.6 เทราบิตต่อวินาที) เป็นตัวขับเคลื่อนหลักของการเติบโตในกลุ่มดาต้าเซ็นเตอร์",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Added a plain-language explanation of optical transceivers on first mention in the sells field.",
+                                               "Included industrial alongside defense and telecom in the AI section to match MACOM\u0027s actual end markets."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "claude-opus-5-5",
+                                           "revise":  null,
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T02:18:28Z"
+                            },
+                   "NTAP":  {
+                                "aiLevel":  "part",
+                                "en":  {
+                                           "oneLine":  "Builds systems and software that store and manage big companies\u0027 data, in their own buildings and in the cloud.",
+                                           "sells":  "All-flash storage systems (fast data-storage machines built on flash memory, like giant SSDs) that run its ONTAP software, which brought in about $4.2 billion in fiscal 2026 including related support and services. It also sells yearly support contracts and cloud storage services built into Amazon Web Services, Microsoft Azure and Google Cloud, such as Azure NetApp Files.",
+                                           "buyers":  "Large companies and government agencies, usually through resellers, plus customers of the big clouds who buy NetApp storage through Amazon, Microsoft and Google.",
+                                           "money":  "A mix of one-off sales of storage systems and software, plus recurring income from support contracts and cloud subscriptions. Fiscal 2026 revenue was $6.93 billion, up 5%, and the company is profitable. [FY2026 results](https://investors.netapp.com/news/news-details/2026/NetApp-Reports-Fourth-Quarter-and-Fiscal-Year-2026-Results/default.aspx)",
+                                           "ai":  "NetApp stores and organizes the data that companies feed into AI models, so it works alongside AI servers rather than making AI chips. It sells AI-focused products such as AFX storage and the AI Data Engine, built together with Nvidia, but it does not report AI revenue separately, and most sales still come from general business storage. Management says demand for AI work helped all-flash sales grow 11% in fiscal 2026, and growth accelerated to 45% in the quarter ended October 2026.",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "สร้างระบบและซอฟต์แวร์สำหรับจัดเก็บและจัดการข้อมูลของบริษัทใหญ่ ทั้งในอาคารของลูกค้าเองและบนคลาวด์",
+                                           "sells":  "ระบบจัดเก็บข้อมูลแบบ all-flash (เครื่องเก็บข้อมูลความเร็วสูงที่ใช้หน่วยความจำแฟลช คล้าย SSD ขนาดยักษ์) ที่ทำงานด้วยซอฟต์แวร์ ONTAP ของบริษัท ซึ่งทำรายได้ราว 4,200 ล้านดอลลาร์ในปีงบประมาณ 2026 เมื่อรวมบริการดูแลและบริการที่เกี่ยวข้อง นอกจากนี้ยังขายสัญญาบริการดูแลรายปี และบริการพื้นที่เก็บข้อมูลที่ฝังอยู่ใน Amazon Web Services, Microsoft Azure และ Google Cloud เช่น Azure NetApp Files",
+                                           "buyers":  "บริษัทขนาดใหญ่และหน่วยงานรัฐ ซึ่งส่วนใหญ่ซื้อผ่านตัวแทนจำหน่าย รวมถึงลูกค้าคลาวด์รายใหญ่ที่ซื้อบริการจัดเก็บข้อมูลของ NetApp ผ่าน Amazon, Microsoft และ Google",
+                                           "money":  "รายได้มีทั้งการขายระบบจัดเก็บข้อมูลและซอฟต์แวร์แบบครั้งต่อครั้ง และรายได้ต่อเนื่องจากสัญญาบริการดูแลและค่าสมาชิกบริการคลาวด์ ปีงบประมาณ 2026 มีรายได้ 6,930 ล้านดอลลาร์ เพิ่มขึ้น 5% และบริษัทมีกำไร [ผลประกอบการ FY2026](https://investors.netapp.com/news/news-details/2026/NetApp-Reports-Fourth-Quarter-and-Fiscal-Year-2026-Results/default.aspx)",
+                                           "ai":  "NetApp จัดเก็บและจัดระเบียบข้อมูลที่บริษัทต่าง ๆ ป้อนให้โมเดล AI จึงทำงานคู่กับเซิร์ฟเวอร์ AI แต่ไม่ได้ผลิตชิป AI บริษัทขายสินค้าที่เน้น AI เช่น ระบบจัดเก็บ AFX และ AI Data Engine ที่พัฒนาร่วมกับ Nvidia แต่ไม่ได้แยกรายงานรายได้จาก AI และยอดขายส่วนใหญ่ยังมาจากระบบจัดเก็บข้อมูลสำหรับงานธุรกิจทั่วไป ผู้บริหารระบุว่าความต้องการใช้งาน AI ช่วยให้ยอดขาย all-flash โต 11% ในปีงบประมาณ 2026 และเร่งตัวขึ้นเป็น 45% ในไตรมาสที่สิ้นสุดเดือนตุลาคม 2026",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Clarified in the sells field that the $4.2 billion fiscal 2026 all-flash revenue figure includes related support and services.",
+                                               "Updated the AI section to note that all-flash sales growth accelerated to 45% in the quarter ended October 2026."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "claude-opus-5-5",
+                                           "revise":  null,
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T02:18:28Z"
+                            },
+                   "ONDS":  {
+                                "aiLevel":  "part",
+                                "en":  {
+                                           "oneLine":  "Makes self-flying military drones, systems that stop enemy drones, and ground robots, mostly for armies and governments.",
+                                           "sells":  "Defense drones such as ULTRA, a surveillance aircraft that stays in the air for a long time, and IonStrike, a drone that chases and destroys attacking drones. It also sells counter-drone systems that detect hostile drones and take control of them, and ground robots; most of this range came from more than a dozen companies it bought in 2025 and 2026.",
+                                           "buyers":  "Mainly militaries and governments, including the U.S. Army, the U.S. Air Force and Israel\u0027s Ministry of Defense, plus sports stadiums such as NFL venues that need protection from drones. [Q3 2026 results](https://www.sec.gov/Archives/edgar/data/0001646188/000119312526457088/onds-ex99_1.htm)",
+                                           "money":  "It makes money from equipment sales and government contracts, and has $835 million of signed orders still to deliver. It expects at least $550 million of revenue in 2026, much of it from acquisitions, but it is still losing money. A few government customers make up a large share of sales.",
+                                           "ai":  "Ondas uses AI inside its products rather than supplying the AI industry. Its autonomy software lets drones and robots fly, find their way and spot targets with little human control. It also launched Regna AI with Palantir, a standalone company focused on sovereign AI (AI systems that a country controls itself), but today almost all revenue comes from defense hardware. One example is its counter-drone systems, which automatically detect and track hostile drones near military bases or stadiums.",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ผลิตโดรนทหารที่บินได้เอง ระบบหยุดโดรนของศัตรู และหุ่นยนต์ภาคพื้นดิน โดยลูกค้าส่วนใหญ่คือกองทัพและภาครัฐ",
+                                           "sells":  "โดรนด้านกลาโหม เช่น ULTRA เครื่องบินสอดแนมที่บินอยู่บนฟ้าได้นาน และ IonStrike โดรนที่ไล่ล่าและทำลายโดรนที่เข้ามาโจมตี นอกจากนี้ยังขายระบบต่อต้านโดรนที่ตรวจจับโดรนแปลกปลอมและยึดการควบคุมได้ รวมถึงหุ่นยนต์ภาคพื้นดิน สินค้าส่วนใหญ่เหล่านี้ได้มาจากการซื้อกิจการกว่า 12 บริษัทในปี 2025 และ 2026",
+                                           "buyers":  "ลูกค้าหลักคือกองทัพและภาครัฐ เช่น กองทัพบกสหรัฐฯ, กองทัพอากาศสหรัฐฯ และกระทรวงกลาโหมอิสราเอล รวมถึงสนามกีฬาอย่างสนามของ NFL ที่ต้องป้องกันภัยจากโดรน [ผลประกอบการไตรมาส 3/2026](https://www.sec.gov/Archives/edgar/data/0001646188/000119312526457088/onds-ex99_1.htm)",
+                                           "money":  "รายได้มาจากการขายอุปกรณ์และสัญญากับภาครัฐ และมีคำสั่งซื้อที่เซ็นแล้วแต่ยังไม่ได้ส่งมอบอยู่ 835 ล้านดอลลาร์ บริษัทคาดว่ารายได้ปี 2026 จะอยู่ที่อย่างน้อย 550 ล้านดอลลาร์ ซึ่งส่วนใหญ่มาจากการซื้อกิจการ แต่บริษัทยังขาดทุนอยู่ และลูกค้าภาครัฐเพียงไม่กี่รายคิดเป็นสัดส่วนยอดขายที่สูง",
+                                           "ai":  "Ondas นำ AI มาใช้ในสินค้าของตัวเอง ไม่ได้เป็นผู้ส่งของให้อุตสาหกรรม AI ซอฟต์แวร์ควบคุมอัตโนมัติทำให้โดรนและหุ่นยนต์บิน หาเส้นทาง และระบุเป้าหมายได้โดยแทบไม่ต้องมีคนบังคับ บริษัทยังร่วมกับ Palantir ก่อตั้ง Regna AI เป็นบริษัทแยกต่างหากที่เน้น sovereign AI (ระบบ AI ที่ประเทศหนึ่งควบคุมเอง) แต่ทุกวันนี้รายได้เกือบทั้งหมดยังมาจากฮาร์ดแวร์ด้านกลาโหม ตัวอย่างหนึ่งคือระบบต่อต้านโดรนที่ตรวจจับและติดตามโดรนแปลกปลอมใกล้ฐานทัพหรือสนามกีฬาได้โดยอัตโนมัติ",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Updated Ondas\u0027s acquisition count and timeframe from about ten companies in 2026 to more than a dozen companies in 2025 and 2026, since key counter-drone and ground-robot acquisitions closed in late 2025.",
+                                               "Clarified that Regna AI is a standalone company launched with Palantir rather than an internal unit."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "claude-opus-5-5",
+                                           "revise":  null,
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T02:18:28Z"
+                            },
+                   "SANM":  {
+                                "aiLevel":  "large",
+                                "en":  {
+                                           "oneLine":  "Builds complex electronics for other companies, including full racks of AI servers for big data centers.",
+                                           "sells":  "Contract manufacturing: building circuit boards, servers and complete systems that other companies design, for cloud, communications, medical, industrial, defense and car markets. Since buying ZT Systems\u0027 factories from AMD in October 2025, it also assembles complete AI server racks (cabinets packed with servers, networking and cooling, ready to plug in).",
+                                           "buyers":  "Big cloud and tech companies, with AMD as a key named customer under a five-year manufacturing deal, plus makers of network, medical, industrial and defense equipment.",
+                                           "money":  "It is paid for each product it builds, on thin profit margins, and a small number of large customers make up most of its sales. Revenue jumped 79% to about $14.5 billion in fiscal 2026, mainly because of ZT Systems.",
+                                           "ai":  "Sanmina builds the hardware: it turns AI chip and server designs into finished, tested racks for data centers. Cloud and AI infrastructure, counted together with communications networks, made up about 60% of sales in the latest quarter, and the company expects cloud and AI systems to grow further in fiscal 2027. For example, it is a preferred U.S. manufacturing partner for launching AMD\u0027s new rack-scale AI systems.",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "รับผลิตอุปกรณ์อิเล็กทรอนิกส์ที่ซับซ้อนให้บริษัทอื่น รวมถึงประกอบเซิร์ฟเวอร์ AI ทั้งแร็กให้ดาต้าเซ็นเตอร์ขนาดใหญ่",
+                                           "sells":  "บริการรับจ้างผลิต คือประกอบแผงวงจร เซิร์ฟเวอร์ และระบบสำเร็จรูปตามแบบที่บริษัทอื่นออกแบบไว้ สำหรับตลาดคลาวด์ การสื่อสาร การแพทย์ อุตสาหกรรม กลาโหม และยานยนต์ หลังจากซื้อโรงงานของ ZT Systems จาก AMD ในเดือนตุลาคม 2025 บริษัทยังประกอบแร็กเซิร์ฟเวอร์ AI ครบชุด (ตู้ที่บรรจุเซิร์ฟเวอร์ อุปกรณ์เครือข่าย และระบบระบายความร้อน พร้อมเสียบใช้งาน)",
+                                           "buyers":  "บริษัทคลาวด์และบริษัทเทคโนโลยีรายใหญ่ โดยมี AMD เป็นลูกค้าสำคัญที่เปิดเผยชื่อภายใต้สัญญาผลิตระยะห้าปี รวมถึงผู้ผลิตอุปกรณ์เครือข่าย การแพทย์ อุตสาหกรรม และกลาโหม",
+                                           "money":  "บริษัทได้เงินตามจำนวนสินค้าที่ผลิตให้ลูกค้า แต่อัตรากำไรบาง และลูกค้ารายใหญ่ไม่กี่รายคิดเป็นยอดขายส่วนใหญ่ รายได้ปีงบประมาณ 2026 พุ่งขึ้น 79% เป็นราว 14,500 ล้านดอลลาร์ โดยหลัก ๆ มาจาก ZT Systems",
+                                           "ai":  "Sanmina เป็นผู้ผลิตฮาร์ดแวร์ คือเปลี่ยนแบบชิปและเซิร์ฟเวอร์ AI ให้เป็นแร็กสำเร็จรูปที่ทดสอบแล้วสำหรับดาต้าเซ็นเตอร์ กลุ่มโครงสร้างพื้นฐานคลาวด์และ AI (นับรวมกับเครือข่ายการสื่อสาร) คิดเป็นราว 60% ของยอดขายในไตรมาสล่าสุด และบริษัทคาดว่าระบบคลาวด์และ AI จะเติบโตต่อในปีงบประมาณ 2027 ตัวอย่างเช่น บริษัทเป็นพันธมิตรด้านการผลิตในสหรัฐฯ ที่ AMD เลือกใช้เป็นหลักสำหรับการเปิดตัวระบบ AI ระดับแร็กรุ่นใหม่ของ AMD",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Narrowed Sanmina\u0027s AMD role in the AI section to a preferred U.S. manufacturing partner for launching new rack-scale AI systems (NPI) rather than implying a blanket preferred manufacturing role."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "claude-opus-5-5",
+                                           "revise":  null,
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T02:18:28Z"
+                            },
+                   "SMCI":  {
+                                "aiLevel":  "core",
+                                "en":  {
+                                           "oneLine":  "Builds powerful computers and full server racks that AI companies use to train and run AI.",
+                                           "sells":  "AI GPU systems: servers packed with NVIDIA or AMD GPUs (the chips that do the heavy maths for AI), often delivered as complete, liquid-cooled racks ready to plug in. It also sells regular servers and storage, plus \"DCBBS\", a kit of parts and services for building whole data center halls.",
+                                           "buyers":  "Mostly very large data center customers such as AI labs and cloud companies (for example xAI), plus over 1,000 direct customers and thousands of business end users worldwide.",
+                                           "money":  "It earns money from one-off hardware sales, and makes thin profit on each sale (about 11 cents of gross profit per dollar of sales in fiscal 2026, on $39.1 billion of sales) [FY2026 results](https://ir.supermicro.com/news/news-details/2026/Supermicro-Announces-Fourth-Quarter-and-Full-Fiscal-Year-2026-Financial-Results/default.aspx). Sales are concentrated: in one quarter a single customer made up about 63% of revenue [The Register](https://www.theregister.com/2026/02/04/for_once_supermicro_has_dodged/).",
+                                           "ai":  "Supermicro sits in the server layer: it buys AI chips from NVIDIA and AMD and turns them into working machines for data centers. AI is almost the whole business today, with AI GPU systems above 90% of revenue in one recent quarter. For example, it now ships NVIDIA Vera Rubin NVL72 racks, each holding 72 GPUs that work as one big computer and are cooled by liquid.",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "th":  {
+                                           "oneLine":  "ผลิตคอมพิวเตอร์กำลังสูงและตู้เซิร์ฟเวอร์ครบชุด ที่บริษัท AI ใช้ฝึกและรันระบบ AI",
+                                           "sells":  "ระบบ AI GPU คือเซิร์ฟเวอร์ที่บรรจุ GPU ของ NVIDIA หรือ AMD (ชิปที่ทำงานคำนวณหนักๆ ให้ AI) ซึ่งมักส่งมอบเป็นตู้แร็กครบชุดพร้อมระบบระบายความร้อนด้วยของเหลว เสียบใช้งานได้ทันที นอกจากนี้ยังขายเซิร์ฟเวอร์ทั่วไปและอุปกรณ์จัดเก็บข้อมูล รวมถึง \"DCBBS\" ซึ่งเป็นชุดอุปกรณ์และบริการสำหรับสร้างห้องดาต้าเซ็นเตอร์ทั้งห้อง",
+                                           "buyers":  "ลูกค้าหลักคือผู้ให้บริการดาต้าเซ็นเตอร์รายใหญ่มาก เช่น บริษัทพัฒนา AI และบริษัทคลาวด์ (ตัวอย่างเช่น xAI) รวมถึงลูกค้าตรงอีกกว่า 1,000 รายและลูกค้าองค์กรปลายทางอีกหลายพันรายทั่วโลก",
+                                           "money":  "รายได้มาจากการขายฮาร์ดแวร์แบบครั้งเดียว และมีกำไรต่อชิ้นค่อนข้างบาง (ในปีงบประมาณ 2026 มีกำไรขั้นต้นราว 11 เซนต์ต่อยอดขาย 1 ดอลลาร์ จากยอดขายรวม 39.1 พันล้านดอลลาร์) [FY2026 results](https://ir.supermicro.com/news/news-details/2026/Supermicro-Announces-Fourth-Quarter-and-Full-Fiscal-Year-2026-Financial-Results/default.aspx) ยอดขายกระจุกตัวสูง โดยในบางไตรมาสลูกค้ารายเดียวคิดเป็นราว 63% ของรายได้ [The Register](https://www.theregister.com/2026/02/04/for_once_supermicro_has_dodged/)",
+                                           "ai":  "Supermicro อยู่ในชั้นเซิร์ฟเวอร์ของห่วงโซ่ AI โดยซื้อชิป AI จาก NVIDIA และ AMD มาประกอบเป็นเครื่องที่พร้อมใช้งานในดาต้าเซ็นเตอร์ ปัจจุบัน AI แทบจะเป็นธุรกิจทั้งหมดของบริษัท โดยระบบ AI GPU มีสัดส่วนเกิน 90% ของรายได้ในไตรมาสหนึ่งเมื่อไม่นานมานี้ ตัวอย่างเช่น บริษัทเริ่มส่งมอบตู้ NVIDIA Vera Rubin NVL72 ซึ่งรวม GPU 72 ตัวให้ทำงานเหมือนคอมพิวเตอร์เครื่องใหญ่เครื่องเดียว และระบายความร้อนด้วยของเหลว",
+                                           "layers":  [
+
+                                                      ]
+                                       },
+                                "issues":  [
+                                               "Fixed buyers to reflect over 1,000 direct customers and thousands of business end users rather than conflating new fiscal 2026 enterprise additions with the total customer base.",
+                                               "Clarified the Thai wording in ai from \u0027the latest quarter\u0027 to \u0027one recent quarter\u0027 to match the English."
+                                           ],
+                                "checked":  true,
+                                "by":  {
+                                           "draft":  "claude-opus-5-5",
+                                           "revise":  null,
+                                           "check":  "gemini-4-neon-high"
+                                       },
+                                "at":  "2026-12-12T02:22:38Z"
+                            },
+                   "TEL":  {
+                               "aiLevel":  "part",
+                               "en":  {
+                                          "oneLine":  "Makes the plugs, connectors and sensors that link wires and electronics in cars, factories and data centers.",
+                                          "sells":  "Transportation parts: connectors, cables and sensors that carry power and signals inside cars, electric vehicles and trucks (about half of sales). Industrial parts: high-speed connectors and cables for data centers, plus parts for the power grid, factory machines, aircraft and medical devices (the other half, $9.9 billion in fiscal 2026) [10-K](https://www.sec.gov/Archives/edgar/data/0001385157/000110465926124497/tel-20260925x10k.htm).",
+                                          "buyers":  "Carmakers and their suppliers, truck makers, factory equipment makers, power companies, aerospace and medical firms, and the big cloud companies that build AI data centers.",
+                                          "money":  "It earns money by selling large numbers of small parts, $19.9 billion in fiscal 2026 [FY2026 results](https://www.te.com/en/about-te/news-center/corporate-news/2026/2026-10-28-te-connectivity-delivers-12-sales-increase-and-over-20-eps-growth-in-fiscal-fourth-quarter.html). Its parts are usually designed into a customer\u0027s product, so orders tend to repeat for years, but car and factory sales rise and fall with the economy.",
+                                          "ai":  "TE sits in the data-movement layer: it supplies the high-speed connectors and cables that link AI chips and servers inside data center racks, and power-grid parts that bring electricity to those sites. AI is a meaningful but smaller part of the business today; most sales still come from cars and industry. Its data center unit (Digital Data Networks) grew 43.5% organically (excluding acquisitions and currency shifts) in fiscal 2026, mainly because of AI.",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "th":  {
+                                          "oneLine":  "ผลิตขั้วต่อ ปลั๊ก และเซ็นเซอร์ ที่เชื่อมสายไฟและอุปกรณ์อิเล็กทรอนิกส์ในรถยนต์ โรงงาน และดาต้าเซ็นเตอร์",
+                                          "sells":  "กลุ่มยานยนต์: ขั้วต่อ สายเคเบิล และเซ็นเซอร์ที่ส่งไฟฟ้าและสัญญาณภายในรถยนต์ รถยนต์ไฟฟ้า และรถบรรทุก (ราวครึ่งหนึ่งของยอดขาย) กลุ่มอุตสาหกรรม: ขั้วต่อและสายเคเบิลความเร็วสูงสำหรับดาต้าเซ็นเตอร์ รวมถึงชิ้นส่วนสำหรับระบบสายส่งไฟฟ้า เครื่องจักรในโรงงาน อากาศยาน และอุปกรณ์การแพทย์ (อีกครึ่งหนึ่ง คิดเป็น 9.9 พันล้านดอลลาร์ในปีงบประมาณ 2026) [10-K](https://www.sec.gov/Archives/edgar/data/0001385157/000110465926124497/tel-20260925x10k.htm)",
+                                          "buyers":  "ผู้ผลิตรถยนต์และซัพพลายเออร์ ผู้ผลิตรถบรรทุก ผู้ผลิตเครื่องจักรโรงงาน บริษัทพลังงาน บริษัทด้านอากาศยานและการแพทย์ รวมถึงบริษัทคลาวด์รายใหญ่ที่สร้างดาต้าเซ็นเตอร์ AI",
+                                          "money":  "รายได้มาจากการขายชิ้นส่วนขนาดเล็กจำนวนมหาศาล รวม 19.9 พันล้านดอลลาร์ในปีงบประมาณ 2026 [FY2026 results](https://www.te.com/en/about-te/news-center/corporate-news/2026/2026-10-28-te-connectivity-delivers-12-sales-increase-and-over-20-eps-growth-in-fiscal-fourth-quarter.html) ชิ้นส่วนของบริษัทมักถูกออกแบบให้เป็นส่วนหนึ่งของสินค้าลูกค้า คำสั่งซื้อจึงมักต่อเนื่องหลายปี แต่ยอดขายฝั่งรถยนต์และโรงงานจะขึ้นลงตามภาวะเศรษฐกิจ",
+                                          "ai":  "TE อยู่ในชั้นการเคลื่อนย้ายข้อมูลของห่วงโซ่ AI โดยจัดหาขั้วต่อและสายเคเบิลความเร็วสูงที่เชื่อมชิป AI และเซิร์ฟเวอร์ภายในตู้แร็กของดาต้าเซ็นเตอร์ รวมถึงชิ้นส่วนระบบสายส่งที่นำไฟฟ้าไปยังดาต้าเซ็นเตอร์ ปัจจุบัน AI เป็นส่วนที่มีนัยสำคัญแต่ยังเล็กกว่าธุรกิจหลัก เพราะยอดขายส่วนใหญ่ยังมาจากรถยนต์และอุตสาหกรรม หน่วยธุรกิจดาต้าเซ็นเตอร์ (Digital Data Networks) เติบโตแบบออร์แกนิก (ไม่นับการซื้อกิจการและผลจากอัตราแลกเปลี่ยน) 43.5% ในปีงบประมาณ 2026 โดยมีแรงหนุนหลักจาก AI",
+                                          "layers":  [
+
+                                                     ]
+                                      },
+                               "issues":  [
+                                              "Updated Digital Data Networks organic growth in fiscal 2026 from about 43% to the reported 43.5% and explained \u0027organically\u0027 in plain language in both English and Thai."
+                                          ],
+                               "checked":  true,
+                               "by":  {
+                                          "draft":  "claude-opus-5-5",
+                                          "revise":  null,
+                                          "check":  "gemini-4-neon-high"
+                                      },
+                               "at":  "2026-12-12T02:22:38Z"
+                           }
+               }
+}
