@@ -10,16 +10,15 @@ Research notes only, not investment advice.
 | Tab | What it shows |
 |---|---|
 | **Value chain** | The 7 layers: sub-sectors, stocks, economics, moats, risks and the latest news. |
-| **Companies** | Score cards: **Overall** (the business) and **Price**, plus six pillar bars. |
+| **Companies** | Score cards: **Overall** (the business), plus four pillar bars. |
 | **Scores** | The ranking table and how every score is built, with a help article (**?**) for each metric. |
 | **News** | Each layer's brief and a combined feed. |
 
-Click a stock for its trends (4 fiscal years + TTM, all in USD), the moat and AI-opportunity breakdown from the AI judging panel, the peer comparison, the AI analysis and TradingView data.
+Click a stock for three tabs: **Overview** (market cap and its rank, the business, its role in the chain, the scores with the moat and AI-opportunity breakdown from the AI judging panel, the peer comparison), **Financing** (key facts, ownership, growth & profitability, earnings, dividends, financial health; Yahoo Finance, all in USD) and **AI Analysis** (a buy-decision snapshot, good and bad news, bull vs bear case).
 
 ## Scores
-- **Overall** = average of Moat, AI opportunity, Growth and Quality.
-- **Price** = average of Valuation and Momentum.
-- **Growth, Quality and Valuation** use the multi-year trend (slope), with Quality and Valuation also counting the multi-year average. **Momentum** uses the 12-month price trend.
+- **Overall** = average of Moat, AI opportunity, Growth and Quality. The share price is not scored.
+- **Growth and Quality** use the multi-year trend (slope) over 4 fiscal years + TTM, with Quality also counting the multi-year average.
 - **Moat and AI opportunity** are scored by an **AI judging panel** (Claude Opus 5.5, Gemini 4 Neon High and GPT-6.2 Sol), averaged.
 - Figures come from Yahoo Finance and refresh automatically on weekdays.
 

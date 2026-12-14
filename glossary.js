@@ -13,11 +13,10 @@ window.GLOSSARY_CATS = [
   { k: "scores", en: "Scores",               th: "คะแนน" },
   { k: "growth", en: "Growth",               th: "การเติบโต" },
   { k: "quality",en: "Quality",              th: "คุณภาพ" },
-  { k: "value",  en: "Valuation",            th: "มูลค่า" },
-  { k: "mom",    en: "Momentum",             th: "โมเมนตัม" },
   { k: "moat",   en: "Moat",                 th: "คูเมืองทางธุรกิจ" },
   { k: "opp",    en: "AI opportunity",       th: "โอกาสด้าน AI" },
   { k: "tech",   en: "Technical indicators", th: "อินดิเคเตอร์ทางเทคนิค" },
+  { k: "fin",    en: "Financing tab",        th: "แท็บการเงิน" },
   { k: "data",   en: "Data & methods",       th: "ข้อมูลและวิธีคำนวณ" }
 ];
 
@@ -27,7 +26,7 @@ window.GLOSSARY = {
 
   overall: {
     cat: "scores",
-    related: ["price", "moat", "opp", "growth", "quality"],
+    related: ["moat", "opp", "growth", "quality"],
     formula: "Overall = (Moat + AI opportunity + Growth + Quality) ÷ 4",
     where: [
       ["Moat, AI opportunity", "The two judged pillars, 0–100 each (scored by the AI judging panel)", "สองเสาที่ประเมินด้วยวิจารณญาณ เสาละ 0–100 (ให้คะแนนโดยคณะกรรมการ AI)"],
@@ -35,57 +34,25 @@ window.GLOSSARY = {
     ],
     en: {
       title: "Overall score (the business)",
-      intro: "Answers “is this a good company?” while leaving the share price out. It averages the competitive position (moat), the size of the AI prize (opportunity) and what the financial statements show (growth and quality). Valuation and momentum are kept apart in the Price score, because mixing them in would let a cheap or fast-rising share price hide a weak business.",
+      intro: "Answers “is this a good company?” while leaving the share price out. It averages the competitive position (moat), the size of the AI prize (opportunity) and what the financial statements show (growth and quality). The share price is not scored, so a cheap or fast-rising price cannot hide a weak business.",
       interp: [
         "Low (below about 40): the company itself is the issue — weak position, little AI exposure or fading financials.",
         "High (above about 70): a strong franchise with real AI demand and numbers that back the story.",
-        "Warning: a great business can still be a poor buy if the price already assumes perfection — always read it next to the Price score."
+        "Warning: a great business can still be a poor buy if the price already assumes perfection — check P/E and the AI Analysis tab before buying."
       ],
-      use: "Shown first on every stock card and used for the main ranking. It is the equal-weight mean of moat, AI opportunity, growth and quality; Price is shown beside it, not mixed in.",
-      takeaway: "Overall tells you what you would own; Price tells you what you would pay for it and how the market is treating it."
+      use: "Shown first on every stock card and used for the main ranking. It is the equal-weight mean of moat, AI opportunity, growth and quality.",
+      takeaway: "Overall tells you what you would own, not what you should pay for it."
     },
     th: {
       title: "คะแนนรวม (ตัวธุรกิจ)",
-      intro: "ตอบคำถามว่า “บริษัทนี้ดีไหม” โดยไม่นำราคาหุ้นมาปน คำนวณจากค่าเฉลี่ยของสถานะการแข่งขัน (คูเมือง) ขนาดของโอกาสด้าน AI และสิ่งที่งบการเงินบอก (การเติบโตและคุณภาพ) ส่วนความคุ้มค่าของราคาและโมเมนตัมแยกไว้ในคะแนนราคา เพราะถ้ารวมกันราคาหุ้นที่ถูกหรือกำลังขึ้นแรงอาจบดบังธุรกิจที่อ่อนแอ",
+      intro: "ตอบคำถามว่า “บริษัทนี้ดีไหม” โดยไม่นำราคาหุ้นมาปน คำนวณจากค่าเฉลี่ยของสถานะการแข่งขัน (คูเมือง) ขนาดของโอกาสด้าน AI และสิ่งที่งบการเงินบอก (การเติบโตและคุณภาพ) ไม่นำราคาหุ้นมาคิดคะแนน ราคาที่ถูกหรือกำลังขึ้นแรงจึงบดบังธุรกิจที่อ่อนแอไม่ได้",
       interp: [
         "ต่ำ (ราวต่ำกว่า 40): ปัญหาอยู่ที่ตัวบริษัท เช่น สถานะการแข่งขันอ่อน รายได้จาก AI น้อย หรือตัวเลขทางการเงินกำลังถดถอย",
         "สูง (ราวเกิน 70): ธุรกิจแข็งแกร่ง มีความต้องการด้าน AI จริง และตัวเลขสนับสนุนเรื่องเล่า",
-        "ข้อควรระวัง: ธุรกิจดีอาจเป็นการลงทุนที่ไม่ดีได้ ถ้าราคาสะท้อนความคาดหวังสูงสุดไปแล้ว ควรดูคู่กับคะแนนราคาเสมอ"
+        "ข้อควรระวัง: ธุรกิจดีอาจเป็นการลงทุนที่ไม่ดีได้ ถ้าราคาสะท้อนความคาดหวังสูงสุดไปแล้ว ควรดู P/E และแท็บ AI วิเคราะห์ก่อนซื้อ"
       ],
-      use: "แสดงเป็นอันดับแรกบนการ์ดหุ้นทุกตัวและใช้จัดอันดับหลัก เป็นค่าเฉลี่ยน้ำหนักเท่ากันของคูเมือง โอกาสด้าน AI การเติบโต และคุณภาพ ส่วนคะแนนราคาแสดงคู่กัน ไม่ได้นำมารวม",
-      takeaway: "คะแนนรวมบอกว่าคุณจะได้เป็นเจ้าของอะไร ส่วนคะแนนราคาบอกว่าต้องจ่ายแพงแค่ไหนและตลาดกำลังมองหุ้นอย่างไร"
-    }
-  },
-
-  price: {
-    cat: "scores",
-    related: ["overall", "value", "mom"],
-    formula: "Price = (Valuation + Momentum) ÷ 2",
-    where: [
-      ["Valuation", "How cheap the stock is against its sector peers, 0–100", "ความถูกของหุ้นเมื่อเทียบกับหุ้นในกลุ่มเดียวกัน 0–100"],
-      ["Momentum", "How strong and steady the 12-month price trend is, 0–100", "ความแรงและความสม่ำเสมอของแนวโน้มราคา 12 เดือน 0–100"]
-    ],
-    en: {
-      title: "Price score",
-      intro: "Looks only at the share price: whether it is cheap relative to what the company earns, and whether the market is currently pushing it up. Value and momentum are the two best-documented return patterns in equity research and tend to work well together because they rarely fail at the same time.",
-      interp: [
-        "Low Price: expensive, falling, or both — the market may be ahead of the fundamentals, or souring on them.",
-        "High Price: reasonably priced and already trending up — the market is starting to agree.",
-        "Warning: cheap and rising can also describe a short-lived bounce in a declining business; check the Overall score."
-      ],
-      use: "Shown next to the Overall score (which covers the business only). It is the equal-weight mean of the valuation and momentum pillars.",
-      takeaway: "A high Price score means the entry point and the trend are on your side; it says nothing about business quality on its own."
-    },
-    th: {
-      title: "คะแนนราคา",
-      intro: "พิจารณาเฉพาะราคาหุ้น ว่าถูกหรือแพงเมื่อเทียบกับกำไรของบริษัท และตลาดกำลังดันราคาขึ้นหรือไม่ มูลค่าและโมเมนตัมเป็นสองรูปแบบผลตอบแทนที่มีงานวิจัยรองรับมากที่สุด และมักเสริมกันได้ดีเพราะไม่ค่อยล้มเหลวพร้อมกัน",
-      interp: [
-        "ต่ำ: ราคาแพง กำลังลง หรือทั้งสองอย่าง ตลาดอาจคาดหวังเกินพื้นฐาน หรือเริ่มหมดความเชื่อมั่น",
-        "สูง: ราคาสมเหตุสมผลและเริ่มมีแนวโน้มขึ้นแล้ว ตลาดเริ่มเห็นด้วย",
-        "ข้อควรระวัง: ถูกและกำลังขึ้น อาจเป็นแค่การเด้งระยะสั้นของธุรกิจที่กำลังถดถอยก็ได้ ควรดูคะแนนรวมประกอบ"
-      ],
-      use: "แสดงคู่กับคะแนนรวม (ซึ่งวัดเฉพาะตัวธุรกิจ) เป็นค่าเฉลี่ยน้ำหนักเท่ากันของเสามูลค่าและเสาโมเมนตัม",
-      takeaway: "คะแนนราคาสูงแปลว่าจังหวะเข้าและแนวโน้มเป็นใจ แต่ไม่ได้บอกอะไรเกี่ยวกับคุณภาพธุรกิจเลย"
+      use: "แสดงเป็นอันดับแรกบนการ์ดหุ้นทุกตัวและใช้จัดอันดับหลัก เป็นค่าเฉลี่ยน้ำหนักเท่ากันของคูเมือง โอกาสด้าน AI การเติบโต และคุณภาพ",
+      takeaway: "คะแนนรวมบอกว่าคุณจะได้เป็นเจ้าของอะไร ไม่ได้บอกว่าควรจ่ายเท่าไร"
     }
   },
 
@@ -218,70 +185,6 @@ window.GLOSSARY = {
     }
   },
 
-  value: {
-    cat: "scores",
-    related: ["v_ey", "v_fcfy", "v_eby", "v_sy", "d_fpe", "d_eve"],
-    formula: "Valuation = Σ (weight × percentile ÷ 100) over Earnings yield 30, FCF yield 30, EBITDA/EV 25, Sales/EV 15",
-    where: [
-      ["weight", "Points available to each sub-metric; they add to 100", "คะแนนเต็มของแต่ละตัวชี้วัดย่อย รวมกันได้ 100"],
-      ["percentile", "Rank within the stock's sector: ½ slope percentile + ½ multi-year average percentile", "อันดับภายในกลุ่มอุตสาหกรรม: ½ เปอร์เซ็นไทล์ของความชัน + ½ เปอร์เซ็นไทล์ของค่าเฉลี่ยหลายปี"]
-    ],
-    en: {
-      title: "Valuation",
-      intro: "How much profit, cash flow and sales you get for each dollar of share price, compared with the stock's sector peers. Every measure is written as a yield (profit ÷ price) rather than a multiple (price ÷ profit), so loss-makers drop naturally to the bottom instead of producing meaningless negative ratios.",
-      interp: [
-        "Low valuation score (below 30): expensive against sector peers — the market expects a lot of future growth.",
-        "High valuation score (above 70): cheap against peers on several measures, and getting cheaper relative to its own results.",
-        "Warning: cheap stocks are often cheap for a reason (a “value trap”); read it together with Quality and Growth."
-      ],
-      use: "Half of the Price score (not part of Overall). Ranked within the stock's sector. Mode both: half the percentile comes from the 4-year + TTM average yield, half from its trend (a rising yield means the price has lagged the fundamentals). Points = weight × percentile ÷ 100; missing sub-metrics rescale, with at least half the weight required.",
-      takeaway: "Valuation shows how much business you buy per dollar today, judged against companies that do similar work."
-    },
-    th: {
-      title: "มูลค่า",
-      intro: "วัดว่าเงินทุกดอลลาร์ที่จ่ายซื้อหุ้นได้กำไร กระแสเงินสด และยอดขายกลับมาเท่าไร เมื่อเทียบกับหุ้นในกลุ่มเดียวกัน ทุกตัวชี้วัดเขียนเป็นอัตราผลตอบแทน (กำไร ÷ ราคา) แทนตัวคูณ (ราคา ÷ กำไร) บริษัทที่ขาดทุนจึงตกไปอยู่ท้ายตารางเองโดยไม่เกิดอัตราส่วนติดลบที่อ่านไม่ได้",
-      interp: [
-        "ต่ำ (ต่ำกว่า 30): แพงเมื่อเทียบกับกลุ่มเดียวกัน ตลาดคาดหวังการเติบโตในอนาคตไว้สูง",
-        "สูง (เกิน 70): ถูกกว่ากลุ่มเดียวกันในหลายมิติ และถูกลงเมื่อเทียบกับผลประกอบการของตัวเอง",
-        "ข้อควรระวัง: หุ้นถูกมักมีเหตุผลที่ถูก (กับดักมูลค่า) ควรดูคู่กับคะแนนคุณภาพและการเติบโต"
-      ],
-      use: "เป็นครึ่งหนึ่งของคะแนนราคา (ไม่รวมในคะแนนรวม) จัดอันดับภายในกลุ่มอุตสาหกรรม ใช้โหมดผสม: เปอร์เซ็นไทล์ครึ่งหนึ่งมาจากค่าเฉลี่ย 4 ปีบวก TTM อีกครึ่งมาจากแนวโน้ม (อัตราผลตอบแทนที่สูงขึ้นแปลว่าราคาวิ่งตามพื้นฐานไม่ทัน) คะแนน = น้ำหนัก × เปอร์เซ็นไทล์ ÷ 100 ถ้าขาดข้อมูลบางตัวจะปรับสัดส่วน โดยต้องมีอย่างน้อยครึ่งหนึ่งของน้ำหนักรวม",
-      takeaway: "เสามูลค่าบอกว่าวันนี้เงินหนึ่งดอลลาร์ซื้อธุรกิจได้มากแค่ไหน เมื่อเทียบกับบริษัทที่ทำธุรกิจคล้ายกัน"
-    }
-  },
-
-  mom: {
-    cat: "scores",
-    related: ["m_slope", "m_r2", "i_ema", "i_52w"],
-    formula: "Momentum = 60 × slope percentile ÷ 100 + 40 × consistency percentile ÷ 100",
-    where: [
-      ["slope percentile", "Rank of the annualised 12-1 month price trend among all 55 stocks", "อันดับของแนวโน้มราคา 12-1 เดือน (ปรับเป็นรายปี) เทียบหุ้นทั้ง 55 ตัว"],
-      ["consistency percentile", "Rank of the signed R² (how smooth the trend is) among all 55 stocks", "อันดับของค่า R² แบบมีเครื่องหมาย (ความเรียบของแนวโน้ม) เทียบหุ้นทั้ง 55 ตัว"]
-    ],
-    en: {
-      title: "Momentum",
-      intro: "How strongly and how steadily the share price has risen over the past year, leaving out the latest month. Momentum — stocks that have gone up tending to keep going up for a while — is one of the most widely replicated findings in finance (Jegadeesh and Titman, 1993).",
-      interp: [
-        "Low momentum (below 30): the price has been falling or going nowhere over the last year.",
-        "High momentum (above 70): a strong, orderly uptrend that the market has been building month after month.",
-        "Warning: momentum can reverse sharply, especially after crowded rallies or at market turning points."
-      ],
-      use: "Half of the Price score (not part of Overall). Ranked across all 55 stocks. Trend slope earns 60 points and trend consistency 40 points.",
-      takeaway: "Momentum tells you whether the market is currently agreeing with the story, and how calmly."
-    },
-    th: {
-      title: "โมเมนตัม",
-      intro: "วัดว่าราคาหุ้นขึ้นแรงและสม่ำเสมอเพียงใดในรอบหนึ่งปีที่ผ่านมา โดยไม่นับเดือนล่าสุด ปรากฏการณ์โมเมนตัม คือหุ้นที่ขึ้นมาแล้วมักขึ้นต่อไปอีกระยะ เป็นหนึ่งในข้อค้นพบทางการเงินที่ถูกทดสอบซ้ำมากที่สุด (Jegadeesh และ Titman, 1993)",
-      interp: [
-        "ต่ำ (ต่ำกว่า 30): ราคาลดลงหรือไม่ไปไหนเลยในรอบปี",
-        "สูง (เกิน 70): แนวโน้มขาขึ้นที่แข็งแรงและเป็นระเบียบ ตลาดค่อย ๆ สะสมมาเดือนแล้วเดือนเล่า",
-        "ข้อควรระวัง: โมเมนตัมกลับตัวได้รุนแรง โดยเฉพาะหลังการขึ้นที่คนแห่เข้าพร้อมกัน หรือช่วงตลาดเปลี่ยนทิศ"
-      ],
-      use: "เป็นครึ่งหนึ่งของคะแนนราคา (ไม่รวมในคะแนนรวม) จัดอันดับเทียบหุ้นทั้ง 55 ตัว ความชันของแนวโน้มให้ 60 คะแนน และความสม่ำเสมอของแนวโน้มให้ 40 คะแนน",
-      takeaway: "โมเมนตัมบอกว่าตอนนี้ตลาดเห็นด้วยกับเรื่องราวของหุ้นหรือไม่ และเห็นด้วยอย่างมั่นคงแค่ไหน"
-    }
-  },
-
   /* ───────────────────────────── GROWTH ───────────────────────────── */
 
   g_rev: {
@@ -385,7 +288,7 @@ window.GLOSSARY = {
 
   g_fcf: {
     cat: "growth",
-    related: ["growth", "q_fcfm", "v_fcfy", "d_slope"],
+    related: ["growth", "q_fcfm", "d_slope"],
     formula: "FCF trend = Slope of Free cash flow (USD per year) ÷ Average revenue × 100",
     where: [
       ["Free cash flow", "Operating cash flow − Capital expenditure", "กระแสเงินสดจากการดำเนินงาน − รายจ่ายลงทุน"],
@@ -484,7 +387,7 @@ window.GLOSSARY = {
 
   q_fcfm: {
     cat: "quality",
-    related: ["quality", "g_fcf", "v_fcfy", "q_om"],
+    related: ["quality", "g_fcf", "q_om"],
     formula: "FCF margin = Free cash flow ÷ Revenue × 100",
     where: [
       ["Free cash flow", "Operating cash flow − Capital expenditure", "กระแสเงินสดจากการดำเนินงาน − รายจ่ายลงทุน"],
@@ -516,7 +419,7 @@ window.GLOSSARY = {
 
   q_roa: {
     cat: "quality",
-    related: ["quality", "q_gpa", "d_roe", "v_ey"],
+    related: ["quality", "q_gpa", "d_roe"],
     formula: "ROA = Net income ÷ Total assets × 100",
     where: [
       ["Net income", "Profit after all expenses, interest and tax", "กำไรสุทธิหลังหักค่าใช้จ่าย ดอกเบี้ย และภาษีทั้งหมด"],
@@ -580,7 +483,7 @@ window.GLOSSARY = {
 
   q_netcash: {
     cat: "quality",
-    related: ["quality", "q_de", "v_eby", "d_usd"],
+    related: ["quality", "q_de", "d_usd"],
     formula: "Net cash ratio = (Cash − Total debt) ÷ Market cap × 100",
     where: [
       ["Cash", "Cash, equivalents and short-term investments", "เงินสด รายการเทียบเท่าเงินสด และเงินลงทุนระยะสั้น"],
@@ -645,200 +548,7 @@ window.GLOSSARY = {
 
   /* ───────────────────────────── VALUATION ───────────────────────────── */
 
-  v_ey: {
-    cat: "value",
-    related: ["value", "v_fcfy", "d_fpe", "q_roa"],
-    formula: "Earnings yield = Net income ÷ Market cap × 100",
-    where: [
-      ["Net income", "Profit after all expenses, interest and tax (TTM or fiscal year)", "กำไรสุทธิหลังหักค่าใช้จ่าย ดอกเบี้ย และภาษีทั้งหมด (TTM หรือปีบัญชี)"],
-      ["Market cap", "Share price × shares outstanding", "ราคาหุ้น × จำนวนหุ้นที่ออกจำหน่าย"]
-    ],
-    en: {
-      title: "Earnings yield",
-      intro: "The company's annual profit as a percentage of what the whole company costs on the stock market — the inverse of the P/E ratio. Basu (1977) showed that stocks with low P/E (high earnings yield) earned better returns than their risk alone would suggest.",
-      interp: [
-        "Low (below 2%): you pay more than 50× earnings; the price assumes strong future growth.",
-        "High (above 6%): you pay under about 17× earnings — cheap unless profits are about to fall.",
-        "Warning: losses give a negative yield and rank last; a cyclical peak in profit can make a stock look cheaper than it is."
-      ],
-      use: "Valuation pillar, 30 of 100 points. Ranked within sector; mode both (½ multi-year average, ½ trend slope). Written as a yield so loss-makers rank last.",
-      takeaway: "Earnings yield is the profit return you would get if the company paid out everything it earned."
-    },
-    th: {
-      title: "อัตราผลตอบแทนจากกำไร (Earnings yield)",
-      intro: "กำไรรายปีของบริษัทคิดเป็นเปอร์เซ็นต์ของมูลค่าทั้งบริษัทในตลาดหุ้น เป็นส่วนกลับของ P/E Basu (1977) แสดงว่าหุ้น P/E ต่ำ (Earnings yield สูง) ให้ผลตอบแทนดีกว่าที่ระดับความเสี่ยงอธิบายได้",
-      interp: [
-        "ต่ำ (ต่ำกว่า 2%): จ่ายแพงกว่า 50 เท่าของกำไร ราคาคาดหวังการเติบโตไว้สูง",
-        "สูง (เกิน 6%): จ่ายต่ำกว่าราว 17 เท่าของกำไร ถือว่าถูก เว้นแต่กำไรกำลังจะลดลง",
-        "ข้อควรระวัง: บริษัทที่ขาดทุนได้ค่าติดลบและอยู่อันดับท้าย ส่วนกำไรที่อยู่จุดสูงสุดของวัฏจักรอาจทำให้หุ้นดูถูกกว่าความจริง"
-      ],
-      use: "เสามูลค่า 30 จาก 100 คะแนน จัดอันดับภายในกลุ่มอุตสาหกรรม โหมดผสม (ค่าเฉลี่ยหลายปีครึ่งหนึ่ง ความชันครึ่งหนึ่ง) เขียนเป็นอัตราผลตอบแทนเพื่อให้บริษัทขาดทุนอยู่ท้ายตาราง",
-      takeaway: "Earnings yield คือผลตอบแทนจากกำไรที่คุณจะได้ ถ้าบริษัทจ่ายกำไรทั้งหมดออกมา"
-    }
-  },
-
-  v_fcfy: {
-    cat: "value",
-    related: ["value", "v_ey", "q_fcfm", "g_fcf"],
-    formula: "FCF yield = Free cash flow ÷ Market cap × 100",
-    where: [
-      ["Free cash flow", "Operating cash flow − Capital expenditure", "กระแสเงินสดจากการดำเนินงาน − รายจ่ายลงทุน"],
-      ["Market cap", "Share price × shares outstanding", "ราคาหุ้น × จำนวนหุ้นที่ออกจำหน่าย"]
-    ],
-    en: {
-      title: "Free-cash-flow yield",
-      intro: "The spare cash the company generates in a year as a percentage of its market value. It is the cash-based twin of earnings yield and is harder to inflate with accounting choices, which makes it a favourite of long-term value investors.",
-      interp: [
-        "Low (below 1%): very little cash return for the price, or heavy investment absorbing the cash.",
-        "High (above 5%): strong cash return — the company could fund buybacks or dividends at that rate.",
-        "Warning: a heavy capex cycle can push FCF yield negative even for an excellent business; compare with EBITDA/EV."
-      ],
-      use: "Valuation pillar, 30 of 100 points. Ranked within sector; mode both (½ multi-year average, ½ trend slope). Negative FCF ranks last.",
-      takeaway: "FCF yield is the cash return the business produces for each dollar of share price."
-    },
-    th: {
-      title: "อัตราผลตอบแทนจากกระแสเงินสดอิสระ (FCF yield)",
-      intro: "เงินสดส่วนเกินที่บริษัทสร้างได้ในหนึ่งปี คิดเป็นเปอร์เซ็นต์ของมูลค่าตลาด เป็นฝาแฝดฝั่งเงินสดของ Earnings yield และแต่งตัวเลขด้วยวิธีทางบัญชีได้ยากกว่า นักลงทุนเน้นคุณค่าระยะยาวจึงนิยมใช้",
-      interp: [
-        "ต่ำ (ต่ำกว่า 1%): ได้เงินสดกลับมาน้อยเมื่อเทียบกับราคา หรือการลงทุนหนักดูดเงินสดไปหมด",
-        "สูง (เกิน 5%): ผลตอบแทนเงินสดสูง บริษัทสามารถซื้อหุ้นคืนหรือจ่ายปันผลได้ในอัตรานั้น",
-        "ข้อควรระวัง: ช่วงลงทุนหนักอาจทำให้ FCF yield ติดลบได้แม้เป็นธุรกิจที่ดีมาก ควรเทียบกับ EBITDA/EV"
-      ],
-      use: "เสามูลค่า 30 จาก 100 คะแนน จัดอันดับภายในกลุ่มอุตสาหกรรม โหมดผสม (ค่าเฉลี่ยหลายปีครึ่งหนึ่ง ความชันครึ่งหนึ่ง) FCF ติดลบอยู่อันดับท้าย",
-      takeaway: "FCF yield คือผลตอบแทนเป็นเงินสดที่ธุรกิจสร้างให้ต่อราคาหุ้นหนึ่งดอลลาร์"
-    }
-  },
-
-  v_eby: {
-    cat: "value",
-    related: ["value", "d_eve", "q_netcash", "v_sy"],
-    formula: "EBITDA yield = EBITDA ÷ Enterprise value × 100",
-    where: [
-      ["EBITDA", "Earnings before interest, tax, depreciation and amortisation", "กำไรก่อนดอกเบี้ย ภาษี ค่าเสื่อมราคา และค่าตัดจำหน่าย"],
-      ["Enterprise value (EV)", "Market cap + Total debt − Cash", "มูลค่าตลาด + หนี้สินรวม − เงินสด"]
-    ],
-    en: {
-      title: "EBITDA to EV",
-      intro: "Operating earnings before non-cash charges, compared with the value of the whole firm including its debt and net of its cash. Loughran and Wellman (2011) found this “enterprise multiple” to be a strong value signal, and because it uses EV it compares firms with different debt levels fairly.",
-      interp: [
-        "Low (below 3%): you pay more than about 33× EBITDA for the whole firm.",
-        "High (above 10%): under 10× EBITDA — inexpensive for the cash earnings the operations produce.",
-        "Warning: EBITDA ignores the cost of replacing equipment, which flatters capital-heavy firms such as fabs and data centres."
-      ],
-      use: "Valuation pillar, 25 of 100 points. Ranked within sector; mode both (½ multi-year average, ½ trend slope).",
-      takeaway: "EBITDA/EV prices the whole business, debt included, against its operating cash earnings."
-    },
-    th: {
-      title: "EBITDA ต่อมูลค่ากิจการ",
-      intro: "กำไรจากการดำเนินงานก่อนหักรายการที่ไม่ใช่เงินสด เทียบกับมูลค่าทั้งกิจการซึ่งรวมหนี้และหักเงินสดแล้ว Loughran และ Wellman (2011) พบว่า “enterprise multiple” นี้เป็นสัญญาณมูลค่าที่แข็งแรง และเพราะใช้ EV จึงเปรียบเทียบบริษัทที่มีระดับหนี้ต่างกันได้อย่างเป็นธรรม",
-      interp: [
-        "ต่ำ (ต่ำกว่า 3%): จ่ายแพงกว่าราว 33 เท่าของ EBITDA สำหรับทั้งกิจการ",
-        "สูง (เกิน 10%): ต่ำกว่า 10 เท่าของ EBITDA ถือว่าไม่แพงเมื่อเทียบกับกำไรเงินสดที่ธุรกิจสร้างได้",
-        "ข้อควรระวัง: EBITDA ไม่นับต้นทุนการเปลี่ยนเครื่องจักร จึงทำให้ธุรกิจใช้ทุนสูง เช่น โรงงานผลิตชิปและศูนย์ข้อมูล ดูดีเกินจริง"
-      ],
-      use: "เสามูลค่า 25 จาก 100 คะแนน จัดอันดับภายในกลุ่มอุตสาหกรรม โหมดผสม (ค่าเฉลี่ยหลายปีครึ่งหนึ่ง ความชันครึ่งหนึ่ง)",
-      takeaway: "EBITDA/EV ตีราคาธุรกิจทั้งก้อนรวมหนี้ เทียบกับกำไรเงินสดจากการดำเนินงาน"
-    }
-  },
-
-  v_sy: {
-    cat: "value",
-    related: ["value", "d_evs", "v_eby", "g_rev"],
-    formula: "Sales yield = Revenue ÷ Enterprise value × 100",
-    where: [
-      ["Revenue", "Total sales (TTM or fiscal year)", "ยอดขายรวม (TTM หรือปีบัญชี)"],
-      ["Enterprise value (EV)", "Market cap + Total debt − Cash", "มูลค่าตลาด + หนี้สินรวม − เงินสด"]
-    ],
-    en: {
-      title: "Sales to EV",
-      intro: "How much revenue you get for each dollar of enterprise value — the inverse of EV/sales. Barbee, Mukherji and Raines (1996) found the sales-to-price ratio explained returns better than book-to-market, and sales stay positive even when a company is losing money.",
-      interp: [
-        "Low (below 5%): you pay more than 20× sales — typical of very high-margin or very high-growth firms.",
-        "High (above 30%): under about 3× sales — cheap if margins can hold or improve.",
-        "Warning: sales say nothing about profit; a low-margin business always looks cheap on this measure, which is why it carries the smallest weight."
-      ],
-      use: "Valuation pillar, 15 of 100 points — the smallest valuation weight. Ranked within sector; mode both (½ multi-year average, ½ trend slope).",
-      takeaway: "Sales/EV is a rough but robust price check that still works when profits are temporarily low or negative."
-    },
-    th: {
-      title: "ยอดขายต่อมูลค่ากิจการ",
-      intro: "วัดว่ามูลค่ากิจการแต่ละดอลลาร์ซื้อรายได้ได้เท่าไร เป็นส่วนกลับของ EV/Sales Barbee, Mukherji และ Raines (1996) พบว่าอัตราส่วนยอดขายต่อราคาอธิบายผลตอบแทนได้ดีกว่าอัตราส่วนมูลค่าตามบัญชีต่อราคา และยอดขายยังเป็นบวกแม้บริษัทขาดทุน",
-      interp: [
-        "ต่ำ (ต่ำกว่า 5%): จ่ายแพงกว่า 20 เท่าของยอดขาย พบบ่อยในบริษัทมาร์จินสูงมากหรือโตเร็วมาก",
-        "สูง (เกิน 30%): ต่ำกว่าราว 3 เท่าของยอดขาย ถือว่าถูก หากรักษาหรือเพิ่มอัตรากำไรได้",
-        "ข้อควรระวัง: ยอดขายไม่บอกอะไรเรื่องกำไร ธุรกิจมาร์จินต่ำจะดูถูกเสมอในมาตรวัดนี้ จึงได้น้ำหนักน้อยที่สุด"
-      ],
-      use: "เสามูลค่า 15 จาก 100 คะแนน ซึ่งเป็นน้ำหนักน้อยที่สุดในเสานี้ จัดอันดับภายในกลุ่มอุตสาหกรรม โหมดผสม (ค่าเฉลี่ยหลายปีครึ่งหนึ่ง ความชันครึ่งหนึ่ง)",
-      takeaway: "Sales/EV เป็นการเช็กราคาแบบหยาบแต่ทนทาน ใช้ได้แม้ในช่วงที่กำไรต่ำหรือติดลบชั่วคราว"
-    }
-  },
-
   /* ───────────────────────────── MOMENTUM ───────────────────────────── */
-
-  m_slope: {
-    cat: "mom",
-    related: ["mom", "m_r2", "d_slope", "i_52w"],
-    formula: "Momentum slope = (e^(b × 252) − 1) × 100, where b is the daily least-squares slope of ln(Price) from 12 months ago to 1 month ago",
-    where: [
-      ["ln(Price)", "Natural log of each daily closing price in the window", "ลอการิทึมธรรมชาติของราคาปิดรายวันในช่วงเวลาที่ใช้"],
-      ["b", "Slope of the best-fit line through those log prices, per trading day", "ความชันของเส้นที่ฟิตผ่านลอการิทึมราคา ต่อวันทำการ"],
-      ["252", "Approximate trading days in a year, used to annualise", "จำนวนวันทำการโดยประมาณในหนึ่งปี ใช้ปรับเป็นรายปี"]
-    ],
-    en: {
-      title: "Momentum slope (12-1 month)",
-      intro: "The annualised rate at which the share price has been rising, from a trend line fitted through the past year of prices while skipping the most recent month. The 12-1 window comes from Jegadeesh and Titman (1993) and Carhart (1997); the last month is left out because very short-term moves tend to reverse.",
-      interp: [
-        "Low (negative): the price has been trending down over the year.",
-        "High (above +50%/yr): a powerful uptrend among the strongest in the market.",
-        "Warning: a single huge gap can dominate the fit; the consistency measure (R²) helps reveal that."
-      ],
-      use: "Momentum pillar, 60 of 100 points. Ranked across all 55 stocks.",
-      takeaway: "Momentum slope measures how fast the market has been re-rating the stock over the past year."
-    },
-    th: {
-      title: "ความชันโมเมนตัม (12-1 เดือน)",
-      intro: "อัตราการขึ้นของราคาหุ้นที่ปรับเป็นรายปี คำนวณจากเส้นแนวโน้มที่ฟิตผ่านราคาย้อนหลังหนึ่งปีโดยข้ามเดือนล่าสุด ช่วง 12-1 มาจากงานของ Jegadeesh และ Titman (1993) และ Carhart (1997) ที่ข้ามเดือนล่าสุดเพราะการเคลื่อนไหวระยะสั้นมากมักกลับตัว",
-      interp: [
-        "ต่ำ (ติดลบ): ราคามีแนวโน้มลงตลอดปี",
-        "สูง (เกิน +50% ต่อปี): ขาขึ้นแรง อยู่ในกลุ่มแข็งแกร่งที่สุดของตลาด",
-        "ข้อควรระวัง: การกระโดดของราคาครั้งใหญ่ครั้งเดียวอาจครอบงำเส้นที่ฟิตได้ ค่าความสม่ำเสมอ (R²) ช่วยเปิดเผยกรณีนี้"
-      ],
-      use: "เสาโมเมนตัม 60 จาก 100 คะแนน จัดอันดับเทียบหุ้นทั้ง 55 ตัว",
-      takeaway: "ความชันโมเมนตัมวัดว่าตลาดปรับมุมมองต่อหุ้นขึ้นเร็วแค่ไหนในรอบปีที่ผ่านมา"
-    }
-  },
-
-  m_r2: {
-    cat: "mom",
-    related: ["mom", "m_slope", "d_slope"],
-    formula: "Trend consistency = R² × sign(b), from the same 12-1 month fit of ln(Price) against time",
-    where: [
-      ["R²", "Share of the log-price movement explained by the straight trend line, 0 to 1", "สัดส่วนการเคลื่อนไหวของลอการิทึมราคาที่เส้นแนวโน้มตรงอธิบายได้ 0 ถึง 1"],
-      ["sign(b)", "+1 if the trend is up, −1 if it is down", "+1 ถ้าแนวโน้มขึ้น −1 ถ้าแนวโน้มลง"]
-    ],
-    en: {
-      title: "Trend consistency (signed R²)",
-      intro: "How smoothly the price has followed its trend line, with a minus sign when the trend is down. Da, Gurun and Warachka (2014), in their “frog in the pan” study, found that momentum built from many small steady gains lasts longer than momentum built from a few big jumps, because investors under-react to gradual news.",
-      interp: [
-        "Low (near −1): a steady, persistent decline.",
-        "High (near +1): a smooth, step-by-step climb — the most durable kind of momentum.",
-        "Warning: values near 0 mean the price is choppy or flat; even a large slope with low R² is less reliable."
-      ],
-      use: "Momentum pillar, 40 of 100 points. Ranked across all 55 stocks.",
-      takeaway: "Consistency separates quiet, durable uptrends from noisy spikes that are more likely to fade."
-    },
-    th: {
-      title: "ความสม่ำเสมอของแนวโน้ม (R² แบบมีเครื่องหมาย)",
-      intro: "วัดว่าราคาเดินตามเส้นแนวโน้มได้เรียบเพียงใด โดยใส่เครื่องหมายลบเมื่อแนวโน้มเป็นขาลง Da, Gurun และ Warachka (2014) ในงานวิจัย “frog in the pan” พบว่าโมเมนตัมที่สะสมจากการขึ้นทีละน้อยอย่างสม่ำเสมออยู่ได้นานกว่าโมเมนตัมที่มาจากการกระโดดไม่กี่ครั้ง เพราะนักลงทุนตอบสนองต่อข่าวที่ค่อย ๆ มาช้าเกินไป",
-      interp: [
-        "ต่ำ (ใกล้ −1): ขาลงที่ต่อเนื่องและสม่ำเสมอ",
-        "สูง (ใกล้ +1): ไต่ขึ้นอย่างเรียบทีละขั้น เป็นโมเมนตัมแบบที่ยั่งยืนที่สุด",
-        "ข้อควรระวัง: ค่าใกล้ 0 แปลว่าราคาแกว่งไร้ทิศหรือทรงตัว แม้ความชันจะสูง ถ้า R² ต่ำก็เชื่อถือได้น้อยกว่า"
-      ],
-      use: "เสาโมเมนตัม 40 จาก 100 คะแนน จัดอันดับเทียบหุ้นทั้ง 55 ตัว",
-      takeaway: "ความสม่ำเสมอแยกขาขึ้นที่เงียบและยั่งยืน ออกจากการพุ่งที่มีเสียงรบกวนและมีแนวโน้มจะจางหายไป"
-    }
-  },
 
   /* ───────────────────────────── MOAT (judged) ───────────────────────────── */
 
@@ -1243,7 +953,7 @@ window.GLOSSARY = {
 
   i_macd: {
     cat: "tech",
-    related: ["i_ema", "i_rsi", "m_slope"],
+    related: ["i_ema", "i_rsi"],
     formula: "MACD = EMA(12) − EMA(26); Signal = EMA(9) of MACD; Histogram = MACD − Signal",
     where: [
       ["EMA(12), EMA(26)", "Fast and slow exponential moving averages of the closing price", "ค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โพเนนเชียลของราคาปิด แบบเร็วและแบบช้า"],
@@ -1309,7 +1019,7 @@ window.GLOSSARY = {
 
   i_ema: {
     cat: "tech",
-    related: ["i_macd", "m_slope", "i_bb"],
+    related: ["i_macd", "i_bb"],
     formula: "EMA today = α × Price today + (1 − α) × EMA yesterday, where α = 2 ÷ (N + 1)",
     where: [
       ["N", "Number of days: 50, 100 or 200", "จำนวนวัน: 50, 100 หรือ 200"],
@@ -1323,7 +1033,7 @@ window.GLOSSARY = {
         "High (price above all three, lines stacked 50 > 100 > 200): a healthy, established uptrend.",
         "Warning: moving averages lag; crossovers often happen after much of the move is over."
       ],
-      use: "Shown on the AI Analysis tab. Not part of any score; the scored momentum pillar uses a 12-1 month regression instead.",
+      use: "Shown on the AI Analysis tab. Not part of any score.",
       takeaway: "Where price sits against its 50/100/200-day EMAs summarises the trend at three time scales in one glance."
     },
     th: {
@@ -1334,14 +1044,14 @@ window.GLOSSARY = {
         "สูง (ราคาอยู่เหนือทั้งสามเส้น และเรียงตัว 50 > 100 > 200): ขาขึ้นที่แข็งแรงและตั้งตัวแล้ว",
         "ข้อควรระวัง: ค่าเฉลี่ยเคลื่อนที่ตามหลังราคา การตัดกันมักเกิดหลังจากราคาเคลื่อนไปมากแล้ว"
       ],
-      use: "แสดงบนแท็บ AI Analysis ไม่ได้ใช้ในการคำนวณคะแนน เสาโมเมนตัมที่ให้คะแนนใช้การถดถอยช่วง 12-1 เดือนแทน",
+      use: "แสดงบนแท็บ AI Analysis ไม่ได้ใช้ในการคำนวณคะแนน",
       takeaway: "ตำแหน่งของราคาเทียบกับ EMA 50/100/200 สรุปแนวโน้มสามช่วงเวลาได้ในแวบเดียว"
     }
   },
 
   i_52w: {
     cat: "tech",
-    related: ["i_price", "m_slope", "i_bb"],
+    related: ["i_price", "i_bb"],
     formula: "Range position = (Price − 52-week low) ÷ (52-week high − 52-week low) × 100",
     where: [
       ["52-week high / low", "Highest and lowest prices over the past year", "ราคาสูงสุดและต่ำสุดในรอบหนึ่งปี"],
@@ -1439,7 +1149,7 @@ window.GLOSSARY = {
 
   d_pct: {
     cat: "data",
-    related: ["growth", "quality", "value", "mom", "d_slope"],
+    related: ["growth", "quality", "d_slope"],
     formula: "Percentile = (Rank − 1) ÷ (N − 1) × 100, with Rank 1 = worst and Rank N = best in the peer group",
     where: [
       ["Rank", "Position of the stock when the peer group is sorted from worst to best", "ลำดับของหุ้นเมื่อเรียงกลุ่มเปรียบเทียบจากแย่ที่สุดไปดีที่สุด"],
@@ -1453,7 +1163,7 @@ window.GLOSSARY = {
         "High (near 100): among the best in the peer group on that measure.",
         "Warning: a percentile is relative — 90 in a weak peer group can still mean a mediocre absolute number."
       ],
-      use: "Growth and momentum rank across all 55 stocks; quality and valuation rank within the stock's sector. For “lower is better” metrics (debt to equity, earnings stability) the order is reversed. Points = weight × percentile ÷ 100.",
+      use: "Growth ranks across all stocks on the page; quality ranks within the stock's sector. For “lower is better” metrics (debt to equity, earnings stability) the order is reversed. Points = weight × percentile ÷ 100.",
       takeaway: "Percentiles turn different units into one common scale: how this stock compares with its peers."
     },
     th: {
@@ -1464,14 +1174,14 @@ window.GLOSSARY = {
         "สูง (ใกล้ 100): อยู่ในกลุ่มดีที่สุดของกลุ่มเปรียบเทียบในตัวชี้วัดนั้น",
         "ข้อควรระวัง: เปอร์เซ็นไทล์เป็นค่าสัมพัทธ์ ได้ 90 ในกลุ่มที่อ่อนแอ ตัวเลขจริงอาจยังธรรมดา"
       ],
-      use: "การเติบโตและโมเมนตัมจัดอันดับเทียบหุ้นทั้ง 55 ตัว คุณภาพและมูลค่าจัดอันดับภายในกลุ่มอุตสาหกรรม สำหรับตัวชี้วัดที่ “ยิ่งต่ำยิ่งดี” (หนี้สินต่อทุน ความเสถียรของกำไร) จะกลับลำดับ คะแนน = น้ำหนัก × เปอร์เซ็นไทล์ ÷ 100",
+      use: "การเติบโตจัดอันดับเทียบหุ้นทั้งหมดในหน้า คุณภาพจัดอันดับภายในกลุ่มอุตสาหกรรม สำหรับตัวชี้วัดที่ “ยิ่งต่ำยิ่งดี” (หนี้สินต่อทุน ความเสถียรของกำไร) จะกลับลำดับ คะแนน = น้ำหนัก × เปอร์เซ็นไทล์ ÷ 100",
       takeaway: "เปอร์เซ็นไทล์แปลงหน่วยที่ต่างกันให้อยู่บนมาตรเดียว คือหุ้นตัวนี้เทียบกับกลุ่มแล้วเป็นอย่างไร"
     }
   },
 
   d_slope: {
     cat: "data",
-    related: ["d_ttm", "d_pct", "g_rev", "quality", "value"],
+    related: ["d_ttm", "d_pct", "g_rev", "quality"],
     formula: "Slope b = Σ (t − t̄)(y − ȳ) ÷ Σ (t − t̄)², fitted over 5 points: 4 fiscal years + TTM",
     where: [
       ["t", "Time in years for each data point (TTM placed at its own date)", "เวลาเป็นปีของแต่ละจุดข้อมูล (TTM วางตามวันที่ของตัวเอง)"],
@@ -1486,7 +1196,7 @@ window.GLOSSARY = {
         "High (positive slope): the metric has been improving steadily.",
         "Warning: five points is a short history; one exceptional year can still tilt the line, so read it with the multi-year average."
       ],
-      use: "Growth uses slope only. Quality and valuation use mode both: half the percentile from the slope, half from the multi-year average. Earnings stability uses the level only.",
+      use: "Growth uses slope only. Quality uses mode both: half the percentile from the slope, half from the multi-year average. Earnings stability uses the level only.",
       takeaway: "The slope tells you the direction and speed of change, which a single year's figure cannot."
     },
     th: {
@@ -1497,14 +1207,14 @@ window.GLOSSARY = {
         "สูง (ความชันเป็นบวก): ตัวชี้วัดดีขึ้นอย่างสม่ำเสมอ",
         "ข้อควรระวัง: ห้าจุดเป็นประวัติที่สั้น ปีที่โดดเด่นเพียงปีเดียวยังเอียงเส้นได้ ควรอ่านคู่กับค่าเฉลี่ยหลายปี"
       ],
-      use: "เสาการเติบโตใช้เฉพาะความชัน เสาคุณภาพและมูลค่าใช้โหมดผสม: เปอร์เซ็นไทล์ครึ่งหนึ่งจากความชัน อีกครึ่งจากค่าเฉลี่ยหลายปี ส่วนความเสถียรของกำไรใช้เฉพาะระดับ",
+      use: "เสาการเติบโตใช้เฉพาะความชัน เสาคุณภาพใช้โหมดผสม: เปอร์เซ็นไทล์ครึ่งหนึ่งจากความชัน อีกครึ่งจากค่าเฉลี่ยหลายปี ส่วนความเสถียรของกำไรใช้เฉพาะระดับ",
       takeaway: "ความชันบอกทิศทางและความเร็วของการเปลี่ยนแปลง ซึ่งตัวเลขปีเดียวบอกไม่ได้"
     }
   },
 
   d_ttm: {
     cat: "data",
-    related: ["d_slope", "d_usd", "v_ey"],
+    related: ["d_slope", "d_usd"],
     formula: "TTM = Sum of the last 4 reported quarters (for flows such as revenue, profit, cash flow)",
     where: [
       ["Flows", "Income-statement and cash-flow items, added over 4 quarters", "รายการในงบกำไรขาดทุนและงบกระแสเงินสด รวม 4 ไตรมาส"],
@@ -1518,7 +1228,7 @@ window.GLOSSARY = {
         "High TTM versus last fiscal year: results have improved since the annual report.",
         "Warning: TTM includes any one-off items from the last four quarters and can overlap heavily with the latest fiscal year."
       ],
-      use: "Added as the fifth point after 4 fiscal years in all growth, quality and valuation trends and averages.",
+      use: "Added as the fifth point after 4 fiscal years in all growth and quality trends and averages.",
       takeaway: "TTM gives the freshest full-year view of the business without waiting for the next annual report."
     },
     th: {
@@ -1529,7 +1239,7 @@ window.GLOSSARY = {
         "TTM สูงกว่าปีบัญชีล่าสุด: ผลประกอบการดีขึ้นนับจากรายงานประจำปี",
         "ข้อควรระวัง: TTM รวมรายการพิเศษครั้งเดียวในสี่ไตรมาสล่าสุดด้วย และอาจซ้อนทับกับปีบัญชีล่าสุดมาก"
       ],
-      use: "เพิ่มเป็นจุดที่ห้าต่อจาก 4 ปีบัญชี ในทุกแนวโน้มและค่าเฉลี่ยของเสาการเติบโต คุณภาพ และมูลค่า",
+      use: "เพิ่มเป็นจุดที่ห้าต่อจาก 4 ปีบัญชี ในทุกแนวโน้มและค่าเฉลี่ยของเสาการเติบโตและคุณภาพ",
       takeaway: "TTM ให้ภาพเต็มปีที่สดใหม่ที่สุดของธุรกิจ โดยไม่ต้องรอรายงานประจำปีฉบับถัดไป"
     }
   },
@@ -1566,101 +1276,6 @@ window.GLOSSARY = {
     }
   },
 
-  d_fpe: {
-    cat: "data",
-    related: ["v_ey", "d_eve", "value"],
-    formula: "Forward P/E = Share price ÷ Expected earnings per share for the next 12 months (analyst consensus)",
-    where: [
-      ["Share price", "Latest price", "ราคาล่าสุด"],
-      ["Expected EPS", "Average analyst forecast of earnings per share", "ค่าเฉลี่ยประมาณการกำไรต่อหุ้นของนักวิเคราะห์"]
-    ],
-    en: {
-      title: "Forward P/E",
-      intro: "How many years of next year's expected profit you pay for in the share price. Unlike the trailing earnings yield used in scoring, it looks ahead, which matters for fast-growing AI companies whose current profit understates what is coming.",
-      interp: [
-        "Low (below 15): cheap on expected earnings — or analysts expect profits to fall.",
-        "High (above 40): the price assumes strong growth beyond next year.",
-        "Warning: forecasts are often too optimistic, and they can be revised quickly; a low forward P/E built on a rosy estimate is not really cheap."
-      ],
-      use: "Shown in the peer comparison table for context. Not scored, because forecasts are not available consistently for all 55 stocks.",
-      takeaway: "Forward P/E shows what you pay for next year's expected profit, which is only as good as the forecast."
-    },
-    th: {
-      title: "P/E ล่วงหน้า (Forward P/E)",
-      intro: "บอกว่าราคาหุ้นเท่ากับกำไรที่คาดไว้ในปีหน้ากี่ปี ต่างจาก Earnings yield ย้อนหลังที่ใช้คิดคะแนน ตัวนี้มองไปข้างหน้า ซึ่งสำคัญสำหรับบริษัท AI ที่โตเร็วจนกำไรปัจจุบันต่ำกว่าสิ่งที่กำลังจะมา",
-      interp: [
-        "ต่ำ (ต่ำกว่า 15): ถูกเมื่อเทียบกับกำไรที่คาด หรือนักวิเคราะห์คาดว่ากำไรจะลดลง",
-        "สูง (เกิน 40): ราคาคาดหวังการเติบโตแรงต่อเนื่องเกินปีหน้า",
-        "ข้อควรระวัง: ประมาณการมักมองโลกในแง่ดีเกินไปและปรับได้เร็ว P/E ล่วงหน้าที่ต่ำเพราะประมาณการสวยหรูไม่ได้ถูกจริง"
-      ],
-      use: "แสดงในตารางเปรียบเทียบกับคู่แข่งเพื่อเป็นบริบท ไม่ได้ใช้คิดคะแนน เพราะประมาณการไม่มีครบสม่ำเสมอสำหรับหุ้นทั้ง 55 ตัว",
-      takeaway: "P/E ล่วงหน้าบอกว่าคุณจ่ายเท่าไรต่อกำไรที่คาดในปีหน้า ซึ่งน่าเชื่อถือเท่ากับประมาณการเท่านั้น"
-    }
-  },
-
-  d_evs: {
-    cat: "data",
-    related: ["v_sy", "d_eve", "value"],
-    formula: "EV/Sales = Enterprise value ÷ Revenue (TTM)",
-    where: [
-      ["Enterprise value (EV)", "Market cap + Total debt − Cash", "มูลค่าตลาด + หนี้สินรวม − เงินสด"],
-      ["Revenue (TTM)", "Sales over the last twelve months", "ยอดขายในสิบสองเดือนล่าสุด"]
-    ],
-    en: {
-      title: "EV/Sales",
-      intro: "The value of the whole firm, debt included, as a multiple of its annual sales. It is the familiar way to quote the same information as the sales-to-EV yield used in scoring, just turned upside down.",
-      interp: [
-        "Low (below 3×): inexpensive relative to sales, common for hardware and lower-margin businesses.",
-        "High (above 15×): the market expects high margins and fast growth for years.",
-        "Warning: compare only with similar business models — a 10× software company and a 10× contract manufacturer are not equally priced."
-      ],
-      use: "Shown in the peer table for reference. The scored version is its inverse, Sales/EV (valuation pillar, 15 points).",
-      takeaway: "EV/Sales tells you how many years of current revenue the market is paying for the whole business."
-    },
-    th: {
-      title: "EV/Sales",
-      intro: "มูลค่าทั้งกิจการรวมหนี้ คิดเป็นกี่เท่าของยอดขายรายปี เป็นวิธีที่คุ้นเคยในการแสดงข้อมูลเดียวกับอัตรายอดขายต่อ EV ที่ใช้คิดคะแนน เพียงแต่กลับเศษเป็นส่วน",
-      interp: [
-        "ต่ำ (ต่ำกว่า 3 เท่า): ไม่แพงเมื่อเทียบกับยอดขาย พบบ่อยในธุรกิจฮาร์ดแวร์และธุรกิจมาร์จินต่ำ",
-        "สูง (เกิน 15 เท่า): ตลาดคาดหวังอัตรากำไรสูงและการเติบโตเร็วไปอีกหลายปี",
-        "ข้อควรระวัง: ควรเทียบเฉพาะธุรกิจที่มีโมเดลคล้ายกัน บริษัทซอฟต์แวร์ 10 เท่ากับผู้รับจ้างผลิต 10 เท่า ไม่ได้มีราคาแพงเท่ากัน"
-      ],
-      use: "แสดงในตารางเปรียบเทียบเพื่ออ้างอิง เวอร์ชันที่ใช้คิดคะแนนคือส่วนกลับ Sales/EV (เสามูลค่า 15 คะแนน)",
-      takeaway: "EV/Sales บอกว่าตลาดจ่ายเงินซื้อธุรกิจทั้งก้อนเท่ากับรายได้ปัจจุบันกี่ปี"
-    }
-  },
-
-  d_eve: {
-    cat: "data",
-    related: ["v_eby", "d_evs", "d_fpe", "value"],
-    formula: "EV/EBITDA = Enterprise value ÷ EBITDA (TTM)",
-    where: [
-      ["Enterprise value (EV)", "Market cap + Total debt − Cash", "มูลค่าตลาด + หนี้สินรวม − เงินสด"],
-      ["EBITDA (TTM)", "Earnings before interest, tax, depreciation and amortisation over the last twelve months", "กำไรก่อนดอกเบี้ย ภาษี ค่าเสื่อมราคา และค่าตัดจำหน่าย ในสิบสองเดือนล่าสุด"]
-    ],
-    en: {
-      title: "EV/EBITDA",
-      intro: "The value of the whole firm as a multiple of its operating cash earnings — the “enterprise multiple” that bankers and acquirers use most often. The scored valuation pillar uses the same numbers flipped into a yield (EBITDA/EV).",
-      interp: [
-        "Low (below 10×): inexpensive for the cash earnings the business produces.",
-        "High (above 30×): the market expects earnings to grow strongly from here.",
-        "Warning: negative EBITDA makes the multiple meaningless, which is one reason the page scores the yield version instead."
-      ],
-      use: "Shown in the peer table for reference. The scored version is its inverse, EBITDA/EV (valuation pillar, 25 points).",
-      takeaway: "EV/EBITDA is the standard takeover-style price tag: what the whole business costs per dollar of operating cash earnings."
-    },
-    th: {
-      title: "EV/EBITDA",
-      intro: "มูลค่าทั้งกิจการคิดเป็นกี่เท่าของกำไรเงินสดจากการดำเนินงาน เป็น “enterprise multiple” ที่วาณิชธนากรและผู้ซื้อกิจการใช้บ่อยที่สุด เสามูลค่าที่ใช้คิดคะแนนใช้ตัวเลขชุดเดียวกันแต่กลับเป็นอัตราผลตอบแทน (EBITDA/EV)",
-      interp: [
-        "ต่ำ (ต่ำกว่า 10 เท่า): ไม่แพงเมื่อเทียบกับกำไรเงินสดที่ธุรกิจสร้างได้",
-        "สูง (เกิน 30 เท่า): ตลาดคาดว่ากำไรจะเติบโตแรงจากนี้",
-        "ข้อควรระวัง: EBITDA ติดลบทำให้ตัวคูณไม่มีความหมาย นี่คือเหตุผลหนึ่งที่หน้านี้ใช้แบบอัตราผลตอบแทนคิดคะแนนแทน"
-      ],
-      use: "แสดงในตารางเปรียบเทียบเพื่ออ้างอิง เวอร์ชันที่ใช้คิดคะแนนคือส่วนกลับ EBITDA/EV (เสามูลค่า 25 คะแนน)",
-      takeaway: "EV/EBITDA เป็นป้ายราคาแบบที่ใช้ในการซื้อกิจการ คือธุรกิจทั้งก้อนมีราคาเท่าไรต่อกำไรเงินสดจากการดำเนินงานหนึ่งดอลลาร์"
-    }
-  },
   d_panel: {
     cat: "data",
     related: ["moat", "opp", "d_pct"],
@@ -1690,6 +1305,289 @@ window.GLOSSARY = {
       ],
       use: "กำหนดคะแนนย่อยของคูเมือง 5 ด้านและโอกาสจาก AI 5 ด้าน (ด้านละ 0–20) ซึ่งรวมเป็นเสาคูเมืองและโอกาสจาก AI อัปเดตได้ที่ อัปเดต → การประเมินโดย AI",
       takeaway: "ผู้ประเมิน AI หลายตัวที่เป็นอิสระต่อกันเมื่อนำมาเฉลี่ย ให้ผลที่นิ่งกว่าโมเดลเดียว"
+    }
+  },
+
+  /* ───────────────────────────── FINANCING TAB ───────────────────────────── */
+
+  f_mcap: {
+    cat: "fin",
+    related: ["f_pe", "f_own"],
+    formula: "Market cap = Share price × Shares outstanding",
+    where: [
+      ["Share price", "Latest price, converted to USD", "ราคาล่าสุด แปลงเป็น USD"],
+      ["Shares outstanding", "All shares the company has issued", "จำนวนหุ้นทั้งหมดที่บริษัทออก"]
+    ],
+    en: {
+      title: "Market capitalization",
+      intro: "What the stock market says the whole company is worth today. It sets the company's size class and is the base for most price ratios.",
+      interp: [
+        "Small (below about $10B): more room to grow, usually more volatile.",
+        "Very large (above about $500B): established leaders; growth has to be enormous in dollars to move the stock.",
+        "Warning: market cap is a price, not a value — it moves with sentiment every day."
+      ],
+      use: "Shown first on the Overview with the stock's rank by size in its sector and on the whole map, and in the Financing tab's key facts. Not part of any score.",
+      takeaway: "Market cap tells you how big the company is in the market's eyes and who it is really competing with for capital."
+    },
+    th: {
+      title: "มูลค่าตลาด (Market cap)",
+      intro: "มูลค่าของทั้งบริษัทตามราคาในตลาดหุ้นวันนี้ ใช้แบ่งขนาดบริษัทและเป็นฐานของอัตราส่วนด้านราคาส่วนใหญ่",
+      interp: [
+        "เล็ก (ราวต่ำกว่า 10,000 ล้านดอลลาร์): มีช่องให้โตมาก แต่ราคามักผันผวน",
+        "ใหญ่มาก (ราวเกิน 500,000 ล้านดอลลาร์): ผู้นำที่มั่นคงแล้ว ต้องโตเป็นเม็ดเงินมหาศาลจึงจะขยับราคาหุ้นได้",
+        "ข้อควรระวัง: มูลค่าตลาดคือราคา ไม่ใช่มูลค่าที่แท้จริง และเปลี่ยนตามอารมณ์ตลาดทุกวัน"
+      ],
+      use: "แสดงเป็นอย่างแรกในหน้าภาพรวม พร้อมอันดับขนาดในกลุ่มอุตสาหกรรมและบนแผนที่ทั้งหมด และในข้อมูลสำคัญของแท็บการเงิน ไม่ได้ใช้คิดคะแนน",
+      takeaway: "มูลค่าตลาดบอกว่าตลาดมองบริษัทใหญ่แค่ไหน และบริษัทแข่งกับใครในการดึงเงินลงทุน"
+    }
+  },
+
+  f_pe: {
+    cat: "fin",
+    related: ["f_eps", "f_mcap"],
+    formula: "P/E (TTM) = Share price ÷ Earnings per share over the last twelve months",
+    where: [
+      ["Share price", "Latest price", "ราคาล่าสุด"],
+      ["EPS (TTM)", "Net income per share over the last four quarters", "กำไรสุทธิต่อหุ้นในสี่ไตรมาสล่าสุด"]
+    ],
+    en: {
+      title: "Price to earnings ratio (TTM)",
+      intro: "How many years of the last year's profit you pay for in the share price. The most quoted price ratio.",
+      interp: [
+        "Low (below about 15): cheap on past profit — or the market expects profit to fall.",
+        "High (above about 40): the price assumes strong growth ahead.",
+        "Warning: a loss-making company has no P/E (shown as —), and one unusual year can make the ratio look very cheap or very expensive."
+      ],
+      use: "Key facts in the Financing tab, from Yahoo Finance. Not part of any score.",
+      takeaway: "P/E tells you what you pay for each dollar of the profit the company has already made."
+    },
+    th: {
+      title: "อัตราส่วนราคาต่อกำไร P/E (TTM)",
+      intro: "ราคาหุ้นเท่ากับกำไรของปีที่ผ่านมากี่ปี เป็นอัตราส่วนด้านราคาที่ใช้กันมากที่สุด",
+      interp: [
+        "ต่ำ (ราวต่ำกว่า 15): ถูกเมื่อเทียบกับกำไรในอดีต หรือตลาดคาดว่ากำไรจะลดลง",
+        "สูง (ราวเกิน 40): ราคาคาดหวังการเติบโตแรงในอนาคต",
+        "ข้อควรระวัง: บริษัทที่ขาดทุนไม่มี P/E (แสดงเป็น —) และปีที่ผิดปกติปีเดียวทำให้ดูถูกหรือแพงเกินจริงได้"
+      ],
+      use: "อยู่ในข้อมูลสำคัญของแท็บการเงิน จาก Yahoo Finance ไม่ได้ใช้คิดคะแนน",
+      takeaway: "P/E บอกว่าคุณจ่ายเท่าไรต่อกำไรหนึ่งดอลลาร์ที่บริษัททำได้แล้ว"
+    }
+  },
+
+  f_eps: {
+    cat: "fin",
+    related: ["f_pe", "f_surprise"],
+    formula: "EPS (TTM) = Net income of the last four quarters ÷ Diluted shares",
+    where: [
+      ["Diluted shares", "Shares outstanding plus those that options and convertibles could add", "จำนวนหุ้นรวมหุ้นที่อาจเพิ่มจากออปชันและหุ้นกู้แปลงสภาพ"]
+    ],
+    en: {
+      title: "Earnings per share (TTM)",
+      intro: "The company's profit over the last twelve months divided by its shares: what each share earned. Yahoo Finance reports the diluted figure, which counts shares that options could add; basic EPS (without them) is usually a little higher.",
+      interp: [
+        "Negative: the company lost money over the last year.",
+        "Rising over time: profit is growing faster than the share count.",
+        "Warning: for ADRs (such as TSM) EPS is per ADR, which can represent several local shares."
+      ],
+      use: "Key facts in the Financing tab, in USD. The Earnings section shows each quarter's EPS against the analysts' estimate.",
+      takeaway: "EPS is profit per share — the number earnings reports and P/E are built on."
+    },
+    th: {
+      title: "กำไรต่อหุ้น EPS (TTM)",
+      intro: "กำไรของบริษัทใน 12 เดือนล่าสุดหารด้วยจำนวนหุ้น คือกำไรที่หุ้นแต่ละหุ้นทำได้ Yahoo Finance รายงานแบบปรับลด (diluted) ซึ่งนับหุ้นที่อาจเพิ่มจากออปชันด้วย EPS พื้นฐาน (basic) จึงมักสูงกว่าเล็กน้อย",
+      interp: [
+        "ติดลบ: บริษัทขาดทุนในปีที่ผ่านมา",
+        "เพิ่มขึ้นต่อเนื่อง: กำไรโตเร็วกว่าจำนวนหุ้น",
+        "ข้อควรระวัง: สำหรับ ADR (เช่น TSM) EPS เป็นต่อ ADR ซึ่งอาจเท่ากับหุ้นในประเทศหลายหุ้น"
+      ],
+      use: "อยู่ในข้อมูลสำคัญของแท็บการเงิน เป็น USD ส่วนผลประกอบการแสดง EPS แต่ละไตรมาสเทียบกับประมาณการของนักวิเคราะห์",
+      takeaway: "EPS คือกำไรต่อหุ้น เป็นตัวเลขที่การประกาศงบและ P/E ใช้เป็นฐาน"
+    }
+  },
+
+  f_surprise: {
+    cat: "fin",
+    related: ["f_eps"],
+    formula: "Surprise = (Reported EPS − Estimated EPS) ÷ |Estimated EPS|",
+    where: [
+      ["Estimated EPS", "Average analyst forecast before the report", "ค่าเฉลี่ยประมาณการของนักวิเคราะห์ก่อนประกาศงบ"]
+    ],
+    en: {
+      title: "Earnings: reported vs estimate",
+      intro: "Each quarter, analysts publish what they expect the company to earn. The bars show what it actually reported and the dots what was expected; the last column is the next quarter's estimate, with the expected report date above the chart.",
+      interp: [
+        "Bar above the dot: the company beat the estimate.",
+        "Bar below the dot: it missed — the share price often reacts more to this gap than to the number itself.",
+        "Warning: companies often guide analysts to beatable numbers, so a small beat is normal; look at the trend and the guidance."
+      ],
+      use: "Earnings section of the Financing tab: the last four quarters and the next one, from Yahoo Finance, in USD.",
+      takeaway: "The gap between reported and expected earnings shows whether the business is running ahead of or behind what the market priced in."
+    },
+    th: {
+      title: "ผลประกอบการ: ประกาศจริงเทียบกับที่คาด",
+      intro: "ทุกไตรมาสนักวิเคราะห์จะประมาณว่าบริษัทจะมีกำไรเท่าไร แท่งคือตัวเลขที่ประกาศจริง จุดคือค่าที่คาดไว้ คอลัมน์สุดท้ายคือประมาณการของไตรมาสถัดไป และวันประกาศงบที่คาดไว้อยู่เหนือกราฟ",
+      interp: [
+        "แท่งสูงกว่าจุด: ดีกว่าที่คาด",
+        "แท่งต่ำกว่าจุด: แย่กว่าที่คาด ราคาหุ้นมักตอบสนองต่อส่วนต่างนี้มากกว่าตัวเลขเอง",
+        "ข้อควรระวัง: บริษัทมักชี้นำให้นักวิเคราะห์ตั้งตัวเลขที่ทำได้ การชนะเล็กน้อยจึงเป็นเรื่องปกติ ควรดูแนวโน้มและแนวทางที่บริษัทให้"
+      ],
+      use: "ส่วนผลประกอบการในแท็บการเงิน: 4 ไตรมาสล่าสุดและไตรมาสถัดไป จาก Yahoo Finance เป็น USD",
+      takeaway: "ส่วนต่างระหว่างกำไรที่ประกาศกับที่คาด บอกว่าธุรกิจไปได้ดีกว่าหรือแย่กว่าที่ตลาดคาดไว้ในราคา"
+    }
+  },
+
+  f_divy: {
+    cat: "fin",
+    related: ["f_payout"],
+    formula: "Dividend yield = Annual dividend per share ÷ Share price",
+    where: [
+      ["Annual dividend", "The current dividend rate for a full year", "อัตราเงินปันผลปัจจุบันคิดเต็มปี"]
+    ],
+    en: {
+      title: "Dividend yield",
+      intro: "The cash the company pays you each year as a share of the price. Most fast-growing AI companies pay little or nothing, because they reinvest their cash.",
+      interp: [
+        "None or below 1%: the company keeps its cash to grow (common in this map).",
+        "Above about 3%: a meaningful income stream, typical of utilities and mature firms.",
+        "Warning: a very high yield often means the price fell because the market doubts the dividend will last."
+      ],
+      use: "Key facts and the Dividends section of the Financing tab, from Yahoo Finance.",
+      takeaway: "Dividend yield is the cash return you get for holding the stock, before any price change."
+    },
+    th: {
+      title: "อัตราเงินปันผลตอบแทน (Dividend yield)",
+      intro: "เงินสดที่บริษัทจ่ายให้คุณต่อปีคิดเป็นสัดส่วนของราคาหุ้น บริษัท AI ที่โตเร็วส่วนใหญ่จ่ายน้อยหรือไม่จ่าย เพราะนำเงินไปลงทุนต่อ",
+      interp: [
+        "ไม่จ่ายหรือต่ำกว่า 1%: บริษัทเก็บเงินไว้ขยายกิจการ (พบบ่อยในแผนที่นี้)",
+        "เกินราว 3%: เป็นรายได้ที่มีความหมาย พบในธุรกิจสาธารณูปโภคและบริษัทที่โตเต็มที่",
+        "ข้อควรระวัง: อัตราปันผลที่สูงมากมักเกิดจากราคาหุ้นที่ร่วงลงเพราะตลาดสงสัยว่าจะจ่ายต่อไม่ได้"
+      ],
+      use: "อยู่ในข้อมูลสำคัญและส่วนเงินปันผลของแท็บการเงิน จาก Yahoo Finance",
+      takeaway: "อัตราปันผลคือผลตอบแทนเป็นเงินสดที่ได้จากการถือหุ้น ก่อนนับการเปลี่ยนแปลงของราคา"
+    }
+  },
+
+  f_payout: {
+    cat: "fin",
+    related: ["f_divy", "f_eps"],
+    formula: "Payout ratio = Dividends per share ÷ Earnings per share",
+    where: [],
+    en: {
+      title: "Payout ratio",
+      intro: "The share of profit the company hands out as dividends; the rest is kept to reinvest or repay debt.",
+      interp: [
+        "Low (below about 30%): plenty of room to keep or raise the dividend.",
+        "High (above about 80%): little profit is left over; a bad year could force a cut.",
+        "Warning: above 100% the dividend is paid from more than the year's profit, which cannot last."
+      ],
+      use: "Dividends section of the Financing tab, from Yahoo Finance.",
+      takeaway: "The payout ratio shows how safe the dividend is and how much profit stays in the business."
+    },
+    th: {
+      title: "อัตราการจ่ายปันผล (Payout ratio)",
+      intro: "สัดส่วนของกำไรที่บริษัทจ่ายออกเป็นเงินปันผล ส่วนที่เหลือเก็บไว้ลงทุนต่อหรือชำระหนี้",
+      interp: [
+        "ต่ำ (ราวต่ำกว่า 30%): มีช่องให้รักษาหรือเพิ่มปันผลได้",
+        "สูง (ราวเกิน 80%): เหลือกำไรน้อย ปีที่แย่อาจต้องลดปันผล",
+        "ข้อควรระวัง: เกิน 100% แปลว่าจ่ายปันผลมากกว่ากำไรของปี ซึ่งทำต่อเนื่องไม่ได้"
+      ],
+      use: "ส่วนเงินปันผลในแท็บการเงิน จาก Yahoo Finance",
+      takeaway: "อัตราการจ่ายปันผลบอกว่าเงินปันผลปลอดภัยแค่ไหน และกำไรเหลืออยู่ในธุรกิจเท่าไร"
+    }
+  },
+
+  f_own: {
+    cat: "fin",
+    related: ["f_float", "f_mcap"],
+    formula: "Public & other = 100% − Insiders − Institutions",
+    where: [
+      ["Insiders", "Directors, managers, founders and large strategic holders", "กรรมการ ผู้บริหาร ผู้ก่อตั้ง และผู้ถือหุ้นเชิงกลยุทธ์รายใหญ่"],
+      ["Institutions", "Funds, banks and other professional investors that file their holdings", "กองทุน ธนาคาร และนักลงทุนสถาบันที่ต้องรายงานการถือหุ้น"]
+    ],
+    en: {
+      title: "Ownership",
+      intro: "Who holds the shares. High insider ownership ties management to shareholders; high institutional ownership means professional investors have done their homework, but also that the stock can move sharply when they sell together.",
+      interp: [
+        "Insiders above about 10%: founders or a strategic partner still have a large stake.",
+        "Institutions above about 70%: widely owned by funds, typical of large US companies.",
+        "Warning: filings lag by up to a quarter, and for foreign listings (ADRs) the figures cover only the US-listed shares."
+      ],
+      use: "Ownership section of the Financing tab: the split, free float and the five largest institutional holders with their change last quarter, from Yahoo Finance.",
+      takeaway: "Ownership shows whose interests the company answers to and who could move the price."
+    },
+    th: {
+      title: "ผู้ถือหุ้น",
+      intro: "ใครถือหุ้นอยู่ คนในถือมากทำให้ผู้บริหารมีผลประโยชน์ร่วมกับผู้ถือหุ้น สถาบันถือมากแปลว่านักลงทุนมืออาชีพศึกษามาแล้ว แต่ราคาก็อาจเหวี่ยงแรงเมื่อพวกเขาขายพร้อมกัน",
+      interp: [
+        "คนในถือเกินราว 10%: ผู้ก่อตั้งหรือพันธมิตรเชิงกลยุทธ์ยังถือหุ้นจำนวนมาก",
+        "สถาบันถือเกินราว 70%: กองทุนถือกันทั่วไป พบบ่อยในบริษัทใหญ่ของสหรัฐฯ",
+        "ข้อควรระวัง: การรายงานล่าช้าได้ถึงหนึ่งไตรมาส และสำหรับหุ้นต่างประเทศ (ADR) ตัวเลขครอบคลุมเฉพาะหุ้นที่จดทะเบียนในสหรัฐฯ"
+      ],
+      use: "ส่วนผู้ถือหุ้นในแท็บการเงิน: สัดส่วน หุ้นหมุนเวียน และสถาบันที่ถือมากที่สุด 5 แห่งพร้อมการเปลี่ยนแปลงไตรมาสล่าสุด จาก Yahoo Finance",
+      takeaway: "ข้อมูลผู้ถือหุ้นบอกว่าบริษัทต้องตอบโจทย์ใคร และใครที่ขยับราคาได้"
+    }
+  },
+
+  f_float: {
+    cat: "fin",
+    related: ["f_own"],
+    formula: "Free float = Shares available to trade ÷ Shares outstanding",
+    where: [
+      ["Shares available to trade", "Shares not locked up by insiders, governments or strategic holders", "หุ้นที่ไม่ถูกถือไว้โดยคนใน รัฐ หรือผู้ถือหุ้นเชิงกลยุทธ์"]
+    ],
+    en: {
+      title: "Free float",
+      intro: "The part of the company that can actually change hands on the market. A small float means fewer shares chase the same demand.",
+      interp: [
+        "Low (below about 50%): a few holders control most shares; the price can swing on small trades.",
+        "High (above about 90%): widely held and easy to trade.",
+        "Warning: hidden for ADRs, where Yahoo mixes ADR and local share counts."
+      ],
+      use: "Ownership section of the Financing tab.",
+      takeaway: "Free float tells you how much of the company is really up for trade."
+    },
+    th: {
+      title: "หุ้นหมุนเวียนในตลาด (Free float)",
+      intro: "ส่วนของบริษัทที่ซื้อขายเปลี่ยนมือได้จริงในตลาด ถ้าน้อย หุ้นจำนวนน้อยต้องรองรับความต้องการเท่าเดิม",
+      interp: [
+        "ต่ำ (ราวต่ำกว่า 50%): ผู้ถือรายใหญ่ไม่กี่รายคุมหุ้นส่วนใหญ่ ราคาเหวี่ยงได้จากการซื้อขายเล็กน้อย",
+        "สูง (เกินราว 90%): ถือกระจายและซื้อขายง่าย",
+        "ข้อควรระวัง: ไม่แสดงสำหรับ ADR เพราะ Yahoo ปนจำนวนหุ้น ADR กับหุ้นในประเทศ"
+      ],
+      use: "ส่วนผู้ถือหุ้นในแท็บการเงิน",
+      takeaway: "Free float บอกว่าบริษัทมีหุ้นที่ซื้อขายได้จริงมากแค่ไหน"
+    }
+  },
+
+  f_cr: {
+    cat: "fin",
+    related: ["q_de", "q_netcash"],
+    formula: "Current ratio = Short-term assets ÷ Short-term liabilities",
+    where: [
+      ["Short-term assets", "Cash, receivables and inventory: turn into cash within a year", "เงินสด ลูกหนี้ และสินค้าคงคลัง ที่เปลี่ยนเป็นเงินสดได้ภายในหนึ่งปี"],
+      ["Short-term liabilities", "Bills and debt due within a year", "หนี้และภาระที่ต้องจ่ายภายในหนึ่งปี"]
+    ],
+    en: {
+      title: "Current ratio",
+      intro: "Can the company pay the bills of the next twelve months from what it will collect in that time? The Financial health section also shows debt, free cash flow and cash by year.",
+      interp: [
+        "Below 1: short-term bills exceed short-term assets; the company relies on new cash coming in.",
+        "Above about 1.5: a comfortable cushion.",
+        "Warning: very high ratios can mean idle cash or slow-moving inventory."
+      ],
+      use: "Financial health section of the Financing tab, latest balance sheet, in USD.",
+      takeaway: "The current ratio is the first check on whether a company could run short of cash."
+    },
+    th: {
+      title: "อัตราส่วนสภาพคล่อง",
+      intro: "บริษัทจ่ายภาระใน 12 เดือนข้างหน้าได้จากเงินที่จะเก็บได้ในช่วงเดียวกันหรือไม่ ส่วนสุขภาพทางการเงินยังแสดงหนี้สิน กระแสเงินสดอิสระ และเงินสดรายปี",
+      interp: [
+        "ต่ำกว่า 1: หนี้ระยะสั้นมากกว่าสินทรัพย์ระยะสั้น บริษัทต้องพึ่งเงินสดก้อนใหม่",
+        "เกินราว 1.5: มีกันชนที่สบาย",
+        "ข้อควรระวัง: ค่าที่สูงมากอาจหมายถึงเงินสดที่ไม่ได้ใช้ประโยชน์ หรือสินค้าคงคลังที่ขายช้า"
+      ],
+      use: "ส่วนสุขภาพทางการเงินในแท็บการเงิน งบดุลล่าสุด เป็น USD",
+      takeaway: "อัตราส่วนสภาพคล่องเป็นการตรวจแรกว่าบริษัทอาจขาดเงินสดหรือไม่"
     }
   }
 };

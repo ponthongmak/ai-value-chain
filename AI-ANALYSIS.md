@@ -7,18 +7,19 @@ A private research app for the AI value chain. Open `index.html` to read it, or 
 |---|---|
 | **Value chain** | The 7 layers. Click a layer for its sub-sectors, stocks, economics, moats, risks and **Latest news**. |
 | **Companies** | All 133 stocks as score cards. Filter by layer or moat tier, search, and sort by any score. |
-| **Scores** | The ranking table (6 pillars + Overall and Price), then **How the scores work**. |
+| **Scores** | The ranking table (4 pillars + Overall), then **How the scores work**. |
 | **News** | Each layer's brief and one combined feed. |
 
 Click a stock to open its drawer:
 - **Overview:**
-  - scores;
-  - **Growth & profitability** charts (revenue and net-income bars, net-margin line; Annual / Quarterly);
-  - one block per pillar: every sub-metric with its points, a sparkline of its 4 fiscal years + TTM, the latest value and the trend slope;
-  - **Data** (table + **Copy CSV**) under each pillar;
-  - moat, AI opportunity, role in the chain, peer comparison and news.
-- **AI Analysis:** summary, pros and cons first, then the technicals, business, news and sources.
-- **TradingView:** profile, financials and links, always in English.
+  - **market cap** and its rank in the sector and on the whole map;
+  - what the company does (with the revenue mix), with its role in the AI value chain as a sub-section;
+  - **Scores**: Overall, then Moat, AI opportunity, Growth and Quality. Click a row to open it:
+    - Moat / AI opportunity: each of the 5 parts with the panel average and every judging model's score, and each model's reasoning (AI opportunity also shows the AI analysis's check of the score);
+    - Growth / Quality: every sub-metric with its points, a sparkline of its 4 fiscal years + TTM, the latest value, the trend slope and **Data** (table + **Copy CSV**);
+  - peer comparison.
+- **Financing** (Yahoo Finance, USD): key facts (market cap, dividend yield, P/E TTM, EPS TTM), ownership (insiders / institutions / public, free float, top holders), **Growth & profitability** (revenue and net income, net margin; Annual / Quarterly), earnings (EPS reported vs estimate, next report date, analyst estimates by year), dividends, and financial health (current ratio, debt/equity, net cash; debt, FCF and cash by year).
+- **AI Analysis:** headline and summary; **Before you buy** (trend, momentum, price position and volume signals, the 52-week range with the EMAs, why now vs why wait); **good news and bad news** for the stock from the layer news; bull vs bear case; then technicals, business, risks and sources folded away.
 
 **?** next to any metric opens the **Help center**: what it measures, the formula with a "Where:" list, how to read it, how this page uses it, and the key takeaway. It has search and categories, and you can also open it from the **?** in the header. The articles live in `glossary.js`.
 
@@ -29,12 +30,9 @@ The number-based pillars use **trends**: a least-squares line through 4 fiscal y
 |---|---|---|---|
 | Growth (all stocks) | Revenue 35 · Gross profit 25 · Operating income 20 · FCF 20 | slope (%/yr, or pp of revenue/yr) | Chan-Karceski-Lakonishok 2003, Novy-Marx 2013, Sloan 1996 |
 | Quality (within sector) | GP/assets 20 · Operating margin 15 · FCF margin 15 · ROA 10 · Debt/equity 15 · Net cash/market cap 10 · Earnings stability 15 | ½ slope + ½ multi-year average (stability: level) | Novy-Marx, Fama-French RMW, QMJ, Piotroski, Mohanram |
-| Valuation (within sector) | Earnings yield 30 · FCF yield 30 · EBITDA/EV 25 · Sales/EV 15 | ½ slope + ½ average | Basu 1977, Fama-French HML, Loughran-Wellman 2011 |
-| Momentum (all stocks) | 12-1 month trend slope 60 · Trend consistency (R²) 40 | 12-month price fit | Jegadeesh-Titman 1993, Carhart 1997, Da-Gurun-Warachka 2014 |
-| Moat, AI opportunity | 5 judged parts × 20 | `m:[…]` in `CO`, the `OPP` table | Morningstar moat, Porter; BCG matrix, Theory of Constraints |
+| Moat, AI opportunity | 5 judged parts × 20 | AI judging panel (fallback: `m:[…]` in `CO`, the `OPP` table) | Morningstar moat, Porter; BCG matrix, Theory of Constraints |
 
-- **Overall** = the business: the average of Moat, AI opportunity, Growth and Quality.
-- **Price** = the average of Valuation and Momentum, shown next to Overall rather than mixed into it.
+- **Overall** = the business: the average of Moat, AI opportunity, Growth and Quality. The share price is not scored; price figures are in the Financing tab.
 - **◐** marks a score with missing data, for example new listings with fewer than 3 years of history.
 
 ## AI accounts (header button **AI**)

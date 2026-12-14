@@ -3,9 +3,11 @@
   charts and peer comparison. Uses no AI.
 
   Per stock: 4 fiscal years + trailing 12 months (TTM) of the main statement items, the last
-  5 quarters of revenue and net income, a rebuilt market cap per year, and the 12-month price
-  trend. ALL MONEY IS IN USD, converted at today's exchange rate (the same rate for every year,
-  so currency moves do not distort the trends).
+  5 quarters of revenue and net income, a rebuilt market cap per year, and the Financing tab's
+  extras: key facts (dividend yield, EPS), ownership, earnings (reported vs estimate, next
+  report), dividend history and current assets / liabilities (for the current ratio). ALL MONEY IS IN USD, converted at today's exchange rate (the same rate for every
+  year, so currency moves do not distort the trends). EPS comes in the currency Yahoo reports it
+  in (per ADR for ADRs), dividends in the price currency; both are converted to USD too.
 
   Yahoo renames statement fields now and then (TotalRevenue, EBITDA and DilutedAverageShares
   stopped returning data in late 2026), so each item lists several field names and the first
@@ -37,6 +39,8 @@ $cq = [uri]::EscapeDataString($crumb)
 
 function Get-Json([string]$url) { (Invoke-WebRequest $url -WebSession $s -UserAgent $ua -UseBasicParsing -TimeoutSec 30).Content | ConvertFrom-Json }
 function Raw($o) { if ($null -ne $o -and $o.PSObject.Properties['raw']) { return [double]$o.raw }; return $null }
+function RawDate($o) { $v = Raw $o; if ($null -eq $v -or $v -le 0) { return $null }; return [DateTimeOffset]::FromUnixTimeSeconds([long]$v).UtcDateTime.ToString('yyyy-MM-dd') }
+function Rnd($v, [int]$d = 4) { if ($null -eq $v) { return $null }; return [math]::Round([double]$v, $d) }
 function Mul($v, $k) { if ($null -eq $v -or $null -eq $k) { return $null }; return [double]$v * $k }
 $fx = @{ USD = 1.0 }
 function Get-Usd([string]$cur) {   # today's rate: 1 unit of $cur in USD
@@ -47,22 +51,12 @@ function Get-Usd([string]$cur) {   # today's rate: 1 unit of $cur in USD
   }
   return $fx[$cur]
 }
-# Least-squares fit of y on x; returns slope and R².
-function Get-Fit([double[]]$x, [double[]]$y) {
-  $n = $x.Length; if ($n -lt 3) { return $null }
-  $mx = ($x | Measure-Object -Average).Average; $my = ($y | Measure-Object -Average).Average
-  $sxy = 0.0; $sxx = 0.0; $syy = 0.0
-  for ($i = 0; $i -lt $n; $i++) { $dx = $x[$i] - $mx; $dy = $y[$i] - $my; $sxy += $dx * $dy; $sxx += $dx * $dx; $syy += $dy * $dy }
-  if ($sxx -eq 0) { return $null }
-  $b = $sxy / $sxx
-  return @{ slope = $b; r2 = $(if ($syy -gt 0) { ($sxy * $sxy) / ($sxx * $syy) } else { 0 }) }
-}
-
 # Each item: Yahoo field names to try, in order; the first with data wins.
 $items = [ordered]@{
   rev = @('OperatingRevenue', 'TotalRevenue'); gp = @('GrossProfit'); oi = @('OperatingIncome'); ni = @('NetIncome'); fcf = @('FreeCashFlow')
   ebitda = @('NormalizedEBITDA', 'EBITDA'); assets = @('TotalAssets'); equity = @('StockholdersEquity'); debt = @('TotalDebt')
-  cash = @('CashAndCashEquivalents'); shares = @('DilutedAverageShares', 'OrdinarySharesNumber', 'ShareIssued') }
+  cash = @('CashAndCashEquivalents'); shares = @('DilutedAverageShares', 'OrdinarySharesNumber', 'ShareIssued')
+  ca = @('CurrentAssets'); cl = @('CurrentLiabilities') }
 $flowKeys = 'rev', 'gp', 'oi', 'ni', 'fcf', 'ebitda'   # TTM comes from trailing*; balance items and share counts from the latest quarter
 $names = @(@($items.Values | ForEach-Object { $_ }) + @('EBIT', 'DepreciationAndAmortization') | Select-Object -Unique)
 $types = @(foreach ($v in $names) { "annual$v"; "quarterly$v"; "trailing$v" })
@@ -97,7 +91,7 @@ foreach ($t in $Ticker) {
   $y = ConvertTo-YahooSymbol $co.tv; $ye = [uri]::EscapeDataString($y)
   if (-not $Quiet) { Write-Host "[$i/$($Ticker.Count)] $t ($y)" }
   try {
-    $r = (Get-Json "https://query2.finance.yahoo.com/v10/finance/quoteSummary/$ye`?modules=financialData,defaultKeyStatistics,summaryDetail,earningsTrend,price&crumb=$cq").quoteSummary.result[0]
+    $r = (Get-Json "https://query2.finance.yahoo.com/v10/finance/quoteSummary/$ye`?modules=financialData,defaultKeyStatistics,summaryDetail,earningsTrend,price,earningsHistory,earnings,calendarEvents,majorHoldersBreakdown,institutionOwnership&crumb=$cq").quoteSummary.result[0]
     if (-not $r) { throw 'no quoteSummary result' }
     $cur = [string]$r.price.currency; $fin = [string]$r.financialData.financialCurrency; if (-not $fin) { $fin = $cur }
     $kPx = Get-Usd $cur; $kFin = Get-Usd $fin
@@ -130,7 +124,7 @@ foreach ($t in $Ticker) {
     $q = [ordered]@{ t = $qd; rev = @($qd | ForEach-Object { Mul (Get-Val $P['quarterly.rev'] $_) $kFin }); ni = @($qd | ForEach-Object { Mul (Get-Val $P['quarterly.ni'] $_) $kFin }) }
 
     # Market cap per year = today's market cap × (price then ÷ price now) × (shares then ÷ shares now).
-    $mon = (Get-Json "https://query1.finance.yahoo.com/v8/finance/chart/$ye`?range=5y&interval=1mo").chart.result[0]
+    $mon = (Get-Json "https://query1.finance.yahoo.com/v8/finance/chart/$ye`?range=5y&interval=1mo&events=div").chart.result[0]
     $mt = @($mon.timestamp); $mc = @($mon.indicators.quote[0].close)
     $pxNow = [double]$mon.meta.regularMarketPrice
     $shNow = @($ser.shares | Where-Object { $_ }) | Select-Object -Last 1
@@ -141,28 +135,57 @@ foreach ($t in $Ticker) {
       $sh = $ser.shares[$j]
       if ($p -and $pxNow -and $mcap -and $sh -and $shNow) { $mcap * ($p / $pxNow) * ($sh / $shNow) } else { $null }
     })
-    # Monthly closes; Yahoo repeats the current month as a last extra bar, so keep one point per month (the latest).
-    $pm = [ordered]@{}
-    for ($m = 0; $m -lt $mt.Count; $m++) { if ($null -ne $mc[$m]) { $pm[[DateTimeOffset]::FromUnixTimeSeconds($mt[$m]).UtcDateTime.ToString('yyyy-MM')] = [math]::Round([double]$mc[$m] * $kPx, 2) } }
-    $price5y = @(foreach ($k in $pm.Keys) { ,@($k, $pm[$k]) })
-
-    # 12-1 month price trend: fit ln(price) over the last year, skipping the latest ~21 trading days.
-    $day = (Get-Json "https://query1.finance.yahoo.com/v8/finance/chart/$ye`?range=1y&interval=1d").chart.result[0]
-    $dc = @($day.indicators.quote[0].close | Where-Object { $null -ne $_ } | ForEach-Object { [double]$_ })
-    $px12 = $null
-    if ($dc.Count -ge 120) {
-      $use = $dc[0..($dc.Count - 22)]
-      $fit = Get-Fit ([double[]](0..($use.Count - 1) | ForEach-Object { $_ / 252 })) ([double[]]($use | ForEach-Object { [math]::Log($_) }))
-      if ($fit) { $px12 = [ordered]@{ slope = [math]::Exp($fit.slope) - 1; r2 = $fit.r2; days = $use.Count } }
+    # Dividends paid in the last 5 years (price currency → USD), oldest first.
+    # A foreach statement, not ForEach-Object: piped arrays serialize as {value, Count} in Windows PowerShell.
+    $divs = New-Object System.Collections.ArrayList
+    if ($mon.PSObject.Properties['events'] -and $mon.events -and $mon.events.PSObject.Properties['dividends']) {
+      foreach ($dv in @($mon.events.dividends.PSObject.Properties | ForEach-Object { $_.Value } | Sort-Object { [long]$_.date })) {
+        [void]$divs.Add(@([DateTimeOffset]::FromUnixTimeSeconds([long]$dv.date).UtcDateTime.ToString('yyyy-MM-dd'), (Rnd (Mul $dv.amount $kPx) 4)))
+      }
     }
+
+    # Financing tab: key facts, ownership, earnings. EPS is in the currency Yahoo reports it in (per ADR for ADRs).
+    $sd = $r.summaryDetail; $ks = $r.defaultKeyStatistics; $mh = $r.majorHoldersBreakdown
+    $epsCur = $cur; $eh = @($r.earningsHistory.history | Where-Object { $_ }); if ($eh.Count -and $eh[0].currency) { $epsCur = [string]$eh[0].currency }
+    $kEps = Get-Usd $epsCur; if ($null -eq $kEps) { $kEps = $kPx }
+    $keyFacts = [ordered]@{
+      dividendYield = Raw $sd.dividendYield; dividendRate = Rnd (Mul (Raw $sd.dividendRate) $kPx); payoutRatio = Raw $sd.payoutRatio
+      exDividendDate = RawDate $sd.exDividendDate; eps = Rnd (Mul (Raw $ks.trailingEps) $kPx)
+    }
+    $top = @($r.institutionOwnership.ownershipList | Where-Object { $_ } | Select-Object -First 5 | ForEach-Object {
+      [ordered]@{ name = [string]$_.organization; pct = Raw $_.pctHeld; chg = Raw $_.pctChange; date = RawDate $_.reportDate } })
+    $own = [ordered]@{
+      shares = Raw $ks.sharesOutstanding; float = Raw $ks.floatShares
+      insiders = $(if ($mh) { Raw $mh.insidersPercentHeld } else { Raw $ks.heldPercentInsiders })
+      institutions = $(if ($mh) { Raw $mh.institutionsPercentHeld } else { Raw $ks.heldPercentInstitutions })
+      instCount = $(if ($mh) { Raw $mh.institutionsCount } else { $null }); top = $top
+    }
+    $ec = $r.earnings.earningsChart; $fq = @($r.earnings.financialsChart.quarterly | Where-Object { $_ })
+    $eq = @($ec.quarterly | Where-Object { $_ } | ForEach-Object {
+      $d = [string]$_.date; $f = @($fq | Where-Object { $_.date -eq $d })
+      [ordered]@{ q = [string]$_.fiscalQuarter; cq = $d; end = RawDate $_.periodEndDate; reported = RawDate $_.reportedDate
+        eps = Rnd (Mul (Raw $_.actual) $kEps); est = Rnd (Mul (Raw $_.estimate) $kEps)
+        rev = $(if ($f.Count) { Mul (Raw $f[0].revenue) $kFin } else { $null }) } })
+    $ce = $r.calendarEvents.earnings; $ed = @($ce.earningsDate | Where-Object { $_ })
+    $next = [ordered]@{
+      date = $(if ($ed.Count) { RawDate $ed[0] } else { $null }); estimated = [bool]$ce.isEarningsDateEstimate
+      q = [string]$ec.currentFiscalQuarter; end = RawDate $ec.currentPeriodEndDate
+      eps = Rnd (Mul (Raw $ce.earningsAverage) $kEps); epsLow = Rnd (Mul (Raw $ce.earningsLow) $kEps); epsHigh = Rnd (Mul (Raw $ce.earningsHigh) $kEps)
+      rev = Mul (Raw $ce.revenueAverage) $kFin
+    }
+    $fy = @(foreach ($tr in @($r.earningsTrend.trend)) { if ($tr.period -eq '0y' -or $tr.period -eq '+1y') {
+      [ordered]@{ period = [string]$tr.period; end = [string]$tr.endDate; eps = Rnd (Mul (Raw $tr.earningsEstimate.avg) $kEps); rev = Mul (Raw $tr.revenueEstimate.avg) $kFin
+        epsGrowth = Raw $tr.earningsEstimate.growth; revGrowth = Raw $tr.revenueEstimate.growth } } })
+    $earn = [ordered]@{ q = $eq; next = $next; fy = $fy }
 
     $nextY = $null; foreach ($tr in @($r.earningsTrend.trend)) { if ($tr.period -eq '+1y') { $nextY = Raw $tr.revenueEstimate.growth } }
     $entry = [ordered]@{
-      symbol = $y; asOf = $today; histAsOf = $today; priceCurrency = $cur; statementCurrency = $fin
+      symbol = $y; asOf = $today; histAsOf = $today; priceCurrency = $cur; statementCurrency = $fin; epsCurrency = $epsCur
       usdRate = [ordered]@{ price = $kPx; statements = $kFin }
       price = Mul (Raw $r.financialData.currentPrice) $kPx; marketCap = $mcap
       forwardPE = Raw $r.summaryDetail.forwardPE; trailingPE = Raw $r.summaryDetail.trailingPE; revGrowthNextY = $nextY; roe = Raw $r.financialData.returnOnEquity
-      ser = $ser; q = $q; price5y = $price5y; px12 = $px12
+      keyFacts = $keyFacts; own = $own; earn = $earn; div = $divs
+      ser = $ser; q = $q
     }
     if ($ser.t.Count) { $ok++ }
     else {

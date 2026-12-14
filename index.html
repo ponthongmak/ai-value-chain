@@ -191,10 +191,15 @@ footer{padding:30px 0 50px;color:var(--faint);font-size:12.5px}
 .dtabs{display:flex;gap:4px;margin-top:12px}
 .dtabs button{border:0;background:none;padding:8px 12px;font-size:13.5px;cursor:pointer;color:var(--muted);border-bottom:2px solid transparent}
 .dtabs button[aria-selected="true"]{color:var(--text);font-weight:600;border-bottom-color:var(--accent)}
-.db{padding:4px 18px 28px;overflow-y:auto;flex:1}
-.dsec{padding:14px 0;border-bottom:1px solid var(--border)}
-.dsec:last-child{border-bottom:0}
-.dsec h4{margin:0 0 8px;font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--faint)}
+.db{padding:2px 14px 28px;overflow-y:auto;flex:1;background:var(--bg)}
+/* Each drawer section is its own card with a strong heading; sub-headings inside (.ssub) are smaller. */
+.dsec{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px 16px;margin-top:12px}
+.dsec h4{display:flex;align-items:center;gap:2px;margin:0 0 12px;font-size:15px;font-weight:700;color:var(--text);letter-spacing:0;text-transform:none}
+.dsec h4::before{content:"";flex:none;width:4px;height:17px;border-radius:2px;background:var(--accent);margin-right:8px}
+.dsec.dgo, .dsec.dfoot{background:none;border:0;padding:4px 2px}
+.ssub{margin:14px 0 6px;font-size:13px;font-weight:650;color:var(--text)}
+.dsec .ssub:first-child{margin-top:0}
+.ssub .muted{font-weight:400}
 .syncbar{position:sticky;top:0;z-index:60;padding:9px 16px;font-size:13px;text-align:center;background:var(--warn-soft);color:var(--warn);border-bottom:1px solid var(--border)}
 .syncbar a{color:inherit;font-weight:600}
 .mix{margin-top:10px}
@@ -222,9 +227,93 @@ footer{padding:30px 0 50px;color:var(--faint);font-size:12.5px}
 .compbars b{font-variant-numeric:tabular-nums;font-weight:600}
 .bigscore{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
 .bigscore b{font-size:36px;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1}
-.tvbox{margin-top:10px;min-height:60px}
-.tvlinks{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 4px}
-.tvnote{font-size:12px;color:var(--faint);margin-top:8px}
+/* Overview: market cap header, score rows that open */
+.mcap{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+.mcap .mcl{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--faint)}
+html[lang="th"] .mcap .mcl{letter-spacing:0}
+.mcap > div > b{font-size:30px;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.15}
+.mcap .mcr{text-align:right;display:flex;flex-direction:column;gap:2px}
+.mcap .mcr b{font-size:14px;color:var(--accent)}
+.ovtile{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;background:var(--accent-soft);border-radius:10px;padding:10px 12px}
+.ovtile > span:first-child{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.ovtile > b{font-size:30px;line-height:1;color:var(--accent);font-variant-numeric:tabular-nums}
+.ovtile .badge{margin-left:auto}
+.sdet{border-top:1px solid var(--border)}
+.sdet summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:118px 1fr 28px 12px;gap:10px;align-items:center;padding:9px 0;font-size:13.5px}
+.sdet summary::-webkit-details-marker{display:none}
+.sdet summary::after{content:"";width:6px;height:6px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg) translateY(-2px);transition:transform .15s}
+.sdet[open] summary::after{transform:rotate(225deg)}
+.sdet summary:hover .sn{color:var(--accent)}
+.sdet summary .track{height:7px;border-radius:99px;background:var(--surface-2);overflow:hidden}
+.sdet summary .track i{display:block;height:100%;border-radius:99px}
+.sdet summary b{text-align:right;font-variant-numeric:tabular-nums}
+.sbody{padding:2px 0 12px}
+.shead{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px}
+.shead .linkbtn{margin-left:auto}
+.etable{display:grid;gap:6px 8px;align-items:center;font-size:12.5px;margin-top:10px}
+.etable .track{height:6px;border-radius:99px;background:var(--surface-2);overflow:hidden}
+.etable .track i{display:block;height:100%;border-radius:99px}
+.etable .pc{text-align:center;font-variant-numeric:tabular-nums}
+.etable span.pc{color:var(--muted)}
+.etable > span.pc:not(:empty){font-size:11px}
+.why{margin-top:6px;border-left:3px solid var(--border);padding-left:10px}
+.why p{margin:6px 0;line-height:1.55}
+.ocheck{margin-top:10px;background:var(--surface-2);border-radius:8px;padding:8px 11px}
+.ocheck p{margin:4px 0 0;line-height:1.55}
+
+/* Financing tab */
+.ai-tiles.fin4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.hbars{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(60px,1fr) auto auto;gap:6px 10px;align-items:center;font-size:12.5px;margin-top:6px}
+.hbars .hn{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hbars .track{height:7px;border-radius:99px;background:var(--surface-2);overflow:hidden}
+.hbars .track i{display:block;height:100%;border-radius:4px}
+.hbars b{font-variant-numeric:tabular-nums;text-align:right}
+.hbars em{font-style:normal;font-size:11.5px;font-variant-numeric:tabular-nums;min-width:44px;text-align:right}
+.fltrow{border-top:1px solid var(--border);margin-top:4px;padding-top:6px!important}
+.enext{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;background:var(--surface-2);border-radius:10px;padding:9px 12px}
+.enext span{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--faint)}
+.enext b{font-size:17px}
+.enext em{font-style:normal;font-size:12.5px;color:var(--muted)}
+.fchips{display:flex;gap:8px;flex-wrap:wrap}
+.fchip{background:var(--surface-2);border-radius:10px;padding:7px 11px;display:flex;flex-direction:column;min-width:110px}
+.fchip > span{font-size:11px;color:var(--faint);text-transform:uppercase;letter-spacing:.05em}
+html[lang="th"] .fchip > span, html[lang="th"] .enext span{letter-spacing:0}
+.fchip b{font-size:16px;font-variant-numeric:tabular-nums}
+
+/* AI analysis: buy-decision strip, range bar, good/bad news, collapsible details */
+.sigs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.sig{border-radius:10px;padding:8px 11px;background:var(--surface-2);border-left:4px solid var(--faint);min-width:0}
+.sig .sk{display:block;font-size:11px;color:var(--faint);text-transform:uppercase;letter-spacing:.05em}
+html[lang="th"] .sig .sk{letter-spacing:0}
+.sig b{display:block;font-size:14px;margin-top:2px}
+.sig b i{font-style:normal;font-size:11px}
+.sig em{display:block;font-style:normal;font-size:12.5px;color:var(--muted);margin-top:1px;line-height:1.4}
+.sig-good{border-left-color:var(--pass)} .sig-good b{color:var(--pass)}
+.sig-bad{border-left-color:var(--fail)} .sig-bad b{color:var(--fail)}
+.sig-mid{border-left-color:var(--warn)} .sig-mid b{color:var(--warn)}
+.sig-info b{color:var(--text)}
+.rbar{margin-top:14px}
+.rb-h{display:flex;justify-content:space-between;align-items:baseline;color:var(--muted)}
+.rb-h b{color:var(--text);font-size:14px;font-variant-numeric:tabular-nums}
+.rb-track{position:relative;height:8px;border-radius:99px;background:linear-gradient(90deg,var(--fail-soft),var(--surface-2) 50%,var(--pass-soft));margin:36px 8px 6px}
+.rb-px{position:absolute;top:50%;width:14px;height:14px;border-radius:50%;background:var(--accent);border:2px solid var(--surface);transform:translate(-50%,-50%);box-shadow:0 0 0 1px var(--accent)}
+.rb-ema{position:absolute;top:-4px;width:2px;height:16px;background:var(--muted);transform:translateX(-50%)}
+.rb-ema span{position:absolute;bottom:17px;left:50%;transform:translateX(-50%);font-size:10px;font-style:normal;color:var(--muted);white-space:nowrap}
+.rb-ema.alt{top:-16px;height:28px} .rb-ema.alt span{bottom:29px}
+.rb-ends{display:flex;justify-content:space-between;font-variant-numeric:tabular-nums}
+.ai-co p{margin:0}
+.gnews > div{background:none!important;border:1px solid var(--border);padding:10px 12px}
+.gnews .o{border-top:3px solid var(--pass)} .gnews .c{border-top:3px solid var(--fail)}
+.gnews .nitem{padding:8px 0;border-top:1px solid var(--border)}
+.gnews .nitem:first-of-type{border-top:0}
+.cnt{font-weight:500;color:var(--muted);margin-left:4px}
+.mixedn{margin-top:10px;border:1px solid var(--border);border-top:3px solid var(--warn);border-radius:10px;padding:10px 12px}
+.adet{border-top:1px solid var(--border)}
+.adet summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;padding:10px 0;font-size:14px;font-weight:600}
+.adet summary::-webkit-details-marker{display:none}
+.adet summary::after{content:"";width:6px;height:6px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg) translateY(-2px);transition:transform .15s}
+.adet[open] summary::after{transform:rotate(225deg)}
+.adet-b{padding-bottom:12px}
 
 /* AI analysis tab */
 .ai-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;justify-content:space-between}
@@ -294,7 +383,10 @@ code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.92em;
 .chat-in textarea{flex:1;resize:none;font:inherit;font-size:14px;border:1px solid var(--border);border-radius:10px;padding:8px 10px;background:var(--surface);color:var(--text);max-height:140px;min-height:40px}
 .chat-off{padding:18px 16px;font-size:13.5px;color:var(--muted);line-height:1.6}
 @media (max-width:560px){
-  .ai-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ai-tiles, .ai-tiles.fin4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .sigs{grid-template-columns:minmax(0,1fr)}
+  .sdet summary{grid-template-columns:96px 1fr 28px 12px}
+  .mcap .mcr{text-align:left}
   .ai-co{grid-template-columns:minmax(0,1fr)}
   .chat{right:0;bottom:0;width:100vw;height:100%;border-radius:0}
 }
@@ -321,7 +413,7 @@ section.view{padding:22px 0 8px}
 .num{text-align:right;font-variant-numeric:tabular-nums}
 
 /* company cards with scores */
-.trio{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:2px 0}
+.trio{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;margin:2px 0}
 .trio span{background:var(--surface-2);border-radius:8px;padding:5px 6px;text-align:center;min-width:0}
 .trio span.main{background:var(--accent-soft)}
 .trio b{display:block;font-size:18px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.15}
@@ -370,7 +462,7 @@ html[lang="th"] .mcard dt{letter-spacing:0}
 .pflv-core,.pflv-large{background:var(--accent-soft);color:var(--accent)}
 .pflv-part{background:color-mix(in srgb,var(--warn) 16%,transparent);color:var(--warn)}
 .pflv-small{background:var(--surface-2);color:var(--muted)}
-.pflay{border-top:1px solid var(--border);padding-top:8px;margin-top:2px}
+.pflay{border-top:1px solid var(--border);padding-top:2px;margin-top:2px}
 .pflay > b{display:block;color:var(--muted);margin-bottom:2px}
 .pfby{margin-top:8px}
 .pfsrc{font-size:11.5px;color:var(--muted);white-space:nowrap}
@@ -432,21 +524,27 @@ html[lang="th"] .nhead h4{letter-spacing:0}
 .nempty{font-size:13.5px;color:var(--muted);background:var(--surface-2);border-radius:8px;padding:10px 12px;margin-top:10px}
 .fund-meta{font-size:12.5px;color:var(--muted);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 
-/* trend charts, sparklines, pillar rows (series colors = validated default palette slots 1-2) */
-:root{--s1:#2a78d6;--s2:#eb6834}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--s1:#3987e5;--s2:#d95926}}
-:root[data-theme="dark"]{--s1:#3987e5;--s2:#d95926}
+/* trend charts, sparklines, pillar rows (series colors = validated default palette slots 1-3) */
+:root{--s1:#2a78d6;--s2:#eb6834;--s3:#00b894}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--s1:#3987e5;--s2:#d95926;--s3:#00a888}}
+:root[data-theme="dark"]{--s1:#3987e5;--s2:#d95926;--s3:#00a888}
 .tchart{width:100%;height:auto;display:block;overflow:visible}
 .tchart .grid{stroke:var(--border);stroke-width:1}
 .tchart .zero{stroke:var(--faint);stroke-width:1}
 .tchart .ax{font-size:11px;fill:var(--muted);font-variant-numeric:tabular-nums}
-.tchart .s1{fill:var(--s1)} .tchart .s2{fill:var(--s2)}
+.tchart .s1{fill:var(--s1)} .tchart .s2{fill:var(--s2)} .tchart .s3{fill:var(--s3)}
+.tchart.gb rect:not(.hit), .tchart.gb circle{pointer-events:none}
+.tchart .hit{fill:transparent} .tchart .hit:hover{fill:var(--surface-2);opacity:1}
+.tchart .est{fill:none;stroke-width:1.5;stroke-dasharray:3 2} .tchart .s1.est{stroke:var(--s1)} .tchart .s2.est{stroke:var(--s2)}
+.tchart .edot{stroke:var(--surface);stroke-width:2}
 .tchart .mline{fill:none;stroke:var(--s2);stroke-width:2;stroke-linejoin:round}
 .tchart .mdot{fill:var(--s2);stroke:var(--surface);stroke-width:2}
 .tchart [data-tip]:hover{opacity:.8}
 .tlegend{display:flex;gap:14px;font-size:12px;color:var(--muted);margin:8px 0 2px}
 .tlegend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
-.tlegend i.s1{background:var(--s1)} .tlegend i.s2{background:var(--s2)} .tlegend i.ln{height:2px;width:14px;vertical-align:3px}
+.tlegend i.s1{background:var(--s1)} .tlegend i.s2{background:var(--s2)} .tlegend i.s3{background:var(--s3)} .tlegend i.ln{height:2px;width:14px;vertical-align:3px}
+.tlegend i.dot{border-radius:50%}
+.tlegend{flex-wrap:wrap}
 .phead{display:flex;align-items:center;gap:10px;justify-content:space-between;margin-bottom:6px;flex-wrap:wrap}
 .phead h4{margin:0!important}
 .pscore{margin-left:auto;font-size:12px;color:var(--muted)} .pscore b{font-size:17px;color:var(--text)}
@@ -467,7 +565,7 @@ html[lang="th"] .nhead h4{letter-spacing:0}
 .dtable{margin-top:8px}
 .qh{display:inline-grid;place-items:center;width:16px;height:16px;margin-left:5px;border-radius:50%;border:1px solid var(--border);background:var(--surface);color:var(--muted);font-size:10.5px;font-weight:700;line-height:1;cursor:pointer;vertical-align:1px;padding:0;text-transform:none;letter-spacing:0}
 .qh:hover{border-color:var(--accent);color:var(--accent)}
-.tip{position:fixed;z-index:90;pointer-events:none;background:var(--text);color:var(--bg);font-size:12px;padding:4px 8px;border-radius:6px;white-space:nowrap;box-shadow:var(--shadow)}
+.tip{position:fixed;z-index:90;pointer-events:none;background:var(--text);color:var(--bg);font-size:12px;padding:4px 8px;border-radius:6px;max-width:320px;line-height:1.45;box-shadow:var(--shadow)}
 .help{position:fixed;top:0;right:0;height:100%;width:min(var(--pw),100%);background:var(--surface);border-left:1px solid var(--border);box-shadow:-10px 0 30px rgba(0,0,0,.14);z-index:70;transform:translateX(100%);transition:transform .2s ease,visibility 0s linear .2s;visibility:hidden;pointer-events:none;display:flex;flex-direction:column}
 .help.show{transform:none;visibility:visible;pointer-events:auto;transition:transform .2s ease}
 /* Resizable panels: drag the left edge (or focus it and use the arrow keys). Pop-ups dock beside the open drawer. */
@@ -660,8 +758,8 @@ html[lang="th"] .help-b h4{letter-spacing:0}
     </div>
     <div class="dtabs" role="tablist">
       <button role="tab" data-tab="ov" aria-selected="true" data-i="tab_ov"></button>
+      <button role="tab" data-tab="fin" aria-selected="false" data-i="tab_fin"></button>
       <button role="tab" data-tab="ai" aria-selected="false" data-i="tab_ai"></button>
-      <button role="tab" data-tab="tv" aria-selected="false" data-i="tab_tv"></button>
     </div>
   </div>
   <div class="db" id="dBody"></div>
@@ -768,7 +866,7 @@ const CO = {
   SKHY:{name:'SK hynix', tv:'NASDAQ:SKHY', m:[18,13,8,18,13], lens:'semi',
     moat:'HBM leadership in a memory oligopoly', moat_th:'ผู้นำ HBM ในตลาดหน่วยความจำที่มีผู้เล่นน้อยราย',
     listing:'US shares listed on Nasdaq (SKHY) since July 10, 2026; the main listing is in Korea.', listing_th:'หุ้นในสหรัฐฯ จดทะเบียนใน Nasdaq (SKHY) ตั้งแต่ 10 กรกฎาคม 2569 ตลาดหลักอยู่ที่เกาหลี',
-    note:'Short US trading history: the momentum score needs 120 trading days, which it reaches around early January 2027. Financial figures are complete.', note_th:'ประวัติการซื้อขายในสหรัฐฯ ยังสั้น คะแนนโมเมนตัมต้องใช้ข้อมูล 120 วันทำการ ซึ่งจะครบราวต้นมกราคม 2570 ส่วนตัวเลขทางการเงินครบแล้ว',
+    note:'Short US trading history, so the long technical indicators (EMA 200) are incomplete for now. Financial figures are complete.', note_th:'ประวัติการซื้อขายในสหรัฐฯ ยังสั้น ตัวชี้วัดทางเทคนิคระยะยาว (EMA 200) จึงยังไม่ครบ ส่วนตัวเลขทางการเงินครบแล้ว',
     does:'South Korean memory maker and the leading supplier of HBM used in NVIDIA AI accelerators, plus DRAM and NAND flash.',
     does_th:'ผู้ผลิตหน่วยความจำจากเกาหลีใต้ และผู้ผลิต HBM ชั้นนำที่ใช้ในชิป AI ของ NVIDIA รวมถึง DRAM และ NAND flash'},
   MU:{name:'Micron Technology', tv:'NASDAQ:MU', m:[17,13,9,17,14], lens:'semi',
@@ -877,7 +975,7 @@ const CO = {
   ANT:{name:'Anthropic', tv:'NASDAQ:ANT', m:[17,13,12,13,5], lens:'fm',
     moat:'Frontier models plus a developer and enterprise lead, unproven durability', moat_th:'โมเดลแนวหน้าและความนำด้านนักพัฒนาและองค์กร แต่ความทนทานยังไม่พิสูจน์',
     listing:'Listed on Nasdaq (ANT) since its IPO on November 19, 2026. Not in the S&P 500: new listings must wait about a year.', listing_th:'จดทะเบียนใน Nasdaq (ANT) ตั้งแต่ IPO วันที่ 19 พฤศจิกายน 2569 ยังไม่อยู่ใน S&P 500 เพราะหุ้นใหม่ต้องรอประมาณหนึ่งปี',
-    note:'Only a few days of trading history, so price-based figures (momentum, indicators) are incomplete for now.', note_th:'มีประวัติการซื้อขายเพียงไม่กี่วัน ตัวเลขที่อิงราคา (โมเมนตัม ตัวชี้วัดทางเทคนิค) จึงยังไม่ครบ',
+    note:'Only a few weeks of trading history, so price-based figures (technical indicators) are incomplete for now.', note_th:'มีประวัติการซื้อขายเพียงไม่กี่สัปดาห์ ตัวเลขที่อิงราคา (ตัวชี้วัดทางเทคนิค) จึงยังไม่ครบ',
     does:'Builds the Claude family of AI models and sells them through its API, the Claude apps, Claude Code and enterprise plans, and through AWS Bedrock and Google Cloud.',
     does_th:'พัฒนาโมเดล AI ตระกูล Claude และขายผ่าน API แอป Claude, Claude Code และแพ็กเกจองค์กร รวมถึงผ่าน AWS Bedrock และ Google Cloud'},
   SPCX:{name:'SpaceX', tv:'NASDAQ:SPCX', m:[18,12,14,18,10], lens:'fm',
@@ -1704,15 +1802,12 @@ const SERIES = {
   rev:(i, s) => s.rev[i], gp:(i, s) => s.gp[i], ni:(i, s) => s.ni[i], oi:(i, s) => s.oi[i], fcf:(i, s) => s.fcf[i],
   gpa:(i, s) => div(s.gp[i], s.assets[i]), om:(i, s) => div(s.oi[i], s.rev[i]), fcfm:(i, s) => div(s.fcf[i], s.rev[i]),
   roa:(i, s) => div(s.ni[i], s.assets[i]), de:(i, s) => s.equity[i] > 0 ? div(s.debt[i], s.equity[i]) : null,
-  netcash:(i, s) => s.cash[i] != null && s.debt[i] != null ? div(s.cash[i] - s.debt[i], s.mcap[i]) : null,
-  ey:(i, s) => div(s.ni[i], s.mcap[i]), fcfy:(i, s) => div(s.fcf[i], s.mcap[i]),
-  eby:(i, s) => { const e = s.mcap[i] != null ? s.mcap[i] + (s.debt[i] || 0) - (s.cash[i] || 0) : null; return e > 0 ? div(s.ebitda[i], e) : null; },
-  sy:(i, s) => { const e = s.mcap[i] != null ? s.mcap[i] + (s.debt[i] || 0) - (s.cash[i] || 0) : null; return e > 0 ? div(s.rev[i], e) : null; }
+  netcash:(i, s) => s.cash[i] != null && s.debt[i] != null ? div(s.cash[i] - s.debt[i], s.mcap[i]) : null
 };
 
 /* Sub-metrics: ONE table drives scoring, the Overview breakdowns, sparklines, data tables, the peer table and the help links.
    w = points (each pillar sums to 100). calc: cagr = log-linear growth %/yr · ofrev = slope ÷ average revenue (pp/yr)
-   · ratio = slope (pp/yr) + average · stab = standard deviation · px = 12-1 month price fit. hi:0 = lower is better. */
+   · ratio = slope (pp/yr) + average · stab = standard deviation. hi:0 = lower is better. */
 const SUB = [
   {k:'g_rev', p:'growth', w:35, s:'rev', calc:'cagr', f:'usd', sf:'pctyr', n:'Revenue trend', th:'แนวโน้มรายได้'},
   {k:'g_gp', p:'growth', w:25, s:'gp', calc:'cagr', f:'usd', sf:'pctyr', n:'Gross-profit trend', th:'แนวโน้มกำไรขั้นต้น'},
@@ -1724,30 +1819,21 @@ const SUB = [
   {k:'q_roa', p:'quality', w:10, s:'roa', calc:'ratio', f:'pct', sf:'ppyr', n:'Return on assets', th:'ผลตอบแทนต่อสินทรัพย์ (ROA)'},
   {k:'q_de', p:'quality', w:15, s:'de', calc:'ratio', f:'x', sf:'xyr', hi:0, n:'Debt / equity', th:'หนี้ต่อทุน'},
   {k:'q_netcash', p:'quality', w:10, s:'netcash', calc:'ratio', f:'pct', sf:'ppyr', n:'Net cash / market cap', th:'เงินสดสุทธิ / มูลค่าตลาด'},
-  {k:'q_stab', p:'quality', w:15, s:'om', calc:'stab', mode:'level', f:'pct', hi:0, n:'Earnings stability', th:'ความสม่ำเสมอของกำไร'},
-  {k:'v_ey', p:'value', w:30, s:'ey', calc:'ratio', f:'pct', sf:'ppyr', n:'Earnings yield', th:'ผลตอบแทนจากกำไร'},
-  {k:'v_fcfy', p:'value', w:30, s:'fcfy', calc:'ratio', f:'pct', sf:'ppyr', n:'FCF yield', th:'ผลตอบแทนกระแสเงินสดอิสระ'},
-  {k:'v_eby', p:'value', w:25, s:'eby', calc:'ratio', f:'pct', sf:'ppyr', n:'EBITDA / EV', th:'EBITDA / EV'},
-  {k:'v_sy', p:'value', w:15, s:'sy', calc:'ratio', f:'x', sf:'xyr', n:'Sales / EV', th:'ยอดขาย / EV'},
-  {k:'m_slope', p:'mom', w:60, s:'slope', calc:'px', f:'pctS', n:'12-1 month trend', th:'แนวโน้มราคา 12-1 เดือน'},
-  {k:'m_r2', p:'mom', w:40, s:'r2', calc:'px', f:'num', n:'Trend consistency', th:'ความสม่ำเสมอของแนวโน้ม'}
+  {k:'q_stab', p:'quality', w:15, s:'om', calc:'stab', mode:'level', f:'pct', hi:0, n:'Earnings stability', th:'ความสม่ำเสมอของกำไร'}
 ];
 const SUBK = Object.fromEntries(SUB.map(m => [m.k, m]));
 /* Peer table columns (sector comparison), all from SUB. */
-const PEER_COLS = ['g_rev', 'q_gpa', 'q_om', 'q_fcfm', 'v_ey', 'v_fcfy'];
+const PEER_COLS = ['g_rev', 'q_gpa', 'q_om', 'q_fcfm', 'q_roa', 'q_de'];
 
-/* Six pillars. scope 'sector' ranks within the stock's sector (fallback: all stocks). mode: slope | both (½ slope + ½ average) | level. */
+/* Four pillars, all about the business. scope 'sector' ranks within the stock's sector (fallback: all stocks). mode: slope | both (½ slope + ½ average) | level. */
 const PILLARS = [
   {k:'moat', n:'Moat', th:'คูเมือง', g:'biz', c:'var(--t1)'},
   {k:'opp', n:'AI opportunity', th:'โอกาสจาก AI', sh:'Opportunity', sh_th:'โอกาส AI', g:'biz', c:'var(--t2)'},
   {k:'growth', n:'Growth', th:'การเติบโต', g:'biz', c:'var(--pass)', scope:'all', mode:'slope'},
-  {k:'quality', n:'Quality', th:'คุณภาพ', g:'biz', c:'var(--t3)', scope:'sector', mode:'both'},
-  {k:'value', n:'Valuation', th:'ความคุ้มค่าของราคา', sh:'Value', sh_th:'ราคาคุ้ม', g:'price', c:'var(--warn)', scope:'sector', mode:'both'},
-  {k:'mom', n:'Momentum', th:'โมเมนตัม', g:'price', c:'var(--accent)', scope:'all', mode:'level'}
+  {k:'quality', n:'Quality', th:'คุณภาพ', g:'biz', c:'var(--t3)', scope:'sector', mode:'both'}
 ];
 const COMPOSITES = [
-  {k:'overall', n:'Overall', th:'รวม'},
-  {k:'price', n:'Price', th:'ราคา'}
+  {k:'overall', n:'Overall', th:'รวม'}
 ];
 
 /* ===================== UI TEXT ===================== */
@@ -1755,8 +1841,8 @@ const STATIC = {
   brand:['AI Value Chain Map','แผนที่ห่วงโซ่ AI'],
   updated:['Research map · updated November 22, 2026','แผนที่งานวิจัย · อัปเดต 22 พฤศจิกายน 2569'],
   tab_chain:['Value chain','ห่วงโซ่คุณค่า'], tab_companies:['Companies','บริษัท'], tab_scores:['Scores','คะแนน'], tab_news:['News','ข่าว'],
-  disc:['Research notes, not investment advice. Scores rank the stocks on this page against each other; they are not forecasts. Figures come from Yahoo Finance and TradingView; AI text is written by the AI model chosen in AI accounts and can be wrong.',
-    'บันทึกงานวิจัย ไม่ใช่คำแนะนำการลงทุน คะแนนเป็นการจัดอันดับหุ้นในหน้านี้เทียบกันเอง ไม่ใช่การพยากรณ์ ตัวเลขมาจาก Yahoo Finance และ TradingView ข้อความ AI เขียนโดยโมเดล AI ที่เลือกไว้ในบัญชี AI และอาจผิดพลาดได้'],
+  disc:['Research notes, not investment advice. Scores rank the stocks on this page against each other; they are not forecasts. Figures come from Yahoo Finance; AI text is written by the AI model chosen in AI accounts and can be wrong.',
+    'บันทึกงานวิจัย ไม่ใช่คำแนะนำการลงทุน คะแนนเป็นการจัดอันดับหุ้นในหน้านี้เทียบกันเอง ไม่ใช่การพยากรณ์ ตัวเลขมาจาก Yahoo Finance ข้อความ AI เขียนโดยโมเดล AI ที่เลือกไว้ในบัญชี AI และอาจผิดพลาดได้'],
   chain_h:['How AI gets built: seven layers','AI ถูกสร้างอย่างไร: 7 ชั้น'],
   chain_p:['Each layer supplies the one after it. Click a layer to see what it is, its sub-sectors and stocks, how money is made there, where moats come from, and its latest news.',
     'แต่ละชั้นส่งต่อสิ่งที่ผลิตให้ชั้นถัดไป คลิกที่ชั้นเพื่อดูว่าคืออะไร มีกลุ่มย่อยและหุ้นอะไรบ้าง ทำเงินอย่างไร คูเมืองมาจากไหน และข่าวล่าสุดของชั้นนั้น'],
@@ -1765,12 +1851,12 @@ const STATIC = {
   moneyflow:['<b>Money flows the other way.</b> Users and businesses pay for AI products (layer 7), which fund platforms and models, which rent cloud compute, which pays for servers, chips and power. If spending at the top slows, orders further down feel it.',
     '<b>เงินไหลย้อนกลับ</b> ผู้ใช้และธุรกิจจ่ายเงินซื้อผลิตภัณฑ์ AI (ชั้น 7) ซึ่งเป็นรายได้ให้แพลตฟอร์มและโมเดล ที่นำไปเช่าพลังประมวลผลบนคลาวด์ ซึ่งนำไปจ่ายค่าเซิร์ฟเวอร์ ชิป และไฟฟ้า ถ้าการใช้จ่ายด้านบนชะลอ คำสั่งซื้อในชั้นล่างจะได้รับผลกระทบ'],
   uni_h:['Companies on the map','บริษัทบนแผนที่'],
-  uni_p:['Every listed company on the map with its six scores. Click a card for the business, scores, peer comparison, news, AI analysis and TradingView data.',
-    'บริษัทจดทะเบียนทุกตัวบนแผนที่พร้อมคะแนนทั้ง 6 ด้าน คลิกการ์ดเพื่อดูธุรกิจ คะแนน การเทียบกับคู่แข่ง ข่าว บทวิเคราะห์ AI และข้อมูลจาก TradingView'],
+  uni_p:['Every listed company on the map with its four scores. Click a card for the business, scores, peer comparison, financials, news and AI analysis.',
+    'บริษัทจดทะเบียนทุกตัวบนแผนที่พร้อมคะแนนทั้ง 4 ด้าน คลิกการ์ดเพื่อดูธุรกิจ คะแนน การเทียบกับคู่แข่ง งบการเงิน ข่าว และบทวิเคราะห์ AI'],
   search_ph:['Search ticker, name, business…','ค้นหาชื่อย่อ ชื่อบริษัท ธุรกิจ…'],
   sc_h:['Scores','คะแนน'],
-  sc_p:['Six pillars, each 0–100. Four describe the business (moat, AI opportunity, growth, quality) and two describe the share price (valuation, momentum). Click a column to sort and a stock to open it.',
-    'คะแนน 6 ด้าน ด้านละ 0–100 สี่ด้านแรกบอกคุณภาพธุรกิจ (คูเมือง โอกาสจาก AI การเติบโต คุณภาพ) อีกสองด้านบอกสภาพราคาหุ้น (ความคุ้มค่าของราคา โมเมนตัม) คลิกหัวคอลัมน์เพื่อเรียง และคลิกหุ้นเพื่อเปิดดู'],
+  sc_p:['Four pillars about the business, each 0–100: moat, AI opportunity, growth and quality. Overall is their average. Click a column to sort and a stock to open it.',
+    'คะแนน 4 ด้านเกี่ยวกับธุรกิจ ด้านละ 0–100: คูเมือง โอกาสจาก AI การเติบโต และคุณภาพ คะแนนรวมคือค่าเฉลี่ยของทั้ง 4 ด้าน คลิกหัวคอลัมน์เพื่อเรียง และคลิกหุ้นเพื่อเปิดดู'],
   method_h:['How the scores work','คะแนนคำนวณอย่างไร'],
   moat_h:['Moat tiers and the five moat sources','ระดับคูเมืองและแหล่งที่มาของคูเมือง 5 ด้าน'],
   moat_p:['An economic moat is what lets a company keep high returns on capital for many years despite competition. Each company gets 0–20 points on five sources; the total sets its tier.',
@@ -1781,7 +1867,7 @@ const STATIC = {
     'ข่าวสำคัญในสองสัปดาห์ล่าสุดของแต่ละชั้นและหุ้นในชั้นนั้น รวบรวมและสรุปด้วยการค้นเว็บโดย AI ที่เลือกไว้ในบัญชี AI ทุกข่าวมีลิงก์ไปยังแหล่งที่มา'],
   footer:['Company data, moat scores (m) and AI-opportunity scores (OPP) live in the data block at the top of the script. Figures, news and AI analyses are refreshed with the buttons on the page (open it through start.cmd) or with the scripts in tools/.',
     'ข้อมูลบริษัท คะแนนคูเมือง (m) และคะแนนโอกาสจาก AI (OPP) อยู่ในบล็อกข้อมูลด้านบนของสคริปต์ ตัวเลข ข่าว และบทวิเคราะห์ AI อัปเดตได้ด้วยปุ่มในหน้านี้ (เปิดผ่าน start.cmd) หรือสคริปต์ในโฟลเดอร์ tools/'],
-  tab_ov:['Overview','ภาพรวม'], tab_ai:['AI Analysis','AI วิเคราะห์'], tab_tv:['TradingView','TradingView']
+  tab_ov:['Overview','ภาพรวม'], tab_fin:['Financing','การเงิน'], tab_ai:['AI Analysis','AI วิเคราะห์']
 };
 const UI = {
   en:{
@@ -1796,19 +1882,28 @@ const UI = {
     mixFromAI:(fy, m) => `${fy} revenue split from the AI analysis by ${m}`, role:'Role in the AI value chain', explain:n => `Explain layer ${n} in the flow chart`,
     moatH:'Economic moat', oppH:'AI opportunity', scoresH:'Scores', peersH:n => `Compared with ${n} peers`, newsH:'Latest news',
     mcapCol:'Market cap', moatCol:'Moat', peerSortNote:'Click a column title to sort; click again to reverse.',
-    pfSells:'What it sells', pfBuyers:'Who buys it', pfMoney:'How it makes money', pfAI:'How it’s tied to AI', pfLayers:'In each layer of the AI chain',
+    pfSells:'What it sells', pfBuyers:'Who buys it', pfMoney:'How it makes money', pfAI:'How it’s tied to AI',
     pfLevel:{core:'AI is the core business', large:'AI is a large part', part:'AI is one part', small:'AI is a small part'},
     pfBy:(steps, d) => `Written by AI: ${steps}${d ? ' · ' + d : ''}`, pfDraft:'drafted by', pfRevise:'revised by', pfCheck:'checked by', pfNotChecked:'not fact-checked yet', pfIssues:n => `${n} fix${n > 1 ? 'es' : ''} by the checker`,
     partial:'partial: some figures are missing', noFund:'No financial figures yet. Click “Refresh figures” (needs start.cmd) or run tools\\fundamentals.ps1 -All.',
     fundAsOf:d => `Figures from Yahoo Finance · ${d}`, refreshFund:'Refresh figures', refreshing:'Refreshing…',
-    median:'Sector median', goAI:'AI Analysis →', goTV:'TradingView →',
+    median:'Sector median', goAI:'AI Analysis →', goFin:'Financing →',
+    mcapH:'Market cap', mcapRank:(r, n, s) => `#${r} of ${n} in ${s}`, mcapAll:(r, n) => `#${r} of ${n} on the map`, mcapNone:'No market cap yet.',
+    scoresTap:'Click a score to see how it is built.', modelsCol:'Each model', oppCheckH:'Check from the AI analysis',
     strongest:'Strongest', weakest:'weakest', rank:(r, n) => `rank ${r}/${n}`,
     scaleRange:(a, b, n) => `${a}–${b} · ${n} companies`, prev:'← Layer', next:'Layer →',
-    stockCol:'Stock', layersCol:'Layers', grpBiz:'Business', grpPrice:'Price', composites:'Overall · Price',
+    stockCol:'Stock', layersCol:'Layers', grpBiz:'Business',
     mWhat:'What it measures', mMetrics:'Metrics', mTheory:'Theory behind it', mHow:'How it is scored',
-    tvProfile:'Business profile', tvFund:'Financials', tvLinks:'More on TradingView', tvInfo:'Price and key stats', tvTech:'Technical rating', tvChart:'Price chart (12 months)',
-    tvNote:'Widgets need an internet connection. If one stays blank, use the links. Figures are TradingView’s; check them against company filings before relying on them.',
-    tvEn:'TradingView pages open in English.',
+    fKey:'Key facts', fDivY:'Dividend yield', fPE:'P/E (TTM)', fEPS:'EPS (TTM)', fEPSd:'diluted',
+    fOwn:'Ownership', oIns:'Insiders', oInst:'Institutions', oOther:'Public & other', oFloat:'Free float', oFloatOf:p => `${p} of shares`, oTop:'Largest institutional holders',
+    oCount:n => `${n} institutions hold shares`, oNone:'No ownership data from Yahoo.', oChg:'change last quarter',
+    fEarn:'Earnings', eNext:'Next report', eEstDate:'expected date', eConfirmed:'confirmed', eQ:q => `for ${q}`, eEpsRep:'EPS reported', eEpsEst:'EPS estimate', eRev:'Revenue',
+    eBeat:(n, m) => `Beat estimates in ${n} of the last ${m} quarters`, eFY:'Analyst estimates by fiscal year', eFYcol:'Fiscal year ending', eGrowth:'growth', eNone:'No earnings data from Yahoo yet.',
+    eRange:(a, b) => `range ${a} to ${b}`, eSurprise:'surprise',
+    fDiv:'Dividends', dNone:'Does not pay a dividend.', dRate:'Annual dividend', dPayout:'Payout ratio', dEx:'Ex-dividend date', dByYear:'Dividends per share by year', dSoFar:'so far',
+    fHealth:'Financial health', hCover:'Debt level and coverage', hDebt:'Debt', hFcf:'Free cash flow', hCash:'Cash',
+    hCR:'Current ratio', hDE:'Debt / equity', hNet:'Net cash',
+    finSrc:d => `Yahoo Finance · ${d} · all money in USD at today’s rate`, finTV:'Open on TradingView',
     nUpdate:'Update news', nUpdateAll:'Update all layers', nUpdating:'Updating…', nWhen:d => `Updated ${d}`, nNone:'No news yet for this layer.',
     nNoneTk:'No recent news for this stock in the layer updates yet.', nAllTk:'All stocks', nItems:n => `${n} items`,
     nHint:'News is gathered by the AI chosen in AI accounts, through your own sign-in, so it needs the local server: open the page with start.cmd, or run /layer-news in Claude Code.', nModel:m => `News model: ${m}`,
@@ -1834,19 +1929,28 @@ const UI = {
     mixFromAI:(fy, m) => `สัดส่วนรายได้ปี ${fy} จากบทวิเคราะห์ AI โดย ${m}`, role:'บทบาทในห่วงโซ่ AI', explain:n => `ดูคำอธิบายชั้น ${n} ในแผนภาพ`,
     moatH:'คูเมืองทางเศรษฐกิจ', oppH:'โอกาสจาก AI', scoresH:'คะแนน', peersH:n => `เทียบกับคู่แข่ง ${n} ราย`, newsH:'ข่าวล่าสุด',
     mcapCol:'มูลค่าตลาด', moatCol:'คูเมือง', peerSortNote:'คลิกหัวคอลัมน์เพื่อเรียง คลิกอีกครั้งเพื่อกลับลำดับ',
-    pfSells:'ขายอะไร', pfBuyers:'ใครเป็นผู้ซื้อ', pfMoney:'ทำเงินอย่างไร', pfAI:'เกี่ยวกับ AI อย่างไร', pfLayers:'บทบาทในแต่ละชั้นของห่วงโซ่ AI',
+    pfSells:'ขายอะไร', pfBuyers:'ใครเป็นผู้ซื้อ', pfMoney:'ทำเงินอย่างไร', pfAI:'เกี่ยวกับ AI อย่างไร',
     pfLevel:{core:'AI คือธุรกิจหลัก', large:'AI เป็นส่วนใหญ่', part:'AI เป็นส่วนหนึ่ง', small:'AI เป็นส่วนเล็ก'},
     pfBy:(steps, d) => `เขียนโดย AI: ${steps}${d ? ' · ' + d : ''}`, pfDraft:'ร่างโดย', pfRevise:'ปรับโดย', pfCheck:'ตรวจโดย', pfNotChecked:'ยังไม่ได้ตรวจข้อเท็จจริง', pfIssues:n => `ผู้ตรวจแก้ ${n} จุด`,
     partial:'ไม่ครบ: ตัวเลขบางส่วนยังไม่มี', noFund:'ยังไม่มีตัวเลขทางการเงิน คลิก “อัปเดตตัวเลข” (ต้องเปิดผ่าน start.cmd) หรือรัน tools\\fundamentals.ps1 -All',
     fundAsOf:d => `ตัวเลขจาก Yahoo Finance · ${d}`, refreshFund:'อัปเดตตัวเลข', refreshing:'กำลังอัปเดต…',
-    median:'ค่ากลางของกลุ่ม', goAI:'AI วิเคราะห์ →', goTV:'TradingView →',
+    median:'ค่ากลางของกลุ่ม', goAI:'AI วิเคราะห์ →', goFin:'การเงิน →',
+    mcapH:'มูลค่าตลาด', mcapRank:(r, n, s) => `อันดับ ${r} จาก ${n} ในกลุ่ม${s}`, mcapAll:(r, n) => `อันดับ ${r} จาก ${n} บนแผนที่`, mcapNone:'ยังไม่มีมูลค่าตลาด',
+    scoresTap:'คลิกที่คะแนนเพื่อดูที่มา', modelsCol:'แต่ละโมเดล', oppCheckH:'ความเห็นจากบทวิเคราะห์ AI',
     strongest:'เด่นสุด', weakest:'อ่อนสุด', rank:(r, n) => `อันดับ ${r}/${n}`,
     scaleRange:(a, b, n) => `${a}–${b} · ${n} บริษัท`, prev:'← ชั้น', next:'ชั้น →',
-    stockCol:'หุ้น', layersCol:'ชั้น', grpBiz:'ธุรกิจ', grpPrice:'ราคา', composites:'รวม · ราคา',
+    stockCol:'หุ้น', layersCol:'ชั้น', grpBiz:'ธุรกิจ',
     mWhat:'วัดอะไร', mMetrics:'ตัวชี้วัด', mTheory:'ทฤษฎีที่รองรับ', mHow:'คิดคะแนนอย่างไร',
-    tvProfile:'ข้อมูลธุรกิจ', tvFund:'งบการเงิน', tvLinks:'ดูเพิ่มเติมบน TradingView', tvInfo:'ราคาและสถิติสำคัญ', tvTech:'สัญญาณทางเทคนิค', tvChart:'กราฟราคา (12 เดือน)',
-    tvNote:'วิดเจ็ตต้องเชื่อมต่ออินเทอร์เน็ต หากว่างเปล่าให้ใช้ลิงก์แทน ตัวเลขมาจาก TradingView ควรตรวจสอบกับงบการเงินของบริษัทก่อนนำไปใช้',
-    tvEn:'หน้า TradingView เปิดเป็นภาษาอังกฤษ',
+    fKey:'ข้อมูลสำคัญ', fDivY:'อัตราเงินปันผล', fPE:'P/E (TTM)', fEPS:'EPS (TTM)', fEPSd:'ปรับลด',
+    fOwn:'ผู้ถือหุ้น', oIns:'ผู้บริหารและคนใน', oInst:'สถาบัน', oOther:'รายย่อยและอื่น ๆ', oFloat:'หุ้นหมุนเวียนในตลาด (Free float)', oFloatOf:p => `${p} ของหุ้นทั้งหมด`, oTop:'สถาบันที่ถือหุ้นมากที่สุด',
+    oCount:n => `มีสถาบันถือหุ้น ${n} แห่ง`, oNone:'Yahoo ไม่มีข้อมูลผู้ถือหุ้น', oChg:'เปลี่ยนแปลงไตรมาสล่าสุด',
+    fEarn:'ผลประกอบการ', eNext:'ประกาศงบครั้งถัดไป', eEstDate:'วันที่คาดการณ์', eConfirmed:'ยืนยันแล้ว', eQ:q => `ของ ${q}`, eEpsRep:'EPS ที่ประกาศ', eEpsEst:'EPS ที่คาดการณ์', eRev:'รายได้',
+    eBeat:(n, m) => `ดีกว่าคาด ${n} จาก ${m} ไตรมาสล่าสุด`, eFY:'ประมาณการของนักวิเคราะห์รายปีบัญชี', eFYcol:'ปีบัญชีสิ้นสุด', eGrowth:'เติบโต', eNone:'Yahoo ยังไม่มีข้อมูลผลประกอบการ',
+    eRange:(a, b) => `ช่วง ${a} ถึง ${b}`, eSurprise:'ต่างจากคาด',
+    fDiv:'เงินปันผล', dNone:'ไม่จ่ายเงินปันผล', dRate:'เงินปันผลต่อปี', dPayout:'อัตราการจ่ายปันผล', dEx:'วันขึ้นเครื่องหมาย XD', dByYear:'เงินปันผลต่อหุ้นรายปี', dSoFar:'ถึงปัจจุบัน',
+    fHealth:'สุขภาพทางการเงิน', hCover:'ระดับหนี้และความสามารถชำระ', hDebt:'หนี้สิน', hFcf:'กระแสเงินสดอิสระ', hCash:'เงินสด',
+    hCR:'อัตราส่วนสภาพคล่อง', hDE:'หนี้ต่อทุน', hNet:'เงินสดสุทธิ',
+    finSrc:d => `Yahoo Finance · ${d} · ตัวเลขเงินทั้งหมดเป็น USD ตามอัตราแลกเปลี่ยนวันนี้`, finTV:'เปิดใน TradingView',
     nUpdate:'อัปเดตข่าว', nUpdateAll:'อัปเดตข่าวทุกชั้น', nUpdating:'กำลังอัปเดต…', nWhen:d => `อัปเดต ${d}`, nNone:'ยังไม่มีข่าวของชั้นนี้',
     nNoneTk:'ยังไม่มีข่าวล่าสุดของหุ้นตัวนี้ในการอัปเดตข่าวรายชั้น', nAllTk:'ทุกหุ้น', nItems:n => `${n} ข่าว`,
     nHint:'ข่าวรวบรวมโดย AI ที่เลือกไว้ในบัญชี AI ผ่านการลงชื่อเข้าใช้ของคุณ จึงต้องเปิดเซิร์ฟเวอร์ในเครื่อง: เปิดหน้านี้ด้วย start.cmd หรือพิมพ์ /layer-news ใน Claude Code', nModel:m => `โมเดลข่าว: ${m}`,
@@ -1887,28 +1991,16 @@ const METHOD = {
     theory:'Gross profitability predicts returns (Novy-Marx 2013); Fama & French (2015) added operating profitability; Quality minus Junk (2019) pairs profitability with safety (low leverage, stable earnings). Piotroski (2000) and Mohanram (2005) score the change in margins and ROA, the basis for using slopes.',
     theory_th:'ความสามารถทำกำไรขั้นต้นช่วยทำนายผลตอบแทน (Novy-Marx 2013) Fama และ French (2015) เพิ่มปัจจัยกำไรจากการดำเนินงาน Quality minus Junk (2019) จับคู่ความสามารถทำกำไรกับความปลอดภัย (หนี้ต่ำ กำไรสม่ำเสมอ) Piotroski (2000) และ Mohanram (2005) ให้คะแนนการเปลี่ยนแปลงของอัตรากำไรและ ROA ซึ่งเป็นพื้นฐานของการใช้ความชัน',
     how:'Each metric scores ½ on its slope and ½ on its multi-year average, ranked within the stock’s sector (sectors with fewer than 5 stocks use all stocks). Earnings stability uses the spread of operating margin only.',
-    how_th:'แต่ละตัวชี้วัดได้คะแนนครึ่งหนึ่งจากความชัน และครึ่งหนึ่งจากค่าเฉลี่ยหลายปี จัดอันดับภายในกลุ่มอุตสาหกรรม (กลุ่มที่มีไม่ถึง 5 หุ้นเทียบกับทุกหุ้น) ความสม่ำเสมอของกำไรใช้การกระจายตัวของอัตรากำไรจากการดำเนินงานอย่างเดียว'},
-  value:{what:'How cheap the shares are against earnings, free cash flow, EBITDA and sales, and whether they have been getting cheaper. Higher means cheaper.',
-    what_th:'ราคาหุ้นถูกแค่ไหนเมื่อเทียบกับกำไร กระแสเงินสดอิสระ EBITDA และยอดขาย และถูกลงหรือไม่ คะแนนสูงแปลว่าถูกกว่า',
-    theory:'The value premium: Basu (1977) on low P/E, Fama & French’s HML, Loughran & Wellman (2011) on the enterprise multiple, Barbee et al. (1996) on sales-to-price. Yields are used instead of multiples so loss-makers rank last.',
-    theory_th:'ส่วนเพิ่มของหุ้นคุณค่า: Basu (1977) เรื่อง P/E ต่ำ ปัจจัย HML ของ Fama และ French, Loughran และ Wellman (2011) เรื่อง enterprise multiple และ Barbee และคณะ (1996) เรื่องยอดขายต่อราคา ใช้อัตราผลตอบแทนแทนตัวคูณ เพื่อให้บริษัทขาดทุนอยู่ท้ายตาราง',
-    how:'Yearly market cap and EV are rebuilt from price and share history. Each yield scores ½ on its slope and ½ on its average, ranked within the sector.',
-    how_th:'คำนวณมูลค่าตลาดและ EV รายปีจากประวัติราคาและจำนวนหุ้น แต่ละอัตราผลตอบแทนได้คะแนนครึ่งหนึ่งจากความชันและครึ่งหนึ่งจากค่าเฉลี่ย จัดอันดับภายในกลุ่มอุตสาหกรรม'},
-  mom:{what:'How strongly and how steadily the share price has been trending over the past year.',
-    what_th:'ราคาหุ้นมีแนวโน้มแรงและสม่ำเสมอแค่ไหนในปีที่ผ่านมา',
-    theory:'Jegadeesh & Titman (1993) and Carhart (1997): 12-month winners tend to keep outperforming. Da, Gurun & Warachka (2014): steady trends persist more than jumpy ones. Over 3–5 years prices tend to reverse (De Bondt & Thaler 1985), so a longer window is not used.',
-    theory_th:'Jegadeesh และ Titman (1993) และ Carhart (1997): หุ้นที่ขึ้นนำใน 12 เดือนมักทำผลงานดีต่อ Da, Gurun และ Warachka (2014): แนวโน้มที่สม่ำเสมอต่อเนื่องได้ดีกว่าแนวโน้มที่กระโดด ในช่วง 3–5 ปีราคามักกลับตัว (De Bondt และ Thaler 1985) จึงไม่ใช้ช่วงที่ยาวกว่า',
-    how:'A line is fitted to the log price over the last 12 months, skipping the latest month. Its annualized slope and its R² (signed by direction) are ranked across all stocks.',
-    how_th:'ลากเส้นผ่านลอการิทึมของราคาใน 12 เดือนล่าสุดโดยตัดเดือนล่าสุดออก แล้วจัดอันดับความชันต่อปีและ R² (มีเครื่องหมายตามทิศทาง) เทียบทุกหุ้น'}
+    how_th:'แต่ละตัวชี้วัดได้คะแนนครึ่งหนึ่งจากความชัน และครึ่งหนึ่งจากค่าเฉลี่ยหลายปี จัดอันดับภายในกลุ่มอุตสาหกรรม (กลุ่มที่มีไม่ถึง 5 หุ้นเทียบกับทุกหุ้น) ความสม่ำเสมอของกำไรใช้การกระจายตัวของอัตรากำไรจากการดำเนินงานอย่างเดียว'}
 };
 const METHOD_ALL = {
   t:'Combining the pillars', t_th:'การรวมคะแนน',
-  items:['<b>Overall</b> = the quality of the business: the average of Moat, AI opportunity, Growth and Quality. <b>Price</b> = the average of Valuation and Momentum, shown next to it rather than mixed in, because a great company can still be a poor buy at the wrong price.',
+  items:['<b>Overall</b> = the quality of the business: the average of Moat, AI opportunity, Growth and Quality. The share price is left out on purpose; price figures (P/E, dividend yield, EPS) are in each stock’s Financing tab.',
     'Equal weights on purpose: DeMiguel, Garlappi & Uppal (2009) showed that simple equal weighting is hard to beat out of sample, and it avoids fitting weights to past data.',
     'Percentile ranks (0 = lowest, 100 = highest on this page) make very different figures comparable and stop one extreme number from dominating.',
     'A pillar needs at least half of its figures. When a pillar is missing, the composite uses the others and shows ◐ (partial). New listings such as ANT will be partial for a while.',
     'Ranks are relative to the stocks on this page, not the whole market: 50 means the middle of this group. Yahoo figures can be late or wrong, especially for foreign listings. A screening tool, not a forecast.'],
-  items_th:['<b>รวม</b> = คุณภาพของธุรกิจ: ค่าเฉลี่ยของคูเมือง โอกาสจาก AI การเติบโต และคุณภาพ <b>ราคา</b> = ค่าเฉลี่ยของความคุ้มค่าของราคาและโมเมนตัม แสดงคู่กันแทนการรวมเข้าด้วยกัน เพราะบริษัทที่ยอดเยี่ยมอาจไม่น่าซื้อถ้าราคาไม่เหมาะสม',
+  items_th:['<b>รวม</b> = คุณภาพของธุรกิจ: ค่าเฉลี่ยของคูเมือง โอกาสจาก AI การเติบโต และคุณภาพ ไม่นำราคาหุ้นมาคิดโดยตั้งใจ ตัวเลขด้านราคา (P/E อัตราปันผล EPS) อยู่ในแท็บการเงินของแต่ละหุ้น',
     'ใช้น้ำหนักเท่ากันโดยตั้งใจ: DeMiguel, Garlappi และ Uppal (2009) แสดงว่าการให้น้ำหนักเท่ากันแบบง่าย ๆ เอาชนะได้ยากเมื่อใช้กับข้อมูลใหม่ และไม่ต้องปรับน้ำหนักให้เข้ากับข้อมูลในอดีต',
     'อันดับเปอร์เซ็นไทล์ (0 = ต่ำสุด, 100 = สูงสุดในหน้านี้) ทำให้ตัวเลขที่ต่างชนิดกันเทียบกันได้ และไม่ให้ตัวเลขสุดโต่งตัวเดียวครอบงำคะแนน',
     'แต่ละด้านต้องมีตัวเลขอย่างน้อยครึ่งหนึ่ง ถ้าด้านใดขาด คะแนนรวมจะใช้ด้านที่เหลือและแสดง ◐ (ไม่ครบ) หุ้นที่เพิ่งเข้าตลาดอย่าง ANT จะไม่ครบไประยะหนึ่ง',
@@ -1985,13 +2077,17 @@ function applyJudgments(){
     c.m = avg('m'); c.o = avg('o'); JD[t] = by;
   });
 }
-/* "AI panel: Claude Opus 5.5 74 · Gemini 4 Neon (High) 70 → weighted average" + each model's reason. */
-function panelHTML(t, k){
-  const by = JD[t];
-  if (!by) return `<p class="small muted" style="margin-top:6px">${ui('panelNone')}</p>`;
-  const sum = a => Math.round(a.reduce((x, y) => x + y, 0));
-  return `<div class="panel-line small"><b>${ui('panelH', by.length)}</b>${help('d_panel')} ${by.map(x => `<span class="pj">${esc(prettyModel(x.model))} <b>${sum(x[k])}</b></span>`).join('')}</div>
-    <details class="panel-why"><summary class="small muted">${ui('panelWhy')}</summary>${by.map(x => `<p class="small"><b>${esc(prettyModel(x.model))}</b> (${fmtDate(x.at)}): ${esc(LANG === 'th' ? x.why_th || x.why_en : x.why_en)}</p>`).join('')}</details>`;
+/* Element table for Moat (k 'm') or AI opportunity (k 'o'): the panel average per element plus each judging model's score,
+   then the panel total and each model's reasoning (one reasoning per model covers both moat and opportunity). */
+function panelHTML(t, k, parts, avgArr, color, pre){
+  const by = JD[t] || [], sum = a => Math.round(a.reduce((x, y) => x + y, 0)), short = m => prettyModel(m).split(' ')[0];
+  const head = `<span></span><span></span><span class="pc">Ø</span>${by.map(x => `<span class="pc" title="${esc(prettyModel(x.model))}">${esc(short(x.model))}</span>`).join('')}`;
+  const rows = parts.map((p, i) => `<span class="en">${L(p, 'n')}${help(pre + '_' + p.k)}</span><span class="track"><i style="width:${avgArr[i] * 5}%;background:${color}"></i></span><b class="pc">${avgArr[i]}</b>${by.map(x => `<span class="pc">${x[k] ? x[k][i] : '—'}</span>`).join('')}`).join('');
+  const tot = `<span class="en"><b>${LANG === 'th' ? 'รวม' : 'Total'}</b></span><span></span><b class="pc">${sum(avgArr)}</b>${by.map(x => `<b class="pc">${x[k] ? sum(x[k]) : '—'}</b>`).join('')}`;
+  const grid = `<div class="etable" style="grid-template-columns:minmax(110px,1.4fr) minmax(50px,1fr) 34px${' 46px'.repeat(by.length)}">${by.length ? head : ''}${rows}${by.length ? tot : ''}</div>`;
+  if (!by.length) return grid + `<p class="small muted" style="margin-top:6px">${ui('panelNone')}</p>`;
+  return grid + `<p class="small muted" style="margin-top:6px">${ui('panelH', by.length)} ${by.map(x => esc(prettyModel(x.model))).join(' · ')}${help('d_panel')}</p>
+    <div class="why">${by.map(x => `<p class="small"><b>${esc(prettyModel(x.model))}</b> <span class="muted">(${fmtDate(x.at)})</span>: ${esc(LANG === 'th' ? x.why_th || x.why_en : x.why_en)}</p>`).join('')}</div>`;
 }
 const FSTOCKS = () => (window.FUND && window.FUND.stocks) || {};
 function rankMap(vals, ts, hi){
@@ -2019,11 +2115,6 @@ const pointLabels = F => F && F.ser ? F.ser.t.map(d => d === 'TTM' ? 'TTM' : 'FY
 const avgOf = a => a.reduce((x, y) => x + y, 0) / a.length;
 function metric(F, m){
   if (!F || F.error) return null;
-  if (m.calc === 'px'){
-    if (!F.px12) return null;
-    const v = m.s === 'r2' ? F.px12.r2 * Math.sign(F.px12.slope) : F.px12.slope;
-    return {avg:v, last:v, ser:(F.price5y || []).slice(-13).map(p => p[1]), lab:(F.price5y || []).slice(-13).map(p => p[0])};
-  }
   if (!F.ser || !F.ser.t) return null;
   const ser = F.ser.t.map((_, i) => { try { const v = SERIES[m.s](i, F.ser); return v != null && isFinite(v) ? v : null; } catch(e){ return null; } });
   const have = ser.filter(v => v != null), out = {ser, last:have.length ? have[have.length - 1] : null};
@@ -2062,10 +2153,10 @@ function computeScores(){
       S[p.k] = wsum >= 50 ? Math.round(got / wsum * 100) : null;
     });
     const avg = ks => { const v = ks.map(k => S[k]).filter(x => x != null); return v.length ? Math.round(avgOf(v)) : null; };
-    const BIZ = ['moat','opp','growth','quality'], PRICE = ['value','mom'];
-    // Overall = the business (moat, AI opportunity, growth, quality); Price is shown separately.
-    S.overall = avg(BIZ); S.price = avg(PRICE);
-    S.part = {overall:BIZ.some(k => S[k] == null), price:PRICE.some(k => S[k] == null)};
+    const BIZ = ['moat','opp','growth','quality'];
+    // Overall = the business (moat, AI opportunity, growth, quality).
+    S.overall = avg(BIZ);
+    S.part = {overall:BIZ.some(k => S[k] == null)};
     SC[t] = S;
   });
 }
@@ -2085,7 +2176,7 @@ let selLayer = store.get('air.layer', 1); if (!(selLayer >= 1 && selLayer <= 7))
 const uState = {tier:'all', layer:'all', q:'', sort:store.get('air.usort', 'overall')};
 const rState = {sort:'overall', dir:-1, layer:'all', sector:'all'};
 const nState = {layer:'all', tk:'', lnTk:''};
-let lastFocus = null, openTicker = null, activeTab = ['ov', 'ai', 'tv'].includes(store.get('air.dtab', 'ov')) ? store.get('air.dtab', 'ov') : 'ov';
+let lastFocus = null, openTicker = null, activeTab = ['ov', 'fin', 'ai'].includes(store.get('air.dtab', 'ov')) ? store.get('air.dtab', 'ov') : 'ov';   // an old saved 'tv' opens Overview
 
 /* =====================================================================
    RENDERERS
@@ -2226,13 +2317,14 @@ function renderRank(){
   const cols = [...COMPOSITES, ...PILLARS];
   const list = sortTickers(TICKERS.filter(t => (rState.layer === 'all' || layersOf(t).includes(+rState.layer)) && (rState.sector === 'all' || CO[t].lens === rState.sector)), rState.sort, -rState.dir);
   const ar = k => rState.sort === k ? (rState.dir < 0 ? ' ▼' : ' ▲') : '';
-  $('#rankHead').innerHTML = `<tr class="grp"><th colspan="3"></th><th colspan="2" class="c sep">${esc(ui('composites'))}</th><th colspan="4" class="c sep">${esc(ui('grpBiz'))}</th><th colspan="2" class="c sep">${esc(ui('grpPrice'))}</th></tr>
+  const sep = i => i === 0 || i === COMPOSITES.length;
+  $('#rankHead').innerHTML = `<tr class="grp"><th colspan="3"></th><th colspan="${COMPOSITES.length}" class="c sep"></th><th colspan="${PILLARS.length}" class="c sep">${esc(ui('grpBiz'))}</th></tr>
     <tr><th>#</th><th class="sortable" data-k="ticker">${esc(ui('stockCol'))}${ar('ticker')}</th><th class="sortable" data-k="layer">${esc(ui('layersCol'))}${ar('layer')}</th>
-    ${cols.map((c, i) => `<th class="c sortable${i === 0 || i === 2 || i === 6 ? ' sep' : ''}" data-k="${c.k}" ${rState.sort === c.k ? `aria-sort="${rState.dir < 0 ? 'descending' : 'ascending'}"` : ''}>${esc(pShort(c))}${ar(c.k)}</th>`).join('')}</tr>`;
+    ${cols.map((c, i) => `<th class="c sortable${sep(i) ? ' sep' : ''}" data-k="${c.k}" ${rState.sort === c.k ? `aria-sort="${rState.dir < 0 ? 'descending' : 'ascending'}"` : ''}>${esc(pShort(c))}${ar(c.k)}</th>`).join('')}</tr>`;
   $('#rankBody').innerHTML = list.map((t, i) => {
     const S = SC[t] || {};
     return `<tr><td class="muted">${i + 1}</td><td class="co">${tkBtn(t)}<div class="nm">${esc(CO[t].name)}</div></td><td class="lay">L${layersOf(t).join(', L')}</td>
-      ${cols.map((c, j) => { const v = S[c.k]; const pm = c.k === 'overall' || c.k === 'price' ? partMark(S.part && S.part[c.k]) : ''; return `<td class="n${j === 0 || j === 2 || j === 6 ? ' sep' : ''}" style="${heat(v)}">${v == null ? '<span class="muted">—</span>' : v}${pm}</td>`; }).join('')}</tr>`;
+      ${cols.map((c, j) => { const v = S[c.k]; const pm = c.k === 'overall' ? partMark(S.part && S.part[c.k]) : ''; return `<td class="n${sep(j) ? ' sep' : ''}" style="${heat(v)}">${v == null ? '<span class="muted">—</span>' : v}${pm}</td>`; }).join('')}</tr>`;
   }).join('');
   $('#scCount').textContent = ui('showing', list.length, TICKERS.length);
   $('#fundMeta').innerHTML = fundMetaHTML();
@@ -2241,7 +2333,7 @@ function renderMethod(){
   const list = p => p.scope ? SUB.filter(m => m.p === p.k).map(m => `<li>${esc(mName(m.k))}${help(m.k)} · <b>${m.w}</b> ${ui('pts')}</li>`).join('')
     : (p.k === 'moat' ? MOAT_PARTS : OPP_PARTS).map(x => `<li>${esc(L(x, 'n'))}${help(p.k + '_' + x.k)} · <b>20</b> ${ui('pts')}</li>`).join('');
   $('#method').innerHTML = PILLARS.map(p => { const M = METHOD[p.k]; return `<div class="card mcard">
-      <h3>${esc(pName(p))}${help(p.k)} <span class="badge ${p.g === 'biz' ? 'g-biz' : 'g-price'}">${esc(p.g === 'biz' ? ui('grpBiz') : ui('grpPrice'))}</span></h3>
+      <h3>${esc(pName(p))}${help(p.k)}</h3>
       <dl><dt>${ui('mWhat')}</dt><dd>${L(M, 'what')}</dd><dt>${ui('mMetrics')}</dt><dd><ul>${list(p)}</ul></dd><dt>${ui('mTheory')}</dt><dd>${L(M, 'theory')}</dd><dt>${ui('mHow')}</dt><dd>${L(M, 'how')}</dd></dl>
     </div>`; }).join('') +
     `<div class="card mcard wide"><h3>${L(METHOD_ALL, 't')}</h3><ul style="margin-top:8px">${L(METHOD_ALL, 'items').map(x => `<li>${x}</li>`).join('')}</ul></div>`;
@@ -2319,38 +2411,130 @@ function renderNewsTab(){
   $('#newsCount').textContent = ui('nItems', items.length);
   $('#newsFeed').innerHTML = items.length ? items.map(it => newsItemHTML(it, true)).join('') : `<div class="nempty" style="margin:12px 0">${ui('nNone')}</div>`;
 }
-function renderNewsAll(){ renderLayerNews(); renderNewsTab(); if (openTicker && activeTab === 'ov') renderOverview(openTicker); }
+function renderNewsAll(){ renderLayerNews(); renderNewsTab(); if (openTicker && activeTab === 'ai') renderAI(openTicker); }
 
-/* ===================== DRAWER + TRADINGVIEW ===================== */
+/* ===================== DRAWER: FINANCING TAB (Yahoo Finance via tools/fundamentals.ps1) ===================== */
 const isDark = () => (document.documentElement.getAttribute('data-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')) === 'dark';
-function tvWidget(box, name, cfg){
-  const wrap = document.createElement('div'); wrap.className = 'tradingview-widget-container';
-  const inner = document.createElement('div'); inner.className = 'tradingview-widget-container__widget'; wrap.appendChild(inner);
-  const s = document.createElement('script'); s.type = 'text/javascript'; s.async = true;
-  s.src = `https://s3.tradingview.com/external-embedding/embed-widget-${name}.js`;
-  s.text = JSON.stringify(cfg); wrap.appendChild(s); box.appendChild(wrap);
+const TV_HOST = 'https://www.tradingview.com';
+const pctF = (v, d = 1) => v == null || !isFinite(v) ? '—' : (v * 100).toFixed(d) + '%';
+const usd2 = v => v == null || !isFinite(v) ? '—' : (v < 0 ? '−$' : '$') + Math.abs(v).toFixed(2);
+const lastVal = a => { const x = (a || []).filter(v => v != null && isFinite(v)); return x.length ? x[x.length - 1] : null; };
+const fqLabel = q => { const m = /^(\d)Q(\d{4})$/.exec(q || ''); return m ? `Q${m[1]} FY${m[2].slice(2)}` : (q || ''); };
+/* Grouped vertical bars on ONE axis. series: {name, cls, vals, est:[bool]} bars, or {type:'dot'} markers drawn over the
+   group. Each column has one hover target with every series in its tooltip. */
+function gbars(labels, series, o = {}){
+  const fmt = o.fmt || money, all = series.flatMap(s => s.vals).filter(v => v != null && isFinite(v));
+  if (!labels.length || !all.length) return '';
+  const W = 520, H = o.h || 150, L0 = 58, R0 = 8, n = labels.length, cw = (W - L0 - R0) / n;
+  const bars = series.filter(s => s.type !== 'dot'), nb = Math.max(1, bars.length);
+  const top = Math.max(0, ...all), bot = Math.min(0, ...all), span = top - bot || 1;
+  const Y = v => 8 + (top - v) / span * (H - 26), z = Y(0);
+  const bw = Math.min(30, Math.max(5, (cw * .72 - 2 * (nb - 1)) / nb));
+  const ticks = [top, (top + bot) / 2, bot].filter((v, i, a) => a.indexOf(v) === i);
+  let g = ticks.map(v => `<line class="grid" x1="${L0}" x2="${W - R0}" y1="${Y(v).toFixed(1)}" y2="${Y(v).toFixed(1)}"/><text class="ax" x="${L0 - 6}" y="${(Y(v) + 4).toFixed(1)}" text-anchor="end">${fmt(v)}</text>`).join('');
+  g += `<line class="zero" x1="${L0}" x2="${W - R0}" y1="${z.toFixed(1)}" y2="${z.toFixed(1)}"/>`;
+  labels.forEach((l, i) => {
+    const cx = L0 + i * cw + cw / 2, x0 = cx - (bw * nb + 2 * (nb - 1)) / 2;
+    const tip = [l, ...series.filter(s => s.vals[i] != null).map(s => `${s.name}${s.est && s.est[i] ? ` (${o.estWord || 'est.'})` : ''}: ${fmt(s.vals[i])}`), ...(o.extra ? [o.extra(i)].filter(Boolean) : [])].join(' · ');
+    g += `<rect class="hit" x="${(L0 + i * cw).toFixed(1)}" y="0" width="${cw.toFixed(1)}" height="${H - 16}" data-tip="${esc(tip)}"/>`;
+    bars.forEach((s, j) => { const v = s.vals[i]; if (v == null || !isFinite(v)) return;
+      g += `<rect class="${s.cls}${s.est && s.est[i] ? ' est' : ''}" x="${(x0 + j * (bw + 2)).toFixed(1)}" y="${Math.min(Y(v), z).toFixed(1)}" width="${bw.toFixed(1)}" height="${Math.max(1, Math.abs(Y(v) - z)).toFixed(1)}" rx="2"/>`; });
+    series.filter(s => s.type === 'dot').forEach(s => { const v = s.vals[i]; if (v != null && isFinite(v)) g += `<circle class="edot ${s.cls}" cx="${cx.toFixed(1)}" cy="${Y(v).toFixed(1)}" r="5"/>`; });
+    g += `<text class="ax" x="${cx.toFixed(1)}" y="${H - 3}" text-anchor="middle">${esc(l)}</text>`;
+  });
+  return `<svg class="tchart gb" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.label || series.map(s => s.name).join(', '))}">${g}</svg>`;
 }
-const TV_HOST = 'https://www.tradingview.com';   // English site only
-function renderTV(t){
-  const c = CO[t], theme = isDark() ? 'dark' : 'light', locale = 'en', base = `${TV_HOST}/symbols/${tvPath(t)}/`;
-  const link = (p, label, main) => `<a class="btn${main ? ' primary' : ''}" href="${base}${p}" target="_blank" rel="noopener">${label} ↗</a>`;
-  $('#dBody').innerHTML = `
-    <div class="dsec"><h4>${ui('tvProfile')} · ${esc(c.tv)}</h4><div class="tvbox" id="tvProfile"></div></div>
-    <div class="dsec"><h4>${ui('tvFund')}</h4><div class="tvbox" id="tvFin"></div></div>
-    <div class="dsec"><h4>${ui('tvLinks')}</h4>
-      <div class="tvlinks">
-        ${link('financials-overview/', 'Fundamentals &amp; stats overview', true)}${link('financials-statistics-and-ratios/', 'Statistics &amp; ratios')}
-        ${link('', 'Overview')}${link('financials-income-statement/', 'Income statement')}${link('financials-balance-sheet/', 'Balance sheet')}${link('financials-cash-flow/', 'Cash flow')}
-        ${link('financials-earnings/', 'Earnings')}${link('forecast/', 'Forecast')}${link('technicals/', 'Technicals')}${link('news/', 'News')}
-      </div><p class="tvnote">${ui('tvEn')}</p></div>
-    <div class="dsec"><h4>${ui('tvInfo')}</h4><div class="tvbox" id="tvInfo"></div></div>
-    <div class="dsec"><h4>${ui('tvTech')}</h4><div class="tvbox" id="tvTech"></div></div>
-    <div class="dsec"><h4>${ui('tvChart')}</h4><div class="tvbox" id="tvChart"></div><p class="tvnote">${ui('tvNote')}</p></div>`;
-  tvWidget($('#tvProfile'), 'symbol-profile', {symbol:c.tv, width:'100%', height:420, locale, colorTheme:theme, isTransparent:true});
-  tvWidget($('#tvFin'), 'financials', {symbol:c.tv, width:'100%', height:620, locale, colorTheme:theme, isTransparent:true, displayMode:'regular', largeChartUrl:''});
-  tvWidget($('#tvInfo'), 'symbol-info', {symbol:c.tv, width:'100%', locale, colorTheme:theme, isTransparent:true});
-  tvWidget($('#tvTech'), 'technical-analysis', {symbol:c.tv, interval:'1D', width:'100%', height:420, locale, colorTheme:theme, isTransparent:true, showIntervalTabs:true, displayMode:'single'});
-  tvWidget($('#tvChart'), 'mini-symbol-overview', {symbol:c.tv, width:'100%', height:240, locale, dateRange:'12M', colorTheme:theme, isTransparent:true, autosize:false});
+const legendHTML = items => `<div class="tlegend">${items.map(([cls, name]) => `<span><i class="${cls}"></i>${esc(name)}</span>`).join('')}</div>`;
+/* Donut of shares of a whole; parts = [[name, value 0–1, css color]]. */
+function donutSvg(parts, big, small){
+  const tot = parts.reduce((s, p) => s + p[1], 0) || 1, R = 56, r = 34, C = 66;
+  const pt = (rad, ang) => `${(C + rad * Math.cos(ang)).toFixed(2)},${(C + rad * Math.sin(ang)).toFixed(2)}`;
+  let a = -Math.PI / 2;
+  const sl = parts.filter(p => p[1] > 0).map(([name, v, col]) => {
+    const f = v / tot, b = a + f * 2 * Math.PI, tip = `${name}: ${Math.round(f * 100)}%`;
+    if (f >= .9999) return `<circle cx="${C}" cy="${C}" r="${(R + r) / 2}" fill="none" stroke="${col}" stroke-width="${R - r}" data-tip="${esc(tip)}"/>`;
+    const d = `M${pt(R, a)} A${R},${R} 0 ${f > .5 ? 1 : 0} 1 ${pt(R, b)} L${pt(r, b)} A${r},${r} 0 ${f > .5 ? 1 : 0} 0 ${pt(r, a)} Z`;
+    a = b; return `<path d="${d}" fill="${col}" stroke="var(--surface)" stroke-width="2" data-tip="${esc(tip)}"/>`;
+  }).join('');
+  return `<svg viewBox="0 0 132 132" role="img" aria-label="${esc(parts.map(p => p[0] + ' ' + Math.round(p[1] / tot * 100) + '%').join(', '))}">${sl}
+    <text x="${C}" y="${C - 1}" text-anchor="middle" font-size="16" font-weight="700" fill="var(--text)">${esc(big)}</text><text x="${C}" y="${C + 13}" text-anchor="middle" font-size="9" fill="var(--muted)">${esc(small)}</text></svg>`;
+}
+const finTile = (label, val, note, k) => `<div class="ai-tile"><span>${label}${k ? help(k) : ''}</span><b>${val}</b>${note ? `<em class="muted">${note}</em>` : ''}</div>`;
+function finKeyFacts(F){
+  const kf = F.keyFacts || {};
+  return `<div class="dsec"><h4>${ui('fKey')}</h4><div class="ai-tiles fin4">
+    ${finTile(ui('mcapH'), money(F.marketCap), '', 'f_mcap')}
+    ${finTile(ui('fDivY'), kf.dividendYield ? pctF(kf.dividendYield, 2) : '—', kf.dividendYield ? '' : ui('dNone'), 'f_divy')}
+    ${finTile(ui('fPE'), F.trailingPE == null ? '—' : F.trailingPE.toFixed(1) + '×', '', 'f_pe')}
+    ${finTile(ui('fEPS'), usd2(kf.eps), ui('fEPSd'), 'f_eps')}</div></div>`;
+}
+function finOwnership(F){
+  const o = F.own;
+  if (!o || (o.insiders == null && o.institutions == null)) return `<div class="dsec"><h4>${ui('fOwn')}</h4><p class="small muted">${ui('oNone')}</p></div>`;
+  let ins = Math.max(0, o.insiders || 0), inst = Math.max(0, o.institutions || 0);
+  if (ins + inst > 1){ const k = 1 / (ins + inst); ins *= k; inst *= k; }   // filings can add up to more than 100%
+  const parts = [[ui('oInst'), inst, 'var(--s1)'], [ui('oIns'), ins, 'var(--s2)'], [ui('oOther'), 1 - ins - inst, 'var(--s3)']];
+  const flt = o.float && o.shares && o.float <= o.shares * 1.02 ? o.float / o.shares : null;   // ADRs mix ADR and ordinary share counts: skip
+  const top = (o.top || []).filter(h => h && h.name), tmax = Math.max(...top.map(h => h.pct || 0), .0001);
+  return `<div class="dsec"><h4>${ui('fOwn')}${help('f_own')}</h4>
+    <div class="mixbody">${(b => donutSvg(parts, pctF(b[1], 0), b[0]))(parts.reduce((a, p) => p[1] > a[1] ? p : a))}
+      <div class="mixlegend">${parts.map(p => `<div><i style="background:${p[2]}"></i><span>${esc(p[0])}</span><b>${pctF(p[1])}</b></div>`).join('')}
+        ${flt != null ? `<div class="fltrow"><span>${ui('oFloat')}${help('f_float')}</span><b>${pctF(flt)}</b></div>` : ''}
+        ${o.instCount ? `<p class="small muted" style="margin-top:4px">${ui('oCount', Math.round(o.instCount).toLocaleString(LANG === 'th' ? 'th-TH' : 'en-US'))}</p>` : ''}</div></div>
+    ${top.length ? `<p class="ssub">${ui('oTop')}</p><div class="hbars">${top.map(h => `<span class="hn" title="${esc(h.name.trim())}">${esc(h.name.trim())}</span><span class="track"><i style="width:${(h.pct || 0) / tmax * 100}%;background:var(--s1)"></i></span><b>${pctF(h.pct, 2)}</b><em class="${h.chg > 0 ? 'up' : h.chg < 0 ? 'down' : ''}" title="${esc(ui('oChg'))}">${h.chg == null ? '' : Math.abs(h.chg) < .0005 ? '0%' : (h.chg > 0 ? '+' : '') + (h.chg * 100).toFixed(1) + '%'}</em>`).join('')}</div>
+      <p class="small muted" style="margin-top:4px">${esc(ui('oChg'))} · ${esc(top[0].date || '')}</p>` : ''}</div>`;
+}
+function finGrowth(t, F){
+  return `<div class="dsec"><div class="phead"><h4>${ui('trendsH')}</h4><div class="seg" id="trendSeg"><button data-trend="a" aria-pressed="${trendMode === 'a'}">${ui('annual')}</button><button data-trend="q" aria-pressed="${trendMode === 'q'}">${ui('quarterly')}</button></div></div>
+    <div id="trendBox">${trendCharts(t)}</div>
+    ${F.usdRate ? `<p class="small muted" style="margin-top:6px">${ui('usdNote', F.statementCurrency, F.usdRate.statements, fmtDate(window.FUND.fetchedAt))}${help('d_usd')}</p>` : ''}</div>`;
+}
+function finEarnings(F){
+  const E = F.earn, q = E && (E.q || []).filter(x => x && (x.eps != null || x.est != null || x.rev != null));
+  if (!E || (!q.length && !(E.next && (E.next.eps != null || E.next.rev != null)))) return `<div class="dsec"><h4>${ui('fEarn')}</h4><p class="small muted">${ui('eNone')}</p></div>`;
+  const nx = E.next || {}, hasNext = nx.eps != null || nx.rev != null;
+  const labs = [...q.map(x => fqLabel(x.q)), ...(hasNext ? [fqLabel(nx.q) || ui('eNext')] : [])];
+  const pad = a => hasNext ? [...a, null] : a;
+  const beat = q.filter(x => x.eps != null && x.est != null).map(x => x.eps >= x.est);
+  const epsC = gbars(labs, [{name:ui('eEpsRep'), cls:'s1', vals:pad(q.map(x => x.eps))}, {name:ui('eEpsEst'), cls:'s2', type:'dot', vals:[...q.map(x => x.est), ...(hasNext ? [nx.eps] : [])]}],
+    {fmt:usd2, h:140, label:ui('eEpsRep'), extra:i => { const x = q[i]; if (!x) return nx.eps != null && nx.epsLow != null ? ui('eRange', usd2(nx.epsLow), usd2(nx.epsHigh)) : ''; return [x.end ? x.end : '', x.eps != null && x.est ? `${ui('eSurprise')} ${((x.eps - x.est) / Math.abs(x.est) * 100).toFixed(1)}%` : ''].filter(Boolean).join(' · '); }});
+  const fy = (E.fy || []).filter(x => x.eps != null || x.rev != null);
+  const g = v => v == null ? '' : ` <span class="${v >= 0 ? 'up' : 'down'}">${v >= 0 ? '+' : ''}${(v * 100).toFixed(0)}%</span>`;
+  return `<div class="dsec"><h4>${ui('fEarn')}${help('f_surprise')}</h4>
+    ${nx.date ? `<div class="enext"><span>${ui('eNext')}</span><b>${fmtDate(nx.date)}</b><em>${nx.estimated ? ui('eEstDate') : ui('eConfirmed')}${nx.q ? ' · ' + ui('eQ', fqLabel(nx.q)) : ''}</em></div>` : ''}
+    ${beat.length ? `<p class="small" style="margin-top:8px">${ui('eBeat', beat.filter(Boolean).length, beat.length)}</p>` : ''}
+    ${legendHTML([['s1', ui('eEpsRep')], ['s2 dot', ui('eEpsEst')]])}${epsC}
+    ${fy.length ? `<p class="ssub">${ui('eFY')}</p><div class="peerwrap"><table class="peer"><thead><tr><th>${ui('eFYcol')}</th><th>EPS</th><th>${ui('eRev')}</th></tr></thead><tbody>
+      ${fy.map(x => `<tr><td>${esc(x.end || x.period)}</td><td>${usd2(x.eps)}${g(x.epsGrowth)}</td><td>${money(x.rev)}${g(x.revGrowth)}</td></tr>`).join('')}</tbody></table></div>` : ''}</div>`;
+}
+function finDividends(F){
+  const kf = F.keyFacts || {}, ev = (F.div || []).filter(d => Array.isArray(d) && d[1] > 0);
+  if (!ev.length && !kf.dividendRate) return `<div class="dsec"><h4>${ui('fDiv')}</h4><p class="small muted">${ui('dNone')}</p></div>`;
+  const yNow = new Date().getFullYear(), by = {};
+  ev.forEach(([d, v]) => { const y = +d.slice(0, 4); if (y > yNow - 5) by[y] = (by[y] || 0) + v; });   // the window's first year is cut off
+  const ys = Object.keys(by).map(Number).sort();
+  const c = ys.length ? gbars(ys.map(y => y === yNow ? `${y}*` : String(y)), [{name:ui('dByYear'), cls:'s1', vals:ys.map(y => by[y]), est:ys.map(y => y === yNow)}], {fmt:usd2, h:120, estWord:ui('dSoFar'), label:ui('dByYear')}) : '';
+  return `<div class="dsec"><h4>${ui('fDiv')}</h4><div class="ai-tiles">
+      ${finTile(ui('fDivY'), pctF(kf.dividendYield, 2), '', 'f_divy')}${finTile(ui('dRate'), usd2(kf.dividendRate), '')}${finTile(ui('dPayout'), pctF(kf.payoutRatio), '', 'f_payout')}</div>
+    ${kf.exDividendDate ? `<p class="small muted" style="margin-top:8px">${ui('dEx')}: ${fmtDate(kf.exDividendDate)}</p>` : ''}
+    ${c ? `<p class="ssub">${ui('dByYear')} <span class="muted">(USD${ys.includes(yNow) ? ` · * ${ui('dSoFar')}` : ''})</span></p>${c}` : ''}</div>`;
+}
+function finHealth(F){
+  const s = F.ser; if (!s || !s.t || !s.t.length) return '';
+  const labs = pointLabels(F), cov = gbars(labs, [{name:ui('hDebt'), cls:'s2', vals:s.debt || []}, {name:ui('hFcf'), cls:'s3', vals:s.fcf || []}, {name:ui('hCash'), cls:'s1', vals:s.cash || []}], {h:150, label:ui('hCover')});
+  const ca = lastVal(s.ca), cl = lastVal(s.cl);
+  const debt = lastVal(s.debt), cash = lastVal(s.cash), eq = lastVal(s.equity);
+  const chip = (label, v, k) => `<span class="fchip"><span>${label}${k ? help(k) : ''}</span><b>${v}</b></span>`;
+  return `<div class="dsec"><h4>${ui('fHealth')}</h4>
+    <div class="fchips">${chip(ui('hCR'), ca && cl ? (ca / cl).toFixed(2) + '×' : '—', 'f_cr')}${chip(ui('hDE'), debt != null && eq > 0 ? (debt / eq).toFixed(2) + '×' : '—', 'q_de')}${chip(ui('hNet'), cash != null && debt != null ? money(cash - debt) : '—')}</div>
+    ${cov ? `<p class="ssub">${ui('hCover')}</p>${legendHTML([['s2', ui('hDebt')], ['s3', ui('hFcf')], ['s1', ui('hCash')]])}${cov}` : ''}</div>`;
+}
+function renderFin(t){
+  const F = FSTOCKS()[t];
+  if (!F || F.error){ $('#dBody').innerHTML = `<div class="dsec"><p class="small muted">${ui('noFund')}</p></div>`; return; }
+  $('#dBody').innerHTML = finKeyFacts(F) + finOwnership(F) + finGrowth(t, F) + finEarnings(F) + finDividends(F) + finHealth(F) +
+    `<div class="dsec dfoot"><p class="small muted">${ui('finSrc', fmtDate(F.asOf || window.FUND.fetchedAt))}${F.stale ? ' · ' + esc(F.stale) : ''} · <a href="${TV_HOST}/symbols/${tvPath(t)}/financials-overview/" target="_blank" rel="noopener">${ui('finTV')} ↗</a></p></div>
+    <div class="dsec dgo"><button class="btn primary" data-gotab="ai">${ui('goAI')}</button><button class="btn" data-gotab="ov">← ${esc(STATIC.tab_ov[LANG === 'th' ? 1 : 0])}</button></div>`;
 }
 /* ----- Charts: minimal inline SVG. data-tip on any mark shows the shared tooltip. ----- */
 function spark(ser, labels, f, down){
@@ -2395,25 +2579,24 @@ function trendCharts(t){
     <div class="tlegend"><span><i class="s2 ln"></i>${ui('netMargin')}</span></div>${line}`;
 }
 const help = k => `<button type="button" class="qh" data-help="${k}" aria-label="${esc(ui('helpFor'))}">?</button>`;
-/* One block per number-based pillar: points bar, sparkline, latest value and slope for every sub-metric. */
+/* Body of a number-based pillar (inside its Scores row): points bar, sparkline, latest value and slope for every sub-metric. */
 function pillarBlock(t, p){
   const S = SC[t] || {}, F = FSTOCKS()[t], labs = pointLabels(F);
   const rows = SUB.filter(m => m.p === p.k).map(m => {
     const r = MV[t] && MV[t][m.k] || {}, pts = S.pts ? S.pts[m.k] : null;
     const bad = r.slope != null && (m.hi === 0 ? r.slope > 0 : r.slope < 0);
-    const val = m.calc === 'px' || m.calc === 'stab' ? (m.calc === 'stab' && r.avg != null ? 'σ ' : '') + fmtV(m.f, r.avg) : fmtV(m.f, r.last);
-    const sub = m.calc === 'px' || m.calc === 'stab' ? '' : fmtSlope(m, r.slope);
+    const val = m.calc === 'stab' ? (r.avg != null ? 'σ ' : '') + fmtV(m.f, r.avg) : fmtV(m.f, r.last);
+    const sub = m.calc === 'stab' ? '' : fmtSlope(m, r.slope);
     return `<div class="srow"><span class="sn">${esc(mName(m.k))}${help(m.k)}</span>
-      <span class="sp">${m.s === 'r2' ? '' : spark(r.ser, r.lab || labs, m.calc === 'px' ? 'usd' : m.f, bad)}</span>
+      <span class="sp">${spark(r.ser, labs, m.f, bad)}</span>
       <span class="sv">${val}${sub ? `<em class="${bad ? 'dn' : 'up'}">${sub}</em>` : ''}</span>
       <span class="track"><i style="width:${pts == null ? 0 : pts / m.w * 100}%;background:${p.c}"></i></span><b>${pts == null ? '—' : Math.round(pts)}/${m.w}</b></div>`;
   }).join('');
-  return `<div class="dsec"><div class="phead"><h4>${esc(pName(p))}${help(p.k)}</h4><span class="pscore"><b>${S[p.k] == null ? '—' : S[p.k]}</b>/100</span><button class="linkbtn" data-dtable="${p.k}">${ui('data')}</button></div>
-    ${rows}<div class="dtable" id="dt-${p.k}" hidden></div></div>`;
+  return `<div class="shead">${help(p.k)}<span class="muted small">${S[p.k] == null ? '—' : S[p.k]}/100</span><button class="linkbtn" data-dtable="${p.k}">${ui('data')}</button></div>
+    ${rows}<div class="dtable" id="dt-${p.k}" hidden></div>`;
 }
 function dataTable(t, pk){
   const F = FSTOCKS()[t], ms = SUB.filter(m => m.p === pk);
-  if (pk === 'mom'){ const px = (F && F.price5y) || []; return { head:['Month', 'Price (USD)'], rows:px.map(p => [p[0], p[1]]) }; }
   const labs = pointLabels(F);
   return { head:['', ...ms.map(m => mName(m.k))], rows:labs.map((l, i) => [l, ...ms.map(m => { const v = MV[t][m.k] && MV[t][m.k].ser ? MV[t][m.k].ser[i] : null; return v == null ? '' : +v.toPrecision(6); })]) };
 }
@@ -2421,7 +2604,7 @@ function toggleDataTable(pk){
   const box = $('#dt-' + pk); if (!box) return;
   if (!box.hidden){ box.hidden = true; return; }
   const T = dataTable(openTicker, pk), m0 = SUB.find(m => m.p === pk);
-  const fmt = (j, v) => v === '' ? '—' : pk === 'mom' ? money(v) : fmtV(SUB.filter(m => m.p === pk)[j - 1].f, v);
+  const fmt = (j, v) => v === '' ? '—' : fmtV(SUB.filter(m => m.p === pk)[j - 1].f, v);
   box.innerHTML = `<div class="peerwrap"><table class="peer"><thead><tr>${T.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>
     ${T.rows.map(r => `<tr>${r.map((v, j) => `<td>${j ? fmt(j, v) : esc(v)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
     <button class="btn" data-copy="${pk}" style="margin-top:8px">${ui('copy')}</button>`;
@@ -2511,17 +2694,25 @@ function mixHTML(t){
 /* "What the company does": the plain-language profile (tools/profile.ps1: one model drafts, one revises, one checks the
    facts) when there is one, otherwise the short hand-written line in CO. Multi-layer companies get one part per layer. */
 function profileOf(t){ const P = window.PROFILES || {}, s = P[CO[t].lens]; return s && s.stocks && s.stocks[t] && s.stocks[t].en ? s.stocks[t] : null; }
+// Sources come as markdown links [name](https://...): shown as small links, everything else as plain text.
+const mdLinks = s => esc(s).replace(/\[([^\]]{1,80})\]\((https?:\/\/[^\s)]+)\)/g, (m, a, u) => `<a class="pfsrc" href="${u}" target="_blank" rel="noopener">${a}</a>`);
+/* "Role in the AI value chain": one row per sub-sector the stock sits in. The profile's own text for that layer
+   wins (used once per layer); otherwise the sub-sector's general description. */
+function roleHTML(t, x){
+  const own = {}; ((x && x.layers) || []).filter(l => l && l.text).forEach(l => { own[l.n] = l.text; });
+  const rows = (PRESENCE[t] || []).map(p => { const txt = own[p.n]; delete own[p.n];
+    return `<li><span class="lnb">L${p.n}</span><span><b>${L(p.s, 's')}</b> <span class="small muted">· ${L(p.L, 'name')}</span><br><span class="small">${txt ? mdLinks(txt) : L(p.s, 'what')}</span></span></li>`; }).join('');
+  const firstL = layersOf(t)[0];
+  return `<div class="pflay"><p class="ssub">${ui('role')}</p><ul>${rows}</ul>
+    ${firstL ? `<button class="linkbtn" data-layer="${firstL}" style="margin-top:4px">${ui('explain', firstL)}</button>` : ''}</div>`;
+}
 function doesHTML(t){
   const p = profileOf(t);
-  if (!p) return `<p>${esc(L(CO[t], 'does'))}</p>`;
-  const x = LANG === 'th' && p.th && p.th.oneLine ? p.th : p.en;
-  // Sources come as markdown links [name](https://...): shown as small links, everything else as plain text.
-  const md = s => esc(s).replace(/\[([^\]]{1,80})\]\((https?:\/\/[^\s)]+)\)/g, (m, a, u) => `<a class="pfsrc" href="${u}" target="_blank" rel="noopener">${a}</a>`);
+  if (!p) return `<p>${esc(L(CO[t], 'does'))}</p>${roleHTML(t, null)}`;
+  const x = LANG === 'th' && p.th && p.th.oneLine ? p.th : p.en, md = mdLinks;
   const row = (k, v, pre) => v ? `<div class="pfrow"><span>${ui(k)}</span><p>${pre || ''}${md(v)}</p></div>` : '';
   const lv = (ui('pfLevel') || {})[p.aiLevel];
-  const lays = layersOf(t).length > 1 ? (x.layers || []).filter(l => l && l.text).sort((a, b) => a.n - b.n) : [];
-  const layHTML = lays.length ? `<div class="pflay"><b class="small">${ui('pfLayers')}</b><ul>${lays.map(l => { const Ly = LAYERS.find(y => y.n === l.n);
-    return `<li><span class="lnb">L${l.n}</span><span><b>${Ly ? esc(L(Ly, 'short')) : ''}</b><br><span class="small">${md(l.text)}</span></span></li>`; }).join('')}</ul></div>` : '';
+  const layHTML = roleHTML(t, x);
   const by = p.by || {}, steps = [[by.draft, 'pfDraft'], [by.revise, 'pfRevise'], [by.check, 'pfCheck']].filter(s => s[0]).map(s => `${ui(s[1])} ${esc(prettyModel(s[0]))}`).join(', ');
   const iss = (p.issues || []).filter(Boolean);
   return `<p class="pfone">${md(x.oneLine)}</p>
@@ -2529,39 +2720,45 @@ function doesHTML(t){
     ${layHTML}
     <p class="small muted pfby">${ui('pfBy', steps + (p.checked ? '' : ' · ' + ui('pfNotChecked')), p.at ? fmtDate(p.at) : '')}${iss.length ? ` · <span title="${esc(iss.join('\n'))}" style="text-decoration:underline dotted;cursor:help">${ui('pfIssues', iss.length)}</span>` : ''}</p>`;
 }
+/* Market cap and its rank in the stock's sector (the peer-table group) and on the whole map. */
+function mcapHTML(t){
+  const F = FSTOCKS(), v = F[t] && F[t].marketCap;
+  if (v == null) return `<div class="dsec mcap"><div><span class="mcl">${ui('mcapH')}</span><b>—</b></div><span class="small muted">${ui('mcapNone')}</span></div>`;
+  const lens = CO[t].lens, rk = list => { const xs = list.filter(x => F[x] && F[x].marketCap != null).sort((a, b) => F[b].marketCap - F[a].marketCap); return [xs.indexOf(t) + 1, xs.length]; };
+  const [r, n] = rk(TICKERS.filter(x => CO[x].lens === lens)), [ra, na] = rk(TICKERS);
+  return `<div class="dsec mcap"><div><span class="mcl">${ui('mcapH')}${help('f_mcap')}</span><b>${money(v)}</b></div>
+    <div class="mcr"><b>${ui('mcapRank', r, n, esc(L(SECTOR[lens], 's')))}</b><span class="small muted">${ui('mcapAll', ra, na)}</span></div></div>`;
+}
+/* Scores: Overall, then one row per pillar that opens to show how it is built. Open rows stay open across re-renders. */
+const openScore = {};
+function scoresHTML(t){
+  const c = CO[t], S = SC[t] || {}, tid = tierOf(t), A = (window.AI_ANALYSIS || {})[t], T = A && (A[LANG] || A.en);
+  const body = {
+    moat:() => `<div class="shead">${help('moat')}<span class="badge b-${tid}">${tierName(tid)}</span><span class="muted small">${score(t)}/100</span></div>
+      <p class="small" style="margin-top:6px">${esc(L(c, 'moat'))}</p>
+      ${panelHTML(t, 'm', MOAT_PARTS, c.m, tierVar(tid), 'moat')}${c.note ? `<div class="caveat">${L(c, 'note')}</div>` : ''}`,
+    opp:() => c.o ? `<div class="shead">${help('opp')}<span class="muted small">${oppScore(t)}/100</span></div>
+      ${panelHTML(t, 'o', OPP_PARTS, c.o, 'var(--t2)', 'opp')}
+      ${T && T.opportunityCheck ? `<div class="ocheck"><b class="small">${ui('oppCheckH')}</b> <span class="small muted">(${esc(modelName(A.model))}, ${fmtDate(A.generatedAt)})</span><p class="small">${esc(T.opportunityCheck)}</p></div>` : ''}` : `<p class="small muted">—</p>`,
+    growth:() => pillarBlock(t, PILLARS.find(p => p.k === 'growth')),
+    quality:() => pillarBlock(t, PILLARS.find(p => p.k === 'quality'))
+  };
+  const ov = S.overall;
+  return `<div class="dsec"><h4>${ui('scoresH')}</h4>
+    <div class="ovtile"><span>${esc(pName(COMPOSITES[0]))}${help('overall')}</span><b>${ov == null ? '—' : ov}</b>${partMark(S.part && S.part.overall)}<span class="badge b-${tid}">${tierName(tid)}</span></div>
+    <p class="small muted" style="margin:8px 0 4px">${ui('scoresTap')}</p>
+    ${PILLARS.map(p => { const v = S[p.k]; return `<details class="sdet" data-p="${p.k}"${openScore[p.k] ? ' open' : ''}>
+      <summary><span class="sn">${esc(pName(p))}</span><span class="track"><i style="width:${v || 0}%;background:${p.c}"></i></span><b>${v == null ? '—' : v}</b></summary>
+      <div class="sbody">${body[p.k]()}</div></details>`; }).join('')}</div>`;
+}
 function renderOverview(t){
-  const c = CO[t], tid = tierOf(t), sc = score(t), S = SC[t] || {}, firstL = layersOf(t)[0], F = FSTOCKS()[t];
-  const parts = (list, arr, color, pre) => `<div class="compbars">${list.map((p, i) => `<span>${L(p, 'n')}${help(pre + '_' + p.k)}</span><span class="track"><i style="width:${arr[i] * 5}%;background:${color}"></i></span><b>${arr[i]}/20</b>`).join('')}</div>`;
-  const comp = c2 => `<div class="${c2.k === 'overall' ? 'main' : ''}"><span>${esc(pName(c2))}${help(c2.k)}</span><b>${S[c2.k] == null ? '—' : S[c2.k]}</b>${partMark(S.part && S.part[c2.k])}</div>`;
-  const news = newsItems({tk:t}).slice(0, 8);
+  const c = CO[t];
   $('#dBody').innerHTML = `
+    ${mcapHTML(t)}
     <div class="dsec"><h4>${ui('does')}</h4>${doesHTML(t)}${c.listing ? `<p class="small muted" style="margin-top:6px">${L(c, 'listing')}</p>` : ''}${mixHTML(t)}</div>
-    <div class="dsec"><h4>${ui('scoresH')}</h4>
-      <div class="spanel">${COMPOSITES.map(comp).join('')}</div>
-      ${PILLARS.map(p => { const v = S[p.k]; return `<div class="prow"><span>${esc(pName(p))}${help(p.k)}</span><span class="track"><i style="width:${v || 0}%;background:${p.c}"></i></span><b>${v == null ? '—' : v}</b></div>`; }).join('')}
-    </div>
-    <div class="dsec"><div class="phead"><h4>${ui('trendsH')}</h4><div class="seg" id="trendSeg"><button data-trend="a" aria-pressed="${trendMode === 'a'}">${ui('annual')}</button><button data-trend="q" aria-pressed="${trendMode === 'q'}">${ui('quarterly')}</button></div></div>
-      <div id="trendBox">${trendCharts(t)}</div>
-      ${F && F.usdRate ? `<p class="small muted" style="margin-top:6px">${ui('usdNote', F.statementCurrency, F.usdRate.statements, fmtDate(window.FUND.fetchedAt))}${help('d_usd')}</p>` : ''}</div>
-    ${PILLARS.filter(p => p.scope).map(p => pillarBlock(t, p)).join('')}
-    <div class="dsec"><h4>${ui('moatH')}${help('moat')}</h4>
-      <div class="bigscore"><b style="color:${tierVar(tid)}">${sc}</b><span class="muted">/ 100</span><span class="badge b-${tid}">${tierName(tid)}</span></div>
-      <p style="margin-top:8px">${esc(L(c, 'moat'))}</p>
-      ${parts(MOAT_PARTS, c.m, tierVar(tid), 'moat')}
-      ${panelHTML(t, 'm')}
-      ${c.note ? `<div class="caveat">${L(c, 'note')}</div>` : ''}
-    </div>
-    ${c.o ? `<div class="dsec"><h4>${ui('oppH')}${help('opp')}</h4>
-      <div class="bigscore"><b style="color:var(--t2)">${oppScore(t)}</b><span class="muted">/ 100</span></div>
-      ${parts(OPP_PARTS, c.o, 'var(--t2)', 'opp')}${panelHTML(t, 'o')}</div>` : ''}
-    <div class="dsec"><h4>${ui('role')}</h4><ul>
-      ${(PRESENCE[t] || []).map(p => `<li><span class="lnb">L${p.n}</span><span><b>${L(p.s, 's')}</b> <span class="small muted">· ${L(p.L, 'name')}</span><br><span class="small">${L(p.s, 'what')}</span></span></li>`).join('')}
-    </ul><button class="linkbtn" data-layer="${firstL}" style="margin-top:6px">${ui('explain', firstL)}</button></div>
+    ${scoresHTML(t)}
     ${peerTable(t)}
-    <div class="dsec"><h4>${ui('newsH')}</h4>
-      ${news.length ? `<div class="nlist">${news.map(it => newsItemHTML(it, true)).join('')}</div>` : `<p class="small muted">${ui('nNoneTk')}</p>`}
-    </div>
-    <div class="dsec dgo"><button class="btn primary" data-gotab="ai">${ui('goAI')}</button><button class="btn" data-gotab="tv">${ui('goTV')}</button></div>`;
+    <div class="dsec dgo"><button class="btn primary" data-gotab="fin">${ui('goFin')}</button><button class="btn" data-gotab="ai">${ui('goAI')}</button></div>`;
 }
 
 /* ----- Help center: one side panel, content from glossary.js (window.GLOSSARY, window.GLOSSARY_CATS) ----- */
@@ -2599,7 +2796,7 @@ function openHelp(key){
     ${(gT(e, 'interp') || []).length ? `<h4>${ui('interp')}</h4><ul class="hl">${gT(e, 'interp').map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
     ${gT(e, 'use') ? `<h4>${ui('onPage')}</h4><p>${esc(gT(e, 'use'))}</p>` : ''}
     ${gT(e, 'takeaway') ? `<div class="takeaway-k"><b>${ui('takeaway')}</b> ${esc(gT(e, 'takeaway'))}</div>` : ''}
-    ${r && m ? `<div class="hstock"><b>${lab(openTicker)}</b> ${spark(r.ser, r.lab || pointLabels(FSTOCKS()[openTicker]), m.calc === 'px' ? 'usd' : m.f, false)} ${m.calc === 'px' ? fmtV(m.f, r.avg) : fmtV(m.f, r.last)} ${fmtSlope(m, r.slope)}</div>` : ''}
+    ${r && m ? `<div class="hstock"><b>${lab(openTicker)}</b> ${spark(r.ser, pointLabels(FSTOCKS()[openTicker]), m.f, false)} ${fmtV(m.f, m.calc === 'stab' ? r.avg : r.last)} ${fmtSlope(m, r.slope)}</div>` : ''}
     ${(e.related || []).filter(k => G()[k]).length ? `<h4>${ui('related')}</h4><div class="chips">${e.related.filter(k => G()[k]).map(k => `<button class="chip" data-help="${k}">${esc(gT(G()[k], 'title'))}</button>`).join('')}</div>` : ''}
     <div class="hnav">${i > 0 ? `<button class="btn" data-help="${same[i - 1]}">← ${esc(gT(G()[same[i - 1]], 'title'))}</button>` : '<span></span>'}${i < same.length - 1 ? `<button class="btn" data-help="${same[i + 1]}">${esc(gT(G()[same[i + 1]], 'title'))} →</button>` : ''}</div>`;
   $('#helpB').scrollTop = 0;
@@ -2628,7 +2825,7 @@ function closeHelp(){ const el = $('#help'); if (!el || !el.classList.contains('
 function setTab(tab){
   activeTab = tab; store.set('air.dtab', tab);
   $$('.dtabs button').forEach(b => b.setAttribute('aria-selected', b.dataset.tab === tab));
-  if (tab === 'tv') renderTV(openTicker); else if (tab === 'ai') renderAI(openTicker); else renderOverview(openTicker);
+  if (tab === 'fin') renderFin(openTicker); else if (tab === 'ai') renderAI(openTicker); else renderOverview(openTicker);
   $('#dBody').scrollTop = 0;
 }
 function renderDrawerHead(){
@@ -2720,6 +2917,8 @@ $('#rankHead').addEventListener('click', e => {
   renderRank();
 });
 $('.dtabs').addEventListener('click', e => { const b = e.target.closest('button[data-tab]'); if (b && openTicker) setTab(b.dataset.tab); });
+// 'toggle' does not bubble: listen in the capture phase to remember which score rows are open.
+$('#dBody').addEventListener('toggle', e => { const d = e.target; if (d.matches && d.matches('details.sdet')) openScore[d.dataset.p] = d.open; }, true);
 $('#dClose').addEventListener('click', closeDrawer);
 $('#scrim').addEventListener('click', closeDrawer);
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && !closeHelp() && !closeSide()) closeDrawer(); });
@@ -2744,7 +2943,6 @@ document.addEventListener('click', e => {
   $('#themeBtn').addEventListener('click', () => {
     const next = isDark() ? 'light' : 'dark';
     document.documentElement.setAttribute('data-theme', next); store.set('air.theme', next);
-    if (openTicker && activeTab === 'tv') renderTV(openTicker);
   });
 })();
 /* =====================================================================
@@ -2802,6 +3000,13 @@ const AIUI = {
     tech:'Technical overview', fund:'Business & AI value chain', news:'News factors', caution:'Caution', opp:'Opportunity',
     risks:'Risks', summary:'Summary', sources:'Sources', ask:'Ask the AI chat about this stock',
     pros:'Pros', cons:'Cons', oppCheck:'AI opportunity check',
+    snapH:'Before you buy', sTrend:'Trend', sMom:'Momentum', sPos:'Price position', sVol:'Volume',
+    trendV:(a, n) => a === n ? `Above all ${n} EMAs: uptrend` : a === 0 ? `Below all ${n} EMAs: downtrend` : `Above ${a} of ${n} EMAs: mixed`,
+    posV:v => v >= 85 ? 'Near the 52-week high' : v <= 15 ? 'Near the 52-week low' : v >= 50 ? 'Upper half of the 52-week range' : 'Lower half of the 52-week range',
+    lvl:{good:'Supportive', mid:'Mixed', bad:'Weak', info:'For context'},
+    rangeH:'52-week range', whyNow:'Why now', whyWait:'Why wait',
+    newsH2:'Good news and bad news', goodN:'Good news', badN:'Bad news', mixedN:'Mixed', noGood:'No good news in the latest layer updates.', noBad:'No bad news in the latest layer updates.',
+    newsSrc:'From the layer news updates (last two weeks).', aiNews:'News factors from the AI analysis', bullBear:'Bull case vs bear case', details:'Details',
     running:'The AI is working on it. This usually takes 2–5 minutes; you can keep browsing.', failed:'Update failed:',
     queued:'Queued: up to 3 stocks are analyzed at a time. It will start automatically.',
     cost:(m, e) => `Model ${m}${e ? ' · effort ' + e : ''}`,
@@ -2862,6 +3067,13 @@ const AIUI = {
     tech:'ภาพรวมทางเทคนิค', fund:'ธุรกิจและบทบาทในห่วงโซ่ AI', news:'ปัจจัยจากข่าวสาร', caution:'ข้อควรระวัง', opp:'โอกาส',
     risks:'ความเสี่ยง', summary:'สรุป', sources:'ข่าวประกอบ', ask:'ถาม AI แชทเกี่ยวกับหุ้นตัวนี้',
     pros:'ข้อดี', cons:'ข้อเสีย', oppCheck:'ประเมินโอกาสจาก AI',
+    snapH:'ก่อนตัดสินใจซื้อ', sTrend:'แนวโน้ม', sMom:'โมเมนตัม', sPos:'ตำแหน่งราคา', sVol:'วอลุ่ม',
+    trendV:(a, n) => a === n ? `อยู่เหนือ EMA ทั้ง ${n} เส้น: ขาขึ้น` : a === 0 ? `อยู่ใต้ EMA ทั้ง ${n} เส้น: ขาลง` : `อยู่เหนือ EMA ${a} จาก ${n} เส้น: ยังไม่ชัด`,
+    posV:v => v >= 85 ? 'ใกล้จุดสูงสุด 52 สัปดาห์' : v <= 15 ? 'ใกล้จุดต่ำสุด 52 สัปดาห์' : v >= 50 ? 'ครึ่งบนของช่วง 52 สัปดาห์' : 'ครึ่งล่างของช่วง 52 สัปดาห์',
+    lvl:{good:'หนุน', mid:'ผสม', bad:'อ่อนแอ', info:'ข้อมูลประกอบ'},
+    rangeH:'ช่วงราคา 52 สัปดาห์', whyNow:'เหตุผลที่น่าสนใจตอนนี้', whyWait:'เหตุผลที่ควรรอ',
+    newsH2:'ข่าวดีและข่าวร้าย', goodN:'ข่าวดี', badN:'ข่าวร้าย', mixedN:'ผสม', noGood:'ยังไม่มีข่าวดีในการอัปเดตข่าวรายชั้นล่าสุด', noBad:'ยังไม่มีข่าวร้ายในการอัปเดตข่าวรายชั้นล่าสุด',
+    newsSrc:'จากการอัปเดตข่าวรายชั้น (สองสัปดาห์ล่าสุด)', aiNews:'ปัจจัยจากข่าวในบทวิเคราะห์ AI', bullBear:'มุมมองขาขึ้นและขาลง', details:'รายละเอียด',
     running:'AI กำลังวิเคราะห์ ใช้เวลาประมาณ 2–5 นาที ระหว่างนี้ใช้งานหน้าอื่นได้ตามปกติ', failed:'อัปเดตไม่สำเร็จ:',
     queued:'อยู่ในคิว: วิเคราะห์พร้อมกันได้ครั้งละ 3 ตัว ระบบจะเริ่มให้อัตโนมัติ',
     cost:(m, e) => `โมเดล ${m}${e ? ' · effort ' + e : ''}`,
@@ -2930,6 +3142,47 @@ function sparkSvg(ind){
   </svg>`;
 }
 
+/* Quick read of the indicators for the "Before you buy" strip. lvl good / mid / bad / info (info = context, not a signal). */
+function aiSignals(I){
+  const out = [], p = I.price;
+  const emas = [I.ema50, I.ema100, I.ema200].filter(v => v != null);
+  if (p != null && emas.length){ const a = emas.filter(v => p >= v).length; out.push({k:'sTrend', lvl:a === emas.length ? 'good' : a === 0 ? 'bad' : 'mid', v:aiT('trendV', a, emas.length), h:'i_ema'}); }
+  if (I.rsi14 != null){
+    const r = I.rsi14, m = I.macd ? I.macd.hist : null;
+    const lvl = r > 70 || r < 30 ? 'mid' : r >= 50 && (m == null || m > 0) ? 'good' : r < 50 && (m == null || m < 0) ? 'bad' : 'mid';
+    out.push({k:'sMom', lvl, v:`RSI ${r.toFixed(0)} · ${aiT('rsiZ', r)}${m == null ? '' : ' · ' + aiT('macdZ', m)}`, h:'i_rsi'});
+  }
+  if (p != null && I.high52w != null && I.low52w != null && I.high52w !== I.low52w){
+    const r52 = (p - I.low52w) / (I.high52w - I.low52w) * 100, bb = I.bb && I.bb.upper !== I.bb.lower ? (p - I.bb.lower) / (I.bb.upper - I.bb.lower) * 100 : null;
+    out.push({k:'sPos', lvl:'info', v:aiT('posV', r52) + (bb == null ? '' : ' · ' + aiT('bbZ', bb)), h:'i_52w'});
+  }
+  if (I.volume != null && I.avgVolume20){ const vr = I.volume / I.avgVolume20; out.push({k:'sVol', lvl:'info', v:`${vr.toFixed(2)}× · ${aiT('volZ', vr)}`, h:'i_vol'}); }
+  return out;
+}
+const SIG_ICON = {good:'▲', mid:'◆', bad:'▼', info:'●'};
+/* 52-week range bar with the price and the three EMAs marked. */
+function rangeBar(I){
+  const lo = I.low52w, hi = I.high52w, cur = I.currency;
+  if (lo == null || hi == null || hi === lo || I.price == null) return '';
+  const pos = v => Math.max(0, Math.min(100, (v - lo) / (hi - lo) * 100));
+  // sorted by position; every second label sits one row higher so close EMAs do not overlap
+  const ticks = [[50, I.ema50], [100, I.ema100], [200, I.ema200]].filter(x => x[1] != null && x[1] >= lo && x[1] <= hi).sort((a, b) => a[1] - b[1]);
+  return `<div class="rbar"><div class="rb-h small"><span>${aiT('rangeH')}${help('i_52w')}</span><b>${fmtNum(I.price, cur)}</b></div>
+    <div class="rb-track">${ticks.map(([n, v], i) => `<i class="rb-ema${i % 2 ? ' alt' : ''}" style="left:${pos(v)}%" data-tip="EMA ${n}: ${esc(fmtNum(v, cur))}"><span>EMA ${n}</span></i>`).join('')}<i class="rb-px" style="left:${pos(I.price)}%" data-tip="${esc(aiT('price') + ': ' + fmtNum(I.price, cur))}"></i></div>
+    <div class="rb-ends small muted"><span>${fmtNum(lo, cur)}</span><span>${fmtNum(hi, cur)}</span></div></div>`;
+}
+const newsLine = it => { const title = LANG === 'th' ? (it.title_th || it.title_en) : it.title_en, why = LANG === 'th' ? (it.why_th || it.why_en) : it.why_en;
+  return `<article class="nitem"><div class="nmeta"><span>${esc(it.date || '')}</span>${it.publisher ? `<span>· ${esc(it.publisher)}</span>` : ''}</div>
+    <a class="ntitle" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(title || it.url)}</a>${why ? `<p class="nwhy">${esc(why)}</p>` : ''}</article>`; };
+function aiNewsHTML(t, T){
+  const items = newsItems({tk:t}), good = items.filter(x => x.impact === 'positive').slice(0, 6), bad = items.filter(x => x.impact === 'negative').slice(0, 6), mixed = items.filter(x => x.impact !== 'positive' && x.impact !== 'negative').slice(0, 4);
+  const col = (cls, title, list, none) => `<div class="${cls}"><b>${title} <span class="cnt">${list.length}</span></b>${list.length ? list.map(newsLine).join('') : `<p class="small muted">${none}</p>`}</div>`;
+  const aiN = T && T.news && T.news.length ? `<details class="adet"><summary>${aiT('aiNews')}</summary><ul class="ai-list">${T.news.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details>` : '';
+  return `<div class="dsec"><h4>${aiT('newsH2')}</h4>
+    <div class="ai-co gnews">${col('o', aiT('goodN'), good, aiT('noGood'))}${col('c', aiT('badN'), bad, aiT('noBad'))}</div>
+    ${mixed.length ? `<div class="mixedn"><b class="small">${aiT('mixedN')} <span class="cnt">${mixed.length}</span></b>${mixed.map(newsLine).join('')}</div>` : ''}
+    <p class="small muted" style="margin-top:8px">${aiT('newsSrc')}</p>${aiN}</div>`;
+}
 function renderAI(t){
   const A = (window.AI_ANALYSIS || {})[t], job = JOBS[t], running = job && isActive(job), queued = job && job.state === 'queued';
   const canRun = BACKEND && BACKEND.ok;
@@ -2939,7 +3192,7 @@ function renderAI(t){
     (canRun && !BACKEND.loggedIn ? `<div class="ai-err">${aiT('notLogged')}</div>` : '');
   if (!A){
     $('#dBody').innerHTML = `<div class="ai-empty"><b>${aiT('noData', lab(t))}</b><p>${aiT('disclaimer')}</p>${runBtn(aiT('gen'))}${status}
-      ${canRun ? '' : `<div class="ai-hint">${aiT('cliHint', t)}</div>`}</div>`;
+      ${canRun ? '' : `<div class="ai-hint">${aiT('cliHint', t)}</div>`}</div>` + aiNewsHTML(t, null);
     return;
   }
   const T = A[LANG] || A.en, I = A.indicators || {}, cur = I.currency;
@@ -2955,25 +3208,14 @@ function renderAI(t){
   const list = arr => (arr && arr.length) ? `<ul class="ai-list">${arr.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '';
   const paras = s => String(s || '').split(/\n{2,}/).map(p => `<p class="ai-text">${esc(p)}</p>`).join('');
   const srcs = (A.sources || []).filter(s => safeUrl(s.url));
-  // Older analyses have no pros/cons: fall back to opportunity / caution + risks.
-  const pros = (T.pros && T.pros.length) ? T.pros : [T.opportunity].filter(Boolean);
-  const hasCons = !!(T.cons && T.cons.length);
+  // Older analyses have no pros/cons: fall back to opportunity / caution + risks, and then skip "Why now / Why wait" (same text).
+  const hasPros = !!(T.pros && T.pros.length), hasCons = !!(T.cons && T.cons.length);
+  const pros = hasPros ? T.pros : [T.opportunity].filter(Boolean);
   const cons = hasCons ? T.cons : [T.caution, ...(T.risks || [])].filter(Boolean);
-  $('#dBody').innerHTML = `
-    <div class="dsec">
-      <div class="ai-meta"><span class="when">${aiT('analyzedAt')} ${fmtWhen(A.generatedAt)}</span>${runBtn(aiT('update'))}</div>
-      <div class="ai-badges"><span class="badge b-model">${esc(modelName(A.model))}</span><span class="badge ${stCls}">${aiT('stance')[A.stance] || esc(A.stance)}</span><span class="badge ${thCls}">${aiT('thesis')[A.thesis] || esc(A.thesis)}</span></div>
-      ${status}
-      ${days >= 7 ? `<div class="caveat">${aiT('stale', days)}</div>` : ''}
-      ${canRun ? '' : `<div class="ai-hint">${aiT('cliHint', t)}</div>`}
-      <h3 class="ai-head" style="margin-top:12px">${esc(T.headline || '')}</h3>
-    </div>
-    <div class="dsec"><h4>${aiT('summary')}</h4>${paras(T.summary)}
-      <div style="margin-top:12px"><button class="btn" data-ai-ask="${t}">${aiT('ask')}</button></div></div>
-    <div class="dsec"><div class="ai-co"><div class="o"><b>${aiT('pros')}</b>${list(pros)}</div><div class="c"><b>${aiT('cons')}</b>${list(cons)}</div></div></div>
-    ${T.opportunityCheck ? `<div class="dsec"><h4>${aiT('oppCheck')}</h4>${paras(T.opportunityCheck)}</div>` : ''}
-    <div class="dsec"><h4>${aiT('ind')} · ${aiT('asOf', esc(I.asOf || ''))}</h4>
-      <div class="ai-tiles">
+  const sig = aiSignals(I);
+  const det = (title, inner) => inner ? `<details class="adet"><summary>${title}</summary><div class="adet-b">${inner}</div></details>` : '';
+  const techInner = `<p class="small muted">${aiT('asOf', esc(I.asOf || ''))}</p>
+      <div class="ai-tiles" style="margin-top:6px">
         ${tile(aiT('price'), fmtNum(I.price, cur), I.changePct == null ? '' : (I.changePct > 0 ? '+' : '') + I.changePct.toFixed(2) + '%', cls(I.changePct), 'i_price')}
         ${tile(aiT('rsi'), I.rsi14 == null ? '—' : I.rsi14.toFixed(1), I.rsi14 == null ? '' : aiT('rsiZ', I.rsi14), I.rsi14 < 30 || I.rsi14 > 70 ? 'flat' : I.rsi14 >= 50 ? 'up' : 'down', 'i_rsi')}
         ${tile(aiT('macd'), I.macd ? fmtNum(I.macd.hist) : '—', I.macd ? aiT('macdZ', I.macd.hist) : '', I.macd ? cls(I.macd.hist) : '', 'i_macd')}
@@ -2984,13 +3226,32 @@ function renderAI(t){
       <div class="small muted" style="margin-top:8px">EMA 50 / 100 / 200${help('i_ema')}</div><div class="ai-emas">${ema(50, I.ema50)}${ema(100, I.ema100)}${ema(200, I.ema200)}</div>
       ${I.bb ? `<p class="small muted" style="margin-top:6px">Bollinger 20/2: ${fmtNum(I.bb.lower, cur)} · ${fmtNum(I.bb.middle, cur)} · ${fmtNum(I.bb.upper, cur)} &nbsp;·&nbsp; MACD ${fmtNum(I.macd && I.macd.macd)} / signal ${fmtNum(I.macd && I.macd.signal)}</p>` : ''}
       <div class="ai-spark">${sparkSvg(I)}<div class="lg"><span><i style="background:var(--accent)"></i>${aiT('close')}</span><span><i style="background:var(--warn)"></i>${aiT('ema50')}</span><span>${aiT('chart')}</span></div></div>
+      ${paras(T.technical)}`;
+  $('#dBody').innerHTML = `
+    <div class="dsec">
+      <div class="ai-meta"><span class="when">${aiT('analyzedAt')} ${fmtWhen(A.generatedAt)}</span>${runBtn(aiT('update'))}</div>
+      <div class="ai-badges"><span class="badge b-model">${esc(modelName(A.model))}</span><span class="badge ${stCls}">${aiT('stance')[A.stance] || esc(A.stance)}</span><span class="badge ${thCls}">${aiT('thesis')[A.thesis] || esc(A.thesis)}</span></div>
+      ${status}
+      ${days >= 7 ? `<div class="caveat">${aiT('stale', days)}</div>` : ''}
+      ${canRun ? '' : `<div class="ai-hint">${aiT('cliHint', t)}</div>`}
+      <h3 class="ai-head" style="margin-top:12px">${esc(T.headline || '')}</h3>
+      ${paras(T.summary)}
+      <div style="margin-top:10px"><button class="btn" data-ai-ask="${t}">${aiT('ask')}</button></div>
     </div>
-    <div class="dsec"><h4>${aiT('tech')}</h4>${paras(T.technical)}</div>
-    ${T.fundamental ? `<div class="dsec"><h4>${aiT('fund')}</h4>${paras(T.fundamental)}</div>` : ''}
-    ${T.news && T.news.length ? `<div class="dsec"><h4>${aiT('news')}</h4>${list(T.news)}</div>` : ''}
-    ${hasCons && T.risks && T.risks.length ? `<div class="dsec"><h4>${aiT('risks')}</h4>${list(T.risks)}</div>` : ''}
-    ${srcs.length ? `<div class="dsec"><h4>${aiT('sources')}</h4><ul class="ai-src">${srcs.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title || s.url)}</a> <span class="pub">${esc([s.publisher, s.date].filter(Boolean).join(' · '))}</span></li>`).join('')}</ul></div>` : ''}
-    <div class="dsec"><p class="ai-disc" style="margin-top:0">${aiT('disclaimer')}</p><p class="small muted" style="margin-top:6px">${aiT('cost', esc(modelName(A.model)), esc(A.effort || ''))}</p></div>`;
+    <div class="dsec"><h4>${aiT('snapH')}</h4>
+      ${sig.length ? `<div class="sigs">${sig.map(s => `<div class="sig sig-${s.lvl}"><span class="sk">${aiT(s.k)}${help(s.h)}</span><b><i aria-hidden="true">${SIG_ICON[s.lvl]}</i> ${esc(aiT('lvl')[s.lvl])}</b><em>${esc(s.v)}</em></div>`).join('')}</div>` : ''}
+      ${rangeBar(I)}
+      ${hasPros && (T.opportunity || T.caution) ? `<div class="ai-co" style="margin-top:12px"><div class="o"><b>${aiT('whyNow')}</b><p>${esc(T.opportunity || '')}</p></div><div class="c"><b>${aiT('whyWait')}</b><p>${esc(T.caution || '')}</p></div></div>` : ''}
+    </div>
+    ${aiNewsHTML(t, T)}
+    <div class="dsec"><h4>${aiT('bullBear')}</h4><div class="ai-co"><div class="o"><b>${aiT('pros')}</b>${list(pros)}</div><div class="c"><b>${aiT('cons')}</b>${list(cons)}</div></div></div>
+    <div class="dsec"><h4>${aiT('details')}</h4>
+      ${det(aiT('tech'), techInner)}
+      ${det(aiT('fund'), T.fundamental ? paras(T.fundamental) : '')}
+      ${det(aiT('risks'), hasCons && T.risks && T.risks.length ? list(T.risks) : '')}
+      ${det(aiT('sources'), srcs.length ? `<ul class="ai-src">${srcs.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title || s.url)}</a> <span class="pub">${esc([s.publisher, s.date].filter(Boolean).join(' · '))}</span></li>`).join('')}</ul>` : '')}
+    </div>
+    <div class="dsec dfoot"><p class="ai-disc" style="margin-top:0">${aiT('disclaimer')}</p><p class="small muted" style="margin-top:6px">${aiT('cost', esc(modelName(A.model)), esc(A.effort || ''))}</p></div>`;
 }
 
 function reloadScript(name){
@@ -3295,16 +3556,19 @@ function mdLite(src){
 }
 
 function chatContext(t){
-  const sc = x => { const S = SC[x] || {}; return ['overall','price','moat','opp','growth','quality','value','mom'].map(k => `${k} ${S[k] == null ? '-' : S[k]}`).join(', '); };
-  const scoreNote = 'Scores are 0-100 percentile ranks among the stocks on this page (moat and opportunity are judged sub-score sums); overall = the business: average of moat, opportunity, growth, quality; price = average of valuation, momentum (shown separately).';
+  const sc = x => { const S = SC[x] || {}; return ['overall','moat','opp','growth','quality'].map(k => `${k} ${S[k] == null ? '-' : S[k]}`).join(', '); };
+  const scoreNote = 'Scores are 0-100 percentile ranks among the stocks on this page (moat and opportunity are judged sub-score sums); overall = the business: average of moat, opportunity, growth, quality. The share price is not scored.';
   if (!t || !CO[t]) return `The user is on the AI Value Chain Map (tabs: Value chain, Companies, Scores, News). ${scoreNote}\nCompanies (ticker: scores): ${TICKERS.map(x => `${lab(x)} [${sc(x)}]`).join('; ')}.`;
   const c = CO[t], A = (window.AI_ANALYSIS || {})[t];
   const mx = mixOf(t), mxs = mx && mx.seg.length ? mixShares(mx.seg) : null;
   let s = `Viewing: ${lab(t)} (${c.name}, ${c.tv})\nBusiness: ${c.does}\n` + (mxs ? `Revenue mix ${mx.fy}: ${mx.seg.map(x => `${x[0]} ${x[2]}%`).join(', ')} (AI-driven ${mxs.ai}%, partly AI ${mxs.part}%)\n` : '') + `Moat thesis: ${c.moat}\nMoat score: ${score(t)}/100, tier "${L(TIERS.find(x => x.id === tierOf(t)), 'n')}"; parts ${MOAT_PARTS.map((p, i) => `${p.n} ${c.m[i]}/20`).join(', ')}` +
     (c.o ? `\nAI opportunity: ${oppScore(t)}/100; parts ${OPP_PARTS.map((p, i) => `${p.n} ${c.o[i]}/20`).join(', ')}` : '') +
     `\nPage scores: ${sc(t)}. ${scoreNote}\nValue-chain layers: ${(PRESENCE[t] || []).map(p => `L${p.n} ${p.s.s}`).join('; ')}`;
-  const tm = SUB.map(m => { const r = MV[t] && MV[t][m.k]; return r ? `${m.n} ${fmtV(m.f, m.calc === 'px' ? r.avg : r.last)}${r.slope != null ? ' (trend ' + fmtSlope(m, r.slope) + ')' : ''} = ${SC[t].pts[m.k] == null ? '-' : Math.round(SC[t].pts[m.k])}/${m.w} pts` : null; }).filter(Boolean);
-  if (tm.length) s += `\nTrend metrics (USD, 4 fiscal years + TTM; momentum = 12-1 month): ${tm.join('; ')}`;
+  const tm = SUB.map(m => { const r = MV[t] && MV[t][m.k]; return r ? `${m.n} ${fmtV(m.f, m.calc === 'stab' ? r.avg : r.last)}${r.slope != null ? ' (trend ' + fmtSlope(m, r.slope) + ')' : ''} = ${SC[t].pts[m.k] == null ? '-' : Math.round(SC[t].pts[m.k])}/${m.w} pts` : null; }).filter(Boolean);
+  if (tm.length) s += `\nTrend metrics (USD, 4 fiscal years + TTM): ${tm.join('; ')}`;
+  const F = FSTOCKS()[t], kf = F && F.keyFacts;
+  if (F && kf) s += `\nKey facts (USD): market cap ${money(F.marketCap)}, P/E TTM ${F.trailingPE == null ? '-' : F.trailingPE.toFixed(1)}, EPS TTM ${kf.eps == null ? '-' : kf.eps}, dividend yield ${kf.dividendYield ? (kf.dividendYield * 100).toFixed(2) + '%' : 'none'}` +
+    (F.earn && F.earn.next && F.earn.next.date ? `, next earnings ${F.earn.next.date}${F.earn.next.estimated ? ' (estimated)' : ''}` : '');
   layersOf(t).forEach(n => { const N = (window.AI_NEWS || {})['L' + n]; if (N && N.brief) s += `\nLayer ${n} news brief (${N.generatedAt}): ${N.brief.en}`; });
   const nw = newsItems({tk:t}).slice(0, 6);
   if (nw.length) s += `\nRecent news on the page for ${lab(t)}:\n` + nw.map(it => `- ${it.date} ${it.title_en} (${it.url})`).join('\n');
