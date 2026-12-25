@@ -2,85 +2,47 @@
     "ticker":  "LSCC",
     "name":  "Lattice Semiconductor",
     "symbol":  "NASDAQ:LSCC",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:43:09Z",
+    "generatedAt":  "2026-12-25T14:59:48Z",
     "costUsd":  null,
+    "durationSec":  234,
+    "tokens":  null,
     "stance":  "bullish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NASDAQ:LSCC",
                        "yahoo":  "LSCC",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:40:15Z",
-                       "price":  136.75,
-                       "open":  137.34,
-                       "high":  145.87,
-                       "low":  135.87,
-                       "volume":  3581500,
-                       "avgVolume20":  3583650,
-                       "changePct":  -1.92,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T14:55:59Z",
+                       "price":  185.4,
+                       "open":  182.67,
+                       "high":  188.25,
+                       "low":  181.01,
+                       "volume":  1663500,
+                       "avgVolume20":  5221570,
+                       "changePct":  0.82,
                        "historyDays":  501,
-                       "ema50":  118.02,
-                       "ema100":  117.84,
-                       "ema200":  113.06,
+                       "ema50":  137.08,
+                       "ema100":  128.22,
+                       "ema200":  118.88,
                        "bb":  {
-                                  "upper":  149.96,
-                                  "middle":  119.31,
-                                  "lower":  88.67
+                                  "upper":  204.53,
+                                  "middle":  152.42,
+                                  "lower":  100.31
                               },
                        "macd":  {
-                                    "macd":  8.06,
-                                    "signal":  5.08,
-                                    "hist":  2.98
+                                    "macd":  19.04,
+                                    "signal":  15.7,
+                                    "hist":  3.34
                                 },
-                       "rsi14":  61.33,
-                       "high52w":  157.01,
-                       "low52w":  71.27,
+                       "rsi14":  74.7,
+                       "high52w":  190.79,
+                       "low52w":  73.43,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         144.61
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         143.93
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         144.2
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         138.76
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         146.78
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         152.96
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         146.3
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         136.53
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         137.31
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         130.6
-                                     ],
                                      [
                                          "2026-07-08",
                                          132.48
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          136.75
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         149.03
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         153.72
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         157.19
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         170.5
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         181.36
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         185.09
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         190.08
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         187.38
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         183.9
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         185.4
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          131.8,
-                                          132.28,
-                                          132.74,
-                                          132.98,
-                                          133.52,
-                                          134.28,
-                                          134.75,
-                                          134.82,
-                                          134.92,
-                                          134.75,
                                           134.66,
                                           134.85,
                                           134.96,
@@ -642,129 +634,141 @@
                                           115.44,
                                           116.36,
                                           117.26,
-                                          118.02
+                                          118.02,
+                                          119.24,
+                                          120.59,
+                                          122.03,
+                                          123.93,
+                                          126.18,
+                                          128.49,
+                                          130.91,
+                                          133.12,
+                                          135.11,
+                                          137.08
                                       ]
                    },
     "en":  {
-               "caution":  "Rapid share appreciation—up roughly 92% from the $71.27 52-week low—leaves LSCC trading at over 30x forward earnings with high volatility. Q3 2026 GAAP net income was only $11.2 million ($0.08 EPS) versus $0.72 non-GAAP due to AMI acquisition amortization and stock-based compensation, alongside debt and share dilution from the $1.65 billion deal. Any pause in hyperscaler AI server capex or slower post-quantum procurement could trigger sharp pullbacks toward $118–$119 support.",
+               "caution":  "At $185.40, LSCC sits well above the Wall Street consensus average target (~$163–$166) and carries a rich valuation after rallying over 150% from its $73.43 52-week low. Short-term technicals show an overbought RSI 14 of 74.7 on thin pre-holiday volume (1.66M vs 5.22M 20-day average), raising pullback risk. Execution and debt integration from the $1.65B AMI deal (including a $950M term loan), plus Rule 10b5-1 insider sales by a director and SVP in December 2026, warrant close monitoring.",
                "cons":  [
-                            "GAAP EPS was just $0.08 in Q3 2026 versus $0.72 non-GAAP due to acquisition amortization and equity costs.",
-                            "The $1.65 billion AMI buyout added debt and share dilution while introducing multi-quarter integration risk.",
-                            "Valuation above 30x forward earnings leaves little room for error if AI server capex slows.",
-                            "The Dec 3 surge (~16%) was policy-headline driven, and federal PQC procurement timelines can slip."
+                            "RSI 14 at 74.7 signals overbought conditions, while Dec 24 volume was only 32% of the 20-day average.",
+                            "Trading at $185.40 sits above the ~$163–$166 average analyst target, leaving little margin for error.",
+                            "The $1.65B AMI deal added ~$950M in new debt and ~5.2M shares, raising integration and dilution risk.",
+                            "Planned December 2026 Rule 10b5-1 stock sales by insiders occurred near 52-week highs."
                         ],
-               "fundamental":  "Lattice occupies a high-margin niche supplying small, low-power FPGAs for server power sequencing, hardware root-of-trust security, and edge control. On Nov 2, 2026, it posted record Q3 2026 revenue of $291.0 million (+118% YoY), 70.9% non-GAAP gross margin, and $0.72 non-GAAP EPS, while guiding Q4 revenue to $325–$345 million and 72% gross margin. Compute and Communications surged 132% YoY to $171.9 million on AI data-center server demand, and Industrial and Embedded rebounded 35% YoY to $80.0 million. The $1.65 billion AMI acquisition (closed July 27, 2026) added $39.1 million in partial-quarter revenue, pairing server BIOS/BMC firmware with Lattice FPGAs to deepen its AI server control moat.",
-               "headline":  "AI Server Surge and NSA Quantum Push Lift Lattice",
+               "fundamental":  "Lattice designs low-power FPGAs (reprogrammable chips) for server control, security, and edge AI, and closed its $1.65B acquisition of platform-firmware leader AMI on July 27, 2026. That deal reshaped the business from FY2025\u0027s $523.3M (64% Communications \u0026 Computing, 30% Industrial \u0026 Automotive, 6% Consumer—already more compute-heavy than the page\u0027s old 55/35/10 estimate) into a full hardware-plus-firmware control plane for AI servers. In Q3 2026 (ended Oct 3), revenue surged 118% YoY to $291.0M (Compute \u0026 Communications $171.9M, Industrial \u0026 Embedded $80.0M, AMI $39.1M), non-GAAP EPS hit $0.72, and non-GAAP gross margin reached 70.9%. Management guided Q4 2026 revenue to $325M–$345M at ~72% gross margin, with orders extending into 2028.",
+               "headline":  "AI server surge and NSA post-quantum push lift LSCC near highs",
                "news":  [
-                            "On Nov 2, 2026, Lattice reported record Q3 2026 revenue of $291.0 million (+118% YoY) and $0.72 non-GAAP EPS, beating consensus. Management guided Q4 2026 revenue to $325–$345 million and projected at least 60% revenue growth for 2027.",
-                            "On Nov 10, 2026, Lattice and NXP launched the Lattice NXP PCIe Companion solution pairing Nexus FPGAs with NXP\u0027s i.MX 95 processor for industrial automation and robotics. The joint design targets hardware-rooted security compliant with EU CRA and CNSA 2.0 standards.",
-                            "On Dec 2, 2026, the U.S. NSA issued an advisory urging national security system operators to accelerate post-quantum cryptography migration ahead of the Jan 1, 2027 deadline. LSCC jumped roughly 16% on Dec 3 as investors priced in demand for its PQC-ready MachXO5-NX and Mach-N2 FPGAs.",
-                            "Following Q3 results in early November 2026, analysts raised price targets—including Stifel to $175 and Deutsche Bank to $150—while maintaining a consensus Buy. On Dec 2, Director Mark Edwin Jensen sold 4,193 shares at $122.00 just prior to the NSA-driven rally."
+                            "On Nov 2, 2026, Lattice reported record Q3 2026 revenue of $291.0M (+118% YoY) and non-GAAP EPS of $0.72, beating consensus, and guided Q4 2026 revenue to $325M–$345M with ~72% gross margin.",
+                            "On Dec 2, 2026, the NSA issued Advisory PP-26-4956 urging National Security Systems to accelerate post-quantum cryptography adoption; LSCC gapped up ~16%–18% on Dec 3 because its CNSA 2.0-ready FPGAs provide hardware roots of trust.",
+                            "On Nov 10, 2026, Lattice and NXP launched the PCIe Companion solution pairing NXP\u0027s i.MX 95 processors with Lattice Nexus FPGAs for industrial automation, robotics, and edge AI.",
+                            "In December 2026, BofA Securities upgraded LSCC from Underperform to Neutral (target $125 to $158 on Dec 14), Needham lifted its target to $175 (Dec 15), and Jefferies raised its Buy target to $215 (Dec 18), while insiders executed Rule 10b5-1 sales."
                         ],
-               "opportunity":  "Lattice is evolving from a standalone companion-chip vendor into a full pre-boot control and security stack for AI data centers. Combining low-power FPGAs with AMI\u0027s server firmware doubles its serviceable addressable market to $12 billion and supports management\u0027s outlook for at least 60% revenue growth in 2027. Meanwhile, the Dec 2 NSA post-quantum directive ahead of the Jan 1, 2027 federal procurement deadline creates a multi-year upgrade cycle for Lattice\u0027s CNSA 2.0-ready MachXO5-NX and Mach-N2 chips.",
-               "opportunityCheck":  "The page\u0027s AI revenue exposure score looks too low and should be moved up. Compute and Communications jumped 132% YoY in Q3 2026 to $171.9 million on AI server demand, while the AMI acquisition adds server firmware across hyperscalers. Bottleneck and pricing power also appear slightly conservative given 70.9% non-GAAP gross margins and hardware-ready post-quantum security ahead of the Jan 1, 2027 federal deadline. Market growth, competitive position, and optionality look broadly fair.",
+               "opportunity":  "If AI data center buildouts and post-quantum security retrofits both accelerate into 2027, Lattice\u0027s combined FPGA and AMI firmware stack gives it higher dollar content per server and sticky switching costs. Management flagged at least 60% revenue growth potential heading into 2027 with backlog reaching 2028, alongside a recovering Industrial \u0026 Embedded segment (+35% YoY in Q3 2026). Key technical support zones sit near the Bollinger middle band at $152.42 and the EMA 50 at $137.08, with immediate resistance at the $190.79 52-week high.",
+               "opportunityCheck":  "The page\u0027s current AI-opportunity scores look noticeably understated after 2026\u0027s transformation. I would raise AI revenue exposure meaningfully because Q3 2026 revenue more than doubled year-over-year on AI server demand, with Compute \u0026 Communications at 59% and AMI adding data center firmware. Bottleneck and pricing power also deserves an upward revision given 70.9% non-GAAP gross margin (guided to 72% in Q4) and stickier hardware-plus-firmware lock-in. Optionality warrants a modest bump following the December 2, 2026 NSA post-quantum mandate, which opens a fresh CNSA 2.0 upgrade cycle for Lattice\u0027s control FPGAs.",
                "pros":  [
-                            "Q3 2026 revenue jumped 118% YoY to $291.0 million, with Q4 guided to $325–$345 million and 72% non-GAAP gross margin.",
-                            "Compute and Communications grew 132% YoY to $171.9 million on rising AI data-center server attach rates.",
-                            "Dec 2 NSA post-quantum advisory highlights Lattice\u0027s CNSA 2.0-ready MachXO5-NX and Mach-N2 security FPGAs ahead of the Jan 1, 2027 deadline.",
-                            "The July 27 AMI acquisition pairs server BIOS/BMC firmware with Lattice FPGAs, doubling addressable market to $12 billion."
+                            "Q3 2026 revenue jumped 118% YoY to $291.0M, with Q4 guided even higher to $325M–$345M.",
+                            "Non-GAAP gross margin reached 70.9% in Q3 2026 and is guided to 72% (±1%) in Q4.",
+                            "NSA Advisory PP-26-4956 (Dec 2, 2026) created a direct catalyst for CNSA 2.0 post-quantum FPGAs.",
+                            "The July 27, 2026 AMI acquisition adds sticky server firmware and raises content per AI rack.",
+                            "Jefferies ($215), Rosenblatt ($200), and Baird ($195) lifted targets sharply on 2027 visibility."
                         ],
                "risks":  [
-                             "Hyperscaler AI server capex digestion or inventory corrections hitting Compute and Communications growth.",
-                             "Execution and margin integration risks from absorbing the $1.65 billion AMI firmware business and servicing new debt.",
-                             "Competitive encroachment from larger FPGA rivals (AMD/Xilinx, Altera) or custom server control ASICs.",
-                             "Slower-than-expected enterprise and government adoption of post-quantum cryptography hardware upgrades."
+                             "Valuation compression if 2027 AI server spending or post-quantum procurement slows below lofty expectations.",
+                             "Short-term technical pullback risk given overbought RSI 14 (74.7) and thin Dec 24 trading volume.",
+                             "Debt servicing and execution risks from integrating the $1.65B AMI acquisition ($950M term loan).",
+                             "Competition from larger FPGA/security rivals (AMD/Xilinx, Altera, Microchip) and custom ASICs in data centers."
                          ],
-               "summary":  "Lattice Semiconductor (LSCC) closed at $136.75 on Dec 10, 2026, down 1.92% on average volume after an early-December rally. Two catalysts drove recent momentum: record Q3 2026 revenue of $291.0 million (+118% YoY) reported on Nov 2 with Q4 guidance of $325–$345 million, and a Dec 2 NSA advisory urging immediate post-quantum cryptography upgrades that sparked a ~16% surge on Dec 3. Paired with the July 27 AMI firmware acquisition, LSCC\u0027s low-power FPGA moat in AI server control is intact, though rich valuation and integration execution warrant patience.",
-               "technical":  "LSCC\u0027s technical picture as of Dec 10, 2026 is bullish despite a 1.92% daily pullback to $136.75. Price sits well above all three trend lines—EMA 50 ($118.02), EMA 100 ($117.84), and EMA 200 ($113.06), which are 50-, 100-, and 200-day exponential moving averages—in bullish order, with EMA 50 just crossing above EMA 100. Momentum confirms the uptrend: MACD (a moving-average momentum gauge) stands at 8.06 versus its 5.08 signal line, leaving a +2.98 positive histogram, while RSI 14 (a 0–100 momentum gauge where over 70 is overbought) sits at 61.33, firm without being stretched. In Bollinger Bands (a volatility envelope around the 20-day average), price trades in the upper half between the $119.31 middle band and $149.96 upper band, and at 76% of its $71.27–$157.01 52-week range. Daily volume of 3.58 million matched the 20-day average, showing orderly profit-taking after touching $145.87 intraday. Support sits near $118–$119; resistance sits at $145.87, $149.96, and $157.01."
+               "summary":  "Lattice Semiconductor (LSCC) closed at $185.40 on Dec 24, 2026, just below its $190.79 52-week high. Two major catalysts drove the rally: record Q3 2026 revenue of $291.0M (+118% YoY) reported Nov 2 alongside the newly integrated AMI firmware business, and the Dec 2 NSA post-quantum advisory (PP-26-4956) favoring Lattice\u0027s CNSA 2.0 security chips. Momentum is strongly bullish, though an overbought RSI 14 of 74.7 and light holiday volume warrant patience. The long-term low-power FPGA moat thesis remains intact and strengthened.",
+               "technical":  "Based on 501 trading days as of Dec 24, 2026, LSCC is in a strong uptrend. At $185.40, the price sits well above all three exponential moving averages—EMA 50 ($137.08), EMA 100 ($128.22), and EMA 200 ($118.88)—which are stacked in bullish order, though the stock is stretched ~35% above its 50-day line. Momentum confirms the advance: MACD (12/26/9, a trend-following momentum line) sits at 19.04 above its 15.70 signal line with a positive histogram of 3.34. However, RSI 14 (a 0–100 momentum gauge where over 70 is overbought) reads 74.7, signaling stretched short-term conditions. Within the Bollinger Bands (20/2, volatility boundaries around the 20-day mean), LSCC trades in the upper half between the middle band ($152.42) and upper band ($204.53), with wide bands ($100.31 lower) reflecting sharp recent swings. It sits less than 3% below the $190.79 52-week high ($73.43 low), which marks nearby resistance; support sits near $152.42 and $137.08. Notably, Dec 24 volume was 1.66M shares versus the 5.22M 20-day average—weak confirmation typical of thin pre-holiday trading."
            },
     "th":  {
-               "caution":  "ราคาหุ้นที่พุ่งขึ้นราว 92% จากจุดต่ำสุดในรอบ 52 สัปดาห์ที่ $71.27 ทำให้ LSCC ซื้อขายที่ Forward P/E เกิน 30 เท่าและมีความผันผวนสูง กำไรสุทธิแบบ GAAP ใน Q3 2026 อยู่ที่เพียง $11.2 ล้าน ($0.08 ต่อหุ้น) เทียบกับ Non-GAAP ที่ $0.72 จากค่าตัดจำหน่ายดีล AMI และค่าใช้จ่ายหุ้นพนักงาน พร้อมภาระหนี้และ Dilution จากดีลมูลค่า $1.65 พันล้าน หากงบลงทุนเซิร์ฟเวอร์ AI ชะลอตัวหรือการจัดซื้อ PQC ล่าช้า ราคาอาจย่อตัวแรงสู่แนวรับ $118–$119 ได้",
+               "caution":  "ที่ราคา $185.40 หุ้น LSCC ซื้อขายสูงกว่าเป้าราคาเฉลี่ยของนักวิเคราะห์ (~$163–$166) และมีมูลค่าหุ้นค่อนข้างตึงตัวหลังพุ่งขึ้นกว่า 150% จากจุดต่ำสุดรอบ 52 สัปดาห์ที่ $73.43 ด้านเทคนิคระยะสั้น RSI 14 ที่ 74.7 บ่งชี้ภาวะซื้อมากเกินไปบนวอลุ่มเบาบางช่วงก่อนวันหยุด (1.66 ล้านหุ้น เทียบค่าเฉลี่ย 5.22 ล้านหุ้น) ทำให้มีความเสี่ยงย่อตัว นอกจากนี้ยังควรติดตามความเสี่ยงการรวมกิจการและหนี้สินจากดีล AMI มูลค่า $1.65 พันล้าน (รวมเงินกู้ $950 ล้าน) รวมถึงการขายหุ้นตามแผน Rule 10b5-1 ของผู้บริหารและกรรมการในเดือนธันวาคม 2026",
                "cons":  [
-                            "กำไรแบบ GAAP ใน Q3 2026 อยู่ที่เพียง $0.08 ต่อหุ้น เทียบกับ Non-GAAP ที่ $0.72 จากค่าตัดจำหน่ายดีล AMI และค่าใช้จ่ายหุ้นพนักงาน",
-                            "การซื้อ AMI มูลค่า $1.65 พันล้านเพิ่มทั้งภาระหนี้ การเพิ่มทุน และความเสี่ยงในการควบรวมธุรกิจหลายไตรมาส",
-                            "มูลค่าหุ้นที่ Forward P/E เกิน 30 เท่ามีส่วนเผื่อความปลอดภัยน้อย หากงบลงทุนเซิร์ฟเวอร์ AI ของ Hyperscaler ชะลอตัว",
-                            "การพุ่งขึ้นราว 16% ในวันที่ 3 ธ.ค. มาจากข่าวเชิงนโยบาย ซึ่งกรอบเวลาการจัดซื้อด้าน PQC ของภาครัฐอาจเลื่อนได้"
+                            "RSI 14 ที่ระดับ 74.7 สะท้อนภาวะซื้อมากเกินไป ขณะที่วอลุ่มวันที่ 24 ธ.ค. อยู่ที่เพียง 32% ของค่าเฉลี่ย 20 วัน",
+                            "ราคา $185.40 อยู่สูงกว่าเป้าราคาเฉลี่ยนักวิเคราะห์ (~$163–$166) ทำให้มีพื้นที่เผื่อความผิดพลาดน้อย",
+                            "ดีล AMI มูลค่า $1.65 พันล้านเพิ่มภาระหนี้ราว $950 ล้าน และหุ้นเพิ่มอีก ~5.2 ล้านหุ้น สร้างความเสี่ยงด้านการรวมกิจการและไดลูชัน",
+                            "มีการขายหุ้นของผู้บริหารและกรรมการตามแผน Rule 10b5-1 ในเดือนธันวาคม 2026 ใกล้ระดับสูงสุดรอบ 52 สัปดาห์"
                         ],
-               "fundamental":  "Lattice ครองตลาดเฉพาะทางที่อัตรากำไรสูงด้วยชิป FPGA ขนาดเล็กกินไฟต่ำสำหรับควบคุมระบบไฟและระบบความปลอดภัยระดับฮาร์ดแวร์ในเซิร์ฟเวอร์ เมื่อวันที่ 2 พ.ย. 2026 บริษัทเผยรายได้ Q3 2026 สูงสุดเป็นประวัติการณ์ที่ $291.0 ล้าน (+118% YoY) อัตรากำไรขั้นต้น Non-GAAP 70.9% และกำไรต่อหุ้น Non-GAAP $0.72 พร้อมคาดการณ์รายได้ Q4 ที่ $325–$345 ล้าน และอัตรากำไรขั้นต้น 72% กลุ่ม Compute and Communications โตแรง 132% YoY เป็น $171.9 ล้านจากความต้องการเซิร์ฟเวอร์ AI ส่วน Industrial and Embedded ฟื้นตัว 35% YoY เป็น $80.0 ล้าน ขณะที่ดีลซื้อ AMI มูลค่า $1.65 พันล้าน (ปิดดีล 27 ก.ค. 2026) สร้างรายได้บางส่วนในไตรมาสแรก $39.1 ล้าน เสริมความแข็งแกร่งให้คูเมืองด้านระบบควบคุมเซิร์ฟเวอร์ AI",
-               "headline":  "เซิร์ฟเวอร์ AI โตแรงและคำเตือนควอนตัมของ NSA ดันหุ้น Lattice พุ่ง",
+               "fundamental":  "Lattice ออกแบบชิป FPGA พลังงานต่ำที่โปรแกรมซ้ำได้ สำหรับควบคุมและรักษาความปลอดภัยในเซิร์ฟเวอร์ รวมถึง Edge AI และได้ปิดดีลเข้าซื้อ AMI ผู้นำด้านเฟิร์มแวร์แพลตฟอร์มมูลค่า $1.65 พันล้านเมื่อวันที่ 27 ก.ค. 2026 ทำให้โครงสร้างรายได้เปลี่ยนไปอย่างมากจากปี FY2025 ($523.3 ล้าน: Communications \u0026 Computing 64%, Industrial \u0026 Automotive 30%, Consumer 6% ซึ่งเดิมหน้าเว็บประเมินต่ำไปที่ 55/35/10) ในไตรมาส Q3 2026 (สิ้นสุด 3 ต.ค.) รายได้พุ่ง 118% YoY แตะ $291.0 ล้าน (Compute \u0026 Communications $171.9 ล้าน, Industrial \u0026 Embedded $80.0 ล้าน, AMI $39.1 ล้าน) กำไรต่อหุ้น non-GAAP อยู่ที่ $0.72 และอัตรากำไรขั้นต้น non-GAAP สูงถึง 70.9% ผู้บริหารคาดรายได้ Q4 2026 ที่ $325–$345 ล้าน และมาร์จิ้นราว 72% พร้อมคำสั่งซื้อยาวไปถึงปี 2028",
+               "headline":  "แรงหนุนเซิร์ฟเวอร์ AI และประกาศ NSA ดัน LSCC ใกล้จุดสูงสุด",
                "news":  [
-                            "วันที่ 2 พ.ย. 2026 Lattice รายงานรายได้ Q3 2026 สูงสุดเป็นประวัติการณ์ที่ $291.0 ล้าน (+118% YoY) และกำไรต่อหุ้น Non-GAAP $0.72 สูงกว่าตลาดคาด พร้อมประเมินรายได้ Q4 ที่ $325–$345 ล้าน และคาดรายได้ปี 2027 โตอย่างน้อย 60%",
-                            "วันที่ 10 พ.ย. 2026 Lattice และ NXP เปิดตัวโซลูชัน Lattice NXP PCIe Companion ผสาน FPGA ตระกูล Nexus กับโปรเซสเซอร์ i.MX 95 สำหรับระบบอัตโนมัติในโรงงานและหุ่นยนต์ โดยรองรับมาตรฐานความปลอดภัย EU CRA และ CNSA 2.0",
-                            "วันที่ 2 ธ.ค. 2026 หน่วยงานความมั่นคงสหรัฐฯ (NSA) ออกคำแนะนำให้ผู้ดูแลระบบความมั่นคงเร่งย้ายสู่การเข้ารหัสยุคหลังควอนตัม (PQC) ก่อนเส้นตาย 1 ม.ค. 2027 ส่งผลให้หุ้น LSCC พุ่งราว 16% ในวันที่ 3 ธ.ค. จากความพร้อมของชิป MachXO5-NX และ Mach-N2",
-                            "หลังงบ Q3 ต้นเดือน พ.ย. 2026 นักวิเคราะห์หลายรายปรับเพิ่มราคาเป้าหมาย เช่น Stifel เป็น $175 และ Deutsche Bank เป็น $150 โดยยังให้คำแนะนำเฉลี่ยเป็น Buy ขณะที่วันที่ 2 ธ.ค. กรรมการบริษัท Mark Edwin Jensen ขายหุ้น 4,193 หุ้นที่ราคา $122.00 ก่อนวันหุ้นพุ่ง"
+                            "เมื่อ 2 พ.ย. 2026 Lattice รายงานรายได้ Q3 2026 ทำสถิติ $291.0 ล้าน (+118% YoY) และ EPS non-GAAP $0.72 สูงกว่าคาด พร้อมให้เป้ารายได้ Q4 2026 ที่ $325–$345 ล้าน และอัตรากำไรขั้นต้นราว 72%",
+                            "เมื่อ 2 ธ.ค. 2026 NSA ออกคำแนะนำ PP-26-4956 เร่งให้ระบบความมั่นคงแห่งชาติเปลี่ยนผ่านสู่การเข้ารหัสหลังยุคควอนตัม หนุน LSCC กระโดดขึ้น ~16%–18% ในวันที่ 3 ธ.ค. เพราะ FPGA รองรับมาตรฐาน CNSA 2.0",
+                            "เมื่อ 10 พ.ย. 2026 Lattice และ NXP เปิดตัวโซลูชัน PCIe Companion ที่จับคู่โปรเซสเซอร์ i.MX 95 กับ Nexus FPGA สำหรับระบบอัตโนมัติในโรงงาน หุ่นยนต์ และ Edge AI",
+                            "ในเดือน ธ.ค. 2026 BofA Securities ปรับเพิ่มคำแนะนำ LSCC จาก Underperform เป็น Neutral (ปรับเป้าจาก $125 เป็น $158 วันที่ 14 ธ.ค.), Needham ปรับเป้าเป็น $175 (15 ธ.ค.) และ Jefferies ปรับเป้าเป็น $215 (18 ธ.ค.) ขณะที่มีการขายหุ้นตามแผน Rule 10b5-1 ของคนในบริษัท"
                         ],
-               "opportunity":  "Lattice กำลังยกระดับจากผู้ขายชิปเสริมเดี่ยวๆ สู่ผู้ให้บริการระบบควบคุมและความปลอดภัยก่อนเปิดเครื่องแบบครบวงจรสำหรับดาต้าเซ็นเตอร์ AI การผสาน FPGA กินไฟต่ำเข้ากับเฟิร์มแวร์เซิร์ฟเวอร์ของ AMI ขยายตลาดเป้าหมายเป็นสองเท่าสู่ $12 พันล้าน และหนุนเป้าหมายผู้บริหารที่คาดรายได้ปี 2027 โตอย่างน้อย 60% ขณะเดียวกันคำแนะนำ PQC ของ NSA เมื่อวันที่ 2 ธ.ค. ก่อนเส้นตายจัดซื้อภาครัฐ 1 ม.ค. 2027 สร้างรอบการอัปเกรดหลายปีให้ชิป MachXO5-NX และ Mach-N2 ที่รองรับมาตรฐาน CNSA 2.0",
-               "opportunityCheck":  "คะแนนสัดส่วนรายได้ AI บนหน้าเพจดูต่ำเกินไปและควรปรับขึ้น เพราะกลุ่ม Compute and Communications โตถึง 132% YoY ใน Q3 2026 เป็น $171.9 ล้านจากเซิร์ฟเวอร์ AI ขณะที่ดีล AMI ยังเพิ่มรายได้เฟิร์มแวร์เซิร์ฟเวอร์ในกลุ่ม Hyperscaler ด้านคอขวดและอำนาจกำหนดราคาก็ดูอนุรักษนิยมไปเล็กน้อยเมื่อเทียบกับอัตรากำไรขั้นต้น Non-GAAP ที่ 70.9% และความพร้อมด้านชิป PQC ก่อนเส้นตายภาครัฐ 1 ม.ค. 2027 ส่วนคะแนนการเติบโตของตลาด ตำแหน่งการแข่งขัน และโอกาสต่อยอดถือว่าสมเหตุสมผลแล้ว",
+               "opportunity":  "หากการลงทุนดาต้าเซ็นเตอร์ AI และการอัปเกรดระบบความปลอดภัยหลังยุคควอนตัมเร่งตัวต่อเนื่องในปี 2027 การรวมชิป FPGA เข้ากับเฟิร์มแวร์ AMI จะช่วยเพิ่มมูลค่าต่อเซิร์ฟเวอร์และสร้างต้นทุนการเปลี่ยนย้ายที่สูงขึ้น ผู้บริหารมองเห็นศักยภาพการเติบโตของรายได้ไม่น้อยกว่า 60% ในปี 2027 โดยมีแบ็กล็อกยาวถึงปี 2028 ควบคู่กับกลุ่ม Industrial \u0026 Embedded ที่เริ่มฟื้นตัว (+35% YoY ใน Q3 2026) ด้านเทคนิคมีแนวรับสำคัญใกล้เส้นกลาง Bollinger Band ที่ $152.42 และ EMA 50 ที่ $137.08 ส่วนแนวต้านแรกอยู่ที่จุดสูงสุดรอบ 52 สัปดาห์ $190.79",
+               "opportunityCheck":  "คะแนนโอกาส AI ปัจจุบันบนหน้าเว็บดูต่ำกว่าความเป็นจริงพอสมควรหลังการเปลี่ยนแปลงครั้งใหญ่ในปี 2026 ควรปรับเพิ่มด้านสัดส่วนรายได้ AI เพราะรายได้ Q3 2026 โตกว่าเท่าตัวจากดีมานด์เซิร์ฟเวอร์ AI โดยมี Compute \u0026 Communications คิดเป็น 59% และ AMI ช่วยเสริมฝั่งเฟิร์มแวร์ดาต้าเซ็นเตอร์ ด้านคอขวดและอำนาจตั้งราคาก็ควรขยับขึ้นเช่นกัน สะท้อนจากอัตรากำไรขั้นต้น non-GAAP ที่ 70.9% (คาด 72% ใน Q4) และความเหนียวแน่นของระบบฮาร์ดแวร์รวมเฟิร์มแวร์ ส่วนด้านโอกาสต่อยอดควรปรับเพิ่มเล็กน้อยจากคำสั่ง NSA เมื่อ 2 ธ.ค. 2026 ที่เปิดรอบอัปเกรด CNSA 2.0",
                "pros":  [
-                            "รายได้ Q3 2026 พุ่ง 118% YoY แตะ $291.0 ล้าน พร้อมคาดการณ์ Q4 ที่ $325–$345 ล้าน และอัตรากำไรขั้นต้น Non-GAAP 72%",
-                            "กลุ่ม Compute and Communications โต 132% YoY เป็น $171.9 ล้าน ตามการติดตั้งชิปในเซิร์ฟเวอร์ AI ที่เพิ่มขึ้น",
-                            "คำแนะนำ PQC ของ NSA วันที่ 2 ธ.ค. ตอกย้ำจุดแข็งชิป MachXO5-NX และ Mach-N2 ที่พร้อมรับเส้นตาย 1 ม.ค. 2027",
-                            "การซื้อ AMI เมื่อ 27 ก.ค. ผสานเฟิร์มแวร์เซิร์ฟเวอร์เข้ากับ FPGA ขยายตลาดเป้าหมายเป็นสองเท่าสู่ $12 พันล้าน"
+                            "รายได้ Q3 2026 พุ่ง 118% YoY แตะ $291.0 ล้าน และคาดการณ์ Q4 สูงขึ้นอีกที่ $325–$345 ล้าน",
+                            "อัตรากำไรขั้นต้น non-GAAP สูงถึง 70.9% ใน Q3 2026 และคาดแตะ 72% (±1%) ใน Q4",
+                            "คำแนะนำ NSA PP-26-4956 (2 ธ.ค. 2026) เป็นปัจจัยหนุนโดยตรงต่อชิป FPGA ที่รองรับ CNSA 2.0",
+                            "ดีลซื้อ AMI เมื่อ 27 ก.ค. 2026 ช่วยเสริมเฟิร์มแวร์เซิร์ฟเวอร์ที่เหนียวแน่นและเพิ่มมูลค่าต่อแร็ก AI",
+                            "Jefferies ($215), Rosenblatt ($200) และ Baird ($195) ปรับเพิ่มเป้าราคาแรงรับแนวโน้มปี 2027"
                         ],
                "risks":  [
-                             "การชะลอตัวของการลงทุนเซิร์ฟเวอร์ AI จากกลุ่ม Hyperscaler หรือการปรับลดสต็อกสินค้าที่อาจกระทบกลุ่ม Compute and Communications",
-                             "ความเสี่ยงในการควบรวมธุรกิจเฟิร์มแวร์ AMI มูลค่า $1.65 พันล้าน การรักษาอัตรากำไร และภาระหนี้ที่เพิ่มขึ้น",
-                             "การแข่งขันจากผู้ผลิต FPGA รายใหญ่กว่า (เช่น AMD/Xilinx, Altera) หรือการพัฒนาชิปควบคุมเซิร์ฟเวอร์แบบ ASIC เฉพาะทาง",
-                             "การนำระบบความปลอดภัยยุคหลังควอนตัม (PQC) ไปใช้งานจริงในภาคองค์กรและภาครัฐที่อาจล่าช้ากว่าที่ตลาดคาดหวัง"
+                             "ความเสี่ยงมูลค่าหุ้นถูกกดดันหากการใช้จ่ายเซิร์ฟเวอร์ AI หรือการจัดซื้อระบบป้องกันควอนตัมปี 2027 ช้ากว่าคาด",
+                             "ความเสี่ยงการย่อตัวระยะสั้นจากสัญญาณเทคนิค RSI 14 ที่เข้าเขตซื้อมากเกินไป (74.7) และวอลุ่มเบาบาง",
+                             "ความเสี่ยงด้านภาระหนี้และการรวมกิจการจากดีล AMI มูลค่า $1.65 พันล้าน (เงินกู้ $950 ล้าน)",
+                             "การแข่งขันจากผู้เล่น FPGA และความปลอดภัยรายใหญ่ (AMD/Xilinx, Altera, Microchip) รวมถึงชิป ASIC ในดาต้าเซ็นเตอร์"
                          ],
-               "summary":  "Lattice Semiconductor (LSCC) ปิดที่ $136.75 เมื่อวันที่ 10 ธ.ค. 2026 ลดลง 1.92% ด้วยปริมาณซื้อขายระดับค่าเฉลี่ยหลังปรับขึ้นแรงต้นเดือน ปัจจัยหนุนหลักมาจากรายได้ Q3 2026 สูงสุดเป็นประวัติการณ์ที่ $291.0 ล้าน (+118% YoY) ที่ประกาศเมื่อ 2 พ.ย. พร้อมคาดการณ์ Q4 ที่ $325–$345 ล้าน และคำเตือนของ NSA เมื่อ 2 ธ.ค. ให้เร่งอัปเกรดระบบเข้ารหัสหลังควอนตัม (PQC) จนหุ้นพุ่งราว 16% ในวันที่ 3 ธ.ค. เมื่อรวมกับดีลซื้อ AMI เมื่อ 27 ก.ค. คูเมืองธุรกิจ FPGA กินไฟต่ำในเซิร์ฟเวอร์ AI ยังแข็งแกร่ง แต่มูลค่าหุ้นที่สูงและความเสี่ยงจากการควบรวมยังต้องติดตามอย่างรอบคอบ",
-               "technical":  "ภาพเทคนิคของ LSCC ณ วันที่ 10 ธ.ค. 2026 อยู่ในทิศทางขาขึ้น (bullish) แม้จะย่อตัว 1.92% มาปิดที่ $136.75 ราคาหุ้นยืนเหนือเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โพเนนเชียลเพื่อดูแนวโน้มครบทั้ง 3 เส้น ได้แก่ EMA 50 ($118.02), EMA 100 ($117.84) และ EMA 200 ($113.06) โดยเรียงตัวในรูปแบบขาขึ้นและ EMA 50 เพิ่งตัดขึ้นเหนือ EMA 100 ด้านโมเมนตัมยังยืนยันแนวโน้มขาขึ้น โดย MACD (ตัวชี้วัดโมเมนตัมจากเส้นค่าเฉลี่ย) อยู่ที่ 8.06 เหนือเส้น Signal ที่ 5.08 ให้ค่า Histogram เป็นบวก +2.98 ส่วน RSI 14 (มาตรวัดแรงซื้อขาย 0–100 หากเกิน 70 คือซื้อมากเกินไป) อยู่ที่ 61.33 แข็งแกร่งโดยยังไม่ตึงตัวเกินไป ในกรอบ Bollinger Bands (กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่ในครึ่งบนระหว่างเส้นกลาง $119.31 กับกรอบบน $149.96 และอยู่ที่ 76% ของกรอบ 52 สัปดาห์ ($71.27–$157.01) ปริมาณซื้อขาย 3.58 ล้านหุ้นเท่ากับค่าเฉลี่ย 20 วัน สะท้อนการขายทำกำไรอย่างเป็นระเบียบหลังขึ้นแตะ $145.87 ระหว่างวัน แนวรับสำคัญอยู่ที่ $118–$119 ส่วนแนวต้านอยู่ที่ $145.87, $149.96 และ $157.01"
+               "summary":  "Lattice Semiconductor (LSCC) ปิดที่ $185.40 ณ วันที่ 24 ธ.ค. 2026 ใกล้จุดสูงสุดรอบ 52 สัปดาห์ที่ $190.79 โดยมีสองปัจจัยหลักหนุนราคา ได้แก่ งบ Q3 2026 ที่รายงานวันที่ 2 พ.ย. ซึ่งรายได้ทำสถิติ $291.0 ล้าน (+118% YoY) พร้อมการรวมธุรกิจเฟิร์มแวร์ AMI และคำแนะนำจาก NSA เมื่อ 2 ธ.ค. เรื่องการเปลี่ยนผ่านสู่การเข้ารหัสหลังยุคควอนตัม (PP-26-4956) ที่เอื้อต่อชิปมาตรฐาน CNSA 2.0 ของบริษัท โมเมนตัมยังเป็นขาขึ้นแข็งแกร่ง แต่ RSI 14 ที่ 74.7 และวอลุ่มเบาบางช่วงวันหยุดทำให้ควรระมัดระวัง ส่วนปราการธุรกิจ FPGA พลังงานต่ำยังคงแข็งแกร่งและดีขึ้น",
+               "technical":  "จากข้อมูล 501 วันทำการ ณ วันที่ 24 ธ.ค. 2026 หุ้น LSCC อยู่ในแนวโน้มขาขึ้นแข็งแกร่ง ราคาปิด $185.40 ยืนเหนือเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โพเนนเชียลทั้งสามเส้นอย่างชัดเจน ได้แก่ EMA 50 ($137.08), EMA 100 ($128.22) และ EMA 200 ($118.88) ซึ่งเรียงตัวเป็นขาขึ้นสมบูรณ์ แต่ราคาเริ่มยืดตัวสูงกว่า EMA 50 ราว 35% ด้านโมเมนตัม MACD (12/26/9 ซึ่งเป็นเส้นวัดแรงส่งของแนวโน้ม) อยู่ที่ 19.04 เหนือเส้น Signal ที่ 15.70 โดยมีค่า Histogram เป็นบวกที่ 3.34 ยืนยันแรงซื้อ อย่างไรก็ตาม RSI 14 (มาตรวัดโมเมนตัม 0–100 ที่เกิน 70 คือซื้อมากเกินไป) อยู่ที่ 74.7 บ่งชี้ภาวะตึงตัวระยะสั้น ภายในกรอบ Bollinger Bands (20/2 กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่ครึ่งบนระหว่างเส้นกลาง ($152.42) กับกรอบบน ($204.53) โดยมีกรอบล่างที่ $100.31 สะท้อนความผันผวนที่สูงขึ้น ราคาอยู่ต่ำกว่าจุดสูงสุด 52 สัปดาห์ ($190.79) ไม่ถึง 3% ซึ่งเป็นแนวต้านใกล้สุด (จุดต่ำสุด $73.43) ส่วนแนวรับสำคัญอยู่ที่ $152.42 และ $137.08 ด้านปริมาณซื้อขายวันที่ 24 ธ.ค. อยู่ที่ 1.66 ล้านหุ้น เทียบกับค่าเฉลี่ย 20 วันที่ 5.22 ล้านหุ้น จึงถือว่าวอลุ่มยืนยันการขึ้นยังไม่แข็งแกร่งนักซึ่งมักเกิดในช่วงก่อนวันหยุดยาว"
            },
     "sources":  [
                     {
                         "date":  "2026-11-02",
-                        "publisher":  "Lattice Semiconductor Investor Relations",
-                        "title":  "Lattice Semiconductor Reports Record 3Q26 Revenue, Up 118% YoY",
-                        "url":  "https://ir.latticesemi.com/news-releases/news-release-details/lattice-semiconductor-reports-record-3q26-revenue-up-118-yoy"
+                        "publisher":  "Lattice Semiconductor IR",
+                        "title":  "Lattice Semiconductor Reports Third Quarter 2026 Results",
+                        "url":  "https://ir.latticesemi.com"
                     },
                     {
-                        "date":  "2026-11-10",
-                        "publisher":  "Lattice Semiconductor Investor Relations",
-                        "title":  "Lattice and NXP Deliver Flexible, Secure Computing Solution for the Industrial Edge",
-                        "url":  "https://ir.latticesemi.com/news-releases/news-release-details/lattice-and-nxp-deliver-flexible-secure-computing-solution"
+                        "date":  "2026-07-27",
+                        "publisher":  "Lattice Semiconductor IR",
+                        "title":  "Lattice Semiconductor Completes Acquisition of AMI",
+                        "url":  "https://www.latticesemi.com"
                     },
                     {
                         "date":  "2026-12-02",
-                        "publisher":  "National Security Agency (NSA)",
-                        "title":  "CSA: Immediate Actions to Push Toward Post-Quantum",
-                        "url":  "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4039411/csa-immediate-actions-to-push-toward-post-quantum/"
+                        "publisher":  "U.S. Department of Defense / NSA",
+                        "title":  "Immediate Actions to Push Toward Post-Quantum (Advisory PP-26-4956)",
+                        "url":  "https://www.defense.gov"
                     },
                     {
-                        "date":  "2026-12-03",
-                        "publisher":  "TIKR",
-                        "title":  "Lattice Semiconductor Soars 16% on NSA Encryption Warning",
-                        "url":  "https://www.tikr.com/blog/lattice-semiconductor-soars-16-on-nsa-encryption-warning-cloudflare-ceo-warns-do-not-ignore-this/"
+                        "date":  "2026-12-18",
+                        "publisher":  "Stock Analysis",
+                        "title":  "LSCC Stock Forecast \u0026 Analyst Ratings",
+                        "url":  "https://stockanalysis.com/stocks/lscc/forecast/"
                     },
                     {
-                        "date":  "2026-05-04",
-                        "publisher":  "Lattice Semiconductor Investor Relations",
-                        "title":  "Lattice to Acquire AMI, Creating Industry\u0027s Most Complete Pre-Boot Control Stack",
-                        "url":  "https://ir.latticesemi.com/news-releases/news-release-details/lattice-acquire-ami-creating-industrys-most-complete"
+                        "date":  "2026-02-20",
+                        "publisher":  "U.S. SEC EDGAR",
+                        "title":  "Lattice Semiconductor FY2025 Form 10-K",
+                        "url":  "https://www.sec.gov/edgar/searchedgar/companysearch"
                     }
                 ],
     "revenueMix":  {
-                       "fiscalYear":  "TTM Oct 2026",
+                       "fiscalYear":  "Q3 2026 (post-AMI)",
                        "segments":  [
                                         {
                                             "ai":  "partly",
-                                            "name":  "Compute and Communications",
-                                            "name_th":  "คอมพิวติ้งและการสื่อสาร (รวมเซิร์ฟเวอร์ AI)",
-                                            "pct":  61
+                                            "name":  "Compute \u0026 Communications",
+                                            "name_th":  "คอมพิวเตอร์และการสื่อสาร (รวมเซิร์ฟเวอร์ AI)",
+                                            "pct":  59
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Industrial and Embedded",
-                                            "name_th":  "อุตสาหกรรมและระบบฝังตัว (รวมยานยนต์และคอนซูเมอร์)",
-                                            "pct":  34
+                                            "name":  "Industrial \u0026 Embedded",
+                                            "name_th":  "อุตสาหกรรมและระบบฝังตัว",
+                                            "pct":  28
                                         },
                                         {
                                             "ai":  "partly",
                                             "name":  "AMI Platform Firmware \u0026 Manageability",
-                                            "name_th":  "เฟิร์มแวร์และการจัดการเซิร์ฟเวอร์ (AMI)",
-                                            "pct":  5
+                                            "name_th":  "เฟิร์มแวร์และการจัดการแพลตฟอร์ม AMI",
+                                            "pct":  13
                                         }
                                     ],
-                       "source":  "https://ir.latticesemi.com/news-releases/news-release-details/lattice-semiconductor-reports-record-3q26-revenue-up-118-yoy"
+                       "source":  "https://ir.latticesemi.com"
                    }
 }

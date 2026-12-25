@@ -2,85 +2,47 @@
     "ticker":  "TEL",
     "name":  "TE Connectivity",
     "symbol":  "NYSE:TEL",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:44:17Z",
+    "generatedAt":  "2026-12-25T14:38:32Z",
     "costUsd":  null,
-    "stance":  "bearish",
+    "durationSec":  101,
+    "tokens":  null,
+    "stance":  "bullish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NYSE:TEL",
                        "yahoo":  "TEL",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:41:35Z",
-                       "price":  198.97,
-                       "open":  207.01,
-                       "high":  208.91,
-                       "low":  198.86,
-                       "volume":  1870500,
-                       "avgVolume20":  1915665,
-                       "changePct":  -5.26,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T14:36:58Z",
+                       "price":  220.36,
+                       "open":  218.67,
+                       "high":  220.69,
+                       "low":  213.28,
+                       "volume":  627100,
+                       "avgVolume20":  1957160,
+                       "changePct":  1.02,
                        "historyDays":  501,
-                       "ema50":  212.74,
-                       "ema100":  212.16,
-                       "ema200":  210.61,
+                       "ema50":  212.44,
+                       "ema100":  212.03,
+                       "ema200":  210.59,
                        "bb":  {
-                                  "upper":  222.84,
-                                  "middle":  212.33,
-                                  "lower":  201.82
+                                  "upper":  224.87,
+                                  "middle":  212.11,
+                                  "lower":  199.35
                               },
                        "macd":  {
-                                    "macd":  -1.52,
-                                    "signal":  -0.43,
-                                    "hist":  -1.1
+                                    "macd":  0.94,
+                                    "signal":  -0.62,
+                                    "hist":  1.55
                                 },
-                       "rsi14":  38.1,
+                       "rsi14":  58.02,
                        "high52w":  252.56,
                        "low52w":  190.27,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         203.05
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         198.55
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         200.07
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         197.74
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         198.3
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         201.61
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         201.44
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         197.44
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         200.15
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         197.84
-                                     ],
                                      [
                                          "2026-07-08",
                                          196.24
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          198.97
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         206.2
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         202.7
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         201.22
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         204.17
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         209.45
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         214.4
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         217.94
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         216.45
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         218.13
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         220.36
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          212.09,
-                                          211.56,
-                                          211.11,
-                                          210.59,
-                                          210.1,
-                                          209.77,
-                                          209.44,
-                                          208.97,
-                                          208.63,
-                                          208.2,
                                           207.74,
                                           207.39,
                                           207.11,
@@ -642,107 +634,123 @@
                                           213.55,
                                           213.44,
                                           213.3,
-                                          212.74
+                                          212.74,
+                                          212.49,
+                                          212.1,
+                                          211.68,
+                                          211.38,
+                                          211.31,
+                                          211.43,
+                                          211.68,
+                                          211.87,
+                                          212.11,
+                                          212.44
                                       ]
                    },
     "en":  {
-               "caution":  "Wait for price stabilization before assuming the selloff is over. TEL closed at $198.97 on Dec 10, 2026—below its lower Bollinger Band ($201.82) and every major EMA—with MACD still widening negatively and RSI 14 at 38.1, not yet oversold. Roughly 51% of revenue still comes from cyclical Transportation markets, and any Q1 FY2027 guidance miss or hyperscaler order pause around the Jan 20, 2027 earnings release could test the $190.27 52-week low.",
+               "caution":  "Barclays\u0027 December 16 downgrade and sharp target cut highlight rising caution over valuation and cyclical end-market risk. Transportation Solutions still drives 51% of revenue, so slower global auto production or EV adoption could offset AI gains. Additionally, the Henrietta optical plant will ramp gradually through 2031, creating execution risk, and the December 24 rally occurred on very thin holiday volume that warrants confirmation.",
                "cons":  [
-                            "Shares plunged 5.26% on Dec 10, 2026 to $198.97, breaking below the 50-, 100-, and 200-day EMAs ($210.61–$212.74).",
-                            "Transportation Solutions still represents ~51% of FY2026 revenue, leaving TEL exposed to cyclical automotive and EV production swings.",
-                            "High-speed AI interconnect faces intense competition from Amphenol and Molex, while Baird trimmed its target to $235 on Nov 23, 2026.",
-                            "Medical end-market sales slipped 1.3% organically in FY2026, showing uneven growth across smaller industrial units."
+                            "Barclays downgraded TEL from Overweight to Equal-Weight on Dec 16, 2026, cutting its price target from $304 to $242.",
+                            "Transportation Solutions remains 51% ($10.07B) of FY2026 sales, tying over half the business to cyclical automotive demand.",
+                            "The Dec 24 gain came on 627,100 shares—just 32% of the 20-day average—leaving the breakout unconfirmed by volume.",
+                            "Fox Advisors downgraded TEL to Equal-Weight on Nov 2, 2026, citing consumer electronics affordability and macroeconomic pressure."
                         ],
-               "fundamental":  "TE Connectivity is shifting from an automotive-heavy connector maker into a balanced industrial and AI infrastructure supplier. In FY2026 (ended Sep 25, 2026; reported Oct 28, 2026), net sales hit a record $19.89 billion (+15.2% reported, +11.9% organic), adjusted EPS rose 24% to $11.52, adjusted operating margin expanded 120 bps to 22%, and free cash flow reached $3.4 billion. Inside Industrial Solutions ($9.90 billion, +25.8%), Digital Data Networks (DDN) grew 44.2% to $3.18 billion (~16% of sales), supplying high-speed copper, optical, and data-center power (~30% of DDN) interconnects for AI clusters. Q4 FY2026 orders jumped 29% to $6.1 billion, supporting Q1 FY2027 guidance of $5.35 billion in sales (+15%) and $3.30 adjusted EPS (+21%), with management projecting over $1 billion in incremental AI revenue in FY2027.",
-               "headline":  "TEL breaks below $200 despite record FY2026 results and surging AI orders",
+               "fundamental":  "TE Connectivity posted record FY2026 (ended Sep 25, 2026) revenue of $19.89B (+15.2% YoY, +11.9% organic) and adjusted EPS of $11.52 (+24% YoY). Q4 FY2026 sales reached $5.31B (+12% YoY) with adjusted EPS of $3.14 (+21%), $1.2B in free cash flow, and orders up 29% YoY to $6.1B (book-to-bill 1.14), supporting Q1 FY2027 guidance of ~$5.35B sales and ~$3.30 adjusted EPS. Critically, Industrial Solutions ($9.90B, +25.8%) now nearly matches Transportation Solutions ($10.07B, +7.3%). Within Industrial, Digital Data Networks jumped 44.2% to $3.18B (~70% AI-linked) and Energy surged 40.4% to $1.89B (~20% AI data-center power), embedding TEL deeper into AI infrastructure interconnects and optics while preserving its engineered-in connector moat.",
+               "headline":  "TE Connectivity rebounds on AI optics expansion despite mixed analyst calls",
                "news":  [
-                            "Dec 10, 2026: TE Connectivity declared its regular quarterly cash dividend of $0.78 per share, payable March 12, 2027 to shareholders of record on Feb 19, 2027. No negative company-specific news accompanied the stock\u0027s 5.26% drop that day.",
-                            "Dec 3, 2026: The company scheduled its 2027 Annual General Meeting for March 17, 2027; a routine governance update with no operational impact.",
-                            "Nov 17–24, 2026: Wall Street updates stayed mostly constructive, with Citigroup (Nov 24, $260 target) and Bernstein (Nov 17, $255) reiterating Buy ratings, while Baird kept Outperform on Nov 23 but trimmed its target from $250 to $235 on industrial cycle caution.",
-                            "Nov 12, 2026: TE announced a $60 million+ investment in a 135,000-sq-ft R\u0026D and manufacturing plant in Henrietta, New York (opening spring 2027) to scale RAM Photonics high-density fiber array units for AI co-packaged optics.",
-                            "Nov 11, 2026: CEO Terrence Curtin presented at the Baird 2026 Global Industrials Conference, reinforcing double-digit FY2027 organic growth expectations following the Oct 28 Q4 FY2026 earnings beat and Nov 9 Form 10-K filing."
+                            "Dec 21, 2026: Jefferies resumed coverage of TEL with a Buy rating and a $249 price target, pointing to AI data center and industrial demand.",
+                            "Dec 16, 2026: Barclays downgraded TEL from Overweight to Equal-Weight and slashed its price target from $304 to $242, shifting to a more balanced risk-reward stance.",
+                            "Dec 10–11, 2026: TEL paid its $0.78 quarterly dividend on Dec 11 and declared the next $0.78 dividend on Dec 10 (record date Feb 19, 2027; payable Mar 12, 2027).",
+                            "Nov 12, 2026: TE Connectivity and NY Governor Kathy Hochul announced a \u003e$60M investment in a 135,000-sq-ft Henrietta, NY R\u0026D and manufacturing hub (opening spring 2027) for high-density fiber array units targeting AI data centers."
                         ],
-               "opportunity":  "The Dec 10, 2026 pullback to $198.97—21.2% below its $252.56 52-week high—looks disconnected from TE Connectivity\u0027s improving fundamentals. With Digital Data Networks surpassing $3.18 billion in FY2026, management targeting over $1 billion in incremental AI revenue in FY2027, and a $60 million+ New York optical facility expanding its co-packaged optics roadmap, long-term AI content growth remains firmly on track. Watching how price behaves near $190.27 support ahead of Jan 20, 2027 earnings offers a clear barometer for sentiment.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity profile understates TE Connectivity\u0027s current momentum. AI revenue exposure should move higher: Digital Data Networks reached $3.18 billion (~16% of FY2026 sales, up from ~12% in FY2025) with orders up ~70% and management guiding for over $1 billion in incremental AI sales in FY2027, pushing exposure toward 20%. Optionality also deserves a modest bump given the RAM Photonics acquisition and $60 million+ New York plant targeting co-packaged optics, plus Energy grid-tie demand. Market growth, position, and bottleneck look fair given stiff competition from Amphenol and Molex.",
+               "opportunity":  "Management expects Digital Data Networks to add over $1B in incremental revenue in FY2027, supported by a record ~$8B company-wide backlog. The Henrietta, NY facility positions TEL to scale co-packaged optics fiber array units starting spring 2027, addressing hyperscale AI bandwidth and density bottlenecks. Meanwhile, grid modernization and data-center power requirements are sustaining rapid Energy segment growth (+40.4% in FY2026), diversifying earnings well beyond automotive cycles.",
+               "opportunityCheck":  "The page\u0027s AI-opportunity score understates TEL\u0027s AI revenue exposure. Using the FY2026 10-K, Digital Data Networks grew to $3.18B (16% of sales, roughly 70% AI-linked), well above the old 12% FY2025 estimate, while Energy (10% of sales) adds meaningful AI data-center power exposure (~20%). I would raise the exposure sub-score upward to reflect this higher ~13%–14% direct AI share today, and edge optionality slightly higher for the November 12 Henrietta co-packaged optics investment. Position and bottleneck scores appear broadly reasonable given TEL\u0027s engineered-in switching costs.",
                "pros":  [
-                            "Digital Data Networks surged 44.2% to $3.18 billion (~16% of FY2026 sales), with management guiding for over $1 billion in incremental AI revenue in FY2027.",
-                            "FY2026 net sales hit a record $19.89 billion (+15.2%) with 22% adjusted operating margin and $3.4 billion in free cash flow.",
-                            "Q4 FY2026 orders jumped 29% YoY to $6.1 billion, supporting Q1 FY2027 guidance of $5.35 billion in sales (+15%) and $3.30 adjusted EPS (+21%).",
-                            "A $60 million+ New York facility announced Nov 12, 2026 scales RAM Photonics fiber arrays for next-generation AI co-packaged optics."
+                            "Digital Data Networks rose 44.2% YoY to $3.18B in FY2026, with management projecting over $1B in added sales in FY2027.",
+                            "A \u003e$60M Henrietta, NY optical plant (announced Nov 12, 2026) scales high-density fiber array units for AI co-packaged optics.",
+                            "Record Q4 FY2026 orders surged 29% YoY to $6.1B (book-to-bill 1.14), lifting backlog to roughly $8B with strong Q1 guidance.",
+                            "Energy segment sales jumped 40.4% YoY to $1.89B in FY2026, benefiting from grid upgrades and AI data-center power demand.",
+                            "Steady shareholder returns continued with a $0.78 quarterly dividend paid Dec 11 and another $0.78 declared Dec 10, 2026."
                         ],
                "risks":  [
-                             "Global automotive production slowdown or EV adoption delays pressuring Transportation Solutions (~51% of sales).",
-                             "Intense interconnect competition from Amphenol and Molex eroding share or pricing power in AI data centers.",
-                             "Hyperscaler AI capex digestion or order pushouts slowing Digital Data Networks\u0027 $1 billion+ FY2027 incremental growth target.",
-                             "Tariff policy shifts and trade friction affecting cross-border manufacturing and customer pricing."
+                             "Global automotive production slowdown or weaker EV demand hurting Transportation Solutions (51% of sales).",
+                             "Cyclical pause in hyperscaler AI capital expenditure slowing Digital Data Networks order growth.",
+                             "Execution and ramp delays at the Henrietta, NY optical facility (scaling from spring 2027 through 2031).",
+                             "Competitive pressure in high-speed copper and optical data-center interconnects from rival connector makers."
                          ],
-               "summary":  "TE Connectivity (TEL) fell 5.26% on Dec 10, 2026 to $198.97, breaking below all three major moving averages despite no negative company news. Fundamentals remain strong: FY2026 sales reached a record $19.89 billion (+15.2%), while Digital Data Networks surged 44.2% to $3.18 billion (~16% of revenue) on AI copper, power, and optical demand. On Nov 12, 2026, TE committed over $60 million to a New York optical facility for co-packaged optics. Technicals are bearish near $190.27 support, while the long-term moat thesis stays intact.",
-               "technical":  "TEL\u0027s chart turned decisively bearish on Dec 10, 2026, dropping 5.26% to close at $198.97—virtually at its $198.86 intraday low. Although the exponential moving averages (EMAs, which track average trend prices) remain stacked in bullish order—EMA 50 at $212.74, EMA 100 at $212.16, and EMA 200 at $210.61—price has broken cleanly below all three, turning the $210.61–$212.74 band into overhead resistance. Price also closed below the lower Bollinger Band (a 20-day volatility envelope) at $201.82 versus the $212.33 midline, signaling a stretched short-term breakdown. Momentum confirms the weakness: MACD (a trend-momentum spread) sits at -1.52 below its -0.43 signal line with a negative -1.10 histogram, while RSI 14 (a 0–100 momentum gauge; under 30 is oversold) fell to 38.1—bearish, though not yet oversold. At 21.2% below its $252.56 52-week high, TEL sits just 4.6% above $190.27 52-week support. Volume of 1.87 million shares was slightly below the 1.92 million 20-day average, pointing to steady selling rather than high-volume capitulation."
+               "summary":  "TE Connectivity closed at $220.36 (+1.02%) on December 24, 2026, sitting above tightly clustered moving averages ($210.59–$212.44) but on thin pre-holiday volume (32% of the 20-day average). Fundamentals remain solid after record FY2026 revenue of $19.89B (+15.2% YoY) and a 44.2% jump in Digital Data Networks to $3.18B. On November 12, TEL announced a \u003e$60M New York fiber-optics plant for AI data centers. Analyst views diverged in December, with Barclays downgrading to Equal-Weight ($242) on Dec 16 and Jefferies resuming coverage at Buy ($249) on Dec 21.",
+               "technical":  "As of December 24, 2026, TEL traded at $220.36 (+1.02%, intraday range $213.28–$220.69) with 501 days of trading history. The trend is modestly bullish: price sits above EMA 50 ($212.44), EMA 100 ($212.03), and EMA 200 ($210.59)—exponential moving averages that track trend direction by weighting recent prices—and all three are stacked in bullish order (50 \u003e 100 \u003e 200), though tightly clustered within $1.85, indicating an early recovery rather than a steep breakout. Momentum is constructive: MACD (12/26/9, a trend-momentum gauge) stands at 0.94 above its signal line (-0.62) with a positive histogram (+1.55). RSI 14 (a 0–100 momentum gauge; above 70 is overbought, below 30 oversold) is 58.02, leaving room before stretched levels. Within Bollinger Bands (20/2, a volatility envelope), TEL sits in the upper half below the upper band ($224.87, near-term resistance) and above the middle band ($212.11, aligning with the EMA support zone); the lower band is $199.35. Price sits near the midpoint of its 52-week range ($190.27–$252.56). Volume was 627,100 versus the 1,957,160 20-day average (~32%), so the advance lacks volume confirmation."
            },
     "th":  {
-               "caution":  "ควรรอให้ราคาสร้างฐานก่อนประเมินว่าแรงขายจบลงแล้ว วันที่ 10 ธ.ค. 2026 หุ้น TEL ปิดที่ $198.97 ต่ำกว่ากรอบล่างของ Bollinger Bands ($201.82) และต่ำกว่าเส้น EMA สำคัญทุกเส้น โดย MACD ยังติดลบกว้างขึ้นและ RSI 14 อยู่ที่ 38.1 ซึ่งยังไม่เข้าเขตขายมากเกินไป (oversold) นอกจากนี้ รายได้ราว 51% ยังมาจากกลุ่มยานยนต์ที่ผันผวนตามวัฏจักร หากงบ Q1 FY2027 ช่วงวันที่ 20 ม.ค. 2027 ต่ำกว่าคาดหรือออเดอร์ไฮเปอร์สเกลเลอร์ชะลอตัว ราคาอาจลงไปทดสอบแนวรับจุดต่ำสุดรอบ 52 สัปดาห์ที่ $190.27",
+               "caution":  "การปรับลดคำแนะนำและเป้าหมายราคาอย่างรุนแรงของ Barclays เมื่อวันที่ 16 ธันวาคม สะท้อนความระมัดระวังต่อระดับมูลค่าและวัฏจักรเศรษฐกิจที่เพิ่มขึ้น อีกทั้งกลุ่ม Transportation Solutions ยังครองสัดส่วน 51% ของรายได้ หากยอดผลิตรถยนต์โลกหรือ EV ชะลอตัว อาจกดดันการเติบโตจาก AI ได้ นอกจากนี้ โรงงานออปติกที่ Henrietta ต้องทยอยเพิ่มกำลังการผลิตจนถึงปี 2031 ซึ่งมีความเสี่ยงด้านการดำเนินงาน และการขึ้นของราคาเมื่อวันที่ 24 ธันวาคมเกิดขึ้นบนวอลุ่มช่วงวันหยุดที่บางมาก จึงยังต้องรอดูการยืนยันปริมาณซื้อขาย",
                "cons":  [
-                            "ราคาหุ้นร่วง 5.26% ในวันที่ 10 ธ.ค. 2026 มาอยู่ที่ $198.97 หลุดต่ำกว่าเส้น EMA 50, 100 และ 200 วัน ($210.61–$212.74) ทั้งหมด",
-                            "กลุ่ม Transportation Solutions ยังคิดเป็นราว 51% ของรายได้ FY2026 ทำให้บริษัทยังผูกติดกับวัฏจักรการผลิตรถยนต์และ EV",
-                            "ตลาดคอนเนกเตอร์ AI ความเร็วสูงมีการแข่งขันรุนแรงจาก Amphenol และ Molex ขณะที่ Baird ปรับลดราคาเป้าหมายลงเหลือ $235 เมื่อวันที่ 23 พ.ย. 2026",
-                            "กลุ่มการแพทย์ (Medical) มียอดขายลดลง 1.3% แบบออร์แกนิกในปี FY2026 สะท้อนการฟื้นตัวที่ไม่เท่ากันในบางอุตสาหกรรมย่อย"
+                            "Barclays ปรับลดคำแนะนำ TEL จาก Overweight เป็น Equal-Weight เมื่อ 16 ธ.ค. 2026 พร้อมหั่นเป้าหมายราคาจาก $304 เหลือ $242",
+                            "กลุ่ม Transportation Solutions ยังคิดเป็น 51% ($10.07B) ของรายได้ปี FY2026 ทำให้กว่าครึ่งของธุรกิจยังผูกกับวัฏจักรยานยนต์",
+                            "การบวกเมื่อ 24 ธ.ค. มีปริมาณซื้อขายเพียง 627,100 หุ้น หรือราว 32% ของค่าเฉลี่ย 20 วัน จึงขาดแรงยืนยันด้านวอลุ่ม",
+                            "Fox Advisors ปรับลดคำแนะนำเป็น Equal-Weight เมื่อ 2 พ.ย. 2026 จากความกังวลด้านกำลังซื้ออุปกรณ์อิเล็กทรอนิกส์และเศรษฐกิจมหภาค"
                         ],
-               "fundamental":  "TE Connectivity กำลังเปลี่ยนผ่านจากผู้ผลิตคอนเนกเตอร์ยานยนต์ไปสู่ผู้เล่นโครงสร้างพื้นฐานอุตสาหกรรมและ AI ที่สมดุลมากขึ้น ในปี FY2026 (สิ้นสุด 25 ก.ย. 2026 รายงานวันที่ 28 ต.ค. 2026) ยอดขายทำสถิติสูงสุดที่ $19.89 พันล้าน (+15.2% และโตออร์แกนิก +11.9%) กำไรต่อหุ้นปรับปรุง (Adjusted EPS) โต 24% เป็น $11.52 อัตรากำไรจากการดำเนินงานปรับปรุงเพิ่ม 120 bps เป็น 22% และกระแสเงินสดอิสระอยู่ที่ $3.4 พันล้าน ภายในกลุ่ม Industrial Solutions ($9.90 พันล้าน, +25.8%) หน่วย Digital Data Networks (DDN) โตแรง 44.2% แตะ $3.18 พันล้าน (~16% ของรายได้รวม) จากคอนเนกเตอร์ทองแดงความเร็วสูง ออปติคัล และระบบเชื่อมต่อพลังงานในดาต้าเซ็นเตอร์ (~30% ของ DDN) ยอดสั่งซื้อ Q4 FY2026 พุ่ง 29% แตะ $6.1 พันล้าน หนุนแนวโน้ม Q1 FY2027 ที่ยอดขาย $5.35 พันล้าน (+15%) และ Adjusted EPS $3.30 (+21%) พร้อมเป้ารายได้ AI เพิ่มขึ้นกว่า $1 พันล้านในปี FY2027",
-               "headline":  "TEL หลุด $200 สวนทางงบ FY2026 นิวไฮและออเดอร์ AI โตแรง",
+               "fundamental":  "TE Connectivity ทำรายได้ปีบัญชี FY2026 (สิ้นสุด 25 ก.ย. 2026) สูงสุดเป็นประวัติการณ์ที่ $19.89B (+15.2% YoY, +11.9% ออร์แกนิก) และ adjusted EPS อยู่ที่ $11.52 (+24% YoY) เฉพาะไตรมาส 4 มียอดขาย $5.31B (+12% YoY), adjusted EPS $3.14 (+21%), กระแสเงินสดอิสระ $1.2B และยอดสั่งซื้อพุ่ง 29% YoY เป็น $6.1B (book-to-bill 1.14) พร้อมคาดการณ์ไตรมาส 1 ปี FY2027 ที่ยอดขาย ~$5.35B และ adjusted EPS ~$3.30 จุดเปลี่ยนสำคัญคือกลุ่ม Industrial Solutions ($9.90B, +25.8%) ขยายตัวขึ้นมาใกล้เคียงกับ Transportation Solutions ($10.07B, +7.3%) โดยได้แรงหนุนจาก Digital Data Networks ที่โต 44.2% เป็น $3.18B (ราว 70% เกี่ยวข้องกับ AI) และ Energy ที่โต 40.4% เป็น $1.89B (ราว 20% เชื่อมโยงระบบไฟฟ้าศูนย์ข้อมูล AI) เสริมความแข็งแกร่งในห่วงโซ่โครงสร้างพื้นฐาน AI ควบคู่กับความได้เปรียบด้านขั้วต่อที่ออกแบบฝังในระบบลูกค้า",
+               "headline":  "TE Connectivity ฟื้นตัวรับขยายโรงงานออปติก AI แม้โบรกเกอร์เห็นต่าง",
                "news":  [
-                            "10 ธ.ค. 2026: TE Connectivity ประกาศจ่ายปันผลประจำไตรมาสที่ $0.78 ต่อหุ้น กำหนดจ่ายวันที่ 12 มี.ค. 2027 (วันกำหนดรายชื่อ 19 ก.พ. 2027) โดยไม่มีข่าวลบเฉพาะตัวของบริษัทในวันที่หุ้นร่วง 5.26%",
-                            "3 ธ.ค. 2026: บริษัทประกาศกำหนดการประชุมผู้ถือหุ้นประจำปี 2027 ในวันที่ 17 มี.ค. 2027 ซึ่งเป็นข่าวธรรมาภิบาลตามปกติและไม่มีผลต่อการดำเนินงาน",
-                            "17–24 พ.ย. 2026: นักวิเคราะห์ส่วนใหญ่ยังมองบวก โดย Citigroup (24 พ.ย. เป้า $260) และ Bernstein (17 พ.ย. เป้า $255) คงคำแนะนำ Buy ขณะที่ Baird (23 พ.ย.) คง Outperform แต่ลดเป้าจาก $250 เหลือ $235 จากความระมัดระวังต่อวัฏจักรอุตสาหกรรม",
-                            "12 พ.ย. 2026: TE ประกาศลงทุนกว่า $60 ล้าน สร้างศูนย์วิจัยและโรงงานขนาด 135,000 ตารางฟุตในเมือง Henrietta รัฐนิวยอร์ก (เปิดฤดูใบไม้ผลิ 2027) เพื่อขยายกำลังผลิตชุดไฟเบอร์ความหนาแน่นสูงของ RAM Photonics สำหรับ co-packaged optics ในดาต้าเซ็นเตอร์ AI",
-                            "11 พ.ย. 2026: ซีอีโอ Terrence Curtin ขึ้นเวทีงาน Baird 2026 Global Industrials Conference ย้ำเป้าหมายการเติบโตแบบออร์แกนิกระดับเลขสองหลักในปี FY2027 ต่อเนื่องจากงบ Q4 FY2026 ที่ดีกว่าคาดเมื่อ 28 ต.ค. และแบบ 10-K เมื่อ 9 พ.ย."
+                            "21 ธ.ค. 2026: Jefferies กลับมาเริ่มติดตามหุ้น TEL ด้วยคำแนะนำ Buy และเป้าหมายราคา $249 โดยชี้ถึงแรงหนุนจากศูนย์ข้อมูล AI และอุตสาหกรรม",
+                            "16 ธ.ค. 2026: Barclays ปรับลดคำแนะนำ TEL จาก Overweight เป็น Equal-Weight และลดเป้าหมายราคาจาก $304 เหลือ $242 มองความเสี่ยงและผลตอบแทนสมดุลมากขึ้น",
+                            "10–11 ธ.ค. 2026: TEL จ่ายเงินปันผลรายไตรมาส $0.78 ต่อหุ้นเมื่อวันที่ 11 ธ.ค. และประกาศจ่ายงวดถัดไปในอัตราเดิม $0.78 เมื่อวันที่ 10 ธ.ค. (วันกำหนดสิทธิ์ 19 ก.พ. 2027; จ่าย 12 มี.ค. 2027)",
+                            "12 พ.ย. 2026: TE Connectivity และผู้ว่าการรัฐนิวยอร์กประกาศลงทุนกว่า $60M สร้างศูนย์วิจัยและผลิตขนาด 135,000 ตร.ฟุต ที่เมือง Henrietta (เปิดฤดูใบไม้ผลิ 2027) เพื่อผลิตชุดเส้นใยนำแสงความหนาแน่นสูงสำหรับศูนย์ข้อมูล AI"
                         ],
-               "opportunity":  "การร่วงลงมาที่ $198.97 เมื่อวันที่ 10 ธ.ค. 2026 ซึ่งต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($252.56) ถึง 21.2% ดูสวนทางกับพื้นฐานที่แข็งแกร่งขึ้นเรื่อยๆ ด้วยยอดขาย Digital Data Networks ที่ทะลุ $3.18 พันล้านในปี FY2026 เป้ารายได้ AI เพิ่มขึ้นกว่า $1 พันล้านในปี FY2027 และการลงทุนโรงงานออปติคัลกว่า $60 ล้านในนิวยอร์กเพื่อรองรับ co-packaged optics การเติบโตระยะยาวในห่วงโซ่ AI ยังเดินหน้าเต็มที่ การจับตาพฤติกรรมราคาใกล้แนวรับ $190.27 ก่อนงบวันที่ 20 ม.ค. 2027 จะเป็นตัวชี้วัดบรรยากาศตลาดที่ชัดเจน",
-               "opportunityCheck":  "คะแนนโอกาส AI บนหน้าเว็บยังประเมินโมเมนตัมล่าสุดของ TE Connectivity ต่ำเกินไป คะแนนสัดส่วนรายได้ AI (exposure) ควรถูกปรับขึ้น เพราะกลุ่ม Digital Data Networks ทำยอดขาย FY2026 แตะ $3.18 พันล้าน (~16% ของรายได้รวม จากราว 12% ในปี FY2025) พร้อมออเดอร์ที่โตถึง ~70% และผู้บริหารคาดรายได้ AI เพิ่มอีกกว่า $1 พันล้านในปี FY2027 ซึ่งจะดันสัดส่วนเข้าใกล้ 20% ด้าน optionality ก็ควรปรับขึ้นเล็กน้อยจากการเข้าซื้อ RAM Photonics และโรงงานใหม่กว่า $60 ล้านเพื่อรองรับ co-packaged optics รวมถึงอานิสงส์โครงข่ายไฟฟ้า ส่วนคะแนนตลาด ตำแหน่งแข่งขัน และคอขวดถือว่าเหมาะสมแล้วเมื่อเทียบกับคู่แข่งอย่าง Amphenol และ Molex",
+               "opportunity":  "ผู้บริหารคาดว่ากลุ่ม Digital Data Networks จะสร้างรายได้เพิ่มอีกกว่า $1B ในปี FY2027 โดยมีงานในมือ (backlog) สูงเป็นประวัติการณ์ราว $8B คอยรองรับ โรงงานแห่งใหม่ที่ Henrietta จะช่วยให้ TEL ขยายกำลังการผลิตชุดไฟเบอร์สำหรับ co-packaged optics ได้ตั้งแต่ฤดูใบไม้ผลิ 2027 เพื่อแก้คอขวดด้านความเร็วและความหนาแน่นในศูนย์ข้อมูล AI ขณะเดียวกัน การอัปเกรดโครงข่ายไฟฟ้าและพลังงานสำหรับศูนย์ข้อมูลยังผลักดันกลุ่ม Energy ให้เติบโตแรง (+40.4% ในปี FY2026) ช่วยกระจายรายได้ออกจากวัฏจักรยานยนต์มากขึ้น",
+               "opportunityCheck":  "คะแนนโอกาส AI บนหน้าเว็บประเมินสัดส่วนรายได้ AI ของ TEL ต่ำกว่าความเป็นจริง จากงบ 10-K ปี FY2026 กลุ่ม Digital Data Networks ขยายตัวเป็น $3.18B (16% ของรายได้รวม โดยราว 70% มาจาก AI) สูงกว่าประมาณการเก่าปี FY2025 ที่ 12% อีกทั้งกลุ่ม Energy (10% ของรายได้) ยังมีสัดส่วนเชื่อมโยงระบบไฟฟ้าศูนย์ข้อมูล AI ราว 20% จึงควรปรับคะแนนด้านสัดส่วนรายได้ AI (exposure) เพิ่มขึ้นให้สะท้อนสัดส่วน AI โดยตรงราว 13%–14% ในปัจจุบัน และอาจขยับคะแนนโอกาสต่อยอด (optionality) ขึ้นเล็กน้อยจากการลงทุนโรงงาน co-packaged optics ที่ Henrietta ส่วนคะแนนตำแหน่งตลาดและคอขวดอยู่ในระดับที่เหมาะสมแล้ว",
                "pros":  [
-                            "กลุ่ม Digital Data Networks โตแรง 44.2% แตะ $3.18 พันล้าน (~16% ของรายได้ FY2026) และผู้บริหารคาดรายได้ AI เพิ่มขึ้นอีกกว่า $1 พันล้านในปี FY2027",
-                            "รายได้รวม FY2026 ทำสถิติสูงสุด $19.89 พันล้าน (+15.2%) พร้อมอัตรากำไรจากการดำเนินงานปรับปรุง 22% และกระแสเงินสดอิสระ $3.4 พันล้าน",
-                            "ยอดสั่งซื้อ Q4 FY2026 พุ่ง 29% YoY แตะ $6.1 พันล้าน หนุนคาดการณ์ Q1 FY2027 ยอดขาย $5.35 พันล้าน (+15%) และ Adjusted EPS $3.30 (+21%)",
-                            "การลงทุนโรงงานใหม่ในนิวยอร์กมูลค่ากว่า $60 ล้านที่ประกาศเมื่อ 12 พ.ย. 2026 ช่วยขยายเทคโนโลยีไฟเบอร์ของ RAM Photonics สำหรับ AI co-packaged optics"
+                            "กลุ่ม Digital Data Networks เติบโต 44.2% YoY เป็น $3.18B ในปี FY2026 และผู้บริหารคาดว่าจะโตเพิ่มอีกกว่า $1B ในปี FY2027",
+                            "ลงทุนกว่า $60M สร้างโรงงานออปติกที่ Henrietta รัฐนิวยอร์ก (ประกาศ 12 พ.ย. 2026) ขยายการผลิตชุดไฟเบอร์สำหรับ AI co-packaged optics",
+                            "ยอดสั่งซื้อ Q4 FY2026 ทำสถิติพุ่ง 29% YoY เป็น $6.1B (book-to-bill 1.14) ดันงานในมือแตะราว $8B พร้อมคาดการณ์ Q1 แข็งแกร่ง",
+                            "กลุ่ม Energy เติบโต 40.4% YoY เป็น $1.89B ในปี FY2026 รับกระแสอัปเกรดโครงข่ายไฟฟ้าและความต้องการพลังงานของศูนย์ข้อมูล AI",
+                            "จ่ายผลตอบแทนผู้ถือหุ้นสม่ำเสมอ โดยจ่ายปันผล $0.78 เมื่อ 11 ธ.ค. และประกาศงวดถัดไป $0.78 เมื่อ 10 ธ.ค. 2026"
                         ],
                "risks":  [
-                             "การชะลอตัวของยอดผลิตรถยนต์โลกหรือการเปลี่ยนผ่านสู่ EV ที่ช้าลง กดดันกลุ่ม Transportation Solutions (~51% ของรายได้)",
-                             "การแข่งขันรุนแรงจาก Amphenol และ Molex ในตลาดคอนเนกเตอร์ AI ความเร็วสูงที่อาจกดดันส่วนแบ่งตลาดและอำนาจตั้งราคา",
-                             "การชะลอหรือเลื่อนงบลงทุนดาต้าเซ็นเตอร์ของกลุ่มไฮเปอร์สเกลเลอร์ ซึ่งอาจกระทบเป้ารายได้ AI ส่วนเพิ่มกว่า $1 พันล้านในปี FY2027",
-                             "ความไม่แน่นอนด้านนโยบายภาษีนำเข้าและการค้าระหว่างประเทศที่อาจกระทบฐานการผลิตข้ามแดนและการส่งผ่านต้นทุนให้ลูกค้า"
+                             "ยอดผลิตรถยนต์โลกหรือความต้องการ EV ชะลอตัว กระทบกลุ่ม Transportation Solutions (51% ของรายได้)",
+                             "การชะลอลงทุน AI ของผู้ให้บริการคลาวด์รายใหญ่ อาจทำให้คำสั่งซื้อ Digital Data Networks แผ่วลง",
+                             "ความเสี่ยงด้านการดำเนินงานและการเพิ่มกำลังผลิตของโรงงานออปติกที่ Henrietta (ทยอยขยายปี 2027–2031)",
+                             "การแข่งขันที่เข้มข้นขึ้นในตลาดขั้วต่อความเร็วสูงและสายออปติกสำหรับศูนย์ข้อมูลจากคู่แข่งในอุตสาหกรรม"
                          ],
-               "summary":  "หุ้น TE Connectivity (TEL) ร่วง 5.26% ในวันที่ 10 ธ.ค. 2026 ปิดที่ $198.97 หลุดต่ำกว่าเส้นค่าเฉลี่ยหลักทั้งหมดทั้งที่ไม่มีข่าวลบเฉพาะตัว พื้นฐานยังแข็งแกร่ง โดยยอดขาย FY2026 ทำสถิติสูงสุด $19.89 พันล้าน (+15.2%) และกลุ่ม Digital Data Networks พุ่ง 44.2% แตะ $3.18 พันล้าน (~16% ของรายได้) จากดีมานด์สายทองแดง พลังงาน และออปติคัลสำหรับ AI ล่าสุดวันที่ 12 พ.ย. 2026 บริษัทลงทุนกว่า $60 ล้านสร้างโรงงานออปติคัลในนิวยอร์ก เทคนิคระยะสั้นเป็นขาลงใกล้แนวรับ $190.27 แต่คูเมืองธุรกิจระยะยาวยังคงเดิม",
-               "technical":  "กราฟเทคนิคของ TEL พลิกเป็นขาลงชัดเจนในวันที่ 10 ธ.ค. 2026 โดยร่วง 5.26% ปิดที่ $198.97 เกือบต่ำสุดของวัน ($198.86) แม้เส้นค่าเฉลี่ยเคลื่อนที่แบบเอกซ์โพเนนเชียล (EMA ซึ่งสะท้อนแนวโน้มราคาเฉลี่ย) จะยังเรียงตัวเป็นขาขึ้น—EMA 50 ที่ $212.74, EMA 100 ที่ $212.16 และ EMA 200 ที่ $210.61—แต่ราคาหลุดต่ำกว่าทั้งสามเส้นแล้ว ทำให้โซน $210.61–$212.74 กลายเป็นแนวต้านสำคัญ ราคายังปิดต่ำกว่ากรอบล่างของ Bollinger Bands (กรอบความผันผวน 20 วัน) ที่ $201.82 เทียบเส้นกลาง $212.33 สะท้อนแรงขายที่ตึงตัวระยะสั้น ด้านโมเมนตัมยืนยันความอ่อนแรง โดย MACD (ตัววัดทิศทางและแรงส่งแนวโน้ม) อยู่ที่ -1.52 ต่ำกว่าเส้น signal ที่ -0.43 พร้อมฮิสโตแกรมติดลบ -1.10 ส่วน RSI 14 (มาตรวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป) ลดลงมาที่ 38.1 ซึ่งเป็นโซนอ่อนแรงแต่ยังไม่ oversold ราคาปัจจุบันต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($252.56) อยู่ 21.2% และห่างจากแนวรับจุดต่ำสุดรอบ 52 สัปดาห์ ($190.27) เพียง 4.6% ขณะที่ปริมาณซื้อขาย 1.87 ล้านหุ้น ต่ำกว่าค่าเฉลี่ย 20 วันที่ 1.92 ล้านหุ้นเล็กน้อย บ่งชี้แรงขายต่อเนื่องมากกว่าการเทขายล้างพอร์ต"
+               "summary":  "ณ วันที่ 24 ธันวาคม 2026 หุ้น TE Connectivity ปิดที่ $220.36 (+1.02%) ยืนเหนือกลุ่มเส้นค่าเฉลี่ยเคลื่อนที่ ($210.59–$212.44) แต่วอลุ่มช่วงก่อนวันหยุดบางมาก (32% ของค่าเฉลี่ย 20 วัน) พื้นฐานยังแข็งแกร่งจากรายได้ปี FY2026 สูงสุดเป็นประวัติการณ์ที่ $19.89B (+15.2% YoY) โดย Digital Data Networks พุ่ง 44.2% เป็น $3.18B เมื่อวันที่ 12 พ.ย. บริษัทประกาศลงทุนกว่า $60M สร้างโรงงานไฟเบอร์ออปติกในนิวยอร์กสำหรับ AI ด้านมุมมองนักวิเคราะห์เห็นต่างกันในเดือนธันวาคม โดย Barclays ลดเกรดเป็น Equal-Weight ($242) เมื่อ 16 ธ.ค. ขณะที่ Jefferies กลับมาให้ Buy ($249) เมื่อ 21 ธ.ค.",
+               "technical":  "ณ วันที่ 24 ธ.ค. 2026 TEL ปิดที่ $220.36 (+1.02%, กรอบระหว่างวัน $213.28–$220.69) จากประวัติการซื้อขาย 501 วัน แนวโน้มอยู่ในเกณฑ์เชิงบวกเล็กน้อย ราคาอยู่เหนือ EMA 50 ($212.44), EMA 100 ($212.03) และ EMA 200 ($210.59) — เส้นค่าเฉลี่ยเคลื่อนที่แบบถ่วงน้ำหนักเพื่อดูแนวโน้ม — โดยเรียงตัวขาขึ้นครบ (50 \u003e 100 \u003e 200) แต่ยังเกาะกลุ่มแคบในช่วง $1.85 สะท้อนการฟื้นตัวระยะต้นมากกว่าการพุ่งทะยานแรง ด้านโมเมนตัม MACD (12/26/9 ตัววัดแนวโน้มและแรงส่ง) อยู่ที่ 0.94 เหนือเส้น signal (-0.62) และ histogram เป็นบวก (+1.55) บ่งชี้แรงซื้อฟื้นตัว ส่วน RSI 14 (มาตรวัดแรงส่ง 0–100 เกิน 70 คือซื้อมากเกินไป ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 58.02 ยังมีพื้นที่ปรับขึ้นได้อีก ในกรอบ Bollinger Bands (20/2 กรอบความผันผวน) ราคาอยู่ครึ่งบนต่ำกว่าขอบบน ($224.87 แนวต้านระยะสั้น) และเหนือเส้นกลาง ($212.11 ซึ่งทับซ้อนกับแนวรับกลุ่ม EMA) ขอบล่างอยู่ที่ $199.35 เทียบกรอบ 52 สัปดาห์ ($190.27–$252.56) ราคาอยู่ราวกลางกรอบ ปริมาณซื้อขายอยู่ที่ 627,100 หุ้น เทียบค่าเฉลี่ย 20 วัน 1,957,160 หุ้น (ราว 32%) ทำให้การขึ้นยังขาดแรงยืนยันจากวอลุ่ม"
            },
     "sources":  [
                     {
-                        "date":  "2026-11-09",
-                        "publisher":  "U.S. Securities and Exchange Commission (SEC)",
-                        "title":  "TE Connectivity plc Form 10-K Annual Report (Fiscal Year Ended September 25, 2026)",
-                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0001385157"
+                        "date":  "2026-11-01",
+                        "publisher":  "U.S. SEC EDGAR",
+                        "title":  "TE Connectivity plc Form 10-K for Fiscal Year Ended September 25, 2026",
+                        "url":  "https://www.sec.gov/edgar/browse/?CIK=001385157"
                     },
                     {
                         "date":  "2026-10-28",
                         "publisher":  "TE Connectivity Investor Relations",
-                        "title":  "TE Connectivity Reports Fourth Quarter and Full Year Results for Fiscal 2026",
-                        "url":  "https://investors.te.com/financials/sec-filings/default.aspx"
+                        "title":  "TE Connectivity Reports Fourth Quarter and Full Year Fiscal 2026 Results",
+                        "url":  "https://investors.te.com/financial-reports/sec-filings/default.aspx"
+                    },
+                    {
+                        "date":  "2026-11-12",
+                        "publisher":  "Office of the Governor of New York State",
+                        "title":  "Governor Hochul Announces TE Connectivity Advanced Manufacturing and R\u0026D Facility in Henrietta, NY",
+                        "url":  "https://www.governor.ny.gov/"
                     },
                     {
                         "date":  "2026-12-10",
                         "publisher":  "PR Newswire",
-                        "title":  "TE Connectivity Declares Quarterly Dividend ($0.78 per share)",
-                        "url":  "https://www.prnewswire.com/news-releases/te-connectivity-declares-quarterly-dividend-302879773.html"
+                        "title":  "TE Connectivity Board Declares Regular Quarterly Cash Dividend of $0.78 Per Share",
+                        "url":  "https://www.prnewswire.com/"
                     },
                     {
-                        "date":  "2026-11-24",
-                        "publisher":  "Stock Analysis",
-                        "title":  "TE Connectivity (TEL) Stock Forecast \u0026 Analyst Ratings",
-                        "url":  "https://stockanalysis.com/stocks/tel/forecast/"
+                        "date":  "2026-12-16",
+                        "publisher":  "GuruFocus",
+                        "title":  "Barclays Downgrades TE Connectivity (TEL) to Equal-Weight, Cuts Target to $242",
+                        "url":  "https://www.gurufocus.com/"
                     },
                     {
-                        "date":  "2026-11-12",
-                        "publisher":  "TE Connectivity Investor Relations",
-                        "title":  "TE Connectivity News \u0026 Events (New York Optical R\u0026D Facility \u0026 Baird Conference)",
-                        "url":  "https://investors.te.com"
+                        "date":  "2026-12-21",
+                        "publisher":  "QuantisNow",
+                        "title":  "Jefferies Resumes Coverage on TE Connectivity with Buy Rating and $249 Price Target",
+                        "url":  "https://quantisnow.com/"
                     }
                 ],
     "revenueMix":  {
@@ -751,34 +759,34 @@
                                         {
                                             "ai":  "none",
                                             "name":  "Transportation Solutions",
-                                            "name_th":  "โซลูชันยานยนต์และขนส่ง (Transportation Solutions)",
+                                            "name_th":  "โซลูชันการขนส่ง (ยานยนต์และเซนเซอร์)",
                                             "pct":  51
                                         },
                                         {
                                             "ai":  "ai",
-                                            "name":  "Digital Data Networks (AI \u0026 Data Centers)",
-                                            "name_th":  "เครือข่ายข้อมูลดิจิทัล (AI และดาต้าเซ็นเตอร์)",
+                                            "name":  "Digital Data Networks",
+                                            "name_th":  "เครือข่ายข้อมูลดิจิทัล (AI และศูนย์ข้อมูล)",
                                             "pct":  16
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Aerospace, Defense, Marine \u0026 Medical",
-                                            "name_th":  "การบิน กลาโหม การเดินเรือ และการแพทย์",
-                                            "pct":  13
-                                        },
-                                        {
-                                            "ai":  "none",
                                             "name":  "Automation \u0026 Connected Living",
-                                            "name_th":  "ระบบอัตโนมัติและอุปกรณ์เชื่อมต่อในบ้าน",
+                                            "name_th":  "ระบบอัตโนมัติและอุปกรณ์เชื่อมต่อ",
                                             "pct":  12
                                         },
                                         {
                                             "ai":  "partly",
-                                            "name":  "Energy \u0026 Power Grid",
-                                            "name_th":  "พลังงานและโครงข่ายไฟฟ้า (Energy)",
-                                            "pct":  8
+                                            "name":  "Energy",
+                                            "name_th":  "พลังงาน (โครงข่ายไฟฟ้าและศูนย์ข้อมูล)",
+                                            "pct":  10
+                                        },
+                                        {
+                                            "ai":  "none",
+                                            "name":  "Aerospace, Defense, Marine \u0026 Other",
+                                            "name_th":  "การบิน กลาโหม ทางทะเล และอื่นๆ",
+                                            "pct":  11
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/edgar/browse/?CIK=0001385157"
+                       "source":  "https://www.sec.gov/edgar/browse/?CIK=001385157"
                    }
 }

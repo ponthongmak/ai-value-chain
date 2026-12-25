@@ -2,85 +2,47 @@
     "ticker":  "ZS",
     "name":  "Zscaler",
     "symbol":  "NASDAQ:ZS",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:59:51Z",
+    "generatedAt":  "2026-12-25T14:45:56Z",
     "costUsd":  null,
+    "durationSec":  93,
+    "tokens":  null,
     "stance":  "bullish",
     "thesis":  "watch",
     "indicators":  {
                        "symbol":  "NASDAQ:ZS",
                        "yahoo":  "ZS",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:57:23Z",
-                       "price":  262.33,
-                       "open":  275,
-                       "high":  278.65,
-                       "low":  260.67,
-                       "volume":  1923600,
-                       "avgVolume20":  4030540,
-                       "changePct":  -4.63,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T14:44:25Z",
+                       "price":  289.42,
+                       "open":  288.89,
+                       "high":  293.87,
+                       "low":  288.24,
+                       "volume":  559800,
+                       "avgVolume20":  2474325,
+                       "changePct":  0.76,
                        "historyDays":  501,
-                       "ema50":  229.52,
-                       "ema100":  210.02,
-                       "ema200":  198.75,
+                       "ema50":  244.37,
+                       "ema100":  221.59,
+                       "ema200":  205.83,
                        "bb":  {
-                                  "upper":  314.48,
-                                  "middle":  238.64,
-                                  "lower":  162.81
+                                  "upper":  304.77,
+                                  "middle":  272.62,
+                                  "lower":  240.46
                               },
                        "macd":  {
-                                    "macd":  17.72,
-                                    "signal":  14.24,
-                                    "hist":  3.48
+                                    "macd":  14.14,
+                                    "signal":  13.6,
+                                    "hist":  0.54
                                 },
-                       "rsi14":  56.19,
+                       "rsi14":  63.86,
                        "high52w":  309.58,
                        "low52w":  114.62,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         126.17
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         127.27
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         123.8
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         132.26
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         137.6
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         141.15
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         146.45
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         147.33
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         150.42
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         149.5
-                                     ],
                                      [
                                          "2026-07-08",
                                          143.55
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          262.33
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         257.98
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         253.71
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         258.48
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         262.15
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         268.91
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         284.45
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         286.19
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         282.74
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         287.24
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         289.42
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          141.71,
-                                          141.14,
-                                          140.46,
-                                          140.14,
-                                          140.04,
-                                          140.08,
-                                          140.33,
-                                          140.61,
-                                          140.99,
-                                          141.33,
                                           141.41,
                                           141.64,
                                           141.55,
@@ -642,115 +634,117 @@
                                           223.77,
                                           226.27,
                                           228.18,
-                                          229.52
+                                          229.52,
+                                          230.63,
+                                          231.54,
+                                          232.6,
+                                          233.76,
+                                          235.13,
+                                          237.07,
+                                          238.99,
+                                          240.71,
+                                          242.53,
+                                          244.37
                                       ]
                    },
     "en":  {
-               "caution":  "With the fixed 1.135 CRWD-per-ZS exchange ratio, Zscaler\u0027s share price is now tethered to CrowdStrike\u0027s valuation, as shown on December 10 when CRWD fell 4.79% and ZS dropped 4.63%. The $43.9 billion mega-merger faces lengthy U.S. and international antitrust scrutiny through late 2027, creating deal-break downside risk if regulators block or delay approval. Meanwhile, standalone forward guidance is suspended, and any software-sector valuation compression will hit both stocks simultaneously while the spread remains narrow at roughly 1.5%.",
+               "caution":  "The biggest near-term trap is treating Zscaler as a standalone growth trade while it trades as a merger-arbitrage proxy for CrowdStrike. At $289.42 on December 24, 2026, shares sit near the $309.58 52-week high on holiday-thin volume (23% of the 20-day average), leaving limited technical cushion if CrowdStrike pulls back, antitrust regulators challenge the $43.9 billion deal, or Nasdaq share-issuance rules force deal-structure adjustments.",
                "cons":  [
-                            "Fixed 1.135-share all-stock terms tie ZS directly to CrowdStrike\u0027s volatility and valuation multiples.",
-                            "Multi-jurisdictional antitrust reviews could delay or block the $43.9 billion deal before late 2027.",
-                            "Management withdrew forward financial guidance following the November 23, 2026 merger announcement.",
-                            "Pure AI security ARR remains under 2% of total ARR, limiting near-term direct AI revenue upside.",
-                            "GAAP net loss widened to $27.4 million in Q1 FY2027 due to a higher tax provision."
+                            "The all-stock CrowdStrike deal caps standalone upside and ties Zscaler shares to CRWD volatility until closing expected in H2 FY2028.",
+                            "Management canceled its Q1 FY2027 earnings call and withdrew full-year guidance on November 23, 2026, reducing near-term visibility.",
+                            "A $43.9 billion combination of two cybersecurity leaders faces prolonged antitrust scrutiny and regulatory approval risk.",
+                            "Law firms including Sadis \u0026 Goldberg opened fiduciary-duty investigations in December 2026 questioning the deal price and governance conflicts."
                         ],
-               "fundamental":  "Zscaler operates the Zero Trust Exchange, a cloud security layer inspecting traffic between users, workloads, and AI applications. In FY2026 (ended July 31, 2026), revenue rose 25% to $3.35 billion, with subscriptions generating 98%. Q1 FY2027 (reported November 23, 2026) reinforced durable execution: revenue climbed 20% year-over-year to $949.3 million, ARR reached $3.882 billion (+21%), remaining performance obligations hit $7.287 billion (+23%), and non-GAAP EPS of $1.23 beat the $1.16 consensus. Standalone guidance was withdrawn due to CrowdStrike\u0027s $43.9 billion all-stock acquisition. In the AI value chain, Zscaler is an indirect beneficiary—AI Protect trailing bookings topped $100 million—whose future value now hinges on merger completion and CrowdStrike\u0027s execution.",
-               "headline":  "CrowdStrike $43.9B All-Stock Deal Turns Zscaler Into a Merger-Arbitrage Proxy",
+               "fundamental":  "Zscaler operates the world\u0027s largest cloud-native zero-trust security platform, brokering traffic between users, workloads, and AI applications. In FY2026 (ended July 31, 2026), revenue grew 25% year-over-year to $3.35 billion with $779 million in free cash flow and $3.77 billion in ARR. Momentum carried into Q1 FY2027 (reported November 23, 2026), with revenue up 20% to $949.3 million, ARR up 21% to $3.88 billion, RPO up 23% to $7.29 billion, and record free cash flow of $416.5 million. Dedicated Security for AI offerings remain a small contributor today (~$70 million ARR at Investor Day) but are expanding rapidly. However, the November 23 definitive agreement to be acquired by CrowdStrike for roughly $43.9 billion in stock reshapes the investment thesis from standalone execution to integration into a $10B+ ARR combined endpoint-and-network security platform.",
+               "headline":  "CrowdStrike buyout reshapes Zscaler into merger play after strong Q1",
                "news":  [
-                            "On November 23, 2026, CrowdStrike agreed to acquire Zscaler in an all-stock deal valued at approximately $43.9 billion, offering 1.135 CRWD shares per ZS share with closing expected in late 2027. Zscaler shareholders are set to own roughly 15.9% of the combined cybersecurity platform.",
-                            "On November 23, 2026, Zscaler reported Q1 FY2027 revenue of $949.3 million (+20% YoY), ARR of $3.882 billion (+21% YoY), non-GAAP EPS of $1.23 (beating the $1.16 estimate), and record free cash flow of $416 million, while withdrawing forward guidance due to the pending merger.",
-                            "On December 9, 2026, Zscaler unveiled new AI agent security capabilities including Agent Time Machine, Endpoint AI Security, and expanded AI Access Graph integrations with OpenAI and NVIDIA workflows to audit and govern autonomous enterprise AI agents.",
-                            "On December 10, 2026, ZS fell 4.63% to $262.33 in lockstep with CrowdStrike\u0027s 4.79% decline to $234.57 during a broader cybersecurity software pullback, leaving ZS trading at an implied ~1.5% discount to the $266.24 deal value."
+                            "On November 23, 2026, CrowdStrike agreed to acquire Zscaler in an all-stock deal valued at roughly $43.9 billion, offering 1.135 CRWD shares per ZS share with closing targeted for the second half of CrowdStrike\u0027s FY2028.",
+                            "On November 23, 2026, Zscaler reported Q1 FY2027 revenue of $949.3 million (+20% YoY), ARR of $3.88 billion (+21% YoY), RPO of $7.29 billion (+23% YoY), and record free cash flow of $416.5 million, while withdrawing forward guidance and canceling its earnings call.",
+                            "In late November 2026, analysts at Stifel, TD Cowen, Wedbush, and others downgraded Zscaler to Hold or Neutral because the fixed 1.135 exchange ratio links future upside directly to CrowdStrike\u0027s stock price.",
+                            "In December 2026, Sadis \u0026 Goldberg LLP announced a fiduciary-duty investigation into whether the merger undervalued Zscaler relative to earlier 2026 highs and scrutinized CEO Jay Chaudhry\u0027s continuing board role in the combined company."
                         ],
-               "opportunity":  "If regulators clear the deal, Zscaler shareholders will own about 15.9% of a unified endpoint-plus-network security leader combining CrowdStrike\u0027s Falcon platform with Zscaler\u0027s Zero Trust Exchange. That cross-stack footprint improves competitive positioning against Microsoft and Palo Alto Networks as enterprises secure autonomous AI agents. Zscaler\u0027s December 9 rollout of Agent Time Machine and record $416 million Q1 FY2027 free cash flow demonstrate that its underlying franchise continues expanding while the merger progresses toward its expected late-2027 close.",
-               "opportunityCheck":  "The page\u0027s modest AI revenue exposure score still fits, because Zscaler\u0027s Security for AI annual recurring revenue sits near $70 million—under 2% of its $3.88 billion total ARR. However, optionality and market position merit an upward nudge. The December 9, 2026 launch of Agent Time Machine and Endpoint AI Security extends Zscaler into governing autonomous AI agents, and combining its cloud zero-trust network with CrowdStrike\u0027s Falcon endpoint platform would strengthen its long-term AI security leverage if regulators approve.",
+               "opportunity":  "If regulators clear the CrowdStrike acquisition, Zscaler\u0027s Zero Trust Exchange could plug directly into the Falcon platform, creating an end-to-end security stack spanning endpoints, cloud workloads, network traffic, and agentic AI controls across over $10 billion in combined ARR. Cross-selling Zscaler\u0027s AI Guard and AI Gateway tools into CrowdStrike\u0027s enterprise base could accelerate adoption of dedicated AI security products from a relatively small base today.",
+               "opportunityCheck":  "The AI revenue exposure rating looks broadly right because dedicated Security for AI products (~$70 million ARR at Investor Day) still represent a tiny slice of Zscaler\u0027s $3.88 billion total ARR. Market growth and position ratings also fit well given strong enterprise demand for zero-trust AI guardrails and Zscaler\u0027s cloud scale. I would nudge optionality higher if the CrowdStrike acquisition closes, since combining Falcon endpoint telemetry with Zero Trust AI controls unlocks meaningful cross-sell upside. Bottleneck power stays modest amid tough competition from Palo Alto Networks and Microsoft, though the merged platform could raise switching costs over time.",
                "pros":  [
-                            "CrowdStrike\u0027s $43.9 billion all-stock acquisition anchors valuation at 1.135 CRWD shares per ZS share.",
-                            "Q1 FY2027 revenue grew 20% YoY to $949.3 million with record $416 million free cash flow.",
-                            "ARR hit $3.882 billion (+21% YoY) and remaining performance obligations reached $7.287 billion (+23%).",
-                            "December 9 launch of Agent Time Machine strengthens Zscaler\u0027s early lead in enterprise AI agent security.",
-                            "Bullish technical alignment holds above the 50-, 100-, and 200-day EMAs with light pullback volume."
+                            "Q1 FY2027 revenue rose 20% year-over-year to $949.3 million with record free cash flow of $416.5 million and 24.3% non-GAAP operating margin.",
+                            "Annual recurring revenue reached $3.88 billion (+21% YoY) while remaining performance obligations climbed 23% to $7.29 billion.",
+                            "Combining with CrowdStrike creates a cybersecurity platform exceeding $10 billion in ARR across endpoint, cloud, network, and AI security.",
+                            "Dedicated Security for AI offerings are gaining fast enterprise traction as companies adopt generative and agentic AI tools."
                         ],
                "risks":  [
-                             "Antitrust scrutiny from U.S. and European regulators could extend timelines, impose remedies, or block the $43.9 billion CrowdStrike merger.",
-                             "All-stock deal structure exposes ZS holders directly to CrowdStrike share-price declines and software multiple compression.",
-                             "Integration risk across two large enterprise security platforms (Falcon endpoint and Zero Trust Exchange) could disrupt cross-selling after closing.",
-                             "Intense competition from Microsoft, Palo Alto Networks, and cloud hyperscalers could pressure zero-trust and AI security pricing."
+                             "CrowdStrike stock declines directly reduce the implied value of the 1.135-share exchange ratio.",
+                             "Antitrust review by US and international regulators could delay, modify, or block the merger.",
+                             "Shareholder lawsuits or Nasdaq 20% share-issuance cap provisions could create deal friction or cash-out adjustments.",
+                             "Integration risk between CrowdStrike\u0027s Falcon architecture and Zscaler\u0027s Zero Trust Exchange after closing.",
+                             "Intense platform competition from Palo Alto Networks, Microsoft, and hyperscale cloud providers in SASE and AI security."
                          ],
-               "summary":  "On November 23, 2026, CrowdStrike agreed to acquire Zscaler in a $43.9 billion all-stock deal at 1.135 CRWD shares per ZS share, expected to close in late 2027. Zscaler also posted strong Q1 FY2027 results the same day, with revenue up 20% year-over-year to $949.3 million and free cash flow hitting a record $416 million. ZS now trades closely to CrowdStrike\u0027s stock; its 4.63% drop to $262.33 on December 10 mirrored CrowdStrike\u0027s 4.79% decline, while technical trends remain bullish above key moving averages.",
-               "technical":  "Zscaler closed at $262.33 on December 10, 2026, down 4.63% intraday, yet the broader technical structure remains bullish. Price sits well above its three exponential moving averages (EMAs, which smooth price trends): the 50-day ($229.52), 100-day ($210.02), and 200-day ($198.75), stacked in bullish order. Momentum stays positive: MACD (a trend-following momentum gauge comparing fast and slow averages) reads 17.72 above its 14.24 signal line, leaving a +3.48 histogram. RSI 14 (a 0–100 momentum gauge where over 70 is overbought and under 30 is oversold) sits at a healthy 56.19. Within its Bollinger Bands (a volatility envelope around the 20-day average), price trades in the upper half between the $238.64 middle band—initial support—and the $314.48 upper band, with the $309.58 52-week high as nearby resistance. Crucially, December 10 volume was 1.92 million shares, less than half the 4.03 million 20-day average, showing no heavy distribution."
+               "summary":  "Zscaler (ZS) closed at $289.42 on December 24, 2026, near the top of its 52-week range, after a transformative November 23, 2026: strong Q1 FY2027 results ($949.3M revenue, +20% YoY; $3.88B ARR, +21% YoY) arrived alongside a $43.9 billion all-stock agreement to be acquired by CrowdStrike at 1.135 CRWD shares per ZS share. Technicals remain bullish, though Christmas Eve volume was very light. The long-term moat thesis moves to watch because ZS now trades on merger-deal odds, regulatory approval, and CrowdStrike\u0027s share price rather than standalone guidance.",
+               "technical":  "Across 501 trading days, Zscaler\u0027s technical posture is bullish as of December 24, 2026, though merger dynamics now dominate price action. At $289.42 (+0.76%), the stock trades well above all three exponential moving averages (EMA — weighted trend averages that react faster to recent prices): EMA 50 ($244.37), EMA 100 ($221.59), and EMA 200 ($205.83), stacked in bullish upward order. Momentum remains constructive: MACD 12/26/9 (a trend-momentum gauge comparing two moving averages) sits at 14.14 above its 13.60 signal line, leaving a modest positive histogram of +0.54. RSI 14 (a 0–100 momentum gauge; above 70 is overbought, under 30 is oversold) reads 63.86, bullish without reaching overbought extremes. On volatility and positioning, the stock sits in the upper half of its Bollinger Bands 20/2 (a price envelope around the 20-day average) between the middle band ($272.62) and upper band ($304.77), and roughly 6.5% below its $309.58 52-week high (low $114.62). Key resistance sits near $304.77–$309.58, with support at $272.62 and $244.37. Volume of 559,800 shares was just 23% of the 2,474,325 20-day average, reflecting thin holiday-eve trading and weak volume confirmation."
            },
     "th":  {
-               "caution":  "อัตราแลกหุ้นคงที่ 1.135 หุ้น CRWD ต่อ 1 หุ้น ZS ทำให้ราคาหุ้น ZS ผูกติดกับมูลค่าของ CrowdStrike โดยตรง ดังที่เห็นเมื่อวันที่ 10 ธันวาคม 2026 เมื่อ CRWD ร่วง 4.79% และ ZS ปรับลงตาม 4.63% ดีลมูลค่า 43.9 พันล้านดอลลาร์ยังต้องผ่านการตรวจสอบกฎหมายแข่งขันทางการค้าทั้งในสหรัฐฯ และต่างประเทศยาวไปถึงปลายปี 2027 ซึ่งมีความเสี่ยงหากดีลล่าช้าหรือถูกสกัด ขณะเดียวกันบริษัทได้ยกเลิกคาดการณ์งบการเงินรายไตรมาสไปแล้ว และส่วนต่างราคาดีลที่แคบราว 1.5% ทำให้หุ้นทั้งสองตัวรับแรงกดดันพร้อมกันหากกลุ่มซอฟต์แวร์ถูกปรับลดมูลค่า",
+               "caution":  "ความเสี่ยงหลักในระยะสั้นคือการมอง Zscaler เป็นหุ้นเติบโตเดี่ยว ทั้งที่ตอนนี้ราคาซื้อขายผูกติดกับการควบรวมกิจการของ CrowdStrike ที่ระดับ $289.42 เมื่อวันที่ 24 ธันวาคม 2026 ราคาอยู่ใกล้จุดสูงสุดรอบ 52 สัปดาห์ ($309.58) ด้วยปริมาณซื้อขายบางช่วงวันหยุด (23% ของค่าเฉลี่ย 20 วัน) ทำให้มีพื้นที่กันชนทางเทคนิคไม่มากหากหุ้น CRWD ย่อตัว หน่วยงานกำกับดูแลการแข่งขันทางการค้าตรวจสอบดีลมูลค่า $43.9 พันล้าน หรือเงื่อนไขเพดานการออกหุ้น 20% ของ Nasdaq กระทบโครงสร้างดีล",
                "cons":  [
-                            "เงื่อนไขแลกหุ้นคงที่ 1.135 หุ้น CRWD ทำให้ราคา ZS ผูกติดกับความผันผวนของ CrowdStrike โดยตรง",
-                            "ดีล 43.9 พันล้านดอลลาร์ต้องเผชิญการตรวจสอบด้านการผูกขาดที่เข้มงวดและยาวนานถึงปลายปี 2027",
-                            "บริษัทยกเลิกการให้คาดการณ์งบการเงิน (guidance) หลังประกาศดีลควบรวมเมื่อ 23 พฤศจิกายน 2026",
-                            "รายได้ ARR จากโซลูชัน AI โดยตรงยังต่ำกว่า 2% ของ ARR รวม จึงยังไม่หนุนรายได้ระยะสั้นมากนัก",
-                            "ขาดทุนสุทธิตามมาตรฐาน GAAP กว้างขึ้นเป็น 27.4 ล้านดอลลาร์ใน Q1 FY2027 จากภาระภาษีที่สูงขึ้น"
+                            "ดีลแลกหุ้นทั้งหมดกับ CrowdStrike ทำให้โอกาสปรับขึ้นแบบหุ้นเดี่ยวถูกจำกัด และผูกติดกับความผันผวนของหุ้น CRWD จนกว่าจะปิดดีลในครึ่งหลังของปีงบฯ 2028",
+                            "ฝ่ายบริหารยกเลิกการประชุมแถลงผลประกอบการไตรมาส 1/2027 และถอนคาดการณ์ทั้งปีเมื่อวันที่ 23 พฤศจิกายน 2026 ทำให้ความชัดเจนระยะสั้นลดลง",
+                            "การควบรวมผู้นำด้านไซเบอร์ซิเคียวริตี้สองรายมูลค่า $43.9 พันล้าน ต้องเผชิญการตรวจสอบด้านการผูกขาดที่อาจยืดเยื้อ",
+                            "สำนักงานกฎหมาย Sadis \u0026 Goldberg เปิดการสอบสวนในเดือนธันวาคม 2026 กรณีราคาเสนอซื้ออาจต่ำเกินไปและข้อกังวลด้านธรรมาภิบาลของซีอีโอ"
                         ],
-               "fundamental":  "Zscaler ให้บริการแพลตฟอร์ม Zero Trust Exchange เป็นด่านตรวจความปลอดภัยบนคลาวด์ระหว่างผู้ใช้ แอปพลิเคชัน และเครื่องมือ AI โดยในปีงบ FY2026 (สิ้นสุด 31 กรกฎาคม 2026) รายได้โต 25% แตะ 3.35 พันล้านดอลลาร์ มาจากค่าสมาชิกถึง 98% และใน Q1 FY2027 (ประกาศ 23 พฤศจิกายน 2026) ธุรกิจยังแกร่งต่อเนื่อง รายได้โต 20% YoY เป็น 949.3 ล้านดอลลาร์ ARR แตะ 3.882 พันล้านดอลลาร์ (+21%) ยอดภาระผูกพันรอรับรู้รายได้ (RPO) โต 23% เป็น 7.287 พันล้านดอลลาร์ และ EPS (non-GAAP) อยู่ที่ 1.23 ดอลลาร์ ชนะคาดการณ์ที่ 1.16 ดอลลาร์ ในห่วงโซ่ AI บริษัทได้อานิสงส์ทางอ้อม โดยยอดจอง AI Protect รอบ 12 เดือนทะลุ 100 ล้านดอลลาร์ แต่มูลค่าระยะยาวจากนี้ขึ้นอยู่กับความสำเร็จของดีล CrowdStrike เป็นหลัก",
-               "headline":  "ดีล CrowdStrike 43.9 พันล้านดอลลาร์ เปลี่ยน ZS สู่หุ้นอิงราคาควบรวม",
+               "fundamental":  "Zscaler ให้บริการแพลตฟอร์มความปลอดภัยแบบ Zero Trust บนคลาวด์ขนาดใหญ่ที่สุดในโลก ทำหน้าที่คัดกรองการเชื่อมต่อระหว่างผู้ใช้ ระบบงาน และแอปพลิเคชัน AI ในปีงบฯ 2026 (สิ้นสุด 31 กรกฎาคม 2026) บริษัททำรายได้ $3.35 พันล้าน (+25% YoY) กระแสเงินสดอิสระ $779 ล้าน และ ARR $3.77 พันล้าน โมเมนตัมต่อเนื่องสู่ไตรมาส 1/2027 (ประกาศ 23 พฤศจิกายน 2026) ด้วยรายได้ $949.3 ล้าน (+20% YoY) ARR $3.88 พันล้าน (+21% YoY) RPO $7.29 พันล้าน (+23% YoY) และกระแสเงินสดอิสระสูงสุดเป็นประวัติการณ์ $416.5 ล้าน แม้รายได้ผลิตภัณฑ์ Security for AI ยังเป็นสัดส่วนเล็ก (ราว $70 ล้าน ARR จากงาน Investor Day) แต่เติบโตเร็ว อย่างไรก็ตาม ข้อตกลงให้ CrowdStrike เข้าซื้อด้วยมูลค่าราว $43.9 พันล้านเมื่อวันที่ 23 พฤศจิกายน ทำให้มุมมองการลงทุนเปลี่ยนจากการเติบโตเดี่ยว ไปสู่การรวมเป็นแพลตฟอร์มความปลอดภัยระดับ ARR เกิน $10 พันล้าน",
+               "headline":  "CrowdStrike เตรียมซื้อ Zscaler เปลี่ยนเกมหุ้นหลังงบ Q1 แกร่ง",
                "news":  [
-                            "วันที่ 23 พฤศจิกายน 2026 CrowdStrike ตกลงเข้าซื้อกิจการ Zscaler ด้วยการแลกหุ้นทั้งหมดมูลค่าราว 43.9 พันล้านดอลลาร์ ที่อัตรา 1.135 หุ้น CRWD ต่อ 1 หุ้น ZS คาดปิดดีลช่วงปลายปี 2027 โดยผู้ถือหุ้น ZS จะถือสัดส่วนราว 15.9% ในบริษัทใหม่",
-                            "วันที่ 23 พฤศจิกายน 2026 Zscaler รายงานงบ Q1 FY2027 รายได้ 949.3 ล้านดอลลาร์ (+20% YoY) ARR 3.882 พันล้านดอลลาร์ (+21% YoY) กำไรต่อหุ้น non-GAAP 1.23 ดอลลาร์ (สูงกว่าคาด 1.16 ดอลลาร์) และกระแสเงินสดอิสระสูงสุดเป็นประวัติการณ์ 416 ล้านดอลลาร์ พร้อมยกเลิกคาดการณ์งบเนื่องจากอยู่ระหว่างควบรวม",
-                            "วันที่ 9 ธันวาคม 2026 Zscaler เปิดตัวชุดเครื่องมือความปลอดภัยสำหรับ AI Agent รวมถึง Agent Time Machine และ Endpoint AI Security ที่เชื่อมต่อกับระบบของ OpenAI และ NVIDIA เพื่อตรวจสอบและควบคุมการทำงานของ AI อัตโนมัติในองค์กร",
-                            "วันที่ 10 ธันวาคม 2026 หุ้น ZS ปรับลง 4.63% ปิดที่ 262.33 ดอลลาร์ ตามการร่วงลง 4.79% ของ CrowdStrike ที่ปิด 234.57 ดอลลาร์ ท่ามกลางแรงขายกลุ่มซอฟต์แวร์ความปลอดภัย ทำให้ ZS ซื้อขายต่ำกว่ามูลค่าแฝงของดีล (266.24 ดอลลาร์) เพียงราว 1.5%"
+                            "เมื่อวันที่ 23 พฤศจิกายน 2026 CrowdStrike ตกลงเข้าซื้อ Zscaler แบบแลกหุ้นทั้งหมดมูลค่าราว $43.9 พันล้าน ที่อัตรา 1.135 หุ้น CRWD ต่อ 1 หุ้น ZS โดยคาดว่าจะปิดดีลในช่วงครึ่งหลังของปีงบฯ 2028 ของ CrowdStrike",
+                            "เมื่อวันที่ 23 พฤศจิกายน 2026 Zscaler รายงานรายได้ไตรมาส 1/2027 ที่ $949.3 ล้าน (+20% YoY) ARR $3.88 พันล้าน (+21% YoY) RPO $7.29 พันล้าน (+23% YoY) และกระแสเงินสดอิสระสูงสุดเป็นประวัติการณ์ $416.5 ล้าน พร้อมถอนคาดการณ์ล่วงหน้าและยกเลิกการประชุมนักลงทุน",
+                            "ปลายเดือนพฤศจิกายน 2026 นักวิเคราะห์จาก Stifel, TD Cowen และ Wedbush ปรับลดคำแนะนำ Zscaler เป็น Hold หรือ Neutral เนื่องจากอัตราแลกหุ้นคงที่ 1.135 ทำให้ราคาหุ้นเคลื่อนไหวตาม CrowdStrike แทนการเติบโตของตัวเอง",
+                            "เดือนธันวาคม 2026 สำนักงานกฎหมาย Sadis \u0026 Goldberg LLP ประกาศสอบสวนกรณีหน้าที่ความซื่อสัตย์ของคณะกรรมการ โดยตั้งคำถามว่าราคาดีลต่ำกว่าจุดสูงสุดก่อนหน้าในปี 2026 และตรวจสอบบทบาทบอร์ดของซีอีโอ Jay Chaudhry ในบริษัทรวมกิจการ"
                         ],
-               "opportunity":  "หากหน่วยงานกำกับอนุมัติการควบรวม ผู้ถือหุ้น Zscaler จะได้ถือหุ้นราว 15.9% ในยักษ์ใหญ่ไซเบอร์ซีเคียวริตี้ที่รวมจุดแข็งด้าน Endpoint ของ CrowdStrike Falcon เข้ากับเครือข่าย Zero Trust Exchange ของ Zscaler ช่วยเพิ่มอำนาจต่อรองในการแข่งกับ Microsoft และ Palo Alto Networks ท่ามกลางยุคที่องค์กรต้องควบคุม AI Agent อัตโนมัติ ขณะเดียวกัน การเปิดตัว Agent Time Machine เมื่อ 9 ธันวาคม และกระแสเงินสดอิสระ Q1 FY2027 ที่ 416 ล้านดอลลาร์ สะท้อนว่าธุรกิจหลักยังขยายตัวได้ดีระหว่างรอปิดดีลปลายปี 2027",
-               "opportunityCheck":  "คะแนนสัดส่วนรายได้จาก AI ที่อยู่ในระดับต่ำยังสอดคล้องกับความจริง เพราะ ARR จากกลุ่ม Security for AI ยังอยู่ราว 70 ล้านดอลลาร์ หรือไม่ถึง 2% ของ ARR รวม 3.88 พันล้านดอลลาร์ อย่างไรก็ตาม ควรปรับเพิ่มคะแนนด้านโอกาสต่อยอด (optionality) และตำแหน่งทางการตลาดขึ้นเล็กน้อย เนื่องจากการเปิดตัว Agent Time Machine และ Endpoint AI Security เมื่อ 9 ธันวาคม 2026 ช่วยขยายบทบาทสู่การคุม AI Agent อัตโนมัติ และหากดีลควบรวมกับ CrowdStrike ผ่านฉลุย ศักยภาพการรุกตลาดความปลอดภัย AI แบบครบวงจรจะแข็งแกร่งขึ้นมาก",
+               "opportunity":  "หากหน่วยงานกำกับดูแลอนุมัติการเข้าซื้อกิจการ แพลตฟอร์ม Zero Trust Exchange ของ Zscaler จะผสานเข้ากับแพลตฟอร์ม Falcon ของ CrowdStrike สร้างระบบรักษาความปลอดภัยครบวงจรครอบคลุมอุปกรณ์ปลายทาง คลาวด์ เครือข่าย และระบบ AI แบบเอเจนต์บนฐาน ARR รวมกว่า $10 พันล้าน การขายพ่วงเครื่องมือ AI Guard และ AI Gateway ให้กับฐานลูกค้าองค์กรของ CrowdStrike อาจเร่งการเติบโตของรายได้กลุ่มความปลอดภัย AI ได้เร็วขึ้นจากฐานที่ยังเล็กในปัจจุบัน",
+               "opportunityCheck":  "คะแนนสัดส่วนรายได้จาก AI ดูเหมาะสมดี เพราะกลุ่ม Security for AI (ราว $70 ล้าน ARR จากงาน Investor Day) ยังเป็นส่วนน้อยมากเมื่อเทียบกับ ARR รวม $3.88 พันล้าน ส่วนคะแนนการเติบโตของตลาดและตำแหน่งในตลาดก็สอดคล้องกับความต้องการระบบป้องกัน AI องค์กรและขนาดแพลตฟอร์ม Zero Trust ของบริษัท สิ่งที่ควรพิจารณาขยับขึ้นคือโอกาสต่อยอด (optionality) หากดีล CrowdStrike ปิดสำเร็จ เพราะการรวมข้อมูลฝั่งอุปกรณ์ปลายทางกับ Zero Trust AI จะเปิดช่องทางขายพ่วงได้มาก ส่วนอำนาจต่อรองและการเป็นคอขวดยังจำกัดจากการแข่งขันกับ Palo Alto Networks และ Microsoft แม้แพลตฟอร์มรวมจะช่วยเพิ่มต้นทุนการย้ายค่ายได้ในระยะยาว",
                "pros":  [
-                            "ดีลแลกหุ้น 43.9 พันล้านดอลลาร์จาก CrowdStrike ช่วยพยุงมูลค่าที่อัตรา 1.135 หุ้น CRWD ต่อ 1 หุ้น ZS",
-                            "รายได้ Q1 FY2027 โต 20% YoY แตะ 949.3 ล้านดอลลาร์ พร้อมกระแสเงินสดอิสระสูงสุดเป็นประวัติการณ์ 416 ล้านดอลลาร์",
-                            "ยอด ARR พุ่งแตะ 3.882 พันล้านดอลลาร์ (+21% YoY) และ RPO โต 23% แตะ 7.287 พันล้านดอลลาร์",
-                            "การเปิดตัว Agent Time Machine เมื่อ 9 ธันวาคม เสริมความได้เปรียบในตลาดความปลอดภัยสำหรับ AI Agent",
-                            "โครงสร้างเทคนิคยังเป็นขาขึ้น ยืนเหนือเส้น EMA 50, 100 และ 200 วัน โดยวันย่อตัววอลุ่มเบาบาง"
+                            "รายได้ไตรมาส 1/2027 เติบโต 20% YoY แตะ $949.3 ล้าน พร้อมกระแสเงินสดอิสระสูงสุดเป็นประวัติการณ์ $416.5 ล้าน และอัตรากำไรจากการดำเนินงาน Non-GAAP 24.3%",
+                            "ARR แตะ $3.88 พันล้าน (+21% YoY) และภาระผูกพันตามสัญญาที่ยังไม่รับรู้รายได้ (RPO) เพิ่มขึ้น 23% เป็น $7.29 พันล้าน",
+                            "การรวมกิจการกับ CrowdStrike จะสร้างแพลตฟอร์มไซเบอร์ซิเคียวริตี้ที่มี ARR เกิน $10 พันล้าน ครอบคลุมตั้งแต่ปลายทาง คลาวด์ เครือข่าย ไปจนถึง AI",
+                            "ผลิตภัณฑ์ Security for AI ได้รับความสนใจจากองค์กรอย่างรวดเร็วท่ามกลางการใช้งาน Generative และ Agentic AI ที่เพิ่มขึ้น"
                         ],
                "risks":  [
-                             "การตรวจสอบด้านการผูกขาดจากสหรัฐฯ และยุโรปอาจยืดเยื้อ กำหนดเงื่อนไขเพิ่มเติม หรือสกัดกั้นดีลควบรวมมูลค่า 43.9 พันล้านดอลลาร์",
-                             "โครงสร้างดีลแบบแลกหุ้นทั้งหมดทำให้ผู้ถือหุ้น ZS รับความเสี่ยงโดยตรงหากราคาหุ้น CrowdStrike ปรับตัวลงหรือถูกกดค่า P/E",
-                             "ความเสี่ยงในการควบรวมแพลตฟอร์มขนาดใหญ่สองระบบ (Falcon และ Zero Trust Exchange) อาจกระทบการขายพ่วงหลังปิดดีล",
-                             "การแข่งขันรุนแรงจาก Microsoft, Palo Alto Networks และผู้ให้บริการคลาวด์รายใหญ่อาจกดดันราคาขายในระยะยาว"
+                             "หากราคาหุ้น CrowdStrike ปรับลง มูลค่าโดยนัยของอัตราแลกหุ้น 1.135 หุ้นต่อหุ้น ZS จะลดลงตามโดยตรง",
+                             "การตรวจสอบด้านการผูกขาดจากหน่วยงานกำกับดูแลในสหรัฐฯ และต่างประเทศอาจทำให้ดีลล่าช้า เปลี่ยนเงื่อนไข หรือถูกระงับ",
+                             "คดีความจากผู้ถือหุ้นหรือเงื่อนไขเพดานการออกหุ้น 20% ของ Nasdaq อาจสร้างความไม่แน่นอนหรือการปรับเป็นเงินสดบางส่วน",
+                             "ความเสี่ยงด้านการผสานเทคโนโลยีและวัฒนธรรมองค์กรระหว่าง Falcon ของ CrowdStrike กับ Zero Trust Exchange หลังปิดดีล",
+                             "การแข่งขันรุนแรงในตลาด SASE และความปลอดภัย AI จาก Palo Alto Networks, Microsoft และผู้ให้บริการคลาวด์รายใหญ่"
                          ],
-               "summary":  "วันที่ 23 พฤศจิกายน 2026 CrowdStrike ประกาศซื้อกิจการ Zscaler แบบแลกหุ้นมูลค่า 43.9 พันล้านดอลลาร์ ที่อัตรา 1.135 หุ้น CRWD ต่อ 1 หุ้น ZS คาดปิดดีลปลายปี 2027 วันเดียวกัน Zscaler ยังโชว์งบ Q1 FY2027 แกร่ง รายได้โต 20% YoY แตะ 949.3 ล้านดอลลาร์ และกระแสเงินสดอิสระสูงสุดเป็นประวัติการณ์ 416 ล้านดอลลาร์ ปัจจุบัน ZS เคลื่อนไหวตาม CRWD ใกล้ชิด การย่อตัว 4.63% ปิดที่ 262.33 ดอลลาร์เมื่อ 10 ธันวาคม เป็นไปตาม CRWD ที่ลง 4.79% ขณะที่ภาพเทคนิคยังเป็นขาขึ้นเหนือเส้นค่าเฉลี่ยหลัก",
-               "technical":  "Zscaler ปิดตลาดวันที่ 10 ธันวาคม 2026 ที่ 262.33 ดอลลาร์ ลดลง 4.63% ในวันเดียว แต่ภาพเทคนิคหลักยังคงเป็นขาขึ้นชัดเจน ราคาหุ้นยืนเหนือเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA ซึ่งช่วยกรองแนวโน้มราคา) ทั้งสามเส้นที่เรียงตัวสวยงาม ได้แก่ EMA 50 วัน (229.52 ดอลลาร์), 100 วัน (210.02 ดอลลาร์) และ 200 วัน (198.75 ดอลลาร์) ด้านโมเมนตัมยังเป็นบวก โดย MACD (ตัวชี้วัดแรงส่งแนวโน้ม) อยู่ที่ 17.72 สูงกว่าเส้นสัญญาณ 14.24 ให้ค่าฮิสโตแกรม +3.48 ส่วน RSI 14 (มาตรวัดแรงซื้อขาย 0–100 หากเกิน 70 คือซื้อมากไป ต่ำกว่า 30 คือขายมากไป) อยู่ที่ 56.19 สะท้อนแรงซื้อสมดุล ในกรอบ Bollinger Bands (กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่ครึ่งบนระหว่างเส้นกลาง 238.64 ดอลลาร์ (แนวรับแรก) และขอบบน 314.48 ดอลลาร์ โดยมีจุดสูงสุดรอบ 52 สัปดาห์ที่ 309.58 ดอลลาร์เป็นแนวต้านสำคัญ ที่น่าสังเกตคือปริมาณซื้อขายวันที่ 10 ธันวาคมอยู่ที่ 1.92 ล้านหุ้น น้อยกว่าครึ่งของค่าเฉลี่ย 20 วันที่ 4.03 ล้านหุ้น บ่งชี้ว่าแรงขายยังไม่รุนแรง"
+               "summary":  "Zscaler (ZS) ปิดที่ $289.42 เมื่อวันที่ 24 ธันวาคม 2026 ใกล้จุดสูงสุดรอบ 52 สัปดาห์ หลังวันที่ 23 พฤศจิกายน 2026 ที่เปลี่ยนภาพหุ้นอย่างสิ้นเชิง โดยงบไตรมาส 1/2027 ออกมาแข็งแกร่ง (รายได้ $949.3 ล้าน +20% YoY, ARR $3.88 พันล้าน +21% YoY) พร้อมข้อตกลงให้ CrowdStrike เข้าซื้อแบบแลกหุ้นมูลค่าราว $43.9 พันล้าน (1.135 หุ้น CRWD ต่อ 1 หุ้น ZS) สัญญาณเทคนิคยังเป็นขาขึ้นแต่วอลุ่มวันก่อนคริสต์มาสบางมาก ภาพรวมระยะยาวจึงปรับเป็นเฝ้าติดตาม เพราะราคาหุ้นตอนนี้ขับเคลื่อนด้วยโอกาสปิดดีล การอนุมัติจากหน่วยงานกำกับ และราคาหุ้น CRWD มากกว่าคาดการณ์ของบริษัทเอง",
+               "technical":  "จากข้อมูล 501 วันทำการ สัญญาณเทคนิคของ Zscaler ณ วันที่ 24 ธันวาคม 2026 ยังอยู่ในภาวะขาขึ้น แม้ราคาจะขับเคลื่อนตามดีลควบรวมเป็นหลัก ที่ $289.42 (+0.76%) ราคาอยู่เหนือเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โพเนนเชียล (EMA — เส้นแนวโน้มที่ให้น้ำหนักกับราคาล่าสุดมากกว่า) ทั้งสามเส้นอย่างชัดเจน ได้แก่ EMA 50 ($244.37), EMA 100 ($221.59) และ EMA 200 ($205.83) เรียงตัวในแนวโน้มขาขึ้น ด้านโมเมนตัม MACD 12/26/9 (เครื่องมือวัดแรงส่งแนวโน้มจากส่วนต่างค่าเฉลี่ยเคลื่อนที่) อยู่ที่ 14.14 สูงกว่าเส้นสัญญาณ 13.60 โดยฮิสโตแกรมยังเป็นบวกอ่อนๆ ที่ +0.54 ขณะที่ RSI 14 (มาตรวัดโมเมนตัม 0–100; เกิน 70 คือซื้อมากเกินไป ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 63.86 อยู่ในโซนแข็งแรงแต่ยังไม่ถึงเขตซื้อมากเกินไป ด้านความผันผวน ราคาอยู่ในครึ่งบนของ Bollinger Bands 20/2 (กรอบราคาอ้างอิงค่าเฉลี่ย 20 วัน) ระหว่างเส้นกลาง $272.62 กับขอบบน $304.77 และต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($309.58) ราว 6.5% (ต่ำสุด $114.62) แนวต้านสำคัญอยู่แถว $304.77–$309.58 ส่วนแนวรับอยู่ที่ $272.62 และ $244.37 อย่างไรก็ดี ปริมาณซื้อขาย 559,800 หุ้นคิดเป็นเพียง 23% ของค่าเฉลี่ย 20 วัน (2,474,325 หุ้น) สะท้อนการซื้อขายที่เบาบางช่วงก่อนวันหยุดคริสต์มาสและแรงยืนยันด้านวอลุ่มที่อ่อน"
            },
     "sources":  [
                     {
                         "date":  "2026-11-23",
-                        "publisher":  "CrowdStrike Investor Relations",
-                        "title":  "CrowdStrike to Acquire Zscaler, Bringing Network Security to the Falcon Platform",
-                        "url":  "https://ir.crowdstrike.com/news-events/press-releases/detail/1271/crowdstrike-to-acquire-zscaler-bringing-network-security"
+                        "publisher":  "CrowdStrike",
+                        "title":  "CrowdStrike to Acquire Zscaler, Bringing Network Security and Zero Trust to the Falcon Platform",
+                        "url":  "https://www.crowdstrike.com/press-releases/crowdstrike-to-acquire-zscaler-bringing-network-security-and-zero-trust-to-the-falcon-platform/"
                     },
                     {
                         "date":  "2026-11-23",
                         "publisher":  "Zscaler Investor Relations",
                         "title":  "Zscaler Announces First Quarter Fiscal Year 2027 Financial Results",
-                        "url":  "https://ir.zscaler.com/news-releases/news-release-details/zscaler-announces-first-quarter-fiscal-year-2027-financial-results"
+                        "url":  "https://ir.zscaler.com"
                     },
                     {
-                        "date":  "2026-11-23",
-                        "publisher":  "U.S. SEC EDGAR",
-                        "title":  "Zscaler, Inc. Form 8-K (Merger Agreement with CrowdStrike)",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000222/zs-20261122.htm"
-                    },
-                    {
-                        "date":  "2026-12-09",
-                        "publisher":  "Zscaler Investor Relations",
-                        "title":  "Zscaler Unveils New Innovations to Secure the Agentic Enterprise",
-                        "url":  "https://ir.zscaler.com/news-releases/news-release-details/zscaler-unveils-new-innovations-secure-agentic-enterprise"
-                    },
-                    {
-                        "date":  "2026-12-09",
-                        "publisher":  "SiliconANGLE",
-                        "title":  "AI agents have identities too, and Zscaler wants to hold them accountable",
-                        "url":  "https://siliconangle.com/2026/12/09/ai-agents-identities-zscaler-accountable/"
-                    },
-                    {
-                        "date":  "2026-09-10",
-                        "publisher":  "U.S. SEC EDGAR",
-                        "title":  "Zscaler, Inc. Form 10-K for the Fiscal Year Ended July 31, 2026",
+                        "date":  "2026-09-03",
+                        "publisher":  "U.S. Securities and Exchange Commission",
+                        "title":  "Zscaler, Inc. Form 10-K for Fiscal Year Ended July 31, 2026",
                         "url":  "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000157/zs-20260731.htm"
+                    },
+                    {
+                        "date":  "2026-11-24",
+                        "publisher":  "Business Insider",
+                        "title":  "Zscaler downgraded to Hold from Buy at Stifel following CrowdStrike deal",
+                        "url":  "https://www.businessinsider.com/zscaler-downgraded-to-hold-from-buy-at-stifel-2026-11"
+                    },
+                    {
+                        "date":  "2026-11-24",
+                        "publisher":  "Investing.com",
+                        "title":  "TD Cowen downgrades Zscaler stock rating on acquisition news",
+                        "url":  "https://www.investing.com/news/analyst-upgrades/td-cowen-downgrades-zscaler-stock-rating-on-acquisition-news-93CH-3694373"
                     }
                 ],
     "revenueMix":  {
@@ -758,14 +752,14 @@
                        "segments":  [
                                         {
                                             "ai":  "partly",
-                                            "name":  "Zero-trust security subscriptions and support",
-                                            "name_th":  "ค่าสมาชิกและบริการสนับสนุนความปลอดภัย Zero-Trust",
+                                            "name":  "Subscription and support",
+                                            "name_th":  "ค่าบริการสมาชิกและการสนับสนุน",
                                             "pct":  98
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Professional services and other",
-                                            "name_th":  "บริการวิชาชีพและรายได้อื่น",
+                                            "name":  "Professional and other services",
+                                            "name_th":  "บริการวิชาชีพและบริการอื่น",
                                             "pct":  2
                                         }
                                     ],

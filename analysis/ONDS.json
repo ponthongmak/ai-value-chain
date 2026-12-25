@@ -2,85 +2,47 @@
     "ticker":  "ONDS",
     "name":  "Ondas",
     "symbol":  "NASDAQ:ONDS",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:35:14Z",
+    "generatedAt":  "2026-12-25T15:04:09Z",
     "costUsd":  null,
-    "stance":  "bearish",
+    "durationSec":  83,
+    "tokens":  null,
+    "stance":  "neutral",
     "thesis":  "watch",
     "indicators":  {
                        "symbol":  "NASDAQ:ONDS",
                        "yahoo":  "ONDS",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:32:29Z",
-                       "price":  4.11,
-                       "open":  4.05,
-                       "high":  4.25,
-                       "low":  4.03,
-                       "volume":  33919200,
-                       "avgVolume20":  39669390,
-                       "changePct":  -0.24,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:02:49Z",
+                       "price":  5.17,
+                       "open":  4.84,
+                       "high":  5.28,
+                       "low":  4.62,
+                       "volume":  40495100,
+                       "avgVolume20":  37447060,
+                       "changePct":  10,
                        "historyDays":  501,
-                       "ema50":  5.33,
-                       "ema100":  6.36,
-                       "ema200":  7.12,
+                       "ema50":  5.03,
+                       "ema100":  6,
+                       "ema200":  6.84,
                        "bb":  {
-                                  "upper":  5.06,
-                                  "middle":  4.29,
-                                  "lower":  3.51
+                                  "upper":  5.12,
+                                  "middle":  4.28,
+                                  "lower":  3.44
                               },
                        "macd":  {
-                                    "macd":  -0.41,
-                                    "signal":  -0.48,
-                                    "hist":  0.07
+                                    "macd":  -0.02,
+                                    "signal":  -0.21,
+                                    "hist":  0.19
                                 },
-                       "rsi14":  39.3,
+                       "rsi14":  59.19,
                        "high52w":  15.28,
                        "low52w":  3.48,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         8.53
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         7.68
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         7.68
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         7.83
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         8.02
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         8.24
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         7.92
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         7.41
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         7.82
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         7.35
-                                     ],
                                      [
                                          "2026-07-08",
                                          7.52
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          4.11
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         4
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         3.72
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         3.63
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         3.73
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         4.22
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         4.68
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         5.15
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         4.71
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         4.7
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         5.17
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          10.06,
-                                          9.97,
-                                          9.88,
-                                          9.8,
-                                          9.73,
-                                          9.67,
-                                          9.6,
-                                          9.51,
-                                          9.45,
-                                          9.37,
                                           9.29,
                                           9.23,
                                           9.15,
@@ -642,119 +634,147 @@
                                           5.5,
                                           5.43,
                                           5.38,
-                                          5.33
+                                          5.33,
+                                          5.28,
+                                          5.22,
+                                          5.16,
+                                          5.1,
+                                          5.07,
+                                          5.05,
+                                          5.06,
+                                          5.04,
+                                          5.03,
+                                          5.03
                                       ]
                    },
     "en":  {
-               "caution":  "Rapid acquisition-led growth has introduced heavy execution friction. GAAP gross margin plunged from 43.1% in Q2 to 21.8% in Q3 2026 due to precision-strike production inefficiencies and acquisition accounting, while GAAP operating loss widened to $189.5M. Issuing 5.02M shares for Aran Defense on December 9 underscores ongoing dilution overhang, and ~39.6% short interest (232.8M shares as of November 30) signals persistent institutional skepticism. A breakdown below $3.48 support would confirm fresh lows.",
+               "caution":  "The headline $500 million U.S. Army award is a spending ceiling rather than guaranteed revenue, with an initial order of just $865,716. Investors should also watch rapid acquisition integration, dilution risk from past equity and warrant issuances, and whether GAAP gross margin recovers from its 21.8% Q3 2026 level. Although the stock bounced sharply, it remains far below its EMA 100 ($6.00) and EMA 200 ($6.84), meaning a failure to hold above $5.03 could quickly retest the $3.48 support zone.",
                "cons":  [
-                            "GAAP gross margin compressed sharply from 43.1% in Q2 to 21.8% in Q3 2026 on precision-strike production inefficiencies.",
-                            "Q3 GAAP operating loss widened to $189.5M and Adjusted EBITDA loss reached $59.7M despite doubling revenue sequentially.",
-                            "Extreme short interest (~39.6% of float as of Nov 30, 2026) and repeated equity issuance, including 5.02M shares for Aran Defense, weigh on sentiment.",
-                            "Heavy reliance on defense M\u0026A roll-ups (DZYNE, Cyberhawk, Sentrycs, Aran Defense) creates significant operational integration risk."
+                            "GAAP gross margin compressed to 21.8% in Q3 2026 from 43.1% in Q2, widening Adjusted EBITDA loss to $59.7 million.",
+                            "The $500 million U.S. Army contract is an IDIQ ceiling rather than booked revenue, starting with an $865,716 initial order.",
+                            "Shares still trade well below EMA 100 ($6.00) and EMA 200 ($6.84), leaving the long-term downtrend intact.",
+                            "Aggressive M\u0026A expansion has increased integration complexity and kept investor concerns elevated around share dilution."
                         ],
-               "fundamental":  "Ondas has transformed in 2026 from a small dual-segment operator into a rapidly scaling defense-autonomy roll-up. After deconsolidating Ondas Networks on January 16, 2026, it reports one segment spanning autonomous drones, counter-drone systems, and tactical precision strike. In Q3 2026, revenue surged over 16x year-over-year to $167.5M (64% pro forma organic growth), bringing nine-month revenue to $301.4M, while backlog climbed 36% sequentially to $835M. Management guided to over $250M in Q4 revenue, at least $550M for FY2026, and at least $1.1B for FY2027, supported by $820.3M in cash and the December 9 closing of Israeli manufacturer Aran Defense. Within the AI value chain, Ondas is an edge-autonomy defense beneficiary—not an AI data-center supplier—and Q3\u0027s GAAP gross margin drop to 21.8% and $59.7M Adjusted EBITDA loss highlight steep integration costs.",
-               "headline":  "Record $835M backlog collides with 21.8% gross margin and 40% short interest",
+               "fundamental":  "Ondas has rapidly shifted from a small industrial wireless vendor into a fast-scaling defense and autonomous systems platform, built through acquisitions including DZYNE Technologies, BIRD Aerosystems, and Aran Defense. Per its FY2025 Form 10-K, Ondas Autonomous Systems already generated 98% ($49.8 million) of total $50.7 million revenue, while Ondas Networks contributed just 2% ($1.0 million)—far more skewed than the page\u0027s earlier 75/25 estimate. In Q3 2026 (reported November 12, 2026), revenue jumped 100% sequentially to $167.5 million on an $835 million backlog, with $820 million in liquidity and raised FY2026 revenue guidance of at least $550 million (initial FY2027 target: $1.1 billion+). For an AI-infrastructure investor, Ondas sits on the physical-autonomy edge—defense and industrial drones—rather than core compute or data centers, and GAAP profitability remains unachieved (Q3 net loss of $64.7 million).",
+               "headline":  "Army counter-drone win sparks rebound, but downtrend and thin margins persist",
                "news":  [
-                            "Nov 10, 2026: Ondas received a purchase order under its \"Digital Bat\" tactical attack drone program, advancing the precision-strike platform toward serial manufacturing.",
-                            "Nov 12, 2026: Q3 2026 revenue reached a record $167.5M with backlog jumping 36% QoQ to $835M; management lifted FY2026 guidance to at least $550M and initiated a $1.1B+ FY2027 target, though GAAP gross margin fell to 21.8% and Adjusted EBITDA loss widened to $59.7M.",
-                            "Nov 13–16, 2026: Lake Street trimmed its target from $19 to $14 and Stifel lowered its target from $18 to $15 while keeping Buy ratings, reflecting near-term margin and execution caution.",
-                            "Nov 30, 2026: Short interest stood at ~232.8M shares (~39.6% of float), down slightly from ~250.2M shares (~42.3%+) on Nov 13, keeping ONDS among the most heavily shorted U.S. defense-tech names.",
-                            "Dec 9, 2026: Ondas closed the acquisition of Israeli defense manufacturer Aran Defense Ltd. via Airobotics, registering 5,019,533 common shares for seller resale (capped at 10% of 10-day average daily volume)."
+                            "On December 24, 2026, Ondas announced its DZYNE Technologies unit (Ondas Sentinel) won a U.S. Army IDIQ counter-drone contract with a $500 million ceiling through December 2029, including an initial $865,716 Dronebuster order.",
+                            "On December 23, 2026, subsidiary BIRD Aerosystems secured an approximately $60 million (€55 million) contract from a European NATO member state for special-mission ISR and airborne missile protection aircraft.",
+                            "On December 17, 2026, Cyberhawk received a nationwide FAA waiver allowing a single remote pilot to fly up to four autonomous inspection drones simultaneously beyond visual line of sight.",
+                            "On December 9, 2026, Ondas completed its acquisition of Israeli defense engineering and manufacturing firm Aran Defense Ltd. to expand production capacity.",
+                            "Following the December 24 contract news, Oppenheimer reiterated its Outperform rating ($18 target), whereas Lake Street had trimmed its Buy target from $19 to $14 in mid-November 2026 citing sector multiple compression."
                         ],
-               "opportunity":  "For long-term investors tracking physical AI and defense autonomy, Ondas combines rare top-line scale with a substantial $820.3M cash buffer and $835M backlog. Closing Aran Defense adds ~4,400 square meters of in-house Israeli manufacturing to support serial production under the Digital Bat drone program. If management delivers its Q4 operating-platform Adjusted EBITDA breakeven target and stabilizes gross margins above 35%, heavily crowded short positions (~40% of float) could amplify any fundamental re-rating.",
-               "opportunityCheck":  "After deconsolidating its railroad wireless unit in January 2026 and scaling defense acquisitions toward a $550M+ annual run rate, Ondas is now a pure-play autonomous systems business. That warrants nudging AI revenue exposure and market position modestly higher, as edge autonomy now drives virtually all sales rather than a partial mix. However, bottleneck and pricing power should remain constrained until management proves it can reverse Q3\u0027s sharp GAAP gross margin drop from 43.1% to 21.8%.",
+               "opportunity":  "Back-to-back wins—selection for the U.S. Army\u0027s Domestic Shield program, the $60 million European NATO order, and Cyberhawk\u0027s nationwide 1-to-4 BVLOS FAA waiver—validate Ondas\u0027 transition into scalable defense and infrastructure autonomy. With $835 million in backlog entering Q4 2026, management\u0027s push to slow M\u0026A and focus on execution could unlock operating leverage toward its stated Q3 2027 company-wide Adjusted EBITDA breakeven goal. A sustained break above $6.00 would signal stronger market confidence in converting contract ceilings into cash flow.",
+               "opportunityCheck":  "The page\u0027s overall view rightly frames Ondas as an indirect, edge-autonomy AI play rather than a core data-center supplier, since revenue is driven by defense budgets and counter-drone demand. However, the market-position sub-score looks slightly understated after December\u0027s wins: selection for the U.S. Army Domestic Shield IDIQ (reportedly screened against over 70 competitors), the $60 million NATO contract, and Cyberhawk\u0027s nationwide BVLOS waiver merit a modest upward nudge. Conversely, bottleneck and pricing power rightly remains low given Q3 2026 GAAP gross margin of just 21.8% and competitive hardware integration.",
                "pros":  [
-                            "Q3 2026 revenue hit a record $167.5M (+100% QoQ; +64% pro forma organic YoY), with backlog surging 36% QoQ to $835M.",
-                            "Management raised FY2026 revenue guidance to at least $550M and initiated a FY2027 target of at least $1.1B excluding future M\u0026A.",
-                            "Balance sheet holds $820.3M in cash and short-term investments as of Sep 30, 2026, providing multi-year execution runway.",
-                            "Closing Aran Defense on Dec 9, 2026 adds in-house Israeli manufacturing capacity to scale tactical drone programs like Digital Bat."
+                            "U.S. Army awarded Ondas Sentinel a $500 million ceiling counter-drone IDIQ contract on December 24, 2026.",
+                            "European NATO member signed a ~$60 million airborne ISR and missile-protection deal on December 23, 2026.",
+                            "Cyberhawk won a nationwide FAA waiver on December 17, 2026 for 1-to-4 remote autonomous drone flights.",
+                            "Q3 2026 revenue doubled sequentially to $167.5 million, lifting backlog to $835 million with $820 million in liquidity."
                         ],
                "risks":  [
-                             "Continued gross margin erosion or delayed Adjusted EBITDA breakeven beyond Q4 2026 (operating platform) and Q3 2027 (company-wide).",
-                             "Shareholder dilution from acquisition-related equity issuances and resale registrations.",
-                             "Execution and integration bottlenecks across multiple recently acquired defense subsidiaries.",
-                             "Geopolitical, export-control, and defense-budget concentration risks, particularly around Israeli defense operations."
+                             "IDIQ contract conversion risk: actual task orders may fall well short of the $500 million U.S. Army ceiling.",
+                             "Margin and profitability pressure: Q3 2026 GAAP gross margin fell to 21.8% alongside a $59.7 million Adjusted EBITDA loss.",
+                             "M\u0026A integration and dilution overhang: digesting multiple defense acquisitions while managing equity and warrant dilution.",
+                             "Technical breakdown risk: losing immediate EMA 50 support ($5.03) could reopen downside toward the $3.48 52-week low."
                          ],
-               "summary":  "Ondas (ONDS) trades at $4.11, down 73% from its $15.28 52-week high, despite posting record Q3 2026 revenue of $167.5M on November 12 and lifting its FY2026 target to at least $550M. Following the January 2026 deconsolidation of Ondas Networks and rapid defense acquisitions, Ondas is now a pure-play autonomous drone and counter-drone platform backed by an $835M backlog and $820.3M in cash. However, Q3 GAAP gross margin fell to 21.8%, Adjusted EBITDA loss widened to $59.7M, and ~40% short interest keeps the chart in a steep downtrend.",
-               "technical":  "ONDS remains in a pronounced downtrend as of December 10, 2026. At $4.11, the stock trades well below all three exponential moving averages—EMA 50 ($5.33), EMA 100 ($6.36), and EMA 200 ($7.12)—stacked in bearish order (price below short-, medium-, and long-term averages). Shares sit 73% below their 52-week high of $15.28 and near the bottom of their $3.48–$15.28 range. Within the Bollinger Bands (a volatility envelope around the 20-day average), price hovers in the lower half below the $4.29 middle band, with immediate support near the $3.51 lower band and $3.48 52-week low, and resistance at $4.29 and $5.06–$5.33. Momentum shows early signs of slowing its descent: RSI 14 (a 0–100 momentum gauge; under 30 is oversold) sits at a weak 39.3, while MACD (a trend-momentum indicator) remains negative at -0.41 but sits above its -0.48 signal line with a +0.07 histogram. Volume of 33.9M shares trails the 39.7M 20-day average by 14.5%, indicating cautious participation rather than capitulation or aggressive accumulation."
+               "summary":  "ONDS surged 10% to $5.17 on December 24, 2026 after winning a $500 million ceiling U.S. Army counter-drone IDIQ contract, capping a strong week alongside a ~$60 million NATO deal and a nationwide FAA autonomous-flight waiver. The rebound lifted shares just above EMA 50 ($5.03), though the broader trend remains bearish below EMA 100 ($6.00) and EMA 200 ($6.84), down 66% from the $15.28 52-week high. Record Q3 revenue ($167.5 million) and $835 million backlog validate demand, but 21.8% GAAP gross margin and unproven IDIQ order conversion keep the thesis on watch.",
+               "technical":  "As of December 24, 2026 (501 trading days), ONDS closed at $5.17 (+10%, intraday $4.62–$5.28), extending a sharp rebound off the $3.48 double-bottom hit on November 25 and December 16, 2026. The long-term trend remains bearish: exponential moving averages (EMAs, trend-tracking average prices) sit in a downward stack with EMA 50 ($5.03) below EMA 100 ($6.00) and EMA 200 ($6.84). Still, reclaiming EMA 50 ($5.03) turns it into immediate support, while $6.00 and $6.84 act as major overhead resistance. Momentum is improving: MACD (a trend-momentum difference gauge) reads -0.02 versus a -0.21 signal line, keeping the histogram positive at +0.19, though MACD remains slightly below zero. RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 overbought) stands at 59.19, signaling firm but not overbought buying pressure. Price sits slightly above the upper Bollinger Band (a 20-day volatility range from $3.44 to $5.12, middle $4.28), indicating a stretched short-term bounce, yet near the bottom 14% of its $3.48–$15.28 52-week range. Volume of 40.50 million shares was roughly 8% above the 20-day average (37.45 million), offering modest confirmation."
            },
     "th":  {
-               "caution":  "การโตเร็วจากการควบรวมกิจการกำลังสร้างแรงเสียดทานด้านการดำเนินงาน อัตรากำไรขั้นต้นตาม GAAP ใน Q3 2026 ร่วงจาก 43.1% เหลือ 21.8% จากปัญหาประสิทธิภาพการผลิตโดรนโจมตีและผลกระทบทางบัญชี ส่วนขาดทุนจากการดำเนินงานบานปลายเป็น $189.5M การออกหุ้นเพิ่ม 5.02 ล้านหุ้นเพื่อปิดดีล Aran Defense เมื่อ 9 ธ.ค. ตอกย้ำความเสี่ยง Dilution ขณะที่ Short Interest สูงถึง ~39.6% ของหุ้นหมุนเวียน (ณ 30 พ.ย.) สะท้อนความกังขาของนักลงทุนสถาบัน หากหลุดแนวรับ $3.48 จะเป็นการทำจุดต่ำสุดใหม่",
+               "caution":  "มูลค่า 500 ล้านดอลลาร์สหรัฐของกองทัพบกสหรัฐฯ เป็นเพียงเพดานสัญญา (IDIQ ceiling) ไม่ใช่รายได้ที่รับประกันแล้ว โดยมีคำสั่งซื้อเริ่มต้นเพียง 865,716 ดอลลาร์สหรัฐ นักลงทุนยังควรติดตามการรวมกิจการหลังซื้อบริษัทจำนวนมาก ความเสี่ยงด้านการเพิ่มทุนหรือ warrant และดูว่าอัตรากำไรขั้นต้นแบบ GAAP จะฟื้นจาก 21.8% ใน Q3 2026 ได้หรือไม่ แม้ราคาจะรีบาวด์แรง แต่ยังอยู่ต่ำกว่า EMA 100 ($6.00) และ EMA 200 ($6.84) หากหลุด $5.03 อาจกลับไปทดสอบแนวรับเดิมแถว $3.48",
                "cons":  [
-                            "อัตรากำไรขั้นต้น (GAAP) ใน Q3 2026 ร่วงแรงจาก 43.1% ใน Q2 เหลือ 21.8% จากต้นทุนและประสิทธิภาพการผลิตโดรนโจมตีแม่นยำ",
-                            "ขาดทุนจากการดำเนินงาน (GAAP) ขยายตัวเป็น $189.5M และ Adjusted EBITDA ขาดทุนเพิ่มเป็น $59.7M แม้ว่ารายได้จะโตเท่าตัวจากไตรมาสก่อน",
-                            "สัดส่วนการขายชอร์ต (Short Interest) สูงมากที่ ~39.6% ของหุ้นหมุนเวียน ณ 30 พ.ย. 2026 ควบคู่แรงกดดันจากการออกหุ้นเพิ่มทุนเพื่อซื้อกิจการ เช่น 5.02 ล้านหุ้นในดีล Aran Defense",
-                            "การพึ่งพาการควบรวมกิจการหลายแห่งพร้อมกัน (DZYNE, Cyberhawk, Sentrycs, Aran Defense) สร้างความเสี่ยงสูงในการผสานระบบและคุมต้นทุน"
+                            "อัตรากำไรขั้นต้นแบบ GAAP ใน Q3 2026 ลดลงเหลือ 21.8% จาก 43.1% ใน Q2 ส่งผลให้ขาดทุน Adjusted EBITDA ขยายเป็น 59.7 ล้านดอลลาร์สหรัฐ",
+                            "สัญญากองทัพบกสหรัฐฯ 500 ล้านดอลลาร์สหรัฐเป็นเพียงเพดานวงเงิน IDIQ ไม่ใช่รายได้แน่นอน โดยออเดอร์เริ่มต้นอยู่ที่ 865,716 ดอลลาร์สหรัฐ",
+                            "ราคายังต่ำกว่า EMA 100 ($6.00) และ EMA 200 ($6.84) ทำให้แนวโน้มขาลงระยะยาวยังไม่เปลี่ยน",
+                            "การเร่งซื้อกิจการหลายแห่งเพิ่มความซับซ้อนในการรวมธุรกิจ และทำให้นักลงทุนยังกังวลเรื่อง dilution ของหุ้น"
                         ],
-               "fundamental":  "ในปี 2026 Ondas พลิกโฉมจากบริษัทขนาดเล็กที่มี 2 ธุรกิจ มาเป็นผู้เล่นด้านโดรนและระบบป้องกันประเทศอัตโนมัติแบบเต็มตัว หลังแยกงบการเงินธุรกิจเครือข่ายไร้สาย Ondas Networks ออกเมื่อ 16 ม.ค. 2026 ปัจจุบันบริษัทจึงรายงานเพียงส่วนงานเดียวคือระบบอัตโนมัติและป้องกันประเทศ โดยใน Q3 2026 รายได้พุ่งกว่า 16 เท่าตัว YoY เป็น $167.5M (โตแบบ Organic 64% YoY) ดันรายได้ 9 เดือนแรกเป็น $301.4M และ Backlog แตะ $835M (+36% QoQ) ผู้บริหารตั้งเป้ารายได้ Q4 กว่า $250M ทั้งปี 2026 อย่างน้อย $550M และปี 2027 อย่างน้อย $1.1B โดยมีเงินสด $820.3M และโรงงาน Aran Defense ที่เพิ่งปิดดีล 9 ธ.ค. รองรับ ในห่วงโซ่มูลค่า AI Ondas อยู่ในฝั่ง Physical AI / Edge Autonomy ด้านกลาโหม ไม่ใช่ซัพพลายเออร์ดาต้าเซ็นเตอร์ แต่อัตรากำไรขั้นต้นที่ร่วงเหลือ 21.8% และขาดทุน Adjusted EBITDA $59.7M ยังเป็นบทพิสูจน์สำคัญ",
-               "headline":  "Backlog สูงเป็นประวัติการณ์ $835M สวนทางมาร์จิ้นร่วงเหลือ 21.8% และแรงชอร์ตเกือบ 40%",
+               "fundamental":  "Ondas เปลี่ยนผ่านอย่างรวดเร็วจากผู้ให้บริการเครือข่ายไร้สายภาคอุตสาหกรรมขนาดเล็ก มาสู่แพลตฟอร์มระบบอัตโนมัติและกลาโหมผ่านการเข้าซื้อกิจการอย่าง DZYNE Technologies, BIRD Aerosystems และ Aran Defense ตามแบบรายงาน 10-K ปี FY2025 กลุ่ม Ondas Autonomous Systems สร้างรายได้ถึง 98% (49.8 ล้านดอลลาร์สหรัฐ) จากรายได้รวม 50.7 ล้านดอลลาร์สหรัฐ ขณะที่ Ondas Networks เหลือเพียง 2% (1.0 ล้านดอลลาร์สหรัฐ) ต่างจากประมาณการเดิมบนหน้าเว็บที่ 75/25 อย่างชัดเจน ใน Q3 2026 (ประกาศ 12 พ.ย. 2026) รายได้โต 100% QoQ เป็น 167.5 ล้านดอลลาร์สหรัฐ มี backlog 835 ล้านดอลลาร์สหรัฐ เงินสดและสภาพคล่อง 820 ล้านดอลลาร์สหรัฐ และปรับเพิ่มเป้ารายได้ FY2026 เป็นอย่างน้อย 550 ล้านดอลลาร์สหรัฐ (เป้าเบื้องต้นปี 2027 ที่ 1.1 พันล้านดอลลาร์สหรัฐขึ้นไป) สำหรับนักลงทุน AI-infrastructure บริษัทจัดอยู่ฝั่ง edge autonomy อย่างโดรนกลาโหมมากกว่าดาต้าเซ็นเตอร์ และยังขาดทุนสุทธิแบบ GAAP (Q3 ขาดทุน 64.7 ล้านดอลลาร์สหรัฐ)",
+               "headline":  "ดีลต่อต้านโดรนกองทัพบกสหรัฐฯ หนุนราคาเด้ง แต่เทรนด์ใหญ่และมาร์จิ้นยังต้องจับตา",
                "news":  [
-                            "10 พ.ย. 2026: Ondas ได้รับคำสั่งซื้อภายใต้โครงการโดรนโจมตีทางยุทธวิธี \"Digital Bat\" เดินหน้าเข้าสู่ขั้นการผลิตเชิงปริมาณสำหรับกลุ่ม Precision Strike",
-                            "12 พ.ย. 2026: ประกาศงบ Q3 2026 รายได้ทุบสถิติ $167.5M และ Backlog พุ่ง 36% QoQ เป็น $835M พร้อมปรับเป้ารายได้ปี 2026 เป็นอย่างน้อย $550M และเปิดเป้าปี 2027 ที่ $1.1B+ แต่ GAAP Gross Margin ร่วงเหลือ 21.8% และ Adjusted EBITDA ขาดทุนเพิ่มเป็น $59.7M",
-                            "13–16 พ.ย. 2026: โบรกเกอร์ Lake Street ปรับลดราคาเป้าหมายจาก $19 เป็น $14 และ Stifel ปรับลดจาก $18 เป็น $15 แม้ยังคงคำแนะนำ Buy เพื่อสะท้อนความกังวลด้านมาร์จิ้นและการดำเนินงานระยะสั้น",
-                            "30 พ.ย. 2026: ยอด Short Interest อยู่ที่ ~232.8 ล้านหุ้น (~39.6% ของหุ้นหมุนเวียน) ลดลงเล็กน้อยจาก ~250.2 ล้านหุ้น (~42.3%+) เมื่อ 13 พ.ย. แต่ยังเป็นหนึ่งในหุ้นเทคโนโลยีกลาโหมสหรัฐฯ ที่ถูกชอร์ตหนักที่สุด",
-                            "9 ธ.ค. 2026: ปิดดีลเข้าซื้อกิจการ Aran Defense Ltd. ผู้ผลิตด้านกลาโหมในอิสราเอลผ่านบริษัทลูก Airobotics พร้อมจดทะเบียนหุ้นสามัญ 5,019,533 หุ้นสำหรับผู้ขาย (จำกัดเพดานขายไม่เกิน 10% ของวอลุ่มเฉลี่ย 10 วัน)"
+                            "เมื่อ 24 ธ.ค. 2026 Ondas ประกาศว่าบริษัทลูก DZYNE Technologies (Ondas Sentinel) ชนะสัญญา IDIQ ระบบต่อต้านโดรนจากกองทัพบกสหรัฐฯ เพดาน 500 ล้านดอลลาร์สหรัฐถึงธ.ค. 2029 พร้อมออเดอร์แรก 865,716 ดอลลาร์สหรัฐสำหรับอุปกรณ์ Dronebuster",
+                            "เมื่อ 23 ธ.ค. 2026 บริษัทลูก BIRD Aerosystems คว้าสัญญามูลค่าราว 60 ล้านดอลลาร์สหรัฐ (55 ล้านยูโร) จากชาติสมาชิก NATO ในยุโรป สำหรับเครื่องบินภารกิจพิเศษ ISR และระบบป้องกันขีปนาวุธทางอากาศ",
+                            "เมื่อ 17 ธ.ค. 2026 Cyberhawk ได้รับการผ่อนผันจาก FAA ทั่วประเทศ ให้นักบินระยะไกล 1 คนควบคุมโดรนตรวจสอบอัตโนมัติพร้อมกันได้สูงสุด 4 ลำแบบ BVLOS",
+                            "เมื่อ 9 ธ.ค. 2026 Ondas ปิดดีลซื้อกิจการ Aran Defense Ltd. ในอิสราเอล เพื่อขยายกำลังการผลิตด้านกลาโหม",
+                            "หลังข่าวสัญญา 24 ธ.ค. Oppenheimer คงคำแนะนำ Outperform (เป้า $18) ขณะที่เมื่อกลางเดือน พ.ย. 2026 Lake Street ปรับลดเป้า Buy จาก $19 เหลือ $14 จากการหดตัวของ multiple ในกลุ่มโดรน"
                         ],
-               "opportunity":  "สำหรับนักลงทุนระยะยาวที่มองหาหุ้นกลุ่ม Physical AI และโดรนป้องกันประเทศ Ondas มีทั้งขนาดรายได้ที่ขยายตัวเร็ว Backlog $835M และเงินสดหนาถึง $820.3M การปิดดีล Aran Defense ยังช่วยเพิ่มพื้นที่โรงงานผลิตในอิสราเอล ~4,400 ตร.ม. เพื่อรองรับการผลิตโครงการ Digital Bat หากผู้บริหารทำได้ตามเป้า Adjusted EBITDA คุ้มทุนในระดับแพลตฟอร์มปฏิบัติการภายใน Q4 2026 และดึงมาร์จิ้นกลับมายืนเหนือ 35% สถานะชอร์ตที่หนาแน่นเกือบ 40% อาจเป็นแรงส่งให้ราคาฟื้นตัวแรงเมื่อความเชื่อมั่นกลับมา",
-               "opportunityCheck":  "หลังแยกงบธุรกิจเครือข่ายไร้สายรถไฟ (Ondas Networks) ออกในเดือน ม.ค. 2026 และขยายธุรกิจโดรนกลาโหมสู่ระดับรายได้ $550M+ ต่อปี Ondas กลายเป็นบริษัทระบบอัตโนมัติเต็มตัว จึงควรขยับคะแนนสัดส่วนรายได้ AI และตำแหน่งทางการตลาดขึ้นเล็กน้อย เพราะระบบอัตโนมัติที่ขับเคลื่อนด้วย Edge AI กลายเป็นรายได้หลักเกือบทั้งหมดแล้ว อย่างไรก็ตาม คะแนนด้านคอขวดและอำนาจกำหนดราคายังควรอยู่ในระดับต่ำต่อไป จนกว่าบริษัทจะพิสูจน์ได้ว่าสามารถฟื้นอัตรากำไรขั้นต้นจาก 21.8% ใน Q3 กลับมาได้อย่างยั่งยืน",
+               "opportunity":  "ดีลต่อเนื่องทั้งการได้รับคัดเลือกเข้าโครงการ Domestic Shield ของกองทัพบกสหรัฐฯ สัญญา NATO ยุโรป 60 ล้านดอลลาร์สหรัฐ และการผ่อนผัน FAA แบบ 1 ต่อ 4 ทั่วประเทศ ช่วยยืนยันว่า Ondas กำลังก้าวสู่ตลาดระบบอัตโนมัติและกลาโหมที่ขยายขนาดได้จริง ด้วย backlog สูงถึง 835 ล้านดอลลาร์สหรัฐก่อนเข้า Q4 2026 การชะลอดีล M\u0026A เพื่อโฟกัสการดำเนินงานอาจช่วยหนุน operating leverage ไปสู่เป้าหมายจุดคุ้มทุน Adjusted EBITDA ระดับบริษัทใน Q3 2027 หากราคาทะลุ $6.00 ได้อย่างมั่นคง จะสะท้อนความเชื่อมั่นของตลาดต่อการแปลงเพดานสัญญาเป็นรายได้จริงมากขึ้น",
+               "opportunityCheck":  "ภาพรวมบนหน้าเว็บจัดวาง Ondas ได้เหมาะแล้วว่าเป็นหุ้น AI ทางอ้อมฝั่ง edge autonomy ไม่ใช่โครงสร้างพื้นฐานดาต้าเซ็นเตอร์หลัก เพราะรายได้ขับเคลื่อนด้วยงบกลาโหมและภัยคุกคามโดรนเป็นสำคัญ อย่างไรก็ตาม คะแนนด้านตำแหน่งในตลาด (position) อาจต่ำไปเล็กน้อยหลังข่าวดีเดือนธันวาคม ทั้งการชนะคัดเลือกสัญญา Domestic Shield ของกองทัพบกสหรัฐฯ (ที่มีรายงานว่าคัดจากผู้แข่งขันกว่า 70 ราย) สัญญา NATO 60 ล้านดอลลาร์สหรัฐ และการผ่อนผัน FAA ทั่วประเทศ จึงควรขยับขึ้นเล็กน้อย ส่วนคะแนนคอขวดและอำนาจตั้งราคาสมเหตุสมผลแล้วที่อยู่ในระดับต่ำ เพราะอัตรากำไรขั้นต้น GAAP ใน Q3 2026 อยู่ที่เพียง 21.8%",
                "pros":  [
-                            "รายได้ Q3 2026 ทำสถิติสูงสุด $167.5M (+100% QoQ และโตแบบ Organic 64% YoY) พร้อม Backlog พุ่ง 36% QoQ แตะ $835M",
-                            "ผู้บริหารปรับเพิ่มเป้ารายได้ทั้งปี 2026 เป็นอย่างน้อย $550M และตั้งเป้าปี 2027 อย่างน้อย $1.1B โดยยังไม่รวมดีลซื้อกิจการในอนาคต",
-                            "ฐานะการเงินแข็งแกร่งด้วยเงินสดและเงินลงทุนระยะสั้น $820.3M ณ 30 ก.ย. 2026 เพียงพอรองรับการขยายกำลังผลิตได้หลายปี",
-                            "ปิดดีลซื้อ Aran Defense เมื่อ 9 ธ.ค. 2026 เพิ่มโรงงานผลิตด้านกลาโหมในอิสราเอลรองรับการผลิตโดรนเชิงปริมาณในโครงการ Digital Bat"
+                            "เมื่อ 24 ธ.ค. 2026 คว้าสัญญา IDIQ ต่อต้านโดรนจากกองทัพบกสหรัฐฯ เพดานวงเงิน 500 ล้านดอลลาร์สหรัฐ",
+                            "เมื่อ 23 ธ.ค. 2026 ชาติสมาชิก NATO ในยุโรปลงนามสัญญา ISR และป้องกันขีปนาวุธมูลค่าราว 60 ล้านดอลลาร์สหรัฐ",
+                            "เมื่อ 17 ธ.ค. 2026 Cyberhawk ได้สิทธิ์ FAA ทั่วประเทศบินโดรนอัตโนมัติแบบ BVLOS ได้พร้อมกัน 4 ลำต่อนักบิน 1 คน",
+                            "รายได้ Q3 2026 โตเท่าตัว QoQ แตะ 167.5 ล้านดอลลาร์สหรัฐ ดัน backlog สู่ 835 ล้านดอลลาร์สหรัฐ พร้อมสภาพคล่อง 820 ล้านดอลลาร์สหรัฐ"
                         ],
                "risks":  [
-                             "อัตรากำไรขั้นต้นฟื้นตัวช้ากว่าคาด หรือเป้าหมายจุดคุ้มทุน Adjusted EBITDA ล่าช้ากว่า Q4 2026 (ระดับแพลตฟอร์ม) และ Q3 2027 (ทั้งบริษัท)",
-                             "ผลกระทบ Dilution จากการออกหุ้นชำระค่าซื้อกิจการและการทยอยขายหุ้นจดทะเบียนของผู้ขายกิจการเดิม",
-                             "ความเสี่ยงด้านการผสานงานและควบคุมต้นทุนของบริษัทย่อยด้านกลาโหมหลายแห่งที่เพิ่งซื้อเข้ามา",
-                             "ความเสี่ยงด้านภูมิรัฐศาสตร์ การควบคุมการส่งออก และงบประมาณกลาโหม โดยเฉพาะฐานการผลิตในอิสราเอล"
+                             "ความเสี่ยงในการแปลงสัญญา IDIQ: คำสั่งซื้อจริงอาจต่ำกว่าเพดานวงเงิน 500 ล้านดอลลาร์สหรัฐของกองทัพบกสหรัฐฯ อย่างมาก",
+                             "แรงกดดันด้านมาร์จิ้นและขาดทุน: อัตรากำไรขั้นต้น GAAP ใน Q3 2026 ลดเหลือ 21.8% และขาดทุน Adjusted EBITDA 59.7 ล้านดอลลาร์สหรัฐ",
+                             "ความเสี่ยงจากการรวมกิจการและ dilution: ต้องผสานหลายบริษัทด้านกลาโหมเข้าด้วยกัน พร้อมความกังวลด้านการเพิ่มทุนและ warrant",
+                             "ความเสี่ยงทางเทคนิค: หากหลุดแนวรับ EMA 50 ($5.03) ราคาอาจอ่อนตัวกลับไปทดสอบจุดต่ำสุดรอบ 52 สัปดาห์ที่ $3.48"
                          ],
-               "summary":  "หุ้น Ondas (ONDS) ซื้อขายที่ $4.11 ร่วงลง 73% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $15.28 แม้บริษัทเพิ่งประกาศรายได้ Q3 2026 ทำสถิติใหม่ที่ $167.5M เมื่อ 12 พ.ย. และเพิ่มเป้ารายได้ทั้งปี 2026 เป็นอย่างน้อย $550M หลังแยกงบ Ondas Networks ออกใน ม.ค. 2026 Ondas กลายเป็นผู้เล่นโดรนและระบบป้องกันโดรนอัตโนมัติเต็มตัว มี Backlog $835M และเงินสด $820.3M แต่ GAAP Gross Margin ที่ร่วงเหลือ 21.8% ขาดทุน Adjusted EBITDA $59.7M และแรงชอร์ตเกือบ 40% ยังกดดันกราฟให้อยู่ในขาลงชัดเจน",
-               "technical":  "ณ วันที่ 10 ธ.ค. 2026 กราฟ ONDS ยังอยู่ในแนวโน้มขาลงชัดเจน ราคา $4.11 ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่ทั้ง 3 เส้น ได้แก่ EMA 50 ($5.33), EMA 100 ($6.36) และ EMA 200 ($7.12) ซึ่งเรียงตัวแบบขาลงเต็มรูปแบบ ราคาปรับตัวลงมาแล้ว 73% จากจุดสูงสุดรอบ 52 สัปดาห์ ($15.28) และอยู่ใกล้โซนต่ำสุดรอบ 52 สัปดาห์ที่ $3.48 เมื่อดูผ่าน Bollinger Bands (กรอบวัดความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่ครึ่งล่างใต้เส้นกลาง ($4.29) โดยมีแนวรับสำคัญที่ขอบล่าง $3.51 และโลว์ $3.48 ส่วนแนวต้านอยู่ที่ $4.29 และโซน $5.06–$5.33 ด้านโมเมนตัมเริ่มเห็นแรงขายชะลอตัวลงบ้าง: RSI 14 (ดัชนีวัดแรงส่ง 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ระดับอ่อนแรง 39.3 ขณะที่ MACD (เครื่องมือวัดทิศทางและแรงส่ง) ยังติดลบที่ -0.41 แต่ตัดเหนือเส้น Signal (-0.48) พร้อม Histogram เป็นบวกที่ +0.07 ส่วนปริมาณซื้อขาย 33.9 ล้านหุ้น ต่ำกว่าค่าเฉลี่ย 20 วันที่ 39.7 ล้านหุ้นราว 14.5% สะท้อนว่าตลาดยังรอดูท่าทีมากกว่าการเข้าสะสมจริงจัง"
+               "summary":  "หุ้น ONDS พุ่ง 10% ปิดที่ $5.17 เมื่อ 24 ธ.ค. 2026 หลังคว้าสัญญา IDIQ ต่อต้านโดรนจากกองทัพบกสหรัฐฯ เพดาน 500 ล้านดอลลาร์สหรัฐ ต่อเนื่องจากดีล NATO ราว 60 ล้านดอลลาร์สหรัฐ และการผ่อนผัน FAA ทั่วประเทศ การรีบาวด์ทำให้ราคากลับมายืนเหนือ EMA 50 ($5.03) ได้ แต่ภาพรวมใหญ่ยังเป็นขาลงใต้ EMA 100 ($6.00) และ EMA 200 ($6.84) โดยยังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($15.28) ราว 66% แม้งบ Q3 2026 จะโตแรง (รายได้ 167.5 ล้านดอลลาร์สหรัฐ, backlog 835 ล้านดอลลาร์สหรัฐ) แต่อัตรากำไรขั้นต้น GAAP ที่ 21.8% และความไม่แน่นอนในการแปลงเพดานสัญญาเป็นออเดอร์จริง ทำให้ยังต้องจับตาใกล้ชิด",
+               "technical":  "ณ วันที่ 24 ธ.ค. 2026 (มีข้อมูล 501 วันทำการ) ONDS ปิดที่ $5.17 (+10%, กรอบวัน $4.62–$5.28) ต่อยอดการฟื้นตัวจากฐานคู่ $3.48 เมื่อ 25 พ.ย. และ 16 ธ.ค. 2026 แนวโน้มระยะยาวยังเป็นขาลง โดยเส้นค่าเฉลี่ยเคลื่อนที่แบบ EMA (เส้นเฉลี่ยราคาที่ให้น้ำหนักวันล่าสุดมากกว่า) ยังเรียงตัวกดดันจากล่างขึ้นบน คือ EMA 50 ($5.03) \u003c EMA 100 ($6.00) \u003c EMA 200 ($6.84) อย่างไรก็ดี การกลับมายืนเหนือ EMA 50 ($5.03) ทำให้ระดับนี้เป็นแนวรับระยะสั้น ส่วน $6.00 และ $6.84 เป็นแนวต้านสำคัญ ด้านโมเมนตัมดีขึ้น: MACD (ตัวชี้วัดส่วนต่างแรงเหวี่ยงขาขึ้น-ลง) อยู่ที่ -0.02 สูงกว่าเส้น signal ที่ -0.21 ทำให้ histogram เป็นบวกที่ +0.19 แต่ตัวเส้น MACD ยังต่ำกว่าศูนย์เล็กน้อย ขณะที่ RSI 14 (ดัชนีวัดความร้อนแรง 0–100; ต่ำกว่า 30 คือขายมากเกินไป เกิน 70 คือซื้อมากเกินไป) อยู่ที่ 59.19 บ่งชี้แรงซื้อฟื้นตัวแต่ยังไม่ร้อนแรงเกินไป ราคายืนเหนือกรอบบน Bollinger Band (กรอบความผันผวน 20 วัน $3.44–$5.12 ค่ากลาง $4.28) เล็กน้อย สะท้อนการเด้งระยะสั้นที่เริ่มตึง แต่ยังอยู่โซนล่างราว 14% ของกรอบ 52 สัปดาห์ ($3.48–$15.28) ด้วยปริมาณซื้อขาย 40.50 ล้านหุ้น สูงกว่าค่าเฉลี่ย 20 วัน (37.45 ล้านหุ้น) ราว 8% ยืนยันแรงซื้อได้ระดับหนึ่ง"
            },
     "sources":  [
                     {
+                        "date":  "2026-12-24",
+                        "publisher":  "Ondas Inc.",
+                        "title":  "Ondas Announces U.S. Army Counter-UAS IDIQ Contract Award up to $500 Million for Domestic Shield Program",
+                        "url":  "https://www.ondas.com"
+                    },
+                    {
+                        "date":  "2026-12-23",
+                        "publisher":  "Morningstar / Ondas Press Release",
+                        "title":  "BIRD Aerosystems Secures Approximately $60 Million Contract from European NATO Member State",
+                        "url":  "https://www.morningstar.com"
+                    },
+                    {
+                        "date":  "2026-12-17",
+                        "publisher":  "Morningstar / Investing.com",
+                        "title":  "Cyberhawk Receives Nationwide FAA Waiver for Multi-Drone BVLOS Remote Operations",
+                        "url":  "https://www.investing.com"
+                    },
+                    {
+                        "date":  "2026-12-09",
+                        "publisher":  "Nasdaq",
+                        "title":  "Ondas Completes Acquisition of Aran Defense Ltd.",
+                        "url":  "https://www.nasdaq.com"
+                    },
+                    {
                         "date":  "2026-11-12",
+                        "publisher":  "SEC EDGAR / Ondas Inc.",
+                        "title":  "Ondas Reports Third Quarter 2026 Financial Results and Raises FY2026 Revenue Guidance",
+                        "url":  "https://www.sec.gov"
+                    },
+                    {
+                        "date":  "2026-03-30",
                         "publisher":  "SEC EDGAR",
-                        "title":  "Ondas Inc. Form 10-Q for the Quarterly Period Ended September 30, 2026 \u0026 Form 10-K Filings (CIK 0001646188)",
-                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0001646188"
+                        "title":  "Ondas Holdings Inc. FY2025 Form 10-K Annual Report",
+                        "url":  "https://www.sec.gov"
                     },
                     {
-                        "date":  "2026-12-09",
-                        "publisher":  "Ondas Investor Relations",
-                        "title":  "Ondas Press Releases: Q3 2026 Financial Results, Digital Bat Purchase Order, and Aran Defense Acquisition",
-                        "url":  "https://ir.ondas.com/news-events/press-releases"
-                    },
-                    {
-                        "date":  "2026-12-09",
-                        "publisher":  "Ondas Investor Relations",
-                        "title":  "Ondas SEC Filings (Form 8-K, Form S-3ASR Prospectus Supplement, and Quarterly Reports)",
-                        "url":  "https://ir.ondas.com/sec-filings"
-                    },
-                    {
-                        "date":  "2026-11-30",
-                        "publisher":  "MarketBeat",
-                        "title":  "Ondas (NASDAQ: ONDS) Short Interest Data",
-                        "url":  "https://www.marketbeat.com/stocks/NASDAQ/ONDS/short-interest/"
+                        "date":  "2026-12-24",
+                        "publisher":  "TipRanks",
+                        "title":  "ONDS Jumps on U.S. Army Counter-Drone Contract; Analyst Targets Update",
+                        "url":  "https://www.tipranks.com"
                     }
                 ],
     "revenueMix":  {
-                       "fiscalYear":  "9M 2026 (ended Sep 2026)",
+                       "fiscalYear":  "FY2025",
                        "segments":  [
                                         {
                                             "ai":  "partly",
-                                            "name":  "Autonomous Systems \u0026 Defense Products (Point-in-Time)",
-                                            "name_th":  "ระบบอัตโนมัติและผลิตภัณฑ์ป้องกันประเทศ (รับรู้ ณ จุดเวลา)",
-                                            "pct":  51
+                                            "name":  "Ondas Autonomous Systems (drones \u0026 counter-drone)",
+                                            "name_th":  "ระบบอัตโนมัติไร้คนขับ (โดรนและต่อต้านโดรน)",
+                                            "pct":  98
                                         },
                                         {
-                                            "ai":  "partly",
-                                            "name":  "Defense Contracts, Development \u0026 Services (Over-Time)",
-                                            "name_th":  "สัญญาป้องกันประเทศ การพัฒนา และบริการ (รับรู้ตามระยะเวลา)",
-                                            "pct":  49
+                                            "ai":  "none",
+                                            "name":  "Ondas Networks (private wireless)",
+                                            "name_th":  "เครือข่ายไร้สายส่วนตัว (Ondas Networks)",
+                                            "pct":  2
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/edgar/browse/?CIK=0001646188"
+                       "source":  "https://www.sec.gov"
                    }
 }

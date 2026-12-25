@@ -2,85 +2,47 @@
     "ticker":  "KEYS",
     "name":  "Keysight Technologies",
     "symbol":  "NYSE:KEYS",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:46:34Z",
+    "generatedAt":  "2026-12-25T14:40:18Z",
     "costUsd":  null,
-    "stance":  "bearish",
+    "durationSec":  97,
+    "tokens":  null,
+    "stance":  "neutral",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NYSE:KEYS",
                        "yahoo":  "KEYS",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:43:26Z",
-                       "price":  287.78,
-                       "open":  295.95,
-                       "high":  301.7,
-                       "low":  286.73,
-                       "volume":  1463700,
-                       "avgVolume20":  1679840,
-                       "changePct":  -4.29,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T14:38:44Z",
+                       "price":  307.63,
+                       "open":  314.4,
+                       "high":  315.17,
+                       "low":  306.65,
+                       "volume":  655500,
+                       "avgVolume20":  1459470,
+                       "changePct":  -1.67,
                        "historyDays":  501,
-                       "ema50":  305.95,
-                       "ema100":  314.81,
-                       "ema200":  304.47,
+                       "ema50":  308.93,
+                       "ema100":  314.79,
+                       "ema200":  305.41,
                        "bb":  {
-                                  "upper":  311.05,
-                                  "middle":  288.24,
-                                  "lower":  265.44
+                                  "upper":  332.95,
+                                  "middle":  303.94,
+                                  "lower":  274.93
                               },
                        "macd":  {
-                                    "macd":  -3.65,
-                                    "signal":  -6.53,
-                                    "hist":  2.89
+                                    "macd":  5.13,
+                                    "signal":  3.19,
+                                    "hist":  1.94
                                 },
-                       "rsi14":  46.47,
+                       "rsi14":  50.76,
                        "high52w":  389.93,
-                       "low52w":  196.39,
+                       "low52w":  203.08,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         352.58
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         351.3
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         360.06
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         328.66
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         340.13
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         350.07
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         335.6
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         313.86
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         319.73
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         309.12
-                                     ],
                                      [
                                          "2026-07-08",
                                          317.24
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          287.78
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         295.84
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         303.38
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         302.61
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         314.82
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         330.58
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         332.78
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         329.13
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         315.08
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         312.86
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         307.63
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          337.03,
-                                          337.59,
-                                          338.47,
-                                          338.09,
-                                          338.17,
-                                          338.64,
-                                          338.52,
-                                          337.55,
-                                          336.85,
-                                          335.76,
                                           335.04,
                                           334.53,
                                           334.04,
@@ -642,107 +634,125 @@
                                           307.42,
                                           306.94,
                                           306.69,
-                                          305.95
+                                          305.95,
+                                          305.55,
+                                          305.47,
+                                          305.36,
+                                          305.73,
+                                          306.7,
+                                          307.72,
+                                          308.56,
+                                          308.82,
+                                          308.98,
+                                          308.93
                                       ]
                    },
     "en":  {
-               "caution":  "Despite booming orders, Keysight faces near-term execution and valuation hurdles. Management flagged component and capacity constraints that stretch hardware backlog conversion into FY2027, limiting upside surprises if supply tightens further. Meanwhile, post-earnings target cuts, insider selling, and the December 18, 2026 CFO transition have weighed on sentiment. Technically, a breakdown below the $288 middle Bollinger Band could open a retest of $265.44 support before any durable recovery.",
+               "caution":  "Watch three risks closely. First, Keysight fell roughly 7% right after its strong November 19, 2026 earnings release because high valuation multiples left it exposed to AI-infrastructure profit-taking. Second, management flagged minor supply-chain constraints on December 9, 2026 while converting a $2.34B quarterly order surge into shipments. Third, Goldman Sachs cut its price target to $398 (Dec 15) and Baird downgraded the stock to Hold (Dec 8), signaling cautious near-term sentiment during the CFO transition effective December 18, 2026.",
                "cons":  [
-                            "Shares trade at $287.78, below the 50-, 100-, and 200-day EMAs, with a potential bearish death cross looming.",
-                            "Supply-chain constraints for AI test components are extending hardware backlog conversion timelines into FY2027.",
-                            "Major banks including Wells Fargo, Morgan Stanley, and Baird trimmed price targets in late November amid multiple compression.",
-                            "Longtime CFO Neil Dougherty steps down on December 18, 2026, alongside recent executive insider share sales."
+                            "Shares remain 21.1% below the $389.93 52-week high after Baird downgraded to Hold (Dec 8) and Goldman Sachs trimmed its target from $464 to $398 (Dec 15).",
+                            "Management noted minor supply-chain constraints at the December 9 Barclays conference that could slow conversion of record backlog into revenue.",
+                            "Longtime CFO Neil Dougherty stepped down on December 18, 2026 after 13 years, introducing a routine leadership transition to incoming CFO Jason Kary.",
+                            "Thin Christmas Eve volume (655,500 vs. 1,459,470 20-day average) and mixed EMA order reflect fragile near-term conviction around $307.63."
                         ],
-               "fundamental":  "Keysight is the leader in electronic test and measurement for high-speed AI interconnects (800G, 1.6T), wireless, semiconductors, and defense. On November 19, 2026, it closed a record FY2026 with $7.157 billion in revenue (+33% YoY), $8.13 billion in orders (+49% YoY), and non-GAAP EPS of $11.72 (+64% YoY). Commercial Communications jumped 51% to $3.767 billion as AI data-center wireline overtook wireless for the first time, bolstered by the integrated Spirent Communications network-test portfolio. Aerospace, Defense \u0026 Government grew 15% to $1.429 billion, while Electronic Industrial Solutions rose 19% to $1.961 billion. Record Q4 margins (69.0% gross, 35.8% operating) and a 20% FY2027 revenue growth outlook confirm the moat is intact despite post-earnings multiple compression.",
-               "headline":  "Record AI-Driven FY2026 Earnings Clash With Technical Pullback and Multiple Compression",
+               "fundamental":  "Keysight ended fiscal 2026 (October 31, 2026) with its strongest year ever: revenue climbed 33% to $7.16B, orders jumped 49% to $8.13B, and free cash flow hit $1.75B. In Q4 FY2026 (reported Nov 19, 2026), revenue rose 41% YoY to $1.99B, non-GAAP EPS rose 89% to $3.61, and non-GAAP gross margin reached 69.0% with a 35.8% operating margin. Communications Solutions Group (73% of FY2026 revenue, $5.20B) drove the surge, with Q4 commercial communications up 73% YoY on triple-digit wireline/AI data-center demand (800G/1.6T) and FY2026 AI bookings reaching 2.5x the prior year. Electronic Industrial Solutions ($1.96B, up 19%) benefited from HBM, advanced-node semiconductors, and silicon photonics. Management guided Q1 FY2027 revenue to $2.04B–$2.06B and non-GAAP EPS to $3.63–$3.69.",
+               "headline":  "Record FY2026 AI Orders Meet Post-Earnings Technical Consolidation Near $308",
                "news":  [
-                            "On November 19, 2026, Keysight reported Q4 FY2026 revenue of $1.994 billion (+41% YoY) and non-GAAP EPS of $3.61, beating estimates, while guiding Q1 FY2027 revenue to $2.04–$2.06 billion and ~20% full-year FY2027 growth.",
-                            "In November 2026, Keysight announced that EISG President Jason Kary will succeed 13-year CFO Neil Dougherty effective December 18, 2026, with Dougherty staying as an advisor through FY2027.",
-                            "Following the November 19 earnings release, several Wall Street firms—including Wells Fargo ($350), Morgan Stanley ($400), and Baird ($340, Neutral)—trimmed price targets amid sector-wide multiple compression, though consensus remains Buy.",
-                            "At early-December 2026 investor conferences (UBS on Dec 2, Wells Fargo on Dec 8, Barclays on Dec 9), management reiterated that AI wireline demand outpaces supply through FY2027 and noted 6G business doubled in FY2026.",
-                            "At electronica 2026 (November 10–13, 2026), Keysight demonstrated live 1.6T optical and electrical AI interconnect validation and AI data-center power test solutions using its FITS and AresONE platforms."
+                            "November 19, 2026: Keysight posted record Q4 FY2026 revenue of $1.99B (+41% YoY), non-GAAP EPS of $3.61 (+89%), and orders of $2.34B (+53%), guiding Q1 FY2027 revenue to $2.04B–$2.06B. Despite the beat, shares slid roughly 7% in the next session amid broader AI-infrastructure profit-taking.",
+                            "December 7–15, 2026: Analysts split on valuation—Truist upgraded KEYS to Buy ($350 target, Dec 7) and Barclays kept Buy ($439, Dec 10), while Baird downgraded to Hold ($340, Dec 8) and Goldman Sachs kept Buy but cut its target from $464 to $398 (Dec 15).",
+                            "December 9, 2026: At the Barclays Global Technology Conference, management reiterated strong FY2027 visibility powered by AI data-center demand while noting minor supply-chain constraints in clearing record order volume.",
+                            "December 15, 2026: Keysight announced a collaboration with NVIDIA on Agentic AI for next-generation wireless breakthroughs and was named a Leader in Gartner\u0027s 2026 Magic Quadrant for Agentic Software Quality Assurance Platforms.",
+                            "December 18, 2026: Jason Kary (formerly head of Electronic Industrial Solutions) officially succeeded 13-year CFO Neil Dougherty, who stays on as an advisor through FY2027; Form 10-K was filed December 17, 2026."
                         ],
-               "opportunity":  "For long-term AI infrastructure holders, the 26.2% pullback from the $389.93 high contrasts sharply with accelerating fundamentals. Wireline AI testing—spanning silicon designers, switch makers, optical transceiver vendors, and hyperscalers—has become Keysight\u0027s growth engine, with 1.6T upgrades, Spirent integration, and a doubling 6G R\u0026D pipeline extending visibility into 2027–2028. Watching for price stabilization above the $304–$315 EMA resistance cluster could confirm when technicals realign with earnings momentum.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores understate Keysight\u0027s current AI exposure and pricing power. AI revenue exposure should move up materially: in FY2026, AI bookings grew 2.5x, active AI customers nearly doubled, and wireline overtook wireless inside Commercial Communications—now 53% of total revenue—meaning the old 15% FY2025 AI estimate is outdated. Bottleneck and pricing power also warrant a modest upward adjustment given Q4\u0027s 69.0% gross margin and supply-constrained backlog through FY2027. Market growth, market position, and optionality look appropriately calibrated.",
+               "opportunity":  "Keysight sits in the \"picks and shovels\" layer of AI networking rather than competing directly on GPU chips. Every jump from 800G to 1.6T Ethernet, silicon photonics, and co-packaged optics requires precision test instruments before hyperscalers can deploy at scale, and AI bookings multiplied 2.5x in FY2026 with customer count nearly doubling. Partnerships with NVIDIA on Agentic AI wireless testbeds and Ma-tek on 200Gbps silicon photonics extend its addressable market into 6G and optical interconnects.",
+               "opportunityCheck":  "The page\u0027s AI-exposure score looks materially too low based on FY2026 disclosures. Commercial Communications grew 51% for the full year (73% in Q4) to roughly 52% of revenue, fueled by triple-digit wireline expansion, while AI bookings surged 2.5x and EISG also captured HBM and silicon-photonics demand. Bottleneck and pricing power also look slightly understated after Q4 non-GAAP gross margin hit 69.0% and operating margin reached 35.8% alongside minor supply tightness. Raising exposure most meaningfully, and nudging bottleneck/pricing power modestly higher, would better reflect current fundamentals. Market position and growth already look appropriately framed.",
                "pros":  [
-                            "Q4 FY2026 revenue surged 41% YoY to $1.994 billion and orders jumped 53% to $2.339 billion, beating consensus.",
-                            "AI-related bookings rose 2.5x in FY2026 as wireline surpassed wireless for the first time on 800G and 1.6T demand.",
-                            "Non-GAAP gross margin expanded 470 bps YoY to 69.0% and operating margin reached a record 35.8% in Q4.",
-                            "Management guided Q1 FY2027 revenue to $2.04–$2.06 billion and expects roughly 20% full-year FY2027 revenue growth."
+                            "Record FY2026 revenue of $7.16B (+33% YoY) and orders of $8.13B (+49%) reflect accelerating AI data-center demand.",
+                            "AI-related bookings grew 2.5x year-over-year in FY2026, while Q4 wireline revenue expanded at a triple-digit pace.",
+                            "Q4 non-GAAP gross margin reached 69.0% and operating margin hit 35.8%, confirming strong pricing power in high-speed test gear.",
+                            "Q1 FY2027 guidance of $2.04B–$2.06B revenue and $3.63–$3.69 non-GAAP EPS signals sustained momentum.",
+                            "Expanded NVIDIA Agentic AI wireless and 200Gbps silicon-photonics collaborations reinforce long-term R\u0026D leadership."
                         ],
                "risks":  [
-                             "Supply-chain bottlenecks delaying FY2027 hardware shipments and backlog conversion.",
-                             "Hyperscaler AI capex digestion or slower-than-expected 1.6T interconnect adoption.",
-                             "Continued valuation multiple compression across AI-infrastructure hardware stocks.",
-                             "Execution risk during the December 2026 CFO transition and Spirent integration."
+                             "Slower hyperscaler spending on 800G/1.6T optical and wireline upgrades would directly hit Keysight\u0027s fastest-growing segment.",
+                             "Persistent supply-chain bottlenecks could delay FY2027 shipments and push revenue recognition into later quarters.",
+                             "Multiple compression remains a risk after the November 2026 selloff showed investors scrutinizing rich valuations even after earnings beats.",
+                             "Cyclical softness in legacy wireless carriers, automotive EVs, or defense budget timing could offset AI data-center gains."
                          ],
-               "summary":  "Keysight Technologies (KEYS) closed at $287.78 on December 10, 2026, down 4.29% on the day and 26.2% below its 52-week high of $389.93, placing the chart in a bearish posture below all major moving averages. Yet fundamentals accelerated sharply: on November 19, 2026, KEYS reported Q4 FY2026 revenue of $1.994 billion (+41% YoY), orders of $2.339 billion (+53% YoY), and FY2026 revenue of $7.157 billion (+33% YoY) as AI bookings jumped 2.5x. The selloff reflects valuation compression, supply constraints, and a planned CFO handover rather than moat erosion.",
-               "technical":  "KEYS shows a bearish technical posture after closing at $287.78 on December 10, 2026 (-4.29%). Price sits below all three exponential moving averages (EMAs, which weight recent prices more heavily): EMA 50 ($305.95), EMA 200 ($304.47), and EMA 100 ($314.81). With EMA 50 already below EMA 100 and only $1.48 above EMA 200, a bearish death cross is a near-term risk. Momentum is mixed-to-weak: MACD (12/26/9, a trend-momentum gauge) sits at -3.65 above its -6.53 signal line for a +2.89 histogram, signaling a fragile bounce attempt that remains in negative territory, while RSI 14 (a 0–100 momentum gauge; under 30 is oversold) reads 46.47, neutral-to-soft. Within Bollinger Bands (20/2, a volatility envelope), KEYS slipped just below the $288.24 middle band, leaving support near the $265.44 lower band and heavy overhead resistance at $304.47–$314.81. At 26.2% off its $389.93 52-week high (low $196.39), the stock sits near mid-range. Volume of 1.46 million shares was 12.9% below the 20-day average (1.68 million), showing no high-volume capitulation."
+               "summary":  "Keysight Technologies (KEYS) closed at $307.63 on December 24, 2026, sitting 21.1% below its $389.93 52-week high despite delivering record FY2026 results on November 19: revenue rose 33% to $7.16B, orders surged 49% to $8.13B, and AI-related bookings jumped 2.5x. Technically the posture is neutral—price rests between the EMA 200 ($305.41) and EMA 50 ($308.93) with a neutral RSI 14 (50.76) but recovering MACD (+5.13 vs. signal +3.19). Mixed December analyst calls and a December 18 CFO transition kept the rebound muted, while the long-term moat thesis remains intact.",
+               "technical":  "As of December 24, 2026, KEYS trades at $307.63 (-1.67% on the day) with 501 trading days of history. The trend structure is mixed and transitional. Comparing price against the exponential moving averages (EMA, weighted trend lines giving more weight to recent prices), $307.63 sits just above the long-term EMA 200 ($305.41) support but below both EMA 50 ($308.93) and EMA 100 ($314.79) resistance. Because EMA 100 ($314.79) remains above EMA 50 ($308.93) while both hold above EMA 200, medium-term momentum is still repairing after November\u0027s pullback, even though the broader uptrend survives. Momentum indicators lean cautiously constructive: MACD 12/26/9 (a trend-following momentum gauge) shows the MACD line at +5.13 above the signal line at +3.19, yielding a positive +1.94 histogram, while RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 overbought) stands dead-neutral at 50.76. On volatility, Bollinger Bands 20/2 (a 20-day price-range envelope) span $274.93 to $332.95, putting price slightly above the $303.94 middle band and roughly 56% up the $203.08–$389.93 52-week range. Daily volume of 655,500 shares was only 45% of the 1,459,470 20-day average—typical pre-holiday liquidity, giving limited conviction to the pullback."
            },
     "th":  {
-               "caution":  "แม้คำสั่งซื้อจะเติบโตแรง แต่ Keysight ยังเผชิญอุปสรรคระยะสั้นด้านการส่งมอบและมูลค่าหุ้น ผู้บริหารระบุว่าข้อจำกัดด้านชิ้นส่วนและกำลังการผลิตทำให้การรับรู้รายได้จากงานคงค้างฮาร์ดแวร์ยืดเยื้อไปถึงปีงบ 2027 ซึ่งอาจจำกัดโอกาสทำเซอร์ไพรส์เชิงบวก นอกจากนี้ การปรับลดราคาเป้าหมายหลังประกาศงบ การขายหุ้นของผู้บริหาร และการเปลี่ยนผ่าน CFO ในวันที่ 18 ธ.ค. 2026 ยังกดดันความเชื่อมั่น ทางเทคนิค หากหลุดเส้นกลาง Bollinger Band ที่ $288 อาจลงไปทดสอบแนวรับ $265.44 ก่อนจะฟื้นตัวอย่างมั่นคง",
+               "caution":  "มี 3 ความเสี่ยงหลักที่ควรจับตา อย่างแรก ราคาหุ้น KEYS เคยร่วงราว 7% ทันทีหลังประกาศงบไตรมาส 4 วันที่ 19 พ.ย. 2026 แม้ผลประกอบการจะสูงกว่าคาด สะท้อนว่าหุ้นที่มีมูลค่าซื้อขายตึงตัวอ่อนไหวต่อแรงขายทำกำไรในกลุ่มโครงสร้างพื้นฐาน AI อย่างที่สอง ผู้บริหารระบุในงานประชุม Barclays วันที่ 9 ธ.ค. 2026 ว่ามีข้อจำกัดด้านห่วงโซ่อุปทานเล็กน้อยในการเร่งส่งมอบคำสั่งซื้อที่พุ่งแตะ $2.34B อย่างที่สาม การที่ Goldman Sachs ปรับลดราคาเป้าหมายเหลือ $398 (15 ธ.ค.) และ Baird ลดคำแนะนำเป็น Hold (8 ธ.ค.) แสดงถึงความระมัดระวังระยะสั้นระหว่างช่วงเปลี่ยนผ่าน CFO วันที่ 18 ธ.ค. 2026",
                "cons":  [
-                            "ราคาหุ้นปิดที่ $287.78 ต่ำกว่าเส้น EMA 50, 100 และ 200 วัน และเสี่ยงเกิดสัญญาณขาลง Death Cross",
-                            "ข้อจำกัดด้านซัพพลายเชนชิ้นส่วนทดสอบ AI ทำให้ระยะเวลาส่งมอบงานคงค้างฮาร์ดแวร์ยืดไปถึงปีงบ 2027",
-                            "โบรกเกอร์ชั้นนำอย่าง Wells Fargo, Morgan Stanley และ Baird ปรับลดราคาเป้าหมายช่วงปลาย พ.ย. จากแรงกดดันมูลค่าหุ้น",
-                            "CFO คนเดิม Neil Dougherty จะลงจากตำแหน่งวันที่ 18 ธ.ค. 2026 ควบคู่กับการขายหุ้นของกลุ่มผู้บริหาร"
+                            "ราคายังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($389.93) ถึง 21.1% หลัง Baird ลดคำแนะนำเป็น Hold (8 ธ.ค.) และ Goldman Sachs หั่นเป้าจาก $464 เหลือ $398 (15 ธ.ค.)",
+                            "ผู้บริหารยอมรับในงาน Barclays (9 ธ.ค.) ว่ามีข้อจำกัดด้านห่วงโซ่อุปทานเล็กน้อยที่อาจชะลอการแปลง Backlog เป็นรายได้",
+                            "Neil Dougherty ลงจากตำแหน่ง CFO วันที่ 18 ธ.ค. 2026 หลังทำหน้าที่มา 13 ปี แม้จะมีการสืบทอดภายในอย่างเป็นระบบโดย Jason Kary",
+                            "ปริมาณซื้อขายวันคริสต์มาสอีฟเบาบางมาก (655,500 หุ้น เทียบค่าเฉลี่ย 20 วัน 1,459,470 หุ้น) และลำดับเส้น EMA ยังไม่เรียงตัวเป็นขาขึ้นชัดเจน"
                         ],
-               "fundamental":  "Keysight เป็นผู้นำเครื่องมือทดสอบและวัดผลอิเล็กทรอนิกส์สำหรับโครงสร้างพื้นฐาน AI ความเร็วสูง (800G, 1.6T) ระบบไร้สาย เซมิคอนดักเตอร์ และกลาโหม เมื่อวันที่ 19 พ.ย. 2026 บริษัทปิดงบปี FY2026 อย่างแข็งแกร่งด้วยรายได้ $7.157 พันล้าน (+33% YoY) ยอดคำสั่งซื้อ $8.13 พันล้าน (+49% YoY) และ Non-GAAP EPS ที่ $11.72 (+64% YoY) กลุ่ม Commercial Communications พุ่ง 51% สู่ $3.767 พันล้าน โดยธุรกิจ Wireline สำหรับดาต้าเซ็นเตอร์ AI แซงหน้า Wireless เป็นครั้งแรก พร้อมแรงหนุนจากการรวมธุรกิจ Spirent Communications ขณะที่กลุ่มกลาโหมโต 15% ($1.429 พันล้าน) และกลุ่มอุตสาหกรรมอิเล็กทรอนิกส์โต 19% ($1.961 พันล้าน) อัตรากำไรขั้นต้น Q4 สูงสุดเป็นประวัติการณ์ที่ 69.0% และเป้าหมายรายได้ FY2027 โต ~20% ยืนยันว่าปราการธุรกิจยังแข็งแกร่งแม้ราคาหุ้นจะถูกกดดันจากมูลค่า",
-               "headline":  "งบ FY2026 ทำสถิติใหม่จากแรงหนุน AI สวนทางกราฟขาลงและแรงกดดันมูลค่าหุ้น",
+               "fundamental":  "Keysight ปิดปีงบประมาณ FY2026 (สิ้นสุด 31 ต.ค. 2026) ด้วยสถิติสูงสุดเป็นประวัติการณ์ รายได้รวมโต 33% เป็น $7.16B ยอดคำสั่งซื้อพุ่ง 49% เป็น $8.13B และกระแสเงินสดอิสระอยู่ที่ $1.75B เฉพาะไตรมาส 4 (ประกาศ 19 พ.ย. 2026) รายได้โต 41% YoY แตะ $1.99B กำไรสุทธิ Non-GAAP ต่อหุ้นโต 89% เป็น $3.61 อัตรากำไรขั้นต้น Non-GAAP แตะ 69.0% และอัตรากำไรจากการดำเนินงานอยู่ที่ 35.8% กลุ่ม Communications Solutions (73% ของรายได้ปี FY2026 หรือ $5.20B) เป็นหัวหอกสำคัญ โดยยอดขายสื่อสารเชิงพาณิชย์ไตรมาส 4 พุ่ง 73% YoY จากความต้องการสายส่งข้อมูล AI (800G/1.6T) ที่โตระดับสามหลัก และยอดจองฝั่ง AI ทั้งปีขยายตัว 2.5 เท่า ส่วนกลุ่ม Electronic Industrial Solutions ($1.96B โต 19%) ได้แรงหนุนจากชิปโหนดขั้นสูง HBM และ silicon photonics ทั้งนี้บริษัทคาดการณ์รายได้ Q1 FY2027 ที่ $2.04B–$2.06B และ EPS Non-GAAP ที่ $3.63–$3.69",
+               "headline":  "คำสั่งซื้อ AI ปี FY2026 ทำสถิติใหม่ ขณะที่กราฟกำลังพักตัวแถว $308",
                "news":  [
-                            "วันที่ 19 พ.ย. 2026 Keysight รายงานรายได้ Q4 FY2026 ที่ $1.994 พันล้าน (+41% YoY) และ Non-GAAP EPS ที่ $3.61 สูงกว่าคาด พร้อมให้กรอบรายได้ Q1 FY2027 ที่ $2.04–$2.06 พันล้าน และคาดรายได้ทั้งปี FY2027 โตประมาณ 20%",
-                            "เดือน พ.ย. 2026 Keysight ประกาศแต่งตั้ง Jason Kary (ประธานกลุ่ม EISG) ขึ้นเป็น CFO คนใหม่แทน Neil Dougherty ที่ดำรงตำแหน่งมา 13 ปี มีผลวันที่ 18 ธ.ค. 2026 โดย Dougherty จะอยู่เป็นที่ปรึกษาจนจบปีงบ 2027",
-                            "หลังประกาศงบ 19 พ.ย. โบรกเกอร์หลายแห่ง เช่น Wells Fargo ($350), Morgan Stanley ($400) และ Baird ($340, Neutral) ปรับลดราคาเป้าหมายตามแรงหดตัวของค่า P/E ทั้งกลุ่ม แต่ฉันทามติตลาดยังคงมุมมองเชิงบวก",
-                            "ในงานสัมมนานักลงทุนต้นเดือน ธ.ค. 2026 (UBS 2 ธ.ค., Wells Fargo 8 ธ.ค., Barclays 9 ธ.ค.) ผู้บริหารย้ำว่าดีมานด์ Wireline สำหรับ AI ยังสูงกว่ากำลังการผลิตตลอดปี FY2027 และธุรกิจ 6G เติบโตเท่าตัวในปี FY2026",
-                            "ในงาน electronica 2026 (10–13 พ.ย. 2026) Keysight สาธิตโซลูชันทดสอบการเชื่อมต่อ AI ความเร็ว 1.6T ทั้งแบบออปติคอลและไฟฟ้า รวมถึงระบบทดสอบพลังงานดาต้าเซ็นเตอร์ AI ผ่านแพลตฟอร์ม FITS และ AresONE"
+                            "19 พ.ย. 2026: Keysight รายงานงบ Q4 FY2026 สูงกว่าคาด รายได้ $1.99B (+41% YoY) EPS Non-GAAP $3.61 (+89%) และคำสั่งซื้อ $2.34B (+53%) พร้อมคาดการณ์รายได้ Q1 FY2027 ที่ $2.04B–$2.06B แต่ราคาหุ้นร่วงราว 7% ในวันถัดมาท่ามกลางแรงขายทำกำไรกลุ่มโครงสร้างพื้นฐาน AI",
+                            "7–15 ธ.ค. 2026: มุมมองนักวิเคราะห์เสียงแตก Truist อัปเกรดเป็น Buy เป้า $350 (7 ธ.ค.) และ Barclays คง Buy เป้า $439 (10 ธ.ค.) ขณะที่ Baird ลดคำแนะนำเป็น Hold เป้า $340 (8 ธ.ค.) และ Goldman Sachs คง Buy แต่ลดเป้าจาก $464 เหลือ $398 (15 ธ.ค.)",
+                            "9 ธ.ค. 2026: ผู้บริหารขึ้นเวทีงาน Barclays Global Technology Conference ย้ำความชัดเจนของรายได้ FY2027 จากความต้องการดาต้าเซ็นเตอร์ AI แต่ชี้ว่ายังมีข้อจำกัดด้านห่วงโซ่อุปทานเล็กน้อยในการระบายยอดคำสั่งซื้อที่ทำสถิติใหม่",
+                            "15 ธ.ค. 2026: Keysight ประกาศความร่วมมือกับ NVIDIA ด้าน Agentic AI สำหรับเทคโนโลยีไร้สายยุคถัดไป และได้รับการจัดอันดับเป็น Leader ในรายงาน Gartner Magic Quadrant ปี 2026 ด้านแพลตฟอร์มทดสอบซอฟต์แวร์ด้วย Agentic AI",
+                            "18 ธ.ค. 2026: Jason Kary (อดีตหัวหน้ากลุ่ม Electronic Industrial Solutions) เข้ารับตำแหน่ง CFO ต่อจาก Neil Dougherty อย่างเป็นทางการ โดย Dougherty จะอยู่เป็นที่ปรึกษาจนจบ FY2027 และบริษัทยื่นแบบ Form 10-K เมื่อวันที่ 17 ธ.ค. 2026"
                         ],
-               "opportunity":  "สำหรับนักลงทุนระยะยาวในโครงสร้างพื้นฐาน AI การปรับฐาน 26.2% จากจุดสูงสุด $389.93 สวนทางกับพื้นฐานที่เร่งตัวขึ้นอย่างชัดเจน ธุรกิจทดสอบ Wireline สำหรับ AI ที่ครอบคลุมตั้งแต่นักออกแบบชิป ผู้ผลิตสวิตช์ โมดูลออปติคอล ไปจนถึงไฮเปอร์สเกลเลอร์ ได้กลายเป็นเครื่องยนต์หลักของ Keysight ผสานกับการอัปเกรดสู่ 1.6T การรวมพอร์ต Spirent และงานวิจัย 6G ที่โตเท่าตัวซึ่งช่วยสร้างความชัดเจนของรายได้ถึงปี 2027–2028 การรอติดตามการตั้งฐานเหนือแนวต้านกลุ่มเส้น EMA ที่ $304–$315 จะช่วยยืนยันว่ากราฟกลับมาสอดคล้องกับพื้นฐานแล้ว",
-               "opportunityCheck":  "คะแนนย่อยโอกาสจาก AI บนหน้าเว็บประเมินสัดส่วนรายได้ AI และอำนาจการตั้งราคาของ Keysight ต่ำเกินไป คะแนนสัดส่วนรายได้ AI ควรปรับขึ้นอย่างมีนัยสำคัญ เพราะใน FY2026 ยอดจองงาน AI พุ่งขึ้น 2.5 เท่า ฐานลูกค้า AI เพิ่มเกือบเท่าตัว และธุรกิจ Wireline แซงหน้า Wireless ในกลุ่ม Commercial Communications (ซึ่งคิดเป็น 53% ของรายได้รวม) ทำให้ตัวเลขประมาณการเดิมที่ 15% ล้าสมัยแล้ว นอกจากนี้ คะแนนคอขวดและอำนาจตั้งราคาควรขยับขึ้นเล็กน้อยตามอัตรากำไรขั้นต้น Q4 ที่ 69.0% และงานคงค้างที่ล้นกำลังผลิต ส่วนการเติบโตตลาด ตำแหน่งผู้นำ และทางเลือกการเติบโตถือว่าเหมาะสมแล้ว",
+               "opportunity":  "Keysight อยู่ในกลุ่มผู้ขายเครื่องมือ \"จอบและเสียม\" ของเครือข่าย AI โดยไม่จำเป็นต้องลงไปแข่งผลิตชิป GPU โดยตรง ทุกการอัปเกรดความเร็วจาก 800G สู่ 1.6T Ethernet รวมถึง silicon photonics และ co-packaged optics จำเป็นต้องใช้เครื่องมือทดสอบความแม่นยำสูงก่อนติดตั้งจริง สะท้อนจากยอดจอง AI ที่เพิ่มเป็น 2.5 เท่าและฐานลูกค้าเกือบสองเท่าในปี FY2026 นอกจากนี้ความร่วมมือกับ NVIDIA ด้าน Agentic AI และกับ Ma-tek ด้านการทดสอบ 200Gbps silicon photonics ยังช่วยขยายตลาดไปยัง 6G และออปติคัลรุ่นใหม่",
+               "opportunityCheck":  "คะแนนสัดส่วนรายได้ AI บนหน้าเพจดูต่ำกว่าความเป็นจริงค่อนข้างมากเมื่อเทียบกับข้อมูลงบ FY2026 เพราะกลุ่มสื่อสารเชิงพาณิชย์โตถึง 51% ทั้งปี (และ 73% ในไตรมาส 4) จนมีสัดส่วนราว 52% ของรายได้รวม จากแรงหนุนฝั่ง wireline ที่โตระดับสามหลัก ขณะที่ยอดจอง AI เพิ่มเป็น 2.5 เท่า และกลุ่ม EISG ก็ได้อานิสงส์จาก HBM และ silicon photonics ด้วย ส่วนคะแนนด้านคอขวดและอำนาจตั้งราคาก็อาจต่ำไปเล็กน้อย หลังอัตรากำไรขั้นต้น Non-GAAP ไตรมาส 4 แตะ 69.0% และอัตรากำไรจากการดำเนินงานอยู่ที่ 35.8% ดังนั้นควรปรับเพิ่มด้านสัดส่วน AI มากที่สุด และขยับด้านอำนาจตั้งราคาขึ้นเล็กน้อย ส่วนตำแหน่งในตลาดและการเติบโตถือว่าสมเหตุสมผลแล้ว",
                "pros":  [
-                            "รายได้ Q4 FY2026 พุ่ง 41% YoY แตะ $1.994 พันล้าน และยอดคำสั่งซื้อโต 53% สู่ $2.339 พันล้าน สูงกว่าตลาดคาด",
-                            "ยอดจองงานด้าน AI ปี FY2026 เพิ่มขึ้น 2.5 เท่า ดันธุรกิจ Wireline แซง Wireless ครั้งแรกจากดีมานด์ 800G และ 1.6T",
-                            "อัตรากำไรขั้นต้น Non-GAAP Q4 ขยายตัว 470 bps เป็น 69.0% และอัตรากำไรจากการดำเนินงานทำสถิติใหม่ที่ 35.8%",
-                            "ผู้บริหารให้กรอบรายได้ Q1 FY2027 ที่ $2.04–$2.06 พันล้าน และคาดรายได้ทั้งปีงบ 2027 เติบโตประมาณ 20%"
+                            "รายได้ปี FY2026 ทำสถิติใหม่ $7.16B (+33% YoY) และคำสั่งซื้อพุ่ง 49% แตะ $8.13B จากดีมานด์ดาต้าเซ็นเตอร์ AI ที่เร่งตัว",
+                            "ยอดจองกลุ่ม AI เติบโต 2.5 เท่าในปี FY2026 ขณะที่รายได้สายส่งข้อมูล (wireline) ไตรมาส 4 โตระดับสามหลัก",
+                            "อัตรากำไรขั้นต้น Non-GAAP ไตรมาส 4 พุ่งแตะ 69.0% และอัตรากำไรจากการดำเนินงาน 35.8% ตอกย้ำอำนาจในการตั้งราคา",
+                            "คาดการณ์ Q1 FY2027 รายได้ $2.04B–$2.06B และ EPS Non-GAAP $3.63–$3.69 ชี้ว่าโมเมนตัมยังแข็งแกร่งต่อเนื่อง",
+                            "ความร่วมมือกับ NVIDIA ด้าน Agentic AI ไร้สาย และการทดสอบ 200Gbps silicon photonics ช่วยตอกย้ำความเป็นผู้นำระยะยาว"
                         ],
                "risks":  [
-                             "คอขวดซัพพลายเชนอาจทำให้การส่งมอบฮาร์ดแวร์และการรับรู้รายได้ปี FY2027 ล่าช้ากว่าคาด",
-                             "การชะลอตัวของงบลงทุน AI ของไฮเปอร์สเกลเลอร์ หรือการเปลี่ยนผ่านสู่เทคโนโลยี 1.6T ที่ช้ากว่าคาด",
-                             "แรงกดดันด้านมูลค่าหุ้น (Multiple Compression) ที่อาจยืดเยื้อในกลุ่มฮาร์ดแวร์โครงสร้างพื้นฐาน AI",
-                             "ความเสี่ยงด้านการดำเนินงานช่วงเปลี่ยนผ่าน CFO ในเดือน ธ.ค. 2026 และการผสานธุรกิจ Spirent"
+                             "หากผู้ให้บริการคลาวด์ชะลอการลงทุนอัปเกรดเครือข่าย 800G/1.6T จะกระทบกลุ่มที่โตเร็วที่สุดของ Keysight โดยตรง",
+                             "ปัญหาคอขวดด้านห่วงโซ่อุปทานอาจทำให้การส่งมอบสินค้าและรับรู้รายได้ในปี FY2027 ล่าช้ากว่าคาด",
+                             "ความเสี่ยงจากการปรับลดค่า P/E (valuation compression) ยังมีอยู่ ดังเห็นจากแรงขายหลังงบเดือน พ.ย. 2026 แม้งบจะดีกว่าคาด",
+                             "ความชะลอตัวตามวัฏจักรของกลุ่มโทรคมนาคมดั้งเดิม รถยนต์ไฟฟ้า หรือจังหวะงบประมาณกลาโหมอาจหักล้างแรงบวกจากฝั่ง AI"
                          ],
-               "summary":  "Keysight Technologies (KEYS) ปิดที่ $287.78 เมื่อวันที่ 10 ธ.ค. 2026 ลดลง 4.29% ในวันเดียว และอ่อนตัว 26.2% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $389.93 ทำให้ภาพทางเทคนิคอยู่ในแนวโน้มขาลงต่ำกว่าเส้นค่าเฉลี่ยหลักทั้งหมด อย่างไรก็ตาม พื้นฐานธุรกิจเร่งตัวแรง โดยเมื่อวันที่ 19 พ.ย. 2026 บริษัทประกาศรายได้ Q4 FY2026 ที่ $1.994 พันล้าน (+41% YoY) ยอดคำสั่งซื้อ $2.339 พันล้าน (+53% YoY) และรายได้ทั้งปี FY2026 ที่ $7.157 พันล้าน (+33% YoY) จากยอดจองงาน AI ที่พุ่ง 2.5 เท่า แรงขายจึงมาจากแรงกดดันด้านมูลค่า ข้อจำกัดซัพพลาย และการเปลี่ยนผ่าน CFO มากกว่าความเสื่อมถอยของธุรกิจ",
-               "technical":  "กราฟของ KEYS อยู่ในภาวะขาลงหลังปิดที่ $287.78 เมื่อวันที่ 10 ธ.ค. 2026 (-4.29%) โดยราคาอยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA ซึ่งให้น้ำหนักราคาล่าสุดมากกว่า) ทั้งสามเส้น ได้แก่ EMA 50 ($305.95), EMA 200 ($304.47) และ EMA 100 ($314.81) ทั้งนี้ EMA 50 อยู่ต่ำกว่า EMA 100 และห่างจาก EMA 200 เพียง $1.48 จึงมีความเสี่ยงเกิด Death Cross ในระยะสั้น ด้านโมเมนตัมยังอ่อนแรง โดย MACD (12/26/9 เครื่องมือวัดทิศทางและแรงส่ง) อยู่ที่ -3.65 เหนือเส้นสัญญาณ -6.53 ให้ค่า Histogram เป็นบวกที่ +2.89 สะท้อนการพยายามรีบาวด์แต่ยังอยู่ในแดนลบ ส่วน RSI 14 (ดัชนีวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 46.47 อยู่ในโซนกลางค่อนอ่อน เมื่อดู Bollinger Bands (20/2 กรอบความผันผวนของราคา) ราคาเพิ่งหลุดเส้นกลางที่ $288.24 ลงมาเล็กน้อย โดยมีแนวรับบริเวณขอบล่าง $265.44 และแนวต้านหนาแน่นช่วง $304.47–$314.81 หุ้นอยู่ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($389.93) ราว 26.2% (จุดต่ำสุด $196.39) หรือแถวกลางกรอบ ขณะที่ปริมาณการซื้อขาย 1.46 ล้านหุ้น ต่ำกว่าค่าเฉลี่ย 20 วัน (1.68 ล้านหุ้น) ราว 12.9% จึงยังไม่ใช่แรงเทขายตื่นตระหนก"
+               "summary":  "Keysight Technologies (KEYS) ปิดที่ $307.63 เมื่อวันที่ 24 ธ.ค. 2026 ยังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($389.93) ราว 21.1% ทั้งที่งบปี FY2026 ที่ประกาศวันที่ 19 พ.ย. ทำสถิติสูงสุดใหม่ รายได้โต 33% แตะ $7.16B คำสั่งซื้อพุ่ง 49% เป็น $8.13B และยอดจอง AI เพิ่ม 2.5 เท่า ในเชิงเทคนิคภาพรวมยังเป็นกลาง (neutral) ราคาทรงตัวระหว่างเส้น EMA 200 ($305.41) กับ EMA 50 ($308.93) ค่า RSI 14 เป็นกลางที่ 50.76 แต่ MACD เริ่มฟื้นตัว (+5.13 เทียบ signal +3.19) มุมมองนักวิเคราะห์ที่เสียงแตกในเดือน ธ.ค. และการเปลี่ยนผ่าน CFO วันที่ 18 ธ.ค. ทำให้การฟื้นตัวยังจำกัด ขณะที่คูเมืองระยะยาวยังคงแข็งแกร่ง (intact)",
+               "technical":  "ณ วันที่ 24 ธ.ค. 2026 ราคาหุ้น KEYS อยู่ที่ $307.63 (-1.67%) โดยมีประวัติการซื้อขาย 501 วันทำการ โครงสร้างแนวโน้มอยู่ในช่วงก้ำกึ่งและกำลังปรับตัว เมื่อเทียบกับเส้นค่าเฉลี่ยเคลื่อนที่แบบเอกซ์โพเนนเชียล (EMA เส้นแนวโน้มที่ให้น้ำหนักกับราคาล่าสุดมากกว่า) ราคา $307.63 อยู่เหนือแนวรับระยะยาว EMA 200 ($305.41) เล็กน้อย แต่ยังอยู่ใต้แนวต้าน EMA 50 ($308.93) และ EMA 100 ($314.79) การที่ EMA 100 ยังอยู่เหนือ EMA 50 ขณะที่ทั้งคู่ยังอยู่เหนือ EMA 200 แสดงว่าแนวโน้มระยะกลางยังอยู่ระหว่างซ่อมแซมหลังการปรับฐานเดือน พ.ย. แต่แนวโน้มขาขึ้นระยะยาวยังไม่เสียทรง ด้านโมเมนตัมเริ่มฟื้นตัว MACD 12/26/9 (เครื่องมือวัดทิศทางและแรงส่ง) อยู่ที่ +5.13 เหนือเส้น signal (+3.19) ให้ค่า histogram เป็นบวก +1.94 ส่วน RSI 14 (มาตรวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป เกิน 70 คือซื้อมากเกินไป) อยู่ที่ 50.76 ซึ่งเป็นกลางพอดี ด้านความผันผวน กรอบ Bollinger Bands 20/2 (แถบราคาเฉลี่ย 20 วัน) อยู่ที่ $274.93–$332.95 ราคาอยู่เหนือเส้นกลาง ($303.94) เล็กน้อย และอยู่ราว 56% ของกรอบ 52 สัปดาห์ ($203.08–$389.93) ปริมาณซื้อขายอยู่ที่ 655,500 หุ้น คิดเป็นเพียง 45% ของค่าเฉลี่ย 20 วัน (1,459,470 หุ้น) ตามบรรยากาศช่วงหยุดคริสต์มาส ทำให้แรงขายยังไม่น่าเชื่อถือมากนัก"
            },
     "sources":  [
                     {
                         "date":  "2026-11-19",
-                        "publisher":  "Keysight Technologies Investor Relations",
-                        "title":  "Keysight Reports Fourth Quarter and Fiscal Year 2026 Financial Results",
-                        "url":  "https://investor.keysight.com/"
+                        "publisher":  "Keysight Technologies IR",
+                        "title":  "Keysight Technologies Reports Fourth Quarter and Fiscal Year 2026 Results",
+                        "url":  "https://investor.keysight.com"
+                    },
+                    {
+                        "date":  "2026-12-17",
+                        "publisher":  "SEC EDGAR",
+                        "title":  "Keysight Technologies FY2026 Form 10-K (Ended October 31, 2026)",
+                        "url":  "https://www.sec.gov/edgar/searchedgar/companysearch"
                     },
                     {
                         "date":  "2026-11-19",
-                        "publisher":  "Keysight Technologies SEC Filings",
-                        "title":  "Keysight Technologies FY2026 Financial Disclosures and CFO Succession Filing",
-                        "url":  "https://investor.keysight.com/financials/sec-filings/default.aspx"
+                        "publisher":  "The Motley Fool",
+                        "title":  "Keysight Technologies Q4 FY2026 Earnings Call Transcript",
+                        "url":  "https://www.fool.com"
                     },
                     {
-                        "date":  "2026-11-10",
-                        "publisher":  "Keysight Newsroom",
-                        "title":  "Keysight Showcases 1.6T AI Interconnect and Power Test Solutions at electronica 2026",
-                        "url":  "https://www.keysight.com/us/en/about/newsroom.html"
+                        "date":  "2026-12-15",
+                        "publisher":  "StockAnalysis",
+                        "title":  "Keysight Technologies (KEYS) Analyst Ratings \u0026 Price Targets",
+                        "url":  "https://stockanalysis.com/stocks/keys/forecast/"
                     },
                     {
-                        "date":  "2026-12-02",
-                        "publisher":  "Business Wire",
-                        "title":  "Keysight Technologies Participation in December 2026 Investor Conferences (UBS, Wells Fargo, Barclays)",
-                        "url":  "https://www.businesswire.com/"
-                    },
-                    {
-                        "date":  "2026-11-20",
+                        "date":  "2026-12-09",
                         "publisher":  "Investing.com",
-                        "title":  "Keysight Technologies Q4 2026 Earnings Call Takeaways and Analyst Price Target Resets",
-                        "url":  "https://www.investing.com/"
+                        "title":  "Keysight at Barclays 24th Annual Global Technology Conference",
+                        "url":  "https://www.investing.com/equities/keysight-technologies-inc"
+                    },
+                    {
+                        "date":  "2026-12-15",
+                        "publisher":  "Keysight Technologies",
+                        "title":  "Keysight and NVIDIA Agentic AI Wireless Collaboration",
+                        "url":  "https://www.keysight.com"
                     }
                 ],
     "revenueMix":  {
@@ -750,23 +760,23 @@
                        "segments":  [
                                         {
                                             "ai":  "partly",
-                                            "name":  "Commercial Communications (AI wireline \u0026 wireless)",
-                                            "name_th":  "การสื่อสารเชิงพาณิชย์ (สายส่งข้อมูล AI และไร้สาย)",
-                                            "pct":  53
-                                        },
-                                        {
-                                            "ai":  "none",
-                                            "name":  "Electronic Industrial Solutions",
-                                            "name_th":  "โซลูชันอิเล็กทรอนิกส์อุตสาหกรรม",
-                                            "pct":  27
+                                            "name":  "Commercial Communications (Wireline/AI \u0026 Wireless)",
+                                            "name_th":  "สื่อสารเชิงพาณิชย์ (สายส่งข้อมูล AI และไร้สาย)",
+                                            "pct":  52
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "Aerospace, Defense \u0026 Government",
                                             "name_th":  "อวกาศ กลาโหม และภาครัฐ",
                                             "pct":  20
+                                        },
+                                        {
+                                            "ai":  "partly",
+                                            "name":  "Electronic Industrial Solutions (Semi, Auto \u0026 General)",
+                                            "name_th":  "โซลูชันอุตสาหกรรมอิเล็กทรอนิกส์ (ชิป ยานยนต์ และทั่วไป)",
+                                            "pct":  28
                                         }
                                     ],
-                       "source":  "https://investor.keysight.com/"
+                       "source":  "https://www.sec.gov/edgar/searchedgar/companysearch"
                    }
 }

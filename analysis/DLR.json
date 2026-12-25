@@ -2,85 +2,47 @@
     "ticker":  "DLR",
     "name":  "Digital Realty",
     "symbol":  "NYSE:DLR",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:13:26Z",
+    "generatedAt":  "2026-12-25T15:34:23Z",
     "costUsd":  null,
-    "stance":  "bearish",
+    "durationSec":  81,
+    "tokens":  null,
+    "stance":  "neutral",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NYSE:DLR",
                        "yahoo":  "DLR",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:09:38Z",
-                       "price":  161.8,
-                       "open":  168.75,
-                       "high":  170.22,
-                       "low":  161.72,
-                       "volume":  2737800,
-                       "avgVolume20":  2524155,
-                       "changePct":  -5.14,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:33:05Z",
+                       "price":  174.65,
+                       "open":  174.08,
+                       "high":  175.21,
+                       "low":  173.38,
+                       "volume":  674900,
+                       "avgVolume20":  2594950,
+                       "changePct":  0.51,
                        "historyDays":  501,
-                       "ema50":  174.4,
-                       "ema100":  178.07,
-                       "ema200":  179.03,
+                       "ema50":  172.87,
+                       "ema100":  176.53,
+                       "ema200":  178.07,
                        "bb":  {
-                                  "upper":  182.53,
-                                  "middle":  170.56,
-                                  "lower":  158.59
+                                  "upper":  176.61,
+                                  "middle":  168.57,
+                                  "lower":  160.54
                               },
                        "macd":  {
-                                    "macd":  -2.84,
-                                    "signal":  -2.61,
-                                    "hist":  -0.23
+                                    "macd":  -0.02,
+                                    "signal":  -1.34,
+                                    "hist":  1.32
                                 },
-                       "rsi14":  38.68,
+                       "rsi14":  56,
                        "high52w":  208.14,
-                       "low52w":  146.23,
+                       "low52w":  151.5,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         195
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         193.02
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         192.44
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         193
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         190.58
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         179.58
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         176.32
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         173.3
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         173.7
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         174.9
-                                     ],
                                      [
                                          "2026-07-08",
                                          176.3
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          161.8
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         162.65
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         160.88
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         164.79
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         167.77
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         172.14
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         172.85
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         172.42
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         171.11
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         173.76
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         174.65
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          188.54,
-                                          188.72,
-                                          188.86,
-                                          189.03,
-                                          189.09,
-                                          188.71,
-                                          188.23,
-                                          187.64,
-                                          187.1,
-                                          186.62,
                                           186.21,
                                           185.94,
                                           185.73,
@@ -642,113 +634,109 @@
                                           175.43,
                                           175.09,
                                           174.91,
-                                          174.4
+                                          174.4,
+                                          173.94,
+                                          173.42,
+                                          173.08,
+                                          172.88,
+                                          172.85,
+                                          172.85,
+                                          172.83,
+                                          172.76,
+                                          172.8,
+                                          172.87
                                       ]
                    },
     "en":  {
-               "caution":  "Elevated 10-year Treasury yields and sector-wide scrutiny of debt-funded AI capex keep REIT multiples compressed, with DLR carrying 5.2x net debt-to-EBITDA ($20.5B net debt). Meanwhile, the contested 19.9% NEXTDC stake with Goodman Group could pull Digital Realty into a costly bidding war for a target seeking over US$6.1B, creating near-term capital-allocation and dilution overhang.",
+               "caution":  "Holiday-thin volume of 674,900 shares on Dec 24 leaves the rebound above EMA 50 ($172.87) unconfirmed. Price faces tight overhead resistance from EMA 100 ($176.53), the upper Bollinger Band ($176.61), and EMA 200 ($178.07). Macro sensitivity also matters: as a REIT, higher long-term Treasury yields can compress DLR\u0027s valuation multiple even when operations outperform, and heavy capital spending requires disciplined funding.",
                "cons":  [
-                            "Shares dropped 5.14% on Dec 10, 2026 to $161.80, sitting below all key EMAs in a bearish trend.",
-                            "The contested 19.9% NEXTDC stake with Goodman Group risks a costly bidding war above US$6.1B.",
-                            "Leverage stands at 5.2x net debt-to-EBITDA ($20.5B net debt), leaving DLR sensitive to higher Treasury yields.",
-                            "Major expansions like the 264 MW Neuss campus require heavy upfront capex and will not deliver capacity until 2031."
+                            "Stock sits 16.1% below its $208.14 52-week high and remains under its EMA 100 ($176.53) and EMA 200 ($178.07).",
+                            "Holiday volume on Dec 24 was 674,900 shares, roughly 74% below the 20-day average of 2,594,950 shares.",
+                            "Cantor Fitzgerald trimmed its analyst price target from $223 to $205 on Dec 21, 2026, signaling valuation caution.",
+                            "As a capital-intensive REIT with $4.25–$4.75B in net 2026 development CapEx, DLR remains sensitive to interest rates and power-grid delays."
                         ],
-               "fundamental":  "Digital Realty operates over 300 data centers globally, monetizing AI infrastructure through multi-megawatt hyperscale halls, enterprise colocation, and its PlatformDIGITAL interconnection fabric. Q3 2026 results (Oct 29) confirmed accelerating AI traction: revenue rose 21% YoY to $1.9B, Core FFO climbed 11% to $2.10/share, and bookings hit a record $855M ($627M at DLR\u0027s share), with 44% of 0–1 MW colocation bookings tied to AI. Total backlog reached $2.5B ($1.8B at share), occupancy hit 93.4%, churn fell to a record-low 0.7%, and cash re-leasing spreads reached 11.8%. Full-year 2026 Core FFO guidance was raised to $8.30–$8.35/share. Per FY2025\u0027s 10-K ($6.11B revenue), GAAP sales split across rental (67%), utility/other tenant reimbursements (23%), interconnection (8%), and fees (2%). The long-term moat remains intact.",
-               "headline":  "DLR slides on rate and M\u0026A jitters despite record AI leasing",
+               "fundamental":  "Digital Realty owns more than 300 data centers globally, generating recurring rent from hyperscale cloud/AI campuses, enterprise colocation, and high-margin interconnection. In FY2025 (Form 10-K, ended Dec 31, 2025), total revenue was roughly $6.11 billion: rental revenues made up about 67% ($4.08B), tenant reimbursements roughly 23% ($1.40B), interconnection and other 8% ($479M), and fee income 2% ($144M). That GAAP split differs from the page\u0027s hyperscale/colocation estimate, where interconnection is overstated at 13%. In Q3 2026 (Oct 29), revenue rose 21% YoY to $1.9 billion, Core FFO per share rose 11% to $2.10, and management lifted FY2026 Core FFO guidance to $8.30–$8.35. Record $855 million Q3 bookings, 93.4% stabilized occupancy, and 0.7% churn reinforce the global portfolio and interconnection moat.",
+               "headline":  "DLR Rebounds Toward Resistance After $600M APG Hyperscale Deal",
                "news":  [
-                            "Dec 10–11, 2026: Digital Realty broke ground on KUL12, a 14 MW data center in Cyberjaya, Malaysia, expanding its interconnected campus to 32 MW by H2 2028 for AI and cloud workloads.",
-                            "Dec 10, 2026: Digital Realty and Goodman Group\u0027s 50:50 JV lifted its stake in Australian operator NEXTDC to 19.9% at A$12.25/share, prompting NEXTDC\u0027s board to push back and open a formal sale process targeting over US$6.1B.",
-                            "Dec 8, 2026: Digital Realty agreed to buy 65 acres in Neuss, Germany from Speira to develop a three-building, up to 264 MW hyperscale and AI campus, with initial capacity targeted for 2031.",
-                            "Dec 3, 2026: Berkshire Partners completed the sale of its remaining stake in Teraco to Digital Realty, giving DLR full ownership of Africa\u0027s largest carrier-neutral data-center operator.",
-                            "Nov 12, 2026: Digital Realty declared its regular quarterly cash dividend of $1.22 per share, payable Jan 15, 2027 to shareholders of record on Dec 15, 2026."
+                            "On Dec 14, 2026, APG Asset Management committed $600 million on behalf of Dutch pension fund ABP to anchor Digital Realty\u0027s new perpetual private capital strategy for stabilized hyperscale data centers. The initial portfolio covers 10 operational facilities with over 350 MW of IT capacity across North America, with DLR retaining at least a 10% stake.",
+                            "On Dec 15, 2026, Barclays upgraded DLR to Overweight from Equal-Weight and raised its price target to $199 from $197. On Dec 21, 2026, Cantor Fitzgerald maintained a Buy rating while lowering its price target to $205 from $223.",
+                            "On Nov 12, 2026, the board declared a Q4 2026 common dividend of $1.22 per share (record date Dec 15, 2026; payable Jan 15, 2027), alongside preferred stock dividends payable Dec 31, 2026.",
+                            "Following Q3 2026 results on Oct 29, 2026, management entered year-end with raised FY2026 Core FFO guidance of $8.30–$8.35 per share, $855 million in record bookings (100% share), and a $2.5 billion annualized GAAP base rent backlog."
                         ],
-               "opportunity":  "With a record $2.5B booked-not-billed backlog (roughly 40% of in-place rental revenue), 93.4% occupancy, and 11.8% cash re-leasing spreads, Digital Realty enjoys multi-year earnings visibility as AI inference spreads into enterprise colocation. Full ownership of Teraco plus power-secured land in Germany (264 MW) and Malaysia (KUL12) deepens its global footprint, while the pullback near the $158.59 lower Bollinger Band reflects multiple compression rather than weakening demand.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores are broadly sensible, but two deserve modest upward nudges. AI revenue exposure looks slightly conservative given Q3 2026 showed 44% of 0–1 MW colocation bookings were AI-related alongside strong \u003e1 MW hyperscale AI demand, lifting backlog to $2.5B. Bottleneck and pricing power also merit a slight bump, validated by 11.8% cash re-leasing spreads, 93.4% occupancy, and 0.7% churn. Optionality should stay restrained, however, because REIT capital intensity, 5.2x leverage, and multi-year build timelines (like Neuss in 2031) cap rapid business-model expansion.",
+               "opportunity":  "If DLR clears the $176.53–$178.07 resistance cluster on normal post-holiday volume, it would reclaim both long-term trend averages while backed by strong fundamentals. APG\u0027s $600 million anchor commitment validates institutional demand for stabilized hyperscale assets and helps DLR fund its multi-year development pipeline with less balance-sheet strain. Record $2.5 billion backlog and 11.8% cash renewal spreads provide clear multi-year earnings visibility as AI inference and hybrid cloud workloads expand.",
+               "opportunityCheck":  "Overall, the page\u0027s AI-opportunity sub-scores look broadly reasonable for a diversified data-center REIT rather than a pure-play AI chip vendor, since multi-year leases reprice gradually and utility reimbursements dilute direct AI leverage. However, I would nudge the bottleneck and pricing-power score slightly higher: Q3 2026 delivered record-low 0.7% churn, 11.8% cash renewal spreads, and 93.4% stabilized occupancy in power-constrained Tier 1 markets like Northern Virginia and Silicon Valley. Optionality is fairly placed as private-capital fees grow.",
                "pros":  [
-                            "Record Q3 2026 bookings of $855M ($627M at share) lifted total backlog to an all-time high of $2.5B.",
-                            "Strong pricing power shown by 11.8% cash re-leasing spreads, 93.4% occupancy, and record-low 0.7% churn in Q3 2026.",
-                            "Q3 2026 revenue grew 21% YoY to $1.9B with Core FFO up 11% to $2.10/share, prompting higher FY2026 guidance ($8.30–$8.35).",
-                            "December 2026 expansions added full ownership of Africa\u0027s Teraco, a 264 MW Neuss campus plan, and Malaysia\u0027s 14 MW KUL12."
+                            "APG committed $600 million on Dec 14, 2026, to anchor DLR\u0027s perpetual private capital platform covering 10 North American hyperscale facilities (\u003e350 MW).",
+                            "Q3 2026 Core FFO rose 11% YoY to $2.10 per share, lifting FY2026 guidance to $8.30–$8.35 alongside $855 million in record bookings.",
+                            "Strong pricing power showed in 11.8% cash renewal spreads, 93.4% stabilized occupancy, and record-low 0.7% churn in Q3 2026.",
+                            "Barclays upgraded DLR to Overweight on Dec 15, 2026, signaling renewed institutional confidence in the global data-center platform."
                         ],
                "risks":  [
-                             "Sustained high interest rates and 10-year Treasury yields increasing refinancing costs on $20.5B of net debt.",
-                             "Overpaying or diluting shareholders if the Goodman/DLR JV launches a full takeover bid for NEXTDC.",
-                             "Power-grid connection delays and construction cost inflation across multi-year projects like Neuss (2031) and KUL12 (2028).",
-                             "Potential slowdown in hyperscaler AI capex or tenant concentration risk as large cloud providers self-build facilities."
+                             "Higher 10-year Treasury yields and REIT bond-proxy pressure compressing valuation multiples.",
+                             "Power-grid connection delays and rising construction costs across Tier 1 hubs like Northern Virginia.",
+                             "Slow lease repricing and high capital-expenditure needs ($4.25–$4.75B net development CapEx guided for 2026).",
+                             "Hyperscaler concentration and competition from private-equity-funded greenfield AI campuses."
                          ],
-               "summary":  "Digital Realty (DLR) fell 5.14% to $161.80 on Dec 10, 2026, extending a technical breakdown below all major moving averages. The selloff reflects macro headwinds—elevated Treasury yields and sector-wide AI-financing jitters—plus M\u0026A overhang after DLR and Goodman Group\u0027s JV raised its NEXTDC stake to 19.9%, triggering board pushback. Fundamentally, DLR\u0027s global moat remains intact: Q3 2026 delivered record $855M bookings, a $2.5B backlog, 11.8% cash re-leasing spreads, and raised FY2026 Core FFO guidance ($8.30–$8.35), alongside December expansions in Germany, Malaysia, and Africa.",
-               "technical":  "As of Dec 10, 2026, DLR\u0027s technical posture is decisively bearish after a 5.14% drop to $161.80, closing near its $161.72 intraday low. Price sits below all three exponential moving averages (EMAs, which track average trend price): EMA 50 ($174.40), EMA 100 ($178.07), and EMA 200 ($179.03). Because the shorter EMAs are stacked beneath the longer ones, the trend structure is bearish, turning $174–$179 into heavy overhead resistance. Momentum confirms the weakness: MACD (12/26/9, a trend-momentum gauge) is negative at -2.84 below its -2.61 signal line with a -0.23 histogram, while RSI 14 (a 0–100 momentum gauge; under 30 is oversold) sits at 38.68—weak, though not yet oversold. Within the Bollinger Bands (20/2, a volatility channel around the 20-day average), price is well below the $170.56 middle band and nearing the $158.59 lower band. Trading 22.3% below its $208.14 52-week high, DLR sits in the lower quarter of its $146.23–$208.14 range. Volume of 2.74M shares exceeded the 2.52M 20-day average by 8.5%, confirming selling pressure. Immediate support lies near $158.59, followed by the $146.23 52-week low."
+               "summary":  "Digital Realty (NYSE:DLR) closed at $174.65 on Dec 24, 2026, rebounding above short-term support after APG Asset Management anchored its new hyperscale private capital vehicle with $600 million on Dec 14. Operational momentum remains strong following Q3 2026 (Oct 29), with $1.9 billion in revenue (+21% YoY), raised FY2026 Core FFO guidance of $8.30–$8.35, and a $2.5 billion backlog. Technically, the posture is neutral: momentum is improving, but shares remain capped below long-term moving averages on holiday-thin volume. The long-term moat thesis stays intact.",
+               "technical":  "As of Dec 24, 2026, DLR trades at $174.65 (+0.51% on the day) with 501 trading days of history, leaving a neutral overall posture. On trend, price sits just above EMA 50 ($172.87 — a 50-day exponential moving average tracking medium-term direction) but below both EMA 100 ($176.53) and EMA 200 ($178.07). The EMAs remain in a bearish stack (EMA 50 \u003c EMA 100 \u003c EMA 200), making $176.53–$178.07 a dense overhead resistance zone and $172.87 initial support. Momentum is turning constructive: MACD (a trend-momentum oscillator comparing 12- and 26-day averages) sits at -0.02 versus its signal line at -1.34, giving a positive histogram of +1.32, while RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 overbought) stands at 56. Within Bollinger Bands 20/2 (a volatility envelope around the 20-day average), price hugs the upper band ($176.61) versus the middle ($168.57) and lower ($160.54). DLR sits in the lower-middle part of its 52-week range ($151.50–$208.14). Volume of 674,900 shares was roughly 74% below the 20-day average (2,594,950), so the move lacks confirmation."
            },
     "th":  {
-               "caution":  "บอนด์ยีลด์สหรัฐฯ 10 ปีที่ยังทรงตัวสูงและความกังวลเรื่องต้นทุนเงินกู้ในการสร้างดาต้าเซ็นเตอร์ AI ยังคงกดดันมูลค่าหุ้นกลุ่ม REIT ขณะที่ DLR มีหนี้สุทธิ $20.5B (Net Debt/EBITDA 5.2x) นอกจากนี้ การเข้าถือหุ้น NEXTDC 19.9% ร่วมกับ Goodman Group ที่ถูกบอร์ดต่อต้าน อาจลากบริษัทเข้าสู่สงครามเสนอราคาซื้อกิจการมูลค่ากว่า US$6.1B ซึ่งเป็นความเสี่ยงต่อการจัดสรรเงินทุนระยะสั้น",
+               "caution":  "ปริมาณการซื้อขายที่เบาบางมากในช่วงวันหยุด (674,900 หุ้น ณ 24 ธ.ค.) ทำให้การดีดตัวกลับเหนือ EMA 50 ($172.87) ยังขาดการยืนยัน ด้านบนมีแนวต้านหนาแน่นจาก EMA 100 ($176.53) ขอบบน Bollinger Band ($176.61) และ EMA 200 ($178.07) นอกจากนี้ในฐานะ REIT หุ้นยังอ่อนไหวต่ออัตราผลตอบแทนพันธบัตรรัฐบาลสหรัฐฯ ที่อาจกดดัน Valuation แม้พื้นฐานยังแข็งแกร่ง และงบลงทุนระดับสูงยังต้องอาศัยวินัยทางการเงินอย่างต่อเนื่อง",
                "cons":  [
-                            "ราคาหุ้นร่วง 5.14% ในวันที่ 10 ธ.ค. 2026 เหลือ $161.80 ต่ำกว่าเส้น EMA หลักทุกเส้นในแนวโน้มขาลง",
-                            "การถือหุ้น NEXTDC 19.9% ร่วมกับ Goodman Group ถูกบอร์ดคัดค้าน เสี่ยงเกิดศึกประมูลซื้อกิจการมูลค่ากว่า US$6.1B",
-                            "ภาระหนี้สุทธิ $20.5B (5.2x EBITDA) ทำให้ราคาหุ้นอ่อนไหวต่อบอนด์ยีลด์และดอกเบี้ยที่ทรงตัวสูง",
-                            "โครงการขยายใหญ่ เช่น แคมปัส 264 MW ที่ Neuss ใช้เงินลงทุนสูงและกว่าจะเริ่มส่งมอบพื้นที่ต้องรอถึงปี 2031"
+                            "ราคาหุ้นยังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($208.14) อยู่ 16.1% และติดใต้ EMA 100 ($176.53) กับ EMA 200 ($178.07)",
+                            "ปริมาณการซื้อขายวันที่ 24 ธ.ค. อยู่ที่ 674,900 หุ้น ต่ำกว่าค่าเฉลี่ย 20 วัน (2,594,950 หุ้น) ถึงราว 74%",
+                            "Cantor Fitzgerald ปรับลดราคาเป้าหมายจาก $223 เหลือ $205 เมื่อวันที่ 21 ธ.ค. 2026 สะท้อนความระมัดระวังด้าน Valuation",
+                            "งบพัฒนาสุทธิปี 2026 ที่ $4.25–$4.75 พันล้านทำให้หุ้นอ่อนไหวต่ออัตราดอกเบี้ยและปัญหาคอขวดด้านโครงข่ายไฟฟ้า"
                         ],
-               "fundamental":  "Digital Realty เป็นเจ้าของดาต้าเซ็นเตอร์กว่า 300 แห่งทั่วโลก สร้างรายได้จากพื้นที่เช่าขนาดใหญ่สำหรับ Hyperscaler, พื้นที่ Colocation สำหรับองค์กร และบริการเชื่อมต่อเครือข่าย PlatformDIGITAL งบ Q3 2026 (ประกาศ 29 ต.ค.) สะท้อนแรงส่งจาก AI ชัดเจน โดยรายได้โต 21% YoY แตะ $1.9B, Core FFO โต 11% เป็น $2.10/หุ้น และยอดจองสัญญาใหม่ทำสถิติสูงสุด $855M ($627M ตามสัดส่วน DLR) โดย 44% ของยอดจองกลุ่ม 0–1 MW เชื่อมโยงกับ AI ส่งผลให้ Backlog แตะ $2.5B อัตราการเช่าพุ่งเป็น 93.4% อัตราการย้ายออกต่ำสุดเป็นประวัติการณ์ที่ 0.7% และปรับขึ้นค่าเช่าสัญญาต่ออายุ (Cash Re-leasing Spread) ได้ถึง 11.8% พร้อมปรับเพิ่มคาดการณ์ Core FFO ปี 2026 เป็น $8.30–$8.35/หุ้น ตามงบ 10-K ปี FY2025 ($6.11B) รายได้มาจากค่าเช่า 67%, ค่าไฟและค่าใช้จ่ายเรียกเก็บจากผู้เช่า 23%, การเชื่อมต่อเครือข่าย 8% และค่าธรรมเนียม 2% ความได้เปรียบเชิงแข่งขันระยะยาวยังคงแข็งแกร่ง",
-               "headline":  "DLR ร่วงตามแรงกดดันดอกเบี้ยและดีล NEXTDC แม้ยอดเช่า AI ทำนิวไฮ",
+               "fundamental":  "Digital Realty เป็นเจ้าของดาต้าเซ็นเตอร์กว่า 300 แห่งทั่วโลก สร้างรายได้ประจำจากการให้เช่าพื้นที่ Hyperscale สำหรับคลาวด์และ AI, Colocation สำหรับองค์กร และบริการ Interconnection มาร์จิ้นสูง จากแบบ 10-K ปี FY2025 (สิ้นสุด 31 ธ.ค. 2025) รายได้รวมอยู่ที่ราว $6.11 พันล้าน แบ่งเป็นรายได้ค่าเช่าพื้นที่ประมาณ 67% ($4.08 พันล้าน) ค่าชดเชยสาธารณูปโภคและค่าใช้จ่ายผู้เช่า 23% ($1.40 พันล้าน) บริการ Interconnection และอื่นๆ 8% ($479 ล้าน) และรายได้ค่าธรรมเนียม 2% ($144 ล้าน) ซึ่งแตกต่างจากประมาณการเดิมบนหน้าที่แยกตามกลุ่มลูกค้าและประเมิน Interconnection สูงเกินจริงที่ 13% ส่วนงบ Q3 2026 (29 ต.ค.) รายได้โต 21% YoY แตะ $1.9 พันล้าน Core FFO ต่อหุ้นโต 11% เป็น $2.10 และปรับเพิ่มเป้ารายปีเป็น $8.30–$8.35 พร้อมยอดจองสูงสุดเป็นประวัติการณ์ $855 ล้าน อัตราการเช่า 93.4% และ Churn ต่ำสุดเป็นประวัติการณ์ที่ 0.7% ตอกย้ำคูเมืองด้านพอร์ตทั่วโลกและระบบเชื่อมต่อเครือข่าย",
+               "headline":  "DLR ดีดเข้าใกล้แนวต้านรับดีล APG ลงทุน $600 ล้านใน Hyperscale",
                "news":  [
-                            "10–11 ธ.ค. 2026: Digital Realty เริ่มพัฒนาพื้นที่โครงการ KUL12 ขนาด 14 MW ในไซเบอร์จายา มาเลเซีย ขยายแคมปัสรวมเป็น 32 MW ภายในครึ่งหลังปี 2028 เพื่อรองรับงาน AI และคลาวด์",
-                            "10 ธ.ค. 2026: กิจการร่วมค้า 50:50 ระหว่าง Digital Realty กับ Goodman Group เพิ่มสัดส่วนถือหุ้นใน NEXTDC ของออสเตรเลียเป็น 19.9% ที่ A$12.25/หุ้น ส่งผลให้บอร์ด NEXTDC ออกมาคัดค้านและเปิดกระบวนการขายกิจการโดยตั้งเป้ามูลค่ากว่า US$6.1B",
-                            "8 ธ.ค. 2026: Digital Realty ตกลงซื้อที่ดิน 65 เอเคอร์ในเมือง Neuss เยอรมนี จาก Speira เพื่อพัฒนาแคมปัส 3 อาคาร ขนาดรวมสูงสุด 264 MW รองรับ Hyperscale และ AI โดยตั้งเป้าเริ่มส่งมอบพื้นที่ปี 2031",
-                            "3 ธ.ค. 2026: Berkshire Partners ปิดดีลขายหุ้นส่วนที่เหลือใน Teraco ให้ Digital Realty ส่งผลให้ DLR ถือหุ้นเต็ม 100% ในผู้ให้บริการดาต้าเซ็นเตอร์รายใหญ่ที่สุดของแอฟริกา",
-                            "12 พ.ย. 2026: Digital Realty ประกาศจ่ายเงินปันผลประจำไตรมาสตามปกติที่ $1.22 ต่อหุ้น กำหนดจ่ายวันที่ 15 ม.ค. 2027 สำหรับผู้ถือหุ้นที่มีรายชื่อ ณ วันที่ 15 ธ.ค. 2026"
+                            "เมื่อวันที่ 14 ธ.ค. 2026 APG Asset Management (ในนามกองทุนบำเหน็จบำนาญ ABP ของเนเธอร์แลนด์) ประกาศลงเงิน $600 ล้าน เป็นผู้ลงทุนหลักในกองทุน Private Capital แบบเปิด (Perpetual) ของ Digital Realty สำหรับดาต้าเซ็นเตอร์ Hyperscale โดยพอร์ตเริ่มต้นประกอบด้วยศูนย์ข้อมูล 10 แห่ง กำลังไฟรวมกว่า 350 MW ในอเมริกาเหนือ และ DLR ถือหุ้นอย่างน้อย 10%",
+                            "เมื่อวันที่ 15 ธ.ค. 2026 Barclays ปรับคำแนะนำ DLR ขึ้นเป็น Overweight จาก Equal-Weight และขยับราคาเป้าหมายเป็น $199 จาก $197 ส่วนวันที่ 21 ธ.ค. 2026 Cantor Fitzgerald คงคำแนะนำ Buy แต่ปรับลดราคาเป้าหมายจาก $223 เหลือ $205",
+                            "เมื่อวันที่ 12 พ.ย. 2026 คณะกรรมการบริษัทประกาศจ่ายเงินปันผลงวด Q4 2026 สำหรับหุ้นสามัญที่ $1.22 ต่อหุ้น (ขึ้นเครื่องหมาย/กำหนดรายชื่อ 15 ธ.ค. 2026 จ่าย 15 ม.ค. 2027) พร้อมปันผลหุ้นบุริมสิทธิที่จ่าย 31 ธ.ค. 2026",
+                            "หลังประกาศงบ Q3 2026 เมื่อวันที่ 29 ต.ค. 2026 ผู้บริหารเข้าสู่ช่วงปลายปีด้วยเป้า Core FFO ปี 2026 ที่ปรับขึ้นเป็น $8.30–$8.35 ต่อหุ้น ยอดจองสูงสุดเป็นประวัติการณ์ $855 ล้าน (สัดส่วน 100%) และ Backlog ค่าเช่ารายปี $2.5 พันล้าน"
                         ],
-               "opportunity":  "Backlog สูงสุดเป็นประวัติการณ์ที่ $2.5B (ราว 40% ของรายได้ค่าเช่าปัจจุบัน) ควบคู่อัตราการเช่า 93.4% และการปรับขึ้นค่าเช่า 11.8% ช่วยสร้างความชัดเจนของกำไรหลายปีข้างหน้าเมื่อการใช้งาน AI Inference ขยายสู่องค์กร การถือหุ้น Teraco เต็ม 100% และการตุนที่ดินพร้อมไฟในเยอรมนี (264 MW) และมาเลเซีย (KUL12) ช่วยเสริมเครือข่ายทั่วโลก ขณะที่ราคาหุ้นที่ลงมาใกล้กรอบล่าง Bollinger Band ($158.59) สะท้อนการหดตัวของ Valuation มากกว่าอุปสงค์ที่อ่อนแอ",
-               "opportunityCheck":  "คะแนนโอกาส AI บนหน้าเว็บโดยรวมสมเหตุสมผล แต่มีสองด้านที่ควรขยับขึ้นเล็กน้อย ด้านแรกคือสัดส่วนรายได้ที่เชื่อมโยง AI ซึ่งอาจประเมินต่ำไปเล็กน้อย เพราะงบ Q3 2026 ชี้ว่า 44% ของยอดจองกลุ่ม 0–1 MW มาจากงาน AI ควบคู่ดีมานด์ Hyperscale ขนาดใหญ่จน Backlog แตะ $2.5B ด้านที่สองคืออำนาจการตั้งราคาและคอขวด ซึ่งได้รับการยืนยันจากการปรับขึ้นค่าเช่า 11.8% อัตราการเช่า 93.4% และ Churn ต่ำเพียง 0.7% ส่วนด้านทางเลือกต่อยอดธุรกิจควรคงไว้ระดับระมัดระวัง เนื่องจากธุรกิจ REIT ใช้เงินลงทุนสูง มีหนี้ 5.2x EBITDA และโครงการใหญ่ใช้เวลาสร้างหลายปี",
+               "opportunity":  "หาก DLR สามารถทะลุโซนแนวต้าน $176.53–$178.07 ขึ้นไปได้พร้อมปริมาณการซื้อขายที่กลับสู่ระดับปกติหลังช่วงวันหยุด จะเป็นการทวงคืนเส้นค่าเฉลี่ยระยะยาวท่ามกลางพื้นฐานที่แข็งแรง เม็ดเงินเริ่มต้น $600 ล้านจาก APG ช่วยยืนยันความต้องการสินทรัพย์ Hyperscale ของนักลงทุนสถาบันและลดภาระการระดมทุนผ่านงบดุล ขณะที่ Backlog ระดับ $2.5 พันล้านและการปรับขึ้นค่าเช่าต่อสัญญา 11.8% ช่วยสร้างความชัดเจนด้านรายได้หลายปีตามการขยายตัวของ AI inference และ Hybrid cloud",
+               "opportunityCheck":  "โดยรวมคะแนนโอกาส AI บนหน้านี้ถือว่าสมเหตุสมผลสำหรับ REIT ดาต้าเซ็นเตอร์แบบกระจายความเสี่ยงซึ่งไม่ใช่หุ้นชิป AI โดยตรง เพราะสัญญาระยะยาวปรับราคาได้ค่อยเป็นค่อยไปและรายได้ราว 23% เป็นค่าชดเชยสาธารณูปโภค อย่างไรก็ตาม ควรขยับคะแนนด้านคอขวดและอำนาจกำหนดราคา (bottleneck) ขึ้นเล็กน้อย จากตัวเลข Q3 2026 ที่มี Churn ต่ำสุดเป็นประวัติการณ์ที่ 0.7% การต่อสัญญาปรับขึ้นค่าเช่า 11.8% และอัตราการเช่า 93.4% ในตลาดที่กำลังไฟตึงตัว ส่วนคะแนน Optionality อยู่ในระดับเหมาะสมตามการเติบโตของค่าธรรมเนียม Private Capital",
                "pros":  [
-                            "ยอดจองสัญญาใหม่ Q3 2026 ทำสถิติสูงสุด $855M ($627M ตามสัดส่วน) ดัน Backlog รวมแตะระดับสูงสุดใหม่ที่ $2.5B",
-                            "อำนาจการตั้งราคาแกร่ง สะท้อนจาก Cash Re-leasing Spread +11.8%, อัตราเช่า 93.4% และ Churn ต่ำสุดเป็นประวัติการณ์ที่ 0.7%",
-                            "รายได้ Q3 2026 โต 21% YoY แตะ $1.9B และ Core FFO โต 11% เป็น $2.10/หุ้น พร้อมปรับเพิ่มคาดการณ์ทั้งปี 2026 เป็น $8.30–$8.35/หุ้น",
-                            "เดือน ธ.ค. 2026 ขยายเครือข่ายต่อเนื่อง ทั้งซื้อหุ้น Teraco ครบ 100%, คว้าที่ดิน 264 MW ในเยอรมนี และเริ่มสร้าง KUL12 ในมาเลเซีย"
+                            "APG ใส่เงิน $600 ล้านเมื่อ 14 ธ.ค. 2026 เป็นผู้ลงทุนหลักในแพลตฟอร์ม Private Capital ครอบคลุมดาต้าเซ็นเตอร์ Hyperscale 10 แห่ง (\u003e350 MW) ในอเมริกาเหนือ",
+                            "Core FFO งวด Q3 2026 โต 11% YoY เป็น $2.10 ต่อหุ้น ดันเป้ารายปีขึ้นเป็น $8.30–$8.35 พร้อมยอดจองสูงสุดเป็นประวัติการณ์ $855 ล้าน",
+                            "อำนาจกำหนดราคาแข็งแกร่ง เห็นจากส่วนต่างค่าเช่าต่อสัญญา (cash renewal spreads) ที่ +11.8% อัตราการเช่า 93.4% และ Churn ต่ำสุดที่ 0.7%",
+                            "Barclays ปรับเพิ่มคำแนะนำเป็น Overweight เมื่อ 15 ธ.ค. 2026 สะท้อนความเชื่อมั่นของนักลงทุนสถาบันต่อแพลตฟอร์มทั่วโลก"
                         ],
                "risks":  [
-                             "อัตราดอกเบี้ยและบอนด์ยีลด์ 10 ปีที่ทรงตัวสูง เพิ่มต้นทุนรีไฟแนนซ์หนี้สุทธิ $20.5B",
-                             "ความเสี่ยงในการจ่ายแพงเกินไปหรือเพิ่มทุน หากกิจการร่วมค้ากับ Goodman ตัดสินใจเสนอซื้อกิจการ NEXTDC ทั้งหมด",
-                             "ความล่าช้าในการเชื่อมต่อไฟฟ้าและต้นทุนก่อสร้างที่สูงขึ้นในโครงการระยะยาว เช่น Neuss (ปี 2031) และ KUL12 (ปี 2028)",
-                             "ความเสี่ยงหากกลุ่ม Hyperscaler ชะลอการลงทุน AI หรือหันไปสร้างดาต้าเซ็นเตอร์ใช้งานเองมากขึ้น"
+                             "อัตราผลตอบแทนพันธบัตรรัฐบาลสหรัฐฯ 10 ปีที่สูงขึ้นกดดัน Valuation ของหุ้น REIT ที่ถูกมองเป็นสินทรัพย์คล้ายพันธบัตร",
+                             "ความล่าช้าในการเชื่อมต่อโครงข่ายไฟฟ้าและต้นทุนก่อสร้างที่สูงขึ้นในทำเลหลักอย่าง Northern Virginia",
+                             "การปรับขึ้นค่าเช่าที่เกิดช้าตามรอบสัญญา และความต้องการเงินลงทุนสูง ($4.25–$4.75 พันล้านสำหรับงบพัฒนาสุทธิปี 2026)",
+                             "การพึ่งพิงลูกค้ากลุ่ม Hyperscaler และการแข่งขันจากแคมปัส AI สร้างใหม่ที่ได้รับทุนจาก Private Equity"
                          ],
-               "summary":  "Digital Realty (DLR) ร่วงลง 5.14% ปิดที่ $161.80 เมื่อวันที่ 10 ธ.ค. 2026 หลุดต่ำกว่าเส้นค่าเฉลี่ยหลักทุกเส้น แรงขายมาจากปัจจัยมหภาคอย่างบอนด์ยีลด์ที่สูงและความกังวลเรื่องต้นทุนเงินกู้ของกลุ่มดาต้าเซ็นเตอร์ AI บวกกับความไม่แน่นอนหลังกิจการร่วมค้ากับ Goodman Group เพิ่มสัดส่วนถือหุ้น NEXTDC เป็น 19.9% จนถูกบอร์ดคัดค้าน อย่างไรก็ตาม พื้นฐานธุรกิจและเครือข่ายทั่วโลกยังแข็งแกร่ง โดย Q3 2026 ทำสถิติยอดจอง $855M, Backlog $2.5B, ปรับขึ้นค่าเช่า 11.8% และเพิ่มเป้า Core FFO ปี 2026 เป็น $8.30–$8.35 พร้อมขยายโครงการใหม่ในเยอรมนี มาเลเซีย และแอฟริกา",
-               "technical":  "ณ วันที่ 10 ธ.ค. 2026 ภาพทางเทคนิคของ DLR อยู่ในฝั่งขาลงชัดเจนหลังร่วง 5.14% ปิดที่ $161.80 ใกล้จุดต่ำสุดของวันที่ $161.72 ราคาอยู่ต่ำกว่าเส้น EMA (เส้นค่าเฉลี่ยเคลื่อนที่บอกแนวโน้มราคา) ทั้งสามเส้น ได้แก่ EMA 50 ($174.40), EMA 100 ($178.07) และ EMA 200 ($179.03) โดยเรียงตัวแบบขาลง ทำให้โซน $174–$179 กลายเป็นแนวต้านหนาแน่น ด้านโมเมนตัม MACD (12/26/9 ตัววัดแรงส่งแนวโน้ม) ติดลบที่ -2.84 ต่ำกว่าเส้น Signal (-2.61) และ Histogram ติดลบ -0.23 ขณะที่ RSI 14 (ดัชนีวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 38.68 สะท้อนแรงขายที่ยังคุมตลาดแต่ยังไม่ถึงเขต Oversold ในกรอบ Bollinger Bands (20/2 กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่ต่ำกว่าเส้นกลาง $170.56 และเข้าใกล้กรอบล่างที่ $158.59 ปัจจุบันราคาต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($208.14) อยู่ 22.3% และอยู่ในโซนล่างของกรอบ $146.23–$208.14 ปริมาณซื้อขาย 2.74 ล้านหุ้น สูงกว่าค่าเฉลี่ย 20 วัน (2.52 ล้านหุ้น) ราว 8.5% ยืนยันแรงขาย แนวรับถัดไปอยู่ที่ $158.59 และจุดต่ำสุดรอบ 52 สัปดาห์ที่ $146.23"
+               "summary":  "Digital Realty (NYSE:DLR) ปิดที่ $174.65 ณ วันที่ 24 ธ.ค. 2026 ฟื้นตัวเหนือแนวรับระยะสั้นหลัง APG Asset Management เข้าลงเงิน $600 ล้านเป็นพันธมิตรหลักในกองทุน Private Capital สำหรับ Hyperscale เมื่อวันที่ 14 ธ.ค. พื้นฐานยังคงแข็งแกร่งจากงบ Q3 2026 (29 ต.ค.) ที่มีรายได้ $1.9 พันล้าน (+21% YoY) ปรับเพิ่มเป้า Core FFO ปี 2026 เป็น $8.30–$8.35 และ Backlog แตะ $2.5 พันล้าน ในเชิงเทคนิคมุมมองเป็นกลาง (neutral) โมเมนตัมเริ่มดีขึ้นแต่ราคายังติดใต้เส้นค่าเฉลี่ยระยะยาวท่ามกลางปริมาณการซื้อขายบางช่วงวันหยุด ส่วนสมมติฐานคูเมืองระยะยาวยังคงสมบูรณ์ (intact)",
+               "technical":  "ณ วันที่ 24 ธ.ค. 2026 DLR ซื้อขายที่ $174.65 (+0.51%) จากข้อมูลย้อนหลัง 501 วันทำการ โดยรวมให้ภาพทางเทคนิคที่เป็นกลาง (neutral) ด้านแนวโน้ม ราคายืนเหนือ EMA 50 ($172.87 — เส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โพเนนเชียล 50 วันสำหรับดูทิศทางระยะกลาง) ได้เล็กน้อย แต่ยังต่ำกว่า EMA 100 ($176.53) และ EMA 200 ($178.07) โดยลำดับเส้นยังเรียงตัวแบบขาลง (EMA 50 \u003c EMA 100 \u003c EMA 200) ทำให้โซน $176.53–$178.07 เป็นแนวต้านหนาแน่นและ $172.87 เป็นแนวรับแรก ด้านโมเมนตัมเริ่มเป็นบวกมากขึ้น MACD (อินดิเคเตอร์วัดแรงส่งจากส่วนต่างเส้นค่าเฉลี่ย 12 และ 26 วัน) อยู่ที่ -0.02 เหนือเส้น Signal ที่ -1.34 ทำให้ Histogram เป็นบวกที่ +1.32 ขณะที่ RSI 14 (มาตรวัดแรงส่ง 0–100; ต่ำกว่า 30 คือขายมากเกินไป สูงกว่า 70 คือซื้อมากเกินไป) อยู่ที่ 56 ในกรอบ Bollinger Bands 20/2 (กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่ชิดขอบบน ($176.61) เทียบกับเส้นกลาง ($168.57) และขอบล่าง ($160.54) และยังอยู่ในครึ่งล่างค่อนกลางของกรอบ 52 สัปดาห์ ($151.50–$208.14) แต่ปริมาณการซื้อขาย 674,900 หุ้นต่ำกว่าค่าเฉลี่ย 20 วัน (2,594,950 หุ้น) ราว 74% จึงยังไม่ยืนยันแรงซื้อ"
            },
     "sources":  [
                     {
-                        "date":  "2026-12-11",
-                        "publisher":  "GlobeNewswire",
-                        "title":  "Digital Realty Advances Development on KUL12, Extending PlatformDIGITAL\u0027s Global Connectivity in Malaysia",
-                        "url":  "https://www.globenewswire.com/news-release/2026/12/11/3100654/0/en/Digital-Realty-Advances-Development-on-KUL12-Extending-PlatformDIGITAL-s-Global-Connectivity-in-Malaysia.html"
-                    },
-                    {
-                        "date":  "2026-12-10",
-                        "publisher":  "Australian Financial Review",
-                        "title":  "NEXTDC Pushes Back Against Goodman and Digital Realty as Stake Reaches 19.9%",
-                        "url":  "https://www.afr.com/companies/infrastructure/nextdc-pushes-back-against-goodman-and-digital-realty-as-stake-reaches-19-9-20261210-p5kxxv"
-                    },
-                    {
-                        "date":  "2026-12-08",
-                        "publisher":  "GlobeNewswire",
-                        "title":  "Digital Realty Expands Rhine-Ruhr Presence with Strategic Land Acquisition for New Data Center Campus",
-                        "url":  "https://www.globenewswire.com/news-release/2026/12/08/3004509/0/en/Digital-Realty-Expands-Rhine-Ruhr-Presence-with-Strategic-Land-Acquisition-for-New-Data-Center-Campus.html"
-                    },
-                    {
-                        "date":  "2026-12-03",
-                        "publisher":  "Business Wire",
-                        "title":  "Berkshire Partners Announces Sale of Remaining Stake in Teraco to Digital Realty",
-                        "url":  "https://www.businesswire.com/news/home/20261203875323/en/Berkshire-Partners-Announces-Sale-of-Remaining-Stake-in-Teraco-to-Digital-Realty"
+                        "date":  "2026-12-14",
+                        "publisher":  "Digital Realty Investor Relations",
+                        "title":  "APG Anchors Digital Realty\u0027s Stabilized Hyperscale Data Center Strategy",
+                        "url":  "https://investor.digitalrealty.com/news/news-details/2026/APG-Anchors-Digital-Realtys-Stabilized-Hyperscale-Data-Center-Strategy/default.aspx"
                     },
                     {
                         "date":  "2026-10-29",
                         "publisher":  "Digital Realty Investor Relations",
                         "title":  "Digital Realty Reports Third Quarter 2026 Results",
-                        "url":  "https://investor.digitalrealty.com"
+                        "url":  "https://investor.digitalrealty.com/news-and-events/news-releases/2026/10-29-2026-160614352"
                     },
                     {
-                        "date":  "2026-02-20",
-                        "publisher":  "U.S. SEC (Form 10-K)",
-                        "title":  "Digital Realty Trust, Inc. Annual Report (Form 10-K) for Fiscal Year Ended December 31, 2025",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1494877/000110465926015365/dlr-20251231x10k.htm"
+                        "date":  "2026-11-12",
+                        "publisher":  "Digital Realty Investor Relations",
+                        "title":  "Digital Realty Declares Quarterly Cash Dividend for Common and Preferred Stock",
+                        "url":  "https://investor.digitalrealty.com/news-and-events/news/2026/11-12-2026-210543666"
+                    },
+                    {
+                        "date":  "2026-02-13",
+                        "publisher":  "U.S. Securities and Exchange Commission (EDGAR)",
+                        "title":  "Digital Realty Trust, Inc. FY2025 Form 10-K Annual Report",
+                        "url":  "https://www.sec.gov/ix?doc=/Archives/edgar/data/1297996/000110465926015365/dlr-20251231x10k007.htm"
                     }
                 ],
     "revenueMix":  {
@@ -756,29 +744,29 @@
                        "segments":  [
                                         {
                                             "ai":  "partly",
-                                            "name":  "Rental revenues",
-                                            "name_th":  "รายได้ค่าเช่าพื้นที่ดาต้าเซ็นเตอร์",
+                                            "name":  "Rental revenues (hyperscale \u0026 colocation)",
+                                            "name_th":  "รายได้ค่าเช่าพื้นที่ (Hyperscale และ Colocation)",
                                             "pct":  67
                                         },
                                         {
                                             "ai":  "partly",
-                                            "name":  "Tenant reimbursements (utilities \u0026 other)",
-                                            "name_th":  "รายได้ค่าสาธารณูปโภคและค่าใช้จ่ายเรียกเก็บจากผู้เช่า",
+                                            "name":  "Tenant reimbursements (utilities \u0026 expenses)",
+                                            "name_th":  "รายได้ชดเชยค่าสาธารณูปโภคและค่าใช้จ่ายผู้เช่า",
                                             "pct":  23
                                         },
                                         {
                                             "ai":  "partly",
                                             "name":  "Interconnection and other",
-                                            "name_th":  "รายได้บริการเชื่อมต่อเครือข่ายและอื่นๆ",
+                                            "name_th":  "รายได้บริการเชื่อมต่อเครือข่าย (Interconnection) และอื่นๆ",
                                             "pct":  8
                                         },
                                         {
-                                            "ai":  "partly",
+                                            "ai":  "none",
                                             "name":  "Fee income and other",
-                                            "name_th":  "รายได้ค่าธรรมเนียมบริหารและอื่นๆ",
+                                            "name_th":  "รายได้ค่าธรรมเนียมและอื่นๆ",
                                             "pct":  2
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/1494877/000110465926015365/dlr-20251231x10k.htm"
+                       "source":  "https://www.sec.gov/ix?doc=/Archives/edgar/data/1297996/000110465926015365/dlr-20251231x10k007.htm"
                    }
 }

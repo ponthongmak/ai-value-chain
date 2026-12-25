@@ -2,85 +2,47 @@
     "ticker":  "CBRS",
     "name":  "Cerebras Systems",
     "symbol":  "NASDAQ:CBRS",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:24:07Z",
+    "generatedAt":  "2026-12-25T15:19:57Z",
     "costUsd":  null,
-    "stance":  "bearish",
+    "durationSec":  88,
+    "tokens":  null,
+    "stance":  "neutral",
     "thesis":  "watch",
     "indicators":  {
                        "symbol":  "NASDAQ:CBRS",
                        "yahoo":  "CBRS",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:21:53Z",
-                       "price":  100.69,
-                       "open":  103.85,
-                       "high":  109.05,
-                       "low":  100.38,
-                       "volume":  6065000,
-                       "avgVolume20":  13882070,
-                       "changePct":  -5.03,
-                       "historyDays":  146,
-                       "ema50":  120.36,
-                       "ema100":  149.01,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:18:32Z",
+                       "price":  131.31,
+                       "open":  128.37,
+                       "high":  134.29,
+                       "low":  127.54,
+                       "volume":  2491200,
+                       "avgVolume20":  10241670,
+                       "changePct":  0.78,
+                       "historyDays":  156,
+                       "ema50":  122.54,
+                       "ema100":  144.92,
                        "ema200":  null,
                        "bb":  {
-                                  "upper":  123.35,
-                                  "middle":  100.99,
-                                  "lower":  78.63
+                                  "upper":  148.41,
+                                  "middle":  116.31,
+                                  "lower":  84.21
                               },
                        "macd":  {
-                                    "macd":  -2.58,
-                                    "signal":  -4.33,
-                                    "hist":  1.75
+                                    "macd":  6.96,
+                                    "signal":  4,
+                                    "hist":  2.96
                                 },
-                       "rsi14":  47.12,
+                       "rsi14":  57.52,
                        "high52w":  386.34,
                        "low52w":  77.84,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         226.72
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         182.26
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         168.52
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         181.59
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         216.16
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         221
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         221.27
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         204.86
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         192.01
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         176.61
-                                     ],
                                      [
                                          "2026-07-08",
                                          181.72
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          100.69
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         105.31
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         102.03
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         108.97
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         127.61
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         141.5
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         142.52
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         141.38
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         127.89
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         130.3
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         131.31
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          null,
-                                          null,
-                                          null,
-                                          null,
-                                          null,
-                                          null,
-                                          null,
-                                          null,
-                                          null,
-                                          null,
                                           null,
                                           null,
                                           null,
@@ -642,105 +634,125 @@
                                           122.82,
                                           121.78,
                                           121.16,
-                                          120.36
+                                          120.36,
+                                          119.77,
+                                          119.07,
+                                          118.67,
+                                          119.02,
+                                          119.91,
+                                          120.79,
+                                          121.6,
+                                          121.85,
+                                          122.18,
+                                          122.54
                                       ]
                    },
     "en":  {
-               "caution":  "Heavy reliance on OpenAI creates sharp single-customer risk, as seen on December 4, 2026, when reports of OpenAI trailing internal Q4 revenue targets triggered a 15%+ drop in CBRS. Meanwhile, GAAP net losses widened to $161.2 million in Q3 2026 with GAAP gross margin at just 20%, and the November 9 lock-up expiration unlocked roughly 290 million insider shares. Until 2027 capacity deliveries prove repeatable, volatility will stay elevated.",
+               "caution":  "The biggest risk is whether wafer-scale chip durability matches accounting assumptions. If the Rendeiro lawsuit or future disclosures force shorter depreciation lives than 3–5 years, gross margins and cash needs would worsen materially. Heavy reliance on OpenAI (34% of Q3 2026 revenue) and data center buildout delays could push revenue recognition further into 2027, while November 2026 U.S. export rules on foreign data centers heighten scrutiny over Middle East customers like G42.",
                "cons":  [
-                            "Heavy customer concentration in OpenAI triggered a 15%+ single-day drop on December 4, 2026, after reports OpenAI trailed Q4 revenue targets.",
-                            "GAAP net loss widened to $161.2 million in Q3 2026 with GAAP gross margin still low at 20%.",
-                            "Direct hardware revenue declined roughly 29% YoY in Q3 2026 to $68.9 million GAAP as demand shifted to cloud consumption.",
-                            "Post-IPO insider lock-up expired on November 9, 2026, freeing roughly 290 million shares and adding supply overhang."
+                            "Securities class action filed Dec 22, 2026 alleges WSE chips last 1.5–2.5 years rather than the 3–5 years used in depreciation.",
+                            "OpenAI compute deliveries are slipping behind schedule due to third-party data center real-estate delays.",
+                            "Heavy concentration persists, with OpenAI accounting for roughly 34% of Q3 2026 revenue and anchoring the $26.1B backlog.",
+                            "GAAP gross margin stood at 20% in Q3 2026 alongside a $161.2M net loss, while hardware revenue fell 29% YoY.",
+                            "Stock trades below EMA 100 ($144.92) and 66% below its $386.34 post-IPO high on weak holiday volume."
                         ],
-               "fundamental":  "Cerebras designs wafer-scale AI processors (one chip spanning an entire silicon wafer) and is rapidly pivoting from lumpy hardware sales to high-speed AI inference cloud services. In Q3 2026 (reported November 12), GAAP revenue reached a record $210.8 million (+55% YoY) and core non-GAAP revenue hit $230.9 million (+70% YoY), producing its first public core net income of $29.8 million (41% core gross margin). Cloud and Other Services surged 265% YoY to $141.9 million GAAP, lifting its TTM share to 53%. Adding Microsoft alongside AWS and Oracle validates wafer-scale inference beyond OpenAI, while its $26.1 billion backlog underpins management\u0027s forecast for revenue to triple in 2027. However, wide GAAP losses ($161.2 million) and OpenAI concentration make 2027 execution critical.",
-               "headline":  "Cloud surge and Microsoft deal clash with OpenAI concentration fears",
+               "fundamental":  "Cerebras builds wafer-scale processors (CS-3) and monetizes them through both hardware systems and AI inference cloud. In FY2025 total revenue was $510.0M (70% hardware, 30% cloud), but Q3 2026 marked a sharp pivot: record GAAP revenue of $210.8M (+55% YoY) was led by cloud and other services at $141.9M (+265% YoY), while hardware fell 29% YoY to $68.9M. On a trailing twelve-month basis through Sep 2026, cloud reached 53% and hardware 47% ($755.8M total). Q3 2026 Core (non-GAAP) revenue hit $230.9M with 41% Core gross margin and $29.8M Core net income, versus 20% GAAP gross margin and a $161.2M GAAP net loss. Cerebras held $7.4B in cash and short-term investments, giving substantial runway to fund its $26.1B remaining performance obligations.",
+               "headline":  "Nvidia deal and hyperscaler wins clash with chip-durability lawsuits",
                "news":  [
-                            "November 9, 2026: Cerebras\u0027s 180-day post-IPO lock-up expired at 6:00 a.m. ET, freeing roughly 290 million insider and early-investor shares for potential sale.",
-                            "November 12, 2026: Q3 2026 GAAP revenue rose 55% YoY to $210.8 million ($230.9 million core, +70% YoY) as Cloud and Other Services jumped 265% YoY; management raised full-year 2026 core revenue guidance to $940–$960 million and disclosed Microsoft as its third major hyperscaler customer.",
-                            "December 4, 2026: Shares plunged over 15% following reports that key customer OpenAI was tracking roughly 20% below internal Q4 revenue targets, spotlighting CBRS\u0027s reliance on its 750 MW OpenAI agreement.",
-                            "December 9, 2026: Canaccord Genuity initiated coverage at Hold with a $105 price target, describing 2027 as a crucial delivery year where execution will separate AI infrastructure winners."
+                            "Dec 22–24, 2026: Securities class-action lawsuits (Rendeiro v. Cerebras Systems Inc., Case No. 3:26-cv-16800) were filed over the May 14, 2026 IPO, citing Culper Research’s Oct 28 report alleging shorter chip lifespans and inflated margins from 3–5 year depreciation. Lead plaintiff deadline is Feb 22, 2027.",
+                            "Dec 16, 2026: Susquehanna initiated coverage with a Positive rating, highlighting low-latency wafer-scale inference, three hyperscaler wins (AWS, Oracle, Microsoft) within six months, and management’s outlook to more than triple revenue in 2027.",
+                            "Dec 1, 2026: Cerebras and Nvidia announced a multiyear disaggregated-inference partnership pairing Nvidia GB300 NVL72 (prefill) with Cerebras CS-3 systems (decode) orchestrated by Nvidia Dynamo, with roadmaps extending to Vera Rubin and CS-4/CS-5 in 2027.",
+                            "Nov 12, 2026: Q3 2026 GAAP revenue hit a record $210.8M (+55% YoY) and full-year Core revenue guidance rose to $940M–$960M, though management flagged OpenAI data center buildout delays and November 2026 U.S. export rules tightened remote-access oversight for foreign hubs."
                         ],
-               "opportunity":  "Cerebras holds a differentiated architecture for ultra-low-latency AI inference at a time when hyperscalers want alternatives to Nvidia. Its $26.1 billion contracted backlog, full-year 2026 core revenue guidance of $940–$960 million, and new Microsoft cloud agreement ramping in early 2027 give long-term investors tangible proof of commercial demand. If Cerebras executes data-center deployments on schedule and diversifies revenue across Microsoft, AWS, and Oracle, wafer-scale inference could carve out a durable niche.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores look broadly reasonable for pure-play AI exposure and fast market growth, but the market-position score appears slightly too low after Q3 2026. Signing Microsoft as a third major hyperscaler alongside AWS and Oracle, expanding backlog to $26.1 billion, and growing cloud revenue 265% YoY show stronger commercial validation than \"unproven.\" Moving the position score up modestly is warranted, while keeping bottleneck and pricing power restrained given the 20% GAAP gross margin and heavy OpenAI reliance.",
+               "opportunity":  "Partnering rather than fighting Nvidia could turn Cerebras into a specialized high-speed decode layer inside mainstream AI factories. If the Nvidia Dynamo architecture gains traction alongside AWS, Oracle, and Microsoft deployments, Cerebras can convert part of its $26.1B backlog into recurring cloud inference revenue without relying solely on standalone system sales. With $7.4B in cash and CS-4/CS-5 roadmaps slated for 2027, strong execution could broaden adoption beyond a single anchor customer.",
+               "opportunityCheck":  "Two sub-scores warrant adjustment without changing the big picture. The market-position score looks slightly too conservative after Cerebras won AWS, Oracle, and Microsoft within six months, signed the Dec 1, 2026 Nvidia Dynamo partnership, and accumulated $26.1B in backlog; nudging it modestly higher reflects real commercial traction. Conversely, the bottleneck and pricing-power score faces pressure because Q3 2026 GAAP gross margin was only 20% (Core 41%), chip-durability claims remain contested in court, and Cerebras still relies on Nvidia’s orchestration ecosystem.",
                "pros":  [
-                            "Q3 2026 Cloud and Other Services revenue jumped 265% YoY to $141.9 million GAAP, driving $230.9 million in core revenue (+70% YoY).",
-                            "Added Microsoft in October 2026 (disclosed November 12) as its third major hyperscaler customer alongside AWS and Oracle.",
-                            "Raised full-year 2026 core revenue guidance to $940–$960 million, backed by a $26.1 billion remaining performance obligation (RPO) backlog.",
-                            "Delivered its first public core non-GAAP net profit of $29.8 million in Q3 2026 as core gross margin reached 41%."
+                            "Dec 1, 2026 Nvidia Dynamo partnership validates CS-3 wafer-scale chips for high-speed decode in hybrid AI inference.",
+                            "Q3 2026 GAAP revenue hit a record $210.8M (+55% YoY) with cloud revenue surging 265% YoY to $141.9M.",
+                            "Added AWS, Oracle, and Microsoft as cloud partners within six months alongside a $26.1B backlog anchored by OpenAI.",
+                            "Full-year 2026 Core revenue guidance was raised to $940M–$960M, backed by $7.4B in cash and short-term investments.",
+                            "Susquehanna initiated coverage with a Positive rating on Dec 16, 2026, citing agentic AI demand."
                         ],
                "risks":  [
-                             "Single-customer concentration in OpenAI could derail revenue growth if OpenAI slows inference spending or shifts workloads.",
-                             "Data-center buildout delays or wafer-scale manufacturing hiccups in 2027 could stall conversion of the $26.1 billion backlog.",
-                             "Intense AI inference competition from Nvidia, AMD, and hyperscaler in-house chips (such as Microsoft Maia) may pressure margins.",
-                             "Ongoing GAAP net losses and stock-based compensation could weigh on valuation and shareholder dilution."
+                             "Shorter-than-assumed wafer-scale chip lifespan could trigger accelerated depreciation and squeeze gross margins.",
+                             "Ongoing securities class-action litigation (Rendeiro v. Cerebras Systems Inc.) creates legal and reputational overhang.",
+                             "OpenAI customer concentration (34% of Q3 2026 revenue) and data center real-estate delays threaten 2027 ramp timing.",
+                             "Tighter November 2026 U.S. export controls on remote access add regulatory risk for Middle East partners like G42."
                          ],
-               "summary":  "Cerebras Systems (NASDAQ:CBRS) is down 74% from its post-IPO peak of $386.34 and trades at $100.69 as of December 10, 2026, despite strong operational momentum. On November 12, Cerebras posted record Q3 2026 core revenue of $230.9 million (+70% YoY), disclosed Microsoft as a new cloud customer, and raised 2026 guidance to $940–$960 million. Yet shares tumbled over 15% on December 4 on reports of softer OpenAI Q4 revenue, underscoring customer-concentration risk and post-lock-up supply pressure.",
-               "technical":  "Because CBRS listed on May 14, 2026 (146 trading days of history), the 200-day exponential moving average (EMA 200) is not yet available, so trend analysis relies on shorter averages. At $100.69 on December 10 (-5.03% on the day), CBRS sits well below EMA 50 ($120.36, the 50-day exponential moving average) and EMA 100 ($149.01), with EMA 50 below EMA 100 — a clear bearish alignment. The stock sits in the bottom 8% of its post-IPO 52-week range ($77.84–$386.34). Short-term momentum is attempting to stabilize: MACD (a trend-momentum gauge) is still negative at -2.58 but above its -4.33 signal line (positive +1.75 histogram), while RSI 14 (a 0–100 momentum gauge; under 30 is oversold) sits neutral at 47.12. Price rests right on the Bollinger Bands middle line ($100.99; bands span $78.63–$123.35), and December 10\u0027s 5.03% decline came on light volume (6.07 million vs 13.88 million 20-day average). Key support sits at $78.63–$77.84; resistance stands at $120.36–$123.35."
+               "summary":  "Cerebras Systems (CBRS) closed at $131.31 on Dec 24, 2026, sitting in a tug-of-war between accelerating commercial validation and legal overhang. On Dec 1, 2026, Nvidia partnered with Cerebras on disaggregated AI inference via Dynamo, followed on Dec 16 by a Positive initiation from Susquehanna. However, securities class-action lawsuits filed Dec 22–24 echo Culper Research’s Oct 28 allegations over wafer-scale chip lifespan and depreciation. Fundamentals show a rapid shift toward cloud inference (53% of TTM Sep 2026 revenue) and $7.4B in cash, keeping the thesis on watch rather than broken.",
+               "technical":  "CBRS is a relatively new listing (May 14, 2026 IPO at $185) with 156 trading days, so EMA 200 (the 200-day exponential moving average) is not yet available. At $131.31 on Dec 24, 2026 (+0.78%), the trend is mixed: price sits above EMA 50 ($122.54, near-term support) but remains below EMA 100 ($144.92, overhead resistance), with EMA 50 still beneath EMA 100. Momentum has improved in the short run. MACD (12/26/9 — a trend-momentum indicator) stands at 6.96 above its signal line of 4.00, leaving a positive +2.96 histogram. RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 overbought) is 57.52, indicating mild upward momentum without being overheated. In Bollinger Bands (20/2 — volatility bands around a 20-day average), price sits in the upper half between the $116.31 middle band and $148.41 upper band (lower band $84.21). Still, CBRS sits low in its 52-week range ($77.84–$386.34), roughly 66% below the post-IPO peak. Volume on Christmas Eve was just 2.49M shares versus the 20-day average of 10.24M (~24%), offering weak confirmation for any breakout."
            },
     "th":  {
-               "caution":  "ความเสี่ยงสำคัญคือการพึ่งพิง OpenAI สูงมาก ดังเห็นเมื่อ 4 ธ.ค. 2026 ที่ข่าว OpenAI ทำรายได้ต่ำกว่าเป้าไตรมาส 4 ฉุดหุ้น CBRS ร่วงกว่า 15% ในวันเดียว ขณะเดียวกันงบ GAAP ยังขาดทุนสุทธิกว้างขึ้นเป็น $161.2 ล้านใน Q3 2026 และอัตรากำไรขั้นต้น GAAP อยู่ที่เพียง 20% อีกทั้งการปลดล็อกหุ้นอินไซเดอร์ราว 290 ล้านหุ้นเมื่อ 9 พ.ย. ยังกดดันจิตวิทยาตลาด ทำให้หุ้นมีแนวโน้มผันผวนสูงจนกว่าการส่งมอบในปี 2027 จะพิสูจน์ได้จริง",
+               "caution":  "ความเสี่ยงใหญ่ที่สุดคืออายุการใช้งานจริงของชิป wafer-scale จะเป็นไปตามสมมติฐานทางบัญชีหรือไม่ หากคดี Rendeiro หรือการเปิดเผยข้อมูลในอนาคตบังคับให้ลดอายุค่าเสื่อมราคาลงต่ำกว่า 3–5 ปี อัตรากำไรขั้นต้นและความต้องการเงินทุนจะแย่ลงชัดเจน นอกจากนี้ การพึ่งพา OpenAI สูง (34% ของรายได้ Q3 2026) และความล่าช้าในการสร้างดาต้าเซ็นเตอร์อาจทำให้การรับรู้รายได้เลื่อนออกไปในปี 2027 ขณะที่กฎควบคุมการส่งออกของสหรัฐฯ เดือน พ.ย. 2026 เพิ่มแรงกดดันต่อลูกค้าระดับภูมิภาคอย่าง G42",
                "cons":  [
-                            "พึ่งพิงลูกค้ารายใหญ่อย่าง OpenAI สูง ทำให้หุ้นร่วงกว่า 15% ในวันที่ 4 ธ.ค. 2026 หลังมีรายงานว่า OpenAI ทำรายได้ไตรมาส 4 ต่ำกว่าเป้า",
-                            "งบ GAAP ใน Q3 2026 ยังขาดทุนสุทธิกว้างขึ้นเป็น $161.2 ล้าน และมีอัตรากำไรขั้นต้น GAAP เพียง 20%",
-                            "รายได้ฮาร์ดแวร์โดยตรงใน Q3 2026 หดตัวราว 29% YoY เหลือ $68.9 ล้าน (GAAP) เมื่อลูกค้าหันไปเช่าใช้คลาวด์แทน",
-                            "ข้อตกลงล็อกอัพหลัง IPO สิ้นสุดวันที่ 9 พ.ย. 2026 ปลดล็อกหุ้นอินไซเดอร์ราว 290 ล้านหุ้น เพิ่มแรงกดดันด้านซัพพลาย"
+                            "คดีฟ้องร้องแบบกลุ่มวันที่ 22 ธ.ค. 2026 กล่าวหาว่าชิป WSE มีอายุจริงเพียง 1.5–2.5 ปี สั้นกว่าที่คิดค่าเสื่อม 3–5 ปี",
+                            "การส่งมอบกำลังประมวลผลให้ OpenAI ล่าช้ากว่าแผนจากปัญหาการก่อสร้างดาต้าเซ็นเตอร์ของพันธมิตร",
+                            "รายได้ยังกระจุกตัวสูง โดย OpenAI คิดเป็นราว 34% ของรายได้ Q3 2026 และเป็นฐานหลักของ backlog มูลค่า $26.1B",
+                            "อัตรากำไรขั้นต้น GAAP ใน Q3 2026 อยู่ที่เพียง 20% และขาดทุนสุทธิ $161.2M ขณะที่รายได้ฮาร์ดแวร์ลดลง 29% YoY",
+                            "ราคายังอยู่ต่ำกว่า EMA 100 ($144.92) และต่ำกว่าจุดสูงสุดหลัง IPO ที่ $386.34 ถึง 66% ท่ามกลางวอลุ่มเบาบาง"
                         ],
-               "fundamental":  "Cerebras พัฒนาชิป AI แบบ Wafer-Scale (ชิปเดียวขนาดเท่าแผ่นเวเฟอร์ทั้งแผ่น) และกำลังเปลี่ยนผ่านจากการขายเครื่องฮาร์ดแวร์ที่รายได้ผันผวน มาสู่บริการคลาวด์สำหรับ AI Inference ความเร็วสูง ใน Q3 2026 (ประกาศ 12 พ.ย.) บริษัททำรายได้ GAAP สูงสุดเป็นประวัติการณ์ที่ $210.8 ล้าน (+55% YoY) และรายได้ Core Non-GAAP ที่ $230.9 ล้าน (+70% YoY) พร้อมพลิกมีกำไรสุทธิ Core ครั้งแรกในฐานะบริษัทมหาชนที่ $29.8 ล้าน (Core gross margin 41%) ธุรกิจคลาวด์และบริการโตพุ่ง 265% YoY แตะ $141.9 ล้าน ดันสัดส่วน TTM ขึ้นเป็น 53% การได้ Microsoft เป็นลูกค้าคลาวด์รายใหญ่ลำดับสามต่อจาก AWS และ Oracle รวมถึง Backlog $26.1 พันล้านช่วยหนุนเป้าหมายรายได้โตสามเท่าในปี 2027 แต่ขาดทุน GAAP $161.2 ล้านและการพึ่งพิง OpenAI ทำให้ปี 2027 เป็นบทพิสูจน์สำคัญ",
-               "headline":  "รายได้คลาวด์พุ่งและดีล Microsoft ปะทะความกังวลพึ่งพิง OpenAI",
+               "fundamental":  "Cerebras พัฒนาชิป wafer-scale (CS-3) และสร้างรายได้ทั้งจากการขายระบบฮาร์ดแวร์และบริการคลาวด์ AI inference ในปีงบประมาณ 2025 รายได้รวมอยู่ที่ $510.0M (ฮาร์ดแวร์ 70%, คลาวด์ 30%) แต่ Q3 2026 เกิดการเปลี่ยนผ่านสำคัญ: รายได้ GAAP ทำสถิติสูงสุด $210.8M (+55% YoY) โดยได้แรงหนุนจากคลาวด์และบริการอื่นๆ $141.9M (+265% YoY) ขณะที่ฮาร์ดแวร์ลดลง 29% YoY เหลือ $68.9M เมื่อคิดย้อนหลัง 12 เดือนถึง ก.ย. 2026 สัดส่วนคลาวด์ขยับขึ้นมาเป็น 53% และฮาร์ดแวร์ 47% (รวม $755.8M) ด้าน Core revenue (non-GAAP) Q3 2026 อยู่ที่ $230.9M อัตรากำไรขั้นต้น Core 41% และกำไรสุทธิ Core $29.8M เทียบกับอัตรากำไรขั้นต้น GAAP 20% และขาดทุนสุทธิ GAAP $161.2M บริษัทถือเงินสดและเงินลงทุนระยะสั้น $7.4B เพียงพอรองรับ backlog มูลค่า $26.1B",
+               "headline":  "ดีล Nvidia และลูกค้าคลาวด์หนุน แต่คดีอายุชิปยังกดดัน",
                "news":  [
-                            "9 พ.ย. 2026: ข้อตกลงล็อกอัพหลัง IPO ครบ 180 วันสิ้นสุดลง ปลดล็อกหุ้นของผู้บริหารและนักลงทุนยุคแรกราว 290 ล้านหุ้นเข้าสู่ตลาด เพิ่มความผันผวนด้านซัพพลาย",
-                            "12 พ.ย. 2026: รายงานงบ Q3 2026 รายได้ GAAP โต 55% YoY แตะ $210.8 ล้าน (Core $230.9 ล้าน โต 70% YoY) โดยธุรกิจคลาวด์พุ่ง 265% YoY พร้อมปรับเพิ่มเป้ารายได้ Core ทั้งปี 2026 เป็น $940–$960 ล้าน และเปิดตัว Microsoft เป็นลูกค้าไฮเปอร์สเกลเลอร์รายที่สาม",
-                            "4 ธ.ค. 2026: หุ้น CBRS ร่วงกว่า 15% หลังมีรายงานว่า OpenAI ซึ่งเป็นลูกค้ารายหลักทำรายได้ไตรมาส 4 ต่ำกว่าเป้าภายในราว 20% ตอกย้ำความเสี่ยงจากการพึ่งพิงสัญญากำลังผลิต 750 MW กับ OpenAI",
-                            "9 ธ.ค. 2026: Canaccord Genuity เริ่มวิเคราะห์หุ้น CBRS ด้วยคำแนะนำ Hold และราคาเป้าหมาย $105 โดยมองว่าปี 2027 จะเป็นปีชี้วัดด้านการส่งมอบและขยายกำลังผลิตจริง"
+                            "22–24 ธ.ค. 2026: มีการยื่นฟ้องคดีแบบกลุ่ม (Rendeiro v. Cerebras Systems Inc., คดีหมายเลข 3:26-cv-16800) เกี่ยวกับ IPO วันที่ 14 พ.ค. 2026 โดยอ้างรายงานของ Culper Research เมื่อ 28 ต.ค. ที่กล่าวหาว่าบริษัทประเมินอายุชิปสูงเกินจริงและคิดค่าเสื่อม 3–5 ปีเพื่อพยุงมาร์จิ้น (กำหนดยื่นเป็นโจทก์นำ 22 ก.พ. 2027)",
+                            "16 ธ.ค. 2026: Susquehanna เริ่มวิเคราะห์หุ้นด้วยคำแนะนำ Positive ชูจุดเด่นความเร็วต่ำ (low-latency) การคว้าดีลไฮเปอร์สเกลเลอร์ 3 ราย (AWS, Oracle, Microsoft) ใน 6 เดือน และเป้ารายได้ปี 2027 ที่ผู้บริหารคาดว่าจะโตกว่า 3 เท่า",
+                            "1 ธ.ค. 2026: Cerebras และ Nvidia ประกาศความร่วมมือหลายปีด้าน disaggregated inference โดยให้ Nvidia GB300 NVL72 จัดการ prefill และ Cerebras CS-3 จัดการ decode ผ่านซอฟต์แวร์ Nvidia Dynamo พร้อมแผนต่อยอดสู่ Vera Rubin และ CS-4/CS-5 ในปี 2027",
+                            "12 พ.ย. 2026: Q3 2026 ทำรายได้ GAAP สูงสุดเป็นประวัติการณ์ที่ $210.8M (+55% YoY) และปรับเพิ่มเป้า Core revenue ทั้งปีเป็น $940M–$960M แม้จะยอมรับว่าดาต้าเซ็นเตอร์สำหรับ OpenAI ล่าช้า ขณะที่กฎควบคุมการส่งออกสหรัฐฯ เดือน พ.ย. 2026 เพิ่มความเข้มงวดต่อการใช้ดาต้าเซ็นเตอร์ต่างประเทศ"
                         ],
-               "opportunity":  "Cerebras มีสถาปัตยกรรมชิปที่แตกต่างและโดดเด่นด้าน AI Inference ความหน่วงต่ำ ในจังหวะที่ผู้ให้บริการคลาวด์ยักษ์ใหญ่ต้องการทางเลือกนอกจาก Nvidia มูลค่างานในมือ (Backlog) $26.1 พันล้าน เป้ารายได้ Core ปี 2026 ที่ $940–$960 ล้าน และดีลคลาวด์กับ Microsoft ที่จะเริ่มรับรู้รายได้ต้นปี 2027 เป็นหลักฐานชัดเจนถึงอุปสงค์เชิงพาณิชย์ หากส่งมอบศูนย์ข้อมูลได้ตามแผนและกระจายฐานลูกค้าไปสู่ Microsoft, AWS และ Oracle ได้สำเร็จ ธุรกิจจะแข็งแกร่งขึ้นมาก",
-               "opportunityCheck":  "คะแนนโอกาส AI ของหน้าเว็บดูเหมาะสมแล้วในด้านสัดส่วนรายได้ AI เต็มร้อยและการเติบโตของตลาด แต่คะแนนด้านตำแหน่งทางการตลาดดูต่ำไปเล็กน้อยหลังงบ Q3 2026 การคว้าดีล Microsoft เป็นลูกค้ารายใหญ่ลำดับสามต่อจาก AWS และ Oracle การขยาย Backlog แตะ $26.1 พันล้าน และรายได้คลาวด์ที่โต 265% YoY สะท้อนการยอมรับเชิงพาณิชย์มากขึ้น จึงควรขยับคะแนนด้านตำแหน่งทางการตลาดขึ้นเล็กน้อย ส่วนอำนาจต่อรองราคาและคอขวดควรคงไว้ระดับระมัดระวังเพราะอัตรากำไรขั้นต้น GAAP ยังอยู่เพียง 20% และพึ่งพิง OpenAI สูง",
+               "opportunity":  "การจับมือแทนที่จะชนตรงกับ Nvidia อาจทำให้ Cerebras กลายเป็นชั้นประมวลผล decode ความเร็วสูงเฉพาะทางภายในโครงสร้างพื้นฐาน AI กระแสหลัก หากสถาปัตยกรรม Nvidia Dynamo ได้รับความนิยมควบคู่กับดีล AWS, Oracle และ Microsoft บริษัทจะสามารถเปลี่ยน backlog $26.1B ให้เป็นรายได้คลาวด์แบบประจำได้มากขึ้นโดยไม่ต้องพึ่งแค่การขายระบบเดี่ยว ด้วยเงินสด $7.4B และแผนเปิดตัว CS-4/CS-5 ในปี 2027 การส่งมอบที่ราบรื่นจะช่วยขยายฐานลูกค้าออกจากลูกค้ารายใหญ่เพียงรายเดียว",
+               "opportunityCheck":  "มีคะแนนย่อยสองตัวที่ควรปรับมุมมองเล็กน้อย คะแนนด้านตำแหน่งทางการตลาดดูอนุรักษ์นิยมเกินไปหลัง Cerebras คว้า AWS, Oracle และ Microsoft ในช่วง 6 เดือน จับมือกับ Nvidia ผ่าน Dynamo เมื่อ 1 ธ.ค. 2026 และสะสม backlog ถึง $26.1B จึงควรขยับขึ้นเล็กน้อยตามพัฒนาการจริง ในทางกลับกัน คะแนนด้านคอขวดและอำนาจตั้งราคายังต้องระวัง เพราะอัตรากำไรขั้นต้น GAAP Q3 2026 อยู่ที่เพียง 20% (Core 41%) ประเด็นอายุชิปยังถูกฟ้องร้อง และบริษัทยังต้องพึ่งพาระบบนิเวศซอฟต์แวร์ของ Nvidia",
                "pros":  [
-                            "รายได้กลุ่มคลาวด์และบริการใน Q3 2026 พุ่ง 265% YoY แตะ $141.9 ล้าน (GAAP) หนุนรายได้ Core รวมโต 70% YoY เป็น $230.9 ล้าน",
-                            "คว้าดีลคลาวด์กับ Microsoft ในเดือน ต.ค. 2026 (เปิดเผย 12 พ.ย.) เป็นลูกค้าไฮเปอร์สเกลเลอร์รายที่สามต่อจาก AWS และ Oracle",
-                            "ปรับเพิ่มคาดการณ์รายได้ Core ทั้งปี 2026 เป็น $940–$960 ล้าน โดยมีมูลค่างานในมือ (RPO) รองรับสูงถึง $26.1 พันล้าน",
-                            "พลิกทำกำไรสุทธิ Core Non-GAAP ครั้งแรกหลังเข้าตลาดที่ $29.8 ล้านใน Q3 2026 พร้อม Core gross margin ที่ 41%"
+                            "ความร่วมมือกับ Nvidia ผ่าน Dynamo เมื่อ 1 ธ.ค. 2026 ช่วยยืนยันบทบาทของชิป CS-3 ในงาน decode ความเร็วสูง",
+                            "รายได้ GAAP Q3 2026 ทำสถิติใหม่ $210.8M (+55% YoY) โดยรายได้คลาวด์พุ่ง 265% YoY แตะ $141.9M",
+                            "คว้าดีลคลาวด์จาก AWS, Oracle และ Microsoft ภายใน 6 เดือน เสริมฐาน backlog $26.1B ที่มี OpenAI เป็นหลัก",
+                            "ปรับเพิ่มเป้า Core revenue ปี 2026 เป็น $940M–$960M พร้อมเงินสดและเงินลงทุนระยะสั้นสูงถึง $7.4B",
+                            "Susquehanna เริ่มวิเคราะห์ด้วยเรตติ้ง Positive เมื่อ 16 ธ.ค. 2026 มองบวกต่อดีมานด์ agentic AI"
                         ],
                "risks":  [
-                             "การพึ่งพิงลูกค้ารายใหญ่อย่าง OpenAI สูง หาก OpenAI ชะลอการใช้จ่ายหรือย้ายเวิร์กโหลดจะกระทบรายได้รุนแรง",
-                             "ความเสี่ยงด้านการส่งมอบศูนย์ข้อมูลหรือการผลิตชิป Wafer-Scale ในปี 2027 อาจทำให้แปลง Backlog $26.1 พันล้านเป็นรายได้ล่าช้า",
-                             "การแข่งขันดุเดือดในตลาด AI Inference จาก Nvidia, AMD และชิปที่พัฒนาเองอย่าง Microsoft Maia อาจกดดันอัตรากำไร",
-                             "ผลขาดทุนสุทธิตามมาตรฐาน GAAP และค่าใช้จ่ายหุ้นพนักงานที่ยังสูงอาจกดดันมูลค่าหุ้นในระยะยาว"
+                             "อายุการใช้งานชิป wafer-scale ที่อาจสั้นกว่าที่คาด อาจทำให้ค่าเสื่อมราคาพุ่งและกดดันอัตรากำไรขั้นต้น",
+                             "คดีฟ้องร้องแบบกลุ่ม (Rendeiro v. Cerebras Systems Inc.) สร้างแรงกดดันทั้งด้านกฎหมายและความเชื่อมั่น",
+                             "การกระจุกตัวของลูกค้าอย่าง OpenAI (34% ของรายได้ Q3 2026) และความล่าช้าของดาต้าเซ็นเตอร์กระทบการเติบโตปี 2027",
+                             "กฎควบคุมการส่งออกสหรัฐฯ เดือน พ.ย. 2026 เพิ่มความเสี่ยงด้านกฎระเบียบสำหรับพันธมิตรตะวันออกกลางอย่าง G42"
                          ],
-               "summary":  "Cerebras Systems (NASDAQ:CBRS) ปรับฐานลงถึง 74% จากจุดสูงสุดหลัง IPO ที่ $386.34 มาอยู่ที่ $100.69 ณ วันที่ 10 ธ.ค. 2026 แม้ผลประกอบการจริงจะโตแรง โดยเมื่อ 12 พ.ย. บริษัทประกาศรายได้ Core ไตรมาส 3 ปี 2026 สูงสุดเป็นประวัติการณ์ที่ $230.9 ล้าน (+70% YoY) เปิดตัว Microsoft เป็นลูกค้าคลาวด์รายใหม่ และเพิ่มเป้ารายได้ทั้งปีเป็น $940–$960 ล้าน แต่หุ้นกลับร่วงกว่า 15% เมื่อ 4 ธ.ค. จากข่าว OpenAI ทำรายได้ต่ำกว่าเป้า สะท้อนความกังวลเรื่องการพึ่งพิงลูกค้ารายใหญ่และแรงขายหลังหมดช่วงล็อกอัพ",
-               "technical":  "เนื่องจาก CBRS เพิ่งเข้าตลาดเมื่อ 14 พ.ค. 2026 (มีข้อมูลซื้อขายเพียง 146 วัน) จึงยังไม่มีค่า EMA 200 และต้องอาศัยเส้นค่าเฉลี่ยระยะสั้นกว่า ณ วันที่ 10 ธ.ค. ราคาปิด $100.69 (-5.03%) อยู่ต่ำกว่าทั้ง EMA 50 (เส้นค่าเฉลี่ยเคลื่อนที่แบบเอกซ์โพเนนเชียล 50 วัน ที่ $120.36) และ EMA 100 ($149.01) โดย EMA 50 อยู่ต่ำกว่า EMA 100 สะท้อนแนวโน้มขาลงชัดเจน และราคาอยู่ใกล้โซนล่าง 8% ของกรอบ 52 สัปดาห์ ($77.84–$386.34) อย่างไรก็ดี โมเมนตัมระยะสั้นเริ่มทรงตัวขึ้น โดย MACD (ตัวชี้วัดแนวโน้มและโมเมนตัม) แม้ยังติดลบที่ -2.58 แต่อยู่เหนือเส้น Signal (-4.33) ให้ค่าฮิสโตแกรมเป็นบวก +1.75 ขณะที่ RSI 14 (มาตรวัดโมเมนตัม 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 47.12 เป็นกลาง ราคาปิดเกาะเส้นกลางของ Bollinger Bands (กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ที่ $100.99 (กรอบ $78.63–$123.35) โดยวันที่ 10 ธ.ค. ลงด้วยวอลุ่มเบาบางเพียง 6.07 ล้านหุ้น (เทียบเฉลี่ย 20 วันที่ 13.88 ล้านหุ้น) แนวรับสำคัญอยู่ที่ $78.63–$77.84 และแนวต้านที่ $120.36–$123.35"
+               "summary":  "Cerebras Systems (CBRS) ปิดที่ $131.31 เมื่อ 24 ธ.ค. 2026 ท่ามกลางแรงดึงสองฝั่งระหว่างความคืบหน้าเชิงพาณิชย์กับคดีความ วันที่ 1 ธ.ค. 2026 บริษัทประกาศจับมือ Nvidia ทำระบบ disaggregated AI inference ผ่าน Dynamo และวันที่ 16 ธ.ค. ได้เรตติ้ง Positive จาก Susquehanna แต่ในช่วง 22–24 ธ.ค. กลับมีคดีฟ้องร้องแบบกลุ่มที่ต่อยอดจากรายงาน Culper Research (28 ต.ค.) เรื่องอายุชิปและค่าเสื่อมราคา ปัจจัยพื้นฐานกำลังเปลี่ยนผ่านสู่คลาวด์ชัดเจน (53% ของรายได้ TTM ก.ย. 2026) พร้อมเงินสด $7.4B จึงยังจัดสมมติฐานหลักอยู่ในสถานะต้องติดตาม (watch)",
+               "technical":  "CBRS เป็นหุ้นเข้าใหม่ (IPO วันที่ 14 พ.ค. 2026 ที่ $185) มีประวัติซื้อขายเพียง 156 วัน จึงยังไม่มีค่า EMA 200 (เส้นค่าเฉลี่ยเคลื่อนที่แบบเอกซ์โพเนนเชียล 200 วัน) ที่ราคา $131.31 เมื่อ 24 ธ.ค. 2026 (+0.78%) แนวโน้มยังก้ำกึ่ง โดยราคาอยู่เหนือ EMA 50 ($122.54 ซึ่งเป็นแนวรับระยะสั้น) แต่ยังต่ำกว่า EMA 100 ($144.92 ซึ่งเป็นแนวต้าน) และ EMA 50 ยังอยู่ต่ำกว่า EMA 100 ด้านโมเมนตัมระยะสั้นฟื้นตัวดีขึ้น โดย MACD (12/26/9 — ตัวชี้วัดแนวโน้มและโมเมนตัม) อยู่ที่ 6.96 เหนือเส้น signal ที่ 4.00 ทำให้ histogram เป็นบวก +2.96 ส่วน RSI 14 (มาตรวัดโมเมนตัม 0–100; ต่ำกว่า 30 คือขายมากเกินไป สูงกว่า 70 คือซื้อมากเกินไป) อยู่ที่ 57.52 สะท้อนแรงส่งขาขึ้นอ่อนๆ และยังไม่ร้อนแรง ในกรอบ Bollinger Bands (20/2 — กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่ครึ่งบนระหว่างเส้นกลาง $116.31 และขอบบน $148.41 (ขอบล่าง $84.21) อย่างไรก็ดี เมื่อเทียบกับกรอบ 52 สัปดาห์ ($77.84–$386.34) ราคายังอยู่ต่ำกว่าจุดสูงสุดหลัง IPO ราว 66% และปริมาณซื้อขายวันคริสต์มาสอีฟอยู่ที่เพียง 2.49 ล้านหุ้น เทียบกับค่าเฉลี่ย 20 วัน 10.24 ล้านหุ้น (~24%) จึงยังไม่ยืนยันการทะลุแนวต้านได้แข็งแรง"
            },
     "sources":  [
                     {
                         "date":  "2026-11-12",
-                        "publisher":  "GlobeNewswire / Cerebras Systems",
+                        "publisher":  "Cerebras Systems IR",
                         "title":  "Cerebras Systems Delivers Record Revenue in Third Quarter 2026, Raises Full-Year Outlook",
-                        "url":  "https://www.globenewswire.com/news-release/2026/11/12/3091104/0/en/Cerebras-Systems-Delivers-Record-Revenue-in-Third-Quarter-2026-Raises-Full-Year-Outlook.html"
+                        "url":  "https://investors.cerebras.ai/news/news-details/2026/Cerebras-Systems-Delivers-Record-Revenue-in-Third-Quarter-2026-Raises-Full-Year-Outlook/default.aspx"
+                    },
+                    {
+                        "date":  "2026-12-01",
+                        "publisher":  "Cerebras Systems IR",
+                        "title":  "Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference",
+                        "url":  "https://investors.cerebras.ai/news-events/news-releases/news-release-details/2026/Cerebras-and-NVIDIA-Collaborate-to-Accelerate-Agentic-Inference/default.aspx"
+                    },
+                    {
+                        "date":  "2026-12-16",
+                        "publisher":  "Investing.com",
+                        "title":  "Susquehanna initiates Cerebras Systems stock with Positive rating, $150 target",
+                        "url":  "https://www.investing.com/news/stock-market-news/susquehanna-initiates-cerebras-systems-stock-with-positive-rating-150-target-932CH-3932841"
+                    },
+                    {
+                        "date":  "2026-12-23",
+                        "publisher":  "Business Wire",
+                        "title":  "Securities Fraud Lawsuit Filed Against Cerebras Systems Inc. (Rendeiro v. Cerebras Systems Inc.)",
+                        "url":  "https://www.businesswire.com/news/home/20261223005315/en/Securities-Fraud-Lawsuit-Filed-Against-Cerebras-Systems-Inc.-The-Law-Offices-of-Frank-R.-Cruz-Outlines-Lead-Plaintiff-Deadline"
+                    },
+                    {
+                        "date":  "2026-12-24",
+                        "publisher":  "Morningstar / Business Wire",
+                        "title":  "Securities Fraud Class Action Lawsuit Pending Against Cerebras Systems Inc.",
+                        "url":  "https://www.morningstar.com/news/business-wire/20261224005081/securities-fraud-class-action-lawsuit-pending-against-cerebras-systems-inc-the-law-offices-of-howard-g-smith-highlights-lead-plaintiff-deadline"
                     },
                     {
                         "date":  "2026-11-12",
-                        "publisher":  "U.S. SEC EDGAR",
-                        "title":  "Cerebras Systems Inc. SEC Filings (Form 10-Q Q3 2026 and S-1)",
-                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0002021728"
-                    },
-                    {
-                        "date":  "2026-11-12",
-                        "publisher":  "Channel NewsAsia / Reuters",
-                        "title":  "Cerebras shares jump 17% on upbeat annual forecast, easing AI jitters",
-                        "url":  "https://www.channelnewsasia.com/business/cerebras-shares-jump-17-upbeat-annual-forecast-easing-ai-jitters-4917451"
-                    },
-                    {
-                        "date":  "2026-12-04",
-                        "publisher":  "TipRanks",
-                        "title":  "Why Cerebras Stock Is Down 15% Today (December 4, 2026)",
-                        "url":  "https://www.tipranks.com/news/company-announcements/why-cerebras-stock-is-down-15-today-december-4-2026"
-                    },
-                    {
-                        "date":  "2026-12-09",
-                        "publisher":  "TipRanks",
-                        "title":  "Nvidia or Cerebras? 5-Star Analyst Says Buy One AI Chip Stock, Hold the Other",
-                        "url":  "https://www.tipranks.com/news/nvidia-or-cerebras-5-star-analyst-says-buy-one-ai-chip-stock-hold-the-other"
+                        "publisher":  "SEC EDGAR",
+                        "title":  "Cerebras Systems Inc. Form 10-Q for the Quarterly Period Ended September 30, 2026",
+                        "url":  "https://www.sec.gov/Archives/edgar/data/0002021728/000162828026073494/cbrs-20260930.htm"
                     }
                 ],
     "revenueMix":  {
@@ -748,17 +760,17 @@
                        "segments":  [
                                         {
                                             "ai":  "ai",
-                                            "name":  "Cloud and Other Services",
-                                            "name_th":  "คลาวด์และบริการอื่น ๆ",
+                                            "name":  "Cloud \u0026 other services",
+                                            "name_th":  "คลาวด์และบริการอื่นๆ",
                                             "pct":  53
                                         },
                                         {
                                             "ai":  "ai",
-                                            "name":  "Hardware",
-                                            "name_th":  "ฮาร์ดแวร์ระบบ AI",
+                                            "name":  "Hardware systems",
+                                            "name_th":  "ระบบฮาร์ดแวร์",
                                             "pct":  47
                                         }
                                     ],
-                       "source":  "https://www.globenewswire.com/news-release/2026/11/12/3091104/0/en/Cerebras-Systems-Delivers-Record-Revenue-in-Third-Quarter-2026-Raises-Full-Year-Outlook.html"
+                       "source":  "https://www.sec.gov/Archives/edgar/data/0002021728/000162828026073494/cbrs-20260930.htm"
                    }
 }

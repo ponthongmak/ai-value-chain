@@ -2,85 +2,47 @@
     "ticker":  "SNOW",
     "name":  "Snowflake",
     "symbol":  "NYSE:SNOW",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:54:46Z",
+    "generatedAt":  "2026-12-25T14:43:27Z",
     "costUsd":  null,
-    "stance":  "neutral",
+    "durationSec":  93,
+    "tokens":  null,
+    "stance":  "bullish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NYSE:SNOW",
                        "yahoo":  "SNOW",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:52:05Z",
-                       "price":  279.39,
-                       "open":  294.65,
-                       "high":  310.24,
-                       "low":  278.57,
-                       "volume":  6965300,
-                       "avgVolume20":  5835570,
-                       "changePct":  -4.4,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T14:42:12Z",
+                       "price":  298.45,
+                       "open":  294.08,
+                       "high":  298.87,
+                       "low":  293.03,
+                       "volume":  1353100,
+                       "avgVolume20":  7012930,
+                       "changePct":  1.88,
                        "historyDays":  501,
-                       "ema50":  297.68,
-                       "ema100":  294.1,
-                       "ema200":  271.54,
+                       "ema50":  294.45,
+                       "ema100":  292.89,
+                       "ema200":  272.95,
                        "bb":  {
-                                  "upper":  307.14,
-                                  "middle":  282.58,
-                                  "lower":  258.01
+                                  "upper":  306.64,
+                                  "middle":  288.2,
+                                  "lower":  269.75
                               },
                        "macd":  {
-                                    "macd":  -3.38,
-                                    "signal":  -5.73,
-                                    "hist":  2.35
+                                    "macd":  0.59,
+                                    "signal":  -1.95,
+                                    "hist":  2.55
                                 },
-                       "rsi14":  45.47,
+                       "rsi14":  54.66,
                        "high52w":  384.56,
                        "low52w":  118.3,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         230.41
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         225.95
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         227.06
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         248.96
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         251.65
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         254.5
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         261.19
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         260.15
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         262.09
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         262.74
-                                     ],
                                      [
                                          "2026-07-08",
                                          261.31
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          279.39
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         265
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         278.1
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         281.93
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         280.84
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         285.05
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         294.88
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         296.92
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         294.59
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         292.95
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         298.45
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          200.83,
-                                          201.81,
-                                          202.8,
-                                          204.61,
-                                          206.46,
-                                          208.34,
-                                          210.41,
-                                          212.36,
-                                          214.31,
-                                          216.21,
                                           217.98,
                                           219.92,
                                           221.55,
@@ -642,111 +634,125 @@
                                           298.69,
                                           298.67,
                                           298.42,
-                                          297.68
+                                          297.68,
+                                          296.39,
+                                          295.68,
+                                          295.14,
+                                          294.58,
+                                          294.2,
+                                          294.23,
+                                          294.34,
+                                          294.35,
+                                          294.29,
+                                          294.45
                                       ]
                    },
     "en":  {
-               "caution":  "Investors should watch two main friction points. First, scaling LLM inference and GPU-heavy workloads pushed non-GAAP product gross margin down to 72.6% in Q3 FY2027 from 76% a year earlier, and management trimmed full-year gross margin guidance to 73.5%. Second, GAAP losses (-$224.5 million operating loss) remain heavy due to stock-based compensation, while recent Form 4 insider sales around December 9–10 and a December 1 CFO transition to internal veteran Brad Floering add near-term sentiment overhang. Technically, a break below EMA 200 ($271.54) would weaken the broader uptrend.",
+               "caution":  "AI growth is coming at a margin cost: Q3 FY2027 adjusted product gross margin fell to 72.6% from 76.0% a year earlier, and management cut its full-year forecast to 73.5% from 74.0%. Non-GAAP EPS of $0.57 also missed expectations near $0.60–$0.61. Trading roughly 22% below its 52-week high at about 12.5x forward sales, SNOW still leaves limited cushion if consumption slows or the Dec 1, 2026 CFO transition hits execution.",
                "cons":  [
-                            "Non-GAAP product gross margin fell to 72.6% in Q3 FY2027 (from 76% YoY) as AI inference workloads carry lower margins, prompting a cut to 73.5% full-year guidance.",
-                            "GAAP profitability remains elusive, with a -$224.5 million operating loss (-12.9% margin) and -$0.65 diluted EPS in Q3 FY2027 driven by stock-based compensation.",
-                            "Intense competition from Databricks and hyperscaler native tools forces aggressive AI pricing and limits near-term margin expansion.",
-                            "Stock reversed -4.4% on December 10 from $310.24 on elevated volume amid Form 4 insider sales and post-earnings volatility."
+                            "FY2027 non-GAAP product gross margin guidance was trimmed from 74.0% to 73.5% as lower-margin AI workloads scale.",
+                            "Q3 FY2027 adjusted EPS of $0.57 missed consensus estimates of $0.60–$0.61 despite the revenue beat.",
+                            "CFO Brian Robins stepped down effective Dec 1, 2026, creating a leadership transition to longtime insider Brad Floering.",
+                            "Valuation remains demanding around 12.5x forward sales, leaving little room for a consumption slowdown."
                         ],
-               "fundamental":  "Snowflake operates a consumption-based AI Data Cloud where enterprises store, govern, and analyze data—and increasingly deploy AI agents directly on top of it. Q3 FY2027 results (December 2, 2026) validated this moat: product revenue rose 45% YoY to $1.68 billion, net revenue retention climbed to 129%, remaining performance obligations reached $9.57 billion (+21% YoY), and $1M+ customers grew to 906. Full-year FY2027 product revenue guidance was lifted to $6.232 billion (+39% YoY) with a 15.0% non-GAAP operating margin target, aided by tight headcount discipline (19 net hires in Q3). The expanded five-year, multi-billion-dollar Microsoft Azure partnership deepens Cortex AI integration with Copilot and OneLake. Still, AI inference costs dragged non-GAAP product gross margin to 72.6% (FY2027 guidance cut to 73.5%), and GAAP operating loss persisted at -$224.5 million.",
-               "headline":  "AI-Fueled 45% Growth Collides With Margin Pressure and Overhead Resistance",
+               "fundamental":  "Snowflake runs a consumption-based AI Data Cloud platform where enterprises store, govern, and analyze data, now monetizing AI agents and workflows through Cortex AI, CoCo, and CoWork. On Dec 2, 2026, Q3 FY2027 (ended Oct 31, 2026) revenue climbed 43% YoY to $1.74B, while product revenue rose 45% YoY to $1.68B—its fourth straight quarter of acceleration. Net revenue retention held at 129%, RPO reached $9.57B (+21% YoY), and $1M+ customers grew 32% to 906. Management lifted full-year FY2027 product revenue guidance to $6.232B (+39% YoY) and non-GAAP operating margin to 15.0%. However, heavier AI compute costs compressed adjusted product gross margin to 72.6%, reminding investors that consumption upside trades off against cloud infrastructure expense.",
+               "headline":  "AI accelerates SNOW revenue 45%, but thinner margins keep price cautious",
                "news":  [
-                            "On December 2, 2026, Snowflake reported Q3 FY2027 product revenue of $1.68 billion (+45% YoY, fourth straight quarter of acceleration) and raised full-year product revenue guidance to $6.232 billion (+39% YoY), though non-GAAP product gross margin compressed to 72.6% on higher AI compute costs.",
-                            "On December 2, 2026, Snowflake announced an expanded five-year, multi-billion-dollar Microsoft Azure collaboration deepening Cortex AI integrations with Microsoft Foundry and Copilot plus bidirectional Apache Iceberg support with OneLake.",
-                            "On December 2, 2026, Snowflake named company veteran Brad Floering as Chief Financial Officer (effective December 1), succeeding Brian Robins who stepped down for personal reasons.",
-                            "Following Q3 earnings, TD Cowen reiterated a $450 price target and named SNOW a top 2027 pick, while several brokers noted AI gross-margin dilution and December 9–10 Form 4 filings disclosed routine insider stock sales."
+                            "Dec 2, 2026 — Snowflake reported Q3 FY2027 total revenue of $1.74B (+43% YoY) and product revenue of $1.68B (+45% YoY), raising full-year product revenue guidance to $6.232B while trimming product gross margin guidance to 73.5%.",
+                            "Dec 2, 2026 — Snowflake expanded its Microsoft partnership with a multi-billion-dollar, ~5-year Azure commitment, deepening Cortex AI integration with Microsoft Foundry, Copilot, and OneLake via Apache Iceberg.",
+                            "Dec 1, 2026 — Longtime finance veteran Brad Floering succeeded Brian Robins as CFO after Robins stepped down for personal reasons.",
+                            "December 2026 — FTSE Russell moved SNOW from the Russell Midcap indexes up into the Russell Top 200 and Russell Top 200 Growth indexes, reflecting its larger market capitalization.",
+                            "December 2026 — Wall Street stayed broadly constructive post-earnings, with Citi lifting its target to $500, TD Cowen reaffirming $450, and Mizuho naming SNOW a top software pick for 2027."
                         ],
-               "opportunity":  "Snowflake\u0027s consumption model is capturing real enterprise AI demand rather than just pilot spend. Reaching 45% YoY product growth at a $6.2 billion+ annual run rate—while CoWork surpassed 8,500 accounts—shows AI agents are pulling fresh data workloads onto the platform. The expanded Microsoft Azure alliance and bidirectional Apache Iceberg support with OneLake reduce friction for large Microsoft-centric enterprises. Meanwhile, operating leverage (16.6% Q3 non-GAAP operating margin) is offsetting gross-margin dilution. If SNOW holds EMA 200 support ($271.54) and later reclaims $294–$298 resistance, sentiment could re-rate around durable AI consumption.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity profile mostly fits Snowflake\u0027s position as an enterprise data-cloud leader, but the AI revenue exposure score looks too conservative now. Four straight quarters of accelerating product growth—reaching 45% YoY in Q3 FY2027—plus over 8,500 CoWork accounts and a visible gross-margin mix shift prove AI workloads are already a material growth engine, so exposure should move higher. Conversely, keeping bottleneck and pricing power modest remains appropriate: lower AI inference margins (72.6%) and intense competition from Databricks and cloud hyperscalers limit Snowflake\u0027s ability to command premium AI pricing.",
+               "opportunity":  "The expanded multi-billion-dollar Microsoft Azure pact and Apache Iceberg interoperability position Snowflake as a neutral data layer for enterprise AI agents rather than an isolated warehouse. Rapid CoWork adoption—over 8,500 accounts—is bringing non-technical business users into the consumption funnel. If Snowflake sustains near-40% product growth while optimizing AI inference costs and moving into the Russell Top 200 index, operating leverage toward its 15.0% non-GAAP operating margin target can strengthen its long-term compounding profile.",
+               "opportunityCheck":  "The page\u0027s sub-scores look mostly reasonable, with one clear candidate to adjust upward. AI revenue exposure appears slightly understated now that product revenue accelerated for a fourth straight quarter to 45% YoY, CoWork crossed 8,500 accounts, and management tied growth directly to agentic AI consumption. Market growth, position, and optionality remain well calibrated for a leading data-cloud platform expanding through Microsoft Azure. By contrast, bottleneck and pricing power should stay restrained because heavier AI workloads pushed FY2027 product gross margin guidance down to 73.5%, showing cloud infrastructure costs still limit pricing leverage.",
                "pros":  [
-                            "Q3 FY2027 product revenue accelerated for a fourth straight quarter to $1.68 billion (+45% YoY), lifting full-year guidance to $6.232 billion (+39% YoY).",
-                            "Enterprise AI adoption is scaling fast, with CoWork surpassing 8,500 accounts (+2,700 in Q3) and net revenue retention rising to 129%.",
-                            "Expanded five-year, multi-billion-dollar Microsoft Azure alliance deepens Cortex AI integration with Copilot, Foundry, and OneLake.",
-                            "Strict hiring discipline (19 net new employees in Q3) lifted Q3 non-GAAP operating margin to 16.6% and full-year guidance to 15.0%."
+                            "Q3 FY2027 product revenue accelerated for a fourth straight quarter, rising 45% YoY to $1.68B and lifting FY2027 guidance to $6.232B.",
+                            "CoWork reached over 8,500 accounts after adding more than 2,700 in Q3, broadening AI usage beyond data teams.",
+                            "Expanded Microsoft collaboration adds a multi-billion-dollar Azure commitment and tighter Cortex AI links to Copilot and OneLake.",
+                            "Net revenue retention held strong at 129% with 906 customers spending over $1M annually, up 32% YoY.",
+                            "December 2026 promotion to the Russell Top 200 Index boosts institutional visibility alongside supportive analyst coverage."
                         ],
                "risks":  [
-                             "Structural gross-margin dilution if GPU and LLM inference costs remain high as AI grows as a share of consumption.",
-                             "Competitive pressure from Databricks (Mosaic AI) and native hyperscaler data platforms (Microsoft Fabric, BigQuery, AWS) on both workloads and pricing.",
-                             "Continued GAAP losses from high stock-based compensation and potential macro slowdowns in enterprise IT consumption budgets.",
-                             "Technical breakdown risk if price closes decisively below the $271.54 EMA 200 support level."
+                             "Further gross margin compression if AI inference and third-party model costs grow faster than pricing.",
+                             "Potential customer optimization or slower cloud budgets pulling back net revenue retention below 129%.",
+                             "Competitive pressure from hyperscaler-native data platforms and Databricks as open Apache Iceberg formats lower switching friction.",
+                             "Execution risk around the CFO transition and ongoing heavy stock-based compensation reflected in GAAP losses."
                          ],
-               "summary":  "Snowflake (SNOW) closed at $279.39 on December 10, 2026, down 4.4% after reversing from an intraday high of $310.24. On December 2, Q3 FY2027 product revenue accelerated to $1.68 billion (+45% YoY) with 129% net revenue retention, and management raised full-year product revenue guidance to $6.23 billion alongside a multi-billion-dollar Microsoft Azure expansion. However, lower-margin AI inference workloads compressed non-GAAP product gross margin to 72.6% from 76% a year ago. With price rejected below its 50-day and 100-day EMAs, the long-term data-cloud moat remains intact, but near-term trading stays range-bound.",
-               "technical":  "As of December 10, 2026, SNOW sits in a neutral, consolidating posture at $279.39 after dropping 4.4% from an intraday peak of $310.24. Looking at exponential moving averages (EMAs, which weight recent prices more heavily to track trend), the long-term stack remains bullish with EMA 50 ($297.68) above EMA 100 ($294.10) and EMA 200 ($271.54). However, price is trapped below both EMA 50 and EMA 100, turning $294–$298 into firm overhead resistance while EMA 200 near $271.54 acts as key support. Momentum is mixed: MACD (a trend-following gauge comparing fast and slow averages) sits at -3.38 below zero, though above its -5.73 signal line with a +2.35 histogram, reflecting a fading post-November bounce. RSI 14 (a 0–100 momentum gauge where under 30 is oversold) reads 45.47, signaling muted buyer conviction. Within Bollinger Bands (a volatility channel around the 20-day average), price spiked past the $307.14 upper band before closing under the $282.58 middle band (lower band $258.01), sitting 60.5% up its $118.30–$384.56 52-week range. Volume of 6.97 million shares—19% above the 5.84 million 20-day average—confirms active selling at resistance."
+               "summary":  "Snowflake (NYSE: SNOW) closed at $298.45 on Dec 24, 2026, sitting in a constructive technical posture above its three major moving averages, though 22% below its $384.56 52-week high. On Dec 2, 2026, Q3 FY2027 product revenue accelerated 45% YoY to $1.68B and management raised full-year guidance to $6.232B, powered by CoWork and Cortex AI adoption plus an expanded multi-billion-dollar Microsoft Azure deal. The tradeoff is margin pressure: adjusted product gross margin fell to 72.6% and FY2027 margin guidance slipped to 73.5%, alongside an internal CFO transition.",
+               "technical":  "As of Dec 24, 2026, SNOW closed at $298.45 (+1.88%), reclaiming a bullish EMA (exponential moving average—a trend line giving more weight to recent prices) stack: price sits above EMA 50 ($294.45), EMA 100 ($292.89), and EMA 200 ($272.95). The session low ($293.03) tested near EMA 100 before buyers pushed the close near the intraday high ($298.87). Momentum is improving: MACD 12/26/9 (a trend-following momentum gauge) sits at +0.59, well above its -1.95 signal line with a positive +2.55 histogram. RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 overbought) is 54.66—firmly neutral with room to move higher. In the 20-day Bollinger Bands (volatility envelope around the $288.20 midline), price sits in the upper half toward resistance at the $306.64 upper band; support sits near $292.89–$294.45 and $288.20. Price stands 68% up its 52-week range ($118.30–$384.56). However, volume was just 1.35M shares—19% of the 7.01M 20-day average—typical of holiday-shortened Christmas Eve trading, so the bounce still needs normal-volume confirmation."
            },
     "th":  {
-               "caution":  "จุดที่ต้องระวังมี 2 ประเด็นหลัก ประเด็นแรกคือต้นทุนการประมวลผล LLM และ GPU ที่สูงกว่างานข้อมูลดั้งเดิม กดให้อัตรากำไรขั้นต้นของผลิตภัณฑ์แบบ Non-GAAP ลดเหลือ 72.6% ในไตรมาส 3 ปีงบ 2027 จาก 76% ปีก่อน และผู้บริหารต้องปรับลดเป้าทั้งปีเหลือ 73.5% ประเด็นที่สองคือบริษัทยังขาดทุนจากการดำเนินงานแบบ GAAP สูงถึง -$224.5 ล้านจากค่าตอบแทนหุ้น ประกอบกับข่าวการขายหุ้นของผู้บริหารตามแบบ Form 4 ช่วงวันที่ 9–10 ธ.ค. และการเปลี่ยนตัว CFO เมื่อ 1 ธ.ค. ซึ่งกดดันบรรยากาศระยะสั้น หากราคาหลุดแนวรับ EMA 200 ที่ $271.54 โครงสร้างขาขึ้นระยะยาวจะเริ่มเสียทรง",
+               "caution":  "การเติบโตจาก AI แลกมาด้วยแรงกดดันด้านมาร์จิ้น: อัตรากำไรขั้นต้นของผลิตภัณฑ์แบบปรับปรุงใน Q3 FY2027 ลดลงเหลือ 72.6% จาก 76.0% ปีก่อน และบริษัทหั่นเป้าทั้งปีลงเหลือ 73.5% จาก 74.0% ขณะที่ EPS แบบ Non-GAAP ที่ $0.57 ต่ำกว่าคาดการณ์แถว $0.60–$0.61 ด้วยราคาที่ซื้อขายราว 12.5 เท่าของยอดขายล่วงหน้าและต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ราว 22% หุ้นยังเหลือกันชนจำกัดหากการใช้บริการชะลอหรือการเปลี่ยนตัว CFO มีสะดุด",
                "cons":  [
-                            "อัตรากำไรขั้นต้นผลิตภัณฑ์แบบ Non-GAAP หดเหลือ 72.6% ในไตรมาส 3 ปีงบ 2027 (จาก 76% ปีก่อน) จากงาน AI ที่มาร์จินต่ำกว่า พร้อมลดเป้าทั้งปีเหลือ 73.5%",
-                            "ยังขาดทุนแบบ GAAP ต่อเนื่อง โดยขาดทุนจากการดำเนินงาน -$224.5 ล้าน (-12.9%) และขาดทุนต่อหุ้น -$0.65 จากค่าใช้จ่ายหุ้นตอบแทนพนักงาน (SBC)",
-                            "การแข่งขันรุนแรงจาก Databricks และเครื่องมือของคลาวด์รายใหญ่ กดดันความสามารถในการตั้งราคาบริการ AI",
-                            "ราคาหุ้นกลับตัวลง -4.4% เมื่อ 10 ธ.ค. จากจุดสูงสุดระหว่างวันที่ $310.24 พร้อมวอลุ่มสูง ท่ามกลางแรงขายและรายงาน Form 4 ของผู้บริหาร"
+                            "บริษัทปรับลดคาดการณ์อัตรากำไรขั้นต้นผลิตภัณฑ์ Non-GAAP ปี FY2027 ลงจาก 74.0% เหลือ 73.5% จากต้นทุนงาน AI ที่สูงขึ้น",
+                            "กำไรต่อหุ้นปรับปรุง (Adjusted EPS) Q3 FY2027 อยู่ที่ $0.57 ต่ำกว่าที่ตลาดคาดราว $0.60–$0.61 แม้ว่ารายได้จะดีกว่าคาด",
+                            "CFO เดิม (Brian Robins) ลาออกมีผล 1 ธ.ค. 2026 และส่งต่อให้ Brad Floering ซึ่งเป็นคนในทีมการเงินมารับช่วงแทน",
+                            "มูลค่าหุ้นยังอยู่ในระดับสูงราว 12.5 เท่าของยอดขายล่วงหน้า ทำให้พื้นที่รองรับความผิดพลาดหากการใช้บริการชะลอมีน้อย"
                         ],
-               "fundamental":  "Snowflake ให้บริการแพลตฟอร์ม AI Data Cloud แบบคิดค่าบริการตามการใช้งานจริง ซึ่งองค์กรใช้จัดเก็บ กำกับดูแล และวิเคราะห์ข้อมูล พร้อมต่อยอดสร้าง AI Agent บนข้อมูลของตนโดยตรง งบไตรมาส 3 ปีงบ 2027 (2 ธ.ค. 2026) ตอกย้ำความแข็งแกร่งของคูเมืองธุรกิจ โดยรายได้ผลิตภัณฑ์โต 45% YoY แตะ $1.68 พันล้าน NRR ขยับเป็น 129% มูลค่าสัญญาคงค้าง (RPO) แตะ $9.57 พันล้าน (+21% YoY) และลูกค้าที่จ่ายเกิน $1 ล้านต่อปีเพิ่มเป็น 906 ราย บริษัทปรับเพิ่มเป้ารายได้ผลิตภัณฑ์ทั้งปีงบ 2027 เป็น $6.232 พันล้าน (+39% YoY) และเพิ่มเป้า Non-GAAP operating margin เป็น 15.0% จากการคุมจำนวนพนักงานเข้มงวด (รับเพิ่มสุทธิเพียง 19 คนในไตรมาส 3) ขณะที่ความร่วมมือ Azure มูลค่าหลายพันล้านดอลลาร์กับ Microsoft ช่วยเชื่อม Cortex AI เข้ากับ Copilot และ OneLake ลึกขึ้น อย่างไรก็ตาม ต้นทุนประมวลผล AI ดึงอัตรากำไรขั้นต้นผลิตภัณฑ์ลงเหลือ 72.6% และยังขาดทุนจากการดำเนินงานแบบ GAAP ที่ -$224.5 ล้าน",
-               "headline":  "รายได้โตแรง 45% จากแรงหนุน AI แต่ติดแรงกดดันมาร์จินและแนวต้านเทคนิค",
+               "fundamental":  "Snowflake ให้บริการแพลตฟอร์ม AI Data Cloud แบบคิดเงินตามการใช้งานจริง (consumption model) ที่องค์กรใช้จัดเก็บ กำกับดูแล และวิเคราะห์ข้อมูล และกำลังต่อยอดสู่ AI agent ผ่าน Cortex AI, CoCo และ CoWork เมื่อ 2 ธ.ค. 2026 รายได้รวม Q3 FY2027 (สิ้นสุด 31 ต.ค. 2026) โต 43% YoY สู่ $1.74B และรายได้ผลิตภัณฑ์โต 45% YoY สู่ $1.68B ซึ่งเร่งตัวเป็นไตรมาสที่ 4 ติดต่อกัน อัตราการรักษารายได้สุทธิ (NRR) อยู่ที่ 129%, RPO อยู่ที่ $9.57B (+21% YoY) และลูกค้าที่จ่ายเกิน $1M/ปี เพิ่ม 32% เป็น 906 ราย บริษัทปรับเพิ่มเป้ารายได้ผลิตภัณฑ์ FY2027 เป็น $6.232B (+39% YoY) และอัตรากำไรจากการดำเนินงาน Non-GAAP เป็น 15.0% ทว่าต้นทุนประมวลผล AI ที่สูงขึ้นกดดันอัตรากำไรขั้นต้นผลิตภัณฑ์ลงเหลือ 72.6%",
+               "headline":  "AI ดันรายได้ SNOW โต 45% แต่มาร์จิ้นบางลงทำให้ราคายังระวังตัว",
                "news":  [
-                            "วันที่ 2 ธ.ค. 2026 Snowflake รายงานงบไตรมาส 3 ปีงบ 2027 รายได้ผลิตภัณฑ์โตเร่งตัวเป็นไตรมาสที่ 4 ติดต่อกันที่ $1.68 พันล้าน (+45% YoY) และปรับเพิ่มเป้ารายได้ผลิตภัณฑ์ทั้งปีเป็น $6.232 พันล้าน (+39% YoY) แต่อัตรากำไรขั้นต้นผลิตภัณฑ์แบบ Non-GAAP ลดลงเหลือ 72.6% จากต้นทุนงาน AI",
-                            "วันที่ 2 ธ.ค. 2026 Snowflake ประกาศขยายความร่วมมือกับ Microsoft ระยะเวลา 5 ปี มูลค่าหลายพันล้านดอลลาร์บน Azure เพื่อเชื่อม Cortex AI เข้ากับ Microsoft Foundry และ Copilot รวมถึงรองรับ Apache Iceberg แบบสองทางกับ OneLake",
-                            "วันที่ 2 ธ.ค. 2026 Snowflake แต่งตั้ง Brad Floering ผู้บริหารสายการเงินลูกหม้อตั้งแต่ปี 2017 ขึ้นเป็น CFO (มีผล 1 ธ.ค.) แทน Brian Robins ที่ลาออกด้วยเหตุผลส่วนตัว",
-                            "หลังประกาศงบ TD Cowen คงราคาเป้าหมายที่ $450 และยกให้ SNOW เป็นหุ้นเด่นปี 2027 ขณะที่บางโบรกเกอร์แสดงความกังวลเรื่องมาร์จิน AI และรายงาน Form 4 ช่วงวันที่ 9–10 ธ.ค. เปิดเผยการขายหุ้นตามแผนของผู้บริหารบางราย"
+                            "2 ธ.ค. 2026 — Snowflake รายงานรายได้รวม Q3 FY2027 ที่ $1.74B (+43% YoY) และรายได้ผลิตภัณฑ์ $1.68B (+45% YoY) พร้อมปรับเพิ่มเป้ารายได้ผลิตภัณฑ์ทั้งปีเป็น $6.232B แต่ลดเป้าอัตรากำไรขั้นต้นผลิตภัณฑ์เหลือ 73.5%",
+                            "2 ธ.ค. 2026 — ขยายความร่วมมือกับ Microsoft ด้วยสัญญาผูกพันใช้จ่าย Azure มูลค่าหลายพันล้านดอลลาร์ระยะเวลาราว 5 ปี เพื่อเชื่อม Cortex AI เข้ากับ Microsoft Foundry, Copilot และ OneLake ผ่าน Apache Iceberg",
+                            "1 ธ.ค. 2026 — แต่งตั้ง Brad Floering ผู้บริหารการเงินที่อยู่กับบริษัทตั้งแต่ปี 2017 เป็น CFO แทน Brian Robins ที่ลาออกด้วยเหตุผลส่วนตัว",
+                            "ธ.ค. 2026 — FTSE Russell เลื่อนชั้น SNOW จากดัชนี Russell Midcap ขึ้นสู่ Russell Top 200 และ Russell Top 200 Growth สะท้อนขนาดกิจการที่ใหญ่ขึ้น",
+                            "ธ.ค. 2026 — นักวิเคราะห์ส่วนใหญ่ยังคงมุมมองเชิงบวกหลังงบ โดย Citi ปรับเป้าขึ้นเป็น $500, TD Cowen คงคำแนะนำที่ $450 และ Mizuho เลือก SNOW เป็นหนึ่งในหุ้นซอฟต์แวร์เด่นปี 2027"
                         ],
-               "opportunity":  "โมเดลคิดเงินตามการใช้งานของ Snowflake กำลังเปลี่ยนความต้องการ AI ขององค์กรให้เป็นรายได้จริง ไม่ใช่แค่โครงการทดลอง การเร่งโต 45% YoY บนฐานรายได้ระดับกว่า $6.2 พันล้านต่อปี พร้อมยอดใช้งาน CoWork ทะลุ 8,500 บัญชี สะท้อนว่า AI Agent กำลังดึงงานข้อมูลใหม่เข้าแพลตฟอร์มอย่างต่อเนื่อง ด้านพันธมิตร Microsoft Azure และการรองรับ Apache Iceberg ร่วมกับ OneLake ช่วยลดอุปสรรคในการขยายฐานลูกค้าองค์กรขนาดใหญ่ อีกทั้งวินัยคุมต้นทุน (Non-GAAP operating margin 16.6% ในไตรมาส 3) ยังช่วยชดเชยแรงกดดันอัตรากำไรขั้นต้นได้ หากราคาหุ้นยืนเหนือแนวรับ EMA 200 ที่ $271.54 และผ่านแนวต้าน $294–$298 ได้ในระยะถัดไป มุมมองตลาดอาจกลับมาให้มูลค่ากับการเติบโตของ AI มากขึ้น",
-               "opportunityCheck":  "โครงสร้างคะแนนโอกาส AI บนหน้าเว็บสะท้อนสถานะผู้นำ Data Cloud ของ Snowflake ได้ดีเป็นส่วนใหญ่ แต่คะแนนด้านสัดส่วนรายได้จาก AI (exposure) ดูอนุรักษนิยมเกินไปเมื่อเทียบกับข้อมูลล่าสุด การที่รายได้ผลิตภัณฑ์เร่งโต 4 ไตรมาสติดจนแตะ 45% YoY ในไตรมาส 3 ปีงบ 2027 มียอดใช้งาน CoWork กว่า 8,500 บัญชี และเริ่มเห็นผลต่อโครงสร้างมาร์จินทั้งบริษัท สะท้อนว่า AI เป็นเครื่องยนต์เติบโตหลักอย่างมีนัยสำคัญแล้ว จึงควรปรับคะแนนด้านนี้ขึ้น ส่วนคะแนนด้านคอขวดและอำนาจการตั้งราคาที่ให้อยู่ในระดับไม่สูงถือว่าเหมาะสมแล้ว เพราะอัตรากำไรงาน AI ที่ลดลง (72.6%) และการแข่งขันจาก Databricks รวมถึงคลาวด์รายใหญ่ยังจำกัดอำนาจตั้งราคาของบริษัท",
+               "opportunity":  "สัญญา Azure มูลค่าหลายพันล้านดอลลาร์และการเปิดเชื่อมข้อมูลแบบ Apache Iceberg ช่วยวางตำแหน่ง Snowflake เป็นชั้นข้อมูลกลางสำหรับ AI agent ขององค์กรมากกว่าจะเป็นแค่คลังข้อมูลแบบเดิม การเติบโตอย่างรวดเร็วของ CoWork กว่า 8,500 บัญชีช่วยดึงผู้ใช้งานฝั่งธุรกิจเข้ามาเพิ่มปริมาณการใช้งานจริง หากบริษัทรักษาระดับการเติบโตรายได้ผลิตภัณฑ์ใกล้ 40% พร้อมคุมต้นทุน AI inference ได้ดี การเข้าดัชนี Russell Top 200 จะช่วยหนุนแรงซื้อสถาบันและผลักดันมาร์จิ้นสู่เป้า 15.0%",
+               "opportunityCheck":  "คะแนนย่อยโอกาสทาง AI บนหน้าเว็บส่วนใหญ่สมเหตุสมผล แต่มีจุดที่ควรขยับขึ้นหนึ่งด้าน คือ การเปิดรับรายได้จาก AI (AI revenue exposure) ซึ่งดูต่ำไปเล็กน้อยเมื่อเทียบกับความจริงที่รายได้ผลิตภัณฑ์เร่งตัวเป็นไตรมาสที่ 4 ติดต่อกันสู่ระดับ 45% YoY, บัญชี CoWork ทะลุ 8,500 ราย และดีล Azure มูลค่าหลายพันล้านดอลลาร์ ส่วนด้านการเติบโตตลาด ตำแหน่งการแข่งขัน และโอกาสต่อยอด (optionality) ถือว่าเหมาะสมดีแล้ว ด้านคอขวดและอำนาจตั้งราคาควรคงไว้ไม่สูงนัก เพราะงาน AI ทำให้เป้าอัตรากำไรขั้นต้นผลิตภัณฑ์ปี FY2027 ลดลงเหลือ 73.5% สะท้อนว่าต้นทุนโครงสร้างพื้นฐานคลาวด์ยังจำกัดอำนาจตั้งราคา",
                "pros":  [
-                            "รายได้ผลิตภัณฑ์ไตรมาส 3 ปีงบ 2027 เร่งโตเป็นไตรมาสที่ 4 ติดต่อกันที่ $1.68 พันล้าน (+45% YoY) พร้อมปรับเพิ่มเป้าทั้งปีเป็น $6.232 พันล้าน (+39% YoY)",
-                            "การใช้งาน AI องค์กรขยายตัวเร็ว โดย CoWork ทะลุ 8,500 บัญชี (+2,700 ในไตรมาส 3) ดันอัตราการรักษารายได้สุทธิ (NRR) ขึ้นเป็น 129%",
-                            "ขยายสัญญา Microsoft Azure ระยะเวลา 5 ปี มูลค่าหลายพันล้านดอลลาร์ เชื่อม Cortex AI เข้ากับ Copilot, Foundry และ OneLake ลึกขึ้น",
-                            "วินัยคุมจำนวนพนักงานเข้มงวด (เพิ่มสุทธิเพียง 19 คนในไตรมาส 3) ดัน Non-GAAP operating margin แตะ 16.6% และปรับเพิ่มเป้าทั้งปีเป็น 15.0%"
+                            "รายได้ผลิตภัณฑ์ Q3 FY2027 เร่งตัวเป็นไตรมาสที่ 4 ติดต่อกัน โต 45% YoY สู่ $1.68B พร้อมปรับเพิ่มเป้า FY2027 เป็น $6.232B",
+                            "เครื่องมือ AI อย่าง CoWork ทะลุ 8,500 บัญชี เพิ่มขึ้นกว่า 2,700 รายในไตรมาสเดียว ขยายการใช้งานออกจากทีมข้อมูลสู่ผู้ใช้ทั่วไป",
+                            "ขยายความร่วมมือกับ Microsoft ด้วยสัญญาผูกพัน Azure มูลค่าหลายพันล้านดอลลาร์ เชื่อม Cortex AI เข้ากับ Copilot และ OneLake",
+                            "อัตราการรักษารายได้สุทธิ (NRR) แข็งแกร่งที่ 129% และลูกค้าที่จ่ายเกิน $1M ต่อปีเพิ่ม 32% YoY เป็น 906 ราย",
+                            "การได้เลื่อนชั้นเข้าดัชนี Russell Top 200 ในเดือน ธ.ค. 2026 ช่วยเพิ่มการมองเห็นจากนักลงทุนสถาบันควบคู่มุมมองบวกจากนักวิเคราะห์"
                         ],
                "risks":  [
-                             "อัตรากำไรขั้นต้นอาจถูกกดดันเชิงโครงสร้าง หากต้นทุน GPU และ LLM inference ยังสูงเมื่อสัดส่วนงาน AI เพิ่มขึ้น",
-                             "การแข่งขันรุนแรงจาก Databricks (Mosaic AI) และแพลตฟอร์มข้อมูลของคลาวด์รายใหญ่ (Microsoft Fabric, BigQuery, AWS) ทั้งด้านฟีเจอร์และราคา",
-                             "ผลขาดทุนแบบ GAAP จากค่าใช้จ่ายหุ้นตอบแทนพนักงานที่ยังสูง และความเสี่ยงหากเศรษฐกิจชะลอตัวจนองค์กรลดงบใช้งานคลาวด์",
-                             "ความเสี่ยงเชิงเทคนิคหากราคาหุ้นปิดหลุดแนวรับสำคัญ EMA 200 ที่ $271.54 อย่างชัดเจน"
+                             "อัตรากำไรขั้นต้นอาจถูกกดดันต่อหากต้นทุนประมวลผล AI และโมเดลภายนอกโตเร็วกว่าราคาที่เก็บลูกค้าได้",
+                             "ความเสี่ยงที่ลูกค้าคุมงบคลาวด์เข้มงวดขึ้นจนฉุดอัตราการรักษารายได้สุทธิต่ำกว่า 129%",
+                             "การแข่งขันรุนแรงจากแพลตฟอร์มข้อมูลของผู้ให้บริการคลาวด์ยักษ์ใหญ่และ Databricks ขณะที่รูปแบบเปิดอย่าง Apache Iceberg ลดต้นทุนการย้ายข้อมูล",
+                             "ความเสี่ยงด้านการบริหารช่วงเปลี่ยนผ่าน CFO และค่าตอบแทนพนักงานเป็นหุ้นที่ยังสูงจนงบ GAAP ขาดทุนต่อเนื่อง"
                          ],
-               "summary":  "หุ้น Snowflake (SNOW) ปิดที่ $279.39 เมื่อวันที่ 10 ธ.ค. 2026 ลดลง 4.4% หลังดีดขึ้นแตะจุดสูงสุดระหว่างวันที่ $310.24 แล้วถูกขายกลับลงมา ด้านพื้นฐาน งบไตรมาส 3 ปีงบ 2027 (2 ธ.ค.) แข็งแกร่งโดยรายได้ผลิตภัณฑ์โตเร่งเป็น 45% YoY แตะ $1.68 พันล้าน NRR ขึ้นเป็น 129% พร้อมปรับเพิ่มเป้ารายได้ผลิตภัณฑ์ทั้งปีเป็น $6.23 พันล้าน และประกาศขยายความร่วมมือกับ Microsoft Azure มูลค่าหลายพันล้านดอลลาร์ อย่างไรก็ตาม ต้นทุนประมวลผล AI กดให้อัตรากำไรขั้นต้นผลิตภัณฑ์แบบ Non-GAAP ลดจาก 76% เหลือ 72.6% คูเมืองธุรกิจระยะยาวยังแข็งแกร่ง แต่ระยะสั้นราคายังแกว่งตัวในกรอบใต้เส้น EMA 50 และ EMA 100",
-               "technical":  "ณ วันที่ 10 ธ.ค. 2026 SNOW อยู่ในภาวะเป็นกลางและแกว่งตัวสะสมกำลังที่ $279.39 หลังปรับลง 4.4% จากจุดสูงสุดระหว่างวันที่ $310.24 เมื่อดูเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA ซึ่งให้น้ำหนักราคาล่าสุดมากกว่าเพื่อจับแนวโน้ม) โครงสร้างระยะยาวยังเป็นขาขึ้นโดย EMA 50 ($297.68) อยู่เหนือ EMA 100 ($294.10) และ EMA 200 ($271.54) แต่ราคาหุ้นถูกกดอยู่ใต้ทั้ง EMA 50 และ EMA 100 ทำให้โซน $294–$298 เป็นแนวต้านสำคัญ ขณะที่ EMA 200 แถว $271.54 ทำหน้าที่เป็นแนวรับหลัก ด้านโมเมนตัมยังผสมผสาน โดย MACD (ตัวชี้วัดแนวโน้มที่เปรียบเทียบค่าเฉลี่ยเร็วและช้า) อยู่ที่ -3.38 ใต้ศูนย์ แต่ยังเหนือเส้นสัญญาณที่ -5.73 พร้อมฮิสโตแกรม +2.35 สะท้อนแรงรีบาวด์จากปลาย พ.ย. ที่เริ่มแผ่ว ส่วน RSI 14 (มาตรวัดโมเมนตัม 0–100 โดยต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 45.47 บ่งชี้แรงซื้อยังไม่เด่น ในกรอบ Bollinger Bands (แถบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาพุ่งทะลุกรอบบน $307.14 ก่อนถูกขายกลับลงมาปิดใต้เส้นกลาง $282.58 (กรอบล่าง $258.01) และอยู่ระดับ 60.5% ของกรอบ 52 สัปดาห์ ($118.30–$384.56) ด้านปริมาณซื้อขาย 6.97 ล้านหุ้น สูงกว่าค่าเฉลี่ย 20 วัน (5.84 ล้านหุ้น) ราว 19% ยืนยันแรงขายทำกำไรบริเวณแนวต้านชัดเจน"
+               "summary":  "Snowflake (NYSE: SNOW) ปิดที่ $298.45 เมื่อ 24 ธ.ค. 2026 อยู่ในโครงสร้างเทคนิคเชิงบวกเหนือเส้นค่าเฉลี่ยหลักทั้งสามเส้น แต่ยังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($384.56) ราว 22% งบ Q3 FY2027 เมื่อ 2 ธ.ค. 2026 เติบโตเด่นด้วยรายได้ผลิตภัณฑ์ $1.68B (+45% YoY) พร้อมปรับเพิ่มเป้าทั้งปีเป็น $6.232B จากแรงหนุนของ CoWork, Cortex AI และการขยายดีล Azure มูลค่าหลายพันล้านดอลลาร์กับ Microsoft อย่างไรก็ดี ข้อแลกเปลี่ยนคืออัตรากำไรขั้นต้นผลิตภัณฑ์ปรับปรุงลดลงเหลือ 72.6% และเป้าทั้งปีถูกหั่นเป็น 73.5% ประกอบกับการเปลี่ยนตัว CFO ภายในบริษัท",
+               "technical":  "ณ วันที่ 24 ธ.ค. 2026 ราคาหุ้น SNOW ปิดที่ $298.45 (+1.88%) กลับมายืนเหนือเส้น EMA (ค่าเฉลี่ยเคลื่อนที่แบบถ่วงน้ำหนักราคาล่าสุด) เรียงตัวเชิงบวกครบทั้งสามเส้น ได้แก่ EMA 50 ($294.45), EMA 100 ($292.89) และ EMA 200 ($272.95) ระหว่างวันลงไปทดสอบแถว EMA 100 ที่ $293.03 ก่อนดีดกลับปิดใกล้จุดสูงสุดวัน ($298.87) ด้านโมเมนตัมเริ่มฟื้นตัว โดย MACD 12/26/9 (เครื่องมือวัดทิศทางและแรงส่งแนวโน้ม) อยู่ที่ +0.59 เหนือเส้น Signal (-1.95) พร้อมฮิสโทแกรมบวก +2.55 ส่วน RSI 14 (ดัชนีวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 ขายมากเกินไป เกิน 70 ซื้อมากเกินไป) อยู่ที่ 54.66 อยู่ในโซนกลางค่อนข้างแข็งแรงและยังมีพื้นที่วิ่งต่อ ในกรอบ Bollinger Bands 20 วัน (แถบความผันผวนรอบเส้นกลาง $288.20) ราคาอยู่ครึ่งบน โดยมีแนวต้านใกล้ขอบบนที่ $306.64 และแนวรับแถว $292.89–$294.45 และ $288.20 ราคาอยู่ราว 68% ของกรอบ 52 สัปดาห์ ($118.30–$384.56) แต่วอลุ่มวันดังกล่าวเบาบางมากเพียง 1.35 ล้านหุ้น หรือ 19% ของค่าเฉลี่ย 20 วัน (7.01 ล้านหุ้น) ตามลักษณะการซื้อขายช่วงสั้นก่อนคริสต์มาส จึงยังต้องรอดูแรงยืนยันในวันซื้อขายปกติ"
            },
     "sources":  [
                     {
                         "date":  "2026-12-02",
-                        "publisher":  "Snowflake",
+                        "publisher":  "Snowflake Investor Relations",
                         "title":  "Snowflake Reports Financial Results for the Third Quarter of Fiscal 2027",
-                        "url":  "https://www.snowflake.com/en/news/press-releases/snowflake-reports-financial-results-for-the-third-quarter-of-fiscal-2027/"
+                        "url":  "https://investors.snowflake.com"
                     },
                     {
                         "date":  "2026-12-02",
-                        "publisher":  "Snowflake",
+                        "publisher":  "Snowflake Newsroom",
                         "title":  "Snowflake Expands Microsoft Collaboration with Multi-Billion Dollar Commitment to Accelerate the Agentic Enterprise",
-                        "url":  "https://www.snowflake.com/en/news/press-releases/snowflake-expands-microsoft-collaboration"
+                        "url":  "https://www.snowflake.com/en/news/press-releases/"
                     },
                     {
-                        "date":  "2026-12-02",
-                        "publisher":  "Snowflake",
-                        "title":  "Snowflake Appoints Brad Floering as Chief Financial Officer",
-                        "url":  "https://www.snowflake.com/en/news/press-releases/snowflake-appoints-brad-floering/"
+                        "date":  "2026-12-01",
+                        "publisher":  "U.S. SEC EDGAR",
+                        "title":  "Snowflake Inc. Form 10-K (FY2026) and Form 8-K / Q3 FY2027 Filings",
+                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0001640147"
                     },
                     {
-                        "date":  "2026-03-20",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "Snowflake Inc. Form 10-K for Fiscal Year Ended January 31, 2026",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000008/snow-20260131.htm"
+                        "date":  "2026-12-03",
+                        "publisher":  "Seeking Alpha",
+                        "title":  "Snowflake analyst reactions and post-Q3 FY2027 price target updates",
+                        "url":  "https://seekingalpha.com/symbol/SNOW"
                     },
                     {
-                        "date":  "",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "Snowflake Inc. Form 10-Q for the Quarterly Period Ended October 31, 2026",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000051/snow-20261031.htm"
-                    },
-                    {
-                        "date":  "",
+                        "date":  "2026-12-18",
                         "publisher":  "Investing.com",
-                        "title":  "Snowflake stock price target held at $450 by TD Cowen on AI surge",
-                        "url":  "https://www.investing.com/news/analyst-ratings/snowflake-stock-price-target-held-at-450-by-td-cowen-on-ai-surge-932CH-3837893"
+                        "title":  "Snowflake Q3 FY2027 results and Mizuho 2027 software outlook",
+                        "url":  "https://www.investing.com/equities/snowflake-inc"
+                    },
+                    {
+                        "date":  "2026-12-20",
+                        "publisher":  "Simply Wall St",
+                        "title":  "Snowflake promoted to Russell Top 200 and Russell Top 200 Growth indexes",
+                        "url":  "https://www.simplywall.st"
                     }
                 ],
     "revenueMix":  {
@@ -754,17 +760,17 @@
                        "segments":  [
                                         {
                                             "ai":  "partly",
-                                            "name":  "Product revenue (Data Cloud \u0026 AI)",
-                                            "name_th":  "รายได้ผลิตภัณฑ์ (Data Cloud และ AI)",
-                                            "pct":  95.5
+                                            "name":  "Product (Data Cloud consumption incl. AI)",
+                                            "name_th":  "รายได้จากผลิตภัณฑ์ (Data Cloud รวม AI)",
+                                            "pct":  95
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "Professional services and other",
-                                            "name_th":  "บริการวิชาชีพและอื่น ๆ",
-                                            "pct":  4.5
+                                            "name_th":  "บริการวิชาชีพและอื่นๆ",
+                                            "pct":  5
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000008/snow-20260131.htm"
+                       "source":  "https://www.sec.gov/edgar/browse/?CIK=0001640147"
                    }
 }

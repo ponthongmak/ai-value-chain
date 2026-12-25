@@ -2,85 +2,47 @@
     "ticker":  "MOD",
     "name":  "Modexus Solutions",
     "symbol":  "NYSE:MOD",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:38:34Z",
+    "generatedAt":  "2026-12-25T14:37:11Z",
     "costUsd":  null,
+    "durationSec":  110,
+    "tokens":  null,
     "stance":  "bullish",
     "thesis":  "watch",
     "indicators":  {
                        "symbol":  "NYSE:MOD",
                        "yahoo":  "MOD",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:35:33Z",
-                       "price":  253,
-                       "open":  251.34,
-                       "high":  253.02,
-                       "low":  251.34,
-                       "volume":  8973100,
-                       "avgVolume20":  4793480,
-                       "changePct":  0.8,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T14:35:24Z",
+                       "price":  252.48,
+                       "open":  253.28,
+                       "high":  253.65,
+                       "low":  252.48,
+                       "volume":  539800,
+                       "avgVolume20":  4678005,
+                       "changePct":  -0.46,
                        "historyDays":  501,
-                       "ema50":  157.84,
-                       "ema100":  171.49,
-                       "ema200":  182.22,
+                       "ema50":  189.19,
+                       "ema100":  186.26,
+                       "ema200":  188.81,
                        "bb":  {
-                                  "upper":  230.71,
-                                  "middle":  153.23,
-                                  "lower":  75.75
+                                  "upper":  312.81,
+                                  "middle":  214.5,
+                                  "lower":  116.19
                               },
                        "macd":  {
-                                    "macd":  22.28,
-                                    "signal":  8.42,
-                                    "hist":  13.86
+                                    "macd":  29.61,
+                                    "signal":  28.49,
+                                    "hist":  1.12
                                 },
-                       "rsi14":  81.72,
+                       "rsi14":  79.86,
                        "high52w":  323.25,
                        "low52w":  87.84,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         277.46
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         276.7
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         283.67
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         255.99
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         256.34
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         267.02
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         244.49
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         230.97
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         235.19
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         230.41
-                                     ],
                                      [
                                          "2026-07-08",
                                          235.62
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          253
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         253
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         252.95
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         253.2
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         253.09
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         253.21
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         252
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         252.4
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         253.34
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         253.65
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         252.48
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          265.74,
-                                          266.17,
-                                          266.86,
-                                          266.43,
-                                          266.03,
-                                          266.07,
-                                          265.23,
-                                          263.88,
-                                          262.76,
-                                          261.49,
                                           260.47,
                                           259.81,
                                           259.26,
@@ -642,119 +634,121 @@
                                           147.76,
                                           149.99,
                                           153.95,
-                                          157.84
+                                          157.84,
+                                          161.57,
+                                          165.15,
+                                          168.61,
+                                          171.92,
+                                          175.11,
+                                          178.12,
+                                          181.03,
+                                          183.87,
+                                          186.61,
+                                          189.19
                                       ]
                    },
     "en":  {
-               "caution":  "MOD now behaves like a merger-arbitrage stock rather than a compounding AI growth play. At $253.00, the remaining upside to Samsung\u0027s $267.35 cash offer is only 5.7%, while a blocked deal from CFIUS or antitrust scrutiny—or a failed two-thirds shareholder vote—could send shares sharply lower toward pre-deal moving averages ($157.84–$182.22). Meanwhile, RSI 14 at 81.72 reflects extreme short-term overextension.",
+               "caution":  "The biggest near-term risk is deal-related: if antitrust, CFIUS, or shareholder approval stalls or fails before mid-2027, MOD could fall sharply back toward its pre-deal range near the USD 186–189 moving averages. Operational execution also matters during the wait, as rapid factory expansion and tariff costs pressured gross margins in late FY2026 and early FY2027. Finally, an RSI 14 of 79.86 leaves little cushion for negative merger headlines.",
                "cons":  [
-                            "All-cash $267.35 buyout caps upside at 5.7% from $253.00 and ends public ownership in mid-2027.",
-                            "Deal requires two-thirds shareholder approval plus HSR antitrust and CFIUS national-security clearances.",
-                            "Q2 FY2027 adjusted EPS of $1.35 missed consensus on material-cost and supply-chain pressures, while spin-off taxes cut net income 32%.",
-                            "Deeply overbought RSI 14 (81.72) leaves sharp downside toward $158–$182 if merger talks falter."
+                            "All-cash offer at USD 267.35 caps standalone upside if the Samsung merger closes in mid-2027.",
+                            "RSI 14 at 79.86 signals deeply overbought conditions after the takeover gap, with thin holiday volume.",
+                            "Regulatory reviews (HSR, CFIUS) and two-thirds shareholder approval create deal-break risk back toward USD 186–189.",
+                            "Rapid AI cooling capacity ramp-up and material/tariff costs have pressured short-term gross margins and cash burn."
                         ],
-               "fundamental":  "Modexus Solutions (formerly Modine Manufacturing) completed a pivotal transformation in late 2026: spinning off its vehicular Performance Technologies unit on October 1, 2026, and rebranding in November as a pure-play thermal-management company focused on Data Centers and Commercial HVAC. In Q2 FY2027 (ended September 30, 2026), total sales rose 35% YoY to $994.4M, led by a 95% surge in Data Centers to $439.7M (61% of continuing revenue) and 23% growth in Commercial HVAC to $285.5M, with quarterly orders topping $1B for the first time. At its November 18 Investor Day, management guided FY2027 continuing revenue to $3.1B–$3.2B (+50%–55% YoY), backed by a $4B hyperscaler deal and new Texas chiller capacity—prompting Samsung Electronics\u0027 $14.5B cash takeover on December 8.",
-               "headline":  "Samsung\u0027s $267.35 Cash Buyout Caps MOD\u0027s AI Cooling Breakout",
+               "fundamental":  "Modexus Solutions is a newly pure-play thermal-management company after spinning off Performance Technologies into Gentherm on October 1, 2026, and rebranding from Modine Manufacturing in November 2026. In Q2 FY2027 (ended September 30, 2026), Data Centers revenue jumped 95% year-over-year to USD 439.7 million, Commercial HVAC rose 23% to USD 285.5 million, and quarterly order intake topped USD 1 billion. Consolidated Q2 revenue hit USD 994.4 million (including pre-spin Performance Technologies), with post-spin FY2027 revenue guided to USD 3.1–3.2 billion. At its November 18, 2026 Investor Day, management targeted USD 4.5–6.5 billion in Data Centers revenue by FY2029 (60–80% CAGR), backed by a USD 4 billion hyperscale chiller agreement. On December 8, 2026, Samsung agreed to acquire MOD for USD 267.35 per share (~USD 14.5 billion), anchoring its North American AI cooling business alongside Europe\u0027s FläktGroup.",
+               "headline":  "Samsung\u0027s USD 267.35 cash buyout anchors MOD near peak AI cooling momentum",
                "news":  [
-                            "On December 8, 2026, Samsung Electronics agreed to acquire Modexus Solutions for $267.35 per share in cash (~$14.5B equity value), planning to run it as a standalone Wisconsin-based subsidiary alongside Europe\u0027s FläktGroup, with closing expected in mid-2027 pending two-thirds shareholder, HSR, and CFIUS approvals.",
-                            "Following the buyout announcement, UBS downgraded MOD from Buy to Neutral and aligned its price target with Samsung\u0027s $267.35 cash offer price, reflecting merger-arbitrage pricing.",
-                            "At its November 18, 2026 Investor Day, Modexus unveiled FY2027 continuing-operations guidance of $3.1B–$3.2B in revenue (+50%–55% YoY) and $470M–$500M in adjusted EBITDA, a $500M buyback, and a 60%–80% multi-year Data Center revenue CAGR target backed by a $4B hyperscaler agreement.",
-                            "On November 16, 2026, shareholders approved renaming Modine Manufacturing Company to Modexus Solutions, Inc. (retaining NYSE: MOD) after completing the October 1 spin-off of its Performance Technologies automotive business to Gentherm.",
-                            "On November 3, 2026, Q2 FY2027 results showed net sales up 35% YoY to $994.4M, Data Center revenue jumping 95% to $439.7M, record orders above $1B, and the start of commercial Airedale chiller production at its new Texas plant, though adjusted EPS ($1.35) trailed estimates on cost headwinds."
+                            "On December 8, 2026, Samsung Electronics agreed to acquire Modexus Solutions for USD 267.35 per share in cash (about USD 14.5 billion equity value), marking South Korea\u0027s largest foreign takeover and targeting a mid-2027 close pending shareholder and regulatory approvals.",
+                            "Following the deal announcement, UBS downgraded MOD from Buy to Neutral and KeyBanc cut its rating from Overweight to Sector Weight, shifting consensus toward a merger-arbitrage Hold profile.",
+                            "On November 18, 2026, Modexus hosted its Analyst and Investor Day, guiding FY2029 Data Centers revenue to USD 4.5–6.5 billion (60–80% CAGR) with 22–24% adjusted EBITDA margins, after Q2 FY2027 Data Centers sales rose 95% year-over-year to USD 439.7 million.",
+                            "In November 2026, the company rebranded from Modine Manufacturing Company to Modexus Solutions following the October 1, 2026 spin-off and Reverse Morris Trust merger of its legacy Performance Technologies unit with Gentherm."
                         ],
-               "opportunity":  "The primary near-term return driver is the $14.35 (+5.7%) merger-arbitrage spread between $253.00 and Samsung\u0027s $267.35 cash offer through mid-2027. A remote upside wildcard exists if another industrial or hyperscale-aligned bidder emerges, given Modexus\u0027s 95% Data Center growth and $4B hyperscaler contract. For long-term AI-infrastructure investors, Samsung\u0027s $14.5B bid validates thermal management as a strategic bottleneck, though future exposure will require redeploying proceeds post-close.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores are outdated following the October 1 spin-off and December 8 buyout. AI revenue exposure should move up materially: divesting Performance Technologies turned Modexus into a pure-play climate company where Data Centers already generate over half of FY2026 continuing sales and 61% in Q2 FY2027. Market position and bottleneck power also merit a modest upward nudge given $1B+ quarterly orders and a $4B hyperscaler contract. Conversely, optionality should move sharply lower because Samsung\u0027s all-cash takeover caps standalone public-equity upside.",
+               "opportunity":  "For existing shareholders comfortable holding through regulatory review, the USD 14.87 gap between USD 252.48 and Samsung\u0027s USD 267.35 cash offer represents roughly a 5.6% arbitrage spread before a targeted mid-2027 close, backed by Samsung\u0027s balance sheet with no financing contingency. In the rare scenario of a competing bid or a deal break that restores standalone trading, MOD retains multi-year hyperscale demand, a USD 4 billion chiller agreement, and a clean pure-play AI cooling structure.",
+               "opportunityCheck":  "The page\u0027s sub-scores look outdated after the October 1, 2026 spin-off and December 8, 2026 Samsung agreement. Revenue exposure deserves a clear upward revision because shedding Performance Technologies lifted Data Centers from roughly a third to over half of recast FY2026 continuing revenue—and about 61% in Q2 FY2027. Market position and bottleneck power also merit modest upgrades given the USD 4 billion hyperscale chiller deal and Samsung\u0027s USD 14.5 billion valuation. Conversely, optionality should move lower for public shareholders, because an all-cash buyout caps standalone upside once closed.",
                "pros":  [
-                            "Samsung\u0027s December 8 all-cash offer of $267.35/share ($14.5B) validates Modexus\u0027s AI cooling franchise and sets a clear deal anchor.",
-                            "Q2 FY2027 Data Center revenue surged 95% YoY to $439.7M as quarterly orders crossed $1B for the first time.",
-                            "October 1 spin-off of Performance Technologies created a pure-play thermal company with FY2027 continuing-revenue guidance of $3.1B–$3.2B (+50%–55%).",
-                            "A $4B long-term hyperscaler agreement and new Texas chiller plant support 80%–90% projected FY2027 Data Center growth."
+                            "Samsung\u0027s all-cash offer at USD 267.35 per share (USD 14.5 billion) sets a clear anchor about 5.6% above the USD 252.48 close.",
+                            "Q2 FY2027 Data Centers revenue surged 95% year-over-year to USD 439.7 million, with quarterly order intake exceeding USD 1 billion.",
+                            "Spinning off Performance Technologies on October 1, 2026 transformed MOD into a pure-play AI data center cooling and commercial HVAC business.",
+                            "November 18, 2026 Investor Day targeted USD 4.5–6.5 billion in Data Centers revenue by FY2029, supported by a USD 4 billion hyperscale agreement."
                         ],
                "risks":  [
-                             "Regulatory block or prolonged delay from CFIUS national-security review or U.S. HSR antitrust scrutiny on a foreign takeover of critical AI data-center infrastructure.",
-                             "Failure to secure the required two-thirds Modexus shareholder approval vote, or deal-break volatility back toward pre-offer levels.",
-                             "Supply-chain bottlenecks and raw-material inflation that already pressured Q2 FY2027 adjusted EPS ($1.35) despite strong top-line growth.",
-                             "Reinvestment risk for long-term AI-infrastructure holders once the all-cash buyout closes in mid-2027 and delists MOD."
+                             "Antitrust, HSR, CFIUS, or two-thirds shareholder approval delays or rejection before the targeted mid-2027 close.",
+                             "Standalone downside risk toward USD 186–189 EMA support if the Samsung transaction collapses.",
+                             "Gross margin compression and higher cash burn from accelerated data center manufacturing expansion and tariff pressures.",
+                             "Limited equity upside above USD 267.35 absent a competing bidder."
                          ],
-               "summary":  "On December 8, 2026, Samsung Electronics agreed to acquire Modexus Solutions (formerly Modine Manufacturing) for $267.35 per share in cash (~$14.5B), sending MOD to $253.00—a 5.4% merger-arbitrage discount ahead of an expected mid-2027 close. The bid caps a rapid transformation: after spinning off Performance Technologies on October 1 and reporting 95% YoY Data Center sales growth ($439.7M) in Q2 FY2027, Modexus\u0027s AI cooling moat is validated, but public shareholders face capped upside and regulatory closing risk.",
-               "technical":  "MOD closed at $253.00 (+0.80%) on December 10, 2026, following an event-driven surge on Samsung\u0027s $267.35 cash offer. Price sits far above all three exponential moving averages—EMA 50 ($157.84), EMA 100 ($171.49), and EMA 200 ($182.22)—yet those averages remain stacked in a bearish order (EMA 50 below EMA 100 below EMA 200), showing how abruptly the buyout reversed a prior multi-month slide. Momentum is stretched: MACD (12/26/9, a trend-momentum gauge) stands at 22.28 versus its 8.42 signal line (histogram +13.86), while RSI 14 (a 0–100 momentum gauge; above 70 is overbought) is deeply overbought at 81.72. Price also trades $22.29 above the upper Bollinger Band (20/2 volatility envelope at $230.71, middle $153.23), sitting at 70% of its $87.84–$323.25 52-week range. Heavy volume of 8.97M shares (1.87x the 4.79M 20-day average) confirms institutional arbitrage activity. Resistance is effectively capped near $267.35, with support near $230.71 and major deal-break support at $182.22–$157.84."
+               "summary":  "Modexus Solutions (NYSE:MOD), formerly Modine Manufacturing, traded at USD 252.48 on December 24, 2026, after Samsung Electronics agreed on December 8 to buy the company for USD 267.35 per share in cash (about USD 14.5 billion). Following its October 1 spin-off of Performance Technologies and November rebrand, MOD is now a pure-play AI data center cooling and commercial HVAC business whose Data Centers revenue jumped 95% year-over-year in Q2 FY2027. Near-term upside is largely capped by the buyout price, turning the stock into a merger-arbitrage wait ahead of a mid-2027 close.",
+               "technical":  "As of December 24, 2026, MOD closed at USD 252.48 (-0.46%), keeping a bullish trend structure distorted by the December takeover gap. Price sits well above all three exponential moving averages (EMA — smoothed trend lines): EMA 50 at USD 189.19, EMA 100 at USD 186.26, and EMA 200 at USD 188.81, with EMA 50 slightly above EMA 200, marking the USD 186–189 zone as major fallback support. Momentum remains positive but cooling: MACD (a trend-momentum difference line) at 29.61 sits slightly above its signal line at 28.49, leaving a small positive histogram of 1.12. Meanwhile, RSI 14 (a 0–100 momentum gauge; above 70 is overbought) reads 79.86, signaling stretched short-term conditions. Within Bollinger Bands 20/2 (a volatility channel), price sits above the USD 214.50 middle band and below the USD 312.81 upper band (lower band: USD 116.19), reflecting an exceptionally wide post-news range. On the 52-week range (USD 87.84–323.25), MOD trades roughly 70% up from its low and USD 14.87 below Samsung\u0027s USD 267.35 cash offer (key resistance). Volume of 539,800 was just 0.12× the 20-day average of 4,678,005—typical of quiet pre-holiday trading pinned by merger arbitrage."
            },
     "th":  {
-               "caution":  "ขณะนี้ MOD เคลื่อนไหวแบบหุ้น Merger Arbitrage มากกว่าหุ้นเติบโต AI ระยะยาว ที่ราคา $253.00 อัพไซด์เหลือเพียง 5.7% จากราคาเสนอซื้อเงินสด $267.35 ของ Samsung แต่หากดีลถูกขวางโดย CFIUS หรือหน่วยงานผูกขาด หรือไม่ได้เสียงผู้ถือหุ้นครบสองในสาม ราคาอาจร่วงแรงกลับสู่โซนเส้นค่าเฉลี่ยก่อนมีข่าว ($157.84–$182.22) ขณะที่ RSI 14 ที่ 81.72 สะท้อนภาวะซื้อมากเกินไปอย่างหนักในระยะสั้น",
+               "caution":  "ความเสี่ยงสำคัญที่สุดระยะสั้นคือความเสี่ยงด้านดีล หากการอนุมัติจากหน่วยงานกำกับดูแลการแข่งขัน สหรัฐฯ (CFIUS) หรือผู้ถือหุ้นเกิดความล่าช้าหรือล้มเหลวก่อนกลางปี 2027 ราคาหุ้น MOD อาจร่วงกลับไปแถวระดับก่อนมีดีลที่เส้น EMA 186–189 ดอลลาร์ นอกจากนี้ การเร่งขยายกำลังผลิตและแรงกดดันต้นทุนภาษีศุลกากรยังกดดันอัตรากำไรขั้นต้นในระยะสั้น ขณะที่ RSI 14 ที่ 79.86 ทำให้หุ้นมีพื้นที่รับแรงขายจำกัดหากมีข่าวลบด้านการควบรวม",
                "cons":  [
-                            "ดีลซื้อกิจการด้วยเงินสดที่ $267.35 จำกัดอัพไซด์เหลือเพียง 5.7% จาก $253.00 และจะเพิกถอนหุ้นออกจากตลาดช่วงกลางปี 2027",
-                            "ดีลต้องผ่านมติผู้ถือหุ้นสองในสาม การตรวจสอบผูกขาด (HSR) และการกลั่นกรองความมั่นคงแห่งชาติ (CFIUS)",
-                            "กำไรต่อหุ้นปรับปรุงไตรมาส 2 ปีงบ 2027 ที่ $1.35 ต่ำกว่าคาดจากต้นทุนวัตถุดิบและห่วงโซ่อุปทาน ขณะที่ภาษีจากการแยกกิจการฉุดกำไรสุทธิลดลง 32%",
-                            "RSI 14 อยู่ในโซนซื้อมากเกินไปสูงถึง 81.72 เสี่ยงปรับฐานแรงสู่แนวรับ $158–$182 หากดีลสะดุด"
+                            "ข้อเสนอซื้อเงินสดที่ 267.35 ดอลลาร์จำกัดอัพไซด์แบบสแตนด์อโลนหากดีล Samsung ปิดกลางปี 2027",
+                            "RSI 14 ที่ระดับ 79.86 สะท้อนภาวะซื้อมากเกินไปหลังเปิดกระโดดรับข่าวควบรวม พร้อมปริมาณซื้อขายที่เบาบาง",
+                            "การพิจารณาอนุมัติจากหน่วยงานกำกับดูแล (HSR, CFIUS) และเสียงผู้ถือหุ้น 2 ใน 3 สร้างความเสี่ยงหากดีลล้มและราคาถอยสู่โซน 186–189 ดอลลาร์",
+                            "การเร่งขยายกำลังผลิตระบบทำความเย็น AI รวมถึงต้นทุนวัตถุดิบและภาษีศุลกากรกดดันอัตรากำไรขั้นต้นและกระแสเงินสดระยะสั้น"
                         ],
-               "fundamental":  "Modexus Solutions (เดิมคือ Modine Manufacturing) ปรับโครงสร้างครั้งใหญ่ในช่วงปลายปี 2026 โดยแยกธุรกิจชิ้นส่วนยานยนต์ Performance Technologies ออกไปเมื่อวันที่ 1 ตุลาคม 2026 และเปลี่ยนชื่อในเดือนพฤศจิกายนเพื่อมุ่งเน้นธุรกิจระบบทำความเย็นและปรับอากาศเต็มตัวใน 2 กลุ่มหลักคือ Data Centers และ Commercial HVAC ผลประกอบการ Q2 ปีงบ 2027 (สิ้นสุด 30 ก.ย. 2026) ยอดขายรวมโต 35% YoY แตะ $994.4M นำโดยกลุ่ม Data Centers ที่พุ่ง 95% สู่ $439.7M (คิดเป็น 61% ของรายได้ธุรกิจต่อเนื่อง) และ Commercial HVAC โต 23% สู่ $285.5M พร้อมยอดคำสั่งซื้อรายไตรมาสทะลุ $1B เป็นครั้งแรก งาน Investor Day วันที่ 18 พ.ย. ยังให้เป้ารายได้ธุรกิจต่อเนื่องปีงบ 2027 ที่ $3.1B–$3.2B (+50%–55% YoY) หนุนด้วยสัญญาไฮเปอร์สเกลเลอร์ $4B และโรงงานชิลเลอร์แห่งใหม่ในเท็กซัส จนนำไปสู่ดีลซื้อกิจการมูลค่า $14.5B จาก Samsung Electronics เมื่อวันที่ 8 ธ.ค.",
-               "headline":  "ดีล Samsung ซื้อเงินสด $267.35 หนุน MOD พุ่งแต่จำกัดอัพไซด์ระยะยาว",
+               "fundamental":  "Modexus Solutions กลายเป็นบริษัทผู้ผลิตระบบจัดการความร้อนแบบ Pure-play เต็มตัวหลังแยกธุรกิจ Performance Technologies ไปรวมกับ Gentherm เมื่อวันที่ 1 ตุลาคม 2026 และเปลี่ยนชื่อจาก Modine Manufacturing ในเดือนพฤศจิกายน 2026 ในไตรมาส 2 ปีงบประมาณ 2027 (สิ้นสุด 30 กันยายน 2026) รายได้กลุ่ม Data Centers พุ่งขึ้น 95% YoY เป็น 439.7 ล้านดอลลาร์ กลุ่ม Commercial HVAC เพิ่มขึ้น 23% เป็น 285.5 ล้านดอลลาร์ และยอดคำสั่งซื้อรายไตรมาสทะลุ 1 พันล้านดอลลาร์ ส่วนรายได้รวมอยู่ที่ 994.4 ล้านดอลลาร์ (รวมธุรกิจเดิมก่อนแยกตัว) พร้อมเป้าหมายทั้งปี FY2027 ที่ 3.1–3.2 พันล้านดอลลาร์ ในงาน Investor Day วันที่ 18 พฤศจิกายน 2026 บริษัทตั้งเป้ารายได้ Data Centers ที่ 4.5–6.5 พันล้านดอลลาร์ภายในปี FY2029 (โตเฉลี่ย 60–80% ต่อปี) หนุนด้วยสัญญาระยะยาว 4 พันล้านดอลลาร์ ก่อนที่ Samsung จะตกลงเข้าซื้อกิจการเมื่อวันที่ 8 ธันวาคม 2026 ในราคา 267.35 ดอลลาร์ต่อหุ้น (~1.45 หมื่นล้านดอลลาร์) เพื่อเสริมฐานธุรกิจทำความเย็น AI ในอเมริกาเหนือเคียงข้าง FläktGroup ในยุโรป",
+               "headline":  "ดีลเงินสด 267.35 ดอลลาร์จาก Samsung ตรึงราคา MOD ท่ามกลางแรงส่งดาต้าเซ็นเตอร์ AI",
                "news":  [
-                            "เมื่อวันที่ 8 ธันวาคม 2026 Samsung Electronics บรรลุข้อตกลงซื้อกิจการ Modexus Solutions ด้วยเงินสด $267.35 ต่อหุ้น (มูลค่าส่วนผู้ถือหุ้นราว $14.5B) โดยจะบริหารเป็นบริษัทย่อยอิสระในวิสคอนซินควบคู่กับ FläktGroup ในยุโรป คาดปิดดีลกลางปี 2027 ขึ้นอยู่กับมติผู้ถือหุ้นสองในสาม การอนุมัติ HSR และ CFIUS",
-                            "หลังประกาศดีล นักวิเคราะห์ UBS ปรับลดคำแนะนำ MOD จาก Buy เป็น Neutral พร้อมปรับราคาเป้าหมายเป็น $267.35 ตามราคาเสนอซื้อเงินสดของ Samsung สะท้อนการประเมินมูลค่าแบบ Merger Arbitrage",
-                            "ในงาน Investor Day วันที่ 18 พฤศจิกายน 2026 Modexus เปิดเป้ารายได้ธุรกิจต่อเนื่องปีงบ 2027 ที่ $3.1B–$3.2B (+50%–55% YoY) และ Adjusted EBITDA ที่ $470M–$500M พร้อมโครงการซื้อหุ้นคืน $500M และเป้า Data Center โตเฉลี่ย 60%–80% ต่อปี หนุนด้วยสัญญาไฮเปอร์สเกลเลอร์มูลค่า $4B",
-                            "เมื่อวันที่ 16 พฤศจิกายน 2026 ผู้ถือหุ้นอนุมัติเปลี่ยนชื่อบริษัทจาก Modine Manufacturing เป็น Modexus Solutions, Inc. (ใช้ชื่อย่อ NYSE: MOD เดิม) หลังแยกธุรกิจ Performance Technologies ไปรวมกับ Gentherm สำเร็จเมื่อวันที่ 1 ตุลาคม",
-                            "เมื่อวันที่ 3 พฤศจิกายน 2026 บริษัทเผยงบ Q2 ปีงบ 2027 ยอดขายรวมโต 35% YoY แตะ $994.4M โดยกลุ่ม Data Centers พุ่ง 95% สู่ $439.7M ยอดคำสั่งซื้อทะลุ $1B และเริ่มเดินสายผลิตชิลเลอร์ Airedale ที่โรงงานเท็กซัส แต่ Adjusted EPS ที่ $1.35 ต่ำกว่าคาดเล็กน้อยจากแรงกดดันต้นทุน"
+                            "เมื่อวันที่ 8 ธันวาคม 2026 Samsung Electronics ตกลงเข้าซื้อกิจการ Modexus Solutions ด้วยเงินสด 267.35 ดอลลาร์ต่อหุ้น (มูลค่าราว 1.45 หมื่นล้านดอลลาร์) นับเป็นดีลซื้อกิจการต่างประเทศใหญ่ที่สุดของเกาหลีใต้ คาดปิดดีลกลางปี 2027 หลังผ่านการอนุมัติจากผู้ถือหุ้นและหน่วยงานกำกับดูแล",
+                            "หลังประกาศดีล UBS ปรับลดคำแนะนำ MOD จาก Buy เป็น Neutral และ KeyBanc ลดจาก Overweight เป็น Sector Weight ทำให้นักวิเคราะห์ส่วนใหญ่หันมามองหุ้นในกรอบถือรอส่วนต่างควบรวม (merger arbitrage)",
+                            "เมื่อวันที่ 18 พฤศจิกายน 2026 บริษัทจัดงาน Analyst and Investor Day ตั้งเป้ารายได้กลุ่ม Data Centers ปี FY2029 ที่ 4.5–6.5 พันล้านดอลลาร์ (CAGR 60–80%) และอัตรากำไร EBITDA ที่ปรับปรุงแล้ว 22–24% หลังไตรมาส 2 ปี FY2027 โต 95% YoY เป็น 439.7 ล้านดอลลาร์",
+                            "ในเดือนพฤศจิกายน 2026 บริษัทเปลี่ยนชื่อจาก Modine Manufacturing เป็น Modexus Solutions ภายหลังเสร็จสิ้นการแยกธุรกิจ Performance Technologies และควบรวมแบบ Reverse Morris Trust กับ Gentherm เมื่อวันที่ 1 ตุลาคม 2026"
                         ],
-               "opportunity":  "โอกาสหลักในระยะสั้นคือส่วนต่าง Merger Arbitrage ราว $14.35 (+5.7%) ระหว่างราคาตลาด $253.00 กับราคาเสนอซื้อเงินสด $267.35 ของ Samsung จนถึงช่วงปิดดีลกลางปี 2027 นอกจากนี้ยังมีโอกาสเล็กน้อยหากเกิดผู้เสนอซื้อแข่งจากกลุ่มอุตสาหกรรมอื่น เนื่องจาก Data Center โตถึง 95% และมีสัญญา $4B สำหรับนักลงทุนโครงสร้างพื้นฐาน AI ระยะยาว ดีล $14.5B นี้ตอกย้ำความสำคัญของระบบทำความเย็น แต่จำเป็นต้องเตรียมแผนจัดสรรเงินลงทุนใหม่หลังดีลปิด",
-               "opportunityCheck":  "คะแนนโอกาสด้าน AI บนหน้าเว็บยังล้าสมัยเมื่อเทียบกับเหตุการณ์หลังวันที่ 1 ตุลาคมและ 8 ธันวาคม คะแนนสัดส่วนรายได้ AI ควรปรับขึ้นมาก เพราะการแยก Performance Technologies ทำให้ Data Centers ครองสัดส่วนเกินครึ่งของรายได้ต่อเนื่องปีงบ 2026 และพุ่งแตะ 61% ใน Q2 ปีงบ 2027 ด้านตำแหน่งการแข่งขันและอำนาจต่อรองจากคอขวดควรขยับขึ้นเล็กน้อยจากคำสั่งซื้อทะลุ $1B และสัญญาไฮเปอร์สเกลเลอร์ $4B ทว่าคะแนนความยืดหยุ่นต่อยอด (Optionality) ควรลดลงอย่างมาก เพราะดีลซื้อเงินสดของ Samsung ปิดโอกาสการเติบโตในฐานะหุ้นมหาชนระยะยาว",
+               "opportunity":  "สำหรับผู้ถือหุ้นเดิมที่พร้อมรอการพิจารณาอนุมัติจากหน่วยงานกำกับดูแล ส่วนต่าง 14.87 ดอลลาร์ระหว่างราคาตลาด 252.48 ดอลลาร์กับราคาเสนอซื้อเงินสดของ Samsung ที่ 267.35 ดอลลาร์ คิดเป็นผลตอบแทนส่วนต่าง (arbitrage spread) ราว 5.6% ก่อนกำหนดปิดดีลกลางปี 2027 โดยไม่มีเงื่อนไขการจัดหาเงินกู้ และในกรณีที่มีข้อเสนอแข่งขันหรือดีลไม่ผ่าน บริษัทก็ยังมีฐานความต้องการจากกลุ่มไฮเปอร์สเกลและสัญญาระยะยาว 4 พันล้านดอลลาร์รองรับ",
+               "opportunityCheck":  "คะแนนย่อย AI-opportunity บนหน้าเว็บดูล้าสมัยหลังการแยกธุรกิจเมื่อวันที่ 1 ตุลาคม 2026 และดีล Samsung เมื่อวันที่ 8 ธันวาคม 2026 คะแนนด้านสัดส่วนรายได้ควรปรับขึ้นชัดเจน เพราะการแยก Performance Technologies ดันสัดส่วน Data Centers จากราวหนึ่งในสามขึ้นเป็นเกินครึ่งหนึ่งของรายได้ FY2026 (ปรับใหม่) และแตะราว 61% ในไตรมาส 2 ปี FY2027 ส่วนตำแหน่งทางการตลาดและอำนาจคอขวดก็ควรถูกปรับขึ้นเล็กน้อยจากสัญญาระยะยาว 4 พันล้านดอลลาร์และมูลค่าดีล 1.45 หมื่นล้านดอลลาร์ อย่างไรก็ตาม คะแนนด้านทางเลือกเติบโต (optionality) ควรลดลงสำหรับผู้ถือหุ้นรายย่อย เพราะข้อเสนอซื้อเงินสดจำกัดอัพไซด์เมื่อดีลปิด",
                "pros":  [
-                            "Samsung เสนอซื้อกิจการด้วยเงินสด $267.35/หุ้น ($14.5B) เมื่อ 8 ธ.ค. ยืนยันศักยภาพระบบทำความเย็น AI และเป็นจุดอ้างอิงราคาที่ชัดเจน",
-                            "รายได้กลุ่ม Data Centers ใน Q2 ปีงบ 2027 พุ่ง 95% YoY แตะ $439.7M พร้อมยอดคำสั่งซื้อรายไตรมาสทะลุ $1B ครั้งแรก",
-                            "การแยกธุรกิจ Performance Technologies เมื่อ 1 ต.ค. ทำให้เป็นบริษัทระบบทำความเย็นเต็มตัว โดยคาดรายได้ธุรกิจต่อเนื่องปีงบ 2027 โต 50%–55% สู่ $3.1B–$3.2B",
-                            "สัญญาไฮเปอร์สเกลเลอร์ระยะยาวมูลค่า $4B และโรงงานชิลเลอร์ใหม่ในเท็กซัส หนุนเป้า Data Center ปีงบ 2027 โต 80%–90%"
+                            "ข้อเสนอซื้อเงินสดจาก Samsung ที่ 267.35 ดอลลาร์ต่อหุ้น (1.45 หมื่นล้านดอลลาร์) ช่วยหนุนกรอบราคาเหนือระดับปิด 252.48 ดอลลาร์ราว 5.6%",
+                            "รายได้ Data Centers ไตรมาส 2 ปี FY2027 โต 95% YoY แตะ 439.7 ล้านดอลลาร์ พร้อมยอดคำสั่งซื้อรายไตรมาสทะลุ 1 พันล้านดอลลาร์",
+                            "การแยกธุรกิจ Performance Technologies เมื่อ 1 ตุลาคม 2026 ทำให้ MOD เป็นหุ้น Pure-play ด้านระบบทำความเย็นดาต้าเซ็นเตอร์ AI และ HVAC เชิงพาณิชย์",
+                            "งาน Investor Day วันที่ 18 พฤศจิกายน 2026 ตั้งเป้ารายได้ Data Centers ปี FY2029 ที่ 4.5–6.5 พันล้านดอลลาร์ หนุนด้วยสัญญาระยะยาว 4 พันล้านดอลลาร์"
                         ],
                "risks":  [
-                             "ความเสี่ยงที่หน่วยงานความมั่นคงแห่งชาติสหรัฐฯ (CFIUS) หรือหน่วยงานป้องกันการผูกขาด (HSR) จะขวางหรือยืดระยะเวลาดีลต่างชาติเข้าซื้อโครงสร้างพื้นฐานทำความเย็น AI",
-                             "ความเสี่ยงหากผู้ถือหุ้น Modexus โหวตอนุมัติไม่ถึงเกณฑ์สองในสาม ซึ่งอาจทำให้ราคาหุ้นร่วงกลับสู่ระดับก่อนมีข่าวดีล",
-                             "แรงกดดันด้านต้นทุนวัตถุดิบและห่วงโซ่อุปทานที่เริ่มกดดันกำไรต่อหุ้นปรับปรุง ($1.35) ใน Q2 ปีงบ 2027 แม้ยอดขายจะเติบโตสูงมาก",
-                             "ความเสี่ยงด้านการนำเงินไปลงทุนต่อ (Reinvestment Risk) สำหรับนักลงทุนระยะยาวเมื่อหุ้น MOD ถูกซื้อคืนด้วยเงินสดและออกจากตลาดช่วงกลางปี 2027"
+                             "ความล่าช้าหรือการไม่อนุมัติจากหน่วยงานต่อต้านการผูกขาด (HSR), CFIUS หรือเสียงผู้ถือหุ้น 2 ใน 3 ก่อนเป้าหมายปิดดีลกลางปี 2027",
+                             "ความเสี่ยงขาลงกลับไปหาแนวรับ EMA 186–189 ดอลลาร์ หากดีล Samsung ล้มเหลว",
+                             "แรงกดดันต่ออัตรากำไรขั้นต้นและกระแสเงินสดจากการเร่งขยายโรงงานผลิตและภาษีศุลกากร",
+                             "อัพไซด์เหนือราคา 267.35 ดอลลาร์มีจำกัดมาก หากไม่มีผู้เสนอซื้อรายอื่นเข้ามาแข่งขัน"
                          ],
-               "summary":  "เมื่อวันที่ 8 ธันวาคม 2026 Samsung Electronics ตกลงเข้าซื้อกิจการ Modexus Solutions (เดิมชื่อ Modine Manufacturing) ด้วยเงินสด $267.35 ต่อหุ้น (ราว $14.5B) ดันราคา MOD พุ่งแตะ $253.00 ต่ำกว่าราคาเสนอซื้อ 5.4% รอปิดดีลช่วงกลางปี 2027 ดีลนี้ปิดฉากการปรับโครงสร้างครั้งใหญ่หลังแยกธุรกิจ Performance Technologies เมื่อ 1 ต.ค. และโชว์รายได้ Data Centers โต 95% YoY ($439.7M) ใน Q2 ปีงบ 2027 แม้คูเมืองด้าน AI จะได้รับการยืนยันชัดเจน แต่อัพไซด์ของผู้ถือหุ้นถูกจำกัดและต้องจับตาความเสี่ยงด้านการอนุมัติดีล",
-               "technical":  "MOD ปิดที่ $253.00 (+0.80%) เมื่อวันที่ 10 ธันวาคม 2026 หลังพุ่งทะยานรับข่าว Samsung เสนอซื้อเงินสดที่ $267.35 ราคาอยู่เหนือเส้นค่าเฉลี่ยเคลื่อนที่เอ็กซ์โพเนนเชียลทั้งสามเส้นอย่างมาก ทั้ง EMA 50 ($157.84), EMA 100 ($171.49) และ EMA 200 ($182.22) แต่ลำดับเส้นยังเรียงตัวแบบขาลง (EMA 50 ต่ำกว่า 100 และ 200) สะท้อนว่าข่าวดีลพลิกทิศทางราคาอย่างฉับพลันหลังอ่อนตัวมาก่อนหน้า โมเมนตัมตึงตัวมาก โดย MACD (12/26/9 เครื่องมือวัดโมเมนตัมตามเทรนด์) อยู่ที่ 22.28 เหนือเส้น Signal ที่ 8.42 (Histogram +13.86) ขณะที่ RSI 14 (ดัชนีวัดโมเมนตัม 0–100 หากเกิน 70 คือภาวะซื้อมากเกินไป) พุ่งสูงถึง 81.72 ราคายังทะลุกรอบบนของ Bollinger Bands (20/2 กรอบความผันผวนที่ $230.71 เส้นกลาง $153.23) อยู่ถึง $22.29 และอยู่ระดับ 70% ของกรอบรอบ 52 สัปดาห์ ($87.84–$323.25) ปริมาณซื้อขายหนาแน่น 8.97 ล้านหุ้น (1.87 เท่าของค่าเฉลี่ย 20 วันที่ 4.79 ล้านหุ้น) ยืนยันแรงเก็งกำไร Merger Arbitrage แนวต้านถูกจำกัดใกล้ $267.35 แนวรับระยะสั้นอยู่ที่ $230.71 และแนวรับหลักหากดีลล่มอยู่ที่ $182.22–$157.84"
+               "summary":  "Modexus Solutions (NYSE:MOD) ซึ่งเดิมคือ Modine Manufacturing ปิดที่ 252.48 ดอลลาร์เมื่อวันที่ 24 ธันวาคม 2026 หลัง Samsung Electronics ตกลงเข้าซื้อเมื่อวันที่ 8 ธันวาคม ในราคาเงินสด 267.35 ดอลลาร์ต่อหุ้น (ราว 1.45 หมื่นล้านดอลลาร์) ภายหลังการแยกธุรกิจ Performance Technologies เมื่อ 1 ตุลาคมและเปลี่ยนชื่อในเดือนพฤศจิกายน MOD กลายเป็นผู้เล่น Pure-play ด้านระบบทำความเย็นดาต้าเซ็นเตอร์ AI และ HVAC ที่รายได้กลุ่มดาต้าเซ็นเตอร์ไตรมาส 2 ปี FY2027 พุ่ง 95% YoY อย่างไรก็ตาม อัพไซด์ระยะสั้นถูกจำกัดด้วยราคาเสนอซื้อ ทำให้หุ้นเคลื่อนไหวแบบรอส่วนต่างควบรวมก่อนปิดดีลกลางปี 2027",
+               "technical":  "ณ วันที่ 24 ธันวาคม 2026 MOD ปิดที่ 252.48 ดอลลาร์ (-0.46%) โดยโครงสร้างแนวโน้มยังเป็นขาขึ้น (bullish) จากการเปิดกระโดดรับข่าวควบรวมในเดือนธันวาคม ราคาซื้อขายอยู่สูงกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอกซ์โพเนนเชียล (EMA — เส้นกรองแนวโน้มราคา) ทั้งสามเส้นมาก ได้แก่ EMA 50 ที่ 189.19 ดอลลาร์, EMA 100 ที่ 186.26 ดอลลาร์ และ EMA 200 ที่ 188.81 ดอลลาร์ โดย EMA 50 อยู่เหนือ EMA 200 เล็กน้อย ทำให้โซน 186–189 ดอลลาร์เป็นแนวรับหลักหากดีลสะดุด ด้านโมเมนตัม MACD (ตัววัดความแตกต่างระหว่างค่าเฉลี่ยเร็ว-ช้า) อยู่ที่ 29.61 สูงกว่าเส้นสัญญาณ 28.49 เล็กน้อย และมีฮิสโตแกรมบวกแคบที่ 1.12 บ่งชี้แรงส่งที่เริ่มชะลอตัว ขณะที่ RSI 14 (ดัชนีวัดแรงซื้อขาย 0–100; เกิน 70 คือซื้อมากเกินไป) อยู่ที่ 79.86 อยู่ในเขตตึงตัวชัดเจน ในกรอบ Bollinger Bands 20/2 (แถบวัดความผันผวน) ราคาอยู่ระหว่างเส้นกลาง 214.50 กับขอบบน 312.81 (ขอบล่าง 116.19) สะท้อนกรอบความผันผวนกว้างผิดปกติหลังข่าวดีล เมื่อเทียบกรอบ 52 สัปดาห์ (87.84–323.25 ดอลลาร์) ราคาอยู่สูงขึ้นมาราว 70% จากจุดต่ำสุด และต่ำกว่าแนวต้านราคาเสนอซื้อ Samsung ที่ 267.35 อยู่ 14.87 ดอลลาร์ ปริมาณซื้อขายอยู่ที่ 539,800 หุ้น หรือเพียง 0.12 เท่าของค่าเฉลี่ย 20 วัน (4,678,005 หุ้น) สะท้อนภาวะซื้อขายช่วงก่อนวันหยุดที่เงียบและถูกตรึงด้วยกลยุทธ์ arbitrage"
            },
     "sources":  [
                     {
                         "date":  "2026-12-08",
                         "publisher":  "Samsung Electronics Newsroom",
-                        "title":  "Samsung Electronics to Acquire Modexus Solutions, Expanding AI Data Center Cooling Solutions for Future Growth",
+                        "title":  "Samsung Electronics To Acquire Modexus Solutions, Expanding AI Data Center Cooling Solutions for Future Growth",
                         "url":  "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
                     },
                     {
+                        "date":  "2026-12-08",
+                        "publisher":  "PR Newswire / Modexus Solutions",
+                        "title":  "Modexus Solutions and Samsung Announce Definitive Agreement for Samsung to Acquire Modexus for $267.35 Per Share in Cash",
+                        "url":  "https://www.prnewswire.com/news-releases/modexus-solutions-and-samsung-announce-definitive-agreement-for-samsung-to-acquire-modexus-for-267-35-per-share-in-cash-302961163.html"
+                    },
+                    {
                         "date":  "2026-11-18",
-                        "publisher":  "Modexus Solutions (PR Newswire)",
-                        "title":  "Modexus Solutions Outlines Next Phase of Growth and Introduces New Long-Term Financial Targets at 2026 Investor Day",
-                        "url":  "https://www.prnewswire.com/news-releases/modexus-solutions-outlines-next-phase-of-growth-and-introduces-new-long-term-financial-targets-at-2026-investor-day-302309106.html"
-                    },
-                    {
-                        "date":  "2026-11-16",
-                        "publisher":  "Modexus Solutions (PR Newswire)",
-                        "title":  "Shareholders Approve Corporate Name Change to Modexus Solutions, Marking the Next Chapter as a Premier Diversified Thermal Management Company",
-                        "url":  "https://www.prnewswire.com/news-releases/shareholders-approve-corporate-name-change-to-modexus-solutions-marking-the-next-chapter-as-a-premier-diversified-thermal-management-company-302306782.html"
-                    },
-                    {
-                        "date":  "2026-11-03",
-                        "publisher":  "Modine Manufacturing (PR Newswire)",
-                        "title":  "Modine Reports Second Quarter Fiscal 2027 Results",
-                        "url":  "https://www.prnewswire.com/news-releases/modine-reports-second-quarter-fiscal-2027-results-302294473.html"
+                        "publisher":  "U.S. SEC EDGAR",
+                        "title":  "Modine Manufacturing / Modexus Solutions FY2026 10-K and Recast Segment Filings (CIK 0000067347)",
+                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0000067347"
                     }
                 ],
     "revenueMix":  {
-                       "fiscalYear":  "FY2026 (Recast Continuing Operations)",
+                       "fiscalYear":  "FY2026 (post-spin recast)",
                        "segments":  [
                                         {
                                             "ai":  "ai",
                                             "name":  "Data Centers",
-                                            "name_th":  "ศูนย์ข้อมูล (Data Centers)",
-                                            "pct":  52
+                                            "name_th":  "ดาต้าเซ็นเตอร์",
+                                            "pct":  53
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "Commercial HVAC",
-                                            "name_th":  "ระบบปรับอากาศเชิงพาณิชย์ (Commercial HVAC)",
-                                            "pct":  48
+                                            "name_th":  "ระบบ HVAC เชิงพาณิชย์",
+                                            "pct":  47
                                         }
                                     ],
-                       "source":  "https://www.prnewswire.com/news-releases/modexus-solutions-outlines-next-phase-of-growth-and-introduces-new-long-term-financial-targets-at-2026-investor-day-302309106.html"
+                       "source":  "https://www.sec.gov/edgar/browse/?CIK=0000067347"
                    }
 }

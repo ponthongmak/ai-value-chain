@@ -100,10 +100,18 @@ function Handle-Update($ctx) {
   $account = [string]$b.account; $model = [string]$b.model
   if ($account -and -not @($acc.profiles | Where-Object { $_.id -eq $account }).Count) { Send-Json $ctx @{ error = 'Unknown account' } 400; return }
   $opts = @(); if ($account) { $opts += @('-Account', $account) }; if ($model) { if ($model -notmatch '^[\w.\-:/]{1,80}$') { Send-Json $ctx @{ error = 'Bad model' } 400; return }; $opts += @('-Model', $model) }
-  $parts = @($b.parts | ForEach-Object { "$_" } | Where-Object { $_ -in 'figures', 'news', 'analysis', 'judge', 'profile' })
+  $parts = @($b.parts | ForEach-Object { "$_" } | Where-Object { $_ -in 'figures', 'news', 'analysis', 'judge', 'profile', 'criteria' })
+  # Colour criteria (one light research job per sector), only when asked for: scope all = every sector, sector = those.
+  $critKeys = @(if ($parts -contains 'criteria') { $ls = @((Get-LensMap).GetEnumerator() | ForEach-Object { $_.Value } | Select-Object -Unique | Sort-Object)
+    if ($scope -eq 'sector') { $ls = @($ls | Where-Object { $target -contains $_ }) }; $ls | ForEach-Object { "C-$_" } })
   $needJudges = $scope -notin 'figures', 'quick' -and (-not $parts.Count -or $parts -contains 'judge')
   $plan = Get-UpdatePlan -Scope $scope -Target $target -Parts $parts -Force:([bool]$b.force) -Judges $(if ($needJudges) { Get-ActiveJudgesCached } else { @() }) -Oldest ([int]$b.oldest)
   $view = ConvertTo-PlanView $plan
+  # Only judging was asked for and no chosen judge can run: say why instead of queueing nothing.
+  if ($parts.Count -eq 1 -and $parts[0] -eq 'judge' -and -not $b.dryRun -and -not @($plan.judge).Count -and -not @($plan.skipped).Count) {
+    $why = @(Get-Judges | Where-Object { Test-PanelOn $_ } | ForEach-Object { $n = Get-LimitNote $_.profile; if ($n) { $n } else { "$($_.model) is not signed in" } }) -join '; '
+    Send-Json $ctx @{ error = "No chosen judging model can run now: $why" } 409; return
+  }
   if ($b.dryRun) { Send-Json $ctx $view; return }
   if ($plan.costly -and -not $b.confirm) { Send-Json $ctx @{ error = "This update takes $(Format-Minutes $plan.totalMinutes) and many tokens. Confirm to start."; needConfirm = $true; plan = $view } 409; return }
 
@@ -118,7 +126,7 @@ function Handle-Update($ctx) {
     }
   }
   $judgeOpts = @{}; foreach ($j in @($plan.judge) + @($plan.profile)) { $judgeOpts[$j.key] = $j.args }   # judge and profile jobs carry their own arguments
-  foreach ($k in @($plan.news) + @($plan.analysis) + @($plan.judge | ForEach-Object { $_.key }) + @($plan.profile | ForEach-Object { $_.key })) {
+  foreach ($k in @($plan.news) + @($plan.analysis) + @($plan.judge | ForEach-Object { $_.key }) + @($plan.profile | ForEach-Object { $_.key }) + $critKeys) {
     $p = $Jobs[$k]
     if (($p -and -not $p.HasExited) -or $Queue.Contains($k)) { continue }   # already running or queued: keep its own options
     $who = if ($k -match '^[JP]-') { $null } else { try { Resolve-AiChoice $(if ($k -match '^L[1-7]$') { 'news' } else { 'analysis' }) $account $model } catch { $null } }
@@ -139,7 +147,7 @@ function Handle-UpdateInfo($ctx) {
     analysisAll = ConvertTo-PlanView (Get-UpdatePlan -Scope all -Parts analysis -Force)
     judgeAll = ConvertTo-PlanView (Get-UpdatePlan -Scope all -Parts judge -Force -Judges $judges)
     profileAll = ConvertTo-PlanView (Get-UpdatePlan -Scope all -Parts profile -Force)
-    profileSteps = @(Get-ProfileSteps | ForEach-Object { [ordered]@{ role = $_.role; model = $_.model } })
+    profileSteps = @((Get-PanelView).profileSteps); limits = (Get-LimitUntil)
     sectorSizes = $sizes
     jobMinutes = [ordered]@{ news = (& $min 'news'); analysis = (& $min 'analysis'); judge = (& $min 'judge'); profileStock = (& $min 'profile') }
     jobsAtOnce = $JobsAtOnce; judges = @($judges | ForEach-Object { $_.model }); oldestLimit = $CostlyLimit.analysis
@@ -148,7 +156,16 @@ function Handle-UpdateInfo($ctx) {
 }
 # Signed-in judges, cached for a minute (status checks run each CLI).
 $JudgeCache = @{ at = [datetime]::MinValue; data = @() }
-function Get-ActiveJudgesCached { if (((Get-Date) - $JudgeCache.at).TotalSeconds -gt 60) { $JudgeCache.data = @(Get-ActiveJudges); $JudgeCache.at = Get-Date }; return $JudgeCache.data }
+function Get-ActiveJudgesCached {
+  if (((Get-Date) - $JudgeCache.at).TotalSeconds -gt 60) { $JudgeCache.data = @(Get-ActiveJudges); $JudgeCache.at = Get-Date }
+  $lim = Get-AccountLimits   # read every time: a judge can run out of usage within the minute
+  return @($JudgeCache.data | Where-Object { -not $lim.ContainsKey([string]$_.profile) })
+}
+# The judging panel and profile steps as the page shows them: every member, on or off.
+function Get-PanelView {
+  @{ judges = @(Get-Judges | ForEach-Object { [ordered]@{ profile = $_.profile; model = $_.model; effort = $_.effort; weight = $_.weight; on = (Test-PanelOn $_) } })
+    profileSteps = @(Get-ProfileSteps | ForEach-Object { [ordered]@{ role = $_.role; profile = $_.profile; model = $_.model; effort = $_.effort; on = (Test-PanelOn $_) } }) }
+}
 # GET /api/accounts: profiles, status, models, task choices. POST: {action: save|add|remove|login|logout, ...}
 $StatusCache = @{ at = [datetime]::MinValue; data = $null }
 function Handle-Accounts($ctx) {
@@ -158,13 +175,28 @@ function Handle-Accounts($ctx) {
       $StatusCache.data = @{ status = @($acc.profiles | ForEach-Object { Get-ProfileStatus $_ }); models = @{ claude = Get-ProviderModels 'claude'; codex = Get-ProviderModels 'codex'; antigravity = Get-ProviderModels 'antigravity' } }
       $StatusCache.at = Get-Date
     }
-    Send-Json $ctx @{ profiles = $acc.profiles; tasks = $acc.tasks; judges = @(Get-Judges); status = $StatusCache.data.status; models = $StatusCache.data.models }; return
+    $pv = Get-PanelView
+    Send-Json $ctx @{ profiles = $acc.profiles; tasks = $acc.tasks; judges = @($pv.judges); profileSteps = @($pv.profileSteps); limits = (Get-LimitUntil); status = $StatusCache.data.status; models = $StatusCache.data.models }; return
   }
   $b = Read-Body $ctx
   switch ([string]$b.action) {
     'save' {
       foreach ($t in 'analysis', 'news', 'chat') { $c = $b.tasks.$t; if ($c -and @($acc.profiles | Where-Object { $_.id -eq $c.profile }).Count -and ([string]$c.model) -match '^[\w.\-:/]{0,80}$') { $acc.tasks.$t = [pscustomobject]@{ profile = [string]$c.profile; model = [string]$c.model } } }
       Save-Accounts $acc; Send-Json $ctx @{ ok = $true }
+    }
+    # Models of the judging panel and the profile steps: {judges|profileSteps: [{profile or role, model, on}]}; at least one stays on.
+    'savePanel' {
+      $pv = Get-PanelView
+      foreach ($set in 'judges', 'profileSteps') {
+        if (-not $b.PSObject.Properties[$set]) { continue }
+        $id = if ($set -eq 'judges') { 'profile' } else { 'role' }
+        $rows = @($pv[$set] | ForEach-Object { $cur = $_; $new = @($b.$set | Where-Object { $_.$id -eq $cur[$id] })[0]
+          if ($new) { if (([string]$new.model) -match '^[\w.\-:/]{1,80}$') { $cur.model = [string]$new.model }; $cur.on = [bool]$new.on }
+          [pscustomobject]$cur })
+        if (-not @($rows | Where-Object { $_.on }).Count) { Send-Json $ctx @{ error = 'Keep at least one model on.' } 400; return }
+        $acc | Add-Member -NotePropertyName $set -NotePropertyValue $rows -Force
+      }
+      Save-Accounts $acc; $JudgeCache.at = [datetime]::MinValue; Send-Json $ctx @{ ok = $true }
     }
     'add' {
       $prov = [string]$b.provider; $label = ([string]$b.label).Trim()
@@ -217,10 +249,11 @@ function Start-QueuedJobs {
     # Analyses and news switch to another signed-in account by themselves; a judge only uses its own account.
     $p = Get-JobProvider $t (Get-OptAccount $t) ''
     if ($t -match '^J-' -and $p -and $dead.ContainsKey($p)) { Write-JobStatus $t 'error' "$($SignInHint[$p]) sign-in expired: open AI accounts, $($SignInHint[$p]), Sign in. Then update again."; continue }
-    if ($t -match '^J-[a-z]+-(.+)$' -and ($note = Get-LimitNote $Matches[1])) { Write-JobStatus $t 'error' "$note; the other judges carry on. Score this sector again after that."; continue }
+    if ($t -match '^J-[a-z]+-(.+)$' -and ($note = Get-LimitNote $Matches[1])) { Write-JobStatus $t 'skipped' "$note; the other judges carry on. Score this sector again after that."; continue }
     Write-JobStatus $t 'running' 'Starting'
     if ($t -match '^J-') { $script = Join-Path $AiRoot 'tools\judge.ps1'; $jobArgs = @() }
     elseif ($t -match '^P-') { $script = Join-Path $AiRoot 'tools\profile.ps1'; $jobArgs = @() }
+    elseif ($t -match '^C-(\w+)$') { $script = Join-Path $AiRoot 'tools\criteria.ps1'; $jobArgs = @('-Sector', $Matches[1]) }
     elseif ($t -match '^L([1-7])$') { $script = Join-Path $AiRoot 'tools\news.ps1'; $jobArgs = @('-Layer', $Matches[1]) }
     else { $script = Join-Path $AiRoot 'tools\analyze.ps1'; $jobArgs = @('-Ticker', $t) }
     $jobArgs += @($JobOpts[$t] | Where-Object { $_ })

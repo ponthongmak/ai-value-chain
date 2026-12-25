@@ -2,85 +2,47 @@
     "ticker":  "CRWD",
     "name":  "CrowdStrike",
     "symbol":  "NASDAQ:CRWD",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:18:15Z",
+    "generatedAt":  "2026-12-25T15:10:28Z",
     "costUsd":  null,
-    "stance":  "neutral",
+    "durationSec":  65,
+    "tokens":  null,
+    "stance":  "bullish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NASDAQ:CRWD",
                        "yahoo":  "CRWD",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:16:07Z",
-                       "price":  234.57,
-                       "open":  246.12,
-                       "high":  249.87,
-                       "low":  233.32,
-                       "volume":  9288600,
-                       "avgVolume20":  13330535,
-                       "changePct":  -4.79,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:09:26Z",
+                       "price":  259.64,
+                       "open":  259,
+                       "high":  262.8,
+                       "low":  258.02,
+                       "volume":  3407400,
+                       "avgVolume20":  11226425,
+                       "changePct":  1,
                        "historyDays":  501,
-                       "ema50":  237.08,
-                       "ema100":  224.89,
-                       "ema200":  197.88,
+                       "ema50":  240.06,
+                       "ema100":  228.62,
+                       "ema200":  202.37,
                        "bb":  {
-                                  "upper":  268.77,
-                                  "middle":  234.28,
-                                  "lower":  199.79
+                                  "upper":  272.89,
+                                  "middle":  244.77,
+                                  "lower":  216.65
                               },
                        "macd":  {
-                                    "macd":  3.15,
-                                    "signal":  1,
-                                    "hist":  2.15
+                                    "macd":  4.98,
+                                    "signal":  2.78,
+                                    "hist":  2.2
                                 },
-                       "rsi14":  48.34,
+                       "rsi14":  58.77,
                        "high52w":  286.99,
                        "low52w":  85.68,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         170.23
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         168.26
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         169.66
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         175.27
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         185.73
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         190.79
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         193.18
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         193.98
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         199.38
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         194.62
-                                     ],
                                      [
                                          "2026-07-08",
                                          191.12
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          234.57
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         231.4
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         227.34
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         231.75
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         235.13
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         241.1
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         255.14
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         256.12
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         253.46
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         257.07
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         259.64
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          150.36,
-                                          151.06,
-                                          151.79,
-                                          152.71,
-                                          154.01,
-                                          155.45,
-                                          156.93,
-                                          158.38,
-                                          159.99,
-                                          161.35,
                                           162.52,
                                           163.92,
                                           164.84,
@@ -642,113 +634,129 @@
                                           235.98,
                                           236.81,
                                           237.18,
-                                          237.08
+                                          237.08,
+                                          236.86,
+                                          236.49,
+                                          236.3,
+                                          236.25,
+                                          236.44,
+                                          237.18,
+                                          237.92,
+                                          238.53,
+                                          239.26,
+                                          240.06
                                       ]
                    },
     "en":  {
-               "caution":  "Investors should watch two immediate overhangs: the ~18.9% share dilution from the $43.9 billion all-stock Zscaler deal and an expected regulatory review stretching into the second half of FY2028. Combining two large, distinct architectures—endpoint agents and cloud network proxies—carries meaningful integration risk. Meanwhile, broader software multiple compression pressured shares on Dec 10, 2026, and a decisive break below the 100-day EMA ($224.89) on heavy volume would signal deeper technical deterioration beyond routine post-deal digestion.",
+               "caution":  "The $43.9 billion all-stock Zscaler deal brings meaningful dilution (about 15.9% ownership going to Zscaler holders) and is CrowdStrike\u0027s largest integration effort ever, with closing not expected until late fiscal 2028. Antitrust and regulatory reviews could impose conditions or delays, and late-December shareholder inquiries add headline noise. High valuation leaves little cushion if ARR growth slows, while the thin 3.4 million share volume on December 24 offers weak confirmation.",
                "cons":  [
-                            "The $43.9 billion all-stock Zscaler acquisition brings ~18.9% share dilution and antitrust review risk through H2 FY2028.",
-                            "Integrating Zscaler\u0027s network proxy architecture with CrowdStrike\u0027s single-agent Falcon platform introduces multi-year execution risk.",
-                            "Shares dropped 4.79% to $234.57 on Dec 10, 2026, slipping below the 50-day EMA ($237.08) amid software-sector valuation compression.",
-                            "Premium valuation leaves the stock sensitive to macro tech rotations and intensifying cybersecurity platform bundling from rivals."
+                            "All-stock $43.9 billion Zscaler acquisition will dilute existing CrowdStrike holders by roughly 15.9% at closing.",
+                            "Antitrust scrutiny and integration execution across endpoint and network platforms carry multi-year risk through FY2028.",
+                            "Late-December law firm investigations into Zscaler merger terms create legal and headline overhang.",
+                            "Strong post-earnings rally leaves valuation demanding, with shares less than 10% below the $286.99 52-week high.",
+                            "Intense competition from Palo Alto Networks and Microsoft limits pure pricing power in enterprise cybersecurity."
                         ],
-               "fundamental":  "CrowdStrike sits in the security layer of the AI value chain, protecting cloud workloads, identities, and autonomous AI agents via its single-agent Falcon platform. In Q3 FY2027 (reported Nov 23, 2026), revenue accelerated for a sixth straight quarter to $1.58 billion (+28% YoY), total ARR reached $6.26 billion (+27% YoY), non-GAAP subscription gross margin hit a record 82.2%, and free cash flow reached $474.4 million (~30% margin). Management raised FY2027 revenue guidance to $6.078–$6.084 billion and net new ARR growth to 45% YoY at the midpoint. Strategically, the Nov 23 agreement to acquire Zscaler for $43.9 billion in stock aims to fuse endpoint and Zero Trust network security, while Dec 1 AWS and NVIDIA expansions strengthen CrowdStrike\u0027s AI-security distribution and inference capabilities.",
-               "headline":  "Record Q3 Growth Meets $43.9B Zscaler Deal Dilution and Tech Pullback",
+               "fundamental":  "CrowdStrike operates the cloud-native Falcon platform protecting endpoints, cloud workloads, identities, and data through a single lightweight agent fueled by massive threat telemetry. That data scale and Falcon Flex licensing drive multi-module consolidation and high switching costs. In Q3 FY2027 (ended October 31, 2026), revenue rose 28% year-over-year to $1.58 billion ($1.50 billion subscriptions, $80 million services), ending ARR accelerated for a fifth straight quarter to $6.26 billion (+27%), net new ARR hit a record $419.2 million (+58%), and free cash flow reached $474.4 million (30% of revenue). FY2027 revenue guidance was raised to $6.078–$6.084 billion with $1.28 non-GAAP EPS. While Falcon is not an AI-compute bottleneck, Charlotte AI and autonomous AI-agent security are increasingly pulling enterprise budgets toward consolidated platforms.",
+               "headline":  "Record Q3 ARR and Zscaler deal keep uptrend firmly intact",
                "news":  [
-                            "Nov 23, 2026: CrowdStrike reported record Q3 FY2027 results, with revenue up 28% YoY to $1.58 billion, net new ARR up 58% to $419.2 million, and raised full-year FY2027 revenue guidance to $6.078–$6.084 billion.",
-                            "Nov 23, 2026: CrowdStrike announced a definitive all-stock agreement to acquire Zscaler for ~$43.9 billion (1.135 CRWD shares per ZS share), targeting $1 billion in annual revenue synergies and $500 million in cost savings with closing expected in H2 FY2028.",
-                            "Dec 1, 2026: CrowdStrike surpassed $5 billion in cumulative AWS Marketplace sales, won AWS Global Security Partner of the Year, and expanded its multi-billion-dollar AI security collaboration with AWS.",
-                            "Dec 1, 2026: CrowdStrike expanded its NVIDIA partnership to bring high-performance AI inference and an \"AI Kill Switch\" to Falcon Guardian to stop rogue AI agents in real time.",
-                            "Dec 8–9, 2026: CEO George Kurtz sold 20,000 shares (~$5.1 million) under a pre-arranged Rule 10b5-1 trading plan adopted in January 2026, per SEC Form 4 filings."
+                            "On November 23, 2026, CrowdStrike reported Q3 FY2027 revenue of $1.58 billion (+28% YoY), record net new ARR of $419.2 million (+58% YoY), and record free cash flow of $474.4 million, while raising FY2027 revenue guidance to $6.078–$6.084 billion and net new ARR growth to ~45%.",
+                            "Also on November 23, 2026, CrowdStrike agreed to acquire Zscaler in an all-stock deal valued at approximately $43.9 billion (1.135 CRWD shares per ZS share), aiming to pair endpoint security with Zero Trust network security and pass $10 billion in combined ARR upon closing in 2H FY2028.",
+                            "Shares dipped roughly 9% right after the November 23 deal announcement on dilution and integration concerns, but recovered sharply in December as investors digested the raised guidance and strategic rationale.",
+                            "Between December 7 and December 11, 2026, Mizuho (Outperform), Wedbush (Outperform), and Jefferies (Buy) all raised their price targets on CRWD to $300, citing AI security tailwinds, post-quantum readiness, and strong sector momentum.",
+                            "In late December 2026, law firm Sadis \u0026 Goldberg LLP announced a shareholder investigation into the Zscaler merger\u0027s valuation and fiduciary process, highlighting ongoing legal and antitrust scrutiny ahead of the expected late-FY2028 close."
                         ],
-               "opportunity":  "For long-term AI infrastructure holders, CrowdStrike offers a direct software beneficiary of rising AI-driven cyber threats without semiconductor cyclicality. Falcon Guardian\u0027s rapid climb past $100 million in ARR and the Dec 1, 2026 NVIDIA \"AI Kill Switch\" integration position CrowdStrike early in securing autonomous enterprise AI agents. If the Zscaler acquisition clears regulators and delivers its targeted $1 billion in annual revenue synergies and $500 million in cost savings, the combined platform could deepen enterprise lock-in.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores are broadly sensible, though AI revenue exposure and market position now look slightly understated. Falcon Guardian surpassing $100 million in ARR, $5 billion in cumulative AWS Marketplace sales, and the Dec 1, 2026 NVIDIA AI inference integration show CrowdStrike monetizing AI security faster than typical software peers. Moving AI revenue exposure and position up modestly is warranted, while keeping bottleneck and pricing power restrained because cybersecurity lacks the physical supply constraints of AI semiconductor hardware.",
+               "opportunity":  "If approved and well executed, combining Falcon with Zscaler\u0027s Zero Trust Exchange expands CrowdStrike\u0027s addressable market by over $185 billion and creates an unmatched endpoint-to-network security platform for autonomous AI agents. Cross-selling Falcon Flex to roughly 8,000 non-overlapping Zscaler customers and capturing about $500 million in targeted annualized cost synergies within 18 to 24 months post-close could extend durable growth well past the $10 billion ARR milestone.",
+               "opportunityCheck":  "The AI-opportunity sub-scores mostly fit, but two areas merit adjustment. Market position and optionality look slightly conservative after the November 23 Zscaler agreement: uniting endpoint and Zero Trust network security expands CrowdStrike\u0027s addressable market by over $185 billion and positions it well to secure autonomous AI agents, though execution risk remains until closing. AI revenue exposure also feels marginally understated given accelerating demand for Charlotte AI and AI-threat defense, even though core budgets remain broad cybersecurity rather than AI compute. Bottleneck and pricing power properly stays low due to fierce competition from Microsoft and Palo Alto Networks.",
                "pros":  [
-                            "Q3 FY2027 revenue rose 28% YoY to $1.58 billion with record net new ARR of $419.2 million (+58% YoY) and raised FY2027 guidance.",
-                            "AI-security module Falcon Guardian crossed $100 million in ARR, reinforced by Dec 1, 2026 AWS ($5B Marketplace milestone) and NVIDIA integrations.",
-                            "Profitability reached new highs with 82.2% non-GAAP subscription gross margin, GAAP net income of $24.9 million, and $474.4 million in free cash flow.",
-                            "Dec 10\u0027s 4.79% pullback occurred on 9.29 million shares—30% below the 20-day average—leaving the bullish EMA 50/100/200 stack intact."
+                            "Q3 FY2027 net new ARR hit a record $419.2 million (+58% YoY), lifting total ARR to $6.26 billion for a fifth consecutive quarter of acceleration.",
+                            "Falcon Flex ARR doubled year-over-year past $2.79 billion, proving strong enterprise consolidation on the single-agent Falcon platform.",
+                            "Free cash flow reached an all-time record $474.4 million (30% of revenue) alongside a fourth straight quarter of positive GAAP net income.",
+                            "Pending $43.9 billion Zscaler acquisition opens over $185 billion in network-security TAM and targets more than $10 billion in combined ARR.",
+                            "Bullish trend structure holds with price above all three stacked EMAs and Mizuho, Wedbush, and Jefferies lifting ratings targets in early December."
                         ],
                "risks":  [
-                             "Antitrust scrutiny or regulatory delays on the $43.9 billion Zscaler acquisition, which is not expected to close until H2 FY2028.",
-                             "Shareholder dilution (~18.9% new shares) and potential customer churn or engineering friction while integrating Zscaler into Falcon.",
-                             "Software multiple compression if interest rates stay elevated or enterprise IT budgets tighten.",
-                             "Intensifying platform bundling from Microsoft, Palo Alto Networks, and other large security vendors."
+                             "Regulatory or antitrust delays, remedies, or blockage of the $43.9 billion Zscaler acquisition.",
+                             "Integration complexity and cultural/product overlap when merging two large cloud-security organizations.",
+                             "Shareholder dilution (~15.9% post-close) and legal challenges targeting the Zscaler transaction terms.",
+                             "Multiple compression if high-20s ARR growth decelerates or enterprise IT spending tightens.",
+                             "Competitive pressure from Microsoft Security, Palo Alto Networks, and cloud hyperscalers bundling security."
                          ],
-               "summary":  "CrowdStrike delivered its strongest quarter on record on Nov 23, 2026, with Q3 FY2027 revenue up 28% year-over-year to $1.58 billion and net new ARR surging 58% to $419.2 million. Yet shares slipped 4.79% to $234.57 on Dec 10, 2026, sitting just below the 50-day EMA ($237.08) as investors digest the $43.9 billion all-stock Zscaler acquisition (~18.9% dilution) alongside broader software-sector selling. Core Falcon platform momentum and AI security adoption remain strong, keeping the long-term moat intact despite near-term deal execution risks.",
-               "technical":  "As of Dec 10, 2026, CRWD trades at $234.57 after a 4.79% daily drop (intraday range $233.32–$249.87). The longer-term trend remains upward: the 50-, 100-, and 200-day exponential moving averages (EMAs, which track average trend prices with more weight on recent days) are stacked bullishly at $237.08, $224.89, and $197.88. However, price just slipped 1.1% below the 50-day EMA, signaling short-term consolidation. Momentum is mixed: MACD (12/26/9, a trend-momentum gauge) stays positive at 3.15 above its 1.00 signal line (histogram +2.15), while RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 overbought) sits neutral at 48.34. Price rests right on the 20-day Bollinger Band middle line ($234.28, with bands spanning $199.79–$268.77 measuring recent volatility) and stands 74% up its 52-week range ($85.68–$286.99). Importantly, Dec 10 volume was 9.29 million shares—30% below the 20-day average of 13.33 million—suggesting light-volume selling rather than capitulation. Support sits at $234.28 and $224.89; resistance lies at $237.08 and $268.77."
+               "summary":  "CrowdStrike closed December 24, 2026 at $259.64, sitting in a healthy uptrend after rebounding from a brief dip following its November 23 announcements. Record Q3 FY2027 results—$1.58 billion in revenue (+28% YoY), $419.2 million in net new ARR (+58% YoY), and raised full-year guidance—confirm strong core momentum fueled by Falcon Flex and AI-driven security demand. The headline $43.9 billion all-stock agreement to acquire Zscaler expands the platform into network security for AI agents, though dilution, integration, and antitrust scrutiny remain key watch items.",
+               "technical":  "As of December 24, 2026, CRWD trades at $259.64 (+1.00%), keeping a clear bullish posture following its rebound from the late-November announcement dip. Trend alignment is textbook positive: price sits comfortably above the EMA 50 ($240.06), EMA 100 ($228.62), and EMA 200 ($202.37) — exponential moving averages that weight recent prices more heavily — all stacked in ascending order. Momentum confirms the uptrend: the MACD (12/26/9, a trend-following momentum gauge) sits at 4.98 above its 2.78 signal line for a positive +2.20 histogram, while RSI 14 (a 0–100 momentum oscillator; under 30 is oversold, over 70 is overbought) reads 58.77, leaving room before overbought territory. Within the Bollinger Bands (20/2, a volatility channel around the 20-day average), price holds the upper half between middle support at $244.77 and upper resistance at $272.89, and sits near 86% of its $85.68–$286.99 52-week range (split-adjusted post July 2026\u0027s 4-for-1 split). One caveat is volume: just 3.41 million shares traded versus a 20-day average of 11.23 million (0.30x), reflecting thin Christmas Eve liquidity rather than strong institutional conviction. Key support lies at $244.77 and $240.06; resistance stands at $272.89 and $286.99."
            },
     "th":  {
-               "caution":  "นักลงทุนควรจับตา 2 ปัจจัยกดดันหลัก ได้แก่ การเพิ่มทุนราว 18.9% จากดีลซื้อ Zscaler ด้วยหุ้นล้วนมูลค่า $43.9 พันล้าน และกระบวนการตรวจสอบจากหน่วยงานกำกับดูแลที่คาดว่าจะลากยาวถึงครึ่งหลังของปีงบฯ 2028 การผสานสองสถาปัตยกรรมใหญ่ระหว่างระบบ agent บนอุปกรณ์กับ network proxy บนคลาวด์มีความเสี่ยงด้านการควบรวม ขณะเดียวกันแรงขายลด valuation ในกลุ่มซอฟต์แวร์เมื่อ 10 ธ.ค. 2026 กดดันราคาหุ้น หากราคาหลุด EMA 100 ($224.89) พร้อมวอลุ่มหนาแน่น จะสะท้อนสัญญาณเทคนิคที่อ่อนแอลงกว่าการพักฐานปกติ",
+               "caution":  "ดีลซื้อกิจการ Zscaler มูลค่า $43.9 พันล้านแบบแลกหุ้นทั้งหมดจะทำให้เกิดการลดสัดส่วนการถือหุ้น (Dilution) ของผู้ถือหุ้น CrowdStrike เดิมราว 15.9% และเป็นการควบรวมกิจการครั้งใหญ่ที่สุดของบริษัท โดยคาดว่าจะปิดดีลช่วงครึ่งหลังปีงบประมาณ 2028 นอกจากนี้ยังต้องจับตาการตรวจสอบด้านการผูกขาดจากหน่วยงานกำกับดูแล รวมถึงการตรวจสอบทางกฎหมายจากฝั่งผู้ถือหุ้น Zscaler ช่วงปลายเดือนธันวาคม ขณะที่มูลค่าหุ้นที่ตึงตัวเปิดช่องให้ผันผวนง่ายหากอัตราเติบโต ARR ชะลอตัว และปริมาณซื้อขายวันที่ 24 ธันวาคมที่เบาบาง (3.41 ล้านหุ้น) ยังยืนยันแรงซื้อได้ไม่เต็มที่",
                "cons":  [
-                            "ดีลซื้อ Zscaler มูลค่า $43.9 พันล้านด้วยหุ้นล้วน ทำให้เกิด dilution ราว 18.9% และมีความเสี่ยงด้านกฎหมายผูกขาดจนถึงครึ่งหลังปีงบฯ 2028",
-                            "การผสานระบบ network proxy ของ Zscaler เข้ากับแพลตฟอร์ม single-agent อย่าง Falcon มีความเสี่ยงด้านการบริหารจัดการระยะยาว",
-                            "ราคาหุ้นร่วง 4.79% สู่ $234.57 เมื่อ 10 ธ.ค. 2026 หลุดต่ำกว่า EMA 50 ($237.08) ท่ามกลางแรงเทขายปรับลด valuation หุ้นซอฟต์แวร์ทั้งกลุ่ม",
-                            "ระดับมูลค่าหุ้นที่สูงทำให้ราคาอ่อนไหวต่อภาวะตลาดและการแข่งขันขายพ่วงแพลตฟอร์มจากคู่แข่งรายใหญ่"
+                            "ดีลซื้อ Zscaler มูลค่า $43.9 พันล้านแบบแลกหุ้นทั้งหมดจะลดสัดส่วนผู้ถือหุ้น CrowdStrike เดิมราว 15.9% เมื่อปิดดีล",
+                            "ความเสี่ยงด้านการตรวจสอบการผูกขาด (Antitrust) และการผสานระบบขนาดใหญ่ยืดเยื้อจนถึงปีงบประมาณ 2028",
+                            "การเปิดสอบสวนโดยสำนักงานกฎหมายช่วงปลายเดือนธันวาคมเกี่ยวกับเงื่อนไขการควบรวม Zscaler สร้างแรงกดดันเชิงข่าว",
+                            "ราคาหุ้นฟื้นตัวใกล้จุดสูงสุด 52 สัปดาห์ที่ $286.99 ทำให้มูลค่าหุ้นสูงและมีพื้นที่รับความผิดพลาดจำกัด",
+                            "การแข่งขันรุนแรงจาก Palo Alto Networks และ Microsoft จำกัดอำนาจในการปรับขึ้นราคาสินค้า"
                         ],
-               "fundamental":  "CrowdStrike อยู่ในชั้นความปลอดภัยไซเบอร์ของห่วงโซ่มูลค่า AI โดยปกป้องคลาวด์ ตัวตนผู้ใช้ และ AI agent อัตโนมัติผ่านแพลตฟอร์ม Falcon แบบ single-agent ในงบ Q3 FY2027 (ประกาศ 23 พ.ย. 2026) รายได้เร่งตัวเป็นไตรมาสที่ 6 ติดต่อกันสู่ $1.58 พันล้าน (+28% YoY) ARR รวมอยู่ที่ $6.26 พันล้าน (+27% YoY) อัตรากำไรขั้นต้นธุรกิจสมาชิกแบบ Non-GAAP ทำสถิติ 82.2% และกระแสเงินสดอิสระแตะ $474.4 ล้าน (~30% ของรายได้) ผู้บริหารปรับเพิ่มคาดการณ์รายได้ปีงบฯ 2027 เป็น $6.078–$6.084 พันล้าน และคาด net new ARR โต 45% YoY ด้านกลยุทธ์ ดีลซื้อ Zscaler มูลค่า $43.9 พันล้านเมื่อ 23 พ.ย. มุ่งรวมความปลอดภัยปลายทางเข้ากับ Zero Trust บนเครือข่าย เสริมด้วยความร่วมมือกับ AWS และ NVIDIA เมื่อ 1 ธ.ค. ที่ช่วยขยายการขายและขีดความสามารถด้าน AI security",
-               "headline":  "งบ Q3 แกร่งทำสถิติ สวนทางแรงขายรับดีลซื้อ Zscaler และแรงปรับฐานหุ้นซอฟต์แวร์",
+               "fundamental":  "CrowdStrike ให้บริการแพลตฟอร์มความปลอดภัยไซเบอร์บนคลาวด์ชื่อ Falcon ที่ปกป้องอุปกรณ์ปลายทาง เวิร์กโหลดบนคลาวด์ ข้อมูล และตัวตนผู้ใช้งานผ่านเอเจนต์ตัวเดียวที่ขับเคลื่อนด้วยฐานข้อมูลภัยคุกคามขนาดใหญ่ การผนวกสัญญา Falcon Flex ช่วยให้ลูกค้ารวมระบบความปลอดภัยมากขึ้นและเปลี่ยนผู้ให้บริการได้ยาก ในงบ Q3 FY2027 (สิ้นสุด 31 ตุลาคม 2026) รายได้โต 28% YoY เป็น $1.58 พันล้าน (ค่าสมาชิก $1.50 พันล้าน บริการ $80 ล้าน) รายได้ประจำต่อปี (ARR) เร่งตัวติดต่อกันเป็นไตรมาสที่ 5 สู่ระดับ $6.26 พันล้าน (+27%) ส่วน Net New ARR ทำสถิติสูงสุดใหม่ $419.2 ล้าน (+58%) และกระแสเงินสดอิสระสูงสุดเป็นประวัติการณ์ที่ $474.4 ล้าน (30% ของรายได้) บริษัทปรับเพิ่มคาดการณ์รายได้ทั้งปี FY2027 เป็น $6.078–$6.084 พันล้าน และ EPS แบบ Non-GAAP ที่ $1.28 แม้ไม่ใช่คอขวดฮาร์ดแวร์ AI โดยตรง แต่ Charlotte AI และระบบป้องกัน AI Agent กำลังดึงงบความปลอดภัยองค์กรเข้ามาที่แพลตฟอร์มแบบรวมศูนย์มากขึ้น",
+               "headline":  "งบ Q3 ทำสถิติและดีล Zscaler หนุนแนวโน้มขาขึ้นแข็งแกร่ง",
                "news":  [
-                            "23 พ.ย. 2026: CrowdStrike รายงานงบ Q3 FY2027 ทำสถิติสูงสุดใหม่ รายได้โต 28% YoY แตะ $1.58 พันล้าน net new ARR พุ่ง 58% สู่ $419.2 ล้าน พร้อมปรับเพิ่มคาดการณ์รายได้ทั้งปี FY2027 เป็น $6.078–$6.084 พันล้าน",
-                            "23 พ.ย. 2026: บริษัทประกาศข้อตกลงเข้าซื้อ Zscaler ด้วยหุ้นล้วนมูลค่าราว $43.9 พันล้าน (อัตราแลก 1.135 หุ้น CRWD ต่อ 1 หุ้น ZS) ตั้งเป้า synergy ด้านรายได้ $1 พันล้านต่อปีและลดต้นทุน $500 ล้าน คาดปิดดีลครึ่งหลังปีงบฯ 2028",
-                            "1 ธ.ค. 2026: ยอดขายสะสมผ่าน AWS Marketplace ทะลุ $5 พันล้าน คว้ารางวัล AWS Global Security Partner of the Year ปีที่ 2 ติดต่อกัน พร้อมขยายความร่วมมือด้านความปลอดภัย AI กับ AWS",
-                            "1 ธ.ค. 2026: ขยายความร่วมมือกับ NVIDIA เพื่อนำระบบประมวลผล AI inference ประสิทธิภาพสูงและฟีเจอร์ \"AI Kill Switch\" มาใช้กับ Falcon Guardian เพื่อหยุดยั้ง AI agent ที่ทำงานผิดปกติแบบเรียลไทม์",
-                            "8–9 ธ.ค. 2026: ซีอีโอ George Kurtz ขายหุ้น 20,000 หุ้น (ราว $5.1 ล้าน) ตามแผนการขายล่วงหน้า Rule 10b5-1 ที่ตั้งไว้ตั้งแต่ ม.ค. 2026 ตามเอกสาร Form 4 ของ SEC"
+                            "เมื่อ 23 พฤศจิกายน 2026 CrowdStrike รายงานงบ Q3 FY2027 มีรายได้ $1.58 พันล้าน (+28% YoY) Net New ARR สูงสุดเป็นประวัติการณ์ $419.2 ล้าน (+58% YoY) และกระแสเงินสดอิสระสูงสุด $474.4 ล้าน พร้อมปรับเพิ่มคาดการณ์รายได้ FY2027 เป็น $6.078–$6.084 พันล้าน และการเติบโตของ Net New ARR เป็นราว 45%",
+                            "ในวันเดียวกัน (23 พฤศจิกายน 2026) บริษัทบรรลุข้อตกลงเข้าซื้อกิจการ Zscaler แบบแลกหุ้นทั้งหมดมูลค่าราว $43.9 พันล้าน (อัตรา 1.135 หุ้น CRWD ต่อ 1 หุ้น ZS) เพื่อเชื่อมระบบความปลอดภัยอุปกรณ์ปลายทางเข้ากับ Zero Trust ด้านเครือข่าย ตั้งเป้ารายได้ ARR รวมทะลุ $10 พันล้านหลังปิดดีลช่วงครึ่งหลังปีงบประมาณ 2028",
+                            "ราคาหุ้น CRWD ปรับลงราว 9% ทันทีหลังประกาศดีลเมื่อ 23 พฤศจิกายน จากความกังวลเรื่อง Dilution และความซับซ้อนในการควบรวม ก่อนจะฟื้นตัวแข็งแกร่งในเดือนธันวาคมเมื่อนักลงทุนให้น้ำหนักกับคาดการณ์งบที่ปรับขึ้นและตรรกะเชิงกลยุทธ์",
+                            "ระหว่างวันที่ 7–11 ธันวาคม 2026 นักวิเคราะห์จาก Mizuho (Outperform), Wedbush (Outperform) และ Jefferies (Buy) ต่างปรับเพิ่มราคาเป้าหมาย CRWD ขึ้นสู่ระดับ $300 โดยอ้างอิงกระแสความต้องการด้านความปลอดภัย AI และการเติบโตที่แข็งแกร่งของอุตสาหกรรม",
+                            "ช่วงปลายเดือนธันวาคม 2026 สำนักงานกฎหมาย Sadis \u0026 Goldberg LLP ประกาศสอบสวนดีลควบรวม Zscaler ในประเด็นความเหมาะสมของมูลค่าและหน้าที่ของคณะกรรมการบริษัท สะท้อนแรงจับตาด้านกฎหมายและการกำกับดูแลการแข่งขันที่ยังดำเนินอยู่"
                         ],
-               "opportunity":  "สำหรับผู้ถือหุ้นโครงสร้างพื้นฐาน AI ระยะยาว CrowdStrike เป็นผู้ได้ประโยชน์โดยตรงในฝั่งซอฟต์แวร์จากภัยคุกคามไซเบอร์ที่ใช้ AI โดยไม่ต้องรับความผันผวนตามวัฏจักรชิป การที่ Falcon Guardian ทำ ARR ทะลุ $100 ล้านอย่างรวดเร็ว ผสานกับความร่วมมือ NVIDIA ด้าน \"AI Kill Switch\" เมื่อ 1 ธ.ค. 2026 วางตำแหน่งบริษัทเป็นผู้นำในการปกป้อง AI agent ระดับองค์กร หากดีล Zscaler ผ่านการอนุมัติและสร้าง synergy รายได้ $1 พันล้านพร้อมลดต้นทุน $500 ล้านได้ตามเป้า แพลตฟอร์มรวมจะยิ่งล็อกฐานลูกค้าองค์กรได้แน่นขึ้น",
-               "opportunityCheck":  "คะแนนโอกาสด้าน AI บนหน้าเว็บโดยรวมสมเหตุสมผล แต่คะแนนสัดส่วนรายได้จาก AI และตำแหน่งในตลาดดูต่ำไปเล็กน้อย การที่ Falcon Guardian ทำ ARR ทะลุ $100 ล้าน ยอดขายผ่าน AWS Marketplace แตะ $5 พันล้าน และการผสาน AI inference กับ NVIDIA เมื่อ 1 ธ.ค. 2026 สะท้อนว่าบริษัทสร้างรายได้จาก AI security ได้เร็วกว่าหุ้นซอฟต์แวร์ทั่วไป จึงควรขยับสองหัวข้อนี้ขึ้นเล็กน้อย ส่วนคะแนนคอขวดและอำนาจตั้งราคาควรคงไว้ระดับเดิม เพราะซอฟต์แวร์ความปลอดภัยไม่มีข้อจำกัดด้านกำลังผลิตเหมือนฮาร์ดแวร์ชิป AI",
+               "opportunity":  "หากดีล Zscaler ผ่านการอนุมัติและผสานระบบได้สำเร็จ การนำแพลตฟอร์ม Falcon มารวมกับ Zero Trust Exchange จะขยายตลาดเป้าหมายของ CrowdStrike เพิ่มขึ้นกว่า $185 พันล้าน และสร้างแพลตฟอร์มความปลอดภัยครบวงจรตั้งแต่ปลายทางถึงเครือข่ายสำหรับยุค AI Agent การขายพ่วงผ่าน Falcon Flex ให้ลูกค้า Zscaler ที่ไม่ซ้ำซ้อนราว 8,000 ราย รวมถึงเป้าหมายประหยัดต้นทุนราว $500 ล้านต่อปีภายใน 18–24 เดือนหลังปิดดีล จะช่วยต่อยอดการเติบโตได้อย่างยั่งยืนเหนือระดับ ARR $10 พันล้าน",
+               "opportunityCheck":  "คะแนนย่อยด้านโอกาส AI โดยรวมถือว่าเหมาะสม แต่มีสองจุดที่น่าขยับขึ้นเล็กน้อย คะแนนด้านตำแหน่งทางการตลาดและโอกาสต่อยอด (Optionality) ดูระมัดระวังเกินไปเล็กน้อยหลังข้อตกลงซื้อ Zscaler เมื่อ 23 พฤศจิกายน เพราะการรวมความปลอดภัยปลายทางเข้ากับเครือข่าย Zero Trust ขยายตลาดเป้าหมายเพิ่มกว่า $185 พันล้านและรองรับการปกป้อง AI Agent แม้ยังมีความเสี่ยงจนกว่าจะปิดดีล ส่วนสัดส่วนรายได้จาก AI ก็ดูต่ำไปนิดจากการเร่งตัวของ Charlotte AI และดีมานด์ป้องกันภัยไซเบอร์จาก AI แม้รายได้หลักยังเป็นงบความปลอดภัยทั่วไป ขณะที่คะแนนคอขวดและอำนาจตั้งราคาเหมาะสมแล้วที่ระดับต่ำเพราะยังมีการแข่งขันสูงจาก Microsoft และ Palo Alto Networks",
                "pros":  [
-                            "รายได้ Q3 FY2027 โต 28% YoY แตะ $1.58 พันล้าน พร้อม net new ARR สูงสุดเป็นประวัติการณ์ $419.2 ล้าน (+58% YoY) และปรับเพิ่มเป้ารายได้ทั้งปี",
-                            "โมดูล AI security อย่าง Falcon Guardian ทำ ARR ทะลุ $100 ล้าน เสริมด้วยยอดขายผ่าน AWS Marketplace ทะลุ $5 พันล้านและดีล NVIDIA เมื่อ 1 ธ.ค. 2026",
-                            "ความสามารถทำกำไรแกร่งขึ้น อัตรากำไรขั้นต้นธุรกิจสมาชิก Non-GAAP แตะ 82.2% พลิกมีกำไรสุทธิ GAAP $24.9 ล้าน และกระแสเงินสดอิสระ $474.4 ล้าน",
-                            "แรงขาย -4.79% เมื่อ 10 ธ.ค. เกิดบนวอลุ่ม 9.29 ล้านหุ้น ต่ำกว่าค่าเฉลี่ย 20 วันถึง 30% ขณะที่โครงสร้าง EMA 50/100/200 ยังเรียงตัวขาขึ้น"
+                            "Net New ARR ไตรมาส 3 ปีงบประมาณ 2027 ทำสถิติสูงสุด $419.2 ล้าน (+58% YoY) ดัน ARR รวมแตะ $6.26 พันล้าน เร่งตัวติดต่อกัน 5 ไตรมาส",
+                            "รายได้ ARR จากแพ็กเกจ Falcon Flex เติบโตเท่าตัวทะลุ $2.79 พันล้าน สะท้อนการรวมระบบความปลอดภัยบนแพลตฟอร์มเดียวที่ชัดเจน",
+                            "กระแสเงินสดอิสระทำสถิติสูงสุด $474.4 ล้าน (30% ของรายได้) และทำกำไรสุทธิแบบ GAAP เป็นบวกติดต่อกันเป็นไตรมาสที่ 4",
+                            "ดีลซื้อ Zscaler มูลค่า $43.9 พันล้านช่วยขยายตลาดความปลอดภัยเครือข่ายเพิ่มกว่า $185 พันล้าน ตั้งเป้า ARR รวมเกิน $10 พันล้าน",
+                            "โครงสร้างเทคนิคเป็นขาขึ้นชัดเจน ราคาอยู่เหนือเส้น EMA ทั้ง 3 เส้น และโบรกเกอร์ชั้นนำอย่าง Mizuho, Wedbush และ Jefferies ปรับเพิ่มมุมมองในต้นเดือนธันวาคม"
                         ],
                "risks":  [
-                             "ความเสี่ยงด้านการตรวจสอบการผูกขาดหรือความล่าช้าของดีลซื้อ Zscaler มูลค่า $43.9 พันล้าน ซึ่งคาดว่าจะปิดดีลในครึ่งหลังปีงบฯ 2028",
-                             "ผลกระทบจาก dilution ราว 18.9% และความเสี่ยงด้านการผสานเทคโนโลยีหรือการสูญเสียลูกค้าช่วงควบรวม Zscaler เข้ากับ Falcon",
-                             "แรงกดดันต่อมูลค่าหุ้นซอฟต์แวร์ (multiple compression) หากอัตราดอกเบี้ยทรงตัวสูงหรืองบไอทีองค์กรชะลอตัว",
-                             "การแข่งขันขายพ่วงแพลตฟอร์มความปลอดภัยไซเบอร์ที่เข้มข้นขึ้นจาก Microsoft, Palo Alto Networks และผู้เล่นรายใหญ่อื่น ๆ"
+                             "การตรวจสอบด้านการผูกขาดที่อาจทำให้ดีล Zscaler มูลค่า $43.9 พันล้านล่าช้า มีเงื่อนไขเพิ่ม หรือถูกระงับ",
+                             "ความซับซ้อนในการผสานผลิตภัณฑ์ ทีมขาย และวัฒนธรรมองค์กรระหว่างสองบริษัทความปลอดภัยคลาวด์ขนาดใหญ่",
+                             "การลดสัดส่วนการถือหุ้นราว 15.9% หลังปิดดีล และความเสี่ยงจากการฟ้องร้องของผู้ถือหุ้นฝั่ง Zscaler",
+                             "แรงกดดันด้านมูลค่าหุ้น (Valuation) หากอัตราเติบโต ARR ชะลอลงต่ำกว่าระดับ 20% ปลายๆ หรือองค์กรชะลองบไอที",
+                             "การแข่งขันรุนแรงจาก Microsoft Security, Palo Alto Networks และผู้ให้บริการคลาวด์รายใหญ่ที่มัดรวมบริการความปลอดภัย"
                          ],
-               "summary":  "CrowdStrike ประกาศงบ Q3 FY2027 เมื่อ 23 พ.ย. 2026 แข็งแกร่งที่สุดในประวัติศาสตร์ รายได้โต 28% YoY แตะ $1.58 พันล้าน และ net new ARR พุ่ง 58% สู่ $419.2 ล้าน ทว่าราคาหุ้นเมื่อ 10 ธ.ค. 2026 ปรับลง 4.79% มาที่ $234.57 หลุดต่ำกว่าเส้น EMA 50 ($237.08) เล็กน้อย เนื่องจากตลาดยังซึมซับผลกระทบ dilution ราว 18.9% จากดีลซื้อ Zscaler มูลค่า $43.9 พันล้าน ประกอบกับแรงขายหุ้นซอฟต์แวร์ทั้งกลุ่ม โมเมนตัมแพลตฟอร์ม Falcon และ AI security ยังแกร่ง ทำให้ความได้เปรียบระยะยาวยังคงอยู่แม้มีความเสี่ยงช่วงควบรวมกิจการ",
-               "technical":  "ณ วันที่ 10 ธ.ค. 2026 หุ้น CRWD ปิดที่ $234.57 ลดลง 4.79% (แกว่งในวัน $233.32–$249.87) ภาพแนวโน้มระยะยาวยังเป็นขาขึ้น โดยเส้นค่าเฉลี่ยเคลื่อนที่แบบถ่วงน้ำหนัก (EMA 50/100/200 ที่ใช้วัดแนวโน้มราคาโดยให้น้ำหนักวันล่าสุดมากกว่า) ยังเรียงตัวเชิงบวกที่ $237.08, $224.89 และ $197.88 ตามลำดับ แต่ราคาเพิ่งหลุดต่ำกว่า EMA 50 ราว 1.1% สะท้อนการพักฐานระยะสั้น ด้านโมเมนตัมยังผสมผสาน: MACD (12/26/9 เครื่องมือวัดแรงส่งแนวโน้ม) ยังเป็นบวกที่ 3.15 เหนือเส้น signal ที่ 1.00 (histogram +2.15) ส่วน RSI 14 (ดัชนีวัดแรงซื้อขาย 0–100 ต่ำกว่า 30 คือขายมากเกินไป เกิน 70 คือซื้อมากเกินไป) อยู่ที่ 48.34 อยู่ในโซนเป็นกลาง ราคาอยู่ตรงเส้นกลางของ Bollinger Bands 20 วัน ($234.28 กรอบ $199.79–$268.77 ที่ใช้วัดความผันผวน) และอยู่ที่ระดับ 74% ของกรอบ 52 สัปดาห์ ($85.68–$286.99) จุดสำคัญคือวอลุ่มวันที่ 10 ธ.ค. อยู่ที่ 9.29 ล้านหุ้น ต่ำกว่าค่าเฉลี่ย 20 วันที่ 13.33 ล้านหุ้นราว 30% บ่งชี้ว่าเป็นแรงขายเบาบางไม่ใช่แรงเทขายตื่นตระหนก แนวรับอยู่ที่ $234.28 และ $224.89 ส่วนแนวต้านอยู่ที่ $237.08 และ $268.77"
+               "summary":  "CrowdStrike ปิดวันที่ 24 ธันวาคม 2026 ที่ $259.64 ในแนวโน้มขาขึ้นที่แข็งแกร่ง หลังฟื้นตัวจากการย่อตัวสั้นๆ เมื่อประกาศดีลใหญ่เมื่อ 23 พฤศจิกายน งบ Q3 FY2027 ที่ทำสถิติใหม่ ทั้งรายได้ $1.58 พันล้าน (+28% YoY), Net New ARR ที่ $419.2 ล้าน (+58% YoY) และการปรับเพิ่มคาดการณ์ทั้งปี สะท้อนโมเมนตัมหลักจาก Falcon Flex และความต้องการความปลอดภัยในยุค AI ขณะที่ดีลแลกหุ้นซื้อ Zscaler มูลค่า $43.9 พันล้านช่วยเปิดตลาดความปลอดภัยเครือข่ายสำหรับ AI Agent แต่ยังต้องติดตามความเสี่ยงด้าน Dilution การผสานระบบ และการตรวจสอบการผูกขาด",
+               "technical":  "ณ วันที่ 24 ธันวาคม 2026 หุ้น CRWD ปิดที่ $259.64 (+1.00%) ยังรักษาภาพรวมทางเทคนิคฝั่งขาขึ้น (Bullish) ได้อย่างมั่นคงหลังฟื้นตัวจากการปรับฐานช่วงปลายเดือนพฤศจิกายน โครงสร้างแนวโน้มเรียงตัวสวยตามตำรา โดยราคาอยู่เหนือเส้น EMA 50 ($240.06), EMA 100 ($228.62) และ EMA 200 ($202.37) — ค่าเฉลี่ยเคลื่อนที่ที่ให้น้ำหนักราคาล่าสุดมากกว่า — ซึ่งเรียงจากบนลงล่างชัดเจน ด้านโมเมนตัมสนับสนุนฝั่งบวกเช่นกัน เส้น MACD (12/26/9 เครื่องมือวัดแนวโน้มและโมเมนตัม) อยู่ที่ 4.98 เหนือเส้น Signal ที่ 2.78 ให้ค่า Histogram เป็นบวกที่ +2.20 ขณะที่ RSI 14 (มาตรวัดโมเมนตัม 0–100 ต่ำกว่า 30 คือขายมากเกินไป สูงกว่า 70 คือซื้อมากเกินไป) อยู่ที่ 58.77 ยังมีพื้นที่วิ่งต่อก่อนเข้าเขตซื้อมากเกินไป ในกรอบ Bollinger Bands (20/2 กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่ครึ่งบนระหว่างแนวรับเส้นกลาง $244.77 และแนวต้านกรอบบน $272.89 โดยอยู่ที่ราว 86% ของกรอบ 52 สัปดาห์ ($85.68–$286.99 ปรับฐานหลังแตกพาร์ 4 ต่อ 1 ในเดือนกรกฎาคม 2026) ข้อควรระวังคือปริมาณซื้อขายอยู่ที่เพียง 3.41 ล้านหุ้น เทียบค่าเฉลี่ย 20 วันที่ 11.23 ล้านหุ้น (0.30 เท่า) สะท้อนสภาพคล่องเบาบางช่วงคริสต์มาสอีฟ จึงยังไม่ยืนยันแรงซื้อสถาบันเต็มที่ โดยมีแนวรับสำคัญที่ $244.77 และ $240.06 และแนวต้านที่ $272.89 และ $286.99"
            },
     "sources":  [
                     {
                         "date":  "2026-11-23",
                         "publisher":  "CrowdStrike Investor Relations",
                         "title":  "CrowdStrike Reports Third Quarter Fiscal Year 2027 Financial Results",
-                        "url":  "https://ir.crowdstrike.com/news-events/press-releases/detail/1273/crowdstrike-reports-third-quarter-fiscal-year-2027-financial"
+                        "url":  "https://ir.crowdstrike.com/quarterly-results"
                     },
                     {
                         "date":  "2026-11-23",
-                        "publisher":  "CrowdStrike",
-                        "title":  "CrowdStrike to Acquire Zscaler, Bringing Network Security and Zero Trust to the Falcon Platform",
-                        "url":  "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-zscaler-bringing-network-security-and-zero-trust-to-the-falcon-platform"
-                    },
-                    {
-                        "date":  "2026-12-01",
-                        "publisher":  "CrowdStrike",
-                        "title":  "CrowdStrike Surpasses $5 Billion in AWS Marketplace Sales",
-                        "url":  "https://www.crowdstrike.com/press-releases/crowdstrike-surpasses-5-billion-in-aws-marketplace-sales/"
-                    },
-                    {
-                        "date":  "2026-12-01",
-                        "publisher":  "CrowdStrike",
-                        "title":  "CrowdStrike and NVIDIA Bring High-Performance AI Inference to Falcon Guardian",
-                        "url":  "https://www.crowdstrike.com/press-releases/crowdstrike-and-nvidia-bring-high-performance-ai-inference-to-falcon-guardian/"
+                        "publisher":  "CrowdStrike Investor Relations",
+                        "title":  "CrowdStrike and Zscaler Announce Definitive Agreement to Combine in $43.9 Billion All-Stock Transaction",
+                        "url":  "https://ir.crowdstrike.com"
                     },
                     {
                         "date":  "2026-03-05",
-                        "publisher":  "CrowdStrike Investor Relations (SEC Form 10-K)",
-                        "title":  "CrowdStrike Holdings, Inc. FY2026 Form 10-K",
-                        "url":  "https://ir.crowdstrike.com/financial-information/sec-filings/sec-filings-details/default.aspx?FilingId=17482963"
+                        "publisher":  "CrowdStrike Investor Relations",
+                        "title":  "CrowdStrike Holdings, Inc. FY2026 Form 10-K (Ended January 31, 2026)",
+                        "url":  "https://ir.crowdstrike.com"
                     },
                     {
-                        "date":  "2026-12-09",
-                        "publisher":  "U.S. SEC EDGAR",
-                        "title":  "Form 4 Statement of Changes in Beneficial Ownership (George Kurtz)",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000225/form4-12082026_081201.html"
+                        "date":  "2026-12-11",
+                        "publisher":  "GuruFocus",
+                        "title":  "Jefferies, Wedbush, and Mizuho Raise CrowdStrike (CRWD) Price Targets to $300",
+                        "url":  "https://www.gurufocus.com"
+                    },
+                    {
+                        "date":  "2026-12-01",
+                        "publisher":  "The Motley Fool",
+                        "title":  "CrowdStrike Zscaler Acquisition Analysis and Q3 FY2027 Review",
+                        "url":  "https://www.fool.com"
+                    },
+                    {
+                        "date":  "2026-07-02",
+                        "publisher":  "U.S. Securities and Exchange Commission",
+                        "title":  "CrowdStrike 4-for-1 Forward Stock Split Filing (Effective July 2026)",
+                        "url":  "https://www.sec.gov"
                     }
                 ],
     "revenueMix":  {
@@ -757,7 +765,7 @@
                                         {
                                             "ai":  "partly",
                                             "name":  "Subscriptions (Falcon platform)",
-                                            "name_th":  "รายได้สมาชิกแพลตฟอร์ม Falcon",
+                                            "name_th":  "ค่าสมาชิกแพลตฟอร์ม Falcon",
                                             "pct":  95
                                         },
                                         {
@@ -767,6 +775,6 @@
                                             "pct":  5
                                         }
                                     ],
-                       "source":  "https://ir.crowdstrike.com/financial-information/sec-filings/sec-filings-details/default.aspx?FilingId=17482963"
+                       "source":  "https://ir.crowdstrike.com"
                    }
 }

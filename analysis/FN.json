@@ -2,85 +2,47 @@
     "ticker":  "FN",
     "name":  "Fabrinet",
     "symbol":  "NYSE:FN",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:07:39Z",
+    "generatedAt":  "2026-12-25T15:31:34Z",
     "costUsd":  null,
+    "durationSec":  77,
+    "tokens":  null,
     "stance":  "bearish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NYSE:FN",
                        "yahoo":  "FN",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:05:13Z",
-                       "price":  325.8,
-                       "open":  328.04,
-                       "high":  338.22,
-                       "low":  322.44,
-                       "volume":  813000,
-                       "avgVolume20":  1015775,
-                       "changePct":  -3.2,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:30:20Z",
+                       "price":  348.47,
+                       "open":  352.36,
+                       "high":  354.29,
+                       "low":  347.4,
+                       "volume":  222800,
+                       "avgVolume20":  893970,
+                       "changePct":  -1.61,
                        "historyDays":  501,
-                       "ema50":  354.23,
-                       "ema100":  398.85,
-                       "ema200":  435.67,
+                       "ema50":  354.68,
+                       "ema100":  390.92,
+                       "ema200":  427.77,
                        "bb":  {
-                                  "upper":  366.01,
-                                  "middle":  322.56,
-                                  "lower":  279.12
+                                  "upper":  392.36,
+                                  "middle":  343.18,
+                                  "lower":  294
                               },
                        "macd":  {
-                                    "macd":  -5.91,
-                                    "signal":  -8.85,
-                                    "hist":  2.94
+                                    "macd":  6.28,
+                                    "signal":  3.35,
+                                    "hist":  2.93
                                 },
-                       "rsi14":  48.39,
+                       "rsi14":  50.69,
                        "high52w":  748.89,
                        "low52w":  264.25,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         583.55
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         568.17
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         567.79
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         524.79
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         528.23
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         562.08
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         547.18
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         499.61
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         500.75
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         468.48
-                                     ],
                                      [
                                          "2026-07-08",
                                          480.07
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          325.8
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         332.9
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         315.9
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         326.59
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         361.38
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         393.01
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         387.4
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         375
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         350.93
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         354.17
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         348.47
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          630.56,
-                                          628.11,
-                                          625.74,
-                                          621.79,
-                                          618.12,
-                                          615.92,
-                                          613.22,
-                                          608.77,
-                                          604.53,
-                                          599.2,
                                           594.52,
                                           590.14,
                                           585.48,
@@ -642,97 +634,117 @@
                                           357.98,
                                           356.16,
                                           355.39,
-                                          354.23
+                                          354.23,
+                                          353.39,
+                                          351.92,
+                                          350.93,
+                                          351.34,
+                                          352.97,
+                                          354.32,
+                                          355.13,
+                                          354.97,
+                                          354.94,
+                                          354.68
                                       ]
                    },
     "en":  {
-               "caution":  "Despite accelerating revenue, FN sits in a steep technical downtrend below all major moving averages, reflecting broader AI hardware multiple compression. Heavy capital spending for Building 10 and planned Building 11 in Thailand pressures near-term free cash flow, while the November 19, 2026 U.S. BIS interim final rule adds destination-based licensing oversight to Fabrinet\u0027s primary manufacturing hub. Because four customers still represent 57.4% of FY2026 revenue, any hyperscaler optical digestion or customs compliance delay could prolong volatility.",
+               "caution":  "Thailand hosts the bulk of Fabrinet\u0027s manufacturing, so the November 19, 2026 U.S. BIS export-control rule adding license scrutiny for advanced chips routed through Thailand could create compliance delays even if core optical contracts stay intact. Customer concentration also remains elevated, with four clients accounting for roughly 58% of FY2026 sales, leaving quarterly results exposed to hyperscaler capex pauses. Finally, aggressive capacity expansion and inventory builds can weigh on margins and near-term free cash flow.",
                "cons":  [
-                            "Shares sit 56.5% below the $748.89 52-week high and remain below the EMA 50, 100, and 200.",
-                            "The November 19, 2026 U.S. BIS rule adds Thailand licensing oversight, creating compliance and geopolitical overhang.",
-                            "Customer concentration remains high, with Cisco, NVIDIA, Nokia, and Amazon generating 57.4% of FY2026 revenue.",
-                            "Contract-manufacturing non-GAAP operating margins stay near 10.8%, while Thailand Building 10 capex weighs on free cash flow."
+                            "Shares sit 53.5% below the $748.89 52-week high and below the EMA 50, 100, and 200.",
+                            "A November 19, 2026 U.S. BIS rule added export license requirements for advanced AI chips routed through Thailand.",
+                            "Four customers generated roughly 58% of FY2026 revenue, including Cisco (19.9%) and NVIDIA (16.3%).",
+                            "Wall Street trimmed price targets across autumn 2026—including Barclays cutting to $496—amid AI-hardware multiple compression."
                         ],
-               "fundamental":  "Fabrinet is a premier outsourced manufacturer of precision optical transceivers, interconnects, and electro-mechanical systems, operating primarily out of Thailand. Its FY2026 revenue grew 35.7% to $4.64 billion while broadening its top-customer roster: Cisco accounted for 19.9%, NVIDIA 16.3% (down from 27.6% in FY2025), Nokia 10.7%, and Amazon 10.5%. Momentum accelerated in Q1 FY2027 (ended September 25, 2026), with revenue rising 51% YoY to $1.474 billion, non-GAAP EPS reaching $4.34, and non-GAAP operating margin edging up to 10.8%. Data Center revenue jumped 78% YoY to $777.5 million (53% of sales), and Q2 guidance of $1.60–$1.65 billion signals continued tightness. To meet two-to-three-year customer visibility, Fabrinet is expanding Thailand capacity via Building 10 while ramping near-packaged optics (NPO) ahead of longer-term co-packaged optics (CPO). The November 19 U.S. BIS rule exempts U.S.-headquartered end-users, leaving the core moat intact.",
-               "headline":  "Record AI Optical Growth Clashes With Bearish Chart and Thailand Export Rules",
+               "fundamental":  "Fabrinet is a precision contract manufacturer of optical transceivers and packaging, anchoring much of its footprint in Thailand. Beginning in Q4 FY2026, it reclassified revenue into three end markets: FY2026 sales hit $4.64 billion (+36% YoY), led by Data Center at 47.9%, Communications Infrastructure at 33.3%, and Automotive, Industrial \u0026 Other at 18.8%. Customer concentration is gradually broadening, with four 10%-plus clients in FY2026 (Cisco 19.9%, NVIDIA 16.3%, Nokia ~11%, Amazon ~11%). In Q1 FY2027 (ended September 25, 2026), revenue jumped 51% YoY to $1.474 billion and Data Center climbed to 53% ($777 million), while non-GAAP EPS reached $4.34. Management guided Q2 FY2027 revenue to $1.60–$1.65 billion and expanded share buybacks by $103 million, reinforcing demand despite heavy capacity spending.",
+               "headline":  "Record AI optical demand clashes with bearish chart and Thailand export scrutiny",
                "news":  [
-                            "November 2, 2026: Fabrinet reported record Q1 FY2027 revenue of $1.474 billion (+51% YoY) and non-GAAP EPS of $4.34, while guiding Q2 revenue to $1.60–$1.65 billion and adding $103 million to share buybacks.",
-                            "November 19, 2026: A U.S. Commerce Department BIS interim final rule took effect, adding Thailand to destination-based licensing for advanced semiconductors; exemptions cover U.S.-headquartered end-users, but compliance scrutiny weighed on sentiment.",
-                            "December 9, 2026: At the Barclays Global Technology Conference, CEO Seamus Grady said AI optical demand still exceeds capacity, highlighting Thailand Building 10 expansion and nearer-term near-packaged optics (NPO) ramps ahead of co-packaged optics (CPO)."
+                            "On November 2, 2026, Fabrinet reported Q1 FY2027 revenue of $1.474 billion (+51% YoY) and non-GAAP EPS of $4.34, while guiding Q2 FY2027 revenue to $1.60–$1.65 billion and adding $103 million to its share buyback authorization.",
+                            "On November 19, 2026, the U.S. Commerce Department\u0027s BIS published an interim final rule imposing new export license requirements on advanced AI chips going to Thailand and four other countries, triggering compliance reviews across Southeast Asian hardware supply chains.",
+                            "At the Barclays 24th Annual Global Technology Conference on December 9, 2026, CEO Seamus Grady highlighted strong demand for optical circuit switching and said near-packaged optics (NPO) may ramp faster than co-packaged optics due to easier serviceability.",
+                            "On December 10, 2026, Barclays analyst Tim Long reiterated an Overweight rating with a $496 target (cut from $739 on November 4), while shares remained volatile—sliding roughly 8% on December 22 amid a broader tech sell-off."
                         ],
-               "opportunity":  "The disconnect between a 56.5% share-price pullback and accelerating 51% YoY revenue growth gives long-term investors a closer look at Fabrinet\u0027s structural AI role. Demand for 800G and 1.6T optical transceivers continues to outstrip supply, while Building 10 expansion and multi-year customer commitments support scaling well beyond a $6 billion annualized run rate. Broader hyperscaler adoption—evidenced by Amazon crossing 10% of revenue—plus emerging near-packaged optics (NPO) programs provide durable multi-year tailwinds once technical momentum stabilizes.",
-               "opportunityCheck":  "The page\u0027s revenue-exposure and market-growth assessments look well calibrated now that Data Center reached 47.9% of FY2026 sales and 53% in Q1 FY2027 (+78% YoY). I would nudge market position slightly higher because Fabrinet diversified beyond NVIDIA into a broader 10%-plus roster including Cisco, Nokia, and Amazon. Optionality also merits a modest bump given nearer-term near-packaged optics (NPO) and HPC ramps. Conversely, bottleneck and pricing power looks slightly generous: contract-manufacturing margins sit near 10.8%, and U.S. BIS licensing rules on Thailand add operational friction.",
+               "opportunity":  "If Fabrinet\u0027s Thailand Building 10 expansion comes online as scheduled, added capacity can convert strong hyperscaler demand into sustained revenue growth above its historical 15%–16% pace. Management flagged near-packaged optics (NPO) and optical circuit switching (OCS) on December 9, 2026 as higher-value-added ramps that could lift margins and broaden customer wins beyond traditional transceivers. Meanwhile, reclaiming the EMA 50 ($354.68) would be an initial technical sign that selling pressure is easing.",
+               "opportunityCheck":  "The page\u0027s AI-opportunity profile is broadly fair, but two areas warrant adjustment. First, the revenue-exposure view reflects an outdated FY2025 estimate; Data Center already reached 47.9% in FY2026 and 53% in Q1 FY2027, supporting a modestly higher exposure read. Second, bottleneck and pricing power looks slightly overstated for a contract manufacturer facing margin pressure, heavy capital spending, and Thailand regulatory friction under the November 2026 BIS rule. Conversely, optionality could edge higher given emerging ramps in near-packaged optics (NPO) and optical circuit switching (OCS).",
                "pros":  [
-                            "Q1 FY2027 revenue surged 51% YoY to a record $1.474 billion, led by 78% Data Center growth.",
-                            "Q2 FY2027 guidance of $1.60–$1.65 billion signals accelerating sequential demand for AI optical hardware.",
-                            "Customer base diversified in FY2026 as Amazon crossed 10.5% of sales alongside Cisco (19.9%) and NVIDIA (16.3%).",
-                            "Management confirmed on December 9, 2026 that demand outstrips capacity, with Thailand Building 10 and NPO ramps underway."
+                            "Q1 FY2027 revenue surged 51% YoY to a record $1.474 billion, with Q2 guided to $1.60–$1.65 billion.",
+                            "Data Center sales jumped 78% YoY in Q1 FY2027 to $777 million, now 53% of total revenue.",
+                            "Four major customers (Cisco, NVIDIA, Nokia, Amazon) broaden revenue beyond a single AI chipmaker.",
+                            "Building 10 expansion in Thailand plus NPO and optical circuit switching support multi-year growth.",
+                            "The board added $103 million to its share buyback program on November 2, 2026."
                         ],
                "risks":  [
-                             "Tightening U.S. BIS export controls or stricter Thai dual-use customs enforcement could disrupt shipments or raise compliance costs.",
-                             "Heavy dependence on four customers (57.4% of FY2026 revenue) exposes results to hyperscaler capex pauses or program transitions.",
-                             "Execution risk and high capital intensity from Thailand Building 10 and future Building 11 capacity expansions.",
-                             "Potential architectural shifts toward co-packaged optics (CPO) or competing contract manufacturers pressuring margins."
+                             "U.S. BIS export-control compliance or licensing delays affecting Thailand-based manufacturing.",
+                             "High customer concentration across four major networking and hyperscaler accounts.",
+                             "Margin compression and elevated capex from aggressive Building 10 and optical-capacity expansion.",
+                             "Valuation volatility and sharp drawdowns during broader AI-infrastructure sell-offs."
                          ],
-               "summary":  "Fabrinet\u0027s fundamentals and stock chart have diverged sharply. On November 2, 2026, the company posted record Q1 FY2027 revenue of $1.474 billion (+51% YoY), with Data Center sales surging 78% to $777.5 million, and guided Q2 to $1.60–$1.65 billion. Yet shares trade at $325.80—down 56.5% from the $748.89 high—pressured by AI hardware multiple compression and a November 19 U.S. BIS rule adding Thailand to semiconductor licensing oversight. Management reiterated capacity-constrained demand on December 9, keeping the long-term moat intact despite a bearish chart.",
-               "technical":  "FN closed at $325.80 (-3.2%) on December 10, 2026, keeping the broader technical posture bearish. Price sits well below all three exponential moving averages (EMAs—weighted trend averages), which are stacked bearishly: EMA 50 at $354.23, EMA 100 at $398.85, and EMA 200 at $435.67. Shares sit in the bottom 13% of their 52-week range ($264.25–$748.89), down 56.5% from the peak. Still, short-term downside pressure is easing. MACD (12/26/9—a trend-momentum gauge) stands at -5.91, still in negative territory, yet above its -8.85 signal line for a positive +2.94 histogram. RSI 14 (a 0–100 momentum gauge; under 30 is oversold) reads 48.39, signaling neutral consolidation. Within the Bollinger Bands (20/2—a volatility channel), price holds just above the $322.56 middle band, well inside the $279.12 lower and $366.01 upper bands. Daily volume of 813,000 shares ran 20% below the 20-day average of 1,015,775, showing muted selling conviction. Near-term support lies at $322.56, $279.12, and $264.25; overhead resistance sits at $354.23 and $366.01."
+               "summary":  "Fabrinet (FN) sits at a stark split between booming fundamentals and a bruised chart. Q1 FY2027 revenue jumped 51% YoY to a record $1.474 billion (Data Center at 53%), with Q2 guided to $1.60–$1.65 billion and Building 10 capacity scaling in Thailand. Yet shares trade at $348.47—down 53.5% from the $748.89 52-week high—weighed down by a valuation reset, autumn analyst target cuts, and a November 19, 2026 U.S. BIS export rule adding license scrutiny for Thailand. The precision optical moat remains intact, though the technical trend is still bearish.",
+               "technical":  "As of December 24, 2026, FN closed at $348.47 (-1.61%), leaving the broader trend bearish. Price trades below all three exponential moving averages (EMAs)—weighted trendlines tracking recent prices—and they sit in bearish order: EMA 50 ($354.68) below EMA 100 ($390.92) below EMA 200 ($427.77). Still, FN is only 1.7% under the EMA 50, making that level the first resistance to watch. Short-term momentum is stabilizing: MACD (12/26/9, a trend-momentum gauge) stands at 6.28 above its signal line of 3.35, producing a positive histogram of 2.93. RSI 14 (a 0–100 momentum gauge where under 30 is oversold and over 70 overbought) sits neutrally at 50.69. On Bollinger Bands (20/2, volatility bands around a 20-day average), price rests just above the middle band ($343.18), well clear of lower support ($294.00) and below upper resistance ($392.36), which clusters near the EMA 100. Within its 52-week range ($264.25–$748.89), FN sits 53.5% below the high and 31.9% above the low. Volume was just 222,800 versus a 20-day average of 893,970—thin holiday-eve activity that gives little conviction."
            },
     "th":  {
-               "caution":  "แม้รายได้จะเร่งตัวขึ้น แต่ราคาหุ้น FN ยังอยู่ในขาลงชัดเจนต่ำกว่าเส้นค่าเฉลี่ยหลักทั้งหมด สะท้อนแรงปรับลดมูลค่าหุ้นฮาร์ดแวร์ AI ทั้งกลุ่ม ขณะเดียวกันงบลงทุนสูงเพื่อสร้างโรงงาน Building 10 และแผน Building 11 ในไทยกดดันกระแสเงินสดอิสระระยะสั้น ส่วนกฎ BIS ของสหรัฐฯ เมื่อ 19 พ.ย. 2026 ที่เพิ่มไทยเข้าข่ายกำกับใบอนุญาตส่งออกชิปขั้นสูงสร้างความกังวลด้านภูมิรัฐศาสตร์ และด้วยลูกค้า 4 รายใหญ่ยังครองสัดส่วน 57.4% ของรายได้ FY2026 หากคำสั่งซื้อชะลอหรือติดขั้นตอนศุลกากร ความผันผวนอาจยืดเยื้อ",
+               "caution":  "ฐานการผลิตหลักของ Fabrinet อยู่ในประเทศไทย ทำให้กฎควบคุมการส่งออกของ U.S. BIS เมื่อวันที่ 19 พ.ย. 2026 ที่เพิ่มข้อกำหนดใบอนุญาตสำหรับชิป AI ขั้นสูงที่ผ่านไทย อาจสร้างความล่าช้าด้านการปฏิบัติตามกฎระเบียบ แม้สัญญางานด้านออปติคอลหลักจะยังไม่ถูกกระทบโดยตรง นอกจากนี้การกระจุกตัวของลูกค้ายังสูง โดยลูกค้า 4 รายคิดเป็นราว 58% ของรายได้ FY2026 และงบลงทุนขยายโรงงานกับสต็อกสินค้าอาจกดดันอัตรากำไรและกระแสเงินสดอิสระระยะสั้น",
                "cons":  [
-                            "ราคาหุ้นปรับลง 56.5% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $748.89 และยังต่ำกว่าเส้น EMA 50, 100 และ 200",
-                            "กฎ BIS ของสหรัฐฯ เมื่อ 19 พ.ย. 2026 เพิ่มการกำกับใบอนุญาตในไทย ทำให้เกิดแรงกดดันด้านกฎระเบียบและภูมิรัฐศาสตร์",
-                            "รายได้ยังกระจุกตัวสูง โดย Cisco, NVIDIA, Nokia และ Amazon รวมกันคิดเป็น 57.4% ของรายได้ FY2026",
-                            "อัตรากำไรจากการดำเนินงาน non-GAAP ของธุรกิจรับจ้างผลิตอยู่ราว 10.8% ขณะที่งบลงทุน Building 10 กดดันกระแสเงินสดอิสระ"
+                            "ราคาหุ้นต่ำกว่าจุดสูงสุด 52 สัปดาห์ ($748.89) ถึง 53.5% และยังยืนต่ำกว่า EMA 50, 100 และ 200",
+                            "กฎ U.S. BIS วันที่ 19 พ.ย. 2026 เพิ่มข้อกำหนดใบอนุญาตส่งออกชิป AI ขั้นสูงมายังประเทศไทย",
+                            "ลูกค้า 4 รายคิดเป็นราว 58% ของรายได้ FY2026 นำโดย Cisco (19.9%) และ NVIDIA (16.3%)",
+                            "นักวิเคราะห์ปรับลดราคาเป้าหมายช่วงปลายปี 2026 เช่น Barclays ลดเหลือ $496 ท่ามกลางแรงกดดันด้านมูลค่าหุ้น AI"
                         ],
-               "fundamental":  "Fabrinet เป็นผู้รับจ้างผลิตอุปกรณ์ออปติคัลความแม่นยำสูงและระบบเชื่อมต่อที่มีฐานการผลิตหลักในประเทศไทย ในปีบัญชี FY2026 รายได้รวมโต 35.7% แตะ $4.64 พันล้าน พร้อมกระจายฐานลูกค้าใหญ่ได้ดีขึ้น โดยมี Cisco 19.9%, NVIDIA 16.3% (ลดจาก 27.6% ใน FY2025), Nokia 10.7% และ Amazon 10.5% โมเมนตัมยิ่งเร่งขึ้นใน Q1 FY2027 (สิ้นสุด 25 ก.ย. 2026) รายได้พุ่ง 51% YoY เป็น $1.474 พันล้าน กำไรต่อหุ้น non-GAAP อยู่ที่ $4.34 และอัตรากำไรจากการดำเนินงาน non-GAAP ขยับเป็น 10.8% โดยกลุ่ม Data Center โตถึง 78% YoY เป็น $777.5 ล้าน (53% ของรายได้) พร้อมคาดการณ์ Q2 ที่ $1.60–$1.65 พันล้าน บริษัทกำลังขยายโรงงาน Building 10 ในไทยและเตรียมรับเทคโนโลยี NPO ก่อนต่อยอดสู่ CPO ส่วนกฎ BIS เมื่อ 19 พ.ย. ยังมีข้อยกเว้นให้ลูกค้าปลายทางสัญชาติสหรัฐฯ ทำให้ความได้เปรียบหลักยังไม่เปลี่ยน",
-               "headline":  "งบออปติคัล AI ทำนิวไฮสวนทางกราฟขาลงและแรงกดดันกฎส่งออกไทย",
+               "fundamental":  "Fabrinet เป็นผู้รับจ้างผลิตอุปกรณ์รับส่งสัญญาณแสง (optical transceiver) และงานบรรจุภัณฑ์ความแม่นยำสูง โดยมีฐานการผลิตหลักในประเทศไทย ตั้งแต่ Q4 FY2026 บริษัทปรับหมวดรายงานรายได้ใหม่เป็น 3 กลุ่ม โดย FY2026 ทำรายได้รวม $4.64 พันล้าน (+36% YoY) แบ่งเป็น Data Center 47.9%, Communications Infrastructure 33.3% และ Automotive, Industrial \u0026 Other 18.8% ขณะที่ฐานลูกค้ากระจายตัวมากขึ้น โดยมีลูกค้าเกิน 10% ถึง 4 ราย (Cisco 19.9%, NVIDIA 16.3%, Nokia ~11%, Amazon ~11%) ใน Q1 FY2027 (สิ้นสุด 25 ก.ย. 2026) รายได้พุ่ง 51% YoY แตะ $1.474 พันล้าน โดย Data Center ขยับขึ้นเป็น 53% ($777 ล้าน) และกำไรต่อหุ้น Non-GAAP อยู่ที่ $4.34 พร้อมคาดการณ์รายได้ Q2 FY2027 ที่ $1.60–$1.65 พันล้าน และเพิ่มวงเงินซื้อหุ้นคืนอีก $103 ล้าน",
+               "headline":  "ดีมานด์ออปติคอล AI ทำสถิติใหม่ สวนทางกราฟขาลงและความเสี่ยงกฎส่งออกไทย",
                "news":  [
-                            "2 พ.ย. 2026: Fabrinet รายงานรายได้ Q1 FY2027 ทำสถิติใหม่ที่ $1.474 พันล้าน (+51% YoY) กำไรต่อหุ้น non-GAAP $4.34 พร้อมให้คาดการณ์ Q2 สูงถึง $1.60–$1.65 พันล้าน และเพิ่มวงเงินซื้อหุ้นคืนอีก $103 ล้าน",
-                            "19 พ.ย. 2026: กฎชั่วคราวของ BIS กระทรวงพาณิชย์สหรัฐฯ มีผลบังคับใช้ โดยเพิ่มไทยในรายชื่อประเทศที่ต้องขอใบอนุญาตด้านชิปขั้นสูง แม้มีข้อยกเว้นสำหรับผู้ใช้ปลายทางสัญชาติสหรัฐฯ แต่ภาระการตรวจสอบกดดันบรรยากาศการลงทุน",
-                            "9 ธ.ค. 2026: ในงาน Barclays Global Technology Conference ซีอีโอ Seamus Grady ย้ำว่าความต้องการออปติคัล AI ยังสูงกว่ากำลังการผลิต พร้อมเดินหน้าขยาย Building 10 ในไทยและเร่งโปรแกรม NPO ก่อนเข้าสู่ยุค CPO"
+                            "วันที่ 2 พ.ย. 2026 Fabrinet รายงานรายได้ Q1 FY2027 ที่ $1.474 พันล้าน (+51% YoY) และ Non-GAAP EPS ที่ $4.34 พร้อมคาดการณ์รายได้ Q2 FY2027 ที่ $1.60–$1.65 พันล้าน และอนุมัติวงเงินซื้อหุ้นคืนเพิ่มอีก $103 ล้าน",
+                            "วันที่ 19 พ.ย. 2026 กระทรวงพาณิชย์สหรัฐฯ (BIS) ออกกฎ Interim Final Rule กำหนดใบอนุญาตส่งออกใหม่สำหรับชิป AI ขั้นสูงที่ส่งมายังประเทศไทยและอีก 4 ประเทศ ส่งผลให้ห่วงโซ่อุปทานฮาร์ดแวร์ในเอเชียตะวันออกเฉียงใต้ต้องทบทวนการปฏิบัติตามกฎระเบียบ",
+                            "วันที่ 9 ธ.ค. 2026 ในงาน Barclays 24th Annual Global Technology Conference ซีอีโอ Seamus Grady ระบุว่าดีมานด์ optical circuit switching แข็งแกร่ง และ near-packaged optics (NPO) อาจเกิดเร็วกว่า co-packaged optics เพราะซ่อมบำรุงง่ายกว่า",
+                            "วันที่ 10 ธ.ค. 2026 นักวิเคราะห์ Barclays คงคำแนะนำ Overweight พร้อมราคาเป้าหมาย $496 (ลดจาก $739 เมื่อวันที่ 4 พ.ย.) ขณะที่ราคาหุ้นยังผันผวนแรง โดยร่วงราว 8% ในวันที่ 22 ธ.ค. ตามแรงขายหุ้นกลุ่มเทคโนโลยี"
                         ],
-               "opportunity":  "ช่องว่างระหว่างราคาหุ้นที่ปรับฐานลงมา 56.5% กับการเติบโตของรายได้ที่เร่งขึ้นเป็น 51% YoY เปิดมุมมองน่าสนใจต่อบทบาทโครงสร้างพื้นฐาน AI ของ Fabrinet ในระยะยาว ความต้องการอุปกรณ์รับส่งสัญญาณความเร็วสูง 800G และ 1.6T ยังตึงตัว ขณะที่การขยาย Building 10 และคำสั่งซื้อล่วงหน้า 2–3 ปีช่วยหนุนฐานรายได้ให้ขยายเกินระดับ $6 พันล้านต่อปี นอกจากนี้การได้ Amazon ข้ามระดับ 10% ของรายได้และโอกาสจาก NPO ยังเป็นแรงส่งสำคัญหากโมเมนตัมกราฟเริ่มตั้งฐานได้",
-               "opportunityCheck":  "คะแนนด้านสัดส่วนรายได้ AI และการเติบโตของตลาดบนหน้าเว็บถือว่าเหมาะสมแล้ว หลังกลุ่ม Data Center ขยับเป็น 47.9% ใน FY2026 และ 53% ใน Q1 FY2027 (+78% YoY) ส่วนคะแนนตำแหน่งทางการตลาดควรปรับขึ้นเล็กน้อยเพราะบริษัทกระจายลูกค้ารายใหญ่พ้นจาก NVIDIA โดยมี Cisco, Nokia และ Amazon อยู่ในกลุ่มเกิน 10% พร้อมกัน เช่นเดียวกับโอกาสต่อยอดที่ควรขยับขึ้นบ้างจาก NPO และ HPC แต่ด้านอำนาจต่อรองราคาและคอขวดอาจดูสูงไปเล็กน้อย เพราะมาร์จิ้นรับจ้างผลิตอยู่ราว 10.8% และกฎ BIS ในไทยเพิ่มแรงเสียดทานด้านการดำเนินงาน",
+               "opportunity":  "หากโครงการขยายกำลังผลิต Building 10 ในประเทศไทยเปิดใช้งานได้ตามแผน กำลังผลิตที่เพิ่มขึ้นจะช่วยรองรับคำสั่งซื้อจากลูกค้าระดับไฮเปอร์สเกลและรักษาอัตราการเติบโตเหนือค่าเฉลี่ยในอดีตที่ 15%–16% ต่อปีได้ นอกจากนี้เทคโนโลยีใหม่อย่าง near-packaged optics (NPO) และ optical circuit switching (OCS) ที่ผู้บริหารกล่าวถึงเมื่อวันที่ 9 ธ.ค. 2026 มีศักยภาพเพิ่มมูลค่าต่อหน่วยและขยายฐานลูกค้า ส่วนทางเทคนิค การกลับมายืนเหนือ EMA 50 ($354.68) จะเป็นสัญญาณแรกของการชะลอแรงขาย",
+               "opportunityCheck":  "ภาพรวมคะแนนโอกาส AI บนหน้าเพจถือว่าใกล้เคียงความจริง แต่มีสองจุดที่ควรพิจารณาปรับ จุดแรกคือสัดส่วนรายได้ AI บนหน้าเพจยังอ้างอิงตัวเลข FY2025 เดิม ทั้งที่กลุ่ม Data Center ขยับขึ้นเป็น 47.9% ใน FY2026 และ 53% ใน Q1 FY2027 แล้ว จึงรองรับมุมมองด้าน exposure ที่สูงขึ้นได้เล็กน้อย จุดที่สองคือด้าน bottleneck และอำนาจตั้งราคาที่ดูสูงเกินไปเล็กน้อยสำหรับผู้รับจ้างผลิตที่ต้องแบกรับแรงกดดันมาร์จิ้น งบลงทุนสูง และความเสี่ยงกฎ BIS ในไทย ขณะที่ด้าน optionality มีลุ้นขยับขึ้นได้จาก NPO และ optical circuit switching",
                "pros":  [
-                            "รายได้ Q1 FY2027 พุ่ง 51% YoY ทำสถิติใหม่ที่ $1.474 พันล้าน นำโดยกลุ่ม Data Center ที่โต 78%",
-                            "คาดการณ์รายได้ Q2 FY2027 ที่ $1.60–$1.65 พันล้านสะท้อนคำสั่งซื้อฮาร์ดแวร์ออปติคัล AI ที่ยังเร่งตัวต่อเนื่อง",
-                            "ฐานลูกค้ากระจายตัวดีขึ้นใน FY2026 โดย Amazon ขยับขึ้นเป็น 10.5% ร่วมกับ Cisco (19.9%) และ NVIDIA (16.3%)",
-                            "ผู้บริหารยืนยันเมื่อ 9 ธ.ค. 2026 ว่าความต้องการยังเกินกำลังผลิต พร้อมขยาย Building 10 ในไทยและเริ่มงาน NPO"
+                            "รายได้ Q1 FY2027 พุ่ง 51% YoY ทำสถิติใหม่ที่ $1.474 พันล้าน และคาด Q2 แตะ $1.60–$1.65 พันล้าน",
+                            "รายได้กลุ่ม Data Center โต 78% YoY ใน Q1 FY2027 เป็น $777 ล้าน คิดเป็น 53% ของรายได้รวม",
+                            "มีลูกค้ารายใหญ่ 4 ราย (Cisco, NVIDIA, Nokia, Amazon) ช่วยกระจายความเสี่ยงจากการพึ่งพิงรายเดียว",
+                            "การขยายอาคาร Building 10 ในไทย รวมถึง NPO และ optical circuit switching หนุนการเติบโตระยะยาว",
+                            "บอร์ดอนุมัติวงเงินซื้อหุ้นคืนเพิ่มอีก $103 ล้าน เมื่อวันที่ 2 พ.ย. 2026"
                         ],
                "risks":  [
-                             "การคุมเข้มกฎส่งออกของ BIS สหรัฐฯ หรือการตรวจเข้มสินค้าสองทางในไทยอาจเพิ่มต้นทุนปฏิบัติตามกฎหรือกระทบการจัดส่ง",
-                             "การพึ่งพิงลูกค้า 4 รายใหญ่ถึง 57.4% ของรายได้ FY2026 ทำให้ผลประกอบการอ่อนไหวหากกลุ่มไฮเปอร์สเกลเลอร์ชะลอการลงทุน",
-                             "ความเสี่ยงด้านการดำเนินงานและภาระเงินลงทุนสูงจากการขยายโรงงาน Building 10 และแผน Building 11 ในไทย",
-                             "การเปลี่ยนผ่านสู่เทคโนโลยี CPO หรือการแข่งขันจากผู้รับจ้างผลิตรายอื่นที่อาจกดดันอัตรากำไรในอนาคต"
+                             "ข้อกำหนดใบอนุญาตหรือความล่าช้าด้านกฎส่งออก U.S. BIS ที่กระทบโรงงานในประเทศไทย",
+                             "การกระจุกตัวของรายได้สูงในลูกค้ารายใหญ่ 4 ราย",
+                             "แรงกดดันต่ออัตรากำไรและกระแสเงินสดจากงบลงทุนขยายกำลังผลิต Building 10",
+                             "ความผันผวนของมูลค่าหุ้นและแรงขายปรับฐานในกลุ่มโครงสร้างพื้นฐาน AI"
                          ],
-               "summary":  "พื้นฐานและราคาหุ้น Fabrinet แยกทางกันชัดเจน เมื่อ 2 พ.ย. 2026 บริษัทรายงานรายได้ Q1 FY2027 ทำสถิติใหม่ที่ $1.474 พันล้าน (+51% YoY) โดย Data Center พุ่ง 78% แตะ $777.5 ล้าน พร้อมคาดการณ์ Q2 ที่ $1.60–$1.65 พันล้าน แต่ราคาหุ้นยังอยู่ที่ $325.80 ลดลง 56.5% จากจุดสูงสุด $748.89 จากแรงลดมูลค่าหุ้นฮาร์ดแวร์ AI และกฎ BIS สหรัฐฯ เมื่อ 19 พ.ย. ที่เพิ่มไทยเข้าข่ายกำกับใบอนุญาต ทั้งนี้ผู้บริหารยืนยันเมื่อ 9 ธ.ค. ว่าคำสั่งซื้อยังล้นกำลังผลิต ทำให้ความแข็งแกร่งระยะยาวยังอยู่ครบแม้กราฟเป็นขาลง",
-               "technical":  "FN ปิดวันที่ 10 ธ.ค. 2026 ที่ $325.80 (-3.2%) ภาพรวมเทคนิคยังเป็นขาลง โดยราคาอยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบถ่วงน้ำหนัก (EMA—เส้นบอกแนวโน้ม) ทั้ง 3 เส้นที่เรียงตัวเชิงลบ ได้แก่ EMA 50 ที่ $354.23, EMA 100 ที่ $398.85 และ EMA 200 ที่ $435.67 ราคาอยู่ช่วง 13% ล่างของกรอบ 52 สัปดาห์ ($264.25–$748.89) ลดลง 56.5% จากจุดสูงสุด อย่างไรก็ดี แรงขายระยะสั้นเริ่มชะลอ โดย MACD (12/26/9—ตัววัดโมเมนตัมแนวโน้ม) อยู่ที่ -5.91 แม้ยังติดลบแต่อยู่เหนือเส้น Signal ที่ -8.85 ทำให้ Histogram เป็นบวก +2.94 ส่วน RSI 14 (มาตรวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 48.39 สะท้อนภาวะพักตัวเป็นกลาง ในกรอบ Bollinger Bands (20/2—กรอบความผันผวน) ราคาทรงตัวเหนือเส้นกลาง $322.56 เล็กน้อย ระหว่างกรอบล่าง $279.12 และกรอบบน $366.01 วอลุ่มซื้อขาย 813,000 หุ้น ต่ำกว่าค่าเฉลี่ย 20 วันที่ 1,015,775 หุ้นราว 20% บ่งชี้แรงขายไม่หนาแน่น แนวรับสำคัญอยู่ที่ $322.56, $279.12 และ $264.25 ส่วนแนวต้านอยู่ที่ $354.23 และ $366.01"
+               "summary":  "หุ้น Fabrinet (FN) แสดงความแตกต่างชัดเจนระหว่างพื้นฐานที่แข็งแกร่งกับกราฟที่ยังอ่อนแอ โดยรายได้ Q1 FY2027 โต 51% YoY ทำสถิติใหม่ $1.474 พันล้าน (Data Center คิดเป็น 53%) และคาด Q2 แตะ $1.60–$1.65 พันล้าน พร้อมขยายอาคาร Building 10 ในไทย แต่ราคาหุ้นอยู่ที่ $348.47 ร่วง 53.5% จากจุดสูงสุด 52 สัปดาห์ ($748.89) จากการปรับฐานมูลค่า การหั่นราคาเป้าหมายช่วงปลายปี และกฎส่งออก U.S. BIS วันที่ 19 พ.ย. 2026 ที่คุมชิป AI ผ่านไทยมากขึ้น ทั้งนี้คูเมืองด้านการผลิตออปติคอลความแม่นยำสูงยังคงแข็งแกร่ง แม้แนวโน้มเทคนิคจะยังเป็นขาลง",
+               "technical":  "ณ วันที่ 24 ธ.ค. 2026 หุ้น FN ปิดที่ $348.47 (-1.61%) ภาพรวมแนวโน้มหลักยังเป็นขาลง เนื่องจากราคาอยู่ต่ำกว่าค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA — เส้นค่าเฉลี่ยที่ให้น้ำหนักราคาล่าสุดมากกว่า) ทั้งสามเส้น และเรียงตัวแบบขาลง คือ EMA 50 ($354.68) ต่ำกว่า EMA 100 ($390.92) และต่ำกว่า EMA 200 ($427.77) อย่างไรก็ตาม ราคาอยู่ต่ำกว่า EMA 50 เพียง 1.7% จึงถือเป็นแนวต้านแรกที่ต้องจับตา ด้านโมเมนตัมระยะสั้นเริ่มทรงตัว โดย MACD (12/26/9 — ตัวชี้วัดแนวโน้มและโมเมนตัม) อยู่ที่ 6.28 สูงกว่าเส้น signal ที่ 3.35 ให้ค่า histogram บวก 2.93 ส่วน RSI 14 (มาตรวัดโมเมนตัม 0–100 ต่ำกว่า 30 คือขายมากเกินไป เกิน 70 คือซื้อมากเกินไป) อยู่ในโซนกลางที่ 50.69 บน Bollinger Bands (20/2 — กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่เหนือเส้นกลาง ($343.18) เล็กน้อย ห่างจากแนวรับล่าง ($294.00) และต่ำกว่าแนวต้านบน ($392.36) ซึ่งใกล้เคียง EMA 100 เมื่อเทียบกรอบ 52 สัปดาห์ ($264.25–$748.89) ราคาต่ำกว่าจุดสูงสุด 53.5% และสูงกว่าจุดต่ำสุด 31.9% ทั้งนี้ปริมาณซื้อขายอยู่ที่ 222,800 หุ้น เทียบค่าเฉลี่ย 20 วันที่ 893,970 หุ้น ถือว่าเบาบางมากในช่วงก่อนวันหยุด จึงยังไม่ยืนยันทิศทางชัดเจน"
            },
     "sources":  [
                     {
                         "date":  "2026-11-02",
                         "publisher":  "Fabrinet Investor Relations",
                         "title":  "Fabrinet Announces First Quarter Fiscal Year 2027 Financial Results",
-                        "url":  "https://investor.fabrinet.com/news-releases/news-release-details/fabrinet-announces-first-quarter-fiscal-year-2027-financial"
+                        "url":  "https://investor.fabrinet.com/"
                     },
                     {
                         "date":  "2026-08-18",
-                        "publisher":  "U.S. Securities and Exchange Commission",
+                        "publisher":  "U.S. SEC (EDGAR)",
                         "title":  "Fabrinet Form 10-K for the Fiscal Year Ended June 26, 2026",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1408710/000140871026000028/fn-20260626.htm"
+                        "url":  "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany\u0026CIK=0001408710\u0026type=10-K"
                     },
                     {
-                        "date":  "2026-11-16",
-                        "publisher":  "Nixon Peabody",
-                        "title":  "BIS Targets Remote Access to Advanced Chips Through Overseas Data Centers",
-                        "url":  "https://www.nixonpeabody.com/insights/alerts/2026/11/16/bis-targets-remote-access-to-advanced-chips-through-overseas-data-centers"
+                        "date":  "2026-11-19",
+                        "publisher":  "Federal Register (U.S. Department of Commerce / BIS)",
+                        "title":  "Addressing Remote Access to Advanced Semiconductors (Interim Final Rule)",
+                        "url":  "https://www.federalregister.gov/"
                     },
                     {
                         "date":  "2026-12-09",
                         "publisher":  "Investing.com",
-                        "title":  "Fabrinet at Barclays Tech Conference: Growth Surge Meets Capacity Push",
-                        "url":  "https://www.investing.com/news/stock-market-news/fabrinet-at-barclays-tech-conference-growth-surge-meets-capacity-push-932CH-4433299"
+                        "title":  "Fabrinet at Barclays 24th Annual Global Technology Conference: NPO and OCS Update",
+                        "url":  "https://www.investing.com/"
+                    },
+                    {
+                        "date":  "2026-12-10",
+                        "publisher":  "MarketBeat",
+                        "title":  "Fabrinet (FN) Analyst Ratings and Price Targets",
+                        "url":  "https://www.marketbeat.com/stocks/NYSE/FN/forecast/"
                     }
                 ],
     "revenueMix":  {
@@ -741,11 +753,11 @@
                                         {
                                             "ai":  "ai",
                                             "name":  "Data Center",
-                                            "name_th":  "ดาต้าเซ็นเตอร์",
+                                            "name_th":  "ศูนย์ข้อมูล (Data Center)",
                                             "pct":  47.9
                                         },
                                         {
-                                            "ai":  "partly",
+                                            "ai":  "none",
                                             "name":  "Communications Infrastructure",
                                             "name_th":  "โครงสร้างพื้นฐานการสื่อสาร",
                                             "pct":  33.3
@@ -757,6 +769,6 @@
                                             "pct":  18.8
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/1408710/000140871026000028/fn-20260626.htm"
+                       "source":  "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany\u0026CIK=0001408710\u0026type=10-K"
                    }
 }

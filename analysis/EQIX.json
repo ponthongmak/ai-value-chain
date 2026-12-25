@@ -2,85 +2,47 @@
     "ticker":  "EQIX",
     "name":  "Equinix",
     "symbol":  "NASDAQ:EQIX",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:48:12Z",
+    "generatedAt":  "2026-12-25T15:26:34Z",
     "costUsd":  null,
-    "stance":  "bearish",
+    "durationSec":  64,
+    "tokens":  null,
+    "stance":  "bullish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NASDAQ:EQIX",
                        "yahoo":  "EQIX",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:45:22Z",
-                       "price":  978.38,
-                       "open":  1008.15,
-                       "high":  1019.9,
-                       "low":  977.7,
-                       "volume":  363800,
-                       "avgVolume20":  700045,
-                       "changePct":  -3.66,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:25:33Z",
+                       "price":  1072.96,
+                       "open":  1062,
+                       "high":  1074.8,
+                       "low":  1061.36,
+                       "volume":  225500,
+                       "avgVolume20":  646390,
+                       "changePct":  1.04,
                        "historyDays":  501,
-                       "ema50":  1013.49,
-                       "ema100":  1018.54,
-                       "ema200":  1001.23,
+                       "ema50":  1022.18,
+                       "ema100":  1022.12,
+                       "ema200":  1004.55,
                        "bb":  {
-                                  "upper":  1064.28,
-                                  "middle":  1010.13,
-                                  "lower":  955.98
+                                  "upper":  1078.31,
+                                  "middle":  1019.1,
+                                  "lower":  959.88
                               },
                        "macd":  {
-                                    "macd":  -5.31,
-                                    "signal":  -4.11,
-                                    "hist":  -1.19
+                                    "macd":  13.49,
+                                    "signal":  5.78,
+                                    "hist":  7.72
                                 },
-                       "rsi14":  42.94,
+                       "rsi14":  63.78,
                        "high52w":  1128.68,
-                       "low52w":  726.95,
+                       "low52w":  755.22,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         1115.93
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         1095
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         1087.61
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         1091.3
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         1085.17
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         1042.39
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         1013.62
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         1002.02
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         998.84
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         1022.93
-                                     ],
                                      [
                                          "2026-07-08",
                                          1015.97
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          978.38
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         985.81
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         978.43
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         1020.18
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         1034.4
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         1049.55
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         1054.31
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         1055.02
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         1054.42
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         1061.93
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         1072.96
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          1058.82,
-                                          1060.23,
-                                          1061.31,
-                                          1062.48,
-                                          1063.37,
-                                          1062.55,
-                                          1060.63,
-                                          1058.33,
-                                          1056,
-                                          1054.7,
                                           1053.18,
                                           1052.47,
                                           1052.42,
@@ -642,113 +634,111 @@
                                           1015.77,
                                           1014.9,
                                           1014.92,
-                                          1013.49
+                                          1013.49,
+                                          1012.41,
+                                          1011.07,
+                                          1011.43,
+                                          1012.33,
+                                          1013.79,
+                                          1015.38,
+                                          1016.93,
+                                          1018.4,
+                                          1020.11,
+                                          1022.18
                                       ]
                    },
     "en":  {
-               "caution":  "Near-term chart damage warrants patience after EQIX closed at $978.38 below its 200-day EMA ($1,001.23) with negative MACD momentum. Heavy capital intensity—including $440 million for SV18 and €2.5 billion in new European green bonds—also leaves the REIT sensitive to interest-rate shifts and refinancing costs. Because management does not disclose exact AI revenue share, investors face valuation risk if enterprise AI deployments stay delayed.",
+               "caution":  "Equinix trades near the top of its Bollinger Band ($1,078.31) on thin holiday volume, leaving short-term upside prone to pullbacks toward the $1,019–$1,022 zone. Higher leverage from the €2.5 billion green bond (Nov 2026) and $750 million notes (Dec 14, 2026), alongside $5–$6 billion in FY2026 CapEx, raises interest-rate and execution risk. Meanwhile, Equinix\u0027s own Dec 8, 2026 survey found 76% of enterprises paused AI projects over security, sovereignty, or infrastructure bottlenecks.",
                "cons":  [
-                            "Price broke below all three key EMAs on Dec 10, including long-term 200-day EMA support at $1,001.23.",
-                            "TD Cowen trimmed its price target to $1,117 from $1,210 on Dec 8 despite keeping a Buy rating.",
-                            "Capital-intensive expansion and €2.5 billion in new green debt keep leverage and interest-rate sensitivity elevated.",
-                            "Management still does not disclose exact AI revenue share, limiting visibility into pure AI earnings contribution."
+                            "Capital intensity is steep, with FY2026 CapEx guided at $5–$6 billion excluding xScale and real estate acquisitions.",
+                            "Recent debt issuance (€2.5 billion in November and $750 million on December 14, 2026) increases sensitivity to interest rates.",
+                            "Equinix\u0027s December 8, 2026 survey found 76% of enterprises paused or delayed AI projects due to security, sovereignty, or infrastructure bottlenecks.",
+                            "December 24 volume was just 225,500 shares versus a 646,390 average, so the latest uptick lacks strong volume confirmation.",
+                            "Trading near the upper Bollinger Band ($1,078.31) leaves limited room before short-term resistance around $1,078–$1,129."
                         ],
-               "fundamental":  "Equinix anchors the enterprise AI inference and hybrid-multicloud layer rather than giant standalone training clusters, monetizing over 522,000 interconnections across 282 data centers (including 24 xScale joint-venture sites). Q3 2026 results on Oct 28 confirmed accelerating fundamentals: revenue rose 11% year-over-year to $2.571 billion, operating income jumped 27% to $600 million, and diluted AFFO per share climbed 18% to $11.64 on a 51.4% Adjusted EBITDA margin. Record annualized gross bookings hit $533 million (+35% YoY) with liquid-cooling bookings surging more than tenfold, prompting a third consecutive FY2026 guidance raise to $10.325–$10.365 billion in revenue and $43.71–$44.11 in AFFO per share. November\u0027s €2.5 billion green bond issue and December\u0027s $440 million SV18 highlight fund capacity growth into 2027.",
-               "headline":  "Equinix breaks below 200-day EMA on light volume while AI moat holds",
+               "fundamental":  "Equinix operates 270+ data centers globally (280 per its FY2025 materials) where enterprises, clouds, and networks interconnect directly—a dense ecosystem that creates high switching costs for latency-sensitive workloads. Rather than competing on isolated gigawatt AI training campuses, it targets distributed metro AI inference via products like Equinix Fabric One and the Equinix Inference Exchange (planned Q1 2027 with NVIDIA and Together AI), plus hyperscale xScale joint ventures backed by $15 billion+ in partner capital. In Q3 2026 (released Oct 28, 2026), revenue rose 11% YoY to $2.571 billion, adjusted EBITDA hit $1.321 billion (51.4% margin), and AFFO per share grew 20% to $11.64. Gross bookings reached a record $533 million (+35% YoY), prompting its third FY2026 guidance raise to $10.325–$10.365 billion revenue and $43.71–$44.11 AFFO per share.",
+               "headline":  "Bullish trend near highs; funding and AI-inference buildout support intact moat",
                "news":  [
-                            "On Dec 10, 2026, Equinix highlighted its $440 million investment in SV18, its 13th Silicon Valley data center in San Jose, expanding high-density, AI-ready colocation and cloud interconnection capacity.",
-                            "On Dec 8, 2026, TD Cowen named EQIX a \"2027 Best Idea\" and maintained its Buy rating on tight enterprise supply and pricing power, while trimming its price target from $1,210 to $1,117.",
-                            "On Dec 8, 2026, Equinix\u0027s State of Multicloud AI 2027 survey of 805 enterprise leaders found 87% expect AI to reshape network architectures within three years, even as 76% experienced project delays over security or infrastructure gaps.",
-                            "On Dec 2, 2026, Equinix appointed Michiel Eielts as EMEA President; early-December Form 4 filings also showed routine pre-scheduled Rule 10b5-1 executive share sales (~$158,300 by EVP Global Operations) for tax withholding.",
-                            "On Nov 10, 2026, Equinix issued €2.5 billion (~$2.7 billion) in green senior notes—its largest green bond offering to date—to fund European sustainable expansion, and opened SG6 in Singapore for AI-ready APAC capacity."
+                            "Dec 15, 2026: Barclays analyst Brendan Lynch upgraded EQIX from Equal-Weight to Overweight, raising his price target from $1,135 to $1,164 on strong AI-driven bookings and 2027 data-center demand.",
+                            "Dec 14, 2026: Equinix Europe 2 Financing Corp. closed a $750 million 6.300% senior notes offering due Feb 2034 (Form 8-K); cross-currency swaps into euros lowered the effective rate to ~4.77%.",
+                            "Dec 14, 2026: Equinix broke ground on IL5, a single-phase 24 MW facility in Istanbul—its fourth site in Türkiye—to expand connectivity linking Europe, the Middle East, and Central Asia.",
+                            "Dec 8, 2026: Equinix\u0027s \"State of Multicloud AI 2027\" survey of 800+ IT leaders found 87% expect AI to reshape network architectures within three years, though 76% paused projects over security, sovereignty, or bottlenecks.",
+                            "Mid-Dec 2026: Equinix retained its EU DORA Critical ICT Provider designation for financial-services resilience and spotlighted its $440 million Silicon Valley SV18 site (waterless air cooling, opened Q2 2026).",
+                            "Nov 2026: Equinix issued its largest-ever €2.5 billion green bond across four tranches to fund energy-efficient expansion and opened its AI-ready SG6 data center in Singapore."
                         ],
-               "opportunity":  "For long-term AI infrastructure holders, the pullback into the $956–$978 zone looks disconnected from Equinix\u0027s strengthening fundamentals. Global power bottlenecks and regional build moratoria are increasing the scarcity value of its 282-facility footprint, letting management raise prices with minimal churn. As enterprises move AI from pilot to distributed inference, Equinix\u0027s 522,000+ interconnections and surging liquid-cooling bookings position it for durable, recurring cash-flow compounding.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity profile is mostly well-calibrated: Equinix is a diversified interconnection REIT rather than a pure-play AI training landlord, so a modest AI revenue exposure view and a high market-position view fit the facts. However, bottleneck and pricing power looks slightly too low and deserves an upward bump. Q3 2026\u0027s third straight guidance raise, $533 million in record bookings, and management\u0027s Dec 9 conference remarks confirm that power scarcity is giving Equinix stronger proactive pricing power without meaningful churn.",
+               "opportunity":  "If enterprise AI shifts steadily from model training to distributed inference near users and proprietary data, Equinix\u0027s 270+ metro sites and interconnection density position it to capture durable recurring revenue. Its third FY2026 guidance raise, record $533 million quarterly bookings, and ~40% faster cabinet delivery plan show demand converting into cash flow. The upcoming Equinix Inference Exchange (Q1 2027) and low-cost euro-swapped funding further extend its runway for high-density AI-ready deployments.",
+               "opportunityCheck":  "The page\u0027s AI-opportunity profile is broadly sensible for a colocation leader pivoting toward inference, though AI revenue exposure looks slightly conservative now that record Q3 2026 bookings ($533 million, +35% YoY) and raised FY2026 guidance reflect faster AI-ready cabinet uptake. I would nudge optionality modestly higher as well, given the upcoming Equinix Inference Exchange (Q1 2027) with NVIDIA and Together AI alongside Fabric One. Conversely, keeping market-position strength highest remains justified by Equinix\u0027s unmatched 270+ metro interconnection footprint and retained EU DORA critical-provider status.",
                "pros":  [
-                            "Q3 2026 revenue grew 11% YoY to $2.571B with record $533M gross bookings (+35% YoY) and a third straight FY2026 guidance raise.",
-                            "Liquid-cooling bookings jumped over 10x YoY in Q3 2026 while total interconnections exceeded 522,000 across 282 facilities.",
-                            "Power-grid constraints and regional moratoria are lifting pricing power across Equinix\u0027s scarce metro data center footprint.",
-                            "Recent $440M SV18 San Jose, SG6 Singapore, and €2.5B green bond milestones expand AI-ready capacity into 2027."
+                            "Q3 2026 revenue hit $2.571 billion (+11% YoY) with record $533 million gross bookings (+35% YoY) and a third FY2026 guidance raise.",
+                            "Barclays upgraded EQIX to Overweight on December 15, 2026, reinforcing positive institutional sentiment around 2027 data-center demand.",
+                            "A €2.5 billion green bond (Nov 2026) and $750 million notes swapped to ~4.77% in euros (Dec 14, 2026) secure long-term expansion funding.",
+                            "Breaking ground on Istanbul IL5 (24 MW, Dec 14) and retaining EU DORA Critical ICT Provider status deepen its global interconnection moat.",
+                            "Price sits above EMA 50, 100, and 200 with a positive MACD histogram (7.72) and constructive RSI 14 (63.78)."
                         ],
                "risks":  [
-                             "Rising interest rates or wider credit spreads could pressure REIT valuation multiples and increase refinancing costs on Equinix\u0027s growing debt load.",
-                             "Prolonged enterprise AI deployment delays—highlighted by 76% of surveyed firms citing security or infrastructure hurdles—could slow colocation conversion.",
-                             "Power-grid bottlenecks and local permitting moratoria can delay Equinix\u0027s own new facility deliveries and raise construction costs.",
-                             "Hyperscalers building proprietary inference networks could limit long-term growth in traditional retail colocation."
+                             "Sustained high CapEx ($5–$6 billion in FY2026) could weigh on free cash flow if new AI-ready cabinets lease more slowly than planned.",
+                             "Higher-for-longer interest rates would raise refinancing costs on Equinix\u0027s expanding euro and dollar debt load.",
+                             "Competition from hyperscalers and single-site gigawatt AI campuses could capture large training workloads outside metro colocation hubs.",
+                             "Enterprise friction around data sovereignty, security, and power availability (flagged by 76% of surveyed IT leaders) may delay inference deployments."
                          ],
-               "summary":  "Equinix (EQIX) fell 3.66% on Dec 10, 2026 to $978.38, breaking below its 200-day moving average despite no negative operational news. Recent updates were constructive: a $440 million SV18 Silicon Valley buildout highlight (Dec 10), €2.5 billion in green bonds and SG6 Singapore opening (Nov 10), and TD Cowen naming EQIX a \"2027 Best Idea\" (Dec 8, target trimmed to $1,117). Following Q3 2026\u0027s record $533 million bookings and third straight FY2026 guidance raise, the long-term interconnection moat remains intact.",
-               "technical":  "EQIX shows a bearish technical posture after dropping 3.66% on Dec 10 to close at $978.38, right near its $977.70 intraday low. Price now trades below all three Exponential Moving Averages (EMAs, which weight recent prices more heavily to track trend): EMA 50 ($1,013.49), EMA 100 ($1,018.54), and EMA 200 ($1,001.23). With EMA 50 already below EMA 100 and price breaching the 200-day floor, the $1,001–$1,019 band now acts as overhead resistance. Momentum confirms the weakness: MACD (12/26/9, a trend-momentum gauge) sits at -5.31 below its -4.11 signal line with a -1.19 histogram, while RSI 14 (a 0–100 momentum gauge; under 30 is oversold) reads 42.94—bearish-leaning but not oversold. Within Bollinger Bands (20/2, a volatility envelope around the 20-day average), price sits below the $1,010.13 midline and approaches lower-band support at $955.98, 13.3% off its $1,128.68 52-week high (62.6% up from its $726.95 low). Notably, volume of 363,800 was 48% below the 700,045 20-day average, indicating light-volume selling rather than heavy institutional exit."
+               "summary":  "Equinix (EQIX) closed at $1,072.96 on December 24, 2026, about 5% below its 52-week high ($1,128.68), supported by an upward trend above all major moving averages. Over the past month, Barclays upgraded the stock (Dec 15), Equinix closed $750 million in euro-swapped notes (~4.77% effective rate, Dec 14), broke ground on its 24 MW IL5 site in Istanbul (Dec 14), and retained EU DORA critical-provider status. Backed by record Q3 2026 bookings ($533 million, +35% YoY) and its third FY2026 guidance raise, the long-term interconnection moat remains intact.",
+               "technical":  "As of December 24, 2026 (501 trading days of history), EQIX shows a bullish trend. At $1,072.96 (+1.04%, intraday range $1,061.36–$1,074.80), price trades cleanly above its three exponential moving averages (EMAs—smoothed trend averages): EMA 50 at $1,022.18, EMA 100 at $1,022.12, and EMA 200 at $1,004.55, stacked in bullish order. Momentum confirms the uptrend: MACD (12/26/9, a trend-momentum gauge) stands at 13.49 above its 5.78 signal line with a positive 7.72 histogram, while RSI 14 (a 0–100 momentum gauge; over 70 is overbought) sits at 63.78—firmly constructive without looking stretched. On volatility and range, price hugs the upper Bollinger Band (20/2, a typical trading envelope) at $1,078.31, well above the $1,019.10 middle and $959.88 lower bands, and sits near the top of its 52-week range ($755.22–$1,128.68). Immediate resistance sits at $1,078.31 then $1,128.68; initial support sits near $1,019–$1,022 (middle band and EMA 50/100) and $1,004.55 (EMA 200). One caveat: volume was only 225,500 shares versus the 646,390 20-day average (~35%), reflecting light Christmas Eve holiday trading rather than broad conviction."
            },
     "th":  {
-               "caution":  "กราฟระยะสั้นที่เสียทรงหลัง EQIX ปิดที่ $978.38 ต่ำกว่า EMA 200 ($1,001.23) พร้อมแรงส่ง MACD ติดลบ ทำให้ควรระมัดระวังแรงเหวี่ยงขาลงต่อ นอกจากนี้ธุรกิจยังต้องใช้เงินลงทุนสูง ทั้ง $440 ล้านใน SV18 และหุ้นกู้สีเขียวใหม่ €2.5 พันล้าน ทำให้หุ้นอ่อนไหวต่อทิศทางดอกเบี้ยและต้นทุนรีไฟแนนซ์ ขณะที่การไม่เปิดเผยสัดส่วนรายได้ AI ชัดเจนอาจกดดันมูลค่าหุ้นหากองค์กรชะลอการนำ AI ขึ้นใช้งานจริง",
+               "caution":  "หุ้นซื้อขายใกล้กรอบบนของ Bollinger Band ($1,078.31) บนปริมาณการซื้อขายช่วงวันหยุดที่บางเบา ทำให้ระยะสั้นเสี่ยงย่อตัวทดสอบแนวรับแถว $1,019–$1,022 ด้านหนี้สินที่เพิ่มขึ้นจากกรีนบอนด์ €2.5 พันล้าน (พ.ย. 2026) และหุ้นกู้ $750 ล้าน (14 ธ.ค. 2026) ประกอบกับงบลงทุน (CapEx) ปี 2026 ที่ $5–$6 พันล้าน เพิ่มความอ่อนไหวต่อดอกเบี้ยและความเสี่ยงด้านการส่งมอบโครงการ ขณะเดียวกันผลสำรวจของบริษัทเอง (8 ธ.ค. 2026) พบว่า 76% ขององค์กรเคยชะลอโครงการ AI จากประเด็นความปลอดภัย อธิปไตยข้อมูล และคอขวดโครงสร้างพื้นฐาน",
                "cons":  [
-                            "ราคาหลุดต่ำกว่าเส้น EMA สำคัญทั้ง 3 เส้นเมื่อวันที่ 10 ธ.ค. รวมถึงแนวรับระยะยาว EMA 200 ที่ $1,001.23",
-                            "TD Cowen ปรับลดราคาเป้าหมายจาก $1,210 เหลือ $1,117 เมื่อ 8 ธ.ค. แม้ยังคงคำแนะนำ Buy",
-                            "การขยายกำลังผลิตที่ใช้เงินลงทุนสูงและการออกหุ้นกู้สีเขียว €2.5 พันล้าน ทำให้ความอ่อนไหวต่อดอกเบี้ยยังสูง",
-                            "บริษัทยังไม่เปิดเผยสัดส่วนรายได้จาก AI โดยตรง ทำให้ประเมินผลกำไรส่วนเพิ่มจาก AI ได้จำกัด"
+                            "การใช้เงินลงทุนสูง โดยคาดการณ์ CapEx ปี 2026 อยู่ที่ $5–$6 พันล้าน ไม่รวมโครงการ xScale และการซื้ออสังหาริมทรัพย์",
+                            "การออกหนี้เพิ่ม (€2.5 พันล้านในเดือน พ.ย. และ $750 ล้านเมื่อ 14 ธ.ค. 2026) เพิ่มความอ่อนไหวต่ออัตราดอกเบี้ย",
+                            "ผลสำรวจของ Equinix เมื่อ 8 ธ.ค. 2026 พบว่า 76% ขององค์กรเคยพักหรือเลื่อนโครงการ AI เพราะปัญหาความปลอดภัย อธิปไตยข้อมูล และคอขวดระบบ",
+                            "ปริมาณซื้อขายวันที่ 24 ธ.ค. อยู่ที่ 225,500 หุ้น ต่ำกว่าค่าเฉลี่ย 20 วัน (646,390 หุ้น) จึงยังขาดแรงยืนยันจากวอลุ่ม",
+                            "ราคาชิดกรอบบนของ Bollinger Band ($1,078.31) ทำให้มีพื้นที่ระยะสั้นจำกัดก่อนชนแนวต้าน $1,078–$1,129"
                         ],
-               "fundamental":  "Equinix วางตำแหน่งเป็นแกนกลางของโครงสร้างพื้นฐาน AI inference และ hybrid multicloud ระดับองค์กร มากกว่าการสร้างศูนย์ฝึกโมเดลขนาดยักษ์เดี่ยว ๆ โดยทำรายได้จากจุดเชื่อมต่อกว่า 522,000 จุดในศูนย์ข้อมูล 282 แห่งทั่วโลก (รวมโครงการร่วมทุน xScale 24 แห่ง) งบ Q3 2026 (ประกาศ 28 ต.ค.) สะท้อนพื้นฐานที่เร่งตัวขึ้น รายได้โต 11% YoY เป็น $2.571 พันล้าน กำไรจากการดำเนินงานพุ่ง 27% เป็น $600 ล้าน และ AFFO ต่อหุ้นปรับลดโต 18% เป็น $11.64 บนอัตรากำไร Adjusted EBITDA 51.4% ยอดจองรายปีทำสถิติใหม่ที่ $533 ล้าน (+35% YoY) โดยยอดจองระบบระบายความร้อนด้วยของเหลวโตกว่า 10 เท่า ทำให้บริษัทปรับเพิ่มคาดการณ์ปี 2026 เป็นไตรมาสที่ 3 ติดต่อกัน สู่รายได้ $10.325–$10.365 พันล้าน และ AFFO ต่อหุ้น $43.71–$44.11 พร้อมเสริมทุนด้วยหุ้นกู้สีเขียว €2.5 พันล้านในเดือน พ.ย. และศูนย์ SV18 มูลค่า $440 ล้านในเดือน ธ.ค.",
-               "headline":  "EQIX หลุด EMA 200 ด้วยวอลุ่มเบาบาง แต่คูเมือง AI และยอดจองยังแกร่ง",
+               "fundamental":  "Equinix บริหารศูนย์ข้อมูลกว่า 270 แห่งทั่วโลก (280 แห่งตามข้อมูลปี 2025) ซึ่งเป็นจุดเชื่อมโยงตรงระหว่างองค์กร คลาวด์ และเครือข่าย สร้างระบบนิเวศที่มีต้นทุนการย้ายออกสูงสำหรับงานที่ต้องการความหน่วงต่ำ แทนที่จะแข่งสร้างแคมปัสฝึก AI ขนาดกิกะวัตต์ บริษัทมุ่งจับตลาด AI inference ในเขตเมืองผ่าน Equinix Fabric One และ Equinix Inference Exchange (วางแผนเปิดตัว Q1 2027 ร่วมกับ NVIDIA และ Together AI) ควบคู่กับโครงการ xScale ที่ร่วมทุนกับพันธมิตรวงเงินกว่า $1.5 หมื่นล้าน ในงบ Q3 2026 (ประกาศ 28 ต.ค. 2026) รายได้โต 11% YoY แตะ $2.571 พันล้าน กำไรก่อนหักดอกเบี้ยภาษีค่าเสื่อมที่ปรับปรุงแล้ว (Adjusted EBITDA) อยู่ที่ $1.321 พันล้าน (มาร์จิ้น 51.4%) และ AFFO ต่อหุ้นโต 20% เป็น $11.64 ขณะที่ยอดจองใหม่ (gross bookings) ทำสถิติสูงสุด $533 ล้าน (+35% YoY) หนุนการปรับเพิ่มเป้ารายได้ทั้งปี 2026 เป็นครั้งที่สามสู่ $10.325–$10.365 พันล้าน และ AFFO ต่อหุ้น $43.71–$44.11",
+               "headline":  "แนวโน้มขาขึ้นใกล้จุดสูงสุด ขยายทุนรองรับ AI หนุนป้อมปราการเดิมยังแกร่ง",
                "news":  [
-                            "10 ธ.ค. 2026: Equinix เน้นย้ำแผนลงทุน $440 ล้านในศูนย์ข้อมูล SV18 แห่งที่ 13 ใน Silicon Valley เมือง San Jose เพื่อเพิ่มกำลังรองรับ colocation ความหนาแน่นสูงและระบบเชื่อมต่อคลาวด์สำหรับ AI",
-                            "8 ธ.ค. 2026: TD Cowen ยกให้ EQIX เป็น \"2027 Best Idea\" และคงคำแนะนำ Buy จากภาวะอุปทานตึงตัวและอำนาจการตั้งราคา แม้ปรับลดราคาเป้าหมายจาก $1,210 เป็น $1,117",
-                            "8 ธ.ค. 2026: ผลสำรวจ State of Multicloud AI 2027 ของ Equinix จากผู้นำเทคโนโลยีองค์กร 805 รายชี้ว่า 87% คาดว่า AI จะเปลี่ยนโครงสร้างเครือข่ายใน 3 ปี แม้ 76% เคยชะลอโครงการจากปัญหาความปลอดภัยและโครงสร้างพื้นฐาน",
-                            "2 ธ.ค. 2026: แต่งตั้ง Michiel Eielts เป็นประธานภูมิภาค EMEA ขณะที่แบบรายงาน Form 4 ต้นเดือน ธ.ค. พบการขายหุ้นตามแผนอัตโนมัติ Rule 10b5-1 ของผู้บริหาร (เช่น EVP ฝ่ายปฏิบัติการราว $158,300) เพื่อชำระภาษีหุ้นรางวัล",
-                            "10 พ.ย. 2026: ออกหุ้นกู้สีเขียววงเงิน €2.5 พันล้าน (ราว $2.7 พันล้าน) ซึ่งใหญ่ที่สุดของบริษัท เพื่อรองรับการขยายศูนย์ข้อมูลยั่งยืนในยุโรป พร้อมเปิดศูนย์ข้อมูล SG6 ในสิงคโปร์รองรับงาน AI ในเอเชียแปซิฟิก"
+                            "15 ธ.ค. 2026: นักวิเคราะห์ Brendan Lynch จาก Barclays ปรับเพิ่มคำแนะนำ EQIX เป็น Overweight จาก Equal-Weight และขยับราคาเป้าหมายเป็น $1,164 (จาก $1,135) จากแรงหนุนยอดจอง AI และอุปสงค์ปี 2027",
+                            "14 ธ.ค. 2026: บริษัทย่อย Equinix Europe 2 Financing Corp. ปิดการขายหุ้นกู้ไม่ด้อยสิทธิ $750 ล้าน ดอกเบี้ย 6.300% ครบกำหนด ก.พ. 2034 (Form 8-K) และทำสว็อปเป็นสกุลยูโรทำให้ต้นทุนจริงลดเหลือราว 4.77%",
+                            "14 ธ.ค. 2026: วางศิลาฤกษ์ศูนย์ข้อมูล IL5 ขนาด 24 MW เฟสเดียวในอิสตันบูล ซึ่งเป็นแห่งที่ 4 ในตุรกี เพื่อขยายจุดเชื่อมต่อระหว่างยุโรป ตะวันออกกลาง และเอเชียกลาง",
+                            "8 ธ.ค. 2026: รายงาน State of Multicloud AI 2027 สำรวจผู้นำไอทีกว่า 800 ราย พบ 87% คาดว่า AI จะเปลี่ยนโครงสร้างเครือข่ายใน 3 ปี แต่ 76% เคยชะลอโครงการเพราะความปลอดภัย อธิปไตยข้อมูล และคอขวด",
+                            "กลาง ธ.ค. 2026: Equinix คงสถานะผู้ให้บริการ ICT สำคัญภายใต้กฎหมาย DORA ของยุโรป และเผยความคืบหน้าศูนย์ข้อมูล SV18 มูลค่า $440 ล้านในซิลิคอนวัลเลย์ (เปิด Q2 2026, ระบายความร้อนด้วยอากาศไม่ใช้น้ำประจำ)",
+                            "พ.ย. 2026: ออกกรีนบอนด์ €2.5 พันล้าน 4 ชุด (ใหญ่ที่สุดเท่าที่เคยออก) เพื่อลงทุนศูนย์ข้อมูลประหยัดพลังงาน และเปิดศูนย์ข้อมูล SG6 ที่พร้อมรองรับ AI ในสิงคโปร์"
                         ],
-               "opportunity":  "สำหรับนักลงทุนระยะยาวในโครงสร้างพื้นฐาน AI การย่อตัวลงมาใกล้โซน $956–$978 ดูสวนทางกับพื้นฐานที่แข็งแกร่งขึ้น ข้อจำกัดด้านไฟฟ้าและกฎระเบียบการสร้างศูนย์ข้อมูลใหม่ทั่วโลกยิ่งเพิ่มความหายากให้กับเครือข่าย 282 แห่งของ Equinix ช่วยให้ปรับราคาได้โดยลูกค้าไม่ย้ายออก เมื่อองค์กรขยับจากช่วงทดลอง AI สู่การใช้งานจริงแบบกระจายศูนย์ จุดเชื่อมต่อกว่า 522,000 จุดและยอดจองระบบ liquid cooling ที่โตแรงจะช่วยสร้างกระแสเงินสดประจำต่อเนื่องระยะยาว",
-               "opportunityCheck":  "โครงสร้างคะแนนโอกาส AI บนหน้าเพจโดยรวมสมเหตุสมผล เพราะ Equinix เป็น REIT ด้าน colocation และการเชื่อมต่อเครือข่ายที่กระจายฐานลูกค้า ไม่ใช่ผู้ให้เช่าศูนย์ฝึก AI โดยตรง ดังนั้นคะแนนสัดส่วนรายได้ AI ระดับปานกลาง-ต่ำและคะแนนตำแหน่งตลาดที่สูงจึงสอดคล้องกับความจริง อย่างไรก็ตาม คะแนนด้านคอขวดและอำนาจการตั้งราคาดูต่ำไปเล็กน้อยและควรขยับขึ้น เนื่องจากงบ Q3 2026 ที่ปรับเพิ่มเป้ารอบที่ 3 ยอดจองสถิติใหม่ $533 ล้าน และถ้อยแถลงผู้บริหารเมื่อ 9 ธ.ค. ยืนยันว่าภาวะขาดแคลนไฟฟ้าช่วยเพิ่มอำนาจปรับราคาได้โดยลูกค้าไม่ไหลออก",
+               "opportunity":  "หากการใช้งาน AI ขององค์กรขยับจากช่วงฝึกโมเดลไปสู่งาน inference ที่กระจายตัวใกล้ผู้ใช้และข้อมูลจริงมากขึ้น ศูนย์ข้อมูลกว่า 270 แห่งในเขตเมืองและความหนาแน่นของการเชื่อมต่อจะช่วยให้ Equinix สร้างรายได้ประจำได้ต่อเนื่อง การปรับขึ้นเป้าทั้งปี 2026 เป็นครั้งที่สาม ยอดจองรายไตรมาสสูงสุดเป็นประวัติการณ์ $533 ล้าน และแผนส่งมอบตู้แร็คเร็วขึ้นราว 40% สะท้อนว่าอุปสงค์เริ่มแปลงเป็นกระแสเงินสดจริง นอกจากนี้ Inference Exchange (Q1 2027) และต้นทุนหนี้ยูโรหลังสว็อปที่ต่ำช่วยยืดระยะการเติบโตได้ดี",
+               "opportunityCheck":  "โครงสร้างคะแนนโอกาส AI บนหน้าเว็บโดยรวมสมเหตุสมผลสำหรับผู้นำโคโลเคชันที่กำลังขยับสู่งาน inference แต่สัดส่วนรายได้ AI อาจถูกประเมินต่ำไปเล็กน้อยเมื่อดูจากยอดจอง Q3 2026 ที่ทำสถิติสูงสุด ($533 ล้าน, +35% YoY) และการปรับขึ้นเป้าทั้งปี 2026 ซึ่งสะท้อนความต้องการตู้แร็ครองรับ AI ที่เร็วขึ้น ขณะเดียวกันควรมองมุมบวกต่อด้านทางเลือกในการเติบโต (optionality) เพิ่มขึ้นเล็กน้อยจากโครงการ Inference Exchange (Q1 2027) ร่วมกับ NVIDIA และ Together AI รวมถึง Fabric One ส่วนคะแนนความแข็งแกร่งของตำแหน่งทางการตลาดที่สูงที่สุดยังเหมาะสมจากเครือข่ายเชื่อมต่อกว่า 270 แห่งและสถานะ DORA ในยุโรป",
                "pros":  [
-                            "งบ Q3 2026 รายได้โต 11% YoY แตะ $2.571 พันล้าน ยอดจองทำสถิติใหม่ $533 ล้าน (+35% YoY) พร้อมปรับเพิ่มเป้าปี 2026 รอบที่ 3 ติดต่อกัน",
-                            "ยอดจองระบบระบายความร้อนด้วยของเหลวพุ่งกว่า 10 เท่า YoY ใน Q3 2026 และมีจุดเชื่อมต่อรวมทะลุ 522,000 จุดใน 282 ศูนย์ข้อมูล",
-                            "ข้อจำกัดด้านไฟฟ้าและกฎระเบียบการสร้างศูนย์ใหม่ช่วยเสริมอำนาจการตั้งราคาในทำเลเมืองสำคัญที่มีอุปทานจำกัด",
-                            "โครงการ SV18 ($440 ล้าน) ในสหรัฐฯ ศูนย์ SG6 ในสิงคโปร์ และหุ้นกู้สีเขียว €2.5 พันล้าน ช่วยขยายกำลังผลิตที่พร้อมรับ AI สู่ปี 2027"
+                            "รายได้ Q3 2026 แตะ $2.571 พันล้าน (+11% YoY) พร้อมยอดจองสูงสุดเป็นประวัติการณ์ $533 ล้าน (+35% YoY) และปรับขึ้นเป้าทั้งปี 2026 เป็นครั้งที่สาม",
+                            "Barclays ปรับเพิ่มคำแนะนำเป็น Overweight เมื่อ 15 ธ.ค. 2026 สะท้อนมุมมองสถาบันเชิงบวกต่ออุปสงค์ศูนย์ข้อมูลปี 2027",
+                            "กรีนบอนด์ €2.5 พันล้าน (พ.ย. 2026) และหุ้นกู้ $750 ล้านที่สว็อปเป็นต้นทุนยูโรราว 4.77% (14 ธ.ค. 2026) ช่วยล็อกทุนระยะยาวสำหรับขยายกำลังการผลิต",
+                            "การเริ่มสร้าง IL5 (24 MW, 14 ธ.ค.) และการคงสถานะผู้ให้บริการสำคัญ DORA ในยุโรปตอกย้ำความได้เปรียบด้านเครือข่ายเชื่อมต่อทั่วโลก",
+                            "ราคาอยู่เหนือ EMA 50, 100 และ 200 พร้อม MACD histogram เป็นบวก (7.72) และ RSI 14 อยู่ที่ 63.78 ในโซนแข็งแกร่ง"
                         ],
                "risks":  [
-                             "อัตราดอกเบี้ยที่สูงขึ้นหรือส่วนต่างเครดิตที่กว้างขึ้นอาจกดดันมูลค่าหุ้น REIT และเพิ่มต้นทุนรีไฟแนนซ์ของภาระหนี้ที่เพิ่มขึ้น",
-                             "ความล่าช้าในการนำ AI ขึ้นระบบจริงขององค์กร—ซึ่ง 76% ของผู้ตอบแบบสำรวจระบุว่าติดปัญหาความปลอดภัยและโครงสร้างพื้นฐาน—อาจชะลอการรับรู้รายได้ colocation",
-                             "ข้อจำกัดโครงข่ายไฟฟ้าและการอนุญาตสร้างในหลายภูมิภาคอาจทำให้กำหนดส่งมอบศูนย์ข้อมูลใหม่ของ Equinix ล่าช้าและต้นทุนก่อสร้างสูงขึ้น",
-                             "ผู้ให้บริการคลาวด์รายใหญ่ (hyperscalers) ที่พัฒนาโครงข่าย inference เองอาจจำกัดการเติบโตของบริการ colocation แบบดั้งเดิมในระยะยาว"
+                             "งบลงทุน (CapEx) ระดับสูงต่อเนื่องที่ $5–$6 พันล้านในปี 2026 อาจกดดันกระแสเงินสดอิสระหากการปล่อยเช่าตู้แร็ค AI ช้ากว่าคาด",
+                             "หากอัตราดอกเบี้ยทรงตัวสูงนานจะเพิ่มต้นทุนรีไฟแนนซ์สำหรับหนี้ทั้งสกุลยูโรและดอลลาร์ที่ขยายตัวขึ้น",
+                             "การแข่งขันจากไฮเปอร์สเกลเลอร์และแคมปัสฝึก AI ขนาดกิกะวัตต์อาจดึงงาน AI ขนาดใหญ่ไปนอกศูนย์โคโลเคชันเขตเมือง",
+                             "อุปสรรคด้านอธิปไตยข้อมูล ความปลอดภัย และข้อจำกัดด้านไฟฟ้า (ซึ่งผู้นำไอที 76% ในผลสำรวจระบุไว้) อาจทำให้โครงการ inference ล่าช้า"
                          ],
-               "summary":  "หุ้น Equinix (EQIX) ร่วง 3.66% เมื่อวันที่ 10 ธ.ค. 2026 ปิดที่ $978.38 หลุดต่ำกว่าเส้นค่าเฉลี่ย 200 วัน แม้ไม่มีข่าวลบเชิงพื้นฐาน โดยข่าวล่าสุดเป็นบวก ทั้งการลงทุน $440 ล้านในศูนย์ SV18 ที่ San Jose (10 ธ.ค.) การออกหุ้นกู้สีเขียว €2.5 พันล้านและเปิดศูนย์ SG6 ที่สิงคโปร์ (10 พ.ย.) รวมถึง TD Cowen ยกให้เป็น \"2027 Best Idea\" (8 ธ.ค. แม้ปรับเป้าเป็น $1,117) เมื่อเทียบกับงบ Q3 2026 ที่ยอดจองทำสถิติใหม่ $533 ล้านและปรับเพิ่มเป้าทั้งปีรอบที่ 3 คูเมืองระยะยาวยังแข็งแกร่งเหมือนเดิม",
-               "technical":  "ภาพเทคนิคของ EQIX อยู่ในโหมดขาลง (bearish) หลังร่วง 3.66% เมื่อวันที่ 10 ธ.ค. ปิดที่ $978.38 ใกล้จุดต่ำสุดของวันที่ $977.70 ราคาหลุดต่ำกว่าเส้น EMA (Exponential Moving Average — ค่าเฉลี่ยเคลื่อนที่ที่ให้น้ำหนักราคาล่าสุดเพื่อดูแนวโน้ม) ทั้ง 3 เส้น ได้แก่ EMA 50 ($1,013.49), EMA 100 ($1,018.54) และ EMA 200 ($1,001.23) โดย EMA 50 อยู่ต่ำกว่า EMA 100 อยู่แล้ว ทำให้โซน $1,001–$1,019 กลายเป็นแนวต้านสำคัญ โมเมนตัมยืนยันแรงขาย: MACD (12/26/9 — ตัวชี้วัดแนวโน้มและแรงส่ง) อยู่ที่ -5.31 ต่ำกว่าเส้น signal ที่ -4.11 และ histogram ติดลบ -1.19 ส่วน RSI 14 (ดัชนีแรงเหวี่ยง 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 42.94 เอียงไปทางอ่อนตัวแต่ยังไม่ oversold ในกรอบ Bollinger Bands (20/2 — กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่ต่ำกว่าเส้นกลาง $1,010.13 และขยับเข้าใกล้แนวรับกรอบล่างที่ $955.98 โดยอยู่ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($1,128.68) ราว 13.3% แต่ยังสูงกว่าจุดต่ำสุด ($726.95) 62.6% อย่างไรก็ตาม ปริมาณซื้อขาย 363,800 หุ้น ต่ำกว่าค่าเฉลี่ย 20 วันที่ 700,045 ถึง 48% บ่งชี้แรงขายเบาบางมากกว่าการเทขายรุนแรงของสถาบัน"
+               "summary":  "Equinix (EQIX) ปิดที่ $1,072.96 เมื่อ 24 ธ.ค. 2026 ต่ำกว่าจุดสูงสุดในรอบ 52 สัปดาห์ ($1,128.68) ราว 5% โดยเคลื่อนไหวเหนือเส้นค่าเฉลี่ยหลักทั้งหมด ในรอบเดือนที่ผ่านมา Barclays ปรับเพิ่มคำแนะนำ (15 ธ.ค.) บริษัทปิดดีลหุ้นกู้ $750 ล้านที่สว็อปเป็นยูโรต้นทุนราว 4.77% (14 ธ.ค.) วางศิลาฤกษ์ IL5 ขนาด 24 MW ในอิสตันบูล (14 ธ.ค.) และคงสถานะ DORA ในยุโรป เมื่อรวมกับยอดจอง Q3 2026 สูงสุดเป็นประวัติการณ์ ($533 ล้าน, +35% YoY) และการขึ้นเป้าปี 2026 เป็นครั้งที่สาม ป้อมปราการธุรกิจระยะยาวยังแข็งแกร่ง",
+               "technical":  "ข้อมูล ณ วันที่ 24 ธ.ค. 2026 (ประวัติราคา 501 วันทำการ) EQIX อยู่ในแนวโน้มขาขึ้น โดยราคาปิด $1,072.96 (+1.04%, กรอบวัน $1,061.36–$1,074.80) ยืนเหนือเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โพเนนเชียล (EMA—เส้นวัดแนวโน้ม) ทั้งสามเส้นอย่างชัดเจน ได้แก่ EMA 50 ที่ $1,022.18, EMA 100 ที่ $1,022.12 และ EMA 200 ที่ $1,004.55 เรียงตัวแบบขาขึ้น ด้านโมเมนตัม MACD (12/26/9—ตัวชี้วัดแรงส่งแนวโน้ม) อยู่ที่ 13.49 เหนือเส้น signal ที่ 5.78 โดยมี histogram เป็นบวกที่ 7.72 ขณะที่ RSI 14 (มาตรวัดแรงซื้อขาย 0–100; เกิน 70 คือซื้อมากเกินไป) อยู่ที่ 63.78 สะท้อนแรงส่งที่ดีแต่ยังไม่ตึงตัวเกินไป ด้านความผันผวน ราคาอยู่ชิดกรอบบนของ Bollinger Band (20/2—กรอบแกว่งตัวปกติ) ที่ $1,078.31 สูงกว่าเส้นกลาง $1,019.10 และกรอบล่าง $959.88 และอยู่โซนบนของกรอบ 52 สัปดาห์ ($755.22–$1,128.68) มีแนวต้านใกล้ที่ $1,078.31 และ $1,128.68 ส่วนแนวรับอยู่ที่ $1,019–$1,022 (เส้นกลางและ EMA 50/100) และ $1,004.55 (EMA 200) ข้อสังเกตคือปริมาณซื้อขายอยู่ที่ 225,500 หุ้น หรือราว 35% ของค่าเฉลี่ย 20 วัน (646,390 หุ้น) ตามบรรยากาศการซื้อขายเบาบางช่วงคริสต์มาสอีฟ"
            },
     "sources":  [
                     {
-                        "date":  "2026-02-11",
-                        "publisher":  "SEC EDGAR (Equinix FY2025 Form 10-K)",
-                        "title":  "Equinix, Inc. Annual Report (Form 10-K) for Fiscal Year Ended December 31, 2025",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000032/eqix-20251231.htm"
+                        "date":  "2026-10-28",
+                        "publisher":  "Equinix Investor Relations",
+                        "title":  "Equinix Financial Results \u0026 Third-Quarter 2026 Earnings Release",
+                        "url":  "https://investor.equinix.com/financials/financial-results"
                     },
                     {
                         "date":  "2026-10-28",
                         "publisher":  "Equinix Investor Relations",
-                        "title":  "Equinix Reports Third-Quarter 2026 Results and Raises 2026 Guidance",
-                        "url":  "https://investor.equinix.com/news-events/news/press-releases/news-details/2026/Equinix-Reports-Third-Quarter-Results-and-Raises-2026-Guidance/default.aspx"
+                        "title":  "Equinix Quarterly Financial Information (Q3 2026)",
+                        "url":  "https://investor.equinix.com/financial-results/financial-info/default.aspx"
                     },
                     {
-                        "date":  "2026-11-10",
-                        "publisher":  "PR Newswire / Equinix",
-                        "title":  "Equinix Issues €2.5 Billion in Green Bonds to Advance Sustainability Initiatives",
-                        "url":  "https://www.prnewswire.com/news-releases/equinix-issues-2-5-billion-in-green-bonds-to-advance-sustainability-initiatives-302952528.html"
-                    },
-                    {
-                        "date":  "2026-12-08",
-                        "publisher":  "Investing.com",
-                        "title":  "Equinix stock price target cut by TD Cowen to $1,117 on 2027 outlook",
-                        "url":  "https://www.investing.com/news/stock-market-news/equinix-stock-price-target-cut-by-td-cowen-to-1117-on-2027-outlook-432SI-934346"
-                    },
-                    {
-                        "date":  "2026-12-08",
-                        "publisher":  "Equinix Investor Relations",
-                        "title":  "87% of Enterprises Surveyed Expect AI to Change Network Architectures Within Three Years",
-                        "url":  "https://investor.equinix.com/news-and-events/news-releases/news-release-details/2026/87-of-Enterprises-Surveyed-Expect-AI-to-Change-Network-Architectures-Within-Three-Years/default.aspx"
-                    },
-                    {
-                        "date":  "2026-12-10",
-                        "publisher":  "Equinix Newsroom",
-                        "title":  "Equinix Strengthens Commitment to Sustainable Growth and Community Investment in San Jose",
-                        "url":  "https://www.equinix.com/newsroom/press-releases/2026/12/equinix-strengthens-commitment-to-sustainable-growth-and-community-investment-in-san-jose"
+                        "date":  "2026-02-11",
+                        "publisher":  "U.S. SEC / Equinix Investor Relations",
+                        "title":  "Equinix, Inc. FY2025 Form 10-K Annual Report (Total Revenues $9,217M)",
+                        "url":  "https://investor.equinix.com/financials/financial-results"
                     }
                 ],
     "revenueMix":  {
@@ -757,34 +747,34 @@
                                         {
                                             "ai":  "partly",
                                             "name":  "Colocation",
-                                            "name_th":  "บริการพื้นที่วางเซิร์ฟเวอร์ (Colocation)",
+                                            "name_th":  "โคโลเคชัน (Colocation)",
                                             "pct":  70
                                         },
                                         {
                                             "ai":  "partly",
                                             "name":  "Interconnection",
-                                            "name_th":  "บริการเชื่อมต่อเครือข่าย (Interconnection)",
+                                            "name_th":  "การเชื่อมต่อโครงข่าย (Interconnection)",
                                             "pct":  18
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Non-recurring services \u0026 equipment",
-                                            "name_th":  "บริการและอุปกรณ์แบบไม่เกิดซ้ำ (Non-recurring)",
-                                            "pct":  5
-                                        },
-                                        {
-                                            "ai":  "none",
                                             "name":  "Managed infrastructure",
-                                            "name_th":  "โครงสร้างพื้นฐานแบบบริหารจัดการ (Managed Infrastructure)",
+                                            "name_th":  "โครงสร้างพื้นฐานแบบมีการจัดการ",
                                             "pct":  5
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Other recurring revenues",
+                                            "name":  "Non-recurring revenues",
+                                            "name_th":  "รายได้ที่ไม่เกิดซ้ำ (Non-recurring)",
+                                            "pct":  5
+                                        },
+                                        {
+                                            "ai":  "none",
+                                            "name":  "Other recurring",
                                             "name_th":  "รายได้ประจำอื่น ๆ",
                                             "pct":  2
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000032/eqix-20251231.htm"
+                       "source":  "https://investor.equinix.com/financials/financial-results"
                    }
 }

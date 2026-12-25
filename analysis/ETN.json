@@ -2,85 +2,47 @@
     "ticker":  "ETN",
     "name":  "Eaton",
     "symbol":  "NYSE:ETN",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:06:46Z",
+    "generatedAt":  "2026-12-25T15:01:50Z",
     "costUsd":  null,
+    "durationSec":  98,
+    "tokens":  null,
     "stance":  "bearish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NYSE:ETN",
                        "yahoo":  "ETN",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:04:42Z",
-                       "price":  319.93,
-                       "open":  331.22,
-                       "high":  335.13,
-                       "low":  319.57,
-                       "volume":  2490200,
-                       "avgVolume20":  2837335,
-                       "changePct":  -4.94,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:00:21Z",
+                       "price":  335.28,
+                       "open":  335.32,
+                       "high":  336.81,
+                       "low":  334.12,
+                       "volume":  596100,
+                       "avgVolume20":  2685995,
+                       "changePct":  -0.18,
                        "historyDays":  501,
-                       "ema50":  361.38,
-                       "ema100":  378.94,
-                       "ema200":  382.94,
+                       "ema50":  350.14,
+                       "ema100":  369.49,
+                       "ema200":  377.44,
                        "bb":  {
-                                  "upper":  362.11,
-                                  "middle":  335.6,
-                                  "lower":  309.09
+                                  "upper":  356.54,
+                                  "middle":  331.82,
+                                  "lower":  307.1
                               },
                        "macd":  {
-                                    "macd":  -9.46,
-                                    "signal":  -10.84,
-                                    "hist":  1.38
+                                    "macd":  -4.81,
+                                    "signal":  -7.72,
+                                    "hist":  2.91
                                 },
-                       "rsi14":  40.51,
+                       "rsi14":  49.55,
                        "high52w":  478,
                        "low52w":  301.43,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         405.28
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         404.59
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         419.87
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         402.68
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         408.26
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         426.12
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         412.31
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         398.52
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         413.42
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         395.68
-                                     ],
                                      [
                                          "2026-07-08",
                                          399.56
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          319.93
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         320.37
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         317.45
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         306.34
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         315.24
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         331.68
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         335.34
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         337.04
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         329.44
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         335.89
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         335.28
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          399.72,
-                                          399.91,
-                                          400.69,
-                                          400.77,
-                                          401.06,
-                                          402.05,
-                                          402.45,
-                                          402.29,
-                                          402.73,
-                                          402.45,
                                           402.34,
                                           402.48,
                                           402.67,
@@ -642,105 +634,119 @@
                                           365.59,
                                           364.15,
                                           363.07,
-                                          361.38
+                                          361.38,
+                                          359.77,
+                                          358.11,
+                                          356.08,
+                                          354.48,
+                                          353.59,
+                                          352.87,
+                                          352.25,
+                                          351.35,
+                                          350.75,
+                                          350.14
                                       ]
                    },
     "en":  {
-               "caution":  "Do not assume a 33% pullback guarantees an immediate bottom. Shares dropped 4.94% on December 10, 2026, remain well below all three EMAs, and face fresh analyst caution after Wolfe Research downgraded ETN on December 8 and JPMorgan trimmed its target on December 7. Higher net debt from the $9.5 billion Boyd Thermal acquisition also makes the stock more sensitive to interest-rate shifts and any pause in hyperscaler data center spending.",
+               "caution":  "Despite record orders and a $20.4B electrical backlog, Wall Street analysts cut targets sharply in December 2026 over valuation multiple compression and industrial positioning. Execution risks remain around integrating the $9.5B Boyd Thermal deal, managing specialized raw-material bottlenecks such as grain-oriented electrical steel, and completing the final regulatory approval for the Dana Mobility transaction. Technically, a sustained break below $307.10 or $301.43 would signal renewed downside risk.",
                "cons":  [
-                            "Stock fell 33.1% from its $478.00 52-week high to $319.93 on December 10, 2026, trading below all major moving averages.",
-                            "Wolfe Research downgraded ETN to Peer Perform on December 8, 2026, following price-target cuts by JPMorgan, BMO, and Baird.",
-                            "The $9.5 billion Boyd Thermal acquisition raised net debt, increasing sensitivity to interest rates and valuation compression.",
-                            "Any slowdown in hyperscaler AI capital spending would pressure expectations after three straight 2026 guidance raises."
+                            "Multiple Wall Street firms turned cautious in December 2026, including downgrades by Wells Fargo (Dec 15) and Wolfe Research (Dec 8) and target cuts from Citi, JPMorgan, BMO Capital, and Baird.",
+                            "Shares sit in a bearish EMA stack roughly 30% below the $478 52-week high, with resistance overhead at $350.14–$377.44.",
+                            "Heavy capacity expansion, Boyd Thermal integration costs, and supply tightness in grain-oriented electrical steel could pressure GAAP margins.",
+                            "Holiday-thin volume of 596,100 shares (about 22% of the 20-day average) weakens confirmation of the recent rebound above $331.82."
                         ],
-               "fundamental":  "Eaton sits at the heart of the AI power bottleneck, supplying switchgear, transformers, busways, and uninterruptible power supplies from the utility grid to the server rack. Its March 2026 $9.5 billion acquisition of Boyd Thermal added direct-to-chip liquid cooling (forecasted at $1.5 billion in 2026 data center sales), creating an integrated grid-to-chip offering. In Q3 2026 (reported November 3), sales jumped 28% year-over-year to $8.9 billion, adjusted EPS hit a record $3.68, segment margins reached 25.3%, and Electrical backlog topped $20 billion. Meanwhile, Dana stockholders approved merging with Eaton\u0027s Mobility unit on December 7, 2026, set to close in late Q1 2027 and leave Eaton a purer, higher-margin Electrical and Aerospace leader.",
-               "headline":  "Record AI backlog clashes with 33% pullback and analyst downgrades",
+               "fundamental":  "Eaton\u0027s FY2025 revenue of $27.45B came from Electrical Americas ($13.28B, 48.4%), Electrical Global ($6.82B, 24.8%), Aerospace ($4.25B, 15.5%), Vehicle ($2.50B, 9.1%), and eMobility ($0.60B, 2.2%). In Q3 2026 (reported Nov 3, 2026), sales jumped 28% YoY to $8.95B (19% organic, 8% acquisitions, 1% FX), with record 25.3% segment margins and adjusted EPS of $3.68. Management raised FY2026 adjusted EPS guidance to $13.70–$13.80 on 13%–15% organic growth. Data center revenue surged roughly 65% YoY with rolling 12-month orders up over 100%, lifting electrical backlog to $20.4B (+46% YoY). The $9.5B Boyd Thermal acquisition (closed Mar 12, 2026) adds liquid cooling for a full grid-to-chip offering, while the planned Dana Mobility separation sharpens focus on higher-margin electrical and aerospace franchises.",
+               "headline":  "Record AI Backlog Meets Analyst Cuts and Bearish Trend",
                "news":  [
-                            "November 3, 2026: Eaton reported record Q3 2026 sales of $8.9 billion (+28% YoY) and adjusted EPS of $3.68 (+20% YoY), raising full-year 2026 organic growth guidance to 13%–15% and adjusted EPS to $13.70–$13.80 for the third time this year.",
-                            "November 18–23, 2026: Erste Group downgraded ETN from Buy to Hold on November 18, and Robert W. Baird cut its price target from $485 to $375 on November 23 amid valuation and AI capex-digestion concerns.",
-                            "December 4–8, 2026: BMO trimmed its target from $486 to $460 (Dec 4), JPMorgan lowered its target from $395 to $382 (Dec 7), and Wolfe Research downgraded ETN from Outperform to Peer Perform (Dec 8).",
-                            "December 7, 2026: Dana stockholders voted 84.59% in favor of combining with Eaton\u0027s Mobility Group in a ~$5.1 billion Reverse Morris Trust transaction expected to close around the end of Q1 2027."
+                            "Dec 16, 2026: Eaton launched commercial availability of its NeoCore medium-voltage solid-state transformer platform, the first MV SST certified by UL Solutions under UL 2877 (6th Edition) for AI data centers and 800 VDC architectures, built in Youngsville, North Carolina.",
+                            "Dec 15, 2026: Wells Fargo downgraded Eaton from Overweight to Equal-Weight and cut its target from $485 to $365; earlier, Wolfe Research downgraded to Peer Perform (Dec 8), while Citi (Dec 14), JPMorgan (Dec 7), BMO Capital (Dec 4), and Baird (Nov 23) lowered targets.",
+                            "Dec 7, 2026: Dana Incorporated stockholders voted (~84.59% of eligible shares) to approve the Reverse Morris Trust merger with Eaton\u0027s Mobility business; one regulatory approval remains, targeting a late Q1 2027 close.",
+                            "December 2026: An Eaton-led consortium including Airbus and the University of Bath secured a £14.5 million UK government-backed CHAMP project to develop cryogenic (−253°C) liquid hydrogen fuel pumps for commercial aircraft.",
+                            "Nov 3, 2026 (context): Q3 2026 results delivered record $8.95B revenue (+28% YoY), $3.68 adjusted EPS, a $20.4B electrical backlog, and raised FY2026 adjusted EPS guidance of $13.70–$13.80."
                         ],
-               "opportunity":  "The wide gap between deteriorating share sentiment and accelerating fundamentals is the key long-term setup to watch. While ETN trades near $319.93—close to support at the $309.09 lower Bollinger Band and $301.43 52-week low—its Electrical backlog exceeds $20 billion and data center revenue grew ~65% in Q3 2026. Once the Mobility divestiture closes in Q1 2027, Eaton\u0027s revenue mix shifts further toward high-margin grid, data center power, and Boyd Thermal liquid cooling.",
-               "opportunityCheck":  "The page\u0027s AI revenue exposure score now looks too low. Data center revenue surged ~65% year-over-year in Q3 2026, rolling 12-month data center orders more than doubled, and the March 2026 Boyd Thermal acquisition adds ~$1.5 billion in annual liquid-cooling sales. Moreover, spinning off Mobility to Dana in Q1 2027 removes roughly 11% of non-AI revenue. I would raise exposure meaningfully and nudge optionality slightly higher for the combined power-plus-liquid-cooling system, while keeping market growth, position, and bottleneck unchanged.",
+               "opportunity":  "Eaton\u0027s installed base and distribution channels remain intact as AI data center power and cooling converge. The UL-certified NeoCore platform positions Eaton early for 800 VDC architectures that shrink footprint by up to 40%, while Boyd Thermal unlocks cross-selling across liquid-cooled racks. Completing the Dana Mobility exit in late Q1 2027 should further simplify the portfolio into higher-margin electrical and aerospace businesses. Technical confirmation of recovery would require reclaiming the $350.14–$356.54 resistance zone on stronger volume.",
+               "opportunityCheck":  "The page\u0027s AI revenue-exposure score looks understated after Q3 2026 data center sales grew about 65% YoY, rolling 12-month orders more than doubled, and the $9.5B Boyd Thermal deal added liquid cooling ahead of the Dana Mobility exit—all concentrating Eaton further in AI infrastructure. Optionality also merits a modest upward tilt following the Dec 16 UL-certified NeoCore solid-state transformer launch for 800 VDC architectures. Market growth, position, and bottleneck scores appear broadly fair given the $20.4B electrical backlog balanced against ongoing margin and steel-supply constraints.",
                "pros":  [
-                            "Q3 2026 revenue surged 28% YoY to a record $8.9 billion, with data center sales up ~65% and Electrical backlog exceeding $20 billion.",
-                            "Management raised full-year 2026 adjusted EPS guidance for the third time to $13.70–$13.80 on record 25.3% segment margins.",
-                            "Dana stockholders approved the $5.1 billion Mobility merger on December 7, 2026, sharpening Eaton\u0027s focus on Electrical and Aerospace by Q1 2027.",
-                            "The March 2026 Boyd Thermal acquisition adds ~$1.5 billion in data center liquid cooling, extending Eaton\u0027s moat from grid to chip."
+                            "Data center revenue surged about 65% YoY in Q3 2026 with rolling 12-month orders more than doubling, pushing electrical backlog to a record $20.4B (+46% YoY).",
+                            "NeoCore became the first medium-voltage solid-state transformer to earn UL 2877 certification on Dec 16, 2026, targeting next-generation 800 VDC AI data centers.",
+                            "The $9.5B Boyd Thermal acquisition (closed Mar 12, 2026) expands Eaton into liquid cooling, creating an end-to-end grid-to-chip offering.",
+                            "Dana stockholders approved the Eaton Mobility Reverse Morris Trust merger on Dec 7, 2026 (~84.59% in favor), clearing a major step toward a late Q1 2027 close.",
+                            "Management raised FY2026 adjusted EPS guidance to $13.70–$13.80 after record Q3 adjusted EPS of $3.68 and 25.3% segment margins."
                         ],
                "risks":  [
-                             "Hyperscaler AI data center capex moderation or project permitting delays could slow order growth from current triple-digit levels.",
-                             "Integration execution and elevated net debt following the $9.5 billion Boyd Thermal acquisition.",
-                             "Persistent valuation multiple compression if bond yields rise or industrial sector rotation continues.",
-                             "Cyclical softness in legacy commercial, industrial, or European electrical end-markets offsetting data center strength."
+                             "Continued valuation multiple compression across industrial and electrical-equipment peers.",
+                             "Integration execution and margin drag from the $9.5B Boyd Thermal acquisition and capacity expansions.",
+                             "Supply-chain bottlenecks in specialized materials such as grain-oriented electrical steel (GOES).",
+                             "Delay or complication in securing the final regulatory approval for the Dana Mobility transaction."
                          ],
-               "summary":  "Eaton\u0027s business is firing on all cylinders, yet its stock is in a sharp technical downtrend. On November 3, 2026, Eaton posted record Q3 revenue of $8.9 billion (+28% YoY), ~65% data center sales growth, and a $20 billion-plus Electrical backlog, while Dana shareholders approved spinning off Eaton\u0027s Mobility unit on December 7. Even so, shares slid 4.94% to $319.93 on December 10—down 33.1% from their $478.00 peak—pressured by valuation compression, sector rotation, and Wolfe Research\u0027s December 8 downgrade. The long-term moat thesis remains intact.",
-               "technical":  "ETN\u0027s chart is firmly bearish as of December 10, 2026, closing at $319.93 (-4.94% on the day) after a 33.1% slide from its $478.00 52-week high. Trend structure is negative: price sits well below the EMA 50 ($361.38), EMA 100 ($378.94), and EMA 200 ($382.94)—exponential moving averages that track medium- and long-term trend—which are stacked in bearish order. Momentum shows mixed exhaustion: RSI 14 (a 0–100 momentum gauge; under 30 is oversold) stands at 40.51, weak but not yet oversold, while MACD 12/26/9 (a trend-momentum oscillator) remains deeply negative at -9.46, though slightly above its -10.84 signal line (histogram +1.38), indicating selling speed had briefly eased before December 10\u0027s drop. Price sits in the lower half of the Bollinger Bands 20/2 (a volatility channel around the 20-day average) and just 10.5% above the bottom of its $301.43–$478.00 52-week range. Daily volume of 2.49 million was 12% below the 20-day average (2.84 million), suggesting steady distribution rather than panic capitulation. Key support lies at the lower Bollinger Band ($309.09) and 52-week low ($301.43); resistance sits at $335.60 (middle band) and $361.38–$362.11 (EMA 50/upper band)."
+               "summary":  "Eaton (ETN) closed at $335.28 on Dec 24, 2026, down 29.9% from its $478 52-week high, even as AI data center fundamentals remain strong. Q3 2026 revenue hit a record $8.95B (+28% YoY) with a $20.4B electrical backlog, followed in December by UL certification of its NeoCore solid-state transformer and Dana shareholder approval of the Mobility merger. However, downgrades from Wells Fargo (Dec 15) and Wolfe Research (Dec 8) plus broad target cuts kept sentiment cautious. The long-term moat thesis is intact, while the daily trend stays bearish with early stabilization.",
+               "technical":  "As of Dec 24, 2026 (501 trading days of history), ETN closed at $335.28 (-0.18%), sitting in a clear bearish trend. Price trades below all three exponential moving averages (EMAs — smoothed trend lines), which are stacked bearishly: EMA 50 at $350.14 (-4.2%), EMA 100 at $369.49 (-9.3%), and EMA 200 at $377.44 (-11.2%). Those levels form key overhead resistance. Momentum is stabilizing: MACD (12/26/9 — a trend-momentum gauge) remains negative at -4.81, confirming the broader downtrend, but has crossed above its signal line (-7.72) for a positive histogram of +2.91. RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 overbought) sits at 49.55, right in neutral territory. Within Bollinger Bands (20/2 — a volatility envelope around the 20-day mean), price sits just above the middle band ($331.82) between support at $307.10 and resistance at $356.54. ETN stands 11.2% above its $301.43 52-week low and 29.9% below its $478.00 high (lower fifth of the range). Volume was only 596,100 versus a 2,685,995 20-day average (~22%), reflecting pre-holiday thinness that offers weak confirmation."
            },
     "th":  {
-               "caution":  "ไม่ควรด่วนสรุปว่าการปรับฐานลง 33% คือจุดต่ำสุดทันที เพราะราคาหุ้นยังร่วง 4.94% ในวันที่ 10 ธ.ค. 2026 และอยู่ต่ำกว่าเส้น EMA ทั้งสามเส้น ขณะที่แรงกดดันจากนักวิเคราะห์ยังสดใหม่ ทั้ง Wolfe Research ที่ปรับลดคำแนะนำเมื่อ 8 ธ.ค. และ JPMorgan ที่หั่นราคาเป้าหมายเมื่อ 7 ธ.ค. นอกจากนี้ หนี้สุทธิที่เพิ่มขึ้นจากดีลซื้อ Boyd Thermal มูลค่า $9.5 พันล้าน ทำให้หุ้นอ่อนไหวต่อทิศทางดอกเบี้ยและข่าวการชะลองบลงทุนของ Hyperscaler มากขึ้น",
+               "caution":  "แม้คำสั่งซื้อจะทำสถิติสูงสุดและมี backlog กลุ่มไฟฟ้า $20.4B แต่นักวิเคราะห์หลายรายปรับลดราคาเป้าหมายในเดือน ธ.ค. 2026 จากการบีบตัวของค่า P/E และความกังวลด้านการจัดพอร์ตกลุ่มอุตสาหกรรม นอกจากนี้ยังมีความเสี่ยงด้านการควบรวมกิจการ Boyd Thermal มูลค่า $9.5B ปัญหาคอขวดวัตถุดิบอย่างเหล็กแผ่นซิลิคอน (GOES) และขั้นตอนอนุมัติสุดท้ายของดีล Dana Mobility หากราคาหลุดแนวรับ $307.10 หรือ $301.43 อาจเห็นแรงขายระลอกใหม่",
                "cons":  [
-                            "ราคาหุ้นร่วงลง 33.1% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $478.00 มาอยู่ที่ $319.93 เมื่อ 10 ธ.ค. 2026 และต่ำกว่าเส้นค่าเฉลี่ยหลักทั้งหมด",
-                            "Wolfe Research ปรับลดคำแนะนำเป็น Peer Perform เมื่อ 8 ธ.ค. 2026 ตามหลังการหั่นราคาเป้าหมายของ JPMorgan, BMO และ Baird",
-                            "ดีลซื้อ Boyd Thermal มูลค่า $9.5 พันล้านทำให้หนี้สุทธิสูงขึ้น เพิ่มความอ่อนไหวต่อดอกเบี้ยและการบีบตัวของ Valuation",
-                            "หาก Hyperscaler ชะลองบลงทุน AI Data Center ความคาดหวังที่สูงหลังการปรับเป้า 3 รอบในปี 2026 อาจถูกกดดันหนัก"
+                            "นักวิเคราะห์หลายสำนักระมัดระวังมากขึ้นในเดือน ธ.ค. 2026 โดย Wells Fargo (15 ธ.ค.) และ Wolfe Research (8 ธ.ค.) ปรับลดคำแนะนำ ขณะที่ Citi, JPMorgan, BMO และ Baird ลดราคาเป้าหมาย",
+                            "ราคายังเรียงตัวต่ำกว่า EMA ทั้งสามเส้นและอยู่ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($478) ราว 30% โดยมีแนวต้านสำคัญช่วง $350.14–$377.44",
+                            "การขยายกำลังการผลิต ต้นทุนรวมกิจการ Boyd Thermal และอุปทานเหล็กไฟฟ้าที่ตึงตัวอาจกดดันอัตรากำไร GAAP",
+                            "ปริมาณการซื้อขายเบาบางเพียง 596,100 หุ้น (ราว 22% ของค่าเฉลี่ย 20 วัน) จึงยังไม่ยืนยันการฟื้นตัวเหนือ $331.82 อย่างแข็งแรง"
                         ],
-               "fundamental":  "Eaton อยู่ใจกลางคอขวดด้านพลังงานของโครงสร้างพื้นฐาน AI โดยผลิตทั้งสวิตช์เกียร์ หม้อแปลง บัสเวย์ และระบบสำรองไฟ UPS ตั้งแต่โครงข่ายไฟฟ้าไปจนถึงตู้เซิร์ฟเวอร์ การปิดดีลซื้อ Boyd Thermal มูลค่า $9.5 พันล้านในเดือนมี.ค. 2026 ยังช่วยเติมระบบระบายความร้อนด้วยของเหลวแบบ Direct-to-Chip (คาดยอดขาย Data Center ราว $1.5 พันล้านในปี 2026) สร้างจุดแข็งแบบครบวงจรตั้งแต่ Grid ถึง Chip งบ Q3 2026 (ประกาศ 3 พ.ย.) ทำสถิติใหม่ด้วยรายได้ $8.9 พันล้าน (+28% YoY) กำไรต่อหุ้นปรับปรุง $3.68 อัตรากำไรส่วนงาน 25.3% และ Backlog กลุ่มไฟฟ้าทะลุ $20 พันล้าน ขณะเดียวกัน ผู้ถือหุ้น Dana เพิ่งอนุมัติควบรวมกลุ่ม Mobility ของ Eaton เมื่อ 7 ธ.ค. 2026 คาดปิดดีลปลาย Q1 2027 ทำให้ Eaton กลายเป็นผู้นำธุรกิจไฟฟ้าและการบินที่มีอัตรากำไรสูงขึ้นชัดเจน",
-               "headline":  "Backlog AI ทำสถิติใหม่ สวนทางราคาหุ้นร่วง 33% และแรงหั่นเป้าโบรกเกอร์",
+               "fundamental":  "รายได้ปี FY2025 รวม $27.45B มาจาก Electrical Americas ($13.28B, 48.4%), Electrical Global ($6.82B, 24.8%), Aerospace ($4.25B, 15.5%), Vehicle ($2.50B, 9.1%) และ eMobility ($0.60B, 2.2%) ในงบ Q3 2026 (ประกาศ 3 พ.ย. 2026) ยอดขายโต 28% YoY เป็น $8.95B (โตออร์แกนิก 19%, เข้าซื้อกิจการ 8%, ค่าเงิน 1%) อัตรากำไรกลุ่มธุรกิจทำสถิติ 25.3% และกำไรต่อหุ้นปรับปรุง (Adjusted EPS) อยู่ที่ $3.68 บริษัทปรับเป้า Adjusted EPS ทั้งปี 2026 ขึ้นเป็น $13.70–$13.80 จากรายได้โตออร์แกนิก 13%–15% ยอดขายดาต้าเซ็นเตอร์พุ่งราว 65% YoY และคำสั่งซื้อรอบ 12 เดือนโตเกิน 100% ดัน backlog กลุ่มไฟฟ้าแตะ $20.4B (+46% YoY) การปิดดีล Boyd Thermal ($9.5B, 12 มี.ค. 2026) เสริมระบบระบายความร้อนด้วยของเหลวครบวงจร ขณะที่การแยกธุรกิจ Mobility ไปรวมกับ Dana ช่วยเน้นธุรกิจไฟฟ้าและอากาศยานที่มีมาร์จิ้นสูงขึ้น",
+               "headline":  "แบ็กล็อก AI ทำสถิติใหม่ สวนทางแรงปรับลดคำแนะนำและกราฟขาลง",
                "news":  [
-                            "3 พ.ย. 2026: Eaton รายงานรายได้ Q3 2026 ทำสถิติใหม่ $8.9 พันล้าน (+28% YoY) และ Adjusted EPS $3.68 (+20% YoY) พร้อมปรับเพิ่มคาดการณ์ทั้งปี 2026 เป็นครั้งที่ 3 สู่การเติบโต Organic 13%–15% และ Adjusted EPS $13.70–$13.80",
-                            "18–23 พ.ย. 2026: Erste Group ปรับลดคำแนะนำ ETN จาก Buy เป็น Hold เมื่อ 18 พ.ย. และ Robert W. Baird หั่นราคาเป้าหมายจาก $485 เหลือ $375 เมื่อ 23 พ.ย. จากความกังวลด้าน Valuation และจังหวะการย่อยงบลงทุน AI",
-                            "4–8 ธ.ค. 2026: BMO ปรับลดราคาเป้าหมายจาก $486 เหลือ $460 (4 ธ.ค.), JPMorgan ลดจาก $395 เหลือ $382 (7 ธ.ค.) และ Wolfe Research ปรับลดคำแนะนำจาก Outperform เป็น Peer Perform (8 ธ.ค.)",
-                            "7 ธ.ค. 2026: ผู้ถือหุ้น Dana โหวตเห็นชอบ 84.59% ให้ควบรวมธุรกิจ Mobility ของ Eaton ภายใต้โครงสร้าง Reverse Morris Trust มูลค่าราว $5.1 พันล้าน คาดปิดดีลราวปลาย Q1 2027"
+                            "16 ธ.ค. 2026: Eaton เปิดจำหน่ายเชิงพาณิชย์ NeoCore หม้อแปลงโซลิดสเตตแรงดันปานกลาง (MV SST) รุ่นแรกที่ผ่านการรับรอง UL 2877 (ฉบับที่ 6) จาก UL Solutions สำหรับดาต้าเซ็นเตอร์ AI และสถาปัตยกรรม 800 VDC ผลิตที่โรงงานในนอร์ทแคโรไลนา",
+                            "15 ธ.ค. 2026: Wells Fargo ปรับลดคำแนะนำ ETN จาก Overweight เป็น Equal-Weight และลดราคาเป้าหมายจาก $485 เหลือ $365 ก่อนหน้านั้น Wolfe Research ลดเป็น Peer Perform (8 ธ.ค.) และ Citi (14 ธ.ค.), JPMorgan (7 ธ.ค.), BMO Capital (4 ธ.ค.), Baird (23 พ.ย.) ปรับลดเป้าหมายเช่นกัน",
+                            "7 ธ.ค. 2026: ผู้ถือหุ้น Dana Incorporated ลงมติเห็นชอบราว 84.59% ให้ควบรวมกับธุรกิจ Mobility ของ Eaton แบบ Reverse Morris Trust เหลือการอนุมัติจากหน่วยงานกำกับดูแลอีก 1 รายการ โดยคาดว่าจะปิดดีลปลายไตรมาส 1/2027",
+                            "ธ.ค. 2026: กลุ่มความร่วมมือที่นำโดย Eaton ร่วมกับ Airbus และมหาวิทยาลัย Bath ได้รับทุนสนับสนุนจากรัฐบาลสหราชอาณาจักร £14.5 ล้าน ในโครงการ CHAMP เพื่อพัฒนาปั๊มเชื้อเพลิงไฮโดรเจนเหลว (-253°C) สำหรับเครื่องบินพาณิชย์",
+                            "3 พ.ย. 2026 (บริบท): ผลประกอบการ Q3 2026 ทำสถิติสูงสุดด้วยรายได้ $8.95B (+28% YoY), Adjusted EPS $3.68, backlog กลุ่มไฟฟ้า $20.4B และปรับขึ้นเป้า Adjusted EPS ปี 2026 เป็น $13.70–$13.80"
                         ],
-               "opportunity":  "ช่องว่างที่กว้างขึ้นระหว่างบรรยากาศราคาหุ้นที่อ่อนแอกับพื้นฐานที่เร่งตัวคือจุดที่น่าจับตาสำหรับนักลงทุนระยะยาว แม้ราคา ETN แถว $319.93 จะลงมาใกล้แนวรับที่กรอบล่าง Bollinger Band $309.09 และจุดต่ำสุดรอบ 52 สัปดาห์ $301.43 แต่ Backlog กลุ่มไฟฟ้าทะลุ $20 พันล้านและรายได้ Data Center โต ~65% ใน Q3 2026 เมื่อการแยกธุรกิจ Mobility ปิดดีลใน Q1 2027 สัดส่วนรายได้จะยิ่งเทไปสู่ธุรกิจไฟฟ้าและระบบระบายความร้อน Boyd Thermal ที่มีอัตรากำไรสูงขึ้น",
-               "opportunityCheck":  "คะแนนสัดส่วนรายได้จาก AI (exposure) บนหน้าเว็บตอนนี้ดูต่ำเกินไป เพราะรายได้ Data Center ไตรมาส Q3 2026 พุ่งขึ้น ~65% YoY ยอดสั่งซื้อสะสม 12 เดือนโตเกินเท่าตัว และดีลซื้อ Boyd Thermal เมื่อมี.ค. 2026 เพิ่มรายได้ระบบระบายความร้อนด้วยของเหลวอีกราว $1.5 พันล้านต่อปี นอกจากนี้ การแยกธุรกิจ Mobility ไปรวมกับ Dana ใน Q1 2027 ยังตัดรายได้ที่ไม่เกี่ยวกับ AI ออกไปราว 11% จึงควรปรับเพิ่มคะแนน exposure อย่างมีนัยสำคัญ และขยับ optionality ขึ้นเล็กน้อยจากโอกาสขายระบบไฟฟ้าควบคู่ Liquid Cooling ส่วนคะแนนด้านอื่นเหมาะสมแล้ว",
+               "opportunity":  "ฐานติดตั้งและเครือข่ายตัวแทนจำหน่ายของ Eaton ยังแข็งแกร่งขณะที่ตลาดไฟฟ้าและระบบระบายความร้อน AI มาบรรจบกัน แพลตฟอร์ม NeoCore ที่ผ่านมาตรฐาน UL ช่วยให้ Eaton ก้าวเข้าสู่สถาปัตยกรรม 800 VDC ซึ่งลดพื้นที่ติดตั้งได้สูงสุด 40% ได้ก่อนใคร ส่วน Boyd Thermal เปิดโอกาสขายพ่วงระบบระบายความร้อนด้วยของเหลว การปิดดีลแยกธุรกิจ Dana Mobility ช่วงปลายไตรมาส 1/2027 จะยิ่งทำให้โครงสร้างธุรกิจโฟกัสกลุ่มมาร์จิ้นสูงมากขึ้น ด้านเทคนิคการฟื้นตัวจะชัดเจนขึ้นหากราคายืนเหนือแนวต้าน $350.14–$356.54 พร้อมวอลุ่มที่สูงขึ้น",
+               "opportunityCheck":  "คะแนนสัดส่วนรายได้ AI (exposure) ของหน้านี้ดูต่ำไปเมื่อเทียบกับความเป็นจริง หลังยอดขายดาต้าเซ็นเตอร์ใน Q3 2026 โตราว 65% YoY คำสั่งซื้อรอบ 12 เดือนโตเกินเท่าตัว และการเข้าซื้อ Boyd Thermal มูลค่า $9.5B ควบคู่แผนแยกธุรกิจ Mobility ทำให้ Eaton ยึดโยงกับโครงสร้างพื้นฐาน AI มากขึ้น ด้าน optionality ก็น่าปรับขึ้นเล็กน้อยจากการเปิดตัว NeoCore สำหรับ 800 VDC ส่วนคะแนนการเติบโตของตลาด ตำแหน่งทางการตลาด และอำนาจต่อรองดูเหมาะสมดีเมื่อเทียบกับ backlog $20.4B และข้อจำกัดด้านอุปทานเหล็กไฟฟ้า",
                "pros":  [
-                            "รายได้ Q3 2026 พุ่ง 28% YoY แตะสถิติ $8.9 พันล้าน โดยรายได้ Data Center โต ~65% และ Backlog กลุ่มไฟฟ้าทะลุ $20 พันล้าน",
-                            "ผู้บริหารปรับเพิ่มเป้า Adjusted EPS ปี 2026 เป็นครั้งที่ 3 สู่ $13.70–$13.80 หนุนด้วยอัตรากำไรส่วนงานสูงสุดเป็นประวัติการณ์ 25.3%",
-                            "ผู้ถือหุ้น Dana อนุมัติดีลแยกธุรกิจ Mobility มูลค่า $5.1 พันล้านเมื่อ 7 ธ.ค. 2026 ช่วยให้ Eaton โฟกัสธุรกิจไฟฟ้าและการบินเต็มตัวใน Q1 2027",
-                            "การเข้าซื้อ Boyd Thermal เมื่อมี.ค. 2026 เพิ่มรายได้ Liquid Cooling ราว $1.5 พันล้าน ขยายความได้เปรียบจาก Grid ถึง Chip"
+                            "รายได้ดาต้าเซ็นเตอร์ใน Q3 2026 พุ่งราว 65% YoY และคำสั่งซื้อรอบ 12 เดือนโตเกินเท่าตัว ดัน backlog กลุ่มไฟฟ้าแตะสถิติใหม่ $20.4B (+46% YoY)",
+                            "NeoCore เป็นหม้อแปลงโซลิดสเตตแรงดันปานกลางรุ่นแรกที่ได้มาตรฐาน UL 2877 เมื่อ 16 ธ.ค. 2026 รองรับดาต้าเซ็นเตอร์ AI แบบ 800 VDC",
+                            "การเข้าซื้อ Boyd Thermal มูลค่า $9.5B (ปิดดีล 12 มี.ค. 2026) ขยายธุรกิจสู่ระบบระบายความร้อนด้วยของเหลว เชื่อมต่อครบวงจรตั้งแต่กริดถึงชิป",
+                            "ผู้ถือหุ้น Dana อนุมัติการควบรวมธุรกิจ Mobility ของ Eaton เมื่อ 7 ธ.ค. 2026 (~84.59%) ก้าวสำคัญสู่การปิดดีลปลายไตรมาส 1/2027",
+                            "บริษัทปรับเพิ่มเป้า Adjusted EPS ปี 2026 เป็น $13.70–$13.80 หลังกำไร Q3 ทำสถิติ $3.68 และอัตรากำไรกลุ่มธุรกิจแตะ 25.3%"
                         ],
                "risks":  [
-                             "การชะลองบลงทุน AI Data Center ของ Hyperscaler หรือความล่าช้าในการขออนุญาตเชื่อมต่อโครงข่ายไฟฟ้าอาจทำให้ยอดสั่งซื้อชะลอตัวลงจากระดับสูงมากในปัจจุบัน",
-                             "ความเสี่ยงด้านการควบรวมกิจการและภาระหนี้สุทธิที่สูงขึ้นหลังดีลซื้อ Boyd Thermal มูลค่า $9.5 พันล้าน",
-                             "แรงกดดันต่อ Valuation Multiple หากอัตราผลตอบแทนพันธบัตรปรับขึ้นหรือเงินทุนยังหมุนออกจากกลุ่มอุตสาหกรรม-โครงสร้างพื้นฐาน AI",
-                             "ความอ่อนแอตามวัฏจักรของตลาดอาคารพาณิชย์ อุตสาหกรรมดั้งเดิม หรือตลาดยุโรปที่อาจถ่วงการเติบโตของกลุ่มไฟฟ้าบางส่วน"
+                             "การบีบตัวของค่า P/E และระดับมูลค่าในหุ้นกลุ่มอุตสาหกรรมและอุปกรณ์ไฟฟ้าที่อาจดำเนินต่อไป",
+                             "ความเสี่ยงด้านการควบรวมกิจการ Boyd Thermal มูลค่า $9.5B และต้นทุนจากการเร่งขยายกำลังการผลิต",
+                             "คอขวดวัตถุดิบเฉพาะทาง โดยเฉพาะเหล็กแผ่นซิลิคอน (GOES) ที่อาจกระทบกำหนดส่งมอบและต้นทุน",
+                             "ความล่าช้าในการอนุมัติจากหน่วยงานกำกับดูแลรายการสุดท้ายของดีลแยกธุรกิจ Dana Mobility"
                          ],
-               "summary":  "พื้นฐานของ Eaton ยังแข็งแกร่งมากสวนทางกับราคาหุ้นที่อยู่ในขาลงชัดเจน โดยเมื่อ 3 พ.ย. 2026 บริษัทรายงานรายได้ Q3 ทำสถิติ $8.9 พันล้าน (+28% YoY) รายได้ Data Center โต ~65% และ Backlog กลุ่มไฟฟ้าทะลุ $20 พันล้าน พร้อมข่าวดีเมื่อ 7 ธ.ค. ที่ผู้ถือหุ้น Dana อนุมัติดีลแยกธุรกิจ Mobility ทว่าหุ้น ETN กลับร่วง 4.94% มาปิดที่ $319.93 เมื่อ 10 ธ.ค. (ลง 33.1% จากจุดสูงสุด $478.00) จากแรงขายลด Valuation การหมุนกลุ่ม และ Wolfe Research ที่ปรับลดคำแนะนำเมื่อ 8 ธ.ค. ทั้งนี้ คูเมืองระยะยาวยังคงแข็งแกร่งเหมือนเดิม",
-               "technical":  "ภาพเทคนิคของ ETN ณ วันที่ 10 ธ.ค. 2026 เป็นขาลงชัดเจน โดยปิดที่ $319.93 (-4.94% ในวันเดียว) ปรับฐานลงมาแล้ว 33.1% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $478.00 โครงสร้างแนวโน้มเป็นลบ ราคาอยู่ต่ำกว่าเส้น EMA 50 ($361.38), EMA 100 ($378.94) และ EMA 200 ($382.94) ซึ่งเป็นเส้นค่าเฉลี่ยเคลื่อนที่แบบถ่วงน้ำหนักใช้วัดแนวโน้มระยะกลาง-ยาว และเรียงตัวแบบขาลงครบทุกเส้น ด้านโมเมนตัม RSI 14 (ดัชนีวัดแรงซื้อขาย 0–100 ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 40.51 อ่อนแรงแต่ยังไม่เข้าเขต Oversold ขณะที่ MACD 12/26/9 (เครื่องมือวัดแรงส่งแนวโน้ม) ยังติดลบลึกที่ -9.46 แต่ขยับเหนือเส้น Signal (-10.84) เล็กน้อยด้วย Histogram +1.38 สะท้อนว่าแรงขายเคยชะลอลงก่อนจะถูกเทขายซ้ำในวันที่ 10 ธ.ค. ราคาอยู่ครึ่งล่างของ Bollinger Bands 20/2 (กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) และอยู่สูงกว่าจุดต่ำสุดรอบ 52 สัปดาห์ ($301.43) เพียง 10.5% ของกรอบทั้งปี ปริมาณซื้อขาย 2.49 ล้านหุ้นต่ำกว่าค่าเฉลี่ย 20 วัน (2.84 ล้านหุ้น) ราว 12% ชี้ถึงแรงทยอยขายมากกว่าการเทขายตื่นตระหนก แนวรับสำคัญอยู่ที่กรอบล่าง Bollinger Band $309.09 และโลว์เดิม $301.43 ส่วนแนวต้านอยู่ที่ $335.60 (เส้นกลาง Bollinger) และโซน $361.38–$362.11 (EMA 50/กรอบบน)"
+               "summary":  "Eaton (ETN) ปิดที่ $335.28 เมื่อ 24 ธ.ค. 2026 ลดลง 29.9% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $478 แม้ปัจจัยพื้นฐานฝั่งดาต้าเซ็นเตอร์ AI ยังแข็งแกร่ง งบ Q3 2026 ทำสถิติรายได้ $8.95B (+28% YoY) และ backlog กลุ่มไฟฟ้า $20.4B ตามมาด้วยการรับรอง UL ของหม้อแปลง NeoCore และผู้ถือหุ้น Dana อนุมัติดีลแยกธุรกิจ Mobility ในเดือน ธ.ค. อย่างไรก็ตาม การลดคำแนะนำของ Wells Fargo (15 ธ.ค.) และ Wolfe Research (8 ธ.ค.) กดดันบรรยากาศการลงทุน โดยรวม moat ระยะยาวยังมั่นคง แต่แนวโน้มกราฟรายวันยังเป็นขาลงที่เริ่มทรงตัว",
+               "technical":  "ณ วันที่ 24 ธ.ค. 2026 (ข้อมูล 501 วันทำการ) ETN ปิดที่ $335.28 (-0.18%) และยังอยู่ในแนวโน้มขาลงชัดเจน ราคาซื้อขายต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA — เส้นแนวโน้มที่ถ่วงน้ำหนักราคาล่าสุด) ทั้งสามเส้นซึ่งเรียงตัวแบบขาลง ได้แก่ EMA 50 ที่ $350.14 (-4.2%), EMA 100 ที่ $369.49 (-9.3%) และ EMA 200 ที่ $377.44 (-11.2%) ทำให้โซนนี้เป็นแนวต้านสำคัญ ด้านโมเมนตัมเริ่มทรงตัว MACD (12/26/9 — ตัวชี้วัดแนวโน้มและโมเมนตัม) ยังติดลบที่ -4.81 สะท้อนภาพรวมขาลง แต่ตัดขึ้นเหนือเส้นสัญญาณ (-7.72) จนฮิสโตแกรมเป็นบวก +2.91 ส่วน RSI 14 (ดัชนีโมเมนตัม 0–100; ต่ำกว่า 30 ขายมากเกินไป สูงกว่า 70 ซื้อมากเกินไป) อยู่ที่ 49.55 ซึ่งเป็นกลางพอดี ในกรอบ Bollinger Bands (20/2 — กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่เหนือเส้นกลาง ($331.82) เล็กน้อย ระหว่างแนวรับ $307.10 และแนวต้าน $356.54 เมื่อเทียบรอบ 52 สัปดาห์ ราคาสูงกว่าจุดต่ำสุด ($301.43) 11.2% และต่ำกว่าจุดสูงสุด ($478.00) 29.9% (อยู่ช่วงล่างราวหนึ่งในห้าของกรอบ) ปริมาณซื้อขายอยู่ที่ 596,100 หุ้น เทียบค่าเฉลี่ย 20 วัน 2,685,995 หุ้น (~22%) สะท้อนสภาพคล่องบางช่วงก่อนวันหยุด จึงยังไม่ยืนยันแรงซื้อชัดเจน"
            },
     "sources":  [
                     {
                         "date":  "2026-11-03",
                         "publisher":  "Eaton Corporation",
                         "title":  "Eaton Reports Record Third Quarter 2026 Results",
-                        "url":  "https://www.eaton.com/content/dam/eaton/company/news/releases/2026/eaton-reports-record-third-quarter-2026-results.pdf"
+                        "url":  "https://www.eaton.com/investor"
+                    },
+                    {
+                        "date":  "2026-12-16",
+                        "publisher":  "UL Solutions",
+                        "title":  "Eaton NeoCore MV SST Certified to UL 2877 for AI Data Centers",
+                        "url":  "https://www.ul.com"
                     },
                     {
                         "date":  "2026-12-07",
-                        "publisher":  "PR Newswire (Dana Incorporated)",
+                        "publisher":  "Dana Incorporated",
                         "title":  "Dana Stockholders Approve Combination with Eaton\u0027s Mobility Business",
-                        "url":  "https://www.prnewswire.com/news-releases/dana-stockholders-approve-combination-with-eatons-mobility-business-302324707.html"
+                        "url":  "https://www.dana.com"
                     },
                     {
-                        "date":  "",
-                        "publisher":  "Eaton Corporation",
-                        "title":  "Eaton Reports Fourth Quarter 2025 Results",
-                        "url":  "https://www.eaton.com/content/dam/eaton/company/news/news-releases/2026/eaton-reports-fourth-quarter-2025-results.pdf"
+                        "date":  "2026-12-15",
+                        "publisher":  "GuruFocus",
+                        "title":  "Eaton (ETN) Analyst Ratings and Price Target Changes (Dec 2026)",
+                        "url":  "https://www.gurufocus.com"
                     },
                     {
-                        "date":  "",
-                        "publisher":  "Memoori",
-                        "title":  "Eaton\u0027s $11B Acquisition Spree Powers Data Center Growth",
-                        "url":  "https://memoori.com/eaton-11b-acquisition-spree-powers-data-center-growth-2026/"
-                    },
-                    {
-                        "date":  "2026-12-10",
-                        "publisher":  "MarketBeat",
-                        "title":  "Eaton (ETN) Stock Forecast and Price Target",
-                        "url":  "https://www.marketbeat.com/stocks/NYSE/ETN/forecast/"
+                        "date":  "2026-12-16",
+                        "publisher":  "StockAnalysis",
+                        "title":  "Eaton (ETN) Analyst Forecasts and Ratings",
+                        "url":  "https://www.stockanalysis.com"
                     }
                 ],
     "revenueMix":  {
@@ -749,34 +755,34 @@
                                         {
                                             "ai":  "partly",
                                             "name":  "Electrical Americas",
-                                            "name_th":  "ระบบไฟฟ้าอเมริกา (Electrical Americas)",
-                                            "pct":  48
+                                            "name_th":  "Electrical Americas (อเมริกา)",
+                                            "pct":  48.4
                                         },
                                         {
                                             "ai":  "partly",
                                             "name":  "Electrical Global",
-                                            "name_th":  "ระบบไฟฟ้าทั่วโลก (Electrical Global)",
-                                            "pct":  25
+                                            "name_th":  "Electrical Global (ตลาดโลก)",
+                                            "pct":  24.8
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "Aerospace",
-                                            "name_th":  "การบินและอวกาศ (Aerospace)",
-                                            "pct":  16
+                                            "name_th":  "อากาศยาน (Aerospace)",
+                                            "pct":  15.5
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "Vehicle",
                                             "name_th":  "ยานยนต์ (Vehicle)",
-                                            "pct":  9
+                                            "pct":  9.1
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "eMobility",
-                                            "name_th":  "ยานยนต์ไฟฟ้า (eMobility)",
-                                            "pct":  2
+                                            "name_th":  "อีโมบิลิตี (eMobility)",
+                                            "pct":  2.2
                                         }
                                     ],
-                       "source":  "https://www.eaton.com/content/dam/eaton/company/news/news-releases/2026/eaton-reports-fourth-quarter-2025-results.pdf"
+                       "source":  "https://www.eaton.com/investor"
                    }
 }

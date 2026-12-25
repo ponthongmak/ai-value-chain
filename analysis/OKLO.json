@@ -2,85 +2,47 @@
     "ticker":  "OKLO",
     "name":  "Oklo",
     "symbol":  "NYSE:OKLO",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:37:23Z",
+    "generatedAt":  "2026-12-25T15:01:58Z",
     "costUsd":  null,
+    "durationSec":  116,
+    "tokens":  null,
     "stance":  "bearish",
     "thesis":  "watch",
     "indicators":  {
                        "symbol":  "NYSE:OKLO",
                        "yahoo":  "OKLO",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:34:17Z",
-                       "price":  18.4,
-                       "open":  19.08,
-                       "high":  19.64,
-                       "low":  18.29,
-                       "volume":  7283700,
-                       "avgVolume20":  8104110,
-                       "changePct":  -6.6,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:00:22Z",
+                       "price":  20.72,
+                       "open":  20.12,
+                       "high":  21.2,
+                       "low":  20.09,
+                       "volume":  4325900,
+                       "avgVolume20":  8557850,
+                       "changePct":  1.17,
                        "historyDays":  501,
-                       "ema50":  25.74,
-                       "ema100":  33.04,
-                       "ema200":  43.56,
+                       "ema50":  23.85,
+                       "ema100":  30.67,
+                       "ema200":  41.18,
                        "bb":  {
-                                  "upper":  24.69,
-                                  "middle":  21.11,
-                                  "lower":  17.52
+                                  "upper":  23.46,
+                                  "middle":  20.27,
+                                  "lower":  17.08
                               },
                        "macd":  {
-                                    "macd":  -1.79,
-                                    "signal":  -1.85,
-                                    "hist":  0.06
+                                    "macd":  -0.72,
+                                    "signal":  -1.17,
+                                    "hist":  0.45
                                 },
-                       "rsi14":  36.62,
+                       "rsi14":  48.13,
                        "high52w":  115.72,
                        "low52w":  17.28,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         57.19
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         54.06
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         51.01
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         50
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         52.76
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         52.33
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         52.45
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         52.36
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         51.84
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         47.9
-                                     ],
                                      [
                                          "2026-07-08",
                                          47.28
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          18.4
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         18.13
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         18.41
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         18.23
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         18.6
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         20.22
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         21.89
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         21.88
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         20.39
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         20.48
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         20.72
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          63.19,
-                                          62.83,
-                                          62.37,
-                                          61.88,
-                                          61.53,
-                                          61.17,
-                                          60.82,
-                                          60.49,
-                                          60.15,
-                                          59.67,
                                           59.19,
                                           58.8,
                                           58.41,
@@ -642,123 +634,131 @@
                                           26.59,
                                           26.29,
                                           26.03,
-                                          25.74
+                                          25.74,
+                                          25.44,
+                                          25.16,
+                                          24.89,
+                                          24.64,
+                                          24.47,
+                                          24.37,
+                                          24.27,
+                                          24.12,
+                                          23.98,
+                                          23.85
                                       ]
                    },
     "en":  {
-               "caution":  "Commercial electricity revenue remains years away, with Aurora-Idaho now targeted for 2028–2029 and Meta\u0027s Ohio campus for 2030. Quarterly operating expenses jumped to $84.3 million in Q3 2026 while upfront construction costs remain unfinalized, keeping cash-burn and future equity-dilution risks elevated despite the $3.13 billion cash reserve. Full commercial NRC licensing is still in pre-application, and the stock\u0027s bearish trend near $17.28 support leaves little margin for further schedule slips.",
+               "caution":  "OKLO remains a high-risk, pre-commercial nuclear developer. Commercial electricity sales from its Aurora reactors are years away (2028–2029 at Idaho National Laboratory; 2030–2034 under the Meta Ohio framework), and full NRC commercial licensing is not yet secured. Operating expenses reached $84.3 million in Q3 2026, while $2.25 billion in ATM equity issuance during the first nine months of 2026 diluted existing shareholders. A decisive break below $17.08–$17.28 support could extend the downtrend.",
                "cons":  [
-                            "Aurora-Idaho commercial startup slipped to 2028–2029, pushing positive EBITDA projections toward 2032.",
-                            "Q3 2026 operating expenses surged to $84.3 million and net loss widened to $41.75 million on just $1.86 million in acquired-services revenue.",
-                            "Full commercial NRC licensing remains in pre-application, and finalized plant construction cost data is still unavailable.",
-                            "Bank of America halved its target to $40 on Dec 1 and UBS cut its target to $26 on Dec 4, reflecting rising execution caution."
+                            "Shares trade 82.1% below the 52-week high ($115.72) and below all three EMAs.",
+                            "Q3 2026 net loss widened to $41.75 million as operating expenses surged to $84.3 million.",
+                            "$2.25 billion in 9M 2026 ATM share issuance caused substantial equity dilution.",
+                            "Rothschild \u0026 Co Redburn initiated coverage at Sell ($12 target) on December 15, 2026.",
+                            "Commercial power generation remains years away, with Meta\u0027s 1.2 GW framework starting around 2030."
                         ],
-               "fundamental":  "Oklo sits in the AI power-infrastructure layer, developing 15–75 MW Aurora fast-fission reactors and fuel recycling to supply dedicated baseload electricity to data centers, anchored by Meta\u0027s January 2026 agreement for a 1.2 GW Ohio campus (targeted for 2030) and a 12 GW non-binding framework with Switch. In Q3 2026 (filed Nov 6, 2026), Oklo recorded its first $1.86 million in revenue ($2.83 million for 9M 2026) from acquired engineering and manufacturing firms (ARMEC and Creative Engineers), while operating expenses jumped to $84.3 million and net loss widened to $41.75 million. Cash and marketable securities reached $3.13 billion via equity offerings. Recent milestones—including a Nov 11 Centrus Energy HALEU fuel contract and a Dec 7 Zeno Power isotope deal—advance supply-chain readiness, but full commercial NRC licensing remains pending.",
-               "headline":  "Oklo slides near 52-week lows as Aurora delays outweigh fuel and isotope deals",
+               "fundamental":  "Oklo develops Aurora small fission plants (15–75 MW), fuel recycling, and radioisotopes, positioning it as a potential behind-the-meter power supplier for AI data centers. Its FY2025 10-K showed $0 revenue, but Q3 2026 revenue reached $1.86 million ($3.07 million for 9M 2026) from engineering, fabrication, and consulting services contributed by June 2026 acquisitions ARMEC and CEI. Commercial power sales remain zero. Meanwhile, R\u0026D and G\u0026A pushed Q3 2026 operating expenses to $84.3 million and net loss to $41.75 million (versus $29.72 million a year earlier). Liquidity is a major buffer at $3.13 billion in cash and marketable securities, largely from $2.25 billion in 9M 2026 ATM equity sales. The January 2026 Meta framework (up to 1.2 GW in Ohio) validates demand, though deliveries target 2030–2034 and require further execution and regulatory approvals.",
+               "headline":  "Bearish trend persists near 52-week lows despite isotope and fuel milestones",
                "news":  [
-                            "On Dec 7, 2026, Oklo signed multi-year, multi-million-dollar commercial offtake contracts with Zeno Power to supply americium-241 for space nuclear batteries supporting NASA lunar missions, marking Oklo Isotopes\u0027 first major commercial deal.",
-                            "On Dec 4, 2026, Oklo, Deep Isolation, Occlusion Solutions, and Zeeco demonstrated a deep-borehole spent-fuel disposal pilot in Broken Arrow, Oklahoma, placing and retrieving a nonradioactive test canister at roughly 5,300 feet.",
-                            "On Dec 1 and Dec 4, 2026, Bank of America halved its price target to $40 (maintaining Buy) and UBS cut its target to $26 (Neutral), citing Aurora-Idaho\u0027s shift to 2028–2029, higher R\u0026D/G\u0026A burn, and unfinalized construction costs; earlier, Guggenheim upgraded OKLO to Buy ($38 target) on Nov 20.",
-                            "On Nov 11, 2026 (reported via Form 8-K on Nov 17), Oklo signed definitive multi-year HALEU fuel supply contracts with Centrus Energy for 2029–2031 deliveries covering up to five Aurora plants, backed by $35 million in Oklo prepayments and Meta\u0027s Ohio campus prepayment."
+                            "December 17, 2026: Oklo and Lightbridge expanded their non-binding MOU through December 31, 2029, to evaluate fuel recycling, HALEU metal supply, testing at Oklo\u0027s Groves-1 reactor, and potential Idaho manufacturing co-location. Feasibility studies are slated for 2027, sparking a short-lived mid-month rally.",
+                            "December 15, 2026: Rothschild \u0026 Co Redburn initiated coverage on Oklo with a Sell rating and a $12.00 price target as part of a broader SMR sector rollout. The firm flagged capital intensity, funding requirements, and regulatory execution risks in Oklo\u0027s build-own-operate model.",
+                            "December 7, 2026: Oklo signed multi-year, multi-million-dollar commercial offtake agreements to supply americium-241 (Am-241) to Zeno Power for space nuclear batteries supporting NASA lunar missions. This marks Oklo Isotopes\u0027 first major commercial isotope supply contract.",
+                            "November 12, 2026: Oklo announced definitive fuel purchase agreements with Centrus Energy for HALEU deliveries starting in 2029 to support Aurora deployments. Earlier in March 2026, Oklo\u0027s Atomic Alchemy subsidiary also secured the company\u0027s first NRC-issued materials license.",
+                            "November 6, 2026: In its Q3 2026 Form 10-Q, Oklo reported its first revenue of $1.86 million (from ARMEC and CEI acquisitions), a widening net loss of $41.75 million, and $3.13 billion in cash and marketable securities."
                         ],
-               "opportunity":  "If Oklo executes on its DOE-authorized Aurora-Idaho demonstration and converts NRC Principal Design Criteria approval into a full commercial license, its $3.13 billion cash cushion and Meta-backed Centrus HALEU supply give it a stronger funding and fuel runway than most small-reactor peers. Long-term AI data-center power scarcity supports multi-gigawatt demand visibility, while commercial isotope supply (Zeno Power) and fuel-recycling capabilities add secondary revenue optionality before full reactor fleets scale.",
-               "opportunityCheck":  "Most of the page\u0027s AI-opportunity sub-scores fit Oklo\u0027s early-stage profile, but AI revenue exposure looks too high and should be lowered. Oklo\u0027s first $1.86 million of revenue in Q3 2026 came from acquired engineering and manufacturing services, not AI power sales, and commercial Aurora output is now pushed to 2028–2029 (with Meta\u0027s Ohio campus targeted for 2030). Optionality is well-supported by the Dec 7 Zeno Power isotope contract and Dec 4 waste-disposal pilot, while market position and bottleneck power remain rightly cautious until commercial NRC licensing is achieved.",
+               "opportunity":  "Beyond long-dated AI data-center power, Oklo holds $3.13 billion in cash and marketable securities, giving it multi-year runway without immediate funding distress. The December 7 Zeno Power americium-241 contract and March 2026 Atomic Alchemy NRC materials license create an earlier commercial wedge in high-value isotopes, while the Centrus HALEU deal and Lightbridge MOU de-risk future fuel supply. Reclaiming the $23.46–$23.85 zone would be an initial technical sign of stabilization.",
+               "opportunityCheck":  "Most of the page\u0027s AI-opportunity sub-scores fit a speculative, long-dated nuclear developer, except the AI revenue exposure score looks too generous. Although Oklo recorded initial revenue in Q3 2026 from acquired engineering firms ARMEC and CEI, commercial electricity sales to AI data centers remain zero and Meta\u0027s 1.2 GW Ohio framework is a 2030–2034 development plan rather than an active PPA. I would lower AI revenue exposure until commercial power contracts generate revenue. Optionality looks justified given the new Zeno Power americium-241 contract and NRC-licensed isotope business.",
                "pros":  [
-                            "Strong balance sheet with $3.13 billion in cash and marketable securities as of Sept 30, 2026, providing multi-year funding runway.",
-                            "Definitive Nov 11 HALEU fuel contract with Centrus Energy secures 2029–2031 fuel for up to five Aurora reactors, backed by Meta\u0027s prepayment.",
-                            "First major commercial isotope contract with Zeno Power (Dec 7) validates non-power monetization optionality alongside NASA lunar programs.",
-                            "Dual-track regulatory progress combines DOE safety approval for Aurora-Idaho with NRC Principal Design Criteria approval."
+                            "Cash and marketable securities reached $3.13 billion as of September 30, 2026.",
+                            "Zeno Power americium-241 contract (Dec 7, 2026) marks Oklo Isotopes\u0027 first major commercial deal.",
+                            "Lightbridge MOU expansion (Dec 17, 2026) and Centrus HALEU deal (Nov 12, 2026) advance fuel readiness.",
+                            "Atomic Alchemy received Oklo\u0027s first NRC-issued materials license in March 2026."
                         ],
                "risks":  [
-                             "Multi-year commercial licensing risk with the NRC and potential further delays beyond the 2028–2029 Aurora-Idaho target.",
-                             "Escalating operating losses ($84.3 million Q3 OpEx) and unfinalized first-of-a-kind construction costs that could trigger additional share dilution.",
-                             "HALEU fuel supply-chain bottlenecks and reliance on Centrus Energy\u0027s commercial enrichment expansion in Ohio.",
-                             "High valuation sensitivity to interest rates and AI infrastructure spending cycles while core nuclear power revenue remains zero."
+                             "NRC commercial licensing delays for Aurora powerhouses could push first power past 2028–2029.",
+                             "High capital intensity in the build-own-operate model risks further equity dilution beyond 2026\u0027s $2.25 billion ATM issuance.",
+                             "HALEU fuel supply bottlenecks and construction cost inflation could pressure long-term project economics.",
+                             "Meta\u0027s 1.2 GW Ohio project is a development framework rather than a binding, revenue-generating PPA."
                          ],
-               "summary":  "Oklo (OKLO) closed at $18.40 on Dec 10, 2026, down 84% from its 52-week high of $115.72, as timeline extensions outweighed operational progress. Although Q3 2026 (filed Nov 6) delivered Oklo\u0027s first $1.86 million in acquired-services revenue and lifted cash to $3.13 billion, Aurora-Idaho\u0027s commercial startup slipped to 2028–2029 and quarterly operating expenses hit $84.3 million. Sharp December analyst target cuts from Bank of America ($40) and UBS ($26) overshadowed a Nov 11 Centrus HALEU fuel deal and a Dec 7 Zeno Power isotope contract, keeping the long-term thesis on watch.",
-               "technical":  "OKLO sits in a pronounced downtrend as of Dec 10, 2026, closing at $18.40 (-6.6% on the day) well below its EMA 50 ($25.74), EMA 100 ($33.04), and EMA 200 ($43.56)—exponential moving averages that track short-, medium-, and long-term trends—in a strict bearish stack. Shares sit near the bottom of their 52-week range ($17.28–$115.72) and hug the lower Bollinger Band at $17.52 (middle $21.11, upper $24.69; bands that gauge 20-day volatility). Momentum remains fragile: RSI 14 (a 0–100 momentum gauge where under 30 is oversold) reads 36.62, while MACD (a trend-momentum indicator) is deeply negative at -1.79 against its -1.85 signal line. The slight +0.06 histogram points only to moderating downside speed, not a confirmed turn. Daily volume of 7.28 million shares ran about 10% below the 20-day average of 8.10 million, suggesting steady selling rather than capitulation. Immediate support sits at $17.52–$17.28, with overhead resistance at $21.11 and $25.74."
+               "summary":  "Oklo (NYSE:OKLO) closed at $20.72 on December 24, 2026 (+1.17%), leaving it 82.1% below its 52-week high ($115.72) and deeply entrenched in a bearish trend below all key moving averages. December brought tangible strategic milestones—a Zeno Power isotope contract (Dec 7) and an expanded Lightbridge MOU (Dec 17)—but bearish sentiment persisted after Rothschild \u0026 Co Redburn initiated coverage at Sell with a $12 target (Dec 15). While $3.13 billion in liquidity buffers execution, heavy dilution, widening Q3 2026 losses ($41.75 million), and pre-commercial power timelines keep the long-term moat thesis on watch.",
+               "technical":  "As of December 24, 2026 (501 trading days), OKLO exhibits a decisively bearish primary trend. At $20.72, shares sit below the EMA 50 ($23.85), EMA 100 ($30.67), and EMA 200 ($41.18)—exponential moving averages that track short-, medium-, and long-term trends—aligned in strict bearish order, leaving the stock roughly 49.7% below its EMA 200. Momentum shows early stabilization: MACD 12/26/9 (a trend-momentum crossover gauge) remains negative at -0.72 but sits above its signal line (-1.17), producing a positive histogram (+0.45) that hints selling pressure is easing. RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 is overbought) sits neutrally at 48.13. On Bollinger Bands 20/2 (a volatility envelope around the 20-day average), price hovers just above the middle band ($20.27), between support at the lower band ($17.08, near the $17.28 52-week low) and resistance at the upper band ($23.46) converging with the EMA 50 ($23.85). Volume of 4.33 million shares was roughly half the 20-day average (8.56 million), showing weak conviction behind the +1.17% bounce."
            },
     "th":  {
-               "caution":  "รายได้จากการขายไฟฟ้าเชิงพาณิชย์ยังต้องรออีกหลายปี โดย Aurora-Idaho เลื่อนไปเป็นปี 2028–2029 และโครงการกับ Meta ที่โอไฮโอตั้งเป้าปี 2030 ค่าใช้จ่ายดำเนินงานไตรมาส 3/2026 พุ่งขึ้นเป็น $84.3 ล้าน ขณะที่ต้นทุนก่อสร้างจริงยังไม่สรุป ทำให้ความเสี่ยงเรื่องการเผาผลาญเงินสดและการเพิ่มทุนในอนาคตยังสูงแม้จะมีเงินสด $3.13 พันล้าน ใบอนุญาตเชิงพาณิชย์ฉบับเต็มจาก NRC ยังอยู่ในขั้นเตรียมยื่น และแนวโน้มขาลงใกล้แนวรับ $17.28 แทบไม่เหลือพื้นที่ให้โครงการล่าช้าเพิ่มอีก",
+               "caution":  "OKLO ยังเป็นหุ้นพัฒนานิวเคลียร์ก่อนสร้างรายได้เชิงพาณิชย์ที่มีความเสี่ยงสูง การขายไฟฟ้าจากเตาปฏิกรณ์ Aurora ยังอีกหลายปี (2028–2029 ที่ห้องปฏิบัติการแห่งชาติไอดาโฮ และ 2030–2034 ภายใต้กรอบความร่วมมือกับ Meta ในโอไฮโอ) และยังไม่ได้รับใบอนุญาตเชิงพาณิชย์เต็มรูปแบบจาก NRC ค่าใช้จ่ายดำเนินงานพุ่งแตะ 84.3 ล้านดอลลาร์ใน Q3 2026 ขณะที่การออกหุ้นเพิ่มทุนผ่านโปรแกรม ATM มูลค่า 2.25 พันล้านดอลลาร์ในช่วง 9 เดือนแรกทำให้เกิด Dilution สูง หากราคาหลุดแนวรับ 17.08–17.28 ดอลลาร์ แนวโน้มขาลงอาจยืดเยื้อ",
                "cons":  [
-                            "กำหนดเปิดเดินเครื่องเชิงพาณิชย์ของ Aurora-Idaho เลื่อนไปเป็นปี 2028–2029 ทำให้คาดการณ์ EBITDA เป็นบวกขยับไปราวปี 2032",
-                            "ค่าใช้จ่ายดำเนินงาน Q3/2026 พุ่งเป็น $84.3 ล้าน และขาดทุนสุทธิขยายเป็น $41.75 ล้าน เทียบกับรายได้จากธุรกิจที่ซื้อมาเพียง $1.86 ล้าน",
-                            "การขอใบอนุญาตเชิงพาณิชย์ฉบับเต็มจาก NRC ยังอยู่ในขั้นเตรียมยื่น และยังไม่มีตัวเลขต้นทุนก่อสร้างโรงไฟฟ้าที่สรุปชัดเจน",
-                            "Bank of America หั่นเป้าราคาลงครึ่งหนึ่งเหลือ $40 (1 ธ.ค.) และ UBS ลดเป้าเหลือ $26 (4 ธ.ค.) สะท้อนความกังวลต่อไทม์ไลน์และการใช้เงินสด"
+                            "ราคาหุ้นร่วง 82.1% จากจุดสูงสุด 52 สัปดาห์ ($115.72) และยังอยู่ต่ำกว่าเส้น EMA ทั้งสามเส้น",
+                            "ขาดทุนสุทธิ Q3 2026 ขยายเป็น 41.75 ล้านดอลลาร์ หลังค่าใช้จ่ายดำเนินงานพุ่งแตะ 84.3 ล้านดอลลาร์",
+                            "การออกหุ้นเพิ่มทุน ATM มูลค่า 2.25 พันล้านดอลลาร์ใน 9 เดือนแรกปี 2026 กดดันผู้ถือหุ้นเดิม (Dilution)",
+                            "Rothschild \u0026 Co Redburn เริ่มให้คำแนะนำ Sell (เป้า $12) เมื่อ 15 ธันวาคม 2026",
+                            "การขายไฟฟ้าเชิงพาณิชย์ยังอีกหลายปี โดยกรอบความร่วมมือ 1.2 GW กับ Meta เริ่มราวปี 2030"
                         ],
-               "fundamental":  "Oklo อยู่ในห่วงโซ่โครงสร้างพื้นฐานพลังงานสำหรับ AI โดยพัฒนาโรงไฟฟ้านิวเคลียร์ขนาดเล็ก Aurora (15–75 MW) และเทคโนโลยีรีไซเคิลเชื้อเพลิง เพื่อจ่ายไฟตรงให้ดาต้าเซ็นเตอร์ โดยมีดีลหลักกับ Meta (ม.ค. 2026) สำหรับโครงการขนาด 1.2 GW ที่รัฐโอไฮโอ (ตั้งเป้าเริ่มปี 2030) และกรอบความร่วมมือกับ Switch ขนาด 12 GW ในงบ Q3/2026 (ยื่น 6 พ.ย. 2026) Oklo บันทึกรายได้ครั้งแรก $1.86 ล้าน (9 เดือนแรก $2.83 ล้าน) จากบริษัทวิศวกรรมและการผลิตที่เข้าซื้อกิจการ (ARMEC และ Creative Engineers) ขณะที่ค่าใช้จ่ายดำเนินงานพุ่งเป็น $84.3 ล้าน และขาดทุนสุทธิ $41.75 ล้าน เงินสดและหลักทรัพย์ในความต้องการของตลาดเพิ่มขึ้นเป็น $3.13 พันล้านจากการออกหุ้นเพิ่มทุน ดีลเชื้อเพลิง HALEU กับ Centrus (11 พ.ย.) และดีลไอโซโทปกับ Zeno Power (7 ธ.ค.) ช่วยเสริมความพร้อมห่วงโซ่อุปทาน แต่ใบอนุญาตเชิงพาณิชย์เต็มรูปแบบจาก NRC ยังอยู่ระหว่างเตรียมการ",
-               "headline":  "OKLO ร่วงใกล้จุดต่ำสุดรอบปี หลังเลื่อนแผน Aurora กลบข่าวดีลเชื้อเพลิงและไอโซโทป",
+               "fundamental":  "Oklo พัฒนาโรงไฟฟ้านิวเคลียร์ฟิชชันขนาดเล็ก Aurora (15–75 MW) การรีไซเคิลเชื้อเพลิง และการผลิตไอโซโทป เพื่อจำหน่ายไฟฟ้าให้ศูนย์ข้อมูล AI โดยตรง แบบฟอร์ม 10-K ปี 2025 รายงานรายได้เป็น $0 แต่ Q3 2026 บริษัทเริ่มบันทึกรายได้ 1.86 ล้านดอลลาร์ (รวม 9 เดือน 3.07 ล้านดอลลาร์) จากบริการวิศวกรรม การผลิตชิ้นส่วน และที่ปรึกษาของ ARMEC และ CEI ที่เข้าซื้อกิจการเมื่อมิถุนายน 2026 ทว่ารายได้จากการขายไฟฟ้าเชิงพาณิชย์ยังเป็นศูนย์ ขณะที่ค่าใช้จ่ายดำเนินงาน Q3 2026 พุ่งเป็น 84.3 ล้านดอลลาร์ ส่งผลให้ขาดทุนสุทธิขยายเป็น 41.75 ล้านดอลลาร์ (เทียบกับ 29.72 ล้านดอลลาร์ปีก่อน) จุดแข็งสำคัญคือสภาพคล่อง 3.13 พันล้านดอลลาร์ (เงินสดและหลักทรัพย์ในความต้องการของตลาด) ซึ่งส่วนใหญ่มาจากการเพิ่มทุน ATM 2.25 พันล้านดอลลาร์ ส่วนกรอบความร่วมมือกับ Meta สูงสุด 1.2 GW ในโอไฮโอช่วยยืนยันอุปสงค์ แต่กำหนดส่งมอบยังอยู่ในปี 2030–2034",
+               "headline":  "แนวโน้มขาลงยังคุมเกมใกล้จุดต่ำสุด 52 สัปดาห์ แม้มีดีลไอโซโทปและเชื้อเพลิง",
                "news":  [
-                            "วันที่ 7 ธ.ค. 2026 Oklo ลงนามสัญญาซื้อขายเชิงพาณิชย์ระยะยาวมูลค่าหลายล้านดอลลาร์กับ Zeno Power เพื่อจัดส่งไอโซโทป americium-241 สำหรับแบตเตอรี่นิวเคลียร์อวกาศในภารกิจดวงจันทร์ของ NASA นับเป็นดีลเชิงพาณิชย์รายใหญ่แรกของธุรกิจ Oklo Isotopes",
-                            "วันที่ 4 ธ.ค. 2026 Oklo ร่วมกับ Deep Isolation, Occlusion Solutions และ Zeeco สาธิตโครงการนำร่องกำจัดกากเชื้อเพลิงนิวเคลียร์ในหลุมเจาะลึกที่รัฐโอคลาโฮมา โดยหย่อนและกู้คืนถังทดสอบที่ไม่ใช่สารกัมมันตรังสีที่ความลึกราว 5,300 ฟุตได้สำเร็จ",
-                            "วันที่ 1 และ 4 ธ.ค. 2026 Bank of America หั่นเป้าราคาลงครึ่งหนึ่งจาก $80 เหลือ $40 (คงคำแนะนำ Buy) และ UBS ลดเป้าจาก $41 เหลือ $26 (Neutral) จากการเลื่อนโครงการ Aurora-Idaho ไปปี 2028–2029 และค่าใช้จ่ายที่สูงขึ้น แม้ก่อนหน้านั้น Guggenheim จะปรับเพิ่มคำแนะนำเป็น Buy (เป้า $38) เมื่อ 20 พ.ย.",
-                            "วันที่ 11 พ.ย. 2026 (แจ้งผ่านแบบ 8-K วันที่ 17 พ.ย.) Oklo ลงนามสัญญาซื้อเชื้อเพลิง HALEU ระยะยาวกับ Centrus Energy สำหรับการส่งมอบปี 2029–2031 เพียงพอสำหรับโรงไฟฟ้า Aurora สูงสุด 5 แห่ง โดยวางเงินมัดจำ $35 ล้าน และได้รับการสนับสนุนเงินล่วงหน้าจากดีล Meta ที่โอไฮโอ"
+                            "17 ธันวาคม 2026: Oklo และ Lightbridge ขยายบันทึกความเข้าใจ (MOU) แบบไม่มีผลผูกพันไปจนถึง 31 ธันวาคม 2029 เพื่อศึกษาการรีไซเคิลเชื้อเพลิง การจัดหาโลหะ HALEU การทดสอบที่เตาปฏิกรณ์ Groves-1 และความเป็นไปได้ในการตั้งโรงงานผลิตเชื้อเพลิงร่วมกันในไอดาโฮ โดยจะเริ่มศึกษาความเป็นไปได้ในปี 2027",
+                            "15 ธันวาคม 2026: Rothschild \u0026 Co Redburn เริ่มให้คำแนะนำหุ้น OKLO ที่ Sell พร้อมราคาเป้าหมาย $12.00 โดยชี้ความเสี่ยงด้านความเข้มข้นของเงินทุน การจัดหาแหล่งเงิน และกระบวนการขอใบอนุญาตในโมเดลสร้าง-เป็นเจ้าของ-ดำเนินงานเอง",
+                            "7 ธันวาคม 2026: Oklo ลงนามสัญญาจำหน่ายเชิงพาณิชย์ระยะหลายปีมูลค่าหลายล้านดอลลาร์เพื่อส่งมอบไอโซโทป americium-241 (Am-241) ให้กับ Zeno Power สำหรับแบตเตอรี่นิวเคลียร์อวกาศในภารกิจดวงจันทร์ของ NASA นับเป็นสัญญาเชิงพาณิชย์ขนาดใหญ่ฉบับแรกของธุรกิจไอโซโทป",
+                            "12 พฤศจิกายน 2026: Oklo ประกาศสัญญาซื้อเชื้อเพลิง HALEU ขั้นสุดท้ายกับ Centrus Energy เริ่มส่งมอบปี 2029 เพื่อรองรับเตาปฏิกรณ์ Aurora ต่อเนื่องจากเดือนมีนาคม 2026 ที่บริษัทลูก Atomic Alchemy ได้รับใบอนุญาตด้านวัสดุฉบับแรกจาก NRC",
+                            "6 พฤศจิกายน 2026: งบ Q3 2026 (Form 10-Q) รายงานรายได้ครั้งแรก 1.86 ล้านดอลลาร์จาก ARMEC และ CEI ขาดทุนสุทธิ 41.75 ล้านดอลลาร์ และเงินสดรวมหลักทรัพย์ในความต้องการของตลาด 3.13 พันล้านดอลลาร์"
                         ],
-               "opportunity":  "หาก Oklo เดินหน้าโครงการสาธิต Aurora-Idaho ภายใต้กรอบ DOE ได้ตามแผน และต่อยอดการอนุมัติหลักเกณฑ์การออกแบบ (PDC) ของ NRC ไปสู่ใบอนุญาตเชิงพาณิชย์เต็มรูปแบบ เงินสด $3.13 พันล้านและสัญญาเชื้อเพลิง HALEU กับ Centrus ที่มี Meta หนุนหลัง จะทำให้บริษัทมีความพร้อมด้านเงินทุนและเชื้อเพลิงเหนือกว่าคู่แข่งเครื่องปฏิกรณ์ขนาดเล็กหลายราย ความขาดแคลนไฟฟ้าสำหรับดาต้าเซ็นเตอร์ AI ยังหนุนอุปสงค์ระยะยาว ขณะที่ธุรกิจไอโซโทปอวกาศ (Zeno Power) และการรีไซเคิลเชื้อเพลิงช่วยเปิดทางเลือกสร้างรายได้เสริมก่อนโรงไฟฟ้าจะขยายสเกลเต็มที่",
-               "opportunityCheck":  "คะแนนโอกาส AI บนหน้าเว็บส่วนใหญ่สอดคล้องกับสถานะระยะเริ่มต้นของ Oklo แต่คะแนนสัดส่วนรายได้จาก AI ดูสูงเกินไปและควรปรับลดลง เพราะรายได้ $1.86 ล้านครั้งแรกใน Q3/2026 มาจากบริการวิศวกรรมและการผลิตของบริษัทที่เข้าซื้อกิจการ ไม่ใช่การขายไฟฟ้าให้ดาต้าเซ็นเตอร์ AI และกำหนดเดินเครื่อง Aurora เชิงพาณิชย์เลื่อนไปเป็นปี 2028–2029 (โครงการ Meta ปี 2030) ส่วนคะแนนโอกาสต่อยอด (optionality) มีน้ำหนักดีจากดีลไอโซโทปกับ Zeno Power (7 ธ.ค.) และการสาธิตหลุมเจาะกำจัดกากนิวเคลียร์ (4 ธ.ค.) ขณะที่ตำแหน่งตลาดและอำนาจต่อรองยังควรประเมินอย่างระมัดระวังจนกว่าจะได้ใบอนุญาตเชิงพาณิชย์จาก NRC",
+               "opportunity":  "นอกจากโอกาสขายไฟให้ศูนย์ข้อมูล AI ในระยะยาว Oklo มีเงินสดและหลักทรัพย์ในความต้องการของตลาด 3.13 พันล้านดอลลาร์ ทำให้มีสภาพคล่องดำเนินงานหลายปีโดยไม่เร่งรีบระดมทุน สัญญา americium-241 กับ Zeno Power (7 ธ.ค.) และใบอนุญาต NRC ของ Atomic Alchemy (มี.ค. 2026) เปิดช่องทางรายได้ไอโซโทปได้เร็วกว่าโรงไฟฟ้า ขณะที่ดีล HALEU กับ Centrus และ MOU กับ Lightbridge ช่วยลดความเสี่ยงด้านเชื้อเพลิง การกลับไปยืนเหนือโซน 23.46–23.85 ดอลลาร์จะเป็นสัญญาณทางเทคนิคแรกของการทรงตัว",
+               "opportunityCheck":  "คะแนนโอกาส AI ส่วนใหญ่บนหน้าเพจเหมาะกับผู้พัฒนานิวเคลียร์ระยะยาวที่ยังไม่เริ่มดำเนินการเชิงพาณิชย์ ยกเว้นคะแนนสัดส่วนรายได้จาก AI (AI revenue exposure) ที่ดูสูงเกินจริง แม้ Q3 2026 Oklo จะเริ่มมีรายได้จากบริษัทวิศวกรรมที่เข้าซื้อกิจการ (ARMEC และ CEI) แต่รายได้ขายไฟฟ้าให้ศูนย์ข้อมูล AI ยังเป็นศูนย์ และดีล Meta 1.2 GW ในโอไฮโอเป็นกรอบการพัฒนาสำหรับปี 2030–2034 ไม่ใช่สัญญาซื้อขายไฟฟ้าที่รับรู้รายได้ทันที จึงควรปรับลดคะแนนด้านนี้ลงจนกว่าจะมีรายได้จากโรงไฟฟ้าจริง ส่วนคะแนน Optionality ดูเหมาะสมหลังได้ดีล Zeno Power และใบอนุญาต NRC ด้านไอโซโทป",
                "pros":  [
-                            "ฐานะการเงินแข็งแกร่งด้วยเงินสดและหลักทรัพย์ในความต้องการของตลาด $3.13 พันล้าน ณ 30 ก.ย. 2026 รองรับการดำเนินงานได้หลายปี",
-                            "สัญญาจัดหาเชื้อเพลิง HALEU กับ Centrus Energy (11 พ.ย.) ช่วยล็อกเชื้อเพลิงปี 2029–2031 สำหรับโรงไฟฟ้า Aurora สูงสุด 5 แห่ง โดยมีเงินล่วงหน้าจาก Meta หนุนหลัง",
-                            "สัญญาขายไอโซโทป americium-241 กับ Zeno Power (7 ธ.ค.) ยืนยันศักยภาพการสร้างรายได้เสริมนอกเหนือจากการขายไฟฟ้า",
-                            "ความคืบหน้าด้านใบอนุญาตแบบสองทาง ทั้งการอนุมัติด้านความปลอดภัยจาก DOE สำหรับ Aurora-Idaho และการอนุมัติหลักเกณฑ์การออกแบบ (PDC) จาก NRC"
+                            "ถือเงินสดและหลักทรัพย์ในความต้องการของตลาดสูงถึง 3.13 พันล้านดอลลาร์ ณ 30 กันยายน 2026",
+                            "สัญญา americium-241 กับ Zeno Power (7 ธ.ค. 2026) เป็นดีลเชิงพาณิชย์ขนาดใหญ่ฉบับแรกของธุรกิจไอโซโทป",
+                            "ขยาย MOU กับ Lightbridge (17 ธ.ค. 2026) และทำสัญญา HALEU กับ Centrus (12 พ.ย. 2026) เพิ่มความพร้อมด้านเชื้อเพลิง",
+                            "บริษัทลูก Atomic Alchemy ได้รับใบอนุญาตด้านวัสดุฉบับแรกจาก NRC เมื่อมีนาคม 2026"
                         ],
                "risks":  [
-                             "ความเสี่ยงด้านระยะเวลาขอใบอนุญาตเชิงพาณิชย์เต็มรูปแบบจาก NRC และโอกาสที่โครงการ Aurora-Idaho จะล่าช้าเกินปี 2028–2029",
-                             "ผลขาดทุนดำเนินงานที่เร่งตัวขึ้น (ค่าใช้จ่ายดำเนินงาน Q3 $84.3 ล้าน) และต้นทุนก่อสร้างจริงที่ยังไม่ชัดเจน อาจนำไปสู่การเพิ่มทุนเพิ่มอีกในอนาคต",
-                             "คอขวดห่วงโซ่อุปทานเชื้อเพลิง HALEU และการพึ่งพาการขยายกำลังผลิตเสริมสมรรถนะเชิงพาณิชย์ของ Centrus Energy ในโอไฮโอ",
-                             "ความผันผวนสูงต่อทิศทางดอกเบี้ยและวัฏจักรการลงทุนโครงสร้างพื้นฐาน AI ในขณะที่รายได้จากธุรกิจโรงไฟฟ้านิวเคลียร์หลักยังเป็นศูนย์"
+                             "ความล่าช้าในการอนุมัติใบอนุญาตเชิงพาณิชย์จาก NRC อาจทำให้การจ่ายไฟเตาปฏิกรณ์ Aurora แห่งแรกเลื่อนเกินปี 2028–2029",
+                             "โมเดลสร้าง-เป็นเจ้าของ-ดำเนินงานเองใช้เงินลงทุนสูง เสี่ยงต่อการเพิ่มทุนเพิ่มเติมหลังออกหุ้น ATM 2.25 พันล้านดอลลาร์ในปี 2026",
+                             "คอขวดด้านห่วงโซ่อุปทานเชื้อเพลิง HALEU และต้นทุนก่อสร้างที่สูงขึ้นอาจกดดันผลตอบแทนโครงการระยะยาว",
+                             "โครงการ 1.2 GW กับ Meta ในโอไฮโอยังเป็นเพียงกรอบการพัฒนา ไม่ใช่สัญญาซื้อขายไฟฟ้าที่มีผลผูกพันและสร้างรายได้ทันที"
                          ],
-               "summary":  "หุ้น Oklo (OKLO) ปิดที่ $18.40 ณ วันที่ 10 ธ.ค. 2026 ร่วงลง 84% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $115.72 หลังความล่าช้าของโครงการกลบความคืบหน้าทางธุรกิจ แม้ Q3/2026 (6 พ.ย.) จะเริ่มมีรายได้ครั้งแรก $1.86 ล้านจากธุรกิจที่เข้าซื้อและมีเงินสดสูงถึง $3.13 พันล้าน แต่กำหนดเดินเครื่องเชิงพาณิชย์ของ Aurora-Idaho ถูกเลื่อนไปปี 2028–2029 ขณะที่ค่าใช้จ่ายดำเนินงานพุ่งเป็น $84.3 ล้าน การหั่นเป้าราคาของ Bank of America ($40) และ UBS ($26) ในต้นเดือน ธ.ค. กดดันราคาหุ้นหนักกว่าข่าวดีลเชื้อเพลิง HALEU กับ Centrus (11 พ.ย.) และดีลไอโซโทปกับ Zeno Power (7 ธ.ค.) ทำให้ยังต้องเฝ้าติดตามสมมติฐานระยะยาวอย่างใกล้ชิด",
-               "technical":  "OKLO อยู่ในแนวโน้มขาลงชัดเจน ณ วันที่ 10 ธ.ค. 2026 โดยปิดที่ $18.40 (-6.6% ในวันเดียว) ต่ำกว่าเส้น EMA 50 ($25.74), EMA 100 ($33.04) และ EMA 200 ($43.56) — เส้นค่าเฉลี่ยเคลื่อนที่ที่บอกแนวโน้มระยะสั้น กลาง และยาว — เรียงตัวแบบขาลงเต็มรูปแบบ ราคาหุ้นอยู่ใกล้จุดต่ำสุดในรอบ 52 สัปดาห์ ($17.28–$115.72) และเกาะกรอบล่างของ Bollinger Bands ที่ $17.52 (เส้นกลาง $21.11 กรอบบน $24.69 ซึ่งเป็นกรอบวัดความผันผวน 20 วัน) โมเมนตัมยังอ่อนแรง โดย RSI 14 (มาตรวัดแรงซื้อขาย 0–100 ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 36.62 ส่วน MACD (ตัวชี้วัดแนวโน้มและโมเมนตัม) ติดลบหนักที่ -1.79 เทียบกับเส้น Signal ที่ -1.85 มีค่า Histogram บวกเล็กน้อยที่ +0.06 บ่งชี้เพียงแรงขายที่ชะลอลงเล็กน้อย ยังไม่ใช่สัญญาณกลับตัว ปริมาณซื้อขาย 7.28 ล้านหุ้นต่ำกว่าค่าเฉลี่ย 20 วันที่ 8.10 ล้านหุ้นราว 10% สะท้อนแรงขายต่อเนื่องมากกว่าการเทขายล้างพอร์ต แนวรับสำคัญอยู่ที่ $17.52–$17.28 และแนวต้านที่ $21.11 และ $25.74"
+               "summary":  "Oklo (NYSE:OKLO) ปิดที่ $20.72 เมื่อ 24 ธันวาคม 2026 (+1.17%) ยังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($115.72) ถึง 82.1% และอยู่ในแนวโน้มขาลงใต้เส้นค่าเฉลี่ยสำคัญทุกเส้น เดือนธันวาคมมีความคืบหน้าเชิงกลยุทธ์จากสัญญาไอโซโทปกับ Zeno Power (7 ธ.ค.) และการขยาย MOU กับ Lightbridge (17 ธ.ค.) แต่แรงกดดันยังอยู่หลัง Rothschild \u0026 Co Redburn เริ่มให้คำแนะนำ Sell เป้า $12 (15 ธ.ค.) แม้เงินสด 3.13 พันล้านดอลลาร์จะช่วยรองรับแผนงาน แต่ Dilution ขาดทุน Q3 2026 ที่กว้างขึ้น (41.75 ล้านดอลลาร์) และกำหนดผลิตไฟฟ้าที่ยังไกล ทำให้มุมมองระยะยาวยังต้องติดตามใกล้ชิด",
+               "technical":  "ณ วันที่ 24 ธันวาคม 2026 (ข้อมูล 501 วันซื้อขาย) แนวโน้มหลักของ OKLO ยังเป็นขาลงชัดเจน ราคาปิด $20.72 อยู่ต่ำกว่า EMA 50 ($23.85), EMA 100 ($30.67) และ EMA 200 ($41.18) ซึ่งคือเส้นค่าเฉลี่ยเคลื่อนที่แบบเอกซ์โปเนนเชียลที่สะท้อนแนวโน้มระยะสั้น กลาง และยาว โดยเรียงตัวในลำดับขาลงชัดเจนและห่างจาก EMA 200 ราว 49.7% ด้านโมเมนตัมเริ่มเห็นสัญญาณชะลอแรงขาย MACD 12/26/9 (เครื่องมือวัดแรงส่งและจุดตัดแนวโน้ม) ยังติดลบที่ -0.72 แต่อยู่เหนือเส้น Signal (-1.17) ทำให้ Histogram เป็นบวก +0.45 ส่วน RSI 14 (มาตรวัดโมเมนตัม 0–100; ต่ำกว่า 30 คือขายมากเกินไป เกิน 70 คือซื้อมากเกินไป) อยู่ที่ระดับกลาง 48.13 บน Bollinger Bands 20/2 (กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาขยับเหนือเส้นกลาง ($20.27) เล็กน้อย โดยมีแนวรับที่ขอบล่าง ($17.08 ใกล้จุดต่ำสุด 52 สัปดาห์ที่ $17.28) และแนวต้านที่ขอบบน ($23.46) ซึ่งซ้อนกับ EMA 50 ($23.85) ปริมาณซื้อขาย 4.33 ล้านหุ้นต่ำกว่าค่าเฉลี่ย 20 วัน (8.56 ล้านหุ้น) ราวครึ่งหนึ่ง สะท้อนแรงดีดกลับ +1.17% ที่ยังขาดแรงยืนยัน"
            },
     "sources":  [
                     {
                         "date":  "2026-11-06",
                         "publisher":  "SEC EDGAR",
-                        "title":  "Oklo Inc. Form 10-Q for the Quarterly Period Ended September 30, 2026",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1849056/000162828026044738/0001628280-26-044738-index.htm"
-                    },
-                    {
-                        "date":  "2026-03-17",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "Oklo Inc. Form 10-K for the Fiscal Year Ended December 31, 2025",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1849056/000162828026018698/0001628280-26-018698-index.htm"
-                    },
-                    {
-                        "date":  "2026-11-17",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "Oklo Inc. SEC EDGAR Filings (Form 8-K: Centrus Energy HALEU Supply Agreement)",
+                        "title":  "Oklo Inc. Form 10-Q (Q3 2026) and Form 10-K (FY2025) Filings",
                         "url":  "https://www.sec.gov/edgar/browse/?CIK=0001849056"
                     },
                     {
-                        "date":  "2026-12-04",
-                        "publisher":  "GlobeNewswire",
-                        "title":  "Oklo, Deep Isolation, Occlusion and Zeeco Showcase Novel Spent Fuel Disposal Approach in Oklahoma Cold Pilot",
-                        "url":  "https://www.globenewswire.com/news-release/2026/12/04/3000676/0/en/Oklo-Deep-Isolation-Occlusion-and-Zeeco-Showcase-Novel-Spent-Fuel-Disposal-Approach-in-Oklahoma-Cold-Pilot.html"
+                        "date":  "2026-12-17",
+                        "publisher":  "Oklo Inc.",
+                        "title":  "Oklo Newsroom (Lightbridge MOU, Zeno Power Am-241 Contract, Atomic Alchemy NRC License)",
+                        "url":  "https://oklo.com/newsroom"
                     },
                     {
-                        "date":  "2026-12-01",
-                        "publisher":  "Investing.com",
-                        "title":  "Oklo stock price target cut to $40 from $80 by BofA on project delay",
-                        "url":  "https://www.investing.com/news/stock-market-news/oklo-stock-price-target-cut-to-40-from-80-by-bofa-on-project-delay-3942000"
+                        "date":  "2026-11-06",
+                        "publisher":  "Oklo Investor Relations",
+                        "title":  "Oklo Investor Relations — Q3 2026 Results \u0026 Financial Updates",
+                        "url":  "https://ir.oklo.com"
                     },
                     {
-                        "date":  "2026-12-02",
-                        "publisher":  "Nasdaq",
-                        "title":  "Bank of America Just Cut Its Oklo Price Target by 50%. Here\u0027s Why It Still Rates the Nuclear Stock a Buy.",
-                        "url":  "https://www.nasdaq.com/articles/bank-america-just-cut-its-oklo-price-target-50-heres-why-it-still-rates-nuclear-stock-buy"
+                        "date":  "2026-12-15",
+                        "publisher":  "GuruFocus",
+                        "title":  "Oklo Coverage — Rothschild \u0026 Co Redburn Initiates at Sell ($12 Target)",
+                        "url":  "https://www.gurufocus.com"
+                    },
+                    {
+                        "date":  "2026-12-15",
+                        "publisher":  "StreetInsider",
+                        "title":  "Rothschild \u0026 Co Redburn Initiates Coverage on Oklo (OKLO) at Sell",
+                        "url":  "https://www.streetinsider.com"
                     }
                 ],
     "revenueMix":  {
-                       "fiscalYear":  "FY2025",
+                       "fiscalYear":  "TTM Q3 2026",
                        "segments":  [
                                         {
                                             "ai":  "none",
-                                            "name":  "No revenue yet",
-                                            "name_th":  "ยังไม่มีรายได้",
+                                            "name":  "Engineering, fabrication \u0026 consulting services (ARMEC/CEI; ~$3.1M)",
+                                            "name_th":  "บริการวิศวกรรม การผลิตชิ้นส่วน และที่ปรึกษา (ARMEC/CEI; ~$3.1M)",
                                             "pct":  100
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/1849056/000162828026018698/0001628280-26-018698-index.htm"
+                       "source":  "https://www.sec.gov/edgar/browse/?CIK=0001849056"
                    }
 }

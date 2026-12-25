@@ -2,85 +2,47 @@
     "ticker":  "WDC",
     "name":  "Western Digital",
     "symbol":  "NASDAQ:WDC",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:01:50Z",
+    "generatedAt":  "2026-12-25T15:20:38Z",
     "costUsd":  null,
-    "stance":  "bearish",
+    "durationSec":  84,
+    "tokens":  null,
+    "stance":  "neutral",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NASDAQ:WDC",
                        "yahoo":  "WDC",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:59:12Z",
-                       "price":  296.74,
-                       "open":  307.57,
-                       "high":  321.8,
-                       "low":  296.23,
-                       "volume":  3844000,
-                       "avgVolume20":  6383240,
-                       "changePct":  -5.83,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:19:17Z",
+                       "price":  359.77,
+                       "open":  360,
+                       "high":  365.07,
+                       "low":  357.89,
+                       "volume":  2781900,
+                       "avgVolume20":  6467155,
+                       "changePct":  -0.79,
                        "historyDays":  501,
-                       "ema50":  339.21,
-                       "ema100":  377.37,
-                       "ema200":  373.34,
+                       "ema50":  342.32,
+                       "ema100":  371.97,
+                       "ema200":  370.72,
                        "bb":  {
-                                  "upper":  338.77,
-                                  "middle":  299.48,
-                                  "lower":  260.2
+                                  "upper":  382.77,
+                                  "middle":  329.72,
+                                  "lower":  276.67
                               },
                        "macd":  {
-                                    "macd":  -6.96,
-                                    "signal":  -10.7,
-                                    "hist":  3.74
+                                    "macd":  11.82,
+                                    "signal":  5.57,
+                                    "hist":  6.26
                                 },
-                       "rsi14":  45.73,
+                       "rsi14":  57.3,
                        "high52w":  799.87,
-                       "low52w":  165.47,
+                       "low52w":  171.26,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         670.75
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         643.83
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         675.39
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         586.45
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         651.88
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         638.72
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         598.37
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         539
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         577.46
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         532.1
-                                     ],
                                      [
                                          "2026-07-08",
                                          550.3
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          296.74
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         303.89
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         315.35
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         313.16
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         347.8
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         380.03
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         365.1
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         366.45
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         351.5
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         362.62
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         359.77
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          508.81,
-                                          514.11,
-                                          520.43,
-                                          523.02,
-                                          528.07,
-                                          532.41,
-                                          535,
-                                          535.16,
-                                          536.81,
-                                          536.63,
                                           537.17,
                                           538.77,
                                           540.49,
@@ -642,107 +634,115 @@
                                           343.78,
                                           342,
                                           340.95,
-                                          339.21
+                                          339.21,
+                                          337.83,
+                                          336.95,
+                                          336.01,
+                                          336.48,
+                                          338.18,
+                                          339.24,
+                                          340.31,
+                                          340.75,
+                                          341.6,
+                                          342.32
                                       ]
                    },
     "en":  {
-               "caution":  "Even with booming cloud fundamentals, WDC remains deeply cyclical and highly sensitive to hyperscaler capital-spending sentiment. The stock sits 62.9% below its June 18, 2026 peak of $799.87 and below all major moving averages, showing that macro rate fears and AI-financing concerns can override strong earnings for months. Execution risk also rises in 2027 as WDC transitions to Heat-Assisted Magnetic Recording (HAMR), where early manufacturing costs or qualification delays could pressure margins.",
+               "caution":  "Western Digital remains a high-beta, cyclical hardware name that dropped roughly 55% from its June 2026 peak of $799.87 despite record earnings. Any pullback in hyperscaler AI capex, slower cloud refresh cycles, or rival capacity expansions—such as Toshiba\u0027s HDD investments—could quickly compress today\u0027s 58%–61% gross margins. Moreover, flash/NAND warnings from peers like Micron can still trigger sympathetic selloffs across storage stocks.",
                "cons":  [
-                            "Shares remain 62.9% below the June 18, 2026 high of $799.87 and trade below EMA 50, EMA 100, and EMA 200.",
-                            "AI data-center financing worries and rate jitters triggered sharp selloffs, including a 5.83% drop on December 10, 2026.",
-                            "2027 HAMR technology transition carries yield, capital-spending, and margin-dilution risks.",
-                            "Revenue is heavily concentrated in Cloud (89% in FY2026), leaving WDC exposed if hyperscalers pause orders."
+                            "Shares remain down ~55% from the June 2026 peak of $799.87 and still trade below the 100-day and 200-day EMAs ($371.97 and $370.72).",
+                            "Guidance for 60%–61% Non-GAAP gross margin sets a high bar where any cyclical demand pause could trigger sharp multiple compression.",
+                            "Competitor capacity expansion, notably Toshiba\u0027s HDD investments, risks loosening tight supply and softening long-term pricing power.",
+                            "Mid-December NAND softness warnings from Micron showed storage stocks still face sympathetic sector selloffs."
                         ],
-               "fundamental":  "Following its 2025 Sandisk flash spin-off, Western Digital is a pure-play hard-drive leader sharing a near-duopoly with Seagate in high-capacity nearline storage for cloud and AI data lakes. Results show exceptional operating leverage: FY2026 revenue grew 35.7% to $12.92 billion (89% Cloud), while Q1 FY2027 (ended October 2, 2026) revenue surged 55% YoY to $4.38 billion with a 58.1% non-GAAP gross margin and $1.38 billion in free cash flow. Cloud average selling prices per exabyte jumped roughly 25% YoY. For Q2 FY2027, management guided revenue to $5.1 billion (+/- $100 million) and non-GAAP gross margin to 60%–61%, confirming disciplined duopoly pricing power and multi-year customer commitments extending to 2031.",
-               "headline":  "Booming AI storage margins clash with a steep technical downtrend",
+               "fundamental":  "Following the 2025 SanDisk flash spin-off, Western Digital operates as a pure-play HDD leader anchored by the nearline duopoly with Seagate. FY2026 (ended July 3, 2026) revenue grew 35.7% to $12.92 billion, with Cloud accounting for 89% ($11.49 billion). Momentum accelerated in Q1 FY2027 (reported October 22, 2026): revenue jumped 55% year-over-year to $4.38 billion, Non-GAAP gross margin expanded to 58.1%, and Non-GAAP diluted EPS surged 161% to $4.64. Management guided Q2 FY2027 revenue to $5.1 billion (±$100 million), gross margin to 60%–61%, and EPS to $5.80 (±$0.20). Combined with multi-year customer agreements extending to 2031 and the TrackFlex roadmap, the core AI data-retention thesis remains firmly intact.",
+               "headline":  "WDC stabilizes below key averages as 2031 cloud deals back growth",
                "news":  [
-                            "On December 8, 2026, Western Digital unveiled TrackFlex, a software-switchable CMR/UltraSMR drive technology delivering up to 25% more capacity on identical hardware; customer sampling starts late December 2026 with volume shipments targeted for mid-2027.",
-                            "At the 55th Annual Nasdaq Investor Conference in early December 2026, CEO Irving Tan reported no hyperscale demand slowdown, roughly one week of customer inventory, a \u003e25% five-year storage demand CAGR, and customer requests for supply agreements out to 2031.",
-                            "In mid-November 2026, WDC completed the redemption of its remaining 3.00% Convertible Senior Notes due 2028, and on December 4, 2026, shares traded ex-dividend for a $0.175 quarterly payout alongside its active $4.0 billion buyback program.",
-                            "On November 20 and December 10, 2026, WDC slid roughly 12% and 5.83% respectively alongside storage peers as investors reacted to hawkish rate expectations and broader AI data-center financing concerns."
+                            "On December 8, 2026, Western Digital launched TrackFlex technology for Ultrastar HDDs, letting cloud operators switch drives between CMR and UltraSMR via a single command to unlock up to 25% more capacity (switching erases existing data); sampling begins late December 2026 with volume shipments in mid-2027.",
+                            "At the UBS Global Technology and AI Conference (December 1, 2026) and Nasdaq London Investor Conference (December 8, 2026), CEO Irving Tan and CFO Kris Sennesael said hyperscale demand shows no slowdown, with customers negotiating long-term agreements (LTAs) out to 2031 and projected exabyte demand growing over 25% annually.",
+                            "In mid-December 2026, Micron\u0027s earnings commentary flagging near-term NAND flash and consumer softness triggered brief volatility across storage stocks, though analysts noted WDC\u0027s post-spin-off enterprise HDD focus is less exposed to consumer flash swings.",
+                            "On November 18, 2026, Western Digital filed its annual proxy statement, while late-November trading saw ~10% swings tied to broader AI capex sentiment and ongoing monitoring of rival HDD capacity additions."
                         ],
-               "opportunity":  "For long-term AI infrastructure holders, the gap between WDC\u0027s 63% share-price drawdown and its accelerating earnings creates a notable fundamental disconnect. If WDC hits its Q2 FY2027 guidance of $5.1 billion revenue and 60%–61% non-GAAP gross margin while ramping TrackFlex and first-generation HAMR smoothly in 2027, cash generation could remain unusually durable. Multi-year supply agreements out to 2031 and minimal customer inventory give WDC rare visibility compared with past storage cycles.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores look slightly conservative on bottleneck \u0026 pricing power and AI revenue exposure. Cloud already generates 89% of FY2026 revenue, and Q1 FY2027 Cloud ASPs per exabyte rose ~25% YoY with Q2 non-GAAP gross margin guided to 60%–61%—evidence of stronger pricing power than a mid-range bottleneck score implies. Raising bottleneck \u0026 pricing power makes sense given duopoly supply discipline and customer agreements stretching to 2031. Optionality appropriately stays lower as a pure-play HDD vendor, though TrackFlex adds modest software flexibility.",
+               "opportunity":  "Long-term investors benefit from structural AI data-lake growth where HDDs remain far cheaper per terabyte than SSDs for bulk storage. Long-term agreements extending to 2031 improve revenue visibility, while innovations like TrackFlex, 40TB UltraSMR ePMR drives, and the 2027 HAMR transition toward 44TB–55TB platforms help lower power and rack costs per terabyte. A sustained reclaim above the $370.72–$371.97 EMA cluster would signal improving technical confirmation.",
+               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores are broadly sensible, but the revenue exposure score warrants a modest upward revision because post-spin-off pure-play Cloud HDD sales reached 89% of FY2026 revenue and held near 88% in Q1 FY2027 as sales jumped 55% year-over-year. Conversely, bottleneck and pricing power looks slightly generous over a full cycle; while tight supply supports guided 60%–61% margins today, rival capacity expansion such as Toshiba\u0027s HDD investments could eventually test pricing discipline.",
                "pros":  [
-                            "Q1 FY2027 revenue jumped 55% YoY to $4.38B with 58.1% non-GAAP gross margin and $1.38B free cash flow.",
-                            "Q2 FY2027 guidance projects $5.1B revenue (+66%–72% YoY) and 60%–61% non-GAAP gross margin.",
-                            "Hyperscalers hold only ~1 week of inventory and are seeking supply agreements extending to 2031.",
-                            "TrackFlex (launched December 8, 2026) adds up to 25% software-switchable capacity on existing hardware.",
-                            "Completed redemption of 3.00% 2028 convertible notes in November 2026, simplifying the balance sheet."
+                            "Q1 FY2027 revenue rose 55% year-over-year to $4.38 billion with Non-GAAP gross margin reaching 58.1%, while Q2 guidance targets $5.1 billion and 60%–61% margin.",
+                            "Cloud and hyperscale demand drove 89% of FY2026 revenue ($11.49 billion), reinforcing pure-play leverage to AI data retention after the 2025 SanDisk spin-off.",
+                            "Management confirmed hyperscalers are negotiating long-term agreements through 2031 with projected exabyte demand growing over 25% annually.",
+                            "TrackFlex technology (launched December 8, 2026) eases UltraSMR adoption, offering up to 25% more capacity per drive without extra rack space or power."
                         ],
                "risks":  [
-                             "Hyperscale AI capex slowdown or financing delays reducing nearline HDD orders.",
-                             "2027 HAMR manufacturing cost overruns, yield issues, or delayed customer qualifications.",
-                             "High customer concentration with 89% of FY2026 revenue tied to the Cloud segment.",
-                             "Longer-term competitive pressure from Seagate\u0027s HAMR ramp or lower-cost enterprise SSDs."
+                             "High revenue concentration in Cloud (89% in FY2026) magnifies any hyperscaler AI capex digestion or order delay.",
+                             "Margin mean-reversion risk from peak 58%–61% gross margin levels if competitor HDD supply expands faster than demand.",
+                             "Execution risk on the 2027 transition to HAMR drives (44TB–55TB) and mid-2027 TrackFlex volume shipments.",
+                             "Export-control tightening or memory-sector selloffs (like Micron\u0027s mid-December reaction) dragging down WDC valuation multiples."
                          ],
-               "summary":  "Western Digital\u0027s fundamentals and stock chart are moving in opposite directions. On December 10, 2026, WDC closed at $296.74 (-5.83%), down 62.9% from its June 18 peak of $799.87 amid macro AI-financing fears. Yet business momentum is surging: Q1 FY2027 revenue rose 55% YoY to $4.38 billion with a 58.1% non-GAAP gross margin, and Q2 guidance targets $5.1 billion and 60%–61% margin. The December 8 TrackFlex launch and hyperscaler supply talks stretching to 2031 keep the duopoly moat thesis intact despite a bearish chart.",
-               "technical":  "WDC\u0027s technical posture is bearish across medium- and long-term timeframes. Closing at $296.74 on December 10, 2026 (-5.83%), price sits well below its Exponential Moving Averages (EMAs — trend-tracking lines): EMA 50 ($339.21), EMA 100 ($377.37), and EMA 200 ($373.34), with EMA 50 already below EMA 200 in a bearish alignment. Momentum shows mixed early stabilization: MACD 12/26/9 (a trend-momentum gauge) remains negative at -6.96, yet sits above its -10.70 signal line with a positive +3.74 histogram, hinting downside pressure had moderated before December 10. RSI 14 (a 0–100 momentum gauge; under 30 is oversold) sits at 45.73, weak-to-neutral. Within Bollinger Bands 20/2 (a volatility envelope around the 20-day average), price slipped just below the $299.48 midline, leaving $260.20 (lower band) as nearby support and $338.77–$339.21 (upper band and EMA 50) as key resistance. At 62.9% below its $799.87 52-week high ($165.47 low), WDC trades in the bottom quarter of its annual range. Notably, December 10\u0027s selloff occurred on 3.84 million shares—40% below the 6.38 million 20-day average—indicating light-volume drift rather than capitulation."
+               "summary":  "Western Digital (WDC) closed at $359.77 on December 24, 2026, down 55% from its June 2026 peak of $799.87 but attempting a rebound above its 50-day average. Fundamentals remain strong: FY2026 revenue hit $12.92 billion (89% Cloud), Q1 FY2027 revenue surged 55% year-over-year to $4.38 billion, and management guided Q2 gross margins to 60%–61%. December updates—the TrackFlex launch and confirmation of long-term cloud agreements through 2031—keep the hard-drive duopoly thesis intact, even as near-term trading digests Micron-related sector swings and cyclical margin risks.",
+               "technical":  "At $359.77 (-0.79% on December 24, 2026), WDC sits in a transitional recovery posture. The price has reclaimed the 50-day exponential moving average (EMA 50, a medium-short trend line) at $342.32, but remains capped below the 200-day EMA ($370.72) and 100-day EMA ($371.97). Because EMA 50 sits below both longer averages, the broader uptrend is not yet re-established, making $370.72–$371.97 immediate resistance and $342.32 initial support. Momentum is constructive: MACD (12/26/9, a trend-momentum gauge) stands at 11.82 above its 5.57 signal line with a positive +6.26 histogram, while RSI 14 (a 0–100 momentum gauge; over 70 is overbought) is neutral-positive at 57.3. Price sits in the upper half of the Bollinger Bands (20/2, a volatility envelope) between the $329.72 middle and $382.77 upper bands, and at roughly 30% of its $171.26–$799.87 52-week range. Volume was 2.78 million shares versus the 20-day average of 6.47 million (0.43x), reflecting light holiday trading rather than strong conviction."
            },
     "th":  {
-               "caution":  "แม้ปัจจัยพื้นฐานธุรกิจคลาวด์จะแข็งแกร่งมาก แต่ WDC ยังเป็นหุ้นวัฏจักรที่อ่อนไหวต่อบรรยากาศการลงทุนของ Hyperscaler ราคาหุ้นยังต่ำกว่าจุดสูงสุด $799.87 เมื่อวันที่ 18 มิถุนายน 2026 ถึง 62.9% และอยู่ใต้เส้นค่าเฉลี่ยหลักทั้งหมด สะท้อนว่าความกังวลเรื่องดอกเบี้ยและเงินทุนศูนย์ข้อมูล AI สามารถกดดันราคาได้นานกว่าที่คิด นอกจากนี้ปี 2027 ยังมีความเสี่ยงจากการเปลี่ยนผ่านสู่เทคโนโลยี HAMR ซึ่งอาจกดดันอัตรากำไรหากต้นทุนเริ่มต้นสูงหรือการรับรองล่าช้า",
+               "caution":  "WDC ยังเป็นหุ้นฮาร์ดแวร์ที่มีความผันผวนสูงตามวัฏจักร โดยร่วงลงราว 55% จากจุดสูงสุด $799.87 ในเดือนมิถุนายน 2026 แม้กำไรทำสถิติสูงสุด หากผู้ให้บริการคลาวด์ชะลอการลงทุน AI หรือคู่แข่งอย่าง Toshiba เร่งขยายกำลังการผลิต HDD ก็อาจกดดันอัตรากำไรขั้นต้นที่ปัจจุบันอยู่สูงถึง 58%–61% ได้เร็ว นอกจากนี้ คำเตือนด้านความต้องการ NAND/แฟลชจากบริษัทอย่าง Micron ยังสามารถฉุดให้หุ้นกลุ่มสตอเรจผันผวนตามกันในระยะสั้นได้",
                "cons":  [
-                            "ราคาหุ้นยังต่ำกว่าจุดสูงสุด $799.87 (18 มิ.ย. 2026) ถึง 62.9% และอยู่ใต้ EMA 50, EMA 100 และ EMA 200",
-                            "ความกังวลเรื่องเงินทุนศูนย์ข้อมูล AI และทิศทางดอกเบี้ยฉุดหุ้นร่วงแรง รวมถึงร่วง 5.83% ในวันที่ 10 ธ.ค. 2026",
-                            "การเปลี่ยนผ่านสู่เทคโนโลยี HAMR ในปี 2027 มีความเสี่ยงด้านต้นทุนการผลิต อัตราของเสีย และการกดดันมาร์จิ้น",
-                            "รายได้กระจุกตัวในกลุ่ม Cloud สูงถึง 89% ในปีบัญชี FY2026 ทำให้เปราะบางหากลูกค้ารายใหญ่ชะลอคำสั่งซื้อ"
+                            "ราคาหุ้นยังต่ำกว่าจุดสูงสุดเดือนมิถุนายน 2026 ($799.87) ราว 55% และยังไม่ผ่านเส้น EMA 100 และ 200 ($371.97 และ $370.72)",
+                            "คาดการณ์อัตรากำไรขั้นต้น Non-GAAP ที่สูงถึง 60%–61% ทำให้ตลาดตั้งความคาดหวังสูง หากวัฏจักรชะลออาจเกิดแรงขายกดมูลค่าหุ้นแรง",
+                            "การขยายกำลังการผลิตของคู่แข่ง โดยเฉพาะ Toshiba อาจทำให้ซัพพลายที่ตึงตัวผ่อนคลายลงและกระทบอำนาจตั้งราคาระยะยาว",
+                            "ความกังวลด้านตลาด NAND จากผลประกอบการ Micron ช่วงกลางเดือนธันวาคม สะท้อนว่าหุ้นสตอเรจยังถูกขายตามกลุ่มได้ง่าย"
                         ],
-               "fundamental":  "หลังแยกธุรกิจแฟลช Sandisk ออกไปในปี 2025 Western Digital กลายเป็นผู้ผลิตฮาร์ดไดรฟ์ความจุสูงเต็มตัวในตลาดกึ่งผูกขาดคู่กับ Seagate เพื่อรองรับคลังข้อมูลคลาวด์และ AI ผลประกอบการสะท้อนอำนาจต่อรองสูงมาก โดยรายได้ปีบัญชี FY2026 โต 35.7% แตะ $12.92 พันล้าน (กลุ่ม Cloud คิดเป็น 89%) ส่วน Q1 FY2027 (สิ้นสุด 2 ต.ค. 2026) รายได้พุ่ง 55% YoY สู่ $4.38 พันล้าน อัตรากำไรขั้นต้น non-GAAP อยู่ที่ 58.1% และกระแสเงินสดอิสระ $1.38 พันล้าน ราคาขายเฉลี่ยต่อเอกซะไบต์ในกลุ่ม Cloud เพิ่มขึ้นราว 25% YoY พร้อมคาดการณ์ Q2 FY2027 รายได้ $5.1 พันล้าน (+/- $100 ล้าน) และมาร์จิ้น 60%–61% ยืนยันความแข็งแกร่งของโครงสร้างตลาดและสัญญาจัดหาระยะยาวถึงปี 2031",
-               "headline":  "อัตรากำไรสตอเรจ AI พุ่งแรง สวนทางกราฟเทคนิคที่ยังเป็นขาลง",
+               "fundamental":  "หลังแยกธุรกิจแฟลช (SanDisk) ในปี 2025 ทำให้ Western Digital กลายเป็นผู้เล่นฮาร์ดดิสก์ (HDD) บริสุทธิ์ที่ครองตลาดกึ่งผูกขาดคู่กับ Seagate ผลประกอบการ FY2026 (สิ้นสุด 3 ก.ค. 2026) รายได้โต 35.7% เป็น $12.92 พันล้าน โดยมีสัดส่วนคลาวด์ถึง 89% ($11.49 พันล้าน) และเร่งตัวแรงต่อใน Q1 FY2027 (รายงาน 22 ต.ค. 2026) รายได้พุ่ง 55% YoY เป็น $4.38 พันล้าน อัตรากำไรขั้นต้น Non-GAAP ขยายเป็น 58.1% และ EPS Non-GAAP โต 161% เป็น $4.64 พร้อมคาดการณ์ Q2 FY2027 รายได้ $5.1 พันล้าน (±$100 ล้าน) มาร์จิ้น 60%–61% และ EPS $5.80 (±$0.20) ผสานสัญญาระยะยาวถึงปี 2031 ทำให้ภาพธุรกิจ AI ระยะยาวยังแข็งแกร่งมาก",
+               "headline":  "WDC ทรงตัวใต้แนวต้านสำคัญ ขณะสัญญาคลาวด์ถึงปี 2031 หนุนพื้นฐาน",
                "news":  [
-                            "วันที่ 8 ธันวาคม 2026 Western Digital เปิดตัวเทคโนโลยี TrackFlex ที่ให้ศูนย์ข้อมูลสลับโหมด CMR และ UltraSMR ผ่านซอฟต์แวร์เพื่อเพิ่มความจุได้สูงสุด 25% บนฮาร์ดแวร์เดิม โดยเริ่มส่งตัวอย่างปลายเดือนธันวาคม 2026 และผลิตจำนวนมากกลางปี 2027",
-                            "ในงานประชุม 55th Annual Nasdaq Investor Conference ต้นเดือนธันวาคม 2026 ซีอีโอ Irving Tan ยืนยันว่ายังไม่มีสัญญาณชะลอตัวจากลูกค้าคลาวด์ สต็อกสินค้าคงคลังลูกค้าเหลือราว 1 สัปดาห์ คาดความต้องการโตเฉลี่ยกว่า 25% ต่อปีใน 5 ปีข้างหน้า และมีลูกค้าขอทำสัญญาจัดหายาวถึงปี 2031",
-                            "กลางเดือนพฤศจิกายน 2026 บริษัทไถ่ถอนหุ้นกู้แปลงสภาพ 3.00% ครบกำหนดปี 2028 เสร็จสิ้น และขึ้นเครื่องหมาย XD วันที่ 4 ธันวาคม 2026 เพื่อจ่ายปันผลรายไตรมาส $0.175 ต่อหุ้น ควบคู่โครงการซื้อหุ้นคืนวงเงิน $4.0 พันล้าน",
-                            "วันที่ 20 พฤศจิกายน และ 10 ธันวาคม 2026 หุ้น WDC ปรับลงราว 12% และ 5.83% ตามลำดับพร้อมกลุ่มสตอเรจ จากความกังวลเรื่องอัตราดอกเบี้ยและปัญหาการจัดหาเงินทุนของโครงการศูนย์ข้อมูล AI"
+                            "วันที่ 8 ธันวาคม 2026 Western Digital เปิดตัวเทคโนโลยี TrackFlex สำหรับ HDD องค์กร Ultrastar ช่วยให้ศูนย์ข้อมูลสลับโหมด CMR และ UltraSMR ด้วยคำสั่งเดียวเพื่อเพิ่มความจุได้สูงสุด 25% (การสลับจะลบข้อมูลเดิม) เริ่มส่งตัวอย่างปลายเดือนธันวาคม 2026 และผลิตจริงกลางปี 2027",
+                            "ในงาน UBS Global Technology and AI Conference (1 ธ.ค. 2026) และ Nasdaq London Investor Conference (8 ธ.ค. 2026) ผู้บริหารยืนยันว่าความต้องการคลาวด์ยังไม่ชะลอ ลูกค้ากำลังเจรจาสัญญาระยะยาว (LTA) ไปจนถึงปี 2031 และคาดความจุระดับ exabyte โตเกิน 25% ต่อปี",
+                            "กลางเดือนธันวาคม 2026 ผลประกอบการและมุมมองของ Micron ที่เตือนเรื่องความอ่อนแอของตลาด NAND และผู้บริโภคในระยะสั้น สร้างความผันผวนให้หุ้นกลุ่มสตอเรจ แม้ธุรกิจหลักของ WDC จะเป็น HDD องค์กรที่พึ่งพาตลาดผู้บริโภคน้อยกว่า",
+                            "วันที่ 18 พฤศจิกายน 2026 บริษัทยื่นเอกสาร Proxy Statement ประจำปี ขณะที่การซื้อขายเดือนพฤศจิกายนแกว่งตัวแรงราว 10% ตามบรรยากาศหุ้นลงทุน AI และการติดตามแผนขยายกำลังการผลิตของคู่แข่ง"
                         ],
-               "opportunity":  "สำหรับนักลงทุนระยะยาวในโครงสร้างพื้นฐาน AI ช่องว่างระหว่างราคาหุ้นที่ลดลง 63% กับกำไรที่เร่งตัวขึ้นถือเป็นความไม่สอดคล้องที่น่าติดตาม หาก WDC ทำได้ตามคาดการณ์ Q2 FY2027 ที่รายได้ $5.1 พันล้าน และมาร์จิ้น 60%–61% พร้อมเดินหน้าส่งมอบ TrackFlex และ HAMR รุ่นแรกในปี 2027 ได้ราบรื่น กระแสเงินสดอาจยืนระยะได้นานกว่าวัฏจักรเดิม โดยมีสัญญาจัดหายาวถึงปี 2031 และสต็อกลูกค้าที่ต่ำมากเป็นแรงหนุน",
-               "opportunityCheck":  "คะแนนโอกาสจาก AI บนหน้าเว็บดูค่อนข้างอนุรักษนิยมเกินไปเล็กน้อยในด้านอำนาจการตั้งราคา/คอขวด และสัดส่วนรายได้จาก AI เพราะกลุ่ม Cloud สร้างรายได้ถึง 89% ในปีบัญชี FY2026 และราคาขายเฉลี่ยต่อเอกซะไบต์ใน Q1 FY2027 พุ่งราว 25% YoY พร้อมคาดการณ์มาร์จิ้น Q2 ที่ 60%–61% การขยับคะแนนด้านคอขวดและอำนาจการตั้งราคาขึ้นจึงสมเหตุสมผลจากวินัยการผลิตของตลาดกึ่งผูกขาดและสัญญาระยะยาวถึงปี 2031 ส่วนคะแนนโอกาสต่อยอดเหมาะสมแล้วที่อยู่ระดับต่ำกว่าหลังแยก Sandisk แม้ TrackFlex จะช่วยเพิ่มความยืดหยุ่นด้านซอฟต์แวร์บ้างก็ตาม",
+               "opportunity":  "นักลงทุนระยะยาวได้ประโยชน์จากการเติบโตเชิงโครงสร้างของคลังข้อมูล AI ที่ HDD ยังคุ้มค่าต่อเทราไบต์มากกว่า SSD อย่างมาก สัญญาระยะยาวถึงปี 2031 ช่วยเพิ่มความชัดเจนของรายได้ ขณะที่นวัตกรรมอย่าง TrackFlex, ไดรฟ์ UltraSMR 40TB และแผนเปลี่ยนผ่านสู่เทคโนโลยี HAMR ขนาด 44TB–55TB ในปี 2027 จะช่วยลดต้นทุนพลังงานและพื้นที่แร็กต่อเทราไบต์ หากราคาสามารถกลับมายืนเหนือโซน EMA 100–200 ที่ $370.72–$371.97 ได้จะเป็นสัญญาณยืนยันเชิงเทคนิคที่ดีขึ้น",
+               "opportunityCheck":  "คะแนนย่อยโอกาสทาง AI บนหน้าเว็บโดยรวมถือว่าสมเหตุสมผล แต่คะแนนสัดส่วนรายได้จาก AI ควรขยับขึ้นเล็กน้อย เพราะหลังแยกธุรกิจแฟลช สัดส่วนรายได้คลาวด์ของ HDD อยู่ที่ 89% ในปี FY2026 และยังยืนราว 88% ใน Q1 FY2027 ขณะที่รายได้พุ่ง 55% YoY ในทางกลับกัน คะแนนด้านคอขวดและอำนาจตั้งราคาอาจดูสูงไปเล็กน้อยเมื่อมองครบทั้งวัฏจักร แม้ซัพพลายตึงตัวจะหนุนมาร์จิ้น 60%–61% ในวันนี้ แต่แผนขยายกำลังการผลิตของคู่แข่งอย่าง Toshiba อาจกลับมาทดสอบวินัยด้านราคาได้ในอนาคต",
                "pros":  [
-                            "รายได้ Q1 FY2027 พุ่ง 55% YoY แตะ $4.38 พันล้าน มาร์จิ้น non-GAAP 58.1% และกระแสเงินสดอิสระ $1.38 พันล้าน",
-                            "คาดการณ์ Q2 FY2027 รายได้ $5.1 พันล้าน (+66%–72% YoY) และมาร์จิ้น non-GAAP ขยับสู่ 60%–61%",
-                            "ลูกค้า Hyperscaler เหลือสต็อกราว 1 สัปดาห์ และกำลังเจรจาสัญญาจัดหาฮาร์ดไดรฟ์ยาวถึงปี 2031",
-                            "เปิดตัว TrackFlex (8 ธ.ค. 2026) ช่วยเพิ่มความจุได้สูงสุด 25% ผ่านคำสั่งซอฟต์แวร์บนฮาร์ดแวร์เดิม",
-                            "ไถ่ถอนหุ้นกู้แปลงสภาพ 3.00% ปี 2028 เสร็จสิ้นในเดือน พ.ย. 2026 ช่วยให้งบดุลกระชับขึ้น"
+                            "รายได้ Q1 FY2027 พุ่ง 55% YoY เป็น $4.38 พันล้าน พร้อมอัตรากำไรขั้นต้น Non-GAAP 58.1% และคาด Q2 ที่ $5.1 พันล้าน มาร์จิ้น 60%–61%",
+                            "รายได้กลุ่มคลาวด์และไฮเปอร์สเกลคิดเป็น 89% ของ FY2026 ($11.49 พันล้าน) รับอานิสงส์การจัดเก็บข้อมูล AI เต็มตัวหลังแยก SanDisk ปี 2025",
+                            "ผู้บริหารยืนยันลูกค้าไฮเปอร์สเกลกำลังเจรจาสัญญาระยะยาวถึงปี 2031 โดยคาดความต้องการความจุโตเกิน 25% ต่อปี",
+                            "เทคโนโลยี TrackFlex ที่เปิดตัว 8 ธันวาคม 2026 ช่วยลดอุปสรรคการใช้ UltraSMR เพิ่มความจุได้ถึง 25% โดยไม่เพิ่มพื้นที่แร็กหรือพลังงาน"
                         ],
                "risks":  [
-                             "การชะลอตัวของงบลงทุน AI หรือความล่าช้าด้านเงินทุนศูนย์ข้อมูลที่อาจกระทบคำสั่งซื้อฮาร์ดไดรฟ์ Nearline",
-                             "ต้นทุนส่วนเพิ่ม ปัญหาอัตราการผลิต หรือความล่าช้าในการรับรองเทคโนโลยี HAMR ในปี 2027",
-                             "การพึ่งพาลูกค้ากลุ่ม Cloud สูงถึง 89% ของรายได้รวมในปีบัญชี FY2026",
-                             "แรงกดดันระยะยาวจากการเร่งผลิต HAMR ของคู่แข่ง Seagate หรือ SSD ระดับองค์กรที่ราคาถูกลง"
+                             "การพึ่งพารายได้คลาวด์สูงถึง 89% ในปี FY2026 ทำให้หุ้นอ่อนไหวมากหากผู้ให้บริการคลาวด์ชะลอการลงทุน AI",
+                             "ความเสี่ยงอัตรากำไรขั้นต้นย่อตัวกลับค่าเฉลี่ยจากระดับสูง 58%–61% หากคู่แข่งขยายกำลังการผลิต HDD เร็วกว่าความต้องการ",
+                             "ความเสี่ยงด้านการดำเนินงานในการเปลี่ยนผ่านสู่ไดรฟ์ HAMR (44TB–55TB) ในปี 2027 และการผลิตจริงของ TrackFlex กลางปี 2027",
+                             "แรงกดดันจากมาตรการควบคุมการส่งออกหรือแรงขายในกลุ่มชิปความจำ (เช่น กระแสจาก Micron ช่วงกลางเดือนธันวาคม) ที่ฉุดมูลค่าหุ้นตามกลุ่ม"
                          ],
-               "summary":  "ปัจจัยพื้นฐานและกราฟราคาของ Western Digital กำลังวิ่งสวนทางกัน วันที่ 10 ธันวาคม 2026 หุ้น WDC ปิดที่ $296.74 (-5.83%) ต่ำกว่าจุดสูงสุด $799.87 เมื่อวันที่ 18 มิถุนายนถึง 62.9% จากความกังวลเรื่องเงินทุนศูนย์ข้อมูล AI แต่ธุรกิจจริงยังโตแรง รายได้ Q1 FY2027 พุ่ง 55% YoY แตะ $4.38 พันล้าน มาร์จิ้น non-GAAP 58.1% และคาด Q2 แตะ $5.1 พันล้าน มาร์จิ้น 60%–61% การเปิดตัว TrackFlex วันที่ 8 ธันวาคม และสัญญาจัดหาถึงปี 2031 ทำให้ความแข็งแกร่งของคูเมืองธุรกิจยังคงอยู่ครบแม้กราฟจะเป็นขาลง",
-               "technical":  "ภาพรวมทางเทคนิคของ WDC ยังอยู่ในแนวโน้มขาลงทั้งระยะกลางและระยะยาว โดยราคาปิดวันที่ 10 ธันวาคม 2026 ที่ $296.74 (-5.83%) อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอกซ์โพเนนเชียล (EMA — เส้นติดตามแนวโน้มราคา) ทั้งสามเส้น ได้แก่ EMA 50 ($339.21), EMA 100 ($377.37) และ EMA 200 ($373.34) โดย EMA 50 ตัดลงต่ำกว่า EMA 200 สะท้อนโครงสร้างขาลงชัดเจน ด้านโมเมนตัมเริ่มมีสัญญาณชะลอแรงขายบางส่วนจาก MACD 12/26/9 (เครื่องมือวัดแรงส่งแนวโน้ม) ที่แม้ยังติดลบที่ -6.96 แต่อยู่เหนือเส้น Signal (-10.70) ทำให้ฮิสโตแกรมเป็นบวก +3.74 ส่วน RSI 14 (ดัชนีวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 45.73 ในโซนอ่อนแรงถึงเป็นกลาง เมื่อดูกรอบ Bollinger Bands 20/2 (กรอบวัดความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาหลุดเส้นกลาง $299.48 เล็กน้อย โดยมีแนวรับใกล้สุดที่กรอบล่าง $260.20 และแนวต้านสำคัญที่โซน $338.77–$339.21 (กรอบบนและ EMA 50) ราคาอยู่ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($799.87) ถึง 62.9% และอยู่ในโซนล่างของกรอบทั้งปี ($165.47–$799.87) ทั้งนี้ปริมาณซื้อขายวันที่ 10 ธันวาคมอยู่ที่ 3.84 ล้านหุ้น ต่ำกว่าค่าเฉลี่ย 20 วัน (6.38 ล้านหุ้น) ราว 40% บ่งชี้ว่าเป็นการไหลลงแบบไร้แรงรับมากกว่าแรงเทขายตื่นตระหนก"
+               "summary":  "Western Digital (WDC) ปิดที่ $359.77 ณ วันที่ 24 ธันวาคม 2026 ลดลงราว 55% จากจุดสูงสุดเดือนมิถุนายน 2026 ที่ $799.87 แต่เริ่มฟื้นตัวเหนือเส้นค่าเฉลี่ย 50 วัน ด้านพื้นฐานยังแข็งแกร่งมาก รายได้ FY2026 อยู่ที่ $12.92 พันล้าน (คลาวด์ 89%) Q1 FY2027 โต 55% YoY เป็น $4.38 พันล้าน และคาดมาร์จิ้น Q2 แตะ 60%–61% ข่าวเดือนธันวาคมทั้งการเปิดตัว TrackFlex และสัญญาระยะยาวถึงปี 2031 ช่วยหนุนความแข็งแกร่งของตลาดกึ่งผูกขาด HDD แม้ราคาหุ้นยังต้องรับมือความผันผวนของกลุ่มชิปความจำและความเสี่ยงวัฏจักรมาร์จิ้น",
+               "technical":  "ที่ระดับราคา $359.77 (-0.79% วันที่ 24 ธันวาคม 2026) WDC อยู่ในช่วงฟื้นตัวกึ่งเปลี่ยนผ่าน ราคาสามารถกลับมายืนเหนือเส้นค่าเฉลี่ยเคลื่อนที่แบบเอกซ์โพเนนเชียล 50 วัน (EMA 50 ซึ่งเป็นเส้นแนวโน้มระยะสั้น-กลาง) ที่ $342.32 แต่ยังติดอยู่ใต้เส้น EMA 200 ($370.72) และ EMA 100 ($371.97) การที่ EMA 50 ยังอยู่ต่ำกว่าเส้นระยะยาวทั้งสองสะท้อนว่าแนวโน้มขาขึ้นหลักยังไม่กลับมาเต็มตัว โดยโซน $370.72–$371.97 เป็นแนวต้านใกล้สุด และ $342.32 เป็นแนวรับแรก ด้านโมเมนตัมถือว่าดีขึ้น: MACD (12/26/9 เครื่องมือวัดแนวโน้มและโมเมนตัม) อยู่ที่ 11.82 เหนือเส้น Signal ที่ 5.57 โดยมีค่า Histogram บวก +6.26 ส่วน RSI 14 (มาตรวัดแรงซื้อขาย 0–100; เกิน 70 คือซื้อมากเกินไป) อยู่ที่ 57.3 อยู่ในโซนกลางค่อนบวก ราคาอยู่ครึ่งบนของ Bollinger Bands (20/2 กรอบความผันผวน) ระหว่างเส้นกลาง $329.72 และขอบบน $382.77 และอยู่ราว 30% ของกรอบรอบ 52 สัปดาห์ ($171.26–$799.87) วอลุ่มซื้อขายอยู่ที่ 2.78 ล้านหุ้น เทียบค่าเฉลี่ย 20 วัน 6.47 ล้านหุ้น (0.43x) ซึ่งเบาบางตามช่วงวันหยุดเทศกาล จึงยังยืนยันทิศทางได้ไม่เต็มที่"
            },
     "sources":  [
                     {
                         "date":  "2026-12-08",
-                        "publisher":  "Business Wire",
-                        "title":  "Western Digital Unveils TrackFlex Technology",
-                        "url":  "https://www.businesswire.com/news/home/20261208390843/en/"
+                        "publisher":  "Western Digital",
+                        "title":  "Western Digital Introduces TrackFlex Technology for Enterprise HDDs",
+                        "url":  "https://www.westerndigital.com"
+                    },
+                    {
+                        "date":  "2026-12-08",
+                        "publisher":  "Western Digital Investor Relations",
+                        "title":  "55th Nasdaq London Investor Conference \u0026 UBS Global Technology and AI Conference",
+                        "url":  "https://investor.wdc.com"
                     },
                     {
                         "date":  "2026-10-22",
                         "publisher":  "Western Digital Investor Relations",
-                        "title":  "Western Digital Reports Fiscal First Quarter 2027 Financial Results",
-                        "url":  "https://investor.wdc.com/news-and-events/press-releases/press-release-details/2026/Western-Digital-Reports-Fiscal-First-Quarter-2027-Financial-Results/default.aspx"
+                        "title":  "Western Digital Reports First Quarter Fiscal 2027 Financial Results",
+                        "url":  "https://investor.wdc.com"
                     },
                     {
-                        "date":  "",
-                        "publisher":  "U.S. SEC EDGAR",
-                        "title":  "Western Digital Corporation FY2026 Form 10-K",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/106040/000162828026057139/wdc-20260703.htm"
-                    },
-                    {
-                        "date":  "",
-                        "publisher":  "Seeking Alpha",
-                        "title":  "Western Digital Corporation (WDC) Presents at 55th Annual Nasdaq Investor Conference (Transcript)",
-                        "url":  "https://seekingalpha.com/article/4936306-western-digital-corporation-wdc-presents-at-55th-annual-nasdaq-investor-conference-transcript"
-                    },
-                    {
-                        "date":  "",
+                        "date":  "2026-08-05",
                         "publisher":  "Western Digital Investor Relations",
-                        "title":  "Western Digital Announces Redemption of 3.00% Convertible Senior Notes",
-                        "url":  "https://investor.wdc.com/news-releases/news-release-details/western-digital-announces-redemption-300-convertible-senior-notes"
+                        "title":  "Western Digital Reports Fourth Quarter and Fiscal Year 2026 Financial Results",
+                        "url":  "https://investor.wdc.com"
+                    },
+                    {
+                        "date":  "2026-12-20",
+                        "publisher":  "U.S. Securities and Exchange Commission",
+                        "title":  "Western Digital Corporation Form 10-K (FY2026 Ended July 3, 2026) and Proxy Statement",
+                        "url":  "https://www.sec.gov"
                     }
                 ],
     "revenueMix":  {
@@ -750,23 +750,23 @@
                        "segments":  [
                                         {
                                             "ai":  "partly",
-                                            "name":  "Cloud (hyperscale drives)",
-                                            "name_th":  "คลาวด์ (ฮาร์ดไดรฟ์ความจุสูงสำหรับศูนย์ข้อมูล)",
+                                            "name":  "Cloud (Hyperscale \u0026 Enterprise HDDs)",
+                                            "name_th":  "คลาวด์ (ฮาร์ดดิสก์ศูนย์ข้อมูลและองค์กร)",
                                             "pct":  89
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Client",
-                                            "name_th":  "ไคลเอนต์ (คอมพิวเตอร์ส่วนบุคคลและ OEM)",
+                                            "name":  "Client (PC \u0026 OEM HDDs)",
+                                            "name_th":  "ไคลเอนต์ (ฮาร์ดดิสก์พีซีและ OEM)",
                                             "pct":  6
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Consumer",
-                                            "name_th":  "ผู้บริโภค (ฮาร์ดไดรฟ์ค้าปลีก)",
+                                            "name":  "Consumer (Retail External Storage)",
+                                            "name_th":  "คอนซูเมอร์ (อุปกรณ์เก็บข้อมูลค้าปลีก)",
                                             "pct":  5
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/106040/000162828026057139/wdc-20260703.htm"
+                       "source":  "https://investor.wdc.com"
                    }
 }

@@ -2,85 +2,47 @@
     "ticker":  "MRVL",
     "name":  "Marvell Technology",
     "symbol":  "NASDAQ:MRVL",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:38:54Z",
+    "generatedAt":  "2026-12-25T15:20:31Z",
     "costUsd":  null,
+    "durationSec":  80,
+    "tokens":  null,
     "stance":  "bearish",
     "thesis":  "watch",
     "indicators":  {
                        "symbol":  "NASDAQ:MRVL",
                        "yahoo":  "MRVL",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:36:15Z",
-                       "price":  145.17,
-                       "open":  151.8,
-                       "high":  157.36,
-                       "low":  145,
-                       "volume":  21545500,
-                       "avgVolume20":  29078170,
-                       "changePct":  -5.66,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:19:14Z",
+                       "price":  160.61,
+                       "open":  162.62,
+                       "high":  164.01,
+                       "low":  159.33,
+                       "volume":  7486100,
+                       "avgVolume20":  25811575,
+                       "changePct":  -2.41,
                        "historyDays":  501,
-                       "ema50":  178.41,
-                       "ema100":  193.56,
-                       "ema200":  184.12,
+                       "ema50":  173.15,
+                       "ema100":  187.86,
+                       "ema200":  181.92,
                        "bb":  {
-                                  "upper":  166.43,
-                                  "middle":  146.39,
-                                  "lower":  126.35
+                                  "upper":  176.69,
+                                  "middle":  155.86,
+                                  "lower":  135.03
                               },
                        "macd":  {
-                                    "macd":  -9.8,
-                                    "signal":  -13.7,
-                                    "hist":  3.9
+                                    "macd":  -0.01,
+                                    "signal":  -3.17,
+                                    "hist":  3.16
                                 },
-                       "rsi14":  43.02,
+                       "rsi14":  49.54,
                        "high52w":  329.88,
                        "low52w":  70.69,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         279.04
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         276.7
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         281.26
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         266.77
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         277.75
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         297.89
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         272.05
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         245.29
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         249.27
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         230.7
-                                     ],
                                      [
                                          "2026-07-08",
                                          231.71
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          145.17
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         148.86
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         147.51
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         149.16
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         159.15
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         176.69
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         175.2
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         174.9
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         161.53
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         164.58
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         160.61
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          216.01,
-                                          218.39,
-                                          220.85,
-                                          222.65,
-                                          224.81,
-                                          227.68,
-                                          229.42,
-                                          230.04,
-                                          230.8,
-                                          230.79,
                                           230.83,
                                           231.32,
                                           231.49,
@@ -642,105 +634,113 @@
                                           182.22,
                                           180.83,
                                           179.77,
-                                          178.41
+                                          178.41,
+                                          177.25,
+                                          176.09,
+                                          175.03,
+                                          174.41,
+                                          174.5,
+                                          174.53,
+                                          174.54,
+                                          174.03,
+                                          173.66,
+                                          173.15
                                       ]
                    },
     "en":  {
-               "caution":  "The biggest near-term drag is the $115 billion all-stock Lumentum deal, which dilutes existing MRVL shareholders to roughly 67% ownership and leaves an 18-month regulatory overhang until expected closing in H1 2028. At the same time, major hyperscalers are exploring co-packaged optics, which could eventually reduce reliance on standalone optical DSPs. Technically, the stock remains below all three major EMAs, meaning overhead supply between $166 and $194 may cap rebounds until dilution fears ease.",
+               "caution":  "The main near-term overhang is the pending $115B all-stock Lumentum acquisition, which implies roughly 33% ownership dilution and now faces an extended FTC Second Request review announced December 21, 2026. Add tighter China export-control legislation, insider-selling history, and Summit Insights\u0027 December 2 warning about co-packaged optics challenging pluggable DSPs. A decisive break below the Bollinger middle band at $155.86 could open a retest toward the lower band near $135.03.",
                "cons":  [
-                            "The $115B all-stock Lumentum acquisition announced Nov 2, 2026 dilutes MRVL holders to ~67% ownership and won\u0027t close until H1 2028.",
-                            "BofA, TD Cowen, and Summit Insights downgraded MRVL to Neutral/Hold in Nov–Dec 2026 over deal dilution and integration risk.",
-                            "Industry shifts toward co-packaged optics (CPO) and near-packaged optics (NPO) could eventually pressure standalone optical DSP demand.",
-                            "MRVL trades 56% below its $329.88 52-week high and remains below its EMA 50, 100, and 200 in a confirmed downtrend."
+                            "Proposed $115B all-stock Lumentum deal creates roughly 33% dilution and entered an extended FTC Second Request review on Dec 21, 2026.",
+                            "Share price of $160.61 sits 51.3% below the $329.88 52-week high and below the 50-, 100-, and 200-day EMAs.",
+                            "Summit Insights downgraded MRVL to Hold on Dec 2, 2026, warning co-packaged optics could pressure pluggable-DSP market share.",
+                            "Advancing U.S. China export-control legislation in late December adds regulatory risk across global AI chip supply chains."
                         ],
-               "fundamental":  "Marvell sits at the core of AI data center infrastructure, supplying custom AI accelerators (XPUs) and high-speed optical DSPs to hyperscalers. Operationally, momentum is accelerating: Q3 FY2027 revenue (reported Dec 1, 2026) jumped 52% YoY to $3.155 billion, with Data Center surging 75% YoY to $2.650 billion (84% of sales), while non-GAAP gross margin hit 58.4% and operating cash flow reached a record $775.5 million. Management guided Q4 FY2027 revenue up 24% sequentially to $3.900 billion and raised FY2028 revenue expectations above $22 billion. However, the Nov 2, 2026 agreement to acquire Lumentum for $115 billion in stock—creating a vertically integrated electrical-to-optical platform—puts the moat thesis on watch due to heavy equity dilution, lengthy regulatory review, and emerging co-packaged optics competition.",
-               "headline":  "Record AI data center growth clashes with Lumentum deal dilution overhang",
+               "fundamental":  "Marvell designs custom AI accelerators (XPUs), high-speed optical DSPs, Ethernet switches, and storage chips for hyperscale cloud providers, making it a critical connectivity pillar of the AI data-center buildout. On December 1, 2026, Q3 FY2027 revenue hit a record $3.155B (+52% YoY), led by Data Center at $2.65B (+75% YoY, or 84% of revenue), while Communications \u0026 Other fell 9% YoY to $505M. Non-GAAP gross margin reached 58.4%, non-GAAP EPS rose 46% to $1.11, and operating cash flow hit $775.5M. Management guided Q4 FY2027 revenue to $3.90B (±5%) with 59%–60% non-GAAP gross margin and raised its FY2028 outlook above $22B. However, the November 2, 2026 all-stock Lumentum merger ($115B EV) reshapes the risk profile by adding vertical optical integration alongside substantial dilution and integration complexity.",
+               "headline":  "Strong AI growth collides with Lumentum deal dilution and FTC review",
                "news":  [
-                            "Dec 10, 2026: Marvell declared its regular quarterly cash dividend of $0.06 per share (payable Jan 28, 2027), while shares fell 5.66% to $145.17 amid ongoing post-deal volatility.",
-                            "Dec 2, 2026: Summit Insights downgraded MRVL from Buy to Hold, warning that the shift toward co-packaged optics (CPO) could cannibalize legacy optical DSPs and citing Lumentum integration risks.",
-                            "Dec 1, 2026: Marvell reported record Q3 FY2027 revenue of $3.155B (+52% YoY) and non-GAAP EPS of $1.11, guided Q4 revenue to $3.900B, and raised its FY2028 revenue outlook above $22B.",
-                            "Nov 2–3, 2026: Marvell agreed to acquire Lumentum Holdings in a $115B all-stock deal (4.5 MRVL shares per LITE share, closing expected H1 2028), prompting downgrades from BofA Securities and TD Cowen over 33% shareholder dilution."
+                            "December 1, 2026: Reported record Q3 FY2027 revenue of $3.155B (+52% YoY) and non-GAAP EPS of $1.11, guided Q4 to $3.90B (±5%), and raised FY2028 revenue outlook above $22B.",
+                            "December 2, 2026: Summit Insights downgraded MRVL to Hold, cautioning that growing co-packaged optics adoption could challenge Marvell\u0027s pluggable-transceiver DSP franchise.",
+                            "December 14, 2026: Bank of America upgraded MRVL from Neutral to Buy and raised its price target to $200 from $180, naming it a top AI-optical pick after the pullback.",
+                            "December 21, 2026: The U.S. FTC issued a Second Request on the $115B all-stock Lumentum acquisition as the initial HSR waiting period expired, extending antitrust review toward a targeted late-2027 close.",
+                            "December 22, 2026: Marvell\u0027s LiquidSecurity 2 hardware security module earned NIST certification for post-quantum cryptography (ML-KEM/FIPS 203 and ML-DSA/FIPS 204), enabling software-based upgrades for cloud customers."
                         ],
-               "opportunity":  "If Marvell executes on its $22 billion-plus FY2028 revenue roadmap, the disconnect between surging AI earnings and a 56% share-price pullback could narrow over time. Data Center demand for 1.6T optical interconnects and custom AI silicon is accelerating, with Q4 FY2027 revenue guided up 24% sequentially to $3.900 billion. Longer term, combining Marvell\u0027s optical DSPs with Lumentum\u0027s laser and optical-switching portfolio could create a deeply integrated AI connectivity leader if regulatory approval and integration stay on track.",
-               "opportunityCheck":  "The page\u0027s sub-scores look slightly conservative on AI revenue exposure and appropriately cautious on bottleneck power. I would raise the AI revenue exposure score because Data Center surged to 84% of revenue in Q3 FY2027 (79% over the trailing twelve months) and FY2028 revenue guidance just topped $22 billion. Conversely, I would keep market position and bottleneck power restrained for now: while acquiring Lumentum could eventually strengthen vertical optical control, near-term co-packaged optics disruption and fierce Broadcom and Nvidia competition cap pricing power.",
+               "opportunity":  "If Marvell executes on its Q4 FY2027 ramp ($3.90B midpoint) and sustains momentum toward its \u003e$22B FY2028 target, AI data-center demand could help the stock absorb Lumentum deal noise. Reclaiming the EMA 50 ($173.15) and upper Bollinger Band ($176.69) on stronger-than-average volume would be the first technical sign of trend repair, while long-term vertical integration of lasers and optical circuit switching could broaden Marvell\u0027s AI interconnect moat.",
+               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores look slightly stale in one key area. Revenue exposure should move higher because the page still reflects FY2026\u0027s 74% Data Center share, whereas trailing twelve-month exposure through October 2026 has already climbed to ~79% and Q3 FY2027 hit 84%. Meanwhile, bottleneck and pricing power should be watched carefully rather than raised: hyperscalers keep leverage over custom silicon margins, and co-packaged optics could challenge pluggable-DSP pricing power over time. Optionality remains well supported by post-quantum security and pending optical integration.",
                "pros":  [
-                            "Q3 FY2027 Data Center revenue surged 75% YoY to $2.650B (84% of total sales), lifting total revenue 52% YoY to $3.155B.",
-                            "Management guided Q4 FY2027 revenue up 24% sequentially to $3.900B and raised FY2028 revenue expectations above $22B on 1.6T optics and custom AI silicon.",
-                            "Non-GAAP gross margin reached 58.4% in Q3 FY2027 (guided to 59%–60% in Q4) alongside record operating cash flow of $775.5M.",
-                            "Combining with Lumentum could build a vertically integrated electrical-to-optical AI connectivity leader once closed."
+                            "Q3 FY2027 revenue hit a record $3.155B (+52% YoY) with Data Center surging 75% YoY to $2.65B.",
+                            "Management raised FY2028 revenue outlook above $22B and guided Q4 FY2027 revenue to $3.90B (±5%).",
+                            "Bank of America upgraded MRVL to Buy on Dec 14, 2026, citing valuation compression and optical-AI leadership.",
+                            "LiquidSecurity 2 achieved NIST post-quantum cryptography certification on Dec 22, 2026, reinforcing cloud security adoption."
                         ],
                "risks":  [
-                             "Roughly 33% equity dilution and projected year-one EPS drag from the all-stock Lumentum transaction.",
-                             "Lengthy global antitrust and regulatory review keeping merger uncertainty alive into H1 2028.",
-                             "Architectural transition toward co-packaged optics (CPO) and near-packaged optics (NPO) potentially eroding standalone DSP share.",
-                             "Hyperscaler capex moderation or intense competition from Broadcom and Nvidia in custom silicon and AI networking."
+                             "Regulatory delay or block of the Lumentum merger under FTC and international antitrust scrutiny.",
+                             "Equity dilution of roughly 33% from the fixed 4.500-share exchange ratio for Lumentum.",
+                             "Technology shift toward co-packaged optics reducing demand for pluggable optical DSPs.",
+                             "Tighter U.S. export controls targeting AI chips and China-linked semiconductor supply chains.",
+                             "Heavy reliance on hyperscale cloud capex cycles and customer concentration in custom silicon."
                          ],
-               "summary":  "Marvell Technology (MRVL) delivered blowout Q3 FY2027 results on Dec 1, 2026—revenue jumped 52% YoY to $3.155 billion and FY2028 revenue guidance climbed above $22 billion—yet the stock sits at $145.17, down 56% from its $329.88 52-week high. The disconnect stems from Marvell\u0027s $115 billion all-stock bid for Lumentum (announced Nov 2, 2026), which triggered downgrades from BofA, TD Cowen, and Summit Insights over 33% dilution, an H1 2028 closing timeline, and emerging co-packaged optics risks.",
-               "technical":  "MRVL remains in a clear downtrend after closing at $145.17 on Dec 10, 2026, down 5.66% on the day. Price sits well below all three exponential moving averages (EMAs, which track average trend price with more weight on recent days): EMA 50 at $178.41, EMA 200 at $184.12, and EMA 100 at $193.56. With EMA 50 below EMA 200, bearish alignment dominates, and the stock sits in the bottom 29% of its $70.69–$329.88 52-week range. Within Bollinger Bands (a volatility channel around the 20-day average), price slipped just under the $146.39 middle band, putting nearest support near the $126.35 lower band and resistance at $166.43. Momentum is mixed: MACD (a trend-momentum gauge) stays negative at -9.80 but sits above its -13.70 signal line with a +3.90 histogram, showing early stabilization, while RSI 14 (a 0–100 momentum gauge; under 30 is oversold) reads a weak 43.02. Dec 10 volume of 21.55M was 26% below the 29.08M 20-day average, showing no panic capitulation."
+               "summary":  "Marvell closed at $160.61 on December 24, 2026, down 51.3% from its $329.88 52-week high despite booming AI fundamentals. On December 1, Q3 FY2027 revenue hit $3.155B (+52% YoY) with Data Center jumping 75% to $2.65B, and management raised FY2028 guidance above $22B. However, investors remain focused on dilution from the $115B all-stock Lumentum deal—which received a U.S. FTC Second Request on December 21—plus China export-control worries and co-packaged optics debate. Technically, the trend stays bearish below all three EMAs, though momentum is stabilizing.",
+               "technical":  "As of December 24, 2026, MRVL trades at $160.61 (-2.41%), reflecting a weak broader trend but stabilizing short-term momentum. Price sits below all three exponential moving averages (EMAs, trend-following averages that weight recent prices more): EMA 50 ($173.15), EMA 200 ($181.92), and EMA 100 ($187.86). Because EMA 50 lies below EMA 200, the medium-term structure remains bearish. Momentum indicators tell a calmer story. MACD (12/26/9, a trend-momentum gauge comparing fast and slow averages) is -0.01 versus its signal line at -3.17, leaving a positive histogram of +3.16 that signals fading selling pressure. RSI 14 (a 0–100 momentum gauge where under 30 is oversold and over 70 is overbought) sits neutrally at 49.54. On Bollinger Bands (20/2, a volatility envelope around the 20-day average), price holds just above the middle band ($155.86 support), between the lower ($135.03) and upper ($176.69) bands. At $160.61, the stock is down 51.3% from its 52-week high ($329.88) and sits in the lower-middle of its range (low $70.69). Volume of 7.49M was just 29% of the 20-day average (25.81M)—typical holiday lightness, leaving the day\u0027s drop unconfirmed. Key resistance sits at $173.15–$176.69."
            },
     "th":  {
-               "caution":  "ปัจจัยกดดันหลักในระยะสั้นคือดีลซื้อกิจการ Lumentum มูลค่า $115 พันล้านแบบแลกหุ้นทั้งหมด ซึ่งจะลดสัดส่วนการถือหุ้นเดิมของ MRVL ลงเหลือราว 67% และยังต้องรอการอนุมัติจากหน่วยงานกำกับดูแลจนถึงครึ่งแรกของปี 2028 นอกจากนี้ ค่ายคลาวด์รายใหญ่กำลังเริ่มศึกษาเทคโนโลยี co-packaged optics ที่อาจลดการพึ่งพาชิป optical DSP แบบแยกชิ้นในอนาคต ขณะที่กราฟเทคนิคยังอยู่ต่ำกว่าเส้น EMA หลักทั้งสามเส้น ทำให้แรงขายบริเวณแนวต้าน $166–$194 อาจยังจำกัดการฟื้นตัว",
+               "caution":  "ปัจจัยกดดันหลักในระยะสั้นคือดีลควบรวม Lumentum แบบแลกหุ้นทั้งหมดมูลค่า $115B ซึ่งอาจทำให้เกิด dilution ราว 33% และเพิ่งถูก FTC ออกคำขอข้อมูลรอบสอง (Second Request) เมื่อวันที่ 21 ธ.ค. 2026 นอกจากนี้ยังมีแรงกดดันจากกฎหมายควบคุมการส่งออกชิปไปจีน การขายหุ้นของผู้บริหาร และคำเตือนของ Summit Insights เมื่อวันที่ 2 ธ.ค. เรื่องเทคโนโลยี co-packaged optics หากราคาหลุดแนวรับเส้นกลาง Bollinger Band ที่ $155.86 มีความเสี่ยงจะถอยลงไปทดสอบกรอบล่างแถว $135.03",
                "cons":  [
-                            "ดีลซื้อ Lumentum มูลค่า $115 พันล้านแบบแลกหุ้น (ประกาศ 2 พ.ย. 2026) ทำให้ผู้ถือหุ้นเดิมถูกลดสัดส่วนเหลือราว 67% และต้องรอปิดดีลถึงครึ่งแรกปี 2028",
-                            "BofA, TD Cowen และ Summit Insights ปรับลดคำแนะนำเป็น Neutral/Hold ในช่วง พ.ย.–ธ.ค. 2026 จากความกังวลเรื่อง dilution และความเสี่ยงการควบรวม",
-                            "การเปลี่ยนผ่านสู่เทคโนโลยี co-packaged optics (CPO) และ near-packaged optics (NPO) อาจกดดันความต้องการชิป optical DSP รุ่นเดิมในระยะกลางถึงยาว",
-                            "ราคาหุ้นยังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($329.88) ถึง 56% และเคลื่อนไหวต่ำกว่าเส้น EMA 50, 100 และ 200 อย่างชัดเจน"
+                            "ดีลซื้อ Lumentum แบบแลกหุ้นทั้งหมดมูลค่า $115B สร้างความกังวลเรื่อง dilution ราว 33% และถูก FTC ตรวจสอบเพิ่มเมื่อ 21 ธ.ค. 2026",
+                            "ราคาหุ้นที่ $160.61 ร่วงลง 51.3% จากจุดสูงสุด 52 สัปดาห์ ($329.88) และยังอยู่ต่ำกว่า EMA 50, 100 และ 200 วัน",
+                            "Summit Insights ปรับลดคำแนะนำเป็น Hold เมื่อ 2 ธ.ค. 2026 จากความกังวลว่า co-packaged optics อาจกระทบส่วนแบ่งตลาด DSP แบบเสียบถอด",
+                            "กฎหมายควบคุมการส่งออกชิป AI ไปจีนที่คืบหน้าในช่วงปลายเดือนธ.ค. เพิ่มความเสี่ยงด้านกฎระเบียบต่อห่วงโซ่อุปทานเซมิคอนดักเตอร์"
                         ],
-               "fundamental":  "Marvell เป็นผู้เล่นหลักในห่วงโซ่โครงสร้างพื้นฐาน AI โดยออกแบบชิป AI เฉพาะทาง (custom XPUs) และชิป optical DSP ความเร็วสูงให้ผู้ให้บริการคลาวด์รายใหญ่ ด้านผลการดำเนินงานยังเร่งตัวแรง: รายได้ Q3 FY2027 (ประกาศ 1 ธ.ค. 2026) พุ่ง 52% YoY สู่ $3.155 พันล้าน โดยกลุ่ม Data Center โตถึง 75% YoY เป็น $2.650 พันล้าน (คิดเป็น 84% ของรายได้รวม) ขณะที่อัตรากำไรขั้นต้น non-GAAP อยู่ที่ 58.4% และกระแสเงินสดจากการดำเนินงานทำสถิติ $775.5 ล้าน ผู้บริหารคาดรายได้ Q4 FY2027 โตต่อ 24% QoQ สู่ $3.900 พันล้าน และปรับเป้ารายได้ FY2028 ขึ้นเป็นมากกว่า $22 พันล้าน อย่างไรก็ตาม ดีลซื้อ Lumentum มูลค่า $115 พันล้านด้วยหุ้นทั้งหมดเมื่อ 2 พ.ย. 2026 แม้ช่วยต่อยอดแพลตฟอร์มการเชื่อมต่อเชิงแสงแบบครบวงจร แต่สร้างภาระ dilution สูงและต้องติดตามผลกระทบจากเทคโนโลยี CPO จึงปรับสถานะคูเมืองเป็น \"เฝ้าติดตาม\"",
-               "headline":  "งบ AI Data Center พุ่งทำสถิติ แต่หุ้นถูกกดดันจากดีลซื้อ Lumentum แบบแลกหุ้น",
+               "fundamental":  "Marvell ออกแบบชิป AI เฉพาะทาง (XPU), ชิป optical DSP ความเร็วสูง, สวิตช์อีเธอร์เน็ต และชิปสตอเรจสำหรับผู้ให้บริการคลาวด์รายใหญ่ ซึ่งเป็นหัวใจสำคัญของการเชื่อมต่อในดาต้าเซ็นเตอร์ AI เมื่อวันที่ 1 ธ.ค. 2026 บริษัทรายงานรายได้ไตรมาส 3 ปีงบประมาณ 2027 ทำสถิติใหม่ที่ $3.155B (+52% YoY) นำโดยกลุ่ม Data Center ที่ $2.65B (+75% YoY หรือคิดเป็น 84% ของรายได้รวม) ขณะที่กลุ่ม Communications \u0026 Other ลดลง 9% YoY เหลือ $505M อัตรากำไรขั้นต้น non-GAAP อยู่ที่ 58.4% กำไรต่อหุ้น non-GAAP โต 46% เป็น $1.11 และกระแสเงินสดจากการดำเนินงานทำสถิติ $775.5M ผู้บริหารคาดรายได้ไตรมาส 4 อยู่ที่ $3.90B (±5%) และปรับเพิ่มเป้าปีงบประมาณ 2028 เป็นมากกว่า $22B อย่างไรก็ตาม ดีลซื้อ Lumentum แบบแลกหุ้น ($115B EV) เพิ่มทั้งโอกาสการรวมธุรกิจออปติคัลแนวตั้งและความเสี่ยงด้าน dilution และการผสานกิจการ",
+               "headline":  "รายได้ AI โตแรง แต่ถูกถ่วงด้วย dilution ดีล Lumentum และการตรวจจาก FTC",
                "news":  [
-                            "10 ธ.ค. 2026: Marvell ประกาศจ่ายเงินปันผลรายไตรมาสที่ $0.06 ต่อหุ้น (จ่าย 28 ม.ค. 2027) ขณะที่ราคาหุ้นปรับลง 5.66% ปิดที่ $145.17 ท่ามกลางความผันผวนหลังข่าวดีลควบรวม",
-                            "2 ธ.ค. 2026: Summit Insights ปรับลดคำแนะนำ MRVL จาก Buy เป็น Hold โดยเตือนว่าการเปลี่ยนไปใช้ co-packaged optics (CPO) อาจกระทบธุรกิจ optical DSP เดิม รวมถึงความเสี่ยงในการรวมกิจการ Lumentum",
-                            "1 ธ.ค. 2026: Marvell รายงานรายได้ Q3 FY2027 ทำสถิติสูงสุด $3.155 พันล้าน (+52% YoY) และกำไร non-GAAP $1.11 ต่อหุ้น พร้อมคาดการณ์รายได้ Q4 ที่ $3.900 พันล้าน และปรับเป้ารายได้ FY2028 ขึ้นเป็นเกิน $22 พันล้าน",
-                            "2–3 พ.ย. 2026: Marvell ตกลงเข้าซื้อ Lumentum Holdings ด้วยมูลค่ากิจการ $115 พันล้านแบบแลกหุ้นทั้งหมด (4.5 หุ้น MRVL ต่อ 1 หุ้น LITE คาดปิดดีลครึ่งแรกปี 2028) ส่งผลให้ BofA Securities และ TD Cowen ปรับลดคำแนะนำจากกังวล dilution ราว 33%"
+                            "1 ธ.ค. 2026: รายงานรายได้ Q3 FY2027 ทำสถิติสูงสุดที่ $3.155B (+52% YoY) กำไรต่อหุ้น non-GAAP $1.11 พร้อมคาดการณ์ Q4 ที่ $3.90B (±5%) และปรับเป้ารายได้ FY2028 ขึ้นเป็นมากกว่า $22B",
+                            "2 ธ.ค. 2026: Summit Insights ปรับลดคำแนะนำ MRVL เป็น Hold โดยเตือนว่าการขยายตัวของ co-packaged optics อาจกระทบธุรกิจ pluggable-transceiver DSP ของบริษัท",
+                            "14 ธ.ค. 2026: Bank of America ปรับเพิ่มคำแนะนำเป็น Buy และเพิ่มราคาเป้าหมายจาก $180 เป็น $200 โดยมองว่ามูลค่าหุ้นถูกปรับฐานลงมาจนน่าสนใจในธีม AI-optical",
+                            "21 ธ.ค. 2026: FTC ของสหรัฐฯ ออกคำขอข้อมูลรอบสอง (Second Request) สำหรับดีลซื้อ Lumentum มูลค่า $115B เมื่อครบกำหนดรอพิจารณา HSR รอบแรก 30 วัน ส่งผลให้การตรวจด้านผูกขาดยืดเยื้อออกไปสู่เป้าหมายปิดดีลปลายปี 2027",
+                            "22 ธ.ค. 2026: โมดูลความปลอดภัย LiquidSecurity 2 ได้รับการรับรองมาตรฐาน NIST ด้านการเข้ารหัสหลังยุคควอนตัม (ML-KEM/FIPS 203 และ ML-DSA/FIPS 204) ช่วยให้ลูกค้าคลาวด์อัปเกรดผ่านซอฟต์แวร์ได้ทันที"
                         ],
-               "opportunity":  "หาก Marvell ทำได้ตามเป้ารายได้ FY2028 ที่มากกว่า $22 พันล้าน ช่องว่างระหว่างกำไร AI ที่เร่งตัวแรงกับราคาหุ้นที่ปรับลงมา 56% จากจุดสูงสุดมีโอกาสค่อยๆ แคบลง ความต้องการอุปกรณ์เชื่อมต่อความเร็วสูง 1.6T และชิป AI เฉพาะทางยังคงเติบโตชัดเจน โดยผู้บริหารคาดรายได้ Q4 FY2027 พุ่งต่อ 24% QoQ สู่ $3.900 พันล้าน ในระยะยาว การผสานชิป optical DSP ของ Marvell กับเลเซอร์และสวิตช์เชิงแสงของ Lumentum อาจสร้างผู้นำด้านการเชื่อมต่อ AI แบบครบวงจร หากการอนุมัติและการควบรวมเป็นไปตามแผน",
-               "opportunityCheck":  "คะแนนโอกาส AI บนหน้าเว็บดูระมัดระวังเกินไปเล็กน้อยในด้านสัดส่วนรายได้ AI แต่เหมาะสมแล้วในด้านอำนาจการตั้งราคา ผมเสนอให้ปรับเพิ่มคะแนนสัดส่วนรายได้ AI เพราะกลุ่ม Data Center พุ่งขึ้นเป็น 84% ของรายได้ใน Q3 FY2027 (และ 79% ในรอบ 12 เดือนล่าสุด) พร้อมเป้ารายได้ FY2028 ที่ทะลุ $22 พันล้าน ส่วนคะแนนตำแหน่งตลาดและอำนาจการตั้งราคาควรคงไว้ในระดับระมัดระวังก่อน เนื่องจากต้องรอดูความคืบหน้าดีล Lumentum แรงกดดันจากเทคโนโลยี CPO และการแข่งขันกับ Broadcom และ Nvidia",
+               "opportunity":  "หาก Marvell ทำผลงานไตรมาส 4 ปีงบประมาณ 2027 ได้ตามเป้า (ค่ากลาง $3.90B) และเดินหน้าเข้าสู่เป้าหมายรายได้ FY2028 ที่มากกว่า $22B แรงหนุนจากดาต้าเซ็นเตอร์ AI อาจช่วยดูดซับความกังวลจากดีล Lumentum ได้ในระยะยาว ในทางเทคนิค หากราคาสามารถยืนเหนือ EMA 50 ($173.15) และกรอบบน Bollinger Band ($176.69) พร้อมวอลุ่มที่หนาแน่นขึ้น จะเป็นสัญญาณแรกของการฟื้นตัว ขณะที่การรวมเทคโนโลยีเลเซอร์และ optical circuit switching ของ Lumentum อาจช่วยขยายคูเมืองด้านการเชื่อมต่อ AI ให้แข็งแกร่งยิ่งขึ้น",
+               "opportunityCheck":  "คะแนนย่อยด้านโอกาส AI บนหน้าเพจมีจุดที่เริ่มล้าสมัยอยู่ 1 ด้าน คือสัดส่วนรายได้จาก AI (exposure) ซึ่งควรปรับขึ้น เพราะหน้าเพจยังอิงตัวเลขปีงบประมาณ 2026 ที่กลุ่ม Data Center คิดเป็น 74% ทั้งที่ตัวเลขย้อนหลัง 12 เดือนถึงเดือนตุลาคม 2026 ขยับขึ้นเป็นราว 79% และเฉพาะไตรมาส 3 ปีงบประมาณ 2027 พุ่งแตะ 84% แล้ว ส่วนด้านอำนาจการต่อรองราคาและคอขวดควรติดตามอย่างระมัดระวังมากกว่าปรับขึ้น เพราะลูกค้ารายใหญ่อย่างไฮเปอร์สเกลเลอร์ยังมีอำนาจต่อรองสูงในชิปเฉพาะทาง และ co-packaged optics อาจกดดันอำนาจตั้งราคา DSP ในอนาคต ส่วนด้าน optionality ยังดูเหมาะสมดีจากความคืบหน้าด้านความปลอดภัยหลังยุคควอนตัมและดีลออปติคัล",
                "pros":  [
-                            "รายได้ Data Center ไตรมาส Q3 FY2027 พุ่ง 75% YoY แตะ $2.650 พันล้าน (84% ของรายได้รวม) ดันรายได้รวมโต 52% YoY สู่ $3.155 พันล้าน",
-                            "ผู้บริหารคาดรายได้ Q4 FY2027 โตต่อ 24% QoQ เป็น $3.900 พันล้าน และขยับเป้ารายได้ FY2028 ขึ้นเกิน $22 พันล้าน จากแรงหนุน 1.6T optics และชิป AI เฉพาะทาง",
-                            "อัตรากำไรขั้นต้น non-GAAP ใน Q3 FY2027 อยู่ที่ 58.4% (คาด Q4 ที่ 59%–60%) พร้อมกระแสเงินสดจากการดำเนินงานทำสถิติ $775.5 ล้าน",
-                            "การควบรวมกับ Lumentum มีศักยภาพสร้างผู้นำด้านโครงข่ายเชื่อมต่อ AI แบบครบวงจรตั้งแต่ชิปไฟฟ้าถึงชิ้นส่วนแสงเมื่อปิดดีลสำเร็จ"
+                            "รายได้ Q3 FY2027 ทำสถิติสูงสุด $3.155B (+52% YoY) โดยกลุ่ม Data Center พุ่ง 75% YoY แตะ $2.65B",
+                            "ผู้บริหารปรับเพิ่มเป้ารายได้ FY2028 เป็นมากกว่า $22B และคาด Q4 FY2027 อยู่ที่ $3.90B (±5%)",
+                            "Bank of America ปรับเพิ่มคำแนะนำเป็น Buy เมื่อ 14 ธ.ค. 2026 มองว่าราคาปรับฐานลงมาแล้วและเด่นด้าน optical-AI",
+                            "LiquidSecurity 2 ได้รับรองมาตรฐาน NIST ด้าน post-quantum cryptography เมื่อ 22 ธ.ค. 2026 เสริมแกร่งฝั่งความปลอดภัยคลาวด์"
                         ],
                "risks":  [
-                             "การลดสัดส่วนการถือหุ้น (dilution) ราว 33% และแรงกดดันต่อกำไรต่อหุ้นในปีแรกจากดีลแลกหุ้นซื้อ Lumentum",
-                             "กระบวนการตรวจสอบจากหน่วยงานกำกับดูแลการแข่งขันทั่วโลกที่ยืดเยื้อ ทำให้มีความไม่แน่นอนยาวถึงครึ่งแรกปี 2028",
-                             "การเปลี่ยนสถาปัตยกรรมสู่ co-packaged optics (CPO) และ near-packaged optics (NPO) ที่อาจลดส่วนแบ่งชิป optical DSP แบบแยกชิ้น",
-                             "ความเสี่ยงหากผู้ให้บริการคลาวด์ชะลองบลงทุน AI หรือการแข่งขันรุนแรงขึ้นจาก Broadcom และ Nvidia ในตลาดชิปเฉพาะทางและเครือข่าย AI"
+                             "ดีลควบรวม Lumentum อาจล่าช้าหรือถูกสกัดจากการตรวจสอบผูกขาดของ FTC และหน่วยงานต่างประเทศ",
+                             "ความเสี่ยง dilution ราว 33% จากอัตราแลกหุ้นคงที่ 4.500 หุ้น MRVL ต่อ 1 หุ้น LITE",
+                             "การเปลี่ยนผ่านเทคโนโลยีสู่ co-packaged optics ที่อาจลดความต้องการชิป optical DSP แบบเสียบถอด",
+                             "การคุมเข้มส่งออกชิป AI ของสหรัฐฯ ที่เกี่ยวข้องกับจีนและห่วงโซ่อุปทานเซมิคอนดักเตอร์โลก",
+                             "การพึ่งพางบลงทุน (capex) ของกลุ่มไฮเปอร์สเกลเลอร์และการกระจุกตัวของลูกค้าชิปเฉพาะทาง"
                          ],
-               "summary":  "Marvell Technology (MRVL) ประกาศงบ Q3 FY2027 เมื่อ 1 ธ.ค. 2026 ออกมาแข็งแกร่งมาก โดยรายได้พุ่ง 52% YoY สู่ $3.155 พันล้าน และปรับเป้ารายได้ FY2028 ขึ้นเกิน $22 พันล้าน แต่ราคาหุ้นยังอยู่ที่ $145.17 ลดลง 56% จากจุดสูงสุดรอบปีที่ $329.88 ความย้อนแย้งนี้มาจากดีลซื้อ Lumentum มูลค่า $115 พันล้านแบบแลกหุ้น (2 พ.ย. 2026) ซึ่งทำให้ BofA, TD Cowen และ Summit Insights ปรับลดคำแนะนำจากกังวล dilution 33% ระยะเวลาปิดดีลถึงปี 2028 และความเสี่ยงเทคโนโลยี CPO",
-               "technical":  "กราฟของ MRVL ยังอยู่ในแนวโน้มขาลงชัดเจนหลังปิดที่ $145.17 เมื่อ 10 ธ.ค. 2026 ลดลง 5.66% ในวันเดียว ราคาอยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA ซึ่งให้น้ำหนักราคาล่าสุดมากกว่า) ทั้ง 3 เส้น ได้แก่ EMA 50 ที่ $178.41, EMA 200 ที่ $184.12 และ EMA 100 ที่ $193.56 โดย EMA 50 อยู่ต่ำกว่า EMA 200 สะท้อนโครงสร้างขาลง และราคาอยู่ในโซนล่าง 29% ของกรอบ 52 สัปดาห์ ($70.69–$329.88) เมื่อดู Bollinger Bands (กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาหลุดเส้นกลาง $146.39 ลงมาเล็กน้อย โดยมีแนวรับใกล้สุดแถวขอบล่าง $126.35 และแนวต้านที่ขอบบน $166.43 ด้านโมเมนตัมยังผสมผสาน: MACD (ตัววัดแรงเหวี่ยงแนวโน้ม) ยังติดลบที่ -9.80 แต่อยู่เหนือเส้น signal ที่ -13.70 พร้อม histogram เป็นบวก +3.90 สะท้อนแรงขายที่เริ่มชะลอ ส่วน RSI 14 (มาตรวัดโมเมนตัม 0–100 ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 43.02 ซึ่งยังอ่อนแรง ทั้งนี้ ปริมาณซื้อขายวันที่ 10 ธ.ค. ที่ 21.55 ล้านหุ้น ต่ำกว่าค่าเฉลี่ย 20 วันที่ 29.08 ล้านหุ้นราว 26% บ่งชี้ว่ายังไม่ใช่แรงเทขายตื่นตระหนก"
+               "summary":  "ณ วันที่ 24 ธันวาคม 2026 หุ้น Marvell ปิดที่ $160.61 ร่วงลง 51.3% จากจุดสูงสุดในรอบ 52 สัปดาห์ที่ $329.88 แม้พื้นฐานธุรกิจ AI ยังเติบโตโดดเด่น โดยเมื่อวันที่ 1 ธันวาคม บริษัทรายงานรายได้ Q3 FY2027 ที่ $3.155B (+52% YoY) และกลุ่ม Data Center พุ่ง 75% เป็น $2.65B พร้อมปรับเป้ารายได้ FY2028 ขึ้นเป็นมากกว่า $22B แต่นักลงทุนยังกังวลเรื่อง dilution จากดีลซื้อ Lumentum มูลค่า $115B ซึ่งเพิ่งถูก FTC ออก Second Request เมื่อ 21 ธันวาคม รวมถึงความเสี่ยงควบคุมการส่งออกไปจีนและประเด็น co-packaged optics ในเชิงเทคนิคแนวโน้มยังเป็นขาลงใต้เส้น EMA ทั้งสามเส้น แม้โมเมนตัมเริ่มชะลอการลง",
+               "technical":  "ณ วันที่ 24 ธันวาคม 2026 หุ้น MRVL ซื้อขายที่ $160.61 (-2.41%) สะท้อนแนวโน้มหลักที่ยังอ่อนแอแต่แรงขายระยะสั้นเริ่มทรงตัว ราคาอยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA เส้นแนวโน้มที่ให้น้ำหนักราคาล่าสุดมากกว่า) ทั้งสามเส้น ได้แก่ EMA 50 ($173.15), EMA 200 ($181.92) และ EMA 100 ($187.86) โดย EMA 50 อยู่ใต้ EMA 200 บ่งชี้โครงสร้างระยะกลางที่เป็นขาลง ด้านโมเมนตัมเริ่มดูผ่อนคลายขึ้น โดย MACD (12/26/9 ตัวชี้วัดโมเมนตัมที่เทียบเส้นค่าเฉลี่ยเร็วและช้า) อยู่ที่ -0.01 เทียบกับเส้นสัญญาณที่ -3.17 ทำให้ histogram เป็นบวกที่ +3.16 สะท้อนแรงขายที่แผ่วลง ขณะที่ RSI 14 (มาตรวัดโมเมนตัม 0–100 ต่ำกว่า 30 คือขายมากเกินไป สูงกว่า 70 คือซื้อมากเกินไป) อยู่ที่ระดับกลาง 49.54 สำหรับ Bollinger Bands (20/2 กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาทรงตัวเหนือเส้นกลาง ($155.86 แนวรับ) ระหว่างกรอบล่าง ($135.03) และกรอบบน ($176.69) ทั้งนี้ราคาอยู่ต่ำกว่าจุดสูงสุด 52 สัปดาห์ ($329.88) ถึง 51.3% (จุดต่ำสุด $70.69) ด้านวอลุ่มอยู่ที่ 7.49M หุ้น หรือเพียง 29% ของค่าเฉลี่ย 20 วัน (25.81M) ซึ่งเบาบางตามช่วงวันหยุด ทำให้การปรับลงยังไม่ชัดเจน แนวต้านสำคัญอยู่ที่ $173.15–$176.69"
            },
     "sources":  [
                     {
                         "date":  "2026-12-01",
                         "publisher":  "Marvell Technology Investor Relations",
-                        "title":  "Marvell Technology, Inc. Reports Third Quarter of Fiscal Year 2027 Financial Results and Provides Update on Lumentum Transaction",
-                        "url":  "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction"
+                        "title":  "Marvell Technology Reports Third Quarter of Fiscal Year 2027 Financial Results",
+                        "url":  "https://investor.marvell.com/"
+                    },
+                    {
+                        "date":  "2026-12-22",
+                        "publisher":  "Marvell Technology Press Releases",
+                        "title":  "Marvell LiquidSecurity 2 HSM NIST Post-Quantum Certification and 2026 Releases",
+                        "url":  "https://investor.marvell.com/news-events/press-releases"
                     },
                     {
                         "date":  "2026-11-02",
-                        "publisher":  "Marvell Technology Investor Relations",
-                        "title":  "Marvell and Lumentum to Combine, Creating a Category Leader in AI Connectivity",
-                        "url":  "https://investor.marvell.com/news-and-events/press-releases/press-release-details/2026/Marvell-and-Lumentum-to-Combine-Creating-a-Category-Leader-in-AI-Connectivity/default.aspx"
+                        "publisher":  "Lumentum Investor Relations",
+                        "title":  "Marvell and Lumentum Announce Definitive $115B All-Stock Combination Agreement",
+                        "url":  "https://investor.lumentum.com/"
                     },
                     {
-                        "date":  "2026-12-02",
-                        "publisher":  "Investing.com",
-                        "title":  "Summit Insights downgrades Marvell, sees risk from shift to co-packaged optics",
-                        "url":  "https://www.investing.com/news/stock-market-news/summit-insights-downgrades-marvell-sees-risk-from-shift-to-co-packaged-optics-432SI-3548942"
-                    },
-                    {
-                        "date":  "2026-11-03",
-                        "publisher":  "Investing.com",
-                        "title":  "Analysts downgrade Marvell and slash price targets over Lumentum deal",
-                        "url":  "https://www.investing.com/news/analyst-ratings/analysts-downgrade-marvell-and-slash-price-targets-over-lumentum-deal-93CH-3135012"
-                    },
-                    {
-                        "date":  "2026-03-05",
-                        "publisher":  "Marvell Technology Investor Relations",
-                        "title":  "Marvell Technology, Inc. Reports Fourth Quarter and Fiscal Year 2026 Financial Results",
-                        "url":  "https://investor.marvell.com/news-events/press-releases/detail/1011/marvell-technology-inc-reports-fourth-quarter-and-fiscal-year-2026-financial-results"
+                        "date":  "2026-03-11",
+                        "publisher":  "U.S. SEC EDGAR",
+                        "title":  "Marvell Technology, Inc. SEC Filings (CIK 0001835632) — FY2026 Form 10-K and Merger Filings",
+                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0001835632"
                     }
                 ],
     "revenueMix":  {
@@ -748,17 +748,17 @@
                        "segments":  [
                                         {
                                             "ai":  "ai",
-                                            "name":  "Data center",
-                                            "name_th":  "ศูนย์ข้อมูล (Data Center)",
+                                            "name":  "Data Center",
+                                            "name_th":  "ดาต้าเซ็นเตอร์",
                                             "pct":  79
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Communications and other",
-                                            "name_th":  "สื่อสารและอื่นๆ (Communications \u0026 Other)",
+                                            "name":  "Communications \u0026 Other",
+                                            "name_th":  "สื่อสารและอื่นๆ",
                                             "pct":  21
                                         }
                                     ],
-                       "source":  "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction"
+                       "source":  "https://investor.marvell.com/"
                    }
 }

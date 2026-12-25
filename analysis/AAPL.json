@@ -2,85 +2,47 @@
     "ticker":  "AAPL",
     "name":  "Apple",
     "symbol":  "NASDAQ:AAPL",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:51:45Z",
+    "generatedAt":  "2026-12-25T15:04:51Z",
     "costUsd":  null,
-    "stance":  "neutral",
+    "durationSec":  78,
+    "tokens":  null,
+    "stance":  "bullish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NASDAQ:AAPL",
                        "yahoo":  "AAPL",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:49:12Z",
-                       "price":  341.43,
-                       "open":  348.2,
-                       "high":  351.78,
-                       "low":  340.87,
-                       "volume":  40205300,
-                       "avgVolume20":  41584250,
-                       "changePct":  -3.08,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:03:36Z",
+                       "price":  345.67,
+                       "open":  343.58,
+                       "high":  345.83,
+                       "low":  342.6,
+                       "volume":  12929900,
+                       "avgVolume20":  43168245,
+                       "changePct":  0.95,
                        "historyDays":  501,
-                       "ema50":  344.76,
-                       "ema100":  334.04,
-                       "ema200":  314.58,
+                       "ema50":  342.17,
+                       "ema100":  334.51,
+                       "ema200":  316.52,
                        "bb":  {
-                                  "upper":  359.79,
-                                  "middle":  351.17,
-                                  "lower":  342.55
+                                  "upper":  361.51,
+                                  "middle":  343.42,
+                                  "lower":  325.32
                               },
                        "macd":  {
-                                    "macd":  0.65,
-                                    "signal":  1.75,
-                                    "hist":  -1.11
+                                    "macd":  -2.01,
+                                    "signal":  -2.43,
+                                    "hist":  0.43
                                 },
-                       "rsi14":  42.82,
+                       "rsi14":  53.05,
                        "high52w":  360.83,
                        "low52w":  243.42,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         294.3
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         293.08
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         275.15
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         283.78
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         281.74
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         289.36
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         294.38
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         308.63
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         312.66
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         310.66
-                                     ],
                                      [
                                          "2026-07-08",
                                          313.39
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          341.43
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         338.65
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         332.67
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         327.68
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         326.57
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         328.73
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         337.76
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         342.01
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         341.54
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         342.43
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         345.67
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          290.78,
-                                          290.87,
-                                          290.26,
-                                          290,
-                                          289.68,
-                                          289.67,
-                                          289.85,
-                                          290.59,
-                                          291.45,
-                                          292.21,
                                           293.04,
                                           293.95,
                                           294.78,
@@ -642,76 +634,92 @@
                                           344.2,
                                           344.59,
                                           344.89,
-                                          344.76
+                                          344.76,
+                                          344.52,
+                                          344.05,
+                                          343.41,
+                                          342.75,
+                                          342.2,
+                                          342.03,
+                                          342.03,
+                                          342.01,
+                                          342.02,
+                                          342.17
                                       ]
                    },
     "en":  {
-               "caution":  "Two concrete near-term pressures stand out. First, Apple guided Q1 FY2027 gross margin down to 45%–46% on November 2, 2026, citing surging memory prices and AI cloud ramp costs. Second, at roughly 38x forward earnings, the stock offers limited cushion if holiday iPhone demand slows or if the EU General Court upholds the €1.84 billion antitrust fine. Watch whether AAPL holds the 100-day EMA support near $334.04.",
+               "caution":  "Near-term margins face an unprecedented DRAM memory cost spike driven by AI data-center demand, pushing December-quarter gross margin guidance down to 45–46% from 47.9%. Apple\u0027s Micron deal will not ramp until 2028. Meanwhile, trading near 40x trailing earnings leaves little cushion if iPhone Duo supply tightens, the OpenAI legal feud escalates ahead of the February 25, 2027 hearing, or China retaliates against U.S. export-control legislation.",
                "cons":  [
-                            "Management guided Q1 FY2027 gross margin down to 45%–46% due to surging memory chip costs and Siri AI infrastructure spending.",
-                            "Stock closed at $341.43 on December 10, 2026, below its 50-day EMA ($344.76) with negative MACD momentum.",
-                            "Rich valuation near 38x forward earnings leaves little room for hardware or Services growth disappointment.",
-                            "Standalone third-party AI agents and the €1.84 billion EU antitrust appeal threaten long-term App Store economics."
+                            "Holiday-quarter gross margin guidance fell to 45–46% from 47.9% due to surging DRAM costs driven by AI data centers.",
+                            "The $8.5B Micron domestic memory deal starts production only in 2028, offering no near-term component cost relief.",
+                            "Apple\u0027s trade-secret battle with OpenAI escalated in December 2026, with hearings on 12 counterclaims set for February 25, 2027.",
+                            "U.S. Congress passed the Export Controls Modernization Act of 2026, risking Chinese retaliation against Apple\u0027s roughly 17% China revenue base.",
+                            "Valuation near 40x trailing earnings leaves limited room for error if Services growth decelerates from 10% in Q4 FY2026."
                         ],
-               "fundamental":  "Apple\u0027s long-term moat—ecosystem lock-in across 2.5 billion+ active devices and 1.5 billion+ paid subscriptions—remains firmly intact. In FY2026 (ended September 26, 2026), revenue jumped 15% year-over-year to $478.8 billion, driven by a 21% surge in iPhone sales ($254.1 billion) and 13% growth in high-margin Services ($123.3 billion). In the AI value chain, Apple is not a capital-intensive compute builder; instead, it aims to be the consumer distribution layer, pairing Apple Silicon on-device inference with partner models like Google Gemini. The main fundamental friction is hardware input inflation: on November 2, 2026, new CEO John Ternus warned of unprecedented memory pricing, which plus Siri AI server ramp-up prompted softer 45%–46% December-quarter gross margin guidance.",
-               "headline":  "Apple dips below 50-day EMA as margin fears meet AI-agent push",
+               "fundamental":  "Apple runs a capital-light consumer AI gateway rather than building hyperscale data centers. In FY2026 (ended September 26, 2026), net sales jumped 15.1% to $478.83 billion, led by iPhone ($254.10 billion, +21.2%) and Services ($123.30 billion, +13.0%), while Mac rose 12.5% to $37.93 billion. Wearables, Home \u0026 Accessories ($35.58 billion) and iPad ($27.93 billion) were flat (-0.3%). Spending roughly $9 billion on capex allowed free cash flow to surge 38% to $136.1 billion, even as R\u0026D expanded sharply. Apple earns its place in the AI value chain by monetizing partner models and on-device Siri AI across its 2.5 billion+ active devices—via hardware upgrades and paid iCloud+ tiers—while insulating shareholders from heavy infrastructure depreciation.",
+               "headline":  "Apple holds bullish trend on AI-gateway optimism despite memory cost squeeze",
                "news":  [
-                            "On December 9–10, 2026, Apple appeared before the EU General Court in Luxembourg to overturn its €1.84 billion ($2 billion) antitrust fine tied to Spotify\u0027s App Store anti-steering complaint, with a ruling pending.",
-                            "On December 7, 2026, reports surfaced that Apple is weighing an \u0027App Store for AI agents\u0027 that bundles third-party app agents with Siri AI, aiming to open developer submissions by spring 2027 and defend its App Store and search revenues.",
-                            "On November 19, 2026, reports indicated Apple is developing its own autonomous AI agent capable of using apps and writing code, though internal release targets point toward late 2027.",
-                            "On November 2, 2026, Apple reported record Q4 FY2026 revenue of $114.5 billion (+12% YoY) in John Ternus\u0027s first earnings call as CEO, while guiding Q1 FY2027 revenue up 7%–10% and gross margins down to 45%–46% on unprecedented memory cost spikes."
+                            "December 16, 2026: Apple and Micron announced an $8.5 billion partnership to produce U.S.-made LPDDR5X memory in Manassas, Virginia for Apple\u0027s in-house 5G modems, starting in 2028.",
+                            "December 18 and 21, 2026: Apple moved to dismiss all 12 counterclaims in OpenAI\u0027s trade-secret countersuit and requested a stay of discovery; hearings are set for February 25, 2027.",
+                            "December 23, 2026: Yorkville Ives analyst Dan Ives reiterated an Outperform rating, citing Apple as the consumer AI \"toll collector\" and forecasting 20–25 million iPhone Duo units in 2027.",
+                            "December 2026: Washington and Beijing extended their trade truce six months to July 10, 2027, easing immediate tariff shock, though Congress passed the Export Controls Modernization Act of 2026."
                         ],
-               "opportunity":  "For long-term AI-infrastructure investors, Apple offers a capital-light consumer-edge counterweight to heavy hyperscaler spending. If its planned \u0027App Store for AI agents\u0027 turns Siri into the default orchestrator across 2.5 billion+ devices by 2027, Apple can monetize third-party AI workflows without funding frontier-model training arms races. Meanwhile, record Services scale ($123.3 billion in FY2026) and steady India retail expansion continue to compound recurring cash flow.",
-               "opportunityCheck":  "The page\u0027s sub-scores are mostly sensible, though two adjustments fit the latest evidence. AI revenue exposure looks slightly too conservative after FY2026 iPhone revenue jumped 21% and Mac rose 13% alongside Apple Intelligence adoption, so nudging it modestly higher makes sense. Conversely, market position in AI feels slightly generous while Apple leans on Google Gemini for Siri and trails rivals on its own autonomous agent, which is not expected until late 2027. Bottleneck power is rightly low since surging memory costs are currently squeezing Apple\u0027s margins.",
+               "opportunity":  "Unlike hyperscalers committing tens of billions to AI servers, Apple generates outsized cash flow by acting as the consumer distribution layer. New on-device Siri AI features requiring higher memory configurations, coupled with the foldable iPhone Duo cycle and daily usage caps nudging users toward paid iCloud+ tiers, offer tangible upgrade and subscription tailwinds. If DRAM costs normalize and Services re-accelerates above 10%, Apple\u0027s 2.5 billion+ device base provides durable, capital-efficient AI monetization.",
+               "opportunityCheck":  "The page\u0027s AI-opportunity profile mostly fits Apple\u0027s role as a consumer gateway rather than a data-center supplier, but AI revenue exposure looks slightly too low now. FY2026 iPhone revenue jumped 21.2% alongside higher-memory Siri AI requirements and the iPhone Duo cycle, while daily Siri usage caps are starting to push users toward paid iCloud+ tiers. Moving exposure up modestly would reflect that emerging monetization. Conversely, bottleneck and pricing power should stay restrained: AI data-center demand is squeezing Apple\u0027s DRAM costs and margin guidance rather than giving Apple pricing power over AI infrastructure.",
                "pros":  [
-                            "FY2026 revenue hit a record $478.8 billion (+15% YoY), led by iPhone (+21%) and high-margin Services (+13%).",
-                            "Over 2.5 billion active devices and 1.5 billion paid subscriptions reinforce ecosystem lock-in and cash generation.",
-                            "Proposed \u0027App Store for AI agents\u0027 positions Siri to orchestrate third-party AI apps and protect App Store fees.",
-                            "Capital-light AI strategy avoids hyperscaler capex risk while monetizing consumer-edge AI distribution."
+                            "FY2026 revenue reached a record $478.83 billion (+15.1% YoY), generating $136.1 billion in free cash flow on roughly $9 billion capex.",
+                            "iPhone sales surged 21.2% YoY in FY2026 to $254.10 billion, supported by the iPhone 18 lineup and foldable iPhone Duo demand.",
+                            "Apple\u0027s 2.5 billion+ active device base positions it to monetize consumer AI via Services and iCloud+ without hyperscaler capex risk.",
+                            "The six-month U.S.–China trade truce extension to July 10, 2027 buffers Apple\u0027s supply chain from abrupt tariff spikes."
                         ],
                "risks":  [
-                             "Sustained memory-chip price inflation could compress hardware gross margins beyond the Q1 FY2027 45%–46% guidance.",
-                             "Independent AI agents from rivals like OpenAI or Meta could bypass traditional iOS apps, threatening App Store and default-search revenues.",
-                             "Adverse EU General Court ruling on the €1.84 billion fine or broader global App Store fee regulation.",
-                             "Execution delays in delivering Apple\u0027s own autonomous AI agent and over-reliance on external models such as Google Gemini."
+                             "Sustained mobile DRAM price inflation from AI data-center competition could keep gross margins below 46% beyond the December quarter.",
+                             "Escalating litigation with OpenAI over AI hardware trade secrets could disrupt AI partnerships or result in costly legal remedies.",
+                             "Chinese regulatory or consumer retaliation following the Export Controls Modernization Act of 2026 could pressure hardware sales and assembly operations."
                          ],
-               "summary":  "Apple (AAPL) fell 3.08% on December 10, 2026, to $341.43 during a broader tech pullback, slipping below its 50-day EMA ($344.76) while keeping its longer-term uptrend intact. Fundamentals remain strong after record FY2026 revenue of $478.8 billion (+15% YoY) reported on November 2, 2026, though CEO John Ternus flagged unprecedented memory-chip costs that lowered December-quarter gross margin guidance to 45%–46%. Meanwhile, December reports of an \u0027App Store for AI agents\u0027 show Apple actively defending its 2.5 billion+ device ecosystem against standalone AI rivals.",
-               "technical":  "AAPL\u0027s technical posture is neutral: the long-term uptrend remains intact, but short-term momentum has softened. Closing at $341.43 on December 10, 2026 (-3.08%), shares slipped below the 50-day exponential moving average (EMA 50, a trend-following price average) at $344.76, which now acts as immediate resistance. Still, the EMAs remain bullishly aligned, with EMA 50 above EMA 100 ($334.04) and EMA 200 ($314.58), defining clear support zones below. Momentum confirms the cooling: MACD (a trend-momentum indicator) sits at 0.65 below its 1.75 signal line, leaving a negative histogram of -1.11, while RSI 14 (a 0–100 momentum gauge; under 30 is oversold) reads 42.82—soft, yet well above oversold territory. Price also closed slightly beneath the lower Bollinger Band (a 20-day volatility envelope) at $342.55, pointing to a stretched near-term dip within the upper fifth of its $243.42–$360.83 52-week range. Daily volume of 40.21 million shares stayed below the 20-day average of 41.58 million, suggesting orderly selling rather than capitulation."
+               "summary":  "Apple closed December 24, 2026 at $345.67, maintaining a constructive uptrend near the top of its 52-week range ($243.42–$360.83) on thin holiday volume. FY2026 results confirmed durable demand—revenue rose 15.1% to $478.83 billion and free cash flow hit $136.1 billion on minimal capex (~$9 billion)—keeping the ecosystem moat intact. December catalysts were mixed: a $8.5 billion Micron U.S. memory deal, bullish AI-gateway analyst commentary, and a U.S.–China trade truce extension were offset by rising DRAM margin pressure (45–46% Q1 guidance) and escalating OpenAI litigation.",
+               "technical":  "As of December 24, 2026, AAPL trades at $345.67 (+0.95%), showing a bullish trend structure. Price sits above all three exponential moving averages (EMAs—smoothed trend lines giving more weight to recent prices), aligned in upward order: EMA 50 at $342.17, EMA 100 at $334.51, and EMA 200 at $316.52. Those levels act as layered support, with the $342–$343 zone offering the nearest floor. Momentum is mixed but improving: MACD (12/26/9—a trend-following momentum gauge) remains negative at -2.01, signaling cooling from recent highs, yet sits above its signal line (-2.43) with a positive histogram (+0.43), indicating bearish pressure is fading. RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 is overbought) reads 53.05, comfortably neutral. On volatility and positioning, price sits just above the middle Bollinger Band (20-day, 2 standard deviations; range $325.32–$361.51, middle $343.42) and at roughly 87% of its 52-week range ($243.42–$360.83), making $360.83–$361.51 clear overhead resistance. However, volume of 12.93 million shares was just 30% of the 20-day average (43.17 million) during the abbreviated holiday session, so conviction behind the daily bounce is unconfirmed."
            },
     "th":  {
-               "caution":  "มีแรงกดดันระยะสั้น 2 ประเด็นหลักที่ต้องติดตาม หนึ่งคือ Apple คาดการณ์อัตรากำไรขั้นต้นไตรมาส 1 ปีงบ 2027 ลดลงเหลือ 45%–46% จากราคาชิปหน่วยความจำที่พุ่งสูงและต้นทุนวางระบบคลาวด์ AI สองคือมูลค่าหุ้นที่ระดับราว 38 เท่าของกำไรคาดการณ์เหลือพื้นที่กันชนไม่มาก หากยอดขาย iPhone ช่วงปลายปีชะลอหรือศาล EU ยืนยันค่าปรับ 1.84 พันล้านยูโร ควรจับตาแนวรับ EMA 100 แถว $334.04 ว่าจะรับอยู่หรือไม่",
+               "caution":  "อัตรากำไรขั้นต้นระยะสั้นกำลังเผชิญแรงกดดันจากราคาชิปหน่วยความจำ DRAM ที่พุ่งสูงอย่างไม่เคยมีมาก่อนตามความต้องการของศูนย์ข้อมูล AI ทำให้บริษัทคาดการณ์อัตรากำไรขั้นต้นไตรมาสธันวาคมลดลงเหลือ 45–46% จาก 47.9% ขณะที่ดีลกับ Micron จะยังไม่เริ่มผลิตจนถึงปี 2028 นอกจากนี้ Valuation แถว 40x กำไรย้อนหลังเหลือพื้นที่รับความผิดพลาดน้อยหากซัพพลาย iPhone Duo ตึงตัว คดีกับ OpenAI บานปลายก่อนนัดไต่สวน 25 กุมภาพันธ์ 2027 หรือจีนตอบโต้กฎหมายควบคุมการส่งออกของสหรัฐฯ",
                "cons":  [
-                            "ผู้บริหารคาดอัตรากำไรขั้นต้น Q1 FY2027 ลดเหลือ 45%–46% จากราคาชิปหน่วยความจำพุ่งสูงและต้นทุนโครงสร้าง Siri AI",
-                            "ราคาปิด $341.43 เมื่อ 10 ธ.ค. 2026 หลุดเส้น EMA 50 ($344.76) พร้อมสัญญาณ MACD อ่อนตัวลง",
-                            "มูลค่าหุ้นค่อนข้างตึงตัวที่ราว 38 เท่าของกำไรคาดการณ์ ทำให้เปราะบางหากยอดขายฮาร์ดแวร์หรือ Services ชะลอ",
-                            "AI Agent อิสระจากคู่แข่งและคดีค่าปรับผูกขาด EU มูลค่า 1.84 พันล้านยูโร อาจกดดันรายได้ App Store ในระยะยาว"
+                            "คาดการณ์อัตรากำไรขั้นต้นไตรมาสธันวาคมลดลงเหลือ 45–46% จาก 47.9% เพราะต้นทุน DRAM พุ่งสูงจากดีมานด์ศูนย์ข้อมูล AI",
+                            "ดีลหน่วยความจำกับ Micron มูลค่า $8.5 พันล้านจะเริ่มผลิตในปี 2028 จึงยังไม่ช่วยลดต้นทุนชิ้นส่วนในระยะสั้น",
+                            "ข้อพิพาทความลับทางการค้ากับ OpenAI ยกระดับในเดือนธันวาคม 2026 โดยมีนัดไต่สวนคำฟ้องแย้ง 12 ข้อในวันที่ 25 กุมภาพันธ์ 2027",
+                            "สภาคองเกรสผ่านกฎหมาย Export Controls Modernization Act of 2026 เพิ่มความเสี่ยงการตอบโต้จากจีนซึ่งคิดเป็นราว 17% ของรายได้",
+                            "ราคาหุ้นซื้อขายราว 40x กำไรย้อนหลัง เหลือส่วนเผื่อความปลอดภัยจำกัดหากรายได้ Services ชะลอจากระดับ +10% ใน Q4 FY2026"
                         ],
-               "fundamental":  "จุดแข็งระยะยาวของ Apple คือระบบนิเวศที่เหนียวแน่นบนอุปกรณ์ใช้งานจริงกว่า 2.5 พันล้านเครื่อง และสมาชิกบริการแบบจ่ายเงินกว่า 1.5 พันล้านบัญชี ซึ่งยังคงแข็งแกร่ง โดยปีงบ 2026 (สิ้นสุด 26 ก.ย. 2026) รายได้รวมโต 15% YoY แตะ $478.8 พันล้าน หนุนจาก iPhone ที่พุ่ง 21% ($254.1 พันล้าน) และ Services มาร์จินสูงที่โต 13% ($123.3 พันล้าน) ในห่วงโซ่คุณค่า AI Apple ไม่ได้ทุ่มงบสร้างศูนย์ข้อมูลแข่งกับผู้ให้บริการคลาวด์ แต่วางตัวเป็นประตูสู่ผู้บริโภคผ่านชิป Apple Silicon ผสานโมเดลพันธมิตรอย่าง Google Gemini แรงกดดันหลักตอนนี้คือต้นทุนชิ้นส่วน โดยเมื่อ 2 พ.ย. 2026 ซีอีโอใหม่ John Ternus เตือนว่าราคาชิปหน่วยความจำพุ่งสูงเป็นประวัติการณ์ ส่งผลให้คาดการณ์อัตรากำไรขั้นต้นไตรมาสธันวาคมอ่อนลงมาที่ 45%–46%",
-               "headline":  "Apple หลุด EMA 50 ท่ามกลางแรงกดดันมาร์จินและแผน App Store สำหรับ AI Agent",
+               "fundamental":  "Apple วางตัวเป็นประตูเชื่อม AI ฝั่งผู้บริโภคที่ใช้เงินลงทุนต่ำ แทนการทุ่มสร้างศูนย์ข้อมูลขนาดใหญ่ ในปีงบประมาณ FY2026 (สิ้นสุด 26 กันยายน 2026) ยอดขายรวมโต 15.1% สู่ $478.83 พันล้าน หนุนหลักโดย iPhone ($254.10 พันล้าน, +21.2%) และ Services ($123.30 พันล้าน, +13.0%) ส่วน Mac โต 12.5% สู่ $37.93 พันล้าน ขณะที่กลุ่มอุปกรณ์สวมใส่ บ้าน และอุปกรณ์เสริม ($35.58 พันล้าน) และ iPad ($27.93 พันล้าน) ทรงตัว (-0.3%) ด้วย capex เพียงราว $9 พันล้าน กระแสเงินสดอิสระจึงพุ่ง 38% สู่ $136.1 พันล้าน แม้เพิ่มงบ R\u0026D อย่างมาก ในห่วงโซ่คุณค่า AI บริษัทสร้างรายได้จากการนำโมเดลพันธมิตรและ Siri AI แบบบนเครื่องมาส่งถึงอุปกรณ์ที่ใช้งานอยู่กว่า 2.5 พันล้านเครื่อง ผ่านรอบการอัปเกรดฮาร์ดแวร์และแพ็กเกจ iCloud+ แบบเสียเงิน โดยไม่ต้องแบกค่าเสื่อมโครงสร้างพื้นฐานหนักเหมือนกลุ่ม hyperscaler",
+               "headline":  "Apple ยืนแนวโน้มขาขึ้นรับกระแส AI-gateway แม้เจอแรงกดดันต้นทุน DRAM",
                "news":  [
-                            "เมื่อ 9–10 ธ.ค. 2026 Apple ขึ้นศาล EU General Court ที่ลักเซมเบิร์กเพื่ออุทธรณ์ค่าปรับผูกขาด 1.84 พันล้านยูโร ($2 พันล้าน) จากคดีร้องเรียนของ Spotify เรื่องกฎ App Store โดยรอคำตัดสินในลำดับถัดไป",
-                            "เมื่อ 7 ธ.ค. 2026 มีรายงานว่า Apple กำลังพิจารณาสร้าง \u0027App Store for AI agents\u0027 ให้ผู้ช่วย AI ของแอปภายนอกทำงานร่วมกับ Siri AI โดยเล็งเปิดรับนักพัฒนาช่วงฤดูใบไม้ผลิ 2027 เพื่อปกป้องรายได้ App Store และค่าค้นหา",
-                            "เมื่อ 19 พ.ย. 2026 มีรายงานว่า Apple กำลังพัฒนา AI Agent อิสระของตนเองที่ใช้งานแอปและเขียนโค้ดได้ แต่เป้าหมายการเปิดตัวภายในยังอยู่ราวปลายปี 2027",
-                            "เมื่อ 2 พ.ย. 2026 Apple รายงานรายได้ Q4 FY2026 สูงสุดเป็นประวัติการณ์ที่ $114.5 พันล้าน (+12% YoY) ในการแถลงงบครั้งแรกของซีอีโอ John Ternus พร้อมคาดรายได้ Q1 FY2027 โต 7%–10% แต่อัตรากำไรขั้นต้นลดเหลือ 45%–46% จากราคาหน่วยความจำที่พุ่งสูง"
+                            "16 ธันวาคม 2026: Apple และ Micron ประกาศความร่วมมือมูลค่า $8.5 พันล้าน เพื่อผลิตหน่วยความจำ LPDDR5X ในรัฐเวอร์จิเนีย สหรัฐฯ สำหรับโมเด็ม 5G ที่ Apple ออกแบบเอง โดยเริ่มผลิตปี 2028",
+                            "18 และ 21 ธันวาคม 2026: Apple ยื่นคำร้องขอยกฟ้องคำฟ้องแย้งทั้ง 12 ข้อของ OpenAI ในคดีความลับทางการค้า และขอระงับการเก็บพยานหลักฐานชั่วคราว โดยนัดไต่สวนวันที่ 25 กุมภาพันธ์ 2027",
+                            "23 ธันวาคม 2026: นักวิเคราะห์ Dan Ives จาก Yorkville Ives คงคำแนะนำ Outperform ชู Apple เป็นผู้เก็บค่าผ่านทางบนทางด่วน AI ผู้บริโภค และคาดยอดขาย iPhone Duo 20–25 ล้านเครื่องในปี 2027",
+                            "ธันวาคม 2026: สหรัฐฯ และจีนขยายเวลาพักรบทางการค้าออกไป 6 เดือนถึง 10 กรกฎาคม 2027 ช่วยชะลอแรงกระแทกด้านภาษีชั่วคราว แต่คองเกรสผ่านกฎหมาย Export Controls Modernization Act of 2026"
                         ],
-               "opportunity":  "สำหรับนักลงทุนระยะยาวในธีมโครงสร้างพื้นฐาน AI หุ้น Apple ทำหน้าที่เป็นตัวถ่วงดุลฝั่งอุปกรณ์ปลายทางที่ใช้เงินลงทุนต่ำเมื่อเทียบกับกลุ่มคลาวด์ยักษ์ใหญ่ หากแผน \u0027App Store for AI agents\u0027 ทำให้ Siri กลายเป็นศูนย์กลางเชื่อม AI ภายนอกบนอุปกรณ์กว่า 2.5 พันล้านเครื่องได้ในปี 2027 Apple จะสามารถสร้างรายได้จากระบบนิเวศ AI โดยไม่ต้องทุ่มงบฝึกโมเดลแข่งเอง ควบคู่กับรายได้ Services ระดับ $123.3 พันล้านและการขยายหน้าร้านในอินเดียที่ช่วยต่อยอดกระแสเงินสดต่อเนื่อง",
-               "opportunityCheck":  "คะแนนโอกาส AI บนหน้าเว็บส่วนใหญ่สมเหตุสมผล แต่มี 2 ด้านที่ควรปรับตามข้อมูลล่าสุด คะแนนสัดส่วนรายได้จาก AI ดูต่ำไปเล็กน้อยหลังรายได้ iPhone ปีงบ 2026 พุ่ง 21% และ Mac โต 13% โดยมี Apple Intelligence ช่วยกระตุ้นการอัปเกรด จึงควรขยับขึ้นเล็กน้อย ในทางกลับกัน คะแนนตำแหน่งทางการตลาดด้าน AI ดูสูงไปนิดเพราะ Apple ยังพึ่งพา Google Gemini ใน Siri และ AI Agent ของตัวเองยังต้องรอถึงปลายปี 2027 ส่วนคะแนนอำนาจต่อรองคอขวดที่อยู่ระดับต่ำถือว่าเหมาะสมแล้ว เพราะ Apple กำลังถูกกดดันจากราคาชิปหน่วยความจำแทนที่จะเป็นผู้คุมคอขวดเอง",
+               "opportunity":  "ต่างจาก hyperscaler ที่ทุ่มเงินหลายหมื่นล้านดอลลาร์สร้างเซิร์ฟเวอร์ AI แต่ Apple สร้างกระแสเงินสดมหาศาลในฐานะชั้นกระจายบริการสู่ผู้บริโภค ฟีเจอร์ Siri AI บนเครื่องที่ต้องใช้หน่วยความจำสูงขึ้น ประกอบกับรอบสินค้า iPhone Duo แบบพับได้ และการจำกัดโควตาใช้งาน Siri รายวันเพื่อดึงผู้ใช้สู่แพ็กเกจ iCloud+ แบบชำระเงิน ช่วยเปิดโอกาสทั้งยอดอัปเกรดเครื่องและรายได้ประจำ หากต้นทุน DRAM คลี่คลายและ Services เร่งตัวกลับเกิน 10% ฐานอุปกรณ์กว่า 2.5 พันล้านเครื่องจะสร้างการทำเงินจาก AI ที่ยั่งยืนและใช้ทุนต่ำ",
+               "opportunityCheck":  "โครงสร้างคะแนนโอกาส AI บนหน้าเว็บโดยรวมสอดคล้องกับบทบาทของ Apple ในฐานะเกตเวย์ผู้บริโภคมากกว่าผู้ผลิตโครงสร้างพื้นฐานศูนย์ข้อมูล แต่ด้านสัดส่วนรายได้ที่เชื่อมโยงกับ AI ดูต่ำไปเล็กน้อย เพราะปี FY2026 รายได้ iPhone โตถึง 21.2% ควบคู่กับความต้องการหน่วยความจำสูงขึ้นสำหรับ Siri AI และรอบสินค้า iPhone Duo ขณะที่การจำกัดโควตา Siri รายวันเริ่มผลักดันผู้ใช้สู่ iCloud+ จึงควรขยับด้านนี้ขึ้นเล็กน้อย ส่วนอำนาจกำหนดราคาและจุดคอขวดยังควรประเมินอย่างระมัดระวัง เพราะดีมานด์ศูนย์ข้อมูล AI กำลังกดดันต้นทุน DRAM และอัตรากำไรของ Apple มากกว่าจะสร้างอำนาจต่อรองให้บริษัท",
                "pros":  [
-                            "รายได้ปีงบ 2026 ทำสถิติใหม่ $478.8 พันล้าน (+15% YoY) นำโดย iPhone (+21%) และ Services มาร์จินสูง (+13%)",
-                            "ฐานอุปกรณ์ใช้งานจริงกว่า 2.5 พันล้านเครื่องและสมาชิกจ่ายเงิน 1.5 พันล้านบัญชี ช่วยล็อกลูกค้าและสร้างกระแสเงินสดสม่ำเสมอ",
-                            "แผน \u0027App Store for AI agents\u0027 วางบทบาท Siri เป็นศูนย์กลางคุม AI แอปภายนอก ช่วยปกป้องรายได้ App Store",
-                            "กลยุทธ์ AI แบบใช้เงินลงทุนต่ำ เลี่ยงความเสี่ยงงบลงทุนศูนย์ข้อมูลมหาศาลแบบกลุ่มคลาวด์ยักษ์ใหญ่"
+                            "รายได้ FY2026 ทำสถิติสูงสุดใหม่ $478.83 พันล้าน (+15.1% YoY) สร้างกระแสเงินสดอิสระ $136.1 พันล้าน จาก capex ราว $9 พันล้าน",
+                            "ยอดขาย iPhone ปี FY2026 พุ่ง 21.2% YoY สู่ $254.10 พันล้าน รับแรงหนุนจากตระกูล iPhone 18 และกระแส iPhone Duo แบบพับได้",
+                            "ฐานอุปกรณ์ที่ใช้งานจริงกว่า 2.5 พันล้านเครื่องช่วยให้ต่อยอดรายได้ AI ผ่าน Services และ iCloud+ โดยไม่แบกความเสี่ยง capex หนัก",
+                            "การขยายเวลาพักรบทางการค้าระหว่างสหรัฐฯ–จีนออกไปถึง 10 กรกฎาคม 2027 ช่วยลดแรงกดดันภาษีต่อห่วงโซ่อุปทานในระยะสั้น"
                         ],
                "risks":  [
-                             "ราคาชิปหน่วยความจำที่แพงต่อเนื่องอาจกดดันอัตรากำไรขั้นต้นฮาร์ดแวร์ต่ำกว่ากรอบคาดการณ์ 45%–46% ใน Q1 FY2027",
-                             "AI Agent อิสระจากคู่แข่งอย่าง OpenAI หรือ Meta อาจทำงานข้ามหน้าแอป iOS กระทบรายได้ App Store และค่าค้นหาหลัก",
-                             "ความเสี่ยงหากศาล EU General Court ยืนยันค่าปรับ 1.84 พันล้านยูโร หรือมีกฎคุมค่าธรรมเนียม App Store เข้มงวดขึ้นทั่วโลก",
-                             "ความล่าช้าในการพัฒนา AI Agent ของ Apple เองและการพึ่งพาโมเดลภายนอกอย่าง Google Gemini มากเกินไป"
+                             "ราคาชิป DRAM มือถือที่สูงยืดเยื้อจากการแย่งกำลังผลิตของศูนย์ข้อมูล AI อาจกดอัตรากำไรขั้นต้นต่ำกว่า 46% นานกว่าไตรมาสธันวาคม",
+                             "ข้อพิพาททางกฎหมายกับ OpenAI เรื่องความลับทางการค้าฮาร์ดแวร์ AI อาจกระทบความร่วมมือหรือสร้างภาระค่าใช้จ่ายทางกฎหมายสูง",
+                             "มาตรการตอบโต้จากจีนต่อกฎหมาย Export Controls Modernization Act of 2026 อาจกดดันทั้งยอดขายและการประกอบสินค้าในจีน"
                          ],
-               "summary":  "หุ้น Apple (AAPL) ปรับลง 3.08% เมื่อ 10 ธ.ค. 2026 ปิดที่ $341.43 ตามแรงขายกลุ่มเทคโนโลยี จนหลุดเส้น EMA 50 ($344.76) แต่แนวโน้มขาขึ้นระยะยาวยังไม่เสีย พื้นฐานธุรกิจยังแข็งแกร่งหลังรายงานรายได้ปีงบ 2026 สูงสุดเป็นประวัติการณ์ที่ $478.8 พันล้าน (+15% YoY) เมื่อ 2 พ.ย. 2026 ทว่าซีอีโอ John Ternus เตือนเรื่องราคาชิปหน่วยความจำที่พุ่งสูง ทำให้คาดการณ์มาร์จินไตรมาสธันวาคมลดเหลือ 45%–46% ขณะที่ข่าวแผนสร้าง \u0027App Store for AI agents\u0027 ในเดือนธันวาคมสะท้อนการเร่งปกป้องระบบนิเวศกว่า 2.5 พันล้านเครื่องจากคู่แข่ง AI อิสระ",
-               "technical":  "ภาพรวมทางเทคนิคของ AAPL อยู่ในโซนกลาง (neutral) โดยแนวโน้มระยะยาวยังเป็นขาขึ้นแต่แรงส่งระยะสั้นอ่อนตัว ราคาปิด $341.43 เมื่อ 10 ธ.ค. 2026 (-3.08%) หลุดเส้นค่าเฉลี่ยเคลื่อนที่ EMA 50 (เส้นบอกแนวโน้มระยะกลาง) ที่ $344.76 ซึ่งเปลี่ยนมาเป็นแนวต้านใกล้สุด อย่างไรก็ดี การเรียงตัวของเส้นค่าเฉลี่ยยังเป็นขาขึ้นโดย EMA 50 อยู่เหนือ EMA 100 ($334.04) และ EMA 200 ($314.58) ซึ่งเป็นแนวรับสำคัญถัดไป ด้านโมเมนตัม MACD (ตัวชี้วัดแรงส่งแนวโน้ม) อยู่ที่ 0.65 ต่ำกว่าเส้น signal ที่ 1.75 ทำให้ histogram ติดลบ -1.11 ส่วน RSI 14 (มาตรวัดแรงซื้อขาย 0–100 ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 42.82 สะท้อนแรงขายระยะสั้นแต่ยังไม่เข้าเขตขายมากเกินไป ราคาปิดต่ำกว่ากรอบล่างของ Bollinger Band (กรอบความผันผวน 20 วัน) ที่ $342.55 เล็กน้อย บ่งชี้การย่อตัวระยะสั้นที่ตึงตัว ทั้งนี้ราคายังอยู่ในโซนบนของกรอบรอบ 52 สัปดาห์ ($243.42–$360.83) ขณะที่ปริมาณซื้อขาย 40.21 ล้านหุ้นต่ำกว่าค่าเฉลี่ย 20 วันที่ 41.58 ล้านหุ้น สะท้อนแรงขายปกติไม่ใช่การเทขายตื่นตระหนก"
+               "summary":  "Apple ปิดตลาดวันที่ 24 ธันวาคม 2026 ที่ $345.67 รักษาแนวโน้มขาขึ้นใกล้จุดสูงสุดรอบ 52 สัปดาห์ ($243.42–$360.83) ท่ามกลางปริมาณซื้อขายช่วงวันหยุดที่เบาบาง ผลประกอบการ FY2026 ตอกย้ำความแข็งแกร่งของคูเมืองระบบนิเวศด้วยรายได้ $478.83 พันล้าน (+15.1%) และกระแสเงินสดอิสระ $136.1 พันล้าน จาก capex ราว $9 พันล้าน ข่าวเดือนธันวาคมมีทั้งบวกและลบ: ดีลหน่วยความจำสหรัฐฯ กับ Micron $8.5 พันล้าน มุมมองนักวิเคราะห์เชิงบวก และการขยายเวลาพักรบการค้าสหรัฐฯ–จีน แต่ถูกถ่วงด้วยต้นทุน DRAM ที่กดอัตรากำไรคาดการณ์เหลือ 45–46% และคดีความกับ OpenAI",
+               "technical":  "ณ วันที่ 24 ธันวาคม 2026 หุ้น AAPL ปิดที่ $345.67 (+0.95%) โดยโครงสร้างแนวโน้มยังเป็นขาขึ้น ราคาหุ้นยืนเหนือเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โพเนนเชียลทั้งสามเส้น (EMA—เส้นแนวโน้มที่ให้น้ำหนักราคาล่าสุดมากกว่า) ซึ่งเรียงตัวเป็นลำดับขาขึ้น ได้แก่ EMA 50 ที่ $342.17, EMA 100 ที่ $334.51 และ EMA 200 ที่ $316.52 ทำหน้าที่เป็นแนวรับซ้อนกันหลายชั้น โดยมีโซน $342–$343 เป็นแนวรับแรก ด้านโมเมนตัมยังผสมผสานแต่เริ่มฟื้นตัว: MACD (12/26/9—ตัวชี้วัดโมเมนตัมตามแนวโน้ม) ยังติดลบที่ -2.01 สะท้อนการชะลอตัวหลังขึ้นแรง แต่ตัดขึ้นเหนือเส้น signal (-2.43) พร้อม histogram เป็นบวก (+0.43) บ่งชี้แรงขายระยะสั้นเริ่มอ่อนแรง ขณะที่ RSI 14 (มาตรวัดโมเมนตัม 0–100; ต่ำกว่า 30 คือขายมากเกินไป เกิน 70 คือซื้อมากเกินไป) อยู่ที่ 53.05 ซึ่งเป็นโซนกลาง ด้านความผันผวน ราคาอยู่เหนือเส้นกลาง Bollinger Band (20 วัน, 2 ส่วนเบี่ยงเบนมาตรฐาน; กรอบ $325.32–$361.51, เส้นกลาง $343.42) และอยู่ที่ราว 87% ของกรอบ 52 สัปดาห์ ($243.42–$360.83) โดยมีแนวต้านชัดเจนแถว $360.83–$361.51 อย่างไรก็ตาม ปริมาณซื้อขายอยู่ที่ 12.93 ล้านหุ้น หรือเพียง 30% ของค่าเฉลี่ย 20 วัน (43.17 ล้านหุ้น) ในช่วงวันหยุดสั้น จึงยังไม่ยืนยันแรงซื้ออย่างหนักแน่น"
            },
     "sources":  [
+                    {
+                        "date":  "2026-11-03",
+                        "publisher":  "SEC EDGAR (Apple Inc. Form 10-K)",
+                        "title":  "Apple Inc. Form 10-K for the Fiscal Year Ended September 26, 2026",
+                        "url":  "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+                    },
                     {
                         "date":  "2026-11-02",
                         "publisher":  "Apple Newsroom",
@@ -719,28 +727,34 @@
                         "url":  "https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/"
                     },
                     {
-                        "date":  "2026-11-02",
-                        "publisher":  "MacRumors",
-                        "title":  "Apple Warns Memory Costs Will Increase Further in December Quarter",
-                        "url":  "https://www.macrumors.com/2026/11/02/apple-memory-costs-increase-december/"
+                        "date":  "2026-12-16",
+                        "publisher":  "Apple Newsroom",
+                        "title":  "Micron and Apple expand partnership with American-made memory",
+                        "url":  "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
                     },
                     {
-                        "date":  "2026-11-19",
-                        "publisher":  "MacRumors",
-                        "title":  "Apple is Building an AI Agent That Can Use Apps and Code",
-                        "url":  "https://www.macrumors.com/2026/11/19/apple-is-building-an-ai-agent-that-can-use-apps-and-code/"
+                        "date":  "2026-12-18",
+                        "publisher":  "9to5Mac",
+                        "title":  "Apple cites OpenAI\u0027s own defense against xAI in bid to dismiss countersuit",
+                        "url":  "https://9to5mac.com/2026/12/18/apple-cites-openais-own-defense-against-xai-in-bid-to-dismiss-countersuit/"
                     },
                     {
-                        "date":  "2026-12-07",
-                        "publisher":  "MacRumors",
-                        "title":  "Apple Weighs App Store for AI Agents",
-                        "url":  "https://www.macrumors.com/2026/12/07/apple-weighs-app-store-for-ai-agents/"
+                        "date":  "2026-12-21",
+                        "publisher":  "9to5Mac",
+                        "title":  "Apple asks court to pause discovery in OpenAI\u0027s countersuit",
+                        "url":  "https://9to5mac.com/2026/12/21/apple-asks-court-to-pause-discovery-in-openais-countersuit/"
                     },
                     {
-                        "date":  "2026-12-09",
-                        "publisher":  "MacRumors",
-                        "title":  "Apple Fights $2 Billion EU Antitrust Fine in General Court",
-                        "url":  "https://www.macrumors.com/2026/12/09/apple-fights-2-billion-eu-antitrust-fine/"
+                        "date":  "2026-12-23",
+                        "publisher":  "Invezz",
+                        "title":  "Apple stock: why Yorkville Ives backs stock to hit $400",
+                        "url":  "https://invezz.com/news/2026/12/23/apple-stock-why-yorkville-ives-backs-stock-to-hit-400/"
+                    },
+                    {
+                        "date":  "2026-12-01",
+                        "publisher":  "GovInfo (U.S. Congress)",
+                        "title":  "Export Controls Modernization Act of 2026 (S. 6088)",
+                        "url":  "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
                     }
                 ],
     "revenueMix":  {
@@ -753,13 +767,13 @@
                                             "pct":  53
                                         },
                                         {
-                                            "ai":  "none",
+                                            "ai":  "partly",
                                             "name":  "Services",
                                             "name_th":  "บริการ (Services)",
                                             "pct":  26
                                         },
                                         {
-                                            "ai":  "partly",
+                                            "ai":  "none",
                                             "name":  "Mac",
                                             "name_th":  "Mac",
                                             "pct":  8
@@ -777,6 +791,6 @@
                                             "pct":  6
                                         }
                                     ],
-                       "source":  "https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/"
+                       "source":  "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
                    }
 }

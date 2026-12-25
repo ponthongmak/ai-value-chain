@@ -1,0 +1,155 @@
+{
+    "sector":  "soft",
+    "name":  "Software \u0026 platforms",
+    "industries":  "Damodaran US (Jan 2026): Software (System \u0026 Application) as the main group (309 firms); Software (Internet) (29 firms) considered in the blend; Novy-Marx (2013) for gross profit / assets",
+    "provider":  "claude",
+    "model":  "claude-opus-5-5",
+    "account":  "Claude",
+    "generatedAt":  "2026-12-15T14:19:04Z",
+    "durationSec":  143,
+    "costUsd":  0.29550339999999997,
+    "metrics":  {
+                    "g_rev":  {
+                                  "lo":  0.15,
+                                  "hi":  0.25,
+                                  "anchor":  "5-year revenue CAGR: Software (System \u0026 Application) 19.56% (309 firms), Software (Internet) 29.18% (29 firms), Jan 2026",
+                                  "method":  "from-average",
+                                  "why_en":  "Revenue-weighted, the blend is close to the System \u0026 Application figure of about 20%, so lo = 20% − 5 points and hi = 20% + 5 points.",
+                                  "why_th":  "เมื่อถ่วงน้ำหนักตามรายได้ ค่าเฉลี่ยผสมใกล้เคียงกลุ่ม System \u0026 Application ที่ราว 20% จึงตั้ง lo = 20% − 5 จุด และ hi = 20% + 5 จุด",
+                                  "sources":  [
+                                                  {
+                                                      "title":  "Historical Growth Rates in Earnings and Revenues by Industry (US)",
+                                                      "publisher":  "Aswath Damodaran, NYU Stern",
+                                                      "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histgr.html",
+                                                      "date":  "January 2026"
+                                                  }
+                                              ]
+                              },
+                    "g_gp":  {
+                                 "lo":  0.15,
+                                 "hi":  0.25,
+                                 "anchor":  "No gross-profit growth series exists; proxy is 5-year revenue CAGR, Software (System \u0026 Application) 19.56% (Jan 2026), with the gross margin steady at 71.72%",
+                                 "method":  "from-average",
+                                 "why_en":  "Damodaran publishes no gross-profit growth, but software gross margins are high and stable (about 72%), so gross profit grows about as fast as revenue and the revenue cut-offs of about 20% ± 5 points are reused.",
+                                 "why_th":  "Damodaran ไม่มีข้อมูลการเติบโตของกำไรขั้นต้น แต่อัตรากำไรขั้นต้นของซอฟต์แวร์สูงและคงที่ (ราว 72%) กำไรขั้นต้นจึงโตใกล้เคียงรายได้ และใช้เกณฑ์เดียวกับรายได้คือ ราว 20% ± 5 จุด",
+                                 "sources":  [
+                                                 {
+                                                     "title":  "Historical Growth Rates in Earnings and Revenues by Industry (US)",
+                                                     "publisher":  "Aswath Damodaran, NYU Stern",
+                                                     "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histgr.html",
+                                                     "date":  "January 2026"
+                                                 },
+                                                 {
+                                                     "title":  "Operating and Net Margins by Industry (US)",
+                                                     "publisher":  "Aswath Damodaran, NYU Stern",
+                                                     "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html",
+                                                     "date":  "January 2026"
+                                                 }
+                                             ]
+                             },
+                    "q_gpa":  {
+                                  "lo":  0.25,
+                                  "hi":  0.55,
+                                  "anchor":  "Novy-Marx (2013) defines gross profit / total assets as the quality measure (the paper\u0027s table values could not be opened); Damodaran Software (System \u0026 Application) gross margin 71.72% and sales / invested capital 1.54 (Jan 2026)",
+                                  "method":  "academic",
+                                  "why_en":  "No published industry distribution of gross profit / assets could be read, so the cut-offs are reasoned: a 72% gross margin times an asset turnover of roughly 0.35–0.8 (total assets carry large cash and goodwill beyond the 1.54× invested-capital turnover) gives about 0.25–0.55.",
+                                  "why_th":  "ไม่พบการกระจายตัวของกำไรขั้นต้นต่อสินทรัพย์รวมรายอุตสาหกรรมที่เปิดอ่านได้ จึงตั้งเกณฑ์โดยการให้เหตุผล: อัตรากำไรขั้นต้น 72% คูณการหมุนของสินทรัพย์รวมราว 0.35–0.8 เท่า (สินทรัพย์รวมมีเงินสดและค่าความนิยมจำนวนมาก นอกเหนือจากเงินทุนที่ลงไปซึ่งหมุน 1.54 เท่า) ได้ราว 0.25–0.55",
+                                  "sources":  [
+                                                  {
+                                                      "title":  "The Other Side of Value: The Gross Profitability Premium (NBER w15940; JFE 108(1), 2013)",
+                                                      "publisher":  "Robert Novy-Marx, Journal of Financial Economics / NBER",
+                                                      "url":  "https://www.nber.org/papers/w15940",
+                                                      "date":  "2013"
+                                                  },
+                                                  {
+                                                      "title":  "Operating and Net Margins by Industry (US)",
+                                                      "publisher":  "Aswath Damodaran, NYU Stern",
+                                                      "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html",
+                                                      "date":  "January 2026"
+                                                  }
+                                              ]
+                              },
+                    "q_om":  {
+                                 "lo":  0.15,
+                                 "hi":  0.45,
+                                 "anchor":  "Pre-tax unadjusted operating margin: Software (System \u0026 Application) 32.98% (309 firms), Software (Internet) 3.69% (29 firms), Jan 2026",
+                                 "method":  "from-average",
+                                 "why_en":  "The revenue-weighted blend, dominated by System \u0026 Application, is about 30%, so lo = 0.5 × 30% and hi = 1.5 × 30%.",
+                                 "why_th":  "ค่าเฉลี่ยผสมถ่วงน้ำหนักตามรายได้ ซึ่งกลุ่ม System \u0026 Application มีน้ำหนักมาก อยู่ที่ราว 30% จึงตั้ง lo = 0.5 × 30% และ hi = 1.5 × 30%",
+                                 "sources":  [
+                                                 {
+                                                     "title":  "Operating and Net Margins by Industry (US)",
+                                                     "publisher":  "Aswath Damodaran, NYU Stern",
+                                                     "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html",
+                                                     "date":  "January 2026"
+                                                 }
+                                             ]
+                             },
+                    "q_fcfm":  {
+                                   "lo":  0.12,
+                                   "hi":  0.35,
+                                   "anchor":  "Software (System \u0026 Application), Jan 2026: EBITDA/sales 35.93%; capex $113.1bn on sales of about $1.09tn (sales / invested capital 1.54 × book capital $707.7bn), so capex is about 10% of sales",
+                                   "method":  "from-average",
+                                   "why_en":  "No direct FCF-margin figure is published; EBITDA of about 36%, less about 2–3 points of cash tax and about 10% capex, gives an average near 23%, so lo ≈ 0.5 × 23% and hi ≈ 1.5 × 23%.",
+                                   "why_th":  "ไม่มีการเผยแพร่อัตรากระแสเงินสดอิสระโดยตรง จึงประมาณจาก EBITDA ราว 36% หักภาษีจ่ายจริงราว 2–3 จุด และรายจ่ายลงทุนราว 10% ได้ค่าเฉลี่ยราว 23% แล้วตั้ง lo ≈ 0.5 × 23% และ hi ≈ 1.5 × 23%",
+                                   "sources":  [
+                                                   {
+                                                       "title":  "Operating and Net Margins by Industry (US)",
+                                                       "publisher":  "Aswath Damodaran, NYU Stern",
+                                                       "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html",
+                                                       "date":  "January 2026"
+                                                   },
+                                                   {
+                                                       "title":  "Capital Expenditures by Industry (US)",
+                                                       "publisher":  "Aswath Damodaran, NYU Stern",
+                                                       "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/capex.html",
+                                                       "date":  "January 2026"
+                                                   },
+                                                   {
+                                                       "title":  "EVA by Industry (US)",
+                                                       "publisher":  "Aswath Damodaran, NYU Stern",
+                                                       "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/EVA.html",
+                                                       "date":  "January 2026"
+                                                   }
+                                               ]
+                               },
+                    "q_roa":  {
+                                  "lo":  0.07,
+                                  "hi":  0.2,
+                                  "anchor":  "Software (System \u0026 Application), Jan 2026: ROE 29.62%, net margin 25.49%, after-tax ROC 29.32%; Software (Internet) ROE -1.47%",
+                                  "method":  "from-average",
+                                  "why_en":  "Damodaran gives no ROA, but a 29.6% ROE with assets about twice equity (deferred revenue and debt) implies an ROA of about 14–15%, so lo ≈ 0.5 × 14% and hi ≈ 1.5 × 14%, rounded.",
+                                  "why_th":  "Damodaran ไม่มี ROA โดยตรง แต่ ROE 29.6% เมื่อสินทรัพย์รวมราว 2 เท่าของส่วนของผู้ถือหุ้น (จากรายได้รับล่วงหน้าและหนี้สิน) บ่งชี้ ROA ราว 14–15% จึงตั้ง lo ≈ 0.5 × 14% และ hi ≈ 1.5 × 14% แล้วปัดเศษ",
+                                  "sources":  [
+                                                  {
+                                                      "title":  "Return on Equity by Industry (US)",
+                                                      "publisher":  "Aswath Damodaran, NYU Stern",
+                                                      "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html",
+                                                      "date":  "January 2026"
+                                                  },
+                                                  {
+                                                      "title":  "EVA by Industry (US)",
+                                                      "publisher":  "Aswath Damodaran, NYU Stern",
+                                                      "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/EVA.html",
+                                                      "date":  "January 2026"
+                                                  }
+                                              ]
+                              },
+                    "q_de":  {
+                                 "lo":  0.3,
+                                 "hi":  0.8,
+                                 "anchor":  "Book debt-to-capital: Software (System \u0026 Application) 34.14% (309 firms), Jan 2026, which equals book D/E ≈ 0.52× (Software (Internet) 59.87%)",
+                                 "method":  "from-average",
+                                 "why_en":  "A book debt-to-capital ratio of 34.14% converts to a D/E of about 0.52×, so lo ≈ 0.5 × 0.52 and hi ≈ 1.5 × 0.52, rounded to 0.3× and 0.8×.",
+                                 "why_th":  "อัตราหนี้สินต่อเงินทุนตามบัญชี 34.14% แปลงเป็น D/E ได้ราว 0.52 เท่า จึงตั้ง lo ≈ 0.5 × 0.52 และ hi ≈ 1.5 × 0.52 แล้วปัดเป็น 0.3 และ 0.8 เท่า",
+                                 "sources":  [
+                                                 {
+                                                     "title":  "Debt Fundamentals by Industry (US)",
+                                                     "publisher":  "Aswath Damodaran, NYU Stern",
+                                                     "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html",
+                                                     "date":  "January 2026"
+                                                 }
+                                             ]
+                             }
+                }
+}

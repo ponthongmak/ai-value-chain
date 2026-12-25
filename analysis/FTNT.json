@@ -2,85 +2,47 @@
     "ticker":  "FTNT",
     "name":  "Fortinet",
     "symbol":  "NASDAQ:FTNT",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T10:01:52Z",
+    "generatedAt":  "2026-12-25T14:47:31Z",
     "costUsd":  null,
+    "durationSec":  94,
+    "tokens":  null,
     "stance":  "bullish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NASDAQ:FTNT",
                        "yahoo":  "FTNT",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:59:33Z",
-                       "price":  171.39,
-                       "open":  179.23,
-                       "high":  181.12,
-                       "low":  170.49,
-                       "volume":  6165300,
-                       "avgVolume20":  5886605,
-                       "changePct":  -2.51,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T14:46:00Z",
+                       "price":  202.14,
+                       "open":  200.54,
+                       "high":  204.5,
+                       "low":  199.89,
+                       "volume":  2230100,
+                       "avgVolume20":  6503530,
+                       "changePct":  1.37,
                        "historyDays":  501,
-                       "ema50":  153.41,
-                       "ema100":  152.03,
-                       "ema200":  140.2,
+                       "ema50":  164.27,
+                       "ema100":  158.13,
+                       "ema200":  144.52,
                        "bb":  {
-                                  "upper":  185.44,
-                                  "middle":  145.56,
-                                  "lower":  105.68
+                                  "upper":  209.67,
+                                  "middle":  173.51,
+                                  "lower":  137.35
                               },
                        "macd":  {
-                                    "macd":  7.92,
-                                    "signal":  2.41,
-                                    "hist":  5.52
+                                    "macd":  13.33,
+                                    "signal":  10.24,
+                                    "hist":  3.09
                                 },
-                       "rsi14":  60.9,
-                       "high52w":  197.13,
+                       "rsi14":  73.01,
+                       "high52w":  204.5,
                        "low52w":  73.55,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         148
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         145.28
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         149.93
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         151.35
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         155.42
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         153.62
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         158.98
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         156.25
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         162.35
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         158.67
-                                     ],
                                      [
                                          "2026-07-08",
                                          156.71
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          171.39
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         173.11
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         168.37
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         171.6
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         174.13
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         179.48
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         189.82
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         195.13
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         196.73
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         199.41
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         202.14
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          123.28,
-                                          124.14,
-                                          125.15,
-                                          126.18,
-                                          127.33,
-                                          128.36,
-                                          129.56,
-                                          130.61,
-                                          131.85,
-                                          132.9,
                                           133.84,
                                           135.01,
                                           135.89,
@@ -642,111 +634,113 @@
                                           150.39,
                                           151.73,
                                           152.67,
-                                          153.41
+                                          153.41,
+                                          154.18,
+                                          154.74,
+                                          155.4,
+                                          156.13,
+                                          157.05,
+                                          158.33,
+                                          159.78,
+                                          161.23,
+                                          162.72,
+                                          164.27
                                       ]
                    },
     "en":  {
-               "caution":  "Two near-term risks warrant restraint. First, recurring critical flaws like December 9\u0027s actively exploited FortiManager vulnerability (CVE-2026-147577) could eventually erode enterprise trust if patching fatigue sets in. Second, after surging from its $73.55 52-week low to $171.39, FTNT trades at a rich multiple above 45x forward earnings while services growth (+13% in Q3) lags the hardware spike (+37%). If the firewall refresh moderates before subscriptions accelerate, valuation compression could be sharp.",
+               "caution":  "At USD 202.14, Fortinet trades well above Wall Street\u0027s average 12-month consensus target (about USD 155) and carries a rich forward P/E near 54x, leaving little margin for error if Q4 2026 billings or product growth cool. Recurring critical security advisories—most notably CVE-2026-147577 on December 9, 2026, patched under an emergency CISA deadline—also create reputational and execution risk for an enterprise security vendor.",
                "cons":  [
-                            "Actively exploited critical FortiManager flaw (CVE-2026-147577, CVSS 9.6) disclosed December 9, 2026 adds reputational risk.",
-                            "Service revenue grew 13% YoY in Q3 2026, lagging the 37% product surge and raising post-refresh durability questions.",
-                            "Valuation above 45x forward earnings leaves slim margin for error, keeping Wall Street consensus around Hold.",
-                            "Direct AI revenue remains small compared with core AI-compute infrastructure peers."
+                            "Valuation is stretched near 66x trailing P/E and 54x forward P/E, trading roughly 30% above the ~USD 155 average analyst target.",
+                            "Critical FortiManager/FortiAnalyzer flaw CVE-2026-147577 (CVSS 9.6) was actively exploited in December 2026, triggering a CISA federal patch deadline.",
+                            "RSI 14 at 73.01 flags overbought conditions near the upper Bollinger Band (USD 209.67) on thin Christmas Eve volume.",
+                            "Service revenue grew 13% YoY in Q3 2026, lagging the 37% product surge and showing slower subscription conversion so far.",
+                            "Wall Street consensus remains Hold (29 of 44 analysts) despite selective bullish target hikes in December 2026."
                         ],
-               "fundamental":  "Fortinet sits at the network-security layer of the AI value chain rather than core compute, using proprietary ASIC security chips to deliver lower-cost, higher-throughput firewalls alongside FortiGuard subscriptions and Unified SASE. Q3 2026 results (October 28, 2026) confirmed strong execution: revenue rose 20% YoY to $2.08 billion, product revenue surged 37% to $765 million, billings jumped 29% to $2.34 billion, and non-GAAP operating margin hit a Q3 record of 38% with $865 million in free cash flow. Management raised FY2026 guidance a third time to $8.125–$8.215 billion in revenue and $9.568–$9.718 billion in billings. At the Barclays conference on December 9, 2026, leadership noted Unified SASE grew over 30% YoY for three straight quarters and pricing discipline offset memory-cost inflation.",
-               "headline":  "Bullish uptrend meets FortiManager flaw pullback after PQC-fueled rally",
+               "fundamental":  "Fortinet designs custom security ASICs that deliver high firewall throughput at lower hardware cost than general-purpose rivals, supporting software-like profitability (~80% gross margin, 38% non-GAAP operating margin). In Q3 2026 (reported October 28, 2026), total revenue rose 20% YoY to USD 2.08 billion, billings jumped 29% to USD 2.34 billion, and free cash flow reached USD 865 million. Product revenue accelerated 37% YoY to USD 765 million on hardware refreshes and data-center/AI infrastructure builds, while service revenue rose 13% to USD 1.31 billion. Management raised FY2026 guidance for the third straight quarter to USD 8.125–8.215 billion in revenue and USD 9.568–9.718 billion in billings. Rather than pure AI silicon, Fortinet acts as an enterprise AI-security layer via FortiAIGate, FortiGuard Inline AI Security, and the new FortiAgent workspace.",
+               "headline":  "FTNT hits 52-week high on AI launches, strong Q3, despite overbought valuation",
                "news":  [
-                            "On December 9–10, 2026, Fortinet disclosed 17 vulnerabilities, including actively exploited CVE-2026-147577 (CVSS 9.6) in FortiManager and FortiAnalyzer, which CISA added to its Known Exploited Vulnerabilities catalog.",
-                            "At the Barclays Global Technology Conference on December 9, 2026, CEO Ken Xie and CFO Christiane Ohlgart highlighted five years of shipping post-quantum-ready firewalls, claiming custom ASICs run quantum-safe encryption 10–100x more efficiently than software rivals.",
-                            "Wall Street updated targets after the late-November/early-December rally: Truist lifted its target to $200 (Buy) on December 10, while Wedbush raised to $170 (Neutral) and Mizuho to $140 (Underperform) on December 8.",
-                            "In Q3 2026 results reported October 28, 2026, Fortinet beat estimates with $2.08 billion revenue (+20% YoY) and $0.91 non-GAAP EPS, raised FY2026 guidance, and added $1.2 billion to share buybacks."
+                            "On December 17, 2026, Fortinet launched FortiAgent, an agentic AI workspace that unifies network and security operations with human-approved actions across FortiOS 7.4+ environments including FortiGate and FortiAnalyzer.",
+                            "On December 9, 2026, Fortinet disclosed critical vulnerability CVE-2026-147577 (CVSS 9.6) affecting FortiManager and FortiAnalyzer under active exploitation; CISA added it to its KEV catalog on December 10 with a December 13 federal patch deadline.",
+                            "In December 2026, Scotiabank upgraded FTNT to Sector Outperform with a USD 240 target (Dec 4), while TD Cowen lifted its target to USD 225 (Dec 21), Truist to USD 200 (Dec 10), and Wells Fargo kept Sell while raising its target to USD 145 (Dec 18).",
+                            "On December 9, 2026, CEO Ken Xie and CFO Christiane Ohlgart presented at the Barclays Global Technology Conference, highlighting enterprise network security demand, post-quantum cryptography readiness, and AI-driven threats.",
+                            "Following Q3 2026 results on October 28, 2026 (revenue USD 2.08B, +20% YoY; billings USD 2.34B, +29% YoY), Fortinet raised full-year 2026 revenue and billings guidance for a third consecutive quarter."
                         ],
-               "opportunity":  "For long-term AI-infrastructure holders, Fortinet offers profitable, cash-generative exposure to rising enterprise network complexity rather than GPU capex cycles. AI-automated attacks, internal network segmentation, and NSA-backed post-quantum cryptography transitions all demand heavier packet inspection—playing directly into Fortinet\u0027s custom ASIC efficiency edge. With COVID-era firewalls aging into a 2027 refresh window, Unified SASE compounding above 30% YoY, and $2 billion in remaining buyback authorization, the hardware cycle could seed years of higher-margin subscription renewals.",
-               "opportunityCheck":  "The page\u0027s overall AI-opportunity framing looks sensible: Fortinet is an indirect AI beneficiary, not a direct data-center compute bottleneck, so keeping AI revenue exposure and bottleneck power modest fits reality. However, optionality could be nudged higher. Management\u0027s December 9 Barclays commentary showed how custom ASICs create a credible 2027 upgrade cycle across AI-driven network segmentation and post-quantum encryption, alongside \u003e30% Unified SASE growth. Meanwhile, competitive position should not move higher while recurring critical CVEs like CVE-2026-147577 test enterprise confidence against Palo Alto Networks and CrowdStrike.",
+               "opportunity":  "Long-term upside rests on converting the 37% product-revenue rebound and 29% billings growth into recurring FortiGuard security subscriptions over 2027. If FortiAgent, FortiGuard Inline AI Security, and the Equinix Distributed AI Hub integration drive higher attach rates across Fortinet\u0027s installed base, AI-linked revenue mix could expand steadily while sustaining high-30s non-GAAP operating margins.",
+               "opportunityCheck":  "AI revenue exposure looks slightly understated because Q3 2026 product revenue jumped 37% YoY alongside data-center and AI infrastructure deployments, plus new FortiGuard Inline AI Security and Equinix Distributed AI Hub integrations. Optionality also warrants a modest upward nudge after the December 17, 2026 launch of FortiAgent, which opens a software upsell path across FortiOS 7.4+ customers. Market growth and competitive position remain well calibrated, while bottleneck and pricing power should stay restrained given intense competition from Palo Alto Networks and Cloudflare plus recurring software-vulnerability headwinds.",
                "pros":  [
-                            "Q3 2026 revenue jumped 20% YoY to $2.08B with product revenue up 37% and record 38% non-GAAP operating margin.",
-                            "Management raised FY2026 revenue guidance to $8.125B–$8.215B and billings to $9.568B–$9.718B on October 28, 2026.",
-                            "Custom ASIC chips deliver 10–100x efficiency gains for post-quantum encryption, positioning 2027 as a major upgrade cycle.",
-                            "Unified SASE grew over 30% YoY for three straight quarters, broadening recurring cloud-security demand."
+                            "Q3 2026 revenue grew 20% YoY to USD 2.08B with product sales surging 37% and billings up 29%, prompting a third straight FY2026 guidance raise.",
+                            "FortiAgent launched on December 17, 2026, expanding Fortinet\u0027s agentic AI upsell opportunity across FortiGate, FortiSwitch, and FortiAnalyzer installations.",
+                            "Scotiabank upgraded FTNT to Sector Outperform (USD 240 target, Dec 4) and TD Cowen raised its target to USD 225 (Dec 21).",
+                            "Custom security chips sustain industry-leading profitability with a 38% non-GAAP operating margin and USD 865M Q3 free cash flow."
                         ],
                "risks":  [
-                             "Reputational and churn risk from repeated critical CVEs (such as actively exploited CVE-2026-147577 in FortiManager).",
-                             "Cyclical hardware slowdown once the current firewall refresh wave peaks if subscription growth stays near 13%.",
-                             "Valuation sensitivity above 45x forward earnings if Q4 2026 or 2027 billings decelerate.",
-                             "Intense platform competition from Palo Alto Networks, CrowdStrike, and Zscaler in SASE and AI security."
+                             "Valuation compression if Q4 2026 earnings (expected Feb 4, 2027) or FY2027 guidance miss high market expectations around 54x forward P/E.",
+                             "Continued zero-day or critical vulnerabilities in FortiManager/FortiAnalyzer eroding enterprise and government trust.",
+                             "Slower-than-expected conversion of hardware refresh billings into higher-margin recurring service subscriptions.",
+                             "Competitive pressure in SASE and cloud-native AI security from Palo Alto Networks, Cloudflare, and Zscaler."
                          ],
-               "summary":  "Fortinet (FTNT) closed at $171.39 on December 10, 2026, down 2.51% after fading from a $181.12 intraday high. The rally into early December rode NSA post-quantum cryptography catalysts, Barclays conference optimism on December 9, and strong Q3 2026 results ($2.08B revenue, +20% YoY), while the Dec 10 pullback followed disclosure of an actively exploited FortiManager flaw (CVE-2026-147577). The custom-ASIC moat remains intact and technicals stay bullish, though valuation above 45x forward earnings and recurring security advisories call for patience.",
-               "technical":  "FTNT\u0027s technical structure remains bullish despite the December 10, 2026 pullback to $171.39 (-2.51%). Price sits cleanly above all three Exponential Moving Averages (EMA—weighted trend lines that track recent price direction), which are stacked in bullish order: EMA 50 at $153.41, EMA 100 at $152.03, and EMA 200 at $140.20. Momentum confirms the uptrend: MACD (12/26/9, a trend-momentum indicator) stands at 7.92, well above its 2.41 signal line with a +5.52 positive histogram, while RSI 14 (a 0–100 momentum gauge; above 70 is overbought) reads 60.9—firmly bullish without extreme overheating. Within Bollinger Bands (20/2, a volatility envelope around the 20-day average), price sits in the upper half between the $145.56 midline and $185.44 upper band; wide bands ($105.68–$185.44) reflect sharp recent swings. Trading near the top quarter of its $73.55–$197.13 52-week range, FTNT faded from $181.12 on 6.17M shares versus a 5.89M 20-day average—modest profit-taking on CVE news. Key resistance lies at $185.44 and $197.13; support clusters at $152–$153.41 (EMA 50/100) and $140.20 (EMA 200)."
+               "summary":  "Fortinet closed at USD 202.14 on December 24, 2026, just below its 52-week high of USD 204.50, powered by the December 17 FortiAgent AI-operations launch, bullish December target hikes (Scotiabank to USD 240, TD Cowen to USD 225), and momentum from Q3 2026 results (revenue USD 2.08B, +20% YoY). Technical momentum is strongly bullish, though RSI 14 at 73.01 signals overbought conditions on thin holiday volume. Long-term fundamentals stay intact on custom-chip margins, while valuation (~54x forward P/E) and the actively exploited December 9 CVE-2026-147577 flaw warrant caution.",
+               "technical":  "Fortinet is in a clear uptrend across all tracked moving averages (EMAs, which smooth price trends over 50, 100, and 200 trading days): price at USD 202.14 sits 23.1% above EMA 50 (USD 164.27), 27.8% above EMA 100 (USD 158.13), and 39.9% above EMA 200 (USD 144.52), with the lines stacked in bullish order. Momentum is strong: MACD (12/26/9, a trend-following gauge comparing fast and slow averages) sits at 13.33 above its 10.24 signal line, leaving a positive +3.09 histogram. However, RSI 14 (a 0–100 momentum gauge where over 70 indicates overbought conditions) reached 73.01, warning of short-term stretching. Within the Bollinger Bands (20/2, a volatility envelope around the 20-day mean), price trades near the USD 209.67 upper band versus the USD 173.51 middle and USD 137.35 lower bands, and sits at 98% of its 52-week range (USD 73.55–204.50). Volume on December 24 was 2.23M shares—34% of the 6.50M 20-day average—reflecting thin Christmas Eve trading that does not yet confirm a high-conviction breakout. Immediate resistance is USD 204.50–209.67; key supports sit at USD 173.51, USD 164.27, and USD 144.52."
            },
     "th":  {
-               "caution":  "มีสองประเด็นที่ควรระวังในระยะสั้น ประการแรก ช่องโหว่ร้ายแรงที่เกิดซ้ำอย่าง CVE-2026-147577 ใน FortiManager เมื่อวันที่ 9 ธ.ค. 2026 อาจบั่นทอนความเชื่อมั่นลูกค้าองค์กรหากต้องแพตช์ฉุกเฉินบ่อยครั้ง ประการที่สอง หลังราคาพุ่งจากจุดต่ำสุด 52 สัปดาห์ที่ $73.55 มาอยู่ที่ $171.39 หุ้นซื้อขายที่ระดับ P/E ล่วงหน้าสูงกว่า 45 เท่า ขณะที่รายได้บริการ Q3 โต 13% ช้ากว่าฮาร์ดแวร์ที่พุ่ง 37% หากวัฏจักรอัปเกรดชะลอลงก่อนรายได้บริการเร่งตัว อาจเกิดแรงปรับลดมูลค่าได้แรง",
+               "caution":  "ที่ราคา USD 202.14 หุ้น FTNT ซื้อขายสูงกว่าราคาเป้าหมายเฉลี่ย 12 เดือนของนักวิเคราะห์ (ราว USD 155) อย่างมีนัยสำคัญ และมีค่า Forward P/E ราว 54 เท่า ทำให้เหลือส่วนเผื่อความปลอดภัยน้อยหากยอด Billings หรือยอดขายผลิตภัณฑ์ไตรมาส 4 ปี 2026 ชะลอลง นอกจากนี้ ช่องโหว่ความปลอดภัยระดับวิกฤตที่เกิดซ้ำ โดยเฉพาะ CVE-2026-147577 วันที่ 9 ธ.ค. 2026 ซึ่ง CISA สั่งเร่งแพตช์ฉุกเฉิน ยังเป็นความเสี่ยงต่อความเชื่อมั่นของลูกค้าองค์กรและภาครัฐ",
                "cons":  [
-                            "ช่องโหว่วิกฤต CVE-2026-147577 (CVSS 9.6) ใน FortiManager ที่ถูกโจมตีจริงเมื่อ 9 ธ.ค. 2026 เพิ่มความเสี่ยงด้านชื่อเสียง",
-                            "รายได้บริการ Q3 2026 โต 13% YoY ช้ากว่าฮาร์ดแวร์ที่พุ่ง 37% ทำให้ตลาดจับตาความยั่งยืนหลังรอบรีเฟรช",
-                            "ระดับมูลค่าหุ้นสูงกว่า 45x forward P/E เหลือส่วนเผื่อความปลอดภัยน้อย ทำให้นักวิเคราะห์ส่วนใหญ่คงมุมมอง Hold",
-                            "รายได้จาก AI โดยตรงยังมีสัดส่วนเล็กเมื่อเทียบกับหุ้นโครงสร้างพื้นฐานประมวลผล AI โดยตรง"
+                            "มูลค่าหุ้นตึงตัวที่ Trailing P/E ราว 66 เท่า และ Forward P/E ราว 54 เท่า สูงกว่าราคาเป้าหมายเฉลี่ยราว USD 155 ประมาณ 30%",
+                            "ช่องโหว่วิกฤต CVE-2026-147577 (CVSS 9.6) ใน FortiManager/FortiAnalyzer ถูกโจมตีจริงในเดือน ธ.ค. 2026 จน CISA ต้องกำหนดเส้นตายแพตช์ด่วน",
+                            "RSI 14 อยู่ที่ 73.01 สะท้อนภาวะซื้อมากเกินไปใกล้ขอบบน Bollinger Band (USD 209.67) บนปริมาณซื้อขายวันก่อนคริสต์มาสที่เบาบาง",
+                            "รายได้บริการไตรมาส 3 ปี 2026 โต 13% YoY ตามหลังรายได้ผลิตภัณฑ์ที่โต 37% แสดงถึงการเปลี่ยนผ่านสู่รายได้ประจำที่ยังค่อยเป็นค่อยไป",
+                            "ฉันทามตินักวิเคราะห์วอลล์สตรีทยังคงอยู่ที่ระดับ Hold (29 จาก 44 ราย) แม้มีหลายโบรกเกอร์ปรับเป้าราคาขึ้นในเดือน ธ.ค. 2026"
                         ],
-               "fundamental":  "Fortinet อยู่ในชั้นความมั่นคงปลอดภัยเครือข่ายของห่วงโซ่มูลค่า AI มากกว่าฝั่งชิปประมวลผล โดยใช้ชิป ASIC เฉพาะทางที่พัฒนาเองเพื่อทำไฟร์วอลล์ต้นทุนต่ำแต่ประสิทธิภาพสูง ควบคู่บริการสมัครสมาชิก FortiGuard และ Unified SASE งบ Q3 2026 (28 ต.ค. 2026) แข็งแกร่งมาก รายได้รวมโต 20% YoY แตะ $2.08 พันล้าน รายได้ผลิตภัณฑ์พุ่ง 37% เป็น $765 ล้าน ยอด Billings โต 29% เป็น $2.34 พันล้าน อัตรากำไรจากการดำเนินงาน Non-GAAP ทำสถิติ Q3 สูงสุดที่ 38% พร้อมกระแสเงินสดอิสระ $865 ล้าน ผู้บริหารปรับเพิ่มเป้าปี FY2026 เป็นครั้งที่สาม และในงาน Barclays วันที่ 9 ธ.ค. 2026 ย้ำว่า Unified SASE โตเกิน 30% YoY ต่อเนื่องสามไตรมาส รวมถึงการบริหารราคาช่วยชดเชยต้นทุนหน่วยความจำได้ดี",
-               "headline":  "แนวโน้มขาขึ้นสะดุดข่าวช่องโหว่ FortiManager หลังพุ่งรับกระแส PQC",
+               "fundamental":  "Fortinet ออกแบบชิปความปลอดภัยเฉพาะทาง (ASIC) ของตนเอง ทำให้ไฟร์วอลล์มีประสิทธิภาพสูงในต้นทุนฮาร์ดแวร์ที่ต่ำกว่าคู่แข่งที่ใช้ชิปทั่วไป หนุนความสามารถในการทำกำไรระดับสูง (อัตรากำไรขั้นต้น ~80% และอัตรากำไรจากการดำเนินงาน non-GAAP 38%) ในไตรมาส 3 ปี 2026 (ประกาศ 28 ต.ค. 2026) รายได้รวมโต 20% YoY เป็น USD 2.08 พันล้าน ยอด Billings พุ่ง 29% เป็น USD 2.34 พันล้าน และกระแสเงินสดอิสระอยู่ที่ USD 865 ล้าน โดยรายได้ผลิตภัณฑ์เร่งตัว 37% YoY เป็น USD 765 ล้าน จากรอบเปลี่ยนอุปกรณ์และการขยายโครงสร้างพื้นฐานดาต้าเซ็นเตอร์/AI ขณะที่รายได้บริการโต 13% เป็น USD 1.31 พันล้าน ผู้บริหารปรับเพิ่มคาดการณ์ทั้งปี 2026 เป็นครั้งที่ 3 ติดต่อกันสู่รายได้ USD 8.125–8.215 พันล้าน และ Billings USD 9.568–9.718 พันล้าน โดยวางตัวเป็นชั้นความปลอดภัยของ AI ระดับองค์กรผ่าน FortiAIGate, FortiGuard Inline AI Security และ FortiAgent",
+               "headline":  "FTNT ทำจุดสูงสุดรอบ 52 สัปดาห์รับข่าว AI และงบไตรมาส 3 แต่มูลค่าตึงตัว",
                "news":  [
-                            "วันที่ 9–10 ธ.ค. 2026 Fortinet เปิดเผยและออกแพตช์ช่องโหว่ 17 รายการ นำโดย CVE-2026-147577 (CVSS 9.6) ใน FortiManager และ FortiAnalyzer ที่ถูกโจมตีจริงและถูก CISA บรรจุในรายชื่อ KEV",
-                            "ในงาน Barclays Global Technology Conference วันที่ 9 ธ.ค. 2026 CEO Ken Xie และ CFO Christiane Ohlgart ย้ำว่าบริษัทส่งมอบไฟร์วอลล์รองรับ Post-Quantum (PQC) มาราว 5 ปีแล้ว โดยชิป ASIC ให้ประสิทธิภาพสูงกว่าซอฟต์แวร์คู่แข่ง 10–100 เท่า",
-                            "นักวิเคราะห์ปรับเป้าตามราคาหุ้นที่พุ่งแรง: Truist ปรับเป้าเป็น $200 (Buy) วันที่ 10 ธ.ค. ขณะที่วันที่ 8 ธ.ค. Wedbush ปรับเป็น $170 (Neutral) และ Mizuho ปรับเป็น $140 (Underperform)",
-                            "งบ Q3 2026 วันที่ 28 ต.ค. 2026 ออกมาดีกว่าคาดด้วยรายได้ $2.08 พันล้าน (+20% YoY) และ Non-GAAP EPS $0.91 พร้อมปรับเพิ่มเป้าทั้งปีและเพิ่มวงเงินซื้อหุ้นคืนอีก $1.2 พันล้าน"
+                            "วันที่ 17 ธ.ค. 2026 Fortinet เปิดตัว FortiAgent พื้นที่ทำงาน AI แบบเอเจนต์ที่รวมงานเครือข่ายและความปลอดภัยไว้ด้วยกัน โดยต้องมีมนุษย์อนุมัติก่อนปรับค่า รองรับระบบ FortiOS 7.4 ขึ้นไป เช่น FortiGate และ FortiAnalyzer",
+                            "วันที่ 9 ธ.ค. 2026 Fortinet แจ้งเตือนช่องโหว่วิกฤต CVE-2026-147577 (CVSS 9.6) ใน FortiManager และ FortiAnalyzer ที่ถูกโจมตีจริง ทำให้ CISA เพิ่มเข้าบัญชี KEV วันที่ 10 ธ.ค. และกำหนดเส้นตายให้หน่วยงานรัฐแก้ไขภายใน 13 ธ.ค. 2026",
+                            "ในเดือน ธ.ค. 2026 Scotiabank ปรับคำแนะนำ FTNT เป็น Sector Outperform เป้าหมาย USD 240 (4 ธ.ค.), TD Cowen ปรับเป้าเป็น USD 225 (21 ธ.ค.), Truist ปรับเป็น USD 200 (10 ธ.ค.) ส่วน Wells Fargo คงคำแนะนำ Sell แต่ปรับเป้าขึ้นเป็น USD 145 (18 ธ.ค.)",
+                            "วันที่ 9 ธ.ค. 2026 CEO Ken Xie และ CFO Christiane Ohlgart ร่วมนำเสนอในงาน Barclays Global Technology Conference เน้นความต้องการด้านความปลอดภัยเครือข่ายองค์กร ความพร้อมด้าน post-quantum cryptography และภัยคุกคามจาก AI",
+                            "หลังประกาศงบไตรมาส 3 ปี 2026 วันที่ 28 ต.ค. 2026 (รายได้ USD 2.08B +20% YoY, Billings USD 2.34B +29% YoY) Fortinet ปรับเพิ่มคาดการณ์รายได้และ Billings ทั้งปี 2026 เป็นไตรมาสที่ 3 ติดต่อกัน"
                         ],
-               "opportunity":  "สำหรับนักลงทุนระยะยาวในธีมโครงสร้างพื้นฐาน AI หุ้น FTNT มอบการเติบโตที่ทำกำไรและสร้างกระแสเงินสดสูงจากความซับซ้อนของเครือข่ายองค์กร โดยไม่ผูกติดวัฏจักรลงทุน GPU โดยตรง การโจมตีอัตโนมัติด้วย AI การแบ่งส่วนเครือข่ายภายใน และการเปลี่ยนผ่านสู่การเข้ารหัส Post-Quantum ตามแนวทาง NSA ล้วนต้องใช้พลังประมวลผลตรวจสอบทราฟฟิกสูงขึ้น ซึ่งเข้าทางชิป ASIC ของ Fortinet โดยตรง ผสานรอบเปลี่ยนไฟร์วอลล์ยุคโควิดในปี 2027, Unified SASE ที่โตเกิน 30% และวงเงินซื้อหุ้นคืนคงเหลือ $2 พันล้าน ช่วยต่อยอดรายได้บริการระยะยาว",
-               "opportunityCheck":  "คะแนนโอกาส AI บนหน้าเว็บสะท้อนภาพรวมได้เหมาะสม เพราะ Fortinet เป็นผู้ได้อานิสงส์ทางอ้อมจาก AI ไม่ใช่คอขวดด้านชิปประมวลผลโดยตรง การให้คะแนนสัดส่วนรายได้ AI และอำนาจต่อรองแบบคอขวดในระดับไม่สูงจึงสมเหตุสมผล อย่างไรก็ตาม ควรพิจารณาขยับคะแนนด้านทางเลือกต่อยอด (optionality) ขึ้นเล็กน้อย จากข้อมูลงาน Barclays วันที่ 9 ธ.ค. ที่ชี้ว่าชิป ASIC สร้างโอกาสวัฏจักรอัปเกรดปี 2027 ทั้งจากการป้องกันภัย AI และ Post-Quantum ควบคู่ SASE ที่โตเกิน 30% ส่วนตำแหน่งทางการตลาดไม่ควรปรับขึ้นตราบใดที่ข่าวช่องโหว่ซ้ำอย่าง CVE-2026-147577 ยังทดสอบความเชื่อมั่นเทียบคู่แข่งอย่าง Palo Alto Networks และ CrowdStrike",
+               "opportunity":  "โอกาสเติบโตระยะยาวอยู่ที่การเปลี่ยนแรงส่งจากรายได้ผลิตภัณฑ์ที่โต 37% และยอด Billings ที่โต 29% ให้กลายเป็นรายได้สมาชิก FortiGuard แบบต่อเนื่องในปี 2027 หาก FortiAgent, FortiGuard Inline AI Security และความร่วมมือกับ Equinix Distributed AI Hub ช่วยเพิ่มอัตราการซื้อบริการเสริมในฐานลูกค้าเดิม สัดส่วนรายได้ที่เชื่อมโยงกับ AI จะขยายตัวได้อย่างต่อเนื่องพร้อมรักษาอัตรากำไรจากการดำเนินงาน non-GAAP ระดับสูงไว้ได้",
+               "opportunityCheck":  "คะแนนด้านการเปิดรับรายได้ AI ดูต่ำไปเล็กน้อย เพราะรายได้ผลิตภัณฑ์ไตรมาส 3 ปี 2026 พุ่ง 37% YoY ส่วนหนึ่งมาจากโครงสร้างพื้นฐานดาต้าเซ็นเตอร์และ AI รวมถึงบริการใหม่อย่าง FortiGuard Inline AI Security และการผสานงานบน Equinix Distributed AI Hub ด้านโอกาสต่อยอด (optionality) ก็สมควรขยับขึ้นเล็กน้อยหลังการเปิดตัว FortiAgent วันที่ 17 ธ.ค. 2026 ที่เปิดช่องทางขายซอฟต์แวร์เพิ่มให้ฐานลูกค้า FortiOS 7.4+ ส่วนคะแนนการเติบโตของตลาดและตำแหน่งแข่งขันเหมาะสมดี ขณะที่อำนาจการตั้งราคาควรอยู่ในระดับจำกัดต่อไป เพราะมีการแข่งขันสูงจาก Palo Alto Networks และ Cloudflare รวมถึงปัญหาช่องโหว่ซอฟต์แวร์ที่เกิดขึ้นซ้ำ",
                "pros":  [
-                            "งบ Q3 2026 รายได้โต 20% YoY แตะ $2.08B โดยรายได้ผลิตภัณฑ์พุ่ง 37% และ Non-GAAP operating margin ทำสถิติ Q3 ที่ 38%",
-                            "ปรับเพิ่มเป้าทั้งปี FY2026 เป็นรายได้ $8.125B–$8.215B และ Billings $9.568B–$9.718B เมื่อ 28 ต.ค. 2026",
-                            "ชิป ASIC เฉพาะทางรองรับการเข้ารหัส Post-Quantum ได้มีประสิทธิภาพกว่าซอฟต์แวร์ 10–100 เท่า หนุนรอบอัปเกรดปี 2027",
-                            "ธุรกิจ Unified SASE เติบโตเกิน 30% YoY ต่อเนื่อง 3 ไตรมาส ขยายฐานรายได้ประจำบนคลาวด์"
+                            "รายได้ไตรมาส 3 ปี 2026 โต 20% YoY เป็น USD 2.08B โดยผลิตภัณฑ์พุ่ง 37% และ Billings โต 29% พร้อมปรับเพิ่มคาดการณ์ทั้งปีครั้งที่ 3 ติดต่อกัน",
+                            "เปิดตัว FortiAgent วันที่ 17 ธ.ค. 2026 ขยายโอกาสขายต่อยอดด้าน agentic AI ในฐานติดตั้ง FortiGate, FortiSwitch และ FortiAnalyzer",
+                            "Scotiabank ปรับคำแนะนำขึ้นเป็น Sector Outperform (เป้า USD 240, 4 ธ.ค.) และ TD Cowen เพิ่มเป้าเป็น USD 225 (21 ธ.ค.)",
+                            "ชิปความปลอดภัยเฉพาะทางช่วยรักษาความสามารถในการทำกำไรโดดเด่น ด้วยอัตรากำไรจากการดำเนินงาน non-GAAP 38% และกระแสเงินสดอิสระ USD 865M ในไตรมาส 3"
                         ],
                "risks":  [
-                             "ความเสี่ยงด้านชื่อเสียงและการย้ายค่ายจากช่องโหว่ระดับวิกฤตที่เกิดซ้ำ เช่น CVE-2026-147577 ใน FortiManager",
-                             "ความเสี่ยงที่ยอดขายฮาร์ดแวร์ชะลอตัวหลังจบรอบรีเฟรชไฟร์วอลล์ หากรายได้บริการยังโตแถว 13%",
-                             "ความเปราะบางของมูลค่าหุ้นที่ระดับสูงกว่า 45x forward P/E หากยอด Billings Q4 2026 หรือปี 2027 ชะลอลง",
-                             "การแข่งขันแพลตฟอร์มที่เข้มข้นจาก Palo Alto Networks, CrowdStrike และ Zscaler ในตลาด SASE และ AI Security"
+                             "ความเสี่ยงที่มูลค่าหุ้นจะปรับลดลง หากงบไตรมาส 4 ปี 2026 (คาดประกาศ 4 ก.พ. 2027) หรือคาดการณ์ปี 2027 ต่ำกว่าความคาดหวังสูงที่ Forward P/E ราว 54 เท่า",
+                             "ช่องโหว่วิกฤตหรือ zero-day ที่เกิดซ้ำใน FortiManager/FortiAnalyzer อาจบั่นทอนความเชื่อมั่นจากลูกค้าองค์กรและภาครัฐ",
+                             "ความเสี่ยงที่การเปลี่ยนยอด Billings จากรอบเปลี่ยนฮาร์ดแวร์เป็นรายได้สมาชิกอัตรากำไรสูงจะช้ากว่าที่ตลาดคาด",
+                             "แรงกดดันการแข่งขันในตลาด SASE และความปลอดภัย AI บนคลาวด์จาก Palo Alto Networks, Cloudflare และ Zscaler"
                          ],
-               "summary":  "Fortinet (FTNT) ปิดที่ $171.39 เมื่อวันที่ 10 ธ.ค. 2026 ลดลง 2.51% หลังอ่อนตัวจากจุดสูงสุดระหว่างวันที่ $181.12 หุ้นพุ่งแรงช่วงปลาย พ.ย.–ต้น ธ.ค. จากแรงหนุนเรื่องการเข้ารหัส Post-Quantum ของ NSA มุมมองเชิงบวกในงาน Barclays วันที่ 9 ธ.ค. และงบ Q3 2026 ที่แข็งแกร่ง (รายได้ $2.08B, +20% YoY) ก่อนถูกขายทำกำไรจากข่าวช่องโหว่ FortiManager ที่ถูกโจมตีจริง (CVE-2026-147577) คูเมืองชิป ASIC ยังคงแข็งแกร่งและกราฟยังเป็นขาขึ้น แต่ราคาหุ้นที่สูงกว่า 45x forward P/E และข่าวช่องโหว่ที่เกิดซ้ำทำให้ควรติดตามอย่างระมัดระวัง",
-               "technical":  "ภาพรวมทางเทคนิคของ FTNT ยังคงเป็นขาขึ้นแม้ย่อตัวลงมาปิดที่ $171.39 (-2.51%) เมื่อวันที่ 10 ธ.ค. 2026 โดยราคายืนเหนือเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA—เส้นแนวโน้มที่ให้น้ำหนักราคาล่าสุด) ทั้งสามเส้นซึ่งเรียงตัวขาขึ้นสมบูรณ์คือ EMA 50 ($153.41), EMA 100 ($152.03) และ EMA 200 ($140.20) ด้านโมเมนตัมยังสนับสนุนขาขึ้น: MACD (12/26/9 ตัววัดแรงส่งแนวโน้ม) อยู่ที่ 7.92 สูงกว่าเส้นสัญญาณ 2.41 โดยมีฮิสโตแกรมเป็นบวก +5.52 ส่วน RSI 14 (ตัววัดแรงซื้อ-ขาย 0–100; เกิน 70 คือซื้อมากเกินไป) อยู่ที่ 60.9 สะท้อนแรงซื้อแข็งแรงแต่ยังไม่ร้อนแรงเกินไป ในกรอบ Bollinger Bands (20/2 แถบวัดความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่ครึ่งบนระหว่างเส้นกลาง $145.56 และขอบบน $185.44 โดยกรอบที่กว้าง ($105.68–$185.44) สะท้อนความผันผวนสูง ราคายังอยู่ช่วงบนของกรอบ 52 สัปดาห์ ($73.55–$197.13) การย่อตัวจาก $181.12 มาพร้อมวอลุ่ม 6.17 ล้านหุ้น สูงกว่าค่าเฉลี่ย 20 วันที่ 5.89 ล้านหุ้นเล็กน้อย แนวต้านสำคัญอยู่ที่ $185.44 และ $197.13 ส่วนแนวรับสำคัญอยู่ที่โซน $152–$153.41 (EMA 50/100) และ $140.20 (EMA 200)"
+               "summary":  "Fortinet ปิดที่ USD 202.14 วันที่ 24 ธ.ค. 2026 ใกล้จุดสูงสุดรอบ 52 สัปดาห์ที่ USD 204.50 รับแรงหนุนจากการเปิดตัว FortiAgent (17 ธ.ค.), การปรับเพิ่มราคาเป้าหมายจากโบรกเกอร์ (Scotiabank USD 240, TD Cowen USD 225) และแรงส่งจากงบไตรมาส 3 ปี 2026 (รายได้ USD 2.08B โต 20% YoY) สัญญาณเทคนิคเป็นขาขึ้นแข็งแกร่ง แต่ RSI 14 ที่ 73.01 เตือนภาวะซื้อมากเกินไปบนวอลุ่มช่วงวันหยุดที่เบาบาง ปัจจัยพื้นฐานระยะยาวยังแข็งแรงด้วยชิป ASIC แต่มูลค่าราว 54x Forward P/E และช่องโหว่วิกฤต CVE-2026-147577 วันที่ 9 ธ.ค. ยังต้องระวัง",
+               "technical":  "Fortinet อยู่ในแนวโน้มขาขึ้นชัดเจนเหนือเส้นค่าเฉลี่ยเคลื่อนที่ทุกเส้น (EMA ซึ่งช่วยกรองทิศทางราคาย้อนหลัง 50, 100 และ 200 วันทำการ): ราคา USD 202.14 อยู่สูงกว่า EMA 50 (USD 164.27) ถึง 23.1%, สูงกว่า EMA 100 (USD 158.13) 27.8% และสูงกว่า EMA 200 (USD 144.52) 39.9% โดยเรียงตัวในลำดับขาขึ้นอย่างสมบูรณ์ ด้านโมเมนตัมยังแรง โดย MACD (12/26/9 เครื่องมือวัดความต่างค่าเฉลี่ยเร็ว-ช้า) อยู่ที่ 13.33 สูงกว่าเส้น signal ที่ 10.24 ให้ค่า histogram บวก +3.09 อย่างไรก็ดี RSI 14 (มาตรวัดโมเมนตัม 0–100 หากเกิน 70 ถือว่าซื้อมากเกินไป) ขึ้นมาที่ 73.01 สะท้อนภาวะตึงตัวระยะสั้น ในกรอบ Bollinger Bands (20/2 กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่ใกล้ขอบบน USD 209.67 เทียบเส้นกลาง USD 173.51 และขอบล่าง USD 137.35 และอยู่ที่ 98% ของกรอบ 52 สัปดาห์ (USD 73.55–204.50) ปริมาณซื้อขายวันที่ 24 ธ.ค. อยู่ที่ 2.23 ล้านหุ้น หรือเพียง 34% ของค่าเฉลี่ย 20 วัน (6.50 ล้านหุ้น) ตามภาวะตลาดวันก่อนคริสต์มาส จึงยังไม่ยืนยันการเบรกเอาต์เต็มที่ แนวต้านสำคัญอยู่ที่ USD 204.50–209.67 ส่วนแนวรับอยู่ที่ USD 173.51, USD 164.27 และ USD 144.52"
            },
     "sources":  [
                     {
-                        "date":  "2026-10-28",
-                        "publisher":  "Fortinet Investor Relations",
-                        "title":  "Fortinet Reports Third Quarter 2026 Financial Results",
-                        "url":  "https://investor.fortinet.com/quarterly-earnings"
+                        "date":  "2026-02-25",
+                        "publisher":  "U.S. SEC EDGAR",
+                        "title":  "Fortinet, Inc. FY2025 Form 10-K (ftnt-20251231.htm)",
+                        "url":  "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000007/ftnt-20251231.htm"
                     },
                     {
                         "date":  "2026-02-25",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "Fortinet, Inc. FY2025 Annual Report (Form 10-K)",
-                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0001262039"
+                        "publisher":  "U.S. SEC EDGAR",
+                        "title":  "SEC Filing Index 0001262039-26-000007 (Fortinet FY2025 10-K)",
+                        "url":  "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000007/0001262039-26-000007-index.html"
                     },
                     {
-                        "date":  "2026-12-09",
-                        "publisher":  "Investing.com",
-                        "title":  "Fortinet at Barclays tech conference: AI, PQC and growth",
-                        "url":  "https://www.investing.com/news/stock-market-news/fortinet-at-barclays-tech-conference-ai-pqc-and-growth-432SI-4519213"
+                        "date":  "2026-10-28",
+                        "publisher":  "Fortinet Investor Relations",
+                        "title":  "Fortinet Quarterly Earnings (Third Quarter 2026 Results)",
+                        "url":  "https://investor.fortinet.com/quarterly-earnings"
                     },
                     {
-                        "date":  "2026-12-09",
-                        "publisher":  "FortiGuard Labs",
-                        "title":  "Fortinet PSIRT Advisory FG-IR-26-290 (CVE-2026-147577)",
-                        "url":  "https://www.fortiguard.com/psirt/FG-IR-26-290"
-                    },
-                    {
-                        "date":  "2026-12-09",
-                        "publisher":  "BleepingComputer",
-                        "title":  "Fortinet warns of critical FortiManager flaw exploited in attacks",
-                        "url":  "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
-                    },
-                    {
-                        "date":  "2026-12-08",
-                        "publisher":  "TipRanks / The Fly",
-                        "title":  "Fortinet price target raised to $170 from $140 at Wedbush",
-                        "url":  "https://www.tipranks.com/news/thefly/fortinet-price-target-raised-to-170-from-140-at-wedbush"
+                        "date":  "2026-12-21",
+                        "publisher":  "Stock Analysis",
+                        "title":  "Fortinet (FTNT) Stock Forecast \u0026 Analyst Ratings",
+                        "url":  "https://stockanalysis.com/stocks/ftnt/forecast/"
                     }
                 ],
     "revenueMix":  {
@@ -754,23 +748,23 @@
                        "segments":  [
                                         {
                                             "ai":  "partly",
-                                            "name":  "Security Subscriptions (FortiGuard \u0026 SecOps)",
-                                            "name_th":  "บริการสมัครสมาชิกความปลอดภัย (FortiGuard \u0026 SecOps)",
-                                            "pct":  39
+                                            "name":  "Security subscriptions (FortiGuard \u0026 cloud)",
+                                            "name_th":  "บริการสมัครสมาชิกรักษาความปลอดภัย (FortiGuard และคลาวด์)",
+                                            "pct":  38.7
+                                        },
+                                        {
+                                            "ai":  "partly",
+                                            "name":  "Firewall \u0026 networking products (hardware \u0026 term licenses)",
+                                            "name_th":  "ผลิตภัณฑ์ไฟร์วอลล์และเครือข่าย (ฮาร์ดแวร์และซอฟต์แวร์ไลเซนส์)",
+                                            "pct":  32.7
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Firewall \u0026 Secure Networking Products",
-                                            "name_th":  "ผลิตภัณฑ์ไฟร์วอลล์และอุปกรณ์เครือข่ายปลอดภัย",
-                                            "pct":  33
-                                        },
-                                        {
-                                            "ai":  "none",
-                                            "name":  "Technical Support \u0026 Other Services (FortiCare \u0026 SaaS)",
-                                            "name_th":  "บริการสนับสนุนทางเทคนิคและบริการอื่น (FortiCare \u0026 SaaS)",
-                                            "pct":  28
+                                            "name":  "Technical support \u0026 other services (FortiCare)",
+                                            "name_th":  "บริการสนับสนุนทางเทคนิคและอื่น ๆ (FortiCare)",
+                                            "pct":  28.6
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/edgar/browse/?CIK=0001262039"
+                       "source":  "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000007/ftnt-20251231.htm"
                    }
 }

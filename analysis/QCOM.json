@@ -2,85 +2,47 @@
     "ticker":  "QCOM",
     "name":  "Qualcomm",
     "symbol":  "NASDAQ:QCOM",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:15:50Z",
+    "generatedAt":  "2026-12-25T15:06:53Z",
     "costUsd":  null,
-    "stance":  "bearish",
+    "durationSec":  85,
+    "tokens":  null,
+    "stance":  "neutral",
     "thesis":  "watch",
     "indicators":  {
                        "symbol":  "NASDAQ:QCOM",
                        "yahoo":  "QCOM",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:12:33Z",
-                       "price":  151.96,
-                       "open":  156.77,
-                       "high":  159.76,
-                       "low":  151.75,
-                       "volume":  9700300,
-                       "avgVolume20":  12046285,
-                       "changePct":  -5.6,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:05:31Z",
+                       "price":  164.86,
+                       "open":  163.62,
+                       "high":  166.2,
+                       "low":  163,
+                       "volume":  3426000,
+                       "avgVolume20":  10575880,
+                       "changePct":  0.41,
                        "historyDays":  501,
-                       "ema50":  169.21,
-                       "ema100":  172.14,
-                       "ema200":  171.74,
+                       "ema50":  166.36,
+                       "ema100":  170,
+                       "ema200":  170.62,
                        "bb":  {
-                                  "upper":  179.99,
-                                  "middle":  164.97,
-                                  "lower":  149.95
+                                  "upper":  178.31,
+                                  "middle":  162.19,
+                                  "lower":  146.08
                               },
                        "macd":  {
-                                    "macd":  -3.7,
-                                    "signal":  -2.6,
-                                    "hist":  -1.1
+                                    "macd":  -1.09,
+                                    "signal":  -2.38,
+                                    "hist":  1.29
                                 },
-                       "rsi14":  39.88,
+                       "rsi14":  51.22,
                        "high52w":  259.92,
                        "low52w":  121.99,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         204.13
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         197.41
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         204.9
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         189.39
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         188.72
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         184.79
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         181.92
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         176.25
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         186.48
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         182.97
-                                     ],
                                      [
                                          "2026-07-08",
                                          186.56
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          151.96
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         155.65
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         148.35
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         145.98
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         157.21
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         168.01
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         168.85
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         165.15
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         161.79
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         164.19
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         164.86
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          199,
-                                          198.93,
-                                          199.17,
-                                          198.78,
-                                          198.39,
-                                          197.86,
-                                          197.23,
-                                          196.41,
-                                          196.02,
-                                          195.51,
                                           195.16,
                                           195,
                                           194.77,
@@ -642,93 +634,105 @@
                                           170.83,
                                           170.28,
                                           169.91,
-                                          169.21
+                                          169.21,
+                                          168.67,
+                                          167.88,
+                                          167.02,
+                                          166.63,
+                                          166.69,
+                                          166.77,
+                                          166.71,
+                                          166.52,
+                                          166.43,
+                                          166.36
                                       ]
                    },
     "en":  {
-               "caution":  "Near-term downside risk remains elevated. QCOM sits below all major moving averages, and EVP Nakul Duggal\u0027s December 10 warning that memory tightness will persist through 2027 raises the odds of further handset and IoT demand softness. Four consecutive quarters of gross margin compression to 52.4% also show that scaling custom data center silicon is costly, leaving little cushion if hyperscaler ramps slip.",
+               "caution":  "Near-term risks center on core handset weakness, customer concentration, and geopolitics. QCT handset revenue fell 26% YoY in Q4 FY2026 amid higher memory prices and Apple\u0027s modem insourcing, while Q4 FY2026 operating margins compressed and global job cuts began in December 2026. Separately, Congress passed S. 6088 (including the MATCH Act) on December 21, 2026, adding China export-control friction and compliance risk across semiconductor supply chains. Execution risk on scaling custom AI data-center silicon also remains high.",
                "cons":  [
-                            "Q4 FY2026 handset revenue fell 26% YoY to $5.14B as Apple scales down modem orders and memory costs pinch smartphone makers.",
-                            "Gross margins compressed for four straight quarters to 52.4%, prompting Freedom Broker to downgrade QCOM to Hold on November 9, 2026.",
-                            "Management warned on December 10, 2026 that persistent AI-driven memory shortages will make 2027 difficult and curb end-market demand.",
-                            "Data center AI silicon faces entrenched rivals like NVIDIA and Broadcom, with Dragonfly CPUs and HBC chips not scaling until 2027–2028."
+                            "QCT handset revenue dropped 26% YoY to $5.14B in Q4 FY2026 due to memory pricing pressure and softer demand.",
+                            "Congress passed S. 6088 (including the MATCH Act) on December 21, 2026, raising China export-control and supply-chain risks.",
+                            "December 2026 confirmed performance-linked layoffs, including roughly 7% of China staff through February 2027.",
+                            "Apple\u0027s ongoing modem insourcing and high concentration among top OEMs continue to pressure core mobile earnings."
                         ],
-               "fundamental":  "Qualcomm\u0027s FY2026 results (ended September 27, 2026) highlight a company mid-transition. Full-year GAAP revenue slipped 3% to $43.12B as QCT Handsets dropped 13% to $24.07B, while QCT Automotive jumped 52% to $6.00B and IoT rose 8% to $7.13B. High-margin QTL licensing held steady at $5.56B (70% Q4 EBT margin), fortified by renewed multi-year agreements with Apple, Huawei, and Transsion through FY2030. In the AI value chain, Qualcomm is pivoting from edge-only silicon to cloud inference via its Dragonfly portfolio, High Bandwidth Compute (HBC), and the July 2026 Modular software acquisition, targeting $5B in FY2027 data center revenue and $15B by FY2029.",
-               "headline":  "Memory Warnings and Handset Slump Overshadow $5B Data Center Pivot",
+               "fundamental":  "Qualcomm is pivoting from mobile reliance toward automotive and AI data-center silicon. In FY2026 (ended September 27, 2026), GAAP revenue slipped 3% to $43.12B; our FY2026 mix updates the page\u0027s FY2025 estimate using the 10-K—Handsets 56% ($24.07B), IoT 16% ($7.13B), Automotive 14% ($6.00B), QTL licensing 13% ($5.56B), and Other 1% ($0.36B). The page previously overstated QTL and understated Automotive and IoT. Q4 FY2026 non-GAAP revenue hit $10.44B (EPS $2.17), with Q1 FY2027 guidance of $10.4B–$11.2B revenue and $2.15–$2.35 non-GAAP EPS. While mobile slumped, Automotive surged 89% YoY to $1.99B in Q4, and starting in FY2027 Qualcomm will break out Data Center—backed by its AWS custom-AI and optical deal targeting $5B in FY2027 and $15B in FY2029.",
+               "headline":  "Neutral chart, watch thesis: AWS AI pivot meets handset slump and export curbs",
                "news":  [
-                            "On December 10, 2026, EVP Nakul Duggal warned at the Barclays Global Technology Conference that tight memory supply and high prices will make 2027 difficult and curb demand, coinciding with QCOM\u0027s 5.6% single-day drop.",
-                            "On December 1, 2026, CEO Cristiano Amon reaffirmed at the UBS Global Technology and AI Conference that Qualcomm targets $5B in FY2027 data center revenue and $15B by FY2029, noting FY2027 is supply-constrained rather than demand-constrained.",
-                            "On November 9, 2026, Freedom Broker downgraded QCOM from Buy to Hold (cutting its target from $200 to $185) on four quarters of gross margin compression to 52.4%, while Weiss Ratings upgraded the stock to Buy.",
-                            "On November 4, 2026, Qualcomm reported Q4 FY2026 GAAP revenue of $10.32B (-8% YoY) and non-GAAP EPS of $2.17 (-28% YoY), with Handsets down 26% YoY, Automotive up 89% to $1.99B, and long-term QTL licenses renewed with Apple, Huawei, and Transsion."
+                            "December 21, 2026: The U.S. House passed S. 6088 (Export Controls Modernization Act, incorporating the MATCH Act) 331–0 after Senate approval on December 20, tightening China semiconductor export controls and weighing on QCOM shares.",
+                            "December 2026: Qualcomm confirmed performance-driven global layoffs tied to annual reviews, with reports pointing to roughly 7% cuts across its China workforce extending through February 2027.",
+                            "December 17, 2026: Qualcomm paid its quarterly cash dividend of $0.92 per share to shareholders of record as of December 3, 2026.",
+                            "December 2026: Tigress Financial reiterated a Buy rating and raised its target to $285 (from $280) on data-center and automotive momentum, while broader Wall Street consensus remained at Hold.",
+                            "November 4, 2026: Q4 FY2026 results showed Automotive jumping 89% YoY to $1.99B and Handsets dropping 26% YoY to $5.14B, alongside long-term QTL renewals with Apple, Huawei, and Transsion and reiterated $5B FY2027 data-center revenue guidance."
                         ],
-               "opportunity":  "For long-term AI-infrastructure investors, Qualcomm offers an under-owned diversification story if execution holds. Renewed QTL licenses through FY2030 provide a durable cash-flow floor while Automotive ($65B pipeline) and custom data center silicon ($5B FY2027 target with Amazon and Meta) scale toward making non-handset chips over half of QCT revenue in FY2027. Trading 41.5% below its 52-week high near $150 support, proof of margin stabilization could re-rate the stock.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores are broadly reasonable, though two warrant adjustment. AI revenue exposure looks slightly conservative heading into FY2027: with custom accelerator shipments ramping to hyperscalers and management targeting $5B in FY2027 data center revenue alongside AI-enabled automotive and edge devices, exposure should move modestly higher once deliveries convert into reported quarters. Conversely, market position looks slightly generous; while Qualcomm dominates mobile and automotive edge compute, its data center Dragonfly and HBC platforms still trail entrenched cloud incumbents and remain unproven at volume. Bottleneck and pricing power rightly remain restrained given ongoing margin pressure.",
+               "opportunity":  "Long-term upside rests on diversifying beyond smartphones into higher-growth AI infrastructure and automotive compute. Automotive already hit an ~$8B annualized run rate in Q4 FY2026 via Snapdragon Digital Chassis adoption, while the multi-generation AWS collaboration pairs custom AI inference silicon with up to 1.6T optical interconnects. If Qualcomm hits its $5B FY2027 and $15B FY2029 data-center targets—alongside its AI200/AI250 inference roadmap—the market could re-rate shares beyond a maturing handset supplier.",
+               "opportunityCheck":  "The page\u0027s overall AI-opportunity framework is mostly fair for FY2026, because current data-center AI revenue is still minimal relative to the $43.12B revenue base. However, I would raise optionality modestly to reflect the September 2026 multi-generation Amazon AWS deal for custom AI inference chips and optical interconnects (with warrants tied to up to $60B of cumulative purchases) and management\u0027s $5B FY2027 / $15B FY2029 data-center targets. Revenue exposure can stay restrained for now until FY2027 results confirm the new Data Center segment\u0027s ramp, while bottleneck power should remain conservative amid intense accelerator competition.",
                "pros":  [
-                            "Long-term QTL patent licenses renewed with Apple, Huawei, and Transsion secure high-margin royalty cash flows through FY2030.",
-                            "Management reaffirmed its $5B FY2027 data center AI revenue target on December 1, 2026, backed by hyperscaler engagements including Amazon and Meta.",
-                            "QCT Automotive surged 52% in FY2026 to $6.00B, crossing $1.99B in Q4 alone with a $65B design pipeline.",
-                            "The July 2026 Modular acquisition adds the MAX inference engine and Mojo stack to strengthen Qualcomm\u0027s developer ecosystem against CUDA."
+                            "Q4 FY2026 Automotive revenue surged 89% YoY to a record $1.99B, reaching nearly an $8B annualized run rate.",
+                            "Multi-generation AWS AI data-center partnership targets $5B revenue in FY2027 and $15B by FY2029.",
+                            "Long-term QTL patent license renewals with Apple, Huawei, and Transsion preserve high-margin licensing cash flow (70% Q4 EBT margin).",
+                            "Paid a $0.92 quarterly dividend on December 17, 2026, supported by steady licensing and non-handset growth."
                         ],
                "risks":  [
-                             "Faster-than-expected Apple modem transition further eroding QCT Handset revenue before data center sales reach scale.",
-                             "Prolonged DRAM/memory supply tightness inflating OEM bill-of-materials costs and suppressing 2027 smartphone and IoT unit volumes.",
-                             "Execution, yield, or customer-concentration setbacks in ramping custom AI accelerators, HBC, and Dragonfly CPUs against NVIDIA and Broadcom.",
-                             "Geopolitical and U.S.-China export-control tightening affecting Chinese smartphone OEMs or custom hyperscaler silicon demand."
+                             "Prolonged global smartphone weakness or elevated memory costs depressing QCT handset shipments and margins.",
+                             "New U.S. export-control enforcement under S. 6088 / MATCH Act disrupting China revenue or cross-border supply chains.",
+                             "Heavy concentration in Amazon AWS for early FY2027 data-center revenue targets; execution or ramp delays.",
+                             "Further margin compression as Apple transitions more devices to in-house modems."
                          ],
-               "summary":  "Qualcomm (NASDAQ: QCOM) fell 5.6% to $151.96 on December 10, 2026 after EVP Nakul Duggal warned at the Barclays conference that tight memory supply will pressure 2027 demand. That caution compounded Q4 FY2026 results (November 4), where handset revenue dropped 26% YoY to $5.14B and gross margins slipped for a fourth straight quarter to 52.4%. Still, Qualcomm\u0027s pivot is gaining traction: Automotive hit $6.00B in FY2026 (+52% YoY), QTL licenses were renewed through FY2030, and management reaffirmed a $5B FY2027 data center AI target. Technicals are firmly bearish, keeping the long-term moat on watch.",
-               "technical":  "QCOM\u0027s technical posture as of December 10, 2026 is decisively bearish. At $151.96 (down 5.6% on the day), price trades well below all three exponential moving averages (EMAs, which smooth price trends): EMA 50 ($169.21), EMA 100 ($172.14), and EMA 200 ($171.74). With EMA 50 sitting beneath both EMA 100 and EMA 200, the medium-term trend points down, leaving heavy overhead resistance in the $169–$172 zone. Momentum confirms seller control: MACD (12/26/9 — a trend-momentum gauge) stands at -3.7 below its -2.6 signal line, producing a -1.1 histogram. RSI 14 (a 0–100 momentum gauge; under 30 is oversold) sits at 39.88 — weak, yet not oversold enough to signal exhaustion. Price hugs the lower Bollinger Band (20/2 — a volatility envelope) at $149.95 versus the $164.97 middle band, marking $150 as immediate support, and sits in the bottom quarter of its $121.99–$259.92 52-week range. Daily volume of 9.70M trailed the 20-day average of 12.05M, showing selling pressure without full capitulation."
+               "summary":  "Qualcomm closed at $164.86 on December 24, 2026, trading below all three key moving averages yet stabilizing after a turbulent quarter. FY2026 revenue slipped 3% to $43.12B as Q4 handset sales dropped 26% YoY, while Automotive surged 89% to $1.99B and QTL renewals locked in core licensing cash flows. December brought global layoffs, renewed Buy commentary from Tigress Financial, and U.S. House passage of S. 6088 (including the MATCH Act) on December 21. Long-term AI optionality is strengthening via Amazon AWS, keeping the moat thesis on watch.",
+               "technical":  "As of December 24, 2026, QCOM ($164.86, +0.41% on the day) shows a neutral near-term posture inside a broader bearish trend. Price sits below all three exponential moving averages—EMA 50 ($166.36), EMA 100 ($170.00), and EMA 200 ($170.62)—which are stacked bearishly (50 \u003c 100 \u003c 200), turning the $166.36–$170.62 zone into immediate overhead resistance. Short-term momentum has stabilized: MACD (a trend-following momentum indicator) sits at -1.09 above its signal line (-2.38), producing a positive histogram (+1.29) despite remaining below zero, while RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 is overbought) reads a neutral 51.22. In the Bollinger Bands 20/2 (a volatility envelope around a 20-day average), price trades slightly above the middle band ($162.19) between lower support ($146.08) and upper resistance ($178.31). Within its 52-week range ($121.99–$259.92), QCOM sits in the lower third (~37% below its high). However, holiday volume was just 3.43M shares versus a 20-day average of 10.58M (~32%), so the mild bounce lacks strong conviction."
            },
     "th":  {
-               "caution":  "ความเสี่ยงขาลงระยะสั้นยังสูง ราคา QCOM อยู่ต่ำกว่าเส้นค่าเฉลี่ยหลักทั้งหมด และคำเตือนเมื่อวันที่ 10 ธันวาคม 2026 ของ Nakul Duggal เรื่องหน่วยความจำตึงตัวตลอดปี 2027 เพิ่มโอกาสที่ยอดขายชิปมือถือและ IoT จะอ่อนแอต่อ ขณะที่อัตรากำไรขั้นต้นหดตัว 4 ไตรมาสติดเหลือ 52.4% สะท้อนต้นทุนการขยายสู่ชิปดาต้าเซ็นเตอร์ที่สูง ทำให้มีพื้นที่ผิดพลาดน้อยหากการส่งมอบให้ลูกค้ารายใหญ่ล่าช้า",
+               "caution":  "ความเสี่ยงระยะสั้นอยู่ที่ธุรกิจมือถือที่อ่อนแอ การพึ่งพาลูกค้ารายใหญ่ และภูมิรัฐศาสตร์ รายได้ชิป Handsets ใน Q4 FY2026 ลดลง 26% YoY จากต้นทุนหน่วยความจำที่สูงขึ้นและการที่ Apple หันมาพัฒนาโมเด็มเอง ขณะที่อัตรากำไรดำเนินงานแคบลงและเริ่มมีการลดพนักงานในเดือนธันวาคม 2026 นอกจากนี้ เมื่อวันที่ 21 ธันวาคม 2026 สภาผู้แทนราษฎรสหรัฐฯ ผ่านร่างกฎหมาย S. 6088 (รวม MATCH Act) เพิ่มแรงเสียดทานด้านการควบคุมการส่งออกชิปไปจีนและความเสี่ยงในห่วงโซ่อุปทาน รวมถึงความเสี่ยงด้านการส่งมอบชิป AI ดาต้าเซ็นเตอร์รุ่นใหม่ให้ได้ตามแผน",
                "cons":  [
-                            "รายได้ชิปสมาร์ตโฟน Q4 FY2026 ร่วง 26% YoY เหลือ $5.14B จากการลดคำสั่งซื้อโมเด็มของ Apple และต้นทุนหน่วยความจำที่สูงขึ้น",
-                            "อัตรากำไรขั้นต้นหดตัว 4 ไตรมาสติดต่อกันเหลือ 52.4% จน Freedom Broker ปรับลดคำแนะนำเป็น Hold เมื่อ 9 พฤศจิกายน 2026",
-                            "ผู้บริหารเตือนเมื่อ 10 ธันวาคม 2026 ว่าภาวะขาดแคลนหน่วยความจำจากดีมานด์ AI จะทำให้ปี 2027 ยากลำบากและกดดันความต้องการสินค้า",
-                            "ตลาดชิป AI ดาต้าเซ็นเตอร์มีคู่แข่งแข็งแกร่งอย่าง NVIDIA และ Broadcom ขณะที่ชิป Dragonfly และ HBC ยังต้องรอขยายสเกลในปี 2027–2028"
+                            "รายได้ QCT Handsets ลดลง 26% YoY เหลือ $5.14B ใน Q4 FY2026 จากแรงกดดันราคาหน่วยความจำและดีมานด์ที่ชะลอตัว",
+                            "สภาผู้แทนราษฎรสหรัฐฯ ผ่านกฎหมาย S. 6088 (รวม MATCH Act) เมื่อ 21 ธันวาคม 2026 เพิ่มความเสี่ยงด้านการควบคุมการส่งออกและห่วงโซ่อุปทานจีน",
+                            "Qualcomm ยืนยันการลดพนักงานทั่วโลกตามผลการประเมินในเดือนธันวาคม 2026 โดยในจีนคาดว่ากระทบราว 7% จนถึงกุมภาพันธ์ 2027",
+                            "การที่ Apple ทยอยเปลี่ยนไปใช้โมเด็มที่ออกแบบเองและการกระจุกตัวของลูกค้า OEM รายใหญ่ยังคงกดดันกำไรธุรกิจมือถือ"
                         ],
-               "fundamental":  "ผลประกอบการ FY2026 (สิ้นสุด 27 กันยายน 2026) สะท้อนภาพบริษัทในช่วงเปลี่ยนผ่าน รายได้ GAAP ทั้งปีลดลง 3% เหลือ $43.12B จากธุรกิจชิปมือถือ (QCT Handsets) ที่ลดลง 13% เหลือ $24.07B แต่ธุรกิจยานยนต์ (Automotive) โตแรง 52% แตะ $6.00B และ IoT โต 8% เป็น $7.13B ด้านธุรกิจค่าลิขสิทธิ์ QTL ยังมั่นคงที่ $5.56B (อัตรากำไรก่อนภาษี Q4 สูงถึง 70%) หลังต่อสัญญาระยะยาวกับ Apple, Huawei และ Transsion ถึงปี FY2030 ในห่วงโซ่ AI บริษัทกำลังต่อยอดจาก Edge AI สู่ Cloud Inference ผ่านแพลตฟอร์ม Dragonfly, เทคโนโลยี High Bandwidth Compute (HBC) และการเข้าซื้อ Modular ในเดือนกรกฎาคม 2026 โดยตั้งเป้ารายได้ดาต้าเซ็นเตอร์ $5B ในปี FY2027 และ $15B ในปี FY2029",
-               "headline":  "คำเตือนชิปหน่วยความจำและยอดมือถือหด บดบังแผนรุกดาต้าเซ็นเตอร์ $5B",
+               "fundamental":  "Qualcomm กำลังปรับตัวจากการพึ่งพาสมาร์ตโฟนไปสู่ชิปยานยนต์และโครงสร้างพื้นฐาน AI ดาต้าเซ็นเตอร์ ในปีบัญชี FY2026 (สิ้นสุด 27 กันยายน 2026) รายได้ GAAP ลดลง 3% มาอยู่ที่ $43.12B โดยเราปรับปรุงสัดส่วนรายได้จากประมาณการ FY2025 บนหน้าเว็บมาเป็นข้อมูลจริงจาก 10-K ปี FY2026 ได้แก่ Handsets 56% ($24.07B), IoT 16% ($7.13B), Automotive 14% ($6.00B), ค่าสิทธิบัตร QTL 13% ($5.56B) และอื่นๆ 1% ($0.36B) จากเดิมที่หน้าเว็บประเมิน QTL สูงเกินไปและประเมิน Automotive กับ IoT ต่ำเกินไป ใน Q4 FY2026 รายได้ non-GAAP อยู่ที่ $10.44B (EPS $2.17) และคาดการณ์ Q1 FY2027 รายได้ $10.4B–$11.2B (non-GAAP EPS $2.15–$2.35) ทั้งนี้ตั้งแต่ FY2027 บริษัทจะแยกกลุ่ม Data Center ออกมาอย่างเป็นทางการ โดยตั้งเป้ารายได้ $5B ใน FY2027 และ $15B ใน FY2029 จากดีลกับ AWS",
+               "headline":  "กราฟเป็นกลาง เฝ้าดูธีม: ดีล AI กับ AWS ปะทะมือถือซบเซาและกฎส่งออก",
                "news":  [
-                            "วันที่ 10 ธันวาคม 2026 Nakul Duggal ผู้บริหารระดับสูงของ Qualcomm เตือนในงาน Barclays Global Technology Conference ว่าภาวะหน่วยความจำตึงตัวและราคาแพงจะทำให้ปี 2027 เป็นปีที่ยากลำบากและกดดันดีมานด์ สอดคล้องกับราคาหุ้นที่ร่วง 5.6% ในวันเดียวกัน",
-                            "วันที่ 1 ธันวาคม 2026 ซีอีโอ Cristiano Amon ย้ำในงาน UBS Global Technology and AI Conference ถึงเป้ารายได้ดาต้าเซ็นเตอร์ $5B ในปี FY2027 และ $15B ในปี FY2029 โดยระบุว่าปี FY2027 ติดข้อจำกัดด้านกำลังผลิตมากกว่าดีมานด์",
-                            "วันที่ 9 พฤศจิกายน 2026 Freedom Broker ปรับลดคำแนะนำ QCOM จาก Buy เป็น Hold (ลดเป้าหมายจาก $200 เหลือ $185) จากแรงกดดันอัตรากำไรขั้นต้นที่ลดลงเหลือ 52.4% ขณะที่ Weiss Ratings ปรับเพิ่มคำแนะนำเป็น Buy",
-                            "วันที่ 4 พฤศจิกายน 2026 Qualcomm รายงานงบ Q4 FY2026 รายได้ GAAP $10.32B (-8% YoY) กำไรต่อหุ้น non-GAAP $2.17 (-28% YoY) โดยชิปมือถือหดตัว 26% แต่ยานยนต์พุ่ง 89% แตะ $1.99B พร้อมยืนยันการต่อสัญญาสิทธิบัตร QTL กับ Apple, Huawei และ Transsion"
+                            "21 ธันวาคม 2026: สภาผู้แทนราษฎรสหรัฐฯ ลงมติ 331–0 ผ่านร่างกฎหมาย S. 6088 (รวม MATCH Act) หลังวุฒิสภาเห็นชอบเมื่อ 20 ธันวาคม ยกระดับการควบคุมการส่งออกชิปและอุปกรณ์ผลิตไปจีน กดดันหุ้น QCOM",
+                            "ธันวาคม 2026: Qualcomm ยืนยันการลดพนักงานทั่วโลกจากการประเมินผลงานประจำปี โดยมีรายงานว่าจีนได้รับผลกระทบรวมราว 7% ทยอยดำเนินการจนถึงกุมภาพันธ์ 2027",
+                            "17 ธันวาคม 2026: Qualcomm จ่ายเงินปันผลรายไตรมาสที่ $0.92 ต่อหุ้น สำหรับผู้ถือหุ้นที่มีรายชื่อ ณ วันที่ 3 ธันวาคม 2026",
+                            "ธันวาคม 2026: Tigress Financial คงคำแนะนำ Buy และปรับเป้าหมายขึ้นเป็น $285 (จาก $280) จากการเติบโตของดาต้าเซ็นเตอร์และยานยนต์ ขณะที่ฉันทามติของ Wall Street ยังคงอยู่ที่ Hold",
+                            "4 พฤศจิกายน 2026: ผลประกอบการ Q4 FY2026 ชี้ว่ารายได้ Automotive โต 89% YoY แตะ $1.99B ขณะที่ Handsets ร่วง 26% YoY พร้อมต่อสัญญาสิทธิบัตร QTL ระยะยาวกับ Apple, Huawei และ Transsion และย้ำเป้ารายได้ดาต้าเซ็นเตอร์ $5B ใน FY2027"
                         ],
-               "opportunity":  "สำหรับนักลงทุนโครงสร้างพื้นฐาน AI ระยะยาว Qualcomm มีโอกาสเปลี่ยนภาพลักษณ์หากทำได้ตามแผน สัญญาสิทธิบัตร QTL ที่ต่อถึง FY2030 ช่วยเป็นฐานกระแสเงินสดมั่นคง ระหว่างที่ธุรกิจยานยนต์ (ไปป์ไลน์ $65B) และชิป AI ดาต้าเซ็นเตอร์ (เป้า $5B ในปี FY2027 ร่วมกับ Amazon และ Meta) ขยายตัวจนรายได้นอกมือถือเกินครึ่งของ QCT ในปี FY2027 ราคาที่ปรับลงมา 41.5% จากจุดสูงสุด 52 สัปดาห์ใกล้แนวรับ $150 อาจเปิดโอกาสฟื้นตัวหากอัตรากำไรเริ่มนิ่ง",
-               "opportunityCheck":  "คะแนนโอกาส AI ของหน้าเพจโดยรวมสมเหตุสมผล แต่ควรปรับสองด้าน ด้านสัดส่วนรายได้จาก AI ดูอนุรักษนิยมเกินไปเล็กน้อยเมื่อมองเข้าสู่ปี FY2027 เพราะบริษัทเริ่มส่งมอบชิปเร่งความเร็ว AI ให้ไฮเปอร์สเกลเลอร์และตั้งเป้ารายได้ดาต้าเซ็นเตอร์ $5B ควบคู่กับชิปยานยนต์และ Edge AI จึงควรถูกปรับขึ้นเล็กน้อยเมื่อยอดขายจริงเริ่มเข้ามารับรู้ ในทางกลับกัน คะแนนตำแหน่งทางการตลาดดูสูงไปเล็กน้อย แม้ Qualcomm จะแกร่งในชิปมือถือและยานยนต์ แต่ในตลาดดาต้าเซ็นเตอร์ Dragonfly และ HBC ยังตามหลังเจ้าตลาดและต้องรอพิสูจน์ในระดับปริมาณมาก ส่วนคะแนนอำนาจต่อรองราคายังเหมาะสมกับภาวะมาร์จิ้นที่ถูกกดดัน",
+               "opportunity":  "โอกาสระยะยาวอยู่ที่การกระจายรายได้ออกจากสมาร์ตโฟนสู่โครงสร้างพื้นฐาน AI และคอมพิวเตอร์ในยานยนต์ โดยธุรกิจ Automotive แตะระดับรายได้ประมาณ $8B ต่อปีแล้วใน Q4 FY2026 ผ่านแพลตฟอร์ม Snapdragon Digital Chassis ขณะที่ความร่วมมือหลายเจเนอเรชันกับ AWS ครอบคลุมทั้งชิป AI inference แบบสั่งทำและระบบเชื่อมต่อออปติคัลสูงสุด 1.6T หาก Qualcomm ทำรายได้ดาต้าเซ็นเตอร์ได้ตามเป้า $5B ใน FY2027 และ $15B ใน FY2029 ร่วมกับแผนชิป AI200/AI250 ตลาดอาจปรับมุมมองมูลค่าหุ้นขึ้นเหนือกรอบผู้ผลิตชิปมือถือแบบเดิม",
+               "opportunityCheck":  "กรอบคะแนนโอกาส AI บนหน้าเว็บถือว่าสมเหตุสมผลสำหรับปี FY2026 เพราะรายได้ AI ดาต้าเซ็นเตอร์ที่รับรู้แล้วยังมีสัดส่วนน้อยเมื่อเทียบกับรายได้รวม $43.12B อย่างไรก็ตาม ควรปรับคะแนนด้าน optionality ขึ้นเล็กน้อยเพื่อสะท้อนความร่วมมือหลายเจเนอเรชันกับ Amazon AWS เมื่อกันยายน 2026 สำหรับชิป AI inference แบบสั่งทำและออปติคัล (พร้อมวอร์แรนต์ที่ผูกกับยอดซื้อสะสมสูงสุด $60B) รวมถึงเป้ารายได้ดาต้าเซ็นเตอร์ $5B ใน FY2027 และ $15B ใน FY2029 ส่วนคะแนน exposure ยังควรรอพิสูจน์ตัวเลขจริงหลังแยกกลุ่ม Data Center ใน FY2027 และอำนาจต่อรอง (bottleneck) ยังควรประเมินอย่างระมัดระวังเพราะการแข่งขันสูง",
                "pros":  [
-                            "ต่อสัญญาลิขสิทธิ์สิทธิบัตร QTL ระยะยาวกับ Apple, Huawei และ Transsion ช่วยล็อกกระแสเงินสดอัตรากำไรสูงไปจนถึงปี FY2030",
-                            "ผู้บริหารย้ำเป้ารายได้ชิป AI ดาต้าเซ็นเตอร์ $5B ในปี FY2027 เมื่อ 1 ธันวาคม 2026 โดยมีลูกค้าหลักอย่าง Amazon และ Meta",
-                            "รายได้ชิปยานยนต์ (QCT Automotive) ปี FY2026 โต 52% แตะ $6.00B เฉพาะ Q4 ทำสถิติ $1.99B พร้อมไปป์ไลน์งานมูลค่า $65B",
-                            "การซื้อกิจการ Modular เมื่อกรกฎาคม 2026 เสริมซอฟต์แวร์ MAX และภาษา Mojo ช่วยลดช่องว่างระบบนิเวศนักพัฒนาเมื่อเทียบกับ CUDA"
+                            "รายได้ Automotive ใน Q4 FY2026 พุ่งขึ้น 89% YoY แตะระดับสูงสุดเป็นประวัติการณ์ที่ $1.99B (อัตราต่อปีเกือบ $8B)",
+                            "ความร่วมมือด้าน AI ดาต้าเซ็นเตอร์หลายเจเนอเรชันกับ AWS ตั้งเป้ารายได้ $5B ใน FY2027 และ $15B ใน FY2029",
+                            "ต่อสัญญาสิทธิบัตร QTL ระยะยาวกับ Apple, Huawei และ Transsion ช่วยรักษากระแสเงินสดอัตรากำไรสูง (EBT margin 70% ใน Q4)",
+                            "จ่ายเงินปันผลรายไตรมาส $0.92 ต่อหุ้นเมื่อ 17 ธันวาคม 2026 โดยได้แรงหนุนจากค่าสิทธิบัตรและธุรกิจที่ไม่ใช่มือถือ"
                         ],
                "risks":  [
-                             "Apple เปลี่ยนไปใช้โมเด็มที่พัฒนาเองเร็วกว่าคาด กดดันรายได้ชิปมือถือเร็วกว่าที่ธุรกิจดาต้าเซ็นเตอร์จะโตมาชดเชยได้ทัน",
-                             "ภาวะหน่วยความจำ (DRAM) ตึงตัวและราคาแพงยืดเยื้อ เพิ่มต้นทุนผู้ผลิตและลดยอดขายสมาร์ตโฟนรวมถึงอุปกรณ์ IoT ในปี 2027",
-                             "ความเสี่ยงด้านการผลิต อัตราของดี (yield) หรือการพึ่งพาลูกค้ารายใหญ่ไม่กี่รายในการขยายตลาดชิป AI ดาต้าเซ็นเตอร์แข่งกับ NVIDIA และ Broadcom",
-                             "ความเสี่ยงด้านภูมิรัฐศาสตร์และมาตรการคุมส่งออกสหรัฐฯ-จีน ที่อาจกระทบผู้ผลิตมือถือจีนหรือคำสั่งซื้อชิปคัสตอมจากไฮเปอร์สเกลเลอร์จีน"
+                             "ตลาดสมาร์ตโฟนซบเซาหรือราคาหน่วยความจำสูงต่อเนื่อง กดดันยอดส่งมอบและอัตรากำไรของ QCT Handsets",
+                             "การบังคับใช้กฎหมายควบคุมการส่งออก S. 6088 / MATCH Act อาจกระทบรายได้และห่วงโซ่อุปทานที่เกี่ยวข้องกับจีน",
+                             "เป้ารายได้ดาต้าเซ็นเตอร์ช่วงต้นปี FY2027 พึ่งพา Amazon AWS ค่อนข้างมาก จึงมีความเสี่ยงหากการส่งมอบล่าช้า",
+                             "อัตรากำไรอาจถูกกดดันเพิ่มเติมเมื่อ Apple ขยายการใช้โมเด็มที่พัฒนาเองในอุปกรณ์รุ่นใหม่ๆ"
                          ],
-               "summary":  "Qualcomm (NASDAQ: QCOM) ร่วง 5.6% ปิดที่ $151.96 เมื่อ 10 ธันวาคม 2026 หลังผู้บริหารเตือนในงาน Barclays ว่าภาวะหน่วยความจำตึงตัวจะกดดันดีมานด์ปี 2027 ซ้ำเติมงบ Q4 FY2026 (4 พฤศจิกายน) ที่รายได้ชิปมือถือหดตัว 26% เหลือ $5.14B และอัตรากำไรขั้นต้นลดลง 4 ไตรมาสติดเหลือ 52.4% อย่างไรก็ตาม การกระจายธุรกิจยังคืบหน้า ยานยนต์ปี FY2026 แตะ $6.00B (+52% YoY) สิทธิบัตร QTL ต่อสัญญาถึง FY2030 และย้ำเป้าดาต้าเซ็นเตอร์ $5B ในปี FY2027 เทคนิคยังเป็นขาลง จึงจัดสถานะปราการธุรกิจไว้ที่ต้องจับตา",
-               "technical":  "ภาพรวมเทคนิคของ QCOM ณ วันที่ 10 ธันวาคม 2026 อยู่ในแนวโน้มขาลงชัดเจน ราคาปิดที่ $151.96 (-5.6% ในวันเดียว) ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่เอ็กซ์โพเนนเชียล (EMA — เส้นวัดแนวโน้มราคา) ทั้งสามเส้น ได้แก่ EMA 50 ($169.21), EMA 100 ($172.14) และ EMA 200 ($171.74) โดย EMA 50 ตัดลงต่ำกว่า EMA 100 และ 200 ทำให้โซน $169–$172 เป็นแนวต้านสำคัญ ด้านโมเมนตัม MACD (12/26/9 — ตัวชี้วัดแรงส่งแนวโน้ม) อยู่ที่ -3.7 ต่ำกว่าเส้นสัญญาณ -2.6 (histogram -1.1) ยืนยันแรงขายต่อเนื่อง ส่วน RSI 14 (มาตรวัดโมเมนตัม 0–100 ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 39.88 สะท้อนแรงขายแต่ยังไม่ถึงเขตขายมากเกินไป ราคาลงมาชิดกรอบล่างของ Bollinger Bands (20/2 — กรอบความผันผวน) ที่ $149.95 เทียบเส้นกลาง $164.97 ทำให้ $150 เป็นแนวรับสำคัญระยะสั้น และราคาอยู่ในโซนล่างของกรอบ 52 สัปดาห์ ($121.99–$259.92) ปริมาณซื้อขาย 9.70 ล้านหุ้นต่ำกว่าค่าเฉลี่ย 20 วันที่ 12.05 ล้านหุ้น บ่งชี้แรงขายที่ยังไม่ถึงขั้นเทขายตื่นตระหนก"
+               "summary":  "หุ้น Qualcomm ปิดที่ $164.86 เมื่อวันที่ 24 ธันวาคม 2026 โดยยังอยู่ใต้เส้นค่าเฉลี่ยหลักทั้งสามเส้นแต่เริ่มทรงตัวได้หลังไตรมาสที่ผันผวน รายได้ปี FY2026 ลดลง 3% เหลือ $43.12B จากยอดขายชิปมือถือ Q4 ที่ร่วง 26% YoY ขณะที่ยานยนต์โตแรง 89% แตะ $1.99B และการต่อสัญญา QTL ช่วยล็อกกระแสเงินสดหลักไว้ได้ เดือนธันวาคมมีข่าวลดพนักงานทั่วโลก คำแนะนำเชิงบวกจาก Tigress Financial และร่างกฎหมาย S. 6088 (รวม MATCH Act) ที่ผ่านสภาผู้แทนราษฎรสหรัฐฯ เมื่อ 21 ธันวาคม ส่วนโอกาสระยะยาวจาก AI ผ่าน AWS ชัดเจนขึ้น ทำให้ธีมคูเมืองธุรกิจอยู่ในสถานะเฝ้าติดตาม",
+               "technical":  "ณ วันที่ 24 ธันวาคม 2026 หุ้น QCOM ($164.86, +0.41%) มีภาพเทคนิคระยะสั้นเป็นกลางท่ามกลางแนวโน้มหลักที่เป็นขาลง ราคาอยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โพเนนเชียลทั้งสามเส้น ได้แก่ EMA 50 ($166.36), EMA 100 ($170.00) และ EMA 200 ($170.62) ซึ่งเรียงตัวแบบขาลง (50 \u003c 100 \u003c 200) ทำให้โซน $166.36–$170.62 เป็นแนวต้านสำคัญด้านบน ด้านโมเมนตัมระยะสั้นเริ่มฟื้นตัว โดย MACD (ตัวชี้วัดแนวโน้มและโมเมนตัม) อยู่ที่ -1.09 สูงกว่าเส้น signal (-2.38) จนฮิสโตแกรมเป็นบวก (+1.29) แม้จะยังต่ำกว่าศูนย์ ส่วน RSI 14 (มาตรวัดโมเมนตัม 0–100; ต่ำกว่า 30 คือขายมากเกินไป สูงกว่า 70 คือซื้อมากเกินไป) อยู่ที่ระดับกลาง 51.22 เมื่อดู Bollinger Bands 20/2 (กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาขยับขึ้นมาเหนือเส้นกลาง ($162.19) ระหว่างแนวรับล่าง ($146.08) และแนวต้านบน ($178.31) โดยรวมยังอยู่ช่วงล่างราว 1 ใน 3 ของกรอบ 52 สัปดาห์ ($121.99–$259.92) หรือต่ำกว่าจุดสูงสุด ~37% อย่างไรก็ดี ปริมาณซื้อขายช่วงวันหยุดอยู่ที่เพียง 3.43M หุ้น เทียบค่าเฉลี่ย 20 วันที่ 10.58M หุ้น (~32%) การดีดตัวจึงยังขาดแรงยืนยัน"
            },
     "sources":  [
                     {
                         "date":  "2026-11-04",
-                        "publisher":  "U.S. Securities and Exchange Commission (SEC EDGAR)",
-                        "title":  "Qualcomm Incorporated Form 10-K for the Fiscal Year Ended September 27, 2026",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm"
+                        "publisher":  "Qualcomm Investor Relations",
+                        "title":  "Fourth Quarter and Fiscal 2026 Financial Results",
+                        "url":  "https://investor.qualcomm.com/financial-information"
                     },
                     {
                         "date":  "2026-11-04",
-                        "publisher":  "U.S. Securities and Exchange Commission (SEC EDGAR)",
-                        "title":  "Qualcomm Incorporated Form 8-K: Fourth Quarter and Fiscal 2026 Financial Results",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/804328/000080432826000127/0000804328-26-000127-index.htm"
+                        "publisher":  "U.S. SEC EDGAR",
+                        "title":  "QUALCOMM Incorporated Form 10-K (FY2026)",
+                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0000804328"
                     },
                     {
-                        "date":  "2026-12-10",
-                        "publisher":  "Qualcomm Investor Relations",
-                        "title":  "Qualcomm Financial Information and December 2026 Investor Conference Presentations (UBS \u0026 Barclays)",
-                        "url":  "https://investor.qualcomm.com/financial-information"
+                        "date":  "2026-12-24",
+                        "publisher":  "Stock Analysis",
+                        "title":  "QUALCOMM Incorporated (QCOM) Financials \u0026 Overview",
+                        "url":  "https://stockanalysis.com/stocks/qcom/"
                     }
                 ],
     "revenueMix":  {
@@ -737,34 +741,34 @@
                                         {
                                             "ai":  "partly",
                                             "name":  "Handsets (QCT)",
-                                            "name_th":  "ชิปสมาร์ตโฟน (QCT Handsets)",
+                                            "name_th":  "ชิปสมาร์ตโฟน (QCT)",
                                             "pct":  56
                                         },
                                         {
-                                            "ai":  "partly",
+                                            "ai":  "none",
                                             "name":  "IoT (QCT)",
-                                            "name_th":  "ชิป IoT และ Edge AI (QCT IoT)",
+                                            "name_th":  "IoT และอุปกรณ์เอดจ์ (QCT)",
                                             "pct":  16
                                         },
                                         {
-                                            "ai":  "partly",
+                                            "ai":  "none",
                                             "name":  "Automotive (QCT)",
-                                            "name_th":  "ชิปยานยนต์ (QCT Automotive)",
+                                            "name_th":  "ยานยนต์ (QCT)",
                                             "pct":  14
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "Licensing (QTL)",
-                                            "name_th":  "ค่าลิขสิทธิ์สิทธิบัตร (QTL)",
+                                            "name_th":  "ค่าสิทธิบัตร (QTL)",
                                             "pct":  13
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Other (QSI \u0026 Reconciling Items)",
+                                            "name":  "Other (QSI \u0026 reconciling)",
                                             "name_th":  "อื่นๆ (QSI และรายการปรับยอด)",
                                             "pct":  1
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm"
+                       "source":  "https://www.sec.gov/edgar/browse/?CIK=0000804328"
                    }
 }

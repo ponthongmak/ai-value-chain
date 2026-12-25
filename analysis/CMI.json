@@ -2,85 +2,47 @@
     "ticker":  "CMI",
     "name":  "Cummins",
     "symbol":  "NYSE:CMI",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:22:45Z",
+    "generatedAt":  "2026-12-25T14:27:57Z",
     "costUsd":  null,
+    "durationSec":  92,
+    "tokens":  null,
     "stance":  "bearish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NYSE:CMI",
                        "yahoo":  "CMI",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:19:47Z",
-                       "price":  422.62,
-                       "open":  431.38,
-                       "high":  433.46,
-                       "low":  420.24,
-                       "volume":  1587600,
-                       "avgVolume20":  1603000,
-                       "changePct":  -4.38,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T14:26:30Z",
+                       "price":  456.52,
+                       "open":  455.37,
+                       "high":  457.93,
+                       "low":  450.02,
+                       "volume":  456200,
+                       "avgVolume20":  1277090,
+                       "changePct":  0.94,
                        "historyDays":  501,
-                       "ema50":  475.14,
-                       "ema100":  516.02,
-                       "ema200":  537.58,
+                       "ema50":  462.61,
+                       "ema100":  501.6,
+                       "ema200":  527.74,
                        "bb":  {
-                                  "upper":  463.18,
-                                  "middle":  434.63,
-                                  "lower":  406.08
+                                  "upper":  460.86,
+                                  "middle":  438.17,
+                                  "lower":  415.48
                               },
                        "macd":  {
-                                    "macd":  -11.71,
-                                    "signal":  -14.71,
-                                    "hist":  3
+                                    "macd":  -2.92,
+                                    "signal":  -7.9,
+                                    "hist":  4.98
                                 },
-                       "rsi14":  39.76,
+                       "rsi14":  56.6,
                        "high52w":  737.76,
                        "low52w":  400.51,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         699.05
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         694.87
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         727.59
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         685.87
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         691.09
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         713.21
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         682.32
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         661.7
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         678.24
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         660.14
-                                     ],
                                      [
                                          "2026-07-08",
                                          669.21
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          422.62
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         425.55
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         423.73
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         423.63
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         424.02
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         435.25
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         433.24
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         440.11
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         444.27
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         452.29
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         456.52
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          658.57,
-                                          659.99,
-                                          662.64,
-                                          663.55,
-                                          664.63,
-                                          666.54,
-                                          667.16,
-                                          666.94,
-                                          667.39,
-                                          667.1,
                                           667.18,
                                           667.43,
                                           667.76,
@@ -642,105 +634,123 @@
                                           480.43,
                                           478.72,
                                           477.28,
-                                          475.14
+                                          475.14,
+                                          473.19,
+                                          471.25,
+                                          469.39,
+                                          467.61,
+                                          466.34,
+                                          465.04,
+                                          464.06,
+                                          463.29,
+                                          462.86,
+                                          462.61
                                       ]
                    },
     "en":  {
-               "caution":  "The December 10, 2026 Morgan Stanley downgrade highlights the core risk: investors fear data-center backup generator orders may be nearing a cyclical peak. Meanwhile, softer North American pickup truck orders and buyer hesitation ahead of the EPA\u0027s final 2027 NOx emissions rule weighed on core Engine and Components demand. Technically, CMI remains in a clear downtrend well below its EMA 50 ($475.14), and a break below the $400.51 52-week low could trigger further selling.",
+               "caution":  "Back-to-back downgrades from Morgan Stanley on December 10, 2026 and Barclays on December 16, 2026 highlight growing skepticism over whether power-generation margins and AI data-center demand can stay near peak levels into 2027. Meanwhile, weaker North American pickup truck demand trimmed full-year 2026 revenue growth guidance to about 10%. Elevated R\u0026D spending for Model Year 2027 engines, lagging industrial manufacturing indicators, and nonconformance penalty bridge costs could cap margin expansion even as the December 18 EPA rule removes extended-warranty risks.",
                "cons":  [
-                            "Morgan Stanley downgraded CMI to Equal-weight on December 10, 2026, cutting its target from $588 to $489 on power-gen durability concerns.",
-                            "Management narrowed FY2026 revenue growth guidance to about 10% (from 10%–13%) due to weaker North American pickup truck demand.",
-                            "Shares have fallen 42.7% from their $737.76 52-week high and trade below all three key EMAs in a bearish trend.",
-                            "Uncertainty over the EPA\u0027s final 2027 heavy-duty NOx rule has slowed commercial truck orders and prompted a lower medium-duty forecast."
+                            "Morgan Stanley (Dec 10) and Barclays (Dec 16) downgraded CMI to Equal-weight, cutting targets to $489 and $475 on peak power-gen and margin concerns.",
+                            "Full-year 2026 revenue growth guidance was trimmed to about 10% due to softer North American pickup truck demand.",
+                            "Share price sits 38.1% below its $737.76 52-week high and remains below all three major moving averages (EMA 50/100/200).",
+                            "Accelera zero-emission segment remains loss-making after $458 million in 2025 impairment and restructuring charges tied to electrolyzer wind-downs."
                         ],
-               "fundamental":  "Cummins sits in the backup-power layer of the AI value chain, supplying high-horsepower generators and battery storage for data centers while operating a massive global engine and aftermarket network. In Q3 2026 (reported November 5, 2026), revenue rose 13% year-over-year to $9.44 billion, GAAP diluted EPS reached $8.25, and consolidated EBITDA hit a record $1.79 billion (18.9% margin). Power Systems was the standout with record $2.3 billion segment sales (+15% YoY) and a 25.4% EBITDA margin, though ~$200 million of shipments slipped into Q4 due to supply constraints. Management narrowed FY2026 revenue growth guidance to ~10% (from 10%–13%) on softer pickup truck orders while holding EBITDA margin guidance at ~18.2%. Cummins\u0027s core moat—engine engineering and its global Distribution service network—remains intact.",
-               "headline":  "Record Power Systems margins clash with Morgan Stanley downgrade and bearish trend",
+               "fundamental":  "Cummins pairs cyclical diesel and natural-gas truck engines with a rapidly expanding AI data-center power-generation franchise and a global aftermarket service network. In Q3 2026 (reported November 5), revenue rose 13% year-over-year to $9.44 billion, net income more than doubled to $1.14 billion ($8.25 per diluted share), and EBITDA reached a record $1.79 billion (18.9% margin). Power Systems was the standout, growing sales 15% to $2.29 billion with a 25.4% EBITDA margin, while power-generation product sales climbed 22% to $1.56 billion. Multi-year hyperscaler contracts extend large generator set backlogs into the second half of 2028, alongside growing Battery Energy Storage System (BESS) and natural-gas microgrid deployments. FY2025 external sales totaled $33.67 billion, led by Distribution (37%), Components (26%), Engine (24%), Power Systems (12%), and Accelera (1%)—highlighting how much genset volume and recurring service flow through Distribution.",
+               "headline":  "Bearish chart meets $3B buyback, EPA clarity, and Wall Street downgrades",
                "news":  [
-                            "On December 10, 2026, Morgan Stanley downgraded CMI from Overweight to Equal-weight and cut its price target from $588 to $489, citing valuation and questions over data-center power-generation durability; shares fell 4.38% to $422.62.",
-                            "On November 5, 2026, Cummins reported Q3 2026 revenue of $9.44 billion (+13% YoY), record 18.9% EBITDA margin, and $8.25 diluted EPS, while narrowing FY2026 revenue growth guidance to ~10% from 10%–13% on pickup truck softness.",
-                            "Following Q3 earnings, Truist maintained a Buy rating while lowering its price target from $779 to $637, joining Wells Fargo ($520, Overweight) and Citi ($525, Buy) in trimming targets amid broader multiple compression.",
-                            "On November 19, 2026, the EPA sent its revised 2027 heavy-duty NOx emissions rule to the White House for final review; CEO Jennifer Rumsey noted regulatory uncertainty had dampened near-term truck orders."
+                            "On December 18, 2026, the U.S. EPA finalized Model Year 2027 heavy-duty truck emissions amendments, keeping the 35 mg/hp-hr NOx limit intact while adding nonconformance penalties (NCPs), delaying extended useful-life rules until 2031, rolling back 10-year/450,000-mile warranty mandates, and ending mandatory DEF power derates.",
+                            "On December 16, 2026, Barclays downgraded Cummins from Overweight to Equal-weight and cut its price target from $600 to $475, citing a delayed margin-recovery timeline and fewer 2027 catalysts amid a lagging ISM manufacturing index.",
+                            "On December 14, 2026, Cummins\u0027 board authorized a new $3 billion share repurchase program to take effect after completing its 2021 $2 billion authorization, reinforcing its pledge to return 50% of operating cash flow to shareholders.",
+                            "On December 10, 2026, Morgan Stanley downgraded Cummins from Overweight to Equal-weight and lowered its price target from $588 to $489, citing valuation and concerns about the durability of peak power-generation demand.",
+                            "On December 3, 2026, Cummins paid its quarterly cash dividend of $2.20 per share to shareholders of record on November 20, reflecting its 17th consecutive year of dividend growth."
                         ],
-               "opportunity":  "For long-term AI-infrastructure investors, the 42.7% pullback from $737.76 has compressed CMI\u0027s valuation even as fundamentals hit record profitability. Management expects Q4 2026 revenue to reach a new record as ~$200 million in delayed Power Systems shipments are delivered. Beyond diesel backup generators, Cummins\u0027s large U.S. data-center battery energy storage deployment and its vast global Distribution service network create recurring aftermarket revenue that extends well past initial hyperscaler builds.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity profile is broadly sensible, but the revenue exposure score looks slightly too low. While core truck Engine and Components remain non-AI, Power Systems delivered record $2.3 billion Q3 2026 segment revenue at a 25.4% EBITDA margin, and Distribution—Cummins\u0027s largest external revenue segment—captures substantial intersegment data-center genset sales and service. I would nudge exposure slightly higher, while keeping market growth restrained given rising debate over whether data-center backup power demand is approaching a plateau.",
+               "opportunity":  "The December 14 $3 billion buyback and December 3 dividend underscore robust cash generation that cushions cyclical truck swings. Multi-year AI data-center backup power backlogs stretching into the second half of 2028, paired with new bridge-to-grid natural-gas microgrid and battery storage projects, provide multi-year revenue visibility. Furthermore, the December 18 EPA rule preserves the strict 35 mg/hp-hr NOx ceiling—favoring Cummins\u0027 emission-content moat—while eliminating costly extended warranty burdens and giving fleet buyers regulatory clarity heading into Model Year 2027.",
+               "opportunityCheck":  "The page\u0027s sub-scores look broadly sensible overall, with one clear upward nudge warranted on AI revenue exposure. Using external FY2025 sales rather than intersegment totals shows Power Systems is 12% external while Distribution is 37%—and Distribution itself captures substantial data-center backup generator sales and high-margin recurring service. With power-generation sales jumping 22% YoY in Q3 2026 and backlogs extending into H2 2028, Cummins\u0027 true AI-linked share is larger than a headline reading of Power Systems alone suggests. Conversely, the optionality score should stay restrained after Cummins wound down new commercial electrolyzer activity in Accelera.",
                "pros":  [
-                            "Q3 2026 EBITDA reached a record $1.79 billion (18.9% margin), led by Power Systems\u0027 25.4% margin on data-center generator demand.",
-                            "Power Systems segment revenue hit a record $2.3 billion (+15% YoY), with ~$200 million in delayed Q3 shipments set to bolster Q4.",
-                            "Cummins returned $661 million to shareholders in Q3 2026 and raised its quarterly dividend to $2.20 per share.",
-                            "Global Distribution service footprint (37% of FY2025 external sales) anchors recurring aftermarket revenue across trucks and data centers."
+                            "Board authorized a $3 billion share repurchase program on December 14, 2026, backing its commitment to return 50% of operating cash flow.",
+                            "Q3 2026 revenue grew 13% YoY to $9.44 billion with record $1.79 billion EBITDA (18.9% margin), led by Power Systems at a 25.4% margin.",
+                            "Data-center generator set backlog extends into the second half of 2028, driven by multi-year hyperscaler demand.",
+                            "EPA\u0027s December 18, 2026 final rule kept the 35 mg/hp-hr NOx limit while dropping 10-year warranty mandates and adding compliance flexibility."
                         ],
                "risks":  [
-                             "Potential cyclical slowdown or plateau in hyperscaler orders for diesel backup generators as grid and alternative power options expand.",
-                             "Prolonged weakness in North American pickup, medium-duty, and Class 8 commercial truck demand (~50% of external revenue).",
-                             "Implementation friction or pre-buy/post-buy demand volatility surrounding the EPA\u0027s final 2027 heavy-duty NOx emissions standards.",
-                             "Ongoing supply-chain bottlenecks in high-horsepower Power Systems components delaying revenue recognition."
+                             "Cyclical slowdown in North American medium- and heavy-duty or pickup truck orders beyond current guidance.",
+                             "Any pause or cancellation in hyperscaler data-center capex that softens peak Power Systems margins and backlogs.",
+                             "Higher transition and R\u0026D expenses or nonconformance penalties (NCPs) associated with rolling out Model Year 2027 compliant engines.",
+                             "Continued operating losses or restructuring costs inside the Accelera zero-emission segment."
                          ],
-               "summary":  "Cummins (CMI) closed at $422.62 on December 10, 2026, down 4.38% after Morgan Stanley downgraded the stock to Equal-weight (cutting its target from $588 to $489) over data-center power-gen durability. The pullback leaves CMI 42.7% below its $737.76 52-week high despite record Q3 2026 profitability (18.9% EBITDA margin; $2.3 billion Power Systems sales). While softer pickup truck orders and EPA 2027 NOx rule uncertainty trimmed FY2026 revenue growth guidance to ~10%, Cummins\u0027s engine technology and global service moat remain intact.",
-               "technical":  "As of December 10, 2026, CMI ($422.62, -4.38%) sits in a firmly bearish technical posture across its 501-day history. Price trades well below all three exponential moving averages—EMA 50 ($475.14), EMA 100 ($516.02), and EMA 200 ($537.58)—in full bearish alignment, confirming a sustained downtrend. Momentum remains weak: MACD 12/26/9 (a trend-following momentum gauge) is deeply negative at -11.71, though sitting above its -14.71 signal line (histogram +3.00), showing selling pressure had briefly eased before December 10\u0027s drop. RSI 14 (a 0–100 momentum gauge; under 30 is oversold) stands at 39.76—bearish but not yet oversold. Within Bollinger Bands 20/2 (volatility bands around the 20-day average), price sits below the $434.63 middle band and near lower-band support at $406.08. At 42.7% below its $737.76 52-week high and just 5.5% above its $400.51 52-week low, the $400–$406 zone is critical support, while $434.63 and $475.14 act as overhead resistance. Volume of 1.59 million matched the 1.60 million 20-day average, showing steady rather than panic selling."
+               "summary":  "Cummins (NYSE:CMI) is bouncing inside a broader downtrend as competing catalysts pull the stock both ways in December 2026. A new $3 billion share buyback (December 14) and regulatory relief in the EPA\u0027s Model Year 2027 NOx rule (December 18) support long-term cash flow and the moat, while back-to-back downgrades from Morgan Stanley (December 10) and Barclays (December 16) highlight peak power-generation and margin concerns. Trading at $456.52—38.1% below its $737.76 52-week high—CMI\u0027s long-term thesis remains intact, though its chart posture stays bearish below key moving averages.",
+               "technical":  "As of December 24, 2026, CMI closed at $456.52 (+0.94%), reflecting a short-term rebound within a broader bearish trend. Trendwise, the price sits below all three exponential moving averages (EMAs — smoothed averages that weight recent prices more heavily): EMA 50 ($462.61, 1.3% above), EMA 100 ($501.60, 9.0% above), and EMA 200 ($527.74, 13.5% above). The bearish order (EMA 50 \u003c EMA 100 \u003c EMA 200) confirms sustained downward pressure since retreating from higher levels. Momentum has turned constructive in the near term: MACD 12/26/9 (a trend-momentum oscillator comparing two averages) sits at -2.92 above its signal line of -7.90, leaving a positive histogram of +4.98, though both lines remain below zero. RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 overbought) is neutral at 56.6. In Bollinger Bands 20/2 (a volatility envelope around a 20-day average), price sits near the upper band at $460.86 (middle $438.17, lower $415.48), making $460.86–$462.61 immediate resistance and $438.17/$400.51 support. CMI trades in the lower sixth of its 52-week range ($400.51–$737.76), 38.1% off the high. Volume of 456,200 was just 36% of the 1,277,090 20-day average, typical of thin Christmas Eve trading, so the bounce lacks strong conviction."
            },
     "th":  {
-               "caution":  "การปรับลดคำแนะนำของ Morgan Stanley เมื่อ 10 ธ.ค. 2026 สะท้อนความกังวลหลักของตลาดว่าคำสั่งซื้อเครื่องปั่นไฟสำรองสำหรับดาต้าเซ็นเตอร์อาจใกล้จุดสูงสุดของวัฏจักรแล้ว ขณะเดียวกันยอดสั่งซื้อรถกระบะในอเมริกาเหนือที่ชะลอตัวและความไม่แน่นอนของเกณฑ์ไอเสีย EPA 2027 NOx ยังกดดันธุรกิจเครื่องยนต์หลัก ในเชิงเทคนิค CMI ยังอยู่ในขาลงชัดเจนต่ำกว่า EMA 50 ($475.14) หากหลุดจุดต่ำสุดรอบ 52 สัปดาห์ที่ $400.51 อาจเกิดแรงขายซ้ำเติมได้",
+               "caution":  "การถูกปรับลดอันดับติดต่อกันจาก Morgan Stanley (10 ธ.ค.) และ Barclays (16 ธ.ค.) สะท้อนความกังวลว่าอัตรากำไรและดีมานด์ระบบผลิตไฟฟ้าสำหรับ AI อาจเข้าใกล้จุดสูงสุดในปี 2027 ขณะเดียวกัน ยอดขายรถกระบะในอเมริกาเหนือที่อ่อนตัวทำให้บริษัทปรับลดคาดการณ์การเติบโตรายได้ปี 2026 เหลือราว 10% ทั้งนี้ ค่าใช้จ่าย R\u0026D สำหรับเครื่องยนต์รุ่นปี 2027 ดัชนีภาคการผลิต (ISM) ที่ชะลอตัว และค่าปรับช่วงเปลี่ยนผ่าน (NCPs) อาจกดดันอัตรากำไรระยะสั้น แม้กฎ EPA วันที่ 18 ธ.ค. จะช่วยลดความเสี่ยงด้านการรับประกันแล้วก็ตาม",
                "cons":  [
-                            "Morgan Stanley ปรับลดอันดับ CMI เป็น Equal-weight เมื่อ 10 ธ.ค. 2026 และหั่นเป้าราคาจาก $588 เหลือ $489 จากความกังวลความยั่งยืนของธุรกิจผลิตไฟฟ้า",
-                            "ผู้บริหารปรับกรอบคาดการณ์รายได้ปี 2026 แคบลงเหลือโต ~10% (จากเดิม 10%–13%) ตามยอดสั่งซื้อรถกระบะอเมริกาเหนือที่อ่อนตัว",
-                            "ราคาหุ้นร่วงลง 42.7% จากจุดสูงสุดรอบ 52 สัปดาห์ ($737.76) และเคลื่อนไหวต่ำกว่าเส้น EMA สำคัญทั้ง 3 เส้นในแนวโน้มขาลงชัดเจน",
-                            "ความไม่แน่นอนเรื่องเกณฑ์ไอเสีย EPA 2027 NOx ชะลอคำสั่งซื้อรถบรรทุกเชิงพาณิชย์และทำให้บริษัทต้องปรับลดคาดการณ์ตลาดรถบรรทุกขนาดกลาง"
+                            "Morgan Stanley (10 ธ.ค.) และ Barclays (16 ธ.ค.) ปรับลดอันดับเป็น Equal-weight พร้อมหั่นราคาเป้าหมายเหลือ $489 และ $475 จากความกังวลจุดสูงสุดของธุรกิจไฟฟ้าและอัตรากำไร",
+                            "บริษัทปรับลดคาดการณ์การเติบโตรายได้ปี 2026 เหลือราว 10% หลังความต้องการรถกระบะในอเมริกาเหนืออ่อนตัวลง",
+                            "ราคาหุ้นอยู่ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($737.76) ถึง 38.1% และยังอยู่ใต้เส้นค่าเฉลี่ยเคลื่อนที่สำคัญทั้งสามเส้น (EMA 50/100/200)",
+                            "กลุ่มธุรกิจ Accelera ยังขาดทุนต่อเนื่อง หลังบันทึกค่าใช้จ่ายด้อยค่าและปรับโครงสร้างรวม 458 ล้านดอลลาร์ในปี 2025 จากการชะลอธุรกิจอิเล็กโทรไลเซอร์"
                         ],
-               "fundamental":  "Cummins ทำหน้าที่เป็นโครงสร้างพื้นฐานด้านพลังงานสำรองในห่วงโซ่ AI โดยผลิตเครื่องปั่นไฟกำลังสูงและระบบกักเก็บพลังงานแบตเตอรี่ให้ดาต้าเซ็นเตอร์ ควบคู่กับธุรกิจเครื่องยนต์และเครือข่ายบริการทั่วโลก ใน Q3 2026 (ประกาศ 5 พ.ย. 2026) รายได้โต 13% YoY สู่ $9.44 พันล้าน กำไรต่อหุ้น $8.25 และ EBITDA ทำสถิติสูงสุด $1.79 พันล้าน (มาร์จิ้น 18.9%) โดยมีกลุ่ม Power Systems เป็นหัวหอก ทำยอดขายสถิติใหม่ $2.3 พันล้าน (+15% YoY) และมาร์จิ้นสูงถึง 25.4% แม้มีการส่งมอบราว $200 ล้านที่เลื่อนไป Q4 จากข้อจำกัดซัพพลายเชน ผู้บริหารปรับลดกรอบเป้ารายได้ทั้งปี 2026 เหลือโต ~10% แต่คงเป้ามาร์จิ้น EBITDA ที่ ~18.2% สะท้อนว่าความได้เปรียบด้านเทคโนโลยีเครื่องยนต์และเครือข่ายบริการทั่วโลกยังคงแข็งแกร่ง",
-               "headline":  "มาร์จิ้น Power Systems ทำสถิติใหม่ สวนทางแรงขายหลัง Morgan Stanley หั่นอันดับ",
+               "fundamental":  "Cummins ผสานธุรกิจเครื่องยนต์ดีเซลและก๊าซธรรมชาติที่เป็นวัฏจักรเข้ากับธุรกิจระบบผลิตไฟฟ้าสำรองสำหรับศูนย์ข้อมูล AI ที่เติบโตสูง และเครือข่ายบริการหลังการขายทั่วโลก ในไตรมาส 3 ปี 2026 (ประกาศ 5 พ.ย.) รายได้โต 13% YoY แตะ 9.44 พันล้านดอลลาร์ กำไรสุทธิพุ่งแตะ 1.14 พันล้านดอลลาร์ ($8.25 ต่อหุ้น) และ EBITDA ทำสถิติใหม่ที่ 1.79 พันล้านดอลลาร์ (อัตรากำไร 18.9%) โดยกลุ่ม Power Systems เป็นดาวเด่น มียอดขายโต 15% แตะ 2.29 พันล้านดอลลาร์ (อัตรากำไร EBITDA 25.4%) และยอดขายสินค้าผลิตไฟฟ้าพุ่ง 22% แตะ 1.56 พันล้านดอลลาร์ สัญญาระยะยาวกับไฮเปอร์สเกลเลอร์ทำให้คิวคำสั่งซื้อเครื่องกำเนิดไฟฟ้าขนาดใหญ่ยาวถึงครึ่งหลังปี 2028 ขณะที่รายได้ภายนอกทั้งปี 2025 อยู่ที่ 33.67 พันล้านดอลลาร์ นำโดย Distribution (37%), Components (26%), Engine (24%), Power Systems (12%) และ Accelera (1%) ซึ่งสะท้อนว่ารายได้และบริการเครื่องกำเนิดไฟฟ้าจำนวนมากไหลผ่านช่องทาง Distribution",
+               "headline":  "กราฟยังเป็นขาลงท่ามกลางซื้อหุ้นคืน $3B กฎ EPA ใหม่ และการลดอันดับจากโบรกเกอร์",
                "news":  [
-                            "เมื่อ 10 ธ.ค. 2026 Morgan Stanley ปรับลดอันดับ CMI จาก Overweight เป็น Equal-weight และลดเป้าราคาจาก $588 เหลือ $489 จากความกังวลเรื่องมูลค่าและความยั่งยืนของดีมานด์เครื่องปั่นไฟดาต้าเซ็นเตอร์ กดราคาหุ้นร่วง 4.38% ปิดที่ $422.62",
-                            "เมื่อ 5 พ.ย. 2026 Cummins รายงานงบ Q3 2026 รายได้ $9.44 พันล้าน (+13% YoY) มาร์จิ้น EBITDA ทำสถิติใหม่ 18.9% และ EPS $8.25 แต่ปรับลดกรอบคาดการณ์รายได้ทั้งปี 2026 เหลือโต ~10% จากเดิม 10%–13% เพราะยอดรถกระบะชะลอตัว",
-                            "หลังประกาศงบ Q3 2026 Truist คงคำแนะนำ Buy แต่ปรับลดเป้าราคาจาก $779 เหลือ $637 สอดคล้องกับ Wells Fargo ($520, Overweight) และ Citi ($525, Buy) ที่ทยอยปรับลดเป้าหมายตามการหดตัวของ Valuation ตลาด",
-                            "เมื่อ 19 พ.ย. 2026 หน่วยงาน EPA ส่งร่างเกณฑ์ไอเสีย NOx ปี 2027 ฉบับปรับปรุงให้ทำเนียบขาวพิจารณาขั้นสุดท้าย โดยซีอีโอ Jennifer Rumsey ระบุว่าความไม่ชัดเจนของกฎระเบียบดังกล่าวฉุดคำสั่งซื้อรถบรรทุกระยะสั้น"
+                            "เมื่อวันที่ 18 ธ.ค. 2026 EPA สหรัฐฯ ประกาศกฎสุดท้ายสำหรับมาตรฐานไอเสียรถบรรทุกหนักรุ่นปี 2027 โดยยังคงเพดาน NOx ที่ 35 mg/hp-hr แต่เพิ่มค่าปรับช่วงเปลี่ยนผ่าน (NCPs) เลื่อนกฎอายุการใช้งานไปปี 2031 ยกเลิกการขยายรับประกัน 10 ปี/450,000 ไมล์ และยกเลิกการบังคับลดกำลังเครื่องยนต์เมื่อน้ำยา DEF หมด",
+                            "เมื่อวันที่ 16 ธ.ค. 2026 Barclays ปรับลดอันดับ Cummins จาก Overweight เป็น Equal-weight และหั่นราคาเป้าหมายจาก $600 เหลือ $475 โดยชี้ว่าการฟื้นตัวของอัตรากำไรถูกเลื่อนออกไปและตัวกระตุ้นในปี 2027 น้อยลงท่ามกลางดัชนี ISM ที่ซบเซา",
+                            "เมื่อวันที่ 14 ธ.ค. 2026 บอร์ด Cummins อนุมัติโครงการซื้อหุ้นคืนวงเงินใหม่ 3 พันล้านดอลลาร์ ซึ่งจะเริ่มใช้หลังจบโครงการเดิมปี 2021 (2 พันล้านดอลลาร์) ตอกย้ำนโยบายคืนเงินสด 50% ของกระแสเงินสดจากการดำเนินงานให้ผู้ถือหุ้น",
+                            "เมื่อวันที่ 10 ธ.ค. 2026 Morgan Stanley ปรับลดอันดับจาก Overweight เป็น Equal-weight และลดราคาเป้าหมายจาก $588 เหลือ $489 จากประเด็นมูลค่าหุ้นและความกังวลเรื่องความยั่งยืนของจุดสูงสุดในธุรกิจผลิตไฟฟ้า",
+                            "เมื่อวันที่ 3 ธ.ค. 2026 Cummins จ่ายเงินปันผลรายไตรมาสที่ $2.20 ต่อหุ้น (สำหรับผู้ถือหุ้น ณ วันที่ 20 พ.ย.) นับเป็นปีที่ 17 ติดต่อกันที่บริษัทปรับเพิ่มเงินปันผล"
                         ],
-               "opportunity":  "สำหรับนักลงทุนโครงสร้างพื้นฐาน AI ระยะยาว การปรับฐานลง 42.7% จากจุดสูงสุด $737.76 ทำให้มูลค่าหุ้นลดลงมากสวนทางกับความสามารถทำกำไรที่ทำสถิติใหม่ ผู้บริหารคาดว่ารายได้ Q4 2026 จะทำสถิติสูงสุดต่อเมื่อส่งมอบงาน Power Systems ที่เลื่อนมาอีกราว $200 ล้านได้ครบ นอกจากนี้ การขยายสู่ระบบแบตเตอรี่กักเก็บพลังงานสำหรับดาต้าเซ็นเตอร์ขนาดใหญ่ในสหรัฐฯ และเครือข่าย Distribution ทั่วโลกยังช่วยสร้างรายได้บริการหลังการขายระยะยาวหลังจบเฟสก่อสร้างดาต้าเซ็นเตอร์",
-               "opportunityCheck":  "คะแนนโอกาสด้าน AI บนหน้าเว็บส่วนใหญ่สมเหตุสมผล แต่คะแนนสัดส่วนรายได้ที่เชื่อมโยงกับ AI ดูต่ำไปเล็กน้อย แม้ธุรกิจเครื่องยนต์และชิ้นส่วนรถบรรทุกหลักจะไม่เกี่ยวกับ AI แต่กลุ่ม Power Systems ทำรายได้สถิติ $2.3 พันล้านใน Q3 2026 ด้วยมาร์จิ้น 25.4% และกลุ่ม Distribution ซึ่งเป็นรายได้ภายนอกก้อนใหญ่สุด (37%) ยังเป็นช่องทางหลักส่งมอบและดูแลเครื่องปั่นไฟดาต้าเซ็นเตอร์ด้วย จึงควรขยับคะแนนด้านสัดส่วนรายได้ AI ขึ้นเล็กน้อย ขณะที่คงความระมัดระวังในคะแนนการเติบโตของตลาดท่ามกลางข้อถกเถียงเรื่องจุดอิ่มตัวของวัฏจักรดาต้าเซ็นเตอร์",
+               "opportunity":  "โครงการซื้อหุ้นคืน 3 พันล้านดอลลาร์ (14 ธ.ค.) และการจ่ายปันผลต่อเนื่องสะท้อนกระแสเงินสดที่แข็งแกร่งช่วยพยุงช่วงวัฏจักรรถบรรทุกชะลอตัว คิวคำสั่งซื้อเครื่องกำเนิดไฟฟ้าสำรองสำหรับศูนย์ข้อมูล AI ที่ยาวถึงครึ่งหลังปี 2028 รวมถึงโครงการไมโครกริดก๊าซธรรมชาติและระบบกักเก็บพลังงานแบตเตอรี่ (BESS) ช่วยเพิ่มความชัดเจนของรายได้ระยะยาว นอกจากนี้ กฎ EPA วันที่ 18 ธ.ค. ที่ยังคงเพดาน NOx 35 mg/hp-hr แต่ยกเลิกภาระรับประกันระยะยาว ยังเอื้อต่อความได้เปรียบด้านเทคโนโลยีบำบัดไอเสียของ Cummins และสร้างความชัดเจนให้ลูกค้าฟลีตสำหรับรุ่นปี 2027",
+               "opportunityCheck":  "คะแนนย่อยโอกาสทาง AI บนหน้าเว็บโดยรวมดูสมเหตุสมผลดี แต่อาจพิจารณาปรับเพิ่มด้านสัดส่วนรายได้ที่เชื่อมโยงกับ AI เล็กน้อย เพราะเมื่อดูจากยอดขายภายนอกจริงปี 2025 กลุ่ม Power Systems คิดเป็น 12% ขณะที่ Distribution คิดเป็นถึง 37% และช่องทาง Distribution เองก็ขายและให้บริการเครื่องกำเนิดไฟฟ้าสำรองสำหรับศูนย์ข้อมูลเป็นสัดส่วนที่สำคัญ เมื่อยอดขายกลุ่มผลิตไฟฟ้าโต 22% YoY ในไตรมาส 3 ปี 2026 และมีแบ็กล็อกยาวถึงครึ่งหลังปี 2028 ความเชื่อมโยงกับ AI จริงจึงสูงกว่าการดูเฉพาะ Power Systems ส่วนคะแนนด้านโอกาสต่อยอด (Optionality) ควรคงไว้ในระดับระมัดระวังหลังบริษัทชะลอธุรกิจอิเล็กโทรไลเซอร์ใน Accelera",
                "pros":  [
-                            "EBITDA ใน Q3 2026 ทำสถิติสูงสุด $1.79 พันล้าน (มาร์จิ้น 18.9%) นำโดยกลุ่ม Power Systems ที่ทำมาร์จิ้นสูงถึง 25.4% จากดีมานด์ดาต้าเซ็นเตอร์",
-                            "รายได้กลุ่ม Power Systems ทำสถิติใหม่ $2.3 พันล้าน (+15% YoY) และมียอดส่งมอบที่เลื่อนมาจาก Q3 ราว $200 ล้านรอหนุนงบ Q4",
-                            "บริษัทคืนเงินให้ผู้ถือหุ้น $661 ล้านใน Q3 2026 ผ่านปันผลและซื้อหุ้นคืน พร้อมปรับขึ้นปันผลรายไตรมาสเป็น $2.20 ต่อหุ้น",
-                            "เครือข่าย Distribution ทั่วโลก (37% ของรายได้ภายนอกปี 2025) สร้างรายได้บริการหลังการขายที่มั่นคงทั้งฝั่งรถบรรทุกและดาต้าเซ็นเตอร์"
+                            "บอร์ดอนุมัติโครงการซื้อหุ้นคืน 3 พันล้านดอลลาร์เมื่อ 14 ธ.ค. 2026 สอดคล้องกับนโยบายคืนเงินสด 50% ของกระแสเงินสดดำเนินงาน",
+                            "รายได้ Q3 2026 โต 13% YoY แตะ 9.44 พันล้านดอลลาร์ พร้อม EBITDA ทำสถิติใหม่ 1.79 พันล้านดอลลาร์ (อัตรากำไร 18.9%) นำโดย Power Systems ที่มาร์จิ้น 25.4%",
+                            "คิวคำสั่งซื้อเครื่องกำเนิดไฟฟ้าสำรองสำหรับศูนย์ข้อมูล AI ยาวถึงครึ่งหลังปี 2028 จากสัญญาระยะยาวของไฮเปอร์สเกลเลอร์",
+                            "กฎสุดท้ายของ EPA วันที่ 18 ธ.ค. 2026 คงเพดาน NOx ที่ 35 mg/hp-hr แต่ยกเลิกข้อบังคับรับประกัน 10 ปี และเพิ่มความยืดหยุ่นด้านการปฏิบัติตามกฎ"
                         ],
                "risks":  [
-                             "ความเสี่ยงที่คำสั่งซื้อเครื่องปั่นไฟดีเซลสำรองจากผู้ให้บริการคลาวด์รายใหญ่จะชะลอตัวลงเมื่อเข้าสู่ช่วงอิ่มตัวของวัฏจักร หรือมีทางเลือกพลังงานอื่นมาทดแทน",
-                             "ภาวะซบเซาที่อาจยืดเยื้อในตลาดรถกระบะและรถบรรทุกเชิงพาณิชย์อเมริกาเหนือ ซึ่งยังคิดเป็นราว 50% ของรายได้ภายนอกทั้งหมด",
-                             "ความผันผวนของคำสั่งซื้อรถบรรทุกก่อนและหลังการบังคับใช้เกณฑ์ไอเสีย EPA 2027 NOx ฉบับสุดท้าย",
-                             "ปัญหาคอขวดซัพพลายเชนในชิ้นส่วนเครื่องปั่นไฟกำลังสูงที่อาจทำให้การรับรู้รายได้กลุ่ม Power Systems ล่าช้ากว่ากำหนด"
+                             "วัฏจักรคำสั่งซื้อรถบรรทุกขนาดกลาง หนัก หรือรถกระบะในอเมริกาเหนือชะลอตัวมากกว่าที่คาดการณ์ไว้",
+                             "การชะลอหรือเลื่อนงบลงทุนศูนย์ข้อมูล (capex) ของกลุ่มไฮเปอร์สเกลเลอร์ ซึ่งอาจกดดันอัตรากำไรและแบ็กล็อกของ Power Systems",
+                             "ต้นทุนเปลี่ยนผ่าน ค่าใช้จ่าย R\u0026D หรือค่าปรับ NCPs ที่สูงขึ้นในการทยอยเปิดตัวเครื่องยนต์รุ่นปี 2027",
+                             "ผลขาดทุนและค่าใช้จ่ายปรับโครงสร้างที่อาจเกิดขึ้นต่อเนื่องในกลุ่มธุรกิจ Accelera"
                          ],
-               "summary":  "หุ้น Cummins (CMI) ปิดที่ $422.62 เมื่อวันที่ 10 ธ.ค. 2026 ลดลง 4.38% หลัง Morgan Stanley ปรับลดคำแนะนำเป็น Equal-weight และหั่นเป้าราคาจาก $588 เหลือ $489 จากความกังวลความยั่งยืนของดีมานด์เครื่องปั่นไฟดาต้าเซ็นเตอร์ ทำให้ราคาร่วงลง 42.7% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $737.76 แม้กำไร Q3 2026 จะทำสถิติสูงสุด (มาร์จิ้น EBITDA 18.9%, Power Systems โตทำสถิติ $2.3 พันล้าน) แม้ยอดรถกระบะและกฎ EPA 2027 NOx จะกดดันเป้ารายได้ปี 2026 เหลือโต ~10% แต่ความได้เปรียบเชิงโครงสร้างของบริษัทยังคงอยู่ครบ",
-               "technical":  "ณ วันที่ 10 ธ.ค. 2026 หุ้น CMI ($422.62, -4.38%) อยู่ในแนวโน้มขาลงชัดเจนจากข้อมูลย้อนหลัง 501 วันทำการ ราคาอยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่เอ็กซ์โปเนนเชียลทั้งหมด ได้แก่ EMA 50 ($475.14), EMA 100 ($516.02) และ EMA 200 ($537.58) เรียงตัวเป็นขาลงสมบูรณ์ ด้านโมเมนตัม MACD 12/26/9 (ตัวชี้วัดทิศทางและแรงส่งแนวโน้ม) ยังติดลบหนักที่ -11.71 แม้จะอยู่เหนือเส้น Signal ที่ -14.71 (ฮิสโตแกรม +3.00) ซึ่งบ่งชี้ว่าแรงขายเพิ่งชะลอตัวลงช่วงสั้นก่อนถูกเทขายซ้ำในวันที่ 10 ธ.ค. ขณะที่ RSI 14 (มาตรวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 39.76 สะท้อนภาวะอ่อนแรงแต่ยังไม่ถึงเขต Oversold ในกรอบ Bollinger Bands 20/2 (แถบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่ต่ำกว่าเส้นกลาง ($434.63) และเข้าใกล้แนวรับขอบล่างที่ $406.08 โดยมีแนวรับสำคัญถัดไปคือจุดต่ำสุดรอบ 52 สัปดาห์ที่ $400.51 (ห่างเพียง 5.5% จากราคาปัจจุบัน) ส่วนแนวต้านอยู่ที่ $434.63 และ $475.14 ปริมาณซื้อขาย 1.59 ล้านหุ้นใกล้เคียงค่าเฉลี่ย 20 วันที่ 1.60 ล้านหุ้น บ่งชี้ว่าเป็นแรงขายต่อเนื่องมากกว่าการเทขายตื่นตระหนก"
+               "summary":  "หุ้น Cummins (NYSE:CMI) กำลังดีดตัวระยะสั้นภายในกรอบขาลงใหญ่ ท่ามกลางข่าวบวกและข่าวลบที่ดึงราคาสวนทางกันในเดือนธันวาคม 2026 โครงการซื้อหุ้นคืน 3 พันล้านดอลลาร์ (14 ธ.ค.) และกฎ EPA ใหม่ที่ผ่อนคลายภาระรับประกัน (18 ธ.ค.) ช่วยหนุนกระแสเงินสดและความแข็งแกร่งระยะยาว แต่การถูกปรับลดอันดับจาก Morgan Stanley (10 ธ.ค.) และ Barclays (16 ธ.ค.) สะท้อนความกังวลเรื่องจุดสูงสุดของธุรกิจไฟฟ้าและอัตรากำไร ราคาหุ้นที่ $456.52 ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ 38.1% ทำให้กราฟยังเป็นขาลง แม้พื้นฐานระยะยาวจะยังคงอยู่ครบถ้วน",
+               "technical":  "ณ วันที่ 24 ธ.ค. 2026 CMI ปิดที่ $456.52 (+0.94%) เป็นการรีบาวด์ระยะสั้นในแนวโน้มหลักที่เป็นขาลง ราคาหุ้นอยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอกซ์โพเนนเชียล (EMA — ค่าเฉลี่ยถ่วงน้ำหนักที่เน้นราคาล่าสุด) ทั้งสามเส้น ได้แก่ EMA 50 ($462.61), EMA 100 ($501.60) และ EMA 200 ($527.74) โดยเรียงตัวแบบขาลง (EMA 50 \u003c 100 \u003c 200) ยืนยันแรงกดดันต่อเนื่อง ด้านโมเมนตัมระยะสั้นเริ่มดีขึ้น MACD 12/26/9 (อินดิเคเตอร์วัดทิศทางและแรงส่งจากเส้นค่าเฉลี่ยสองเส้น) อยู่ที่ -2.92 สูงกว่าเส้น Signal (-7.90) ทำให้ฮิสโตแกรมเป็นบวกที่ +4.98 แม้ทั้งคู่ยังต่ำกว่าศูนย์ ส่วน RSI 14 (มาตรวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป สูงกว่า 70 คือซื้อมากเกินไป) อยู่ที่ 56.6 ในโซนกลาง สำหรับ Bollinger Bands 20/2 (กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่ใกล้ขอบบน $460.86 (เส้นกลาง $438.17 ขอบล่าง $415.48) ทำให้ $460.86–$462.61 เป็นแนวต้านระยะใกล้ และ $438.17/$400.51 เป็นแนวรับ โดยหุ้นซื้อขายอยู่ช่วงล่างของกรอบ 52 สัปดาห์ ($400.51–$737.76) ต่ำกว่าจุดสูงสุด 38.1% ขณะที่วอลุ่ม 456,200 หุ้น คิดเป็นเพียง 36% ของค่าเฉลี่ย 20 วัน (1,277,090 หุ้น) ตามลักษณะการซื้อขายเบาบางช่วงก่อนวันคริสต์มาส จึงยังไม่ยืนยันแรงซื้อกลับที่แข็งแรง"
            },
     "sources":  [
                     {
+                        "date":  "2026-12-18",
+                        "publisher":  "U.S. Environmental Protection Agency",
+                        "title":  "EPA Finalizes Amendments to Model Year 2027 Heavy-Duty Engine and Vehicle Emissions Standards",
+                        "url":  "https://www.epa.gov/newsreleases/trump-epa-finalizes-18-billion-savings-american-truckers-through-commonsense-reforms"
+                    },
+                    {
+                        "date":  "2026-12-16",
+                        "publisher":  "Investing.com",
+                        "title":  "Barclays Cuts Cummins Stock Rating on Delayed Margin Recovery Outlook",
+                        "url":  "https://www.investing.com/news/analyst-ratings/barclays-cuts-cummins-stock-rating-on-delayed-margin-recovery-outlook-932CH-4332145"
+                    },
+                    {
+                        "date":  "2026-12-14",
+                        "publisher":  "Cummins Inc.",
+                        "title":  "Cummins Board Authorizes New $3 Billion Share Repurchase Program",
+                        "url":  "https://investor.cummins.com"
+                    },
+                    {
                         "date":  "2026-12-10",
                         "publisher":  "Investing.com",
-                        "title":  "Cummins stock rating cut by Morgan Stanley on valuation, power gen concerns",
-                        "url":  "https://www.investing.com/news/stock-market-news/cummins-stock-rating-cut-by-morgan-stanley-on-valuation-power-gen-concerns-4325680"
+                        "title":  "Cummins Stock Rating Cut by Morgan Stanley on Valuation, Power Gen Concerns",
+                        "url":  "https://www.investing.com/news/analyst-ratings/cummins-stock-rating-cut-by-morgan-stanley-on-valuation-power-gen-concerns-932CH-4328564"
                     },
                     {
                         "date":  "2026-11-05",
                         "publisher":  "Cummins Inc.",
                         "title":  "Cummins Reports Strong Third Quarter 2026 Results",
-                        "url":  "https://www.cummins.com/news/releases/2026/11/05/cummins-reports-strong-third-quarter-2026-results"
-                    },
-                    {
-                        "date":  "2026-11-05",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "Cummins Inc. Form 10-Q for the Quarterly Period Ended September 30, 2026",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/26172/000002617226000037/cmi-20260930.htm"
+                        "url":  "https://investor.cummins.com/news/detail/801/cummins-reports-strong-third-quarter-2026-results"
                     },
                     {
                         "date":  "2026-02-10",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "Cummins Inc. Form 10-K for the Fiscal Year Ended December 31, 2025",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/26172/000002617226000009/cmi-20251231.htm"
-                    },
-                    {
-                        "date":  "",
-                        "publisher":  "Markets Insider",
-                        "title":  "Cummins price target lowered to $637 from $779 at Truist",
-                        "url":  "https://www.marketsinsider.com/news/cummins-price-target-lowered-to-637-from-779-at-truist-1035544719"
+                        "publisher":  "U.S. SEC EDGAR",
+                        "title":  "Cummins Inc. FY2025 Form 10-K Annual Report",
+                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0000026172"
                     }
                 ],
     "revenueMix":  {
@@ -748,35 +758,35 @@
                        "segments":  [
                                         {
                                             "ai":  "partly",
-                                            "name":  "Distribution (parts, service \u0026 data-center genset channel)",
-                                            "name_th":  "จัดจำหน่ายและบริการ (อะไหล่ บริการ และช่องทางขายเครื่องปั่นไฟดาต้าเซ็นเตอร์)",
+                                            "name":  "Distribution",
+                                            "name_th":  "ธุรกิจจัดจำหน่ายและบริการหลังการขาย (Distribution)",
                                             "pct":  37
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Components (aftertreatment, turbochargers \u0026 drivetrains)",
-                                            "name_th":  "ชิ้นส่วนเครื่องยนต์และระบบบำบัดไอเสีย",
+                                            "name":  "Components",
+                                            "name_th":  "ชิ้นส่วนและระบบเครื่องยนต์ (Components)",
                                             "pct":  26
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Engine (heavy/medium-duty \u0026 pickup truck engines)",
-                                            "name_th":  "เครื่องยนต์รถบรรทุกและเครื่องจักร",
+                                            "name":  "Engine",
+                                            "name_th":  "เครื่องยนต์ (Engine)",
                                             "pct":  24
                                         },
                                         {
                                             "ai":  "partly",
-                                            "name":  "Power Systems (direct sales of data-center \u0026 industrial gensets)",
-                                            "name_th":  "ระบบผลิตไฟฟ้า (ยอดขายตรงเครื่องปั่นไฟดาต้าเซ็นเตอร์และอุตสาหกรรม)",
+                                            "name":  "Power Systems",
+                                            "name_th":  "ระบบผลิตไฟฟ้าและพลังงาน (Power Systems)",
                                             "pct":  12
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Accelera (zero-emission \u0026 electrolyzers)",
-                                            "name_th":  "Accelera (พลังงานสะอาดและอิเล็กโทรไลเซอร์)",
+                                            "name":  "Accelera",
+                                            "name_th":  "พลังงานสะอาดและไร้การปล่อยมลพิษ (Accelera)",
                                             "pct":  1
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/26172/000002617226000009/cmi-20251231.htm"
+                       "source":  "https://www.sec.gov/edgar/browse/?CIK=0000026172"
                    }
 }

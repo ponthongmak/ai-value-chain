@@ -2,85 +2,47 @@
     "ticker":  "SNPS",
     "name":  "Synopsys",
     "symbol":  "NASDAQ:SNPS",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:54:51Z",
+    "generatedAt":  "2026-12-25T14:55:33Z",
     "costUsd":  null,
-    "stance":  "neutral",
-    "thesis":  "intact",
+    "durationSec":  223,
+    "tokens":  null,
+    "stance":  "bearish",
+    "thesis":  "watch",
     "indicators":  {
                        "symbol":  "NASDAQ:SNPS",
                        "yahoo":  "SNPS",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:52:37Z",
-                       "price":  442.37,
-                       "open":  454,
-                       "high":  461,
-                       "low":  441.03,
-                       "volume":  2571800,
-                       "avgVolume20":  1930415,
-                       "changePct":  -3.27,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T14:52:15Z",
+                       "price":  425.73,
+                       "open":  421.65,
+                       "high":  428.95,
+                       "low":  419.17,
+                       "volume":  908800,
+                       "avgVolume20":  2274630,
+                       "changePct":  0.79,
                        "historyDays":  501,
-                       "ema50":  437.69,
-                       "ema100":  438.56,
-                       "ema200":  443.44,
+                       "ema50":  440.98,
+                       "ema100":  440.29,
+                       "ema200":  443.99,
                        "bb":  {
-                                  "upper":  464.18,
-                                  "middle":  428.26,
-                                  "lower":  392.34
+                                  "upper":  480.65,
+                                  "middle":  437.37,
+                                  "lower":  394.09
                               },
                        "macd":  {
-                                    "macd":  -4.79,
-                                    "signal":  -7.92,
-                                    "hist":  3.14
+                                    "macd":  0.57,
+                                    "signal":  1.58,
+                                    "hist":  -1.01
                                 },
-                       "rsi14":  52.34,
+                       "rsi14":  45.6,
                        "high52w":  539.48,
                        "low52w":  362.55,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         461.5
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         463.93
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         455.02
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         454.34
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         447.26
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         446.07
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         454.53
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         437.16
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         442.27
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         436.63
-                                     ],
                                      [
                                          "2026-07-08",
                                          434.5
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          442.37
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         435
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         453.55
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         447.22
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         451.12
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         474.32
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         480.88
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         472.57
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         422.1
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         422.41
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         425.73
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          472.35,
-                                          472.02,
-                                          471.36,
-                                          470.69,
-                                          469.77,
-                                          468.84,
-                                          468.28,
-                                          467.06,
-                                          466.09,
-                                          464.93,
                                           463.74,
                                           462.94,
                                           462.26,
@@ -642,111 +634,123 @@
                                           437.37,
                                           436.68,
                                           437.49,
-                                          437.69
+                                          437.69,
+                                          437.58,
+                                          438.21,
+                                          438.56,
+                                          439.05,
+                                          440.44,
+                                          442.02,
+                                          443.22,
+                                          442.39,
+                                          441.61,
+                                          440.98
                                       ]
                    },
     "en":  {
-               "caution":  "Watch three pressures closely. First, Synopsys carries roughly $10 billion in total debt from the Ansys buyout, leaving a wide gap between Q4 GAAP EPS ($0.84) and non-GAAP EPS ($4.42) due to amortization and integration costs. Second, management warned that China chip-design starts remain constrained by export controls, and FY2027 guidance assumes no new restrictions. Third, the December 10 drop of 3.27% on above-average volume shows sellers still defend the $443–$464 zone.",
+               "caution":  "The biggest near-term risk is U.S. export-control enforcement after Congress passed S. 6088 on Dec 20–21, 2026, given China\u0027s roughly 10% revenue share and management\u0027s earlier assumption of no new restrictions. Near-term technicals are weak after the Dec 22 drop, with overhead resistance clustered at $440.29–$443.99 (all three EMAs). Investors should also watch FY2027 execution, as management kept full-year revenue guidance in line despite record backlog, plus Ansys integration margins and broader late-cycle semiconductor sentiment highlighted by Citi on Dec 22.",
                "cons":  [
-                            "Total debt sits near $10 billion post-Ansys, compressing Q4 GAAP EPS to $0.84 versus $4.42 non-GAAP.",
-                            "China chip-design starts remain pressured by U.S. export controls, with FY2027 guidance assuming no new curbs.",
-                            "Shares slipped 3.27% on Dec 10 to $442.37 on 1.33x average volume, failing to hold above the 200-day EMA ($443.44).",
-                            "Ansys now represents 31% of FY2026 revenue, diluting pure-play AI exposure with slower-growing industrial end markets."
+                            "Passed U.S. export-control bill (S. 6088) on Dec 20–21, 2026 threatens roughly 10% China revenue exposure and disrupted FY2027 forecast assumptions.",
+                            "Citi flagged middle-to-late-stage semiconductor cycle risks on Dec 22, 2026, pulling sector sentiment and SNPS sharply lower.",
+                            "FY2027 revenue guidance of $11.10B–$11.20B stayed roughly in line despite the $3B+ sequential jump in backlog.",
+                            "Share price trades below all three key EMAs ($440.29–$443.99) with negative short-term MACD momentum and holiday-thin volume."
                         ],
-               "fundamental":  "Synopsys sits at the design bottleneck of the AI value chain through its EDA duopoly and interface-IP catalog (HBM, PCIe, die-to-die). FY2026 revenue jumped 39% to $9.774 billion, including a full-year $3.030 billion contribution from Ansys, while non-GAAP operating margin expanded 450 basis points to 41.8%. Crucially, Design IP shook off earlier FY2026 softness to grow 29% year-over-year in Q4 ($523.4 million), lifting full-year IP to $1.858 billion. A $1B+ AWS custom-silicon IP agreement shifts part of IP toward volume-linked royalties, helping drive a record $14 billion backlog and FY2027 guidance of $11.1B–$11.2B revenue and $19.04–$19.12 non-GAAP EPS. Full-year free cash flow reached $3 billion against $3.6 billion in cash and ~$10 billion in debt.",
-               "headline":  "Record $14B backlog and Q4 beat meet pullback at 200-day EMA",
+               "fundamental":  "Synopsys reported record FY2026 (ended Oct 31, 2026) revenue of $9.774 billion (+39% YoY), lifting it into a broader silicon-to-systems platform following Ansys\u0027s $3.030 billion first full-year contribution. By reporting segment, Design Automation (which folds in core EDA and Ansys) delivered $7.916 billion (81%) and Design IP delivered $1.858 billion (19%), with IP rebounding strongly in Q4 at $523 million. Core moat drivers remain intact: an EDA duopoly, deep interface-IP leadership, AI agentic engineering tools (over 100 active engagements), and a multi-year Nvidia partnership backed by Nvidia\u0027s $2 billion equity stake. FY2027 guidance calls for $11.10B–$11.20B in revenue and $19.04–$19.12 in non-GAAP EPS, though China export-control implementation is the key variable to monitor.",
+               "headline":  "Record $14B backlog vs. new U.S. China export-control overhang",
                "news":  [
-                            "On December 8, 2026, Synopsys beat Q4 FY2026 estimates with $2.612 billion in revenue (+16% YoY) and $4.42 non-GAAP EPS, while guiding FY2027 revenue to $11.1B–$11.2B and revealing a record ~$14 billion backlog.",
-                            "On December 9, 2026, SNPS surged nearly 9% to $457.33 as Rosenblatt raised its price target to $640 and Needham reiterated Buy at $620, before profit-taking pulled shares down 3.27% to $442.37 on December 10.",
-                            "On December 10, 2026, Synopsys launched the Sentaurus II TCAD platform, uniting Synopsys TCAD, Ansys multiphysics, physics-AI, and GPU acceleration for foundry customers including Samsung Electronics and GlobalFoundries.",
-                            "On December 1, 2026, Synopsys marked the anniversary of its strategic NVIDIA partnership at GTC DC 2026, showcasing joint agentic AI, physical AI, and digital-twin engineering workflows."
+                            "Dec 8, 2026: Synopsys reported Q4 FY2026 revenue of $2.612B (+15.9% YoY) and non-GAAP EPS of $4.42, beating guidance, while exiting FY2026 with a record ~$14B backlog (up over $3B sequentially) and guiding FY2027 revenue to $11.10B–$11.20B.",
+                            "Dec 9, 2026: Major Wall Street firms reiterated Buy ratings post-earnings (Deutsche Bank $640, Needham $620, Citi $610, BofA/Goldman/J.P. Morgan/Stifel $600), citing backlog strength and AI multi-die demand, lifting shares ~6–9% initially.",
+                            "Dec 20–21, 2026: The U.S. Senate and House (331–0) passed S. 6088, the Export Controls Modernization Act of 2026, tightening AI chip, cloud remote-access, and enforcement rules targeting China and awaiting presidential signature.",
+                            "Dec 22, 2026: SNPS dropped sharply alongside a broader semiconductor sell-off after S. 6088 passed and Citi warned the chip cycle is entering its middle-to-late stages, raising concern over Synopsys\u0027s ~10% China revenue exposure."
                         ],
-               "opportunity":  "For long-term AI infrastructure holders, Synopsys is evolving from a pure seat-license EDA vendor into a full silicon-to-systems platform. Hyperscalers designing custom AI accelerators—highlighted by the $1B+ AWS deal spanning Trainium and Graviton—are adopting Synopsys application-optimized IP under a license-plus-royalty model that scales with chip volume. Meanwhile, integrating Ansys multiphysics into tools like Sentaurus II addresses 3D-IC thermal and power bottlenecks, while $3 billion in annual free cash flow supports rapid debt paydown.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores are broadly on target, with market position rightly the standout given the EDA duopoly and interface-IP breadth. However, optionality deserves an upward move: the $1B+ AWS custom-silicon IP deal introduces volume-linked royalties on top of licenses, and the Dec 10 Sentaurus II launch shows real Ansys-plus-EDA multiphysics cross-sell into AI chips. AI revenue exposure should stay moderate rather than jump sharply, because Ansys\u0027s full-year contribution now accounts for 31% of revenue and remains weighted toward non-AI industrial engineering.",
+               "opportunity":  "Long-term structural demand for AI chips, multi-die packaging, and high-speed interface IP continues to expand Synopsys\u0027s addressable market and revenue visibility, evidenced by its ~$14 billion backlog. The full integration of Ansys opens cross-selling into multiphysics simulation, while Nvidia\u0027s partnership and $2 billion equity stake accelerate GPU- and AI-assisted engineering workflows. On the chart, if selling pressure eases, the lower Bollinger Band near $394.09 and the 52-week low at $362.55 mark key downside support zones investors often watch.",
+               "opportunityCheck":  "The page\u0027s sub-scores broadly reflect Synopsys\u0027s strong duopoly position and IP depth, though two adjustments look warranted after FY2026 results. First, AI revenue exposure should edge slightly lower because Ansys\u0027s full-year $3.030B contribution (~31% of revenue) dilutes pure AI-driven sales toward diversified industrial, automotive, and aerospace simulation. Second, bottleneck and pricing power deserves a modest nudge higher: the ~$14B record backlog, strong Design IP rebound, and multi-die complexity demonstrate durable mission-critical leverage before chips ever reach fabrication.",
                "pros":  [
-                            "Q4 FY2026 revenue ($2.612B) and non-GAAP EPS ($4.42) beat estimates, with FY2027 EPS guided to $19.04–$19.12.",
-                            "Order backlog surged over $3 billion sequentially to a record ~$14 billion on hyperscaler AI chip deals.",
-                            "Design IP rebounded 29% YoY in Q4 ($523.4M), aided by a $1B+ AWS license-plus-royalty custom-silicon agreement.",
-                            "FY2026 non-GAAP operating margin expanded 450 bps to 41.8%, generating $3 billion in free cash flow."
+                            "Q4 FY2026 beat estimates on Dec 8, 2026, with $2.612B revenue (+15.9% YoY) and $4.42 non-GAAP EPS (+52.4% YoY).",
+                            "Record FY2026 backlog jumped over $3B sequentially to ~$14B, providing strong multi-year revenue visibility.",
+                            "FY2027 guidance projects $11.10B–$11.20B revenue (~15% growth) and $19.04–$19.12 non-GAAP EPS (~27% growth).",
+                            "Strategic Nvidia partnership (backed by a $2B equity stake) and 100+ active engagements in AI agentic tools strengthen the long-term moat.",
+                            "Analyst consensus remains Strong Buy across 26 analysts with zero sell ratings following the Dec 8 print."
                         ],
                "risks":  [
-                             "Further tightening of U.S. export controls on EDA software or IP sales to China.",
-                             "Execution and deleveraging risk on ~$10 billion in Ansys-acquisition debt if semiconductor R\u0026D slows.",
-                             "Lumpy Design IP revenue timing and high customer concentration among top hyperscalers and foundries.",
-                             "Sustained competition from Cadence Design Systems in AI-driven EDA and multiphysics system analysis."
+                             "Implementation and licensing fallout from S. 6088 on China (~10% of revenue) and broader EDA/IP demand.",
+                             "Potential slowdown in semiconductor R\u0026D budgets if the chip cycle cools further.",
+                             "Integration and margin execution risks while absorbing Ansys ($3.030B in FY2026 revenue).",
+                             "High technical sensitivity to overhead EMA resistance ($440.29–$443.99) if sector volatility persists."
                          ],
-               "summary":  "Synopsys (NASDAQ:SNPS) delivered a strong Q4 FY2026 beat on December 8, 2026, posting $2.612 billion in revenue (+16% YoY), $4.42 non-GAAP EPS, and a record ~$14 billion backlog—up over $3 billion sequentially on hyperscaler custom-AI silicon demand. Shares jumped nearly 9% to $457.33 on December 9 before pulling back 3.27% to $442.37 on December 10, slipping just below the 200-day EMA ($443.44). The long-term EDA-and-IP moat remains intact, though ~$10 billion in Ansys-related debt and China export curbs keep near-term technicals neutral.",
-               "technical":  "SNPS closed at $442.37 on December 10, 2026 (-3.27%), retracing part of its post-earnings rally after touching an intraday high of $461. Trend signals are mixed: price sits above its 50-day EMA ($437.69) and 100-day EMA ($438.56)—exponential moving averages that track short- and medium-term trends—but slipped $1.07 back below the 200-day EMA ($443.44). All three EMAs remain tightly clustered in a bearish stack (200 \u003e 100 \u003e 50), making $437–$439 nearby support and $443–$464 key resistance. Momentum is stabilizing: MACD (12/26/9, a trend-momentum gauge) stays negative at -4.79 but sits above its -7.92 signal line with a +3.14 histogram, while RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 overbought) sits neutral at 52.34. Price holds the upper half of its 20-day Bollinger Bands ($392.34–$464.18, midline $428.26) and sits at 45% of its 52-week range ($362.55–$539.48). Volume of 2.57 million shares (1.33x the 20-day average) confirms active profit-taking near the upper band."
+               "summary":  "Synopsys (NASDAQ:SNPS) delivered a strong FY2026 finish on Dec 8, 2026, beating Q4 expectations with $2.612B revenue and $4.42 non-GAAP EPS while growing backlog past $14B. However, shares reversed sharply in late December after Congress passed S. 6088 (Export Controls Modernization Act of 2026) on Dec 20–21 and Citi warned of a late-stage chip cycle on Dec 22. At $425.73 (Dec 24, 2026), SNPS trades below all key moving averages; its EDA duopoly moat remains strong, but China (~10% of revenue) warrants close monitoring.",
+               "technical":  "As of Dec 24, 2026, SNPS closed at $425.73 (+0.79% on the day) in a bearish technical posture after reversing its post-earnings rally. Trend: price sits below all three exponential moving averages — EMA 50 ($440.98), EMA 100 ($440.29), and EMA 200 ($443.99) — which measure trend over short, medium, and long horizons and form a tight overhead resistance cluster between $440.29 and $443.99. Momentum: MACD (12/26/9, a trend-momentum indicator) stands at 0.57 below its signal line of 1.58, with a negative histogram (-1.01) showing fading short-term strength; RSI 14 (a 0–100 momentum gauge; under 30 is oversold) is soft at 45.6. Volatility and position: within Bollinger Bands (20/2, volatility envelopes around a 20-day average), price lies in the lower half below the middle band ($437.37), with lower-band support at $394.09 and upper-band resistance at $480.65. In the 52-week range ($362.55–$539.48), SNPS sits about 36% above the low and 21% below the high. Volume on Dec 24 was 908,800 shares — roughly 60% below the 20-day average of 2,274,630 — so Christmas Eve\u0027s modest bounce lacked strong conviction."
            },
     "th":  {
-               "caution":  "มี 3 ประเด็นที่ต้องติดตามอย่างใกล้ชิด หนึ่งคือหนี้สินรวมราว $10 พันล้านจากการเข้าซื้อ Ansys ซึ่งทำให้กำไรต่อหุ้นแบบ GAAP ใน Q4 อยู่ที่ $0.84 ต่ำกว่า non-GAAP ($4.42) มากจากค่าตัดจำหน่ายและต้นทุนควบรวม สองคือการออกแบบชิปใหม่ในจีนยังชะลอตัวจากมาตรการควบคุมการส่งออก และเป้ารายได้ FY2027 ตั้งอยู่บนสมมติฐานว่าจะไม่มีข้อจำกัดใหม่เพิ่มเติม สามคือราคาหุ้นร่วง 3.27% ในวันที่ 10 ธ.ค. ด้วยวอลุ่มสูงกว่าค่าเฉลี่ย สะท้อนแรงขายทำกำไรบริเวณแนวต้าน $443–$464",
+               "caution":  "ความเสี่ยงสำคัญระยะสั้นคือการบังคับใช้กฎหมายควบคุมการส่งออกสหรัฐฯ หลังสภาคองเกรสผ่านร่างกฎหมาย S. 6088 เมื่อวันที่ 20–21 ธ.ค. 2026 โดยจีนคิดเป็นราว 10% ของรายได้ และประมาณการเดิมของบริษัทตั้งสมมติฐานว่าจะไม่มีข้อจำกัดใหม่ ด้านเทคนิคหุ้นยังอ่อนแรงหลังถูกเทขายวันที่ 22 ธ.ค. โดยมีแนวต้านสำคัญกระจุกตัวที่ $440.29–$443.99 (EMA ทั้งสามเส้น) นอกจากนี้ควรติดตามการส่งมอบตามเป้าหมาย FY2027 หลังบริษัทคงกรอบคาดการณ์รายได้แม้ backlog ทำสถิติสูงสุด รวมถึงอัตรากำไรจากการรวม Ansys และมุมมองวัฏจักรชิประยะกลางถึงปลายจาก Citi",
                "cons":  [
-                            "หนี้สินรวมสูงราว $10 พันล้านหลังซื้อ Ansys กดดันกำไร GAAP Q4 เหลือ $0.84 เทียบกับ non-GAAP $4.42",
-                            "ตลาดออกแบบชิปในจีนยังถูกกดดันจากมาตรการควบคุมการส่งออกของสหรัฐฯ และเป้า FY2027 ยังไม่เผื่อข้อจำกัดใหม่",
-                            "ราคาหุ้นย่อตัว 3.27% สู่ $442.37 ในวันที่ 10 ธ.ค. ด้วยวอลุ่ม 1.33 เท่าของค่าเฉลี่ย ยืนเหนือ EMA 200 ($443.44) ไม่สำเร็จ",
-                            "Ansys คิดเป็น 31% ของรายได้ FY2026 ทำให้สัดส่วนรายได้ AI บริสุทธิ์ลดลงจากกลุ่มอุตสาหกรรมดั้งเดิมที่โตช้ากว่า"
+                            "ร่างกฎหมายควบคุมการส่งออกสหรัฐฯ S. 6088 ที่ผ่านสภาเมื่อ 20–21 ธ.ค. 2026 กดดันความเสี่ยงรายได้จีนราว 10% และกระทบสมมติฐานปี FY2027",
+                            "Citi เตือนเมื่อ 22 ธ.ค. 2026 ว่าวัฏจักรเซมิคอนดักเตอร์เข้าสู่ช่วงกลางถึงปลาย ทำให้หุ้นกลุ่มชิปและ SNPS ปรับตัวลงแรง",
+                            "คาดการณ์รายได้ปี FY2027 ที่ $11.10B–$11.20B ใกล้เคียงเป้าหมายเดิม แม้ backlog จะเพิ่มขึ้นกว่า $3B ในไตรมาสเดียว",
+                            "ราคาหุ้นอยู่ต่ำกว่า EMA ทั้งสามเส้น ($440.29–$443.99) ขณะที่โมเมนตัม MACD ระยะสั้นติดลบและวอลุ่มเบาบางช่วงวันหยุด"
                         ],
-               "fundamental":  "Synopsys ครองจุดคอขวดสำคัญของห่วงโซ่อุปทาน AI ผ่านธุรกิจผูกขาดคู่ด้านซอฟต์แวร์ EDA และคลัง IP เชื่อมต่อชิปที่ใหญ่ที่สุด (เช่น HBM, PCIe, die-to-die) รายได้ปี FY2026 พุ่ง 39% แตะ $9.774 พันล้าน โดยรับรู้รายได้ Ansys เต็มปี $3.030 พันล้าน พร้อมอัตรากำไรจากการดำเนินงาน non-GAAP ที่ขยายตัว 450 bps สู่ 41.8% จุดเด่นคือกลุ่ม Design IP พลิกฟื้นโต 29% YoY ใน Q4 ($523.4 ล้าน) ดันรายได้ IP ทั้งปีเป็น $1.858 พันล้าน ดีล Custom Silicon IP มูลค่ากว่า $1 พันล้านกับ AWS ที่เพิ่มโมเดลค่าลิขสิทธิ์ตามยอดผลิตชิป ช่วยหนุน Backlog แตะระดับสูงสุดเป็นประวัติการณ์ $14 พันล้าน พร้อมเป้ารายได้ FY2027 ที่ $11.1–$11.2 พันล้าน และ non-GAAP EPS $19.04–$19.12 ขณะที่กระแสเงินสดอิสระปี FY2026 ทำได้ถึง $3 พันล้าน เทียบกับเงินสด $3.6 พันล้านและหนี้สินราว $10 พันล้าน",
-               "headline":  "งบ Q4 เกินคาดและ Backlog แตะ $14B แต่หุ้นย่อตัวใต้ EMA 200",
+               "fundamental":  "Synopsys รายงานรายได้ปีงบ FY2026 (สิ้นสุด 31 ต.ค. 2026) สูงเป็นประวัติการณ์ที่ $9.774 พันล้าน (+39% YoY) จากการก้าวสู่แพลตฟอร์มซิลิคอนสู่ระบบครบวงจร หลัง Ansys สร้างรายได้เต็มปีแรก $3.030 พันล้าน แบ่งตามกลุ่มรายงานได้เป็น Design Automation (รวม EDA เดิมและ Ansys) $7.916 พันล้าน (81%) และ Design IP $1.858 พันล้าน (19%) โดย IP ฟื้นตัวเด่นในไตรมาส 4 ที่ $523 ล้าน คูเมืองหลักยังแข็งแกร่งทั้งสถานะผู้ผูกขาดร่วมด้าน EDA คลัง interface-IP ใหญ่ที่สุด เครื่องมือ AI agentic ที่มีลูกค้าใช้งานจริงกว่า 100 ราย และความร่วมมือระยะยาวกับ Nvidia ซึ่งถือหุ้นมูลค่า $2 พันล้าน เป้าหมาย FY2027 อยู่ที่รายได้ $11.10B–$11.20B และ non-GAAP EPS $19.04–$19.12 โดยมีกฎส่งออกจีนเป็นตัวแปรสำคัญที่ต้องติดตาม",
+               "headline":  "Backlog สูงสุดเป็นประวัติการณ์ $14B ปะทะแรงกดดันคุมส่งออกจีน",
                "news":  [
-                            "8 ธ.ค. 2026: Synopsys รายงานงบ Q4 FY2026 สูงกว่าคาด ด้วยรายได้ $2.612 พันล้าน (+16% YoY) และ non-GAAP EPS $4.42 พร้อมคงเป้ารายได้ FY2027 ที่ $11.1–$11.2 พันล้าน และเผย Backlog สูงสุดเป็นประวัติการณ์ราว $14 พันล้าน",
-                            "9 ธ.ค. 2026: หุ้น SNPS พุ่งเกือบ 9% ปิดที่ $457.33 หลัง Rosenblatt ปรับเป้าราคาขึ้นเป็น $640 และ Needham คงคำแนะนำ Buy ที่ $620 ก่อนถูกขายทำกำไรลง 3.27% มาปิดที่ $442.37 ในวันที่ 10 ธ.ค.",
-                            "10 ธ.ค. 2026: เปิดตัวแพลตฟอร์ม Sentaurus II TCAD รุ่นใหม่ ผสานซอฟต์แวร์ TCAD ของ Synopsys เข้ากับระบบจำลองฟิสิกส์ของ Ansys, physics-AI และการเร่งความเร็วด้วย GPU รองรับลูกค้ารายใหญ่อย่าง Samsung และ GlobalFoundries",
-                            "1 ธ.ค. 2026: ฉลองครบรอบความร่วมมือเชิงกลยุทธ์กับ NVIDIA ในงาน GTC DC 2026 โดยนำเสนอความก้าวหน้าด้าน agentic AI, physical AI และ digital twin สำหรับการออกแบบวิศวกรรม"
+                            "8 ธ.ค. 2026: Synopsys รายงานรายได้ Q4 FY2026 ที่ $2.612B (+15.9% YoY) และ non-GAAP EPS $4.42 สูงกว่าคาด พร้อมปิดปีด้วย backlog สูงสุดเป็นประวัติการณ์ราว $14B (เพิ่มขึ้นกว่า $3B QoQ) และคาดรายได้ FY2027 ที่ $11.10B–$11.20B",
+                            "9 ธ.ค. 2026: โบรกเกอร์รายใหญ่คงคำแนะนำ Buy หลังงบออก (Deutsche Bank $640, Needham $620, Citi $610, BofA/Goldman/J.P. Morgan/Stifel $600) จากแรงหนุน backlog และชิป AI multi-die หนุนหุ้นดีดขึ้นราว 6–9% ในช่วงแรก",
+                            "20–21 ธ.ค. 2026: วุฒิสภาและสภาผู้แทนราษฎรสหรัฐฯ (331–0) ผ่านร่างกฎหมาย S. 6088 (Export Controls Modernization Act of 2026) ยกระดับการควบคุมชิป AI การเข้าถึงคลาวด์ และบทลงโทษต่อจีน เหลือรอประธานาธิบดีลงนาม",
+                            "22 ธ.ค. 2026: หุ้น SNPS ร่วงแรงพร้อมกลุ่มเซมิคอนดักเตอร์หลัง S. 6088 ผ่านสภา และ Citi ออกมุมมองระมัดระวังว่าวัฏจักรชิปเข้าสู่ระยะกลางถึงปลาย กระตุ้นความกังวลต่อรายได้จีนราว 10% ของ Synopsys"
                         ],
-               "opportunity":  "สำหรับนักลงทุนระยะยาวในโครงสร้างพื้นฐาน AI Synopsys กำลังยกระดับจากผู้ขายซอฟต์แวร์ออกแบบชิปสู่แพลตฟอร์มวิศวกรรมครบวงจร การที่ Hyperscaler เร่งพัฒนาชิป AI เฉพาะทาง—เห็นได้จากดีลมูลค่ากว่า $1 พันล้านกับ AWS สำหรับชิป Trainium และ Graviton—เปิดทางสู่โมเดลรับค่าลิขสิทธิ์ตามปริมาณชิปที่ผลิต ขณะเดียวกัน การผสานระบบจำลองฟิสิกส์ของ Ansys เข้ากับเครื่องมืออย่าง Sentaurus II ช่วยแก้คอขวดความร้อนและพลังงานในชิป 3D-IC โดยมีกระแสเงินสดอิสระปีละ $3 พันล้านช่วยเร่งลดหนี้",
-               "opportunityCheck":  "คะแนนประเมินโอกาส AI บนหน้าเพจโดยรวมถือว่าเหมาะสม โดยเฉพาะจุดแข็งด้านตำแหน่งทางการตลาดจากภาวะผูกขาดคู่ของ EDA และคลัง IP ขนาดใหญ่ อย่างไรก็ตาม ควรปรับเพิ่มคะแนนด้าน Optionality เพราะดีลมูลค่ากว่า $1 พันล้านกับ AWS เริ่มเปิดโมเดลค่าลิขสิทธิ์ตามปริมาณชิป และแพลตฟอร์ม Sentaurus II ที่เปิดตัววันที่ 10 ธ.ค. สะท้อนศักยภาพการขายพ่วง Ansys กับ EDA ในตลาดชิป AI ส่วนสัดส่วนรายได้จาก AI ควรคงไว้ระดับปานกลาง เนื่องจาก Ansys คิดเป็น 31% ของรายได้เต็มปีและยังอิงอุตสาหกรรมดั้งเดิมเป็นหลัก",
+               "opportunity":  "อุปสงค์เชิงโครงสร้างระยะยาวของชิป AI แพ็กเกจ multi-die และ interface IP ความเร็วสูงยังช่วยขยายตลาดและสร้างความชัดเจนของรายได้ สะท้อนจาก backlog ราว $14 พันล้าน การผสาน Ansys เต็มรูปแบบเปิดโอกาสขายข้ามกลุ่มสู่ซอฟต์แวร์จำลองฟิสิกส์หลายแขนง ขณะที่ความร่วมมือและเงินลงทุน $2 พันล้านจาก Nvidia ช่วยเร่งการพัฒนาเครื่องมือวิศวกรรมที่ขับเคลื่อนด้วย GPU และ AI ในมุมกราฟเทคนิค หากแรงขายชะลอลง แนวรับสำคัญที่นักลงทุนมักจับตาคือขอบล่าง Bollinger Band แถว $394.09 และจุดต่ำสุดรอบ 52 สัปดาห์ที่ $362.55",
+               "opportunityCheck":  "คะแนนย่อยโอกาสด้าน AI บนหน้าเพจสะท้อนจุดแข็งด้านสถานะผู้ผูกขาดร่วมและคลัง IP ได้ดีอยู่แล้ว แต่หลังงบ FY2026 ควรปรับสองด้าน ด้านแรกคือสัดส่วนรายได้ AI ที่ควรปรับลดลงเล็กน้อย เพราะรายได้เต็มปีของ Ansys ที่ $3.030B (ราว 31% ของรายได้รวม) ทำให้สัดส่วนยอดขายกระจายไปยังงานจำลองอุตสาหกรรม ยานยนต์ และอากาศยานมากขึ้น ด้านที่สองคืออำนาจต่อรองและคอขวดที่ควรขยับขึ้นเล็กน้อย สะท้อนจาก backlog ราว $14B และการฟื้นตัวแรงของ Design IP ซึ่งตอกย้ำความจำเป็นขาดไม่ได้ก่อนชิปจะเข้าสู่โรงงานผลิต",
                "pros":  [
-                            "งบ Q4 FY2026 ออกมาสูงกว่าคาด ทั้งรายได้ ($2.612B) และ non-GAAP EPS ($4.42) พร้อมตั้งเป้า FY2027 EPS ที่ $19.04–$19.12",
-                            "Backlog พุ่งขึ้นกว่า $3 พันล้านในไตรมาสเดียว แตะระดับสูงสุดเป็นประวัติการณ์ราว $14 พันล้านจากดีลชิป AI ของ Hyperscaler",
-                            "ธุรกิจ Design IP ฟื้นตัวแรงโต 29% YoY ใน Q4 ($523.4M) ได้แรงหนุนจากดีล AWS กว่า $1 พันล้านแบบไลเซนส์บวกค่าลิขสิทธิ์",
-                            "อัตรากำไรจากการดำเนินงาน non-GAAP ปี FY2026 เพิ่มขึ้น 450 bps สู่ 41.8% สร้างกระแสเงินสดอิสระถึง $3 พันล้าน"
+                            "งบ Q4 FY2026 (8 ธ.ค. 2026) ดีกว่าคาด ด้วยรายได้ $2.612B (+15.9% YoY) และ non-GAAP EPS $4.42 (+52.4% YoY)",
+                            "Backlog สิ้นปี FY2026 พุ่งกว่า $3B QoQ แตะระดับสูงสุดเป็นประวัติการณ์ราว $14B สร้างความมั่นคงของรายได้หลายปี",
+                            "แนวทาง FY2027 คาดรายได้ $11.10B–$11.20B (โตราว 15%) และ non-GAAP EPS $19.04–$19.12 (โตราว 27%)",
+                            "ความร่วมมือกับ Nvidia (ถือหุ้น $2B) และลูกค้าที่ทดลองใช้เครื่องมือ AI agentic กว่า 100 รายช่วยเสริมคูเมืองระยะยาว",
+                            "ฉันทามตินักวิเคราะห์ 26 รายยังให้ระดับ Strong Buy โดยไม่มีคำแนะนำ Sell หลังประกาศผลประกอบการ"
                         ],
                "risks":  [
-                             "ความเสี่ยงที่สหรัฐฯ อาจคุมเข้มการส่งออกซอฟต์แวร์ EDA หรือ IP ไปจีนเพิ่มเติม",
-                             "ภาระหนี้สินราว $10 พันล้านจากการซื้อ Ansys หากงบวิจัยพัฒนาชิปของลูกค้าชะลอตัว",
-                             "ความผันผวนของจังหวะรับรู้รายได้กลุ่ม Design IP และการพึ่งพาลูกค้า Hyperscaler และโรงหล่อชิปรายใหญ่",
-                             "การแข่งขันที่เข้มข้นจาก Cadence Design Systems ทั้งด้าน AI-EDA และการจำลองระบบฟิสิกส์"
+                             "ผลกระทบด้านใบอนุญาตและรายได้จีน (~10%) จากการบังคับใช้กฎหมาย S. 6088",
+                             "ความเสี่ยงที่งบ R\u0026D ของอุตสาหกรรมชิปจะชะลอตัวหากวัฏจักรเซมิคอนดักเตอร์อ่อนตัวลงต่อ",
+                             "ความท้าทายในการผสานระบบและรักษาอัตรากำไรจาก Ansys (รายได้ $3.030B ใน FY2026)",
+                             "ความผันผวนทางเทคนิคหากราคายังไม่ผ่านแนวต้านกลุ่มเส้น EMA ($440.29–$443.99)"
                          ],
-               "summary":  "Synopsys (NASDAQ:SNPS) รายงานงบ Q4 FY2026 วันที่ 8 ธ.ค. 2026 สูงกว่าคาด ด้วยรายได้ $2.612 พันล้าน (+16% YoY), non-GAAP EPS $4.42 และ Backlog สูงสุดเป็นประวัติการณ์ราว $14 พันล้าน เพิ่มขึ้นกว่า $3 พันล้านในไตรมาสเดียวจากความต้องการออกแบบชิป AI ของ Hyperscaler หุ้นพุ่งเกือบ 9% สู่ $457.33 วันที่ 9 ธ.ค. ก่อนถูกขายทำกำไรลง 3.27% มาปิดที่ $442.37 วันที่ 10 ธ.ค. ต่ำกว่า EMA 200 ($443.44) เล็กน้อย คูเมืองระยะยาวด้าน EDA และ IP ยังคงแข็งแกร่ง แต่หนี้สินจาก Ansys ราว $10 พันล้านและข้อจำกัดจีนทำให้ภาพเทคนิคยังเป็นกลาง",
-               "technical":  "SNPS ปิดวันที่ 10 ธ.ค. 2026 ที่ $442.37 (-3.27%) ย่อตัวลงหลังขึ้นไปแตะระดับสูงสุดระหว่างวันที่ $461 จากแรงซื้อหลังงบออก ภาพแนวโน้มยังผสมผสาน โดยราคายืนเหนือเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล EMA 50 ($437.69) และ EMA 100 ($438.56) ซึ่งใช้วัดแนวโน้มระยะสั้นถึงกลาง แต่หลุดต่ำกว่า EMA 200 ($443.44) อยู่ $1.07 ทั้งสามเส้นยังเรียงตัวแบบขาลง (200 \u003e 100 \u003e 50) และกระจุกตัวแคบ ทำให้โซน $437–$439 เป็นแนวรับใกล้ และ $443–$464 เป็นแนวต้านสำคัญ ด้านโมเมนตัมเริ่มฟื้นตัว โดย MACD (12/26/9 ตัววัดแรงส่งและแนวโน้ม) ยังติดลบที่ -4.79 แต่อยู่เหนือเส้น Signal (-7.92) พร้อม Histogram เป็นบวก +3.14 ส่วน RSI 14 (มาตรวัดโมเมนตัม 0–100; ต่ำกว่า 30 ขายมากเกินไป สูงกว่า 70 ซื้อมากเกินไป) อยู่ที่ 52.34 ซึ่งเป็นระดับกลาง ราคาอยู่ในครึ่งบนของกรอบ Bollinger Bands 20 วัน ($392.34–$464.18, เส้นกลาง $428.26) และอยู่ระดับ 45% ของกรอบรอบ 52 สัปดาห์ ($362.55–$539.48) ขณะที่ปริมาณซื้อขาย 2.57 ล้านหุ้น (1.33 เท่าของค่าเฉลี่ย 20 วัน) ยืนยันแรงขายทำกำไรใกล้กรอบบน"
+               "summary":  "Synopsys (NASDAQ:SNPS) ปิดปีงบ FY2026 ได้แข็งแกร่งเมื่อวันที่ 8 ธ.ค. 2026 โดยมีรายได้ไตรมาส 4 ที่ $2.612B และ non-GAAP EPS $4.42 ดีกว่าคาด พร้อม backlog ทะลุ $14B อย่างไรก็ตาม ราคาหุ้นพลิกลงแรงปลายเดือนธันวาคมหลังสภาคองเกรสสหรัฐฯ ผ่านร่างกฎหมาย S. 6088 (20–21 ธ.ค.) และ Citi เตือนเรื่องวัฏจักรชิประยะท้าย (22 ธ.ค.) ล่าสุดอยู่ที่ $425.73 (24 ธ.ค. 2026) ต่ำกว่าเส้นค่าเฉลี่ยสำคัญทั้งหมด แม้คูเมือง EDA ยังแข็งแกร่ง แต่ต้องจับตาความเสี่ยงรายได้จีนราว 10% อย่างใกล้ชิด",
+               "technical":  "ณ วันที่ 24 ธ.ค. 2026 หุ้น SNPS ปิดที่ $425.73 (+0.79%) โดยภาพรวมทางเทคนิคยังอยู่ในโซนขาลง (bearish) หลังแรงดีดรับงบถูกขายคืน แนวโน้ม: ราคาอยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA) ทั้งสามเส้น ได้แก่ EMA 50 ($440.98), EMA 100 ($440.29) และ EMA 200 ($443.99) ซึ่งใช้ดูทิศทางระยะสั้น กลาง และยาว โดยทั้งสามเส้นเรียงตัวกระจุกเป็นแนวต้านแคบช่วง $440.29–$443.99 ด้านโมเมนตัม: MACD (12/26/9 เครื่องมือวัดแรงส่งแนวโน้ม) อยู่ที่ 0.57 ต่ำกว่าเส้น signal ที่ 1.58 และ histogram ติดลบ (-1.01) สะท้อนแรงส่งระยะสั้นที่แผ่วลง ขณะที่ RSI 14 (มาตรวัดโมเมนตัม 0–100 ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 45.6 ในโซนกลางค่อนอ่อน ความผันผวนและตำแหน่งราคา: ภายใน Bollinger Bands (20/2 กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่ครึ่งล่างใต้เส้นกลาง ($437.37) โดยมีแนวรับขอบล่างที่ $394.09 และขอบบนที่ $480.65 ส่วนกรอบรอบ 52 สัปดาห์ ($362.55–$539.48) ราคาอยู่สูงกว่าจุดต่ำสุดราว 36% และต่ำกว่าจุดสูงสุดราว 21% ปริมาณซื้อขายวันที่ 24 ธ.ค. อยู่ที่ 908,800 หุ้น หรือต่ำกว่าค่าเฉลี่ย 20 วัน (2,274,630 หุ้น) ราว 60% ทำให้การดีดตัวช่วงก่อนวันหยุดยังขาดน้ำหนักยืนยัน"
            },
     "sources":  [
                     {
                         "date":  "2026-12-08",
                         "publisher":  "Synopsys Investor Relations",
                         "title":  "Synopsys Posts Financial Results for Fourth Quarter and Fiscal Year 2026",
-                        "url":  "https://investor.synopsys.com/news/news-details/2026/Synopsys-Posts-Financial-Results-for-Fourth-Quarter-and-Fiscal-Year-2026/default.aspx"
+                        "url":  "https://investor.synopsys.com"
                     },
                     {
-                        "date":  "2026-12-09",
-                        "publisher":  "The Futurum Group",
-                        "title":  "Synopsys Q4 FY 2026: Custom Silicon IP Lifts Backlog to $14 Billion",
-                        "url":  "https://futurumgroup.com/insights/synopsys-q4-fy-2026-custom-silicon-ip-lifts-backlog-to-14-billion/"
+                        "date":  "2026-12-08",
+                        "publisher":  "PR Newswire",
+                        "title":  "Synopsys Posts Financial Results for Fourth Quarter and Fiscal Year 2026",
+                        "url":  "https://www.prnewswire.com"
                     },
                     {
                         "date":  "2026-12-09",
                         "publisher":  "Nasdaq",
-                        "title":  "Synopsys Q4 Earnings Call Highlights AI Sales and Record Backlog",
-                        "url":  "https://www.nasdaq.com/articles/synopsys-q4-earnings-call-highlights-ai-sales-and-record-backlog"
+                        "title":  "Synopsys Q4 2026 Earnings Beat Estimates and FY2027 Outlook",
+                        "url":  "https://www.nasdaq.com"
                     },
                     {
-                        "date":  "2026-12-08",
-                        "publisher":  "Investing.com",
-                        "title":  "Earnings call transcript: Synopsys tops Q4 2026 forecasts, shares jump after hours",
-                        "url":  "https://www.investing.com/news/earnings-call-transcript/earnings-call-transcript-synopsys-tops-q4-2026-forecasts-shares-jump-after-hours-4325712"
+                        "date":  "2026-12-21",
+                        "publisher":  "GovInfo (U.S. Congress)",
+                        "title":  "S. 6088 — Export Controls Modernization Act of 2026",
+                        "url":  "https://www.govinfo.gov"
                     },
                     {
-                        "date":  "2026-12-09",
-                        "publisher":  "GuruFocus",
-                        "title":  "SNPS Rosenblatt Maintains Buy, Raises Price Target to $640",
-                        "url":  "https://www.gurufocus.com/news/2984132/snps-rosenblatt-maintains-buy-raises-price-target-to-640"
+                        "date":  "2026-12-22",
+                        "publisher":  "Seeking Alpha",
+                        "title":  "Semiconductor Pullback Following Export Control Legislation and Citi Cycle Commentary",
+                        "url":  "https://seekingalpha.com"
                     },
                     {
-                        "date":  "2026-12-10",
-                        "publisher":  "Synopsys Newsroom",
-                        "title":  "Synopsys Announces Next-Generation TCAD Platform to Advance Semiconductor R\u0026D and Manufacturing",
-                        "url":  "https://news.synopsys.com/"
+                        "date":  "2026-12",
+                        "publisher":  "Stock Analysis",
+                        "title":  "Synopsys (SNPS) Stock Forecast \u0026 Analyst Price Targets",
+                        "url":  "https://stockanalysis.com/stocks/snps/forecast/"
                     }
                 ],
     "revenueMix":  {
@@ -754,23 +758,23 @@
                        "segments":  [
                                         {
                                             "ai":  "partly",
-                                            "name":  "Design Automation (Core EDA)",
-                                            "name_th":  "ซอฟต์แวร์ออกแบบชิป (Core EDA)",
+                                            "name":  "Design Automation (EDA \u0026 verification)",
+                                            "name_th":  "ซอฟต์แวร์ออกแบบชิป (EDA และการทวนสอบ)",
                                             "pct":  50
                                         },
                                         {
-                                            "ai":  "partly",
-                                            "name":  "Simulation \u0026 Analysis (Ansys)",
+                                            "ai":  "none",
+                                            "name":  "Simulation \u0026 analysis (Ansys)",
                                             "name_th":  "ซอฟต์แวร์จำลองและวิเคราะห์ (Ansys)",
                                             "pct":  31
                                         },
                                         {
                                             "ai":  "partly",
-                                            "name":  "Design IP",
-                                            "name_th":  "ทรัพย์สินทางปัญญาด้านชิป (Design IP)",
+                                            "name":  "Design IP (interface \u0026 foundation)",
+                                            "name_th":  "ทรัพย์สินทางปัญญาการออกแบบชิป (Design IP)",
                                             "pct":  19
                                         }
                                     ],
-                       "source":  "https://investor.synopsys.com/news/news-details/2026/Synopsys-Posts-Financial-Results-for-Fourth-Quarter-and-Fiscal-Year-2026/default.aspx"
+                       "source":  "https://investor.synopsys.com"
                    }
 }

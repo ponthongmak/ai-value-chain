@@ -2,85 +2,47 @@
     "ticker":  "META",
     "name":  "Meta Platforms",
     "symbol":  "NASDAQ:META",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:03:01Z",
+    "generatedAt":  "2026-12-25T15:09:01Z",
     "costUsd":  null,
+    "durationSec":  76,
+    "tokens":  null,
     "stance":  "bullish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NASDAQ:META",
                        "yahoo":  "META",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T07:59:30Z",
-                       "price":  649.34,
-                       "open":  656.61,
-                       "high":  673.42,
-                       "low":  642.8,
-                       "volume":  14842900,
-                       "avgVolume20":  14653980,
-                       "changePct":  -0.28,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:07:49Z",
+                       "price":  736.89,
+                       "open":  731.77,
+                       "high":  744.64,
+                       "low":  729.51,
+                       "volume":  5385100,
+                       "avgVolume20":  14092345,
+                       "changePct":  0.91,
                        "historyDays":  501,
-                       "ema50":  640.71,
-                       "ema100":  640.27,
-                       "ema200":  638.31,
+                       "ema50":  661.88,
+                       "ema100":  651.72,
+                       "ema200":  644.46,
                        "bb":  {
-                                  "upper":  673.79,
-                                  "middle":  625.15,
-                                  "lower":  576.5
+                                  "upper":  745.94,
+                                  "middle":  672.08,
+                                  "lower":  598.22
                               },
                        "macd":  {
-                                    "macd":  2.63,
-                                    "signal":  -3.59,
-                                    "hist":  6.22
+                                    "macd":  25.24,
+                                    "signal":  16.31,
+                                    "hist":  8.93
                                 },
-                       "rsi14":  54.02,
+                       "rsi14":  68.64,
                        "high52w":  779.82,
                        "low52w":  520.26,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         562.2
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         557.67
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         542.87
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         550.25
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         562.6
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         563.29
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         612.91
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         582.9
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         600.29
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         615.58
-                                     ],
                                      [
                                          "2026-07-08",
                                          603.12
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          649.34
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         687.34
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         659.14
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         657.72
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         677.91
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         703.8
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         712.46
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         722.49
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         732.04
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         730.22
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         736.89
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          605.93,
-                                          604.03,
-                                          601.64,
-                                          599.62,
-                                          598.17,
-                                          596.8,
-                                          597.43,
-                                          596.86,
-                                          597,
-                                          597.73,
                                           597.94,
                                           599.25,
                                           602,
@@ -642,105 +634,125 @@
                                           639.07,
                                           639.91,
                                           640.36,
-                                          640.71
+                                          640.71,
+                                          642.54,
+                                          643.19,
+                                          643.76,
+                                          645.1,
+                                          647.4,
+                                          649.95,
+                                          652.8,
+                                          655.9,
+                                          658.82,
+                                          661.88
                                       ]
                    },
     "en":  {
-               "caution":  "Watch capital intensity and regulatory friction closely. S\u0026P Global\u0027s Oct 30 negative outlook on Meta\u0027s AA- rating highlights multi-year free cash flow deficits if $135–$145 billion annual capex fails to generate direct AI returns quickly. Separately, the UK CMA\u0027s Dec 9 WhatsApp probe and Dec 10 EU court defeat show European regulators remain willing to curb how Meta bundles Muse and handles user data.",
+               "caution":  "Near-term risks center on both stretched technicals and escalating regulatory pressure. With RSI 14 at 68.64 and price just under the upper Bollinger Band of $745.94, any pullback could test support near the 20-day middle band ($672.08) or EMA 50 ($661.88). Fundamentally, Meta\u0027s $135 billion to $145 billion FY2026 CapEx budget pushed Q3 2026 free cash flow to negative $2.12 billion. Meanwhile, the December 24 Dutch smart-glasses ban, UK CMA interim order, and Indian antitrust complaint could limit how aggressively Meta bundles Muse inside WhatsApp.",
                "cons":  [
-                            "Q3 2026 capex of $34.91B turned free cash flow negative (-$2.12B), with full-year capex guided to $135–$145B.",
-                            "S\u0026P Global cut Meta\u0027s AA- credit outlook to negative on Oct 30 as Meta raised $15B in USD and €9B in euro debt.",
-                            "UK CMA opened an antitrust probe on Dec 9 into Meta restricting rival AI agents on WhatsApp in favor of Muse.",
-                            "Reality Labs continues to weigh on profitability, with FY2026 operating losses still projected at $18–$19B."
+                            "FY2026 CapEx guidance of $135B–$145B pushed Q3 2026 free cash flow to negative $2.12B.",
+                            "On Dec 24, 2026, a Dutch court banned Meta smart-glasses sales and restricted using Dutch recordings for AI training.",
+                            "The UK CMA (Dec 14) and an Indian antitrust filing challenge Meta blocking rival AI agents on WhatsApp.",
+                            "RSI 14 at 68.64 is near overbought territory, while Dec 24 rally volume was only 38% of the 20-day average.",
+                            "Q3 2026 GAAP operating margin halved to 20% after a $9.89B one-time state attorneys general legal charge."
                         ],
-               "fundamental":  "Meta sits on the hyperscaler demand side of the AI value chain, funding massive data-center clusters to power ad ranking (Advantage+) and its Muse reasoning models from Superintelligence Labs. Its core engine is thriving: Q3 2026 revenue (reported Oct 21) jumped 26% YoY to $64.60 billion, with ad impressions up 10% and average ad prices up 14%, while Q4 revenue is guided to $73–$76 billion. Excluding a $9.89 billion youth-safety legal charge, Q3 operating margin was 35.4%. The strain is cash flow: $34.91 billion in Q3 capex produced -$2.12 billion in free cash flow, prompting $15 billion in USD notes and €9 billion in euro bonds during November to finance its $135–$145 billion 2026 capex plan.",
-               "headline":  "Muse EU rollout lifts Meta, but capex debt and antitrust cap gains",
+               "fundamental":  "Meta runs the world\u0027s largest social advertising engine across Facebook, Instagram, WhatsApp, and Threads, reaching 3.64 billion daily active people in September 2026. In Q3 2026 (reported October 21, 2026), revenue jumped 26% year-over-year to $64.60 billion, fueled by a 10% rise in ad impressions and a 14% increase in average ad price as AI improved targeting and conversions. Unlike pure AI infrastructure suppliers, Meta is a massive buyer of Nvidia, AMD, cloud capacity, and custom silicon, projecting $135 billion to $145 billion in FY2026 CapEx to build gigawatt-scale data centers. That spending briefly drove free cash flow negative (-$2.12 billion in Q3), though its core ad business generated $22.88 billion in operating income excluding a $9.89 billion legal charge. FY2025 revenue of $200.97 billion remained 97.6% advertising, with 1.3% Family of Apps other and 1.1% Reality Labs.",
+               "headline":  "Muse rollout lifts META near $737 as regulators push back",
                "news":  [
-                            "Dec 10, 2026: The EU Court of Justice dismissed Meta\u0027s appeals (Cases C-496/23 P and C-497/23 P), upholding the European Commission\u0027s broad antitrust document-demand powers and coinciding with META\u0027s intraday stall near $673.42.",
-                            "Dec 9, 2026: The UK Competition and Markets Authority (CMA) launched an antitrust probe into whether Meta abused WhatsApp\u0027s dominance by restricting rival AI agents while promoting Muse, warning of possible interim measures.",
-                            "Dec 7, 2026: Meta launched its personal AI agent Muse across the European Union (following a Nov 23 UK debut), running isolated user virtual machines in Meta\u0027s cloud and lifting shares as investors welcomed EU regulatory clearance.",
-                            "Nov 12, 2026: Meta closed its debut €9 billion six-tranche euro bond offering (drawing €53 billion in orders), following a $15 billion USD bond sale earlier in November to fund AI data-center spending after S\u0026P\u0027s Oct 30 negative outlook."
+                            "On Dec 24, 2026, the Amsterdam District Court ordered Meta to halt camera-equipped smart-glasses sales in the Netherlands and stop using Dutch residents\u0027 recordings for AI training, citing privacy risks; daily €100,000 fines begin Jan 18, 2027, and Meta plans to appeal.",
+                            "On Dec 14, 2026, the UK Competition and Markets Authority issued interim measures forcing Meta to keep rival AI agents on WhatsApp on non-discriminatory terms, five days after opening an antitrust probe tied to Muse\u0027s UK launch.",
+                            "Meta rolled out its personal AI agent Muse in the UK (Nov 23–24, 2026) and India (Dec 15–16, 2026) across apps and WhatsApp with local retail and commerce connectors; in late December, an Indian nonprofit filed an antitrust complaint with the CCI over restricted rival access.",
+                            "In mid-December 2026, reports said Meta secured 90-day payment terms with Nvidia for AI chip purchases amid rising infrastructure costs.",
+                            "Analyst activity stayed constructive in December: Scotiabank raised its target from $650 to $750 (Dec 1), KeyBanc adjusted its target from $905 to $880 with a Buy rating (Dec 22), and Monness, Crespi \u0026 Hardt reiterated Buy at $875 (Dec 24)."
                         ],
-               "opportunity":  "Meta\u0027s unmatched consumer reach across Facebook, Instagram, and WhatsApp lets it distribute AI products like Muse to billions without paying third-party acquisition costs. Meanwhile, AI-driven ad tools (Advantage+) are already lifting ad prices (+14% in Q3 2026), Family of Apps other revenue surged 59% YoY to $1.1 billion on WhatsApp business messaging, and Ray-Ban AI glasses offer hardware optionality if consumer adoption scales.",
-               "opportunityCheck":  "The page\u0027s overall AI-opportunity profile looks broadly sensible: Meta\u0027s consumer scale gives it strong optionality, while its role as a chip buyer rightly limits its bottleneck score. Still, I would nudge AI revenue exposure slightly lower. Despite $135–$145 billion in 2026 infrastructure spending and Muse\u0027s European launch, 97.6% of FY2025 revenue still comes from advertising, and direct AI monetization remains unproven. Meanwhile, market position warrants monitoring if the UK CMA forces WhatsApp to open to rival AI agents.",
+               "opportunity":  "Meta\u0027s consumer distribution moat gives its Muse AI agent immediate reach across billions of existing WhatsApp, Instagram, and Facebook users, with far lower customer-acquisition costs than standalone AI rivals. Early international launches in the UK and India pair Muse with local retail, travel, and quick-commerce connectors plus paid subscription tiers, creating a credible new monetization path beyond ads. If AI-driven ad pricing keeps rising and custom MTIA chips ease future compute costs, free cash flow could recover strongly once peak data-center construction slows.",
+               "opportunityCheck":  "The page\u0027s view of Meta\u0027s AI position looks broadly right, though exposure and optionality appear slightly conservative after late-2026 developments. AI is already lifting core ad impressions and pricing directly, while Muse\u0027s rapid UK and India rollout with local commerce connectors and paid tiers creates real optionality beyond advertising. Moving optionality slightly higher is justified. However, bottleneck and pricing power should remain low: Meta is a heavy buyer of external AI chips rather than a scarce supplier, and UK, EU, and Indian regulators are actively limiting its ability to lock rival AI agents out of WhatsApp.",
                "pros":  [
-                            "Q3 2026 revenue grew 26% YoY to $64.60B, with AI-driven ad prices rising 14% and Q4 guided to $73–$76B.",
-                            "Muse personal AI agent launched in the UK (Nov 23) and EU (Dec 7), proving consumer AI rollout across strict regimes.",
-                            "Family of Apps other revenue jumped 59% YoY to $1.1B in Q3 2026 on WhatsApp paid messaging and subscriptions.",
-                            "Debut €9B euro bond sale (Nov 12) drew €53B in orders, confirming deep institutional funding access for AI infrastructure."
+                            "Q3 2026 revenue grew 26% YoY to $64.60B, led by 14% higher average ad prices and 10% more impressions.",
+                            "Personal AI agent Muse launched in the UK (Nov 23–24) and India (Dec 15–16) with retail and commerce connectors.",
+                            "Bullish trend structure holds with price at $736.89 above EMA 50 ($661.88), EMA 100 ($651.72), and EMA 200 ($644.46).",
+                            "Wall Street sentiment stayed supportive in December, with Buy reiterations from KeyBanc ($880) and Monness, Crespi \u0026 Hardt ($875)."
                         ],
                "risks":  [
-                             "Multi-year free cash flow deficits and rising debt leverage if $135–$145B annual AI capex outpaces revenue payback.",
-                             "UK CMA interim measures or EU antitrust remedies restricting Muse\u0027s default integration inside WhatsApp.",
-                             "Ongoing privacy, youth-safety, and EU Digital Services Act legal charges following Q3\u0027s $9.89B settlement hit.",
-                             "Heavy annual Reality Labs operating losses ($18–$19B expected in FY2026) dragging on consolidated margins."
+                             "Sustained $135B–$145B annual AI CapEx could keep pressuring free cash flow and lift depreciation expenses.",
+                             "Global antitrust enforcement (UK, EU, India) could weaken Meta\u0027s ability to prioritize Muse inside WhatsApp.",
+                             "The Dutch smart-glasses sales ban could set a broader European privacy precedent affecting Reality Labs growth.",
+                             "Heavy short-term rally leaves limited margin of safety if Q4 2026 earnings or 2027 spending guidance disappoints."
                          ],
-               "summary":  "Meta Platforms ($649.34 as of Dec 10, 2026) has rebounded from its mid-November pullback near $560 after launching its Muse personal AI agent in the UK (Nov 23) and EU (Dec 7). Core fundamentals remain strong, with Q3 2026 revenue rising 26% year-over-year to $64.60 billion. However, full-year 2026 capital expenditure guidance of $135–$145 billion turned Q3 free cash flow negative (-$2.12 billion), prompted an S\u0026P negative credit outlook and €9 billion euro bond sale, while fresh UK CMA and EU antitrust actions capped gains near $673.",
-               "technical":  "At $649.34 on Dec 10, 2026, META shows a recovering bullish structure after bouncing from mid-November lows near $560. Price trades above its 50-, 100-, and 200-day exponential moving averages (EMAs—weighted trendlines) at $640.71, $640.27, and $638.31, stacked in bullish order. Because those three EMAs sit tightly clustered, the $638–$641 zone acts as key near-term support. Momentum confirms the rebound: MACD (a trend-momentum gauge) stands at 2.63 above its -3.59 signal line, with a +6.22 histogram. RSI 14 (a 0–100 momentum gauge; above 70 is overbought, below 30 oversold) sits at 54.02, signaling neutral-to-positive room without overheating. Within the 20-day Bollinger Bands (a volatility channel from $576.50 to $673.79, midpoint $625.15), price sits in the upper half. Notably, Dec 10\u0027s intraday high of $673.42 stalled right at the $673.79 upper band as EU court news hit, marking $673–$674 as immediate resistance. Price sits midway in its $520.26–$779.82 52-week range, with volume (14.84 million vs 14.65 million 20-day average) showing steady, unhurried participation."
+               "summary":  "Meta Platforms (NASDAQ:META) rallied sharply into year-end, closing at $736.89 on Dec 24, 2026, roughly 5.5% below its 52-week high of $779.82. Investor optimism centers on the international rollout of its Muse AI agent (UK on Nov 23–24, India on Dec 15–16) alongside strong Q3 2026 ad revenue growth of 26% YoY to $64.60 billion. Still, massive FY2026 AI CapEx of $135B–$145B pushed Q3 free cash flow negative (-$2.12B), while fresh regulatory blows—including a Dec 24 Dutch smart-glasses ban and Dec 14 UK WhatsApp AI order—keep legal overhang elevated.",
+               "technical":  "META shows a bullish trend structure as of Dec 24, 2026. Price at $736.89 sits comfortably above its EMA 50 ($661.88), EMA 100 ($651.72), and EMA 200 ($644.46)—exponential moving averages tracking medium- and long-term trends—which are stacked in bullish order (short above long). Momentum is firmly positive: MACD (12/26/9), a trend-following momentum gauge, stands at 25.24 above its signal line of 16.31, with a positive histogram of 8.93. However, RSI 14—a 0–100 momentum gauge where over 70 signals overbought conditions—has climbed to 68.64, showing the rebound is nearing stretched levels. Volatility and positioning echo that caution: price trades near the top of its Bollinger Bands (20/2, a volatility envelope around the 20-day average) between $598.22 and $745.94, and sits near the upper end of its 52-week range ($520.26–$779.82). Resistance lies around $745.94 and $779.82, while initial support rests near $672.08 (middle band) and $661.88 (EMA 50). Volume was only 5.39 million shares versus the 20-day average of 14.09 million (0.38x), reflecting a light Christmas Eve session that offers weak volume confirmation."
            },
     "th":  {
-               "caution":  "ประเด็นที่ต้องระวังคือภาระงบลงทุนและแรงกดดันจากหน่วยงานกำกับดูแล การที่ S\u0026P ปรับแนวโน้มเครดิต AA- เป็นลบเมื่อ 30 ต.ค. สะท้อนความเสี่ยงกระแสเงินสดอิสระติดลบต่อเนื่อง หากงบลงทุนปีละ $135–$145 พันล้านยังไม่สร้างรายได้ AI โดยตรงได้เร็วพอ ขณะเดียวกัน คดีสอบสวน WhatsApp ของ CMA อังกฤษ (9 ธ.ค.) และคำตัดสินศาล EU (10 ธ.ค.) ชี้ว่ายุโรปพร้อมจำกัดการพ่วง Muse และการใช้ข้อมูลผู้ใช้ของ Meta",
+               "caution":  "ความเสี่ยงระยะสั้นมาจากทั้งสัญญาณเทคนิคที่เริ่มตึงตัวและแรงกดดันด้านกฎหมายที่เพิ่มขึ้น โดย RSI 14 ที่ 68.64 และราคาใกล้ขอบบน Bollinger Band ($745.94) ทำให้มีโอกาสย่อตัวทดสอบแนวรับแถวเส้นกลาง ($672.08) หรือ EMA 50 ($661.88) ในด้านพื้นฐาน งบลงทุนปี 2026 ที่ $135–$145 พันล้าน ทำให้กระแสเงินสดอิสระ Q3 2026 ติดลบ $2.12 พันล้าน ขณะที่คำสั่งห้ามขายแว่นในเนเธอร์แลนด์ (24 ธ.ค.) คำสั่ง CMA อังกฤษ และข้อร้องเรียนในอินเดีย อาจจำกัดความได้เปรียบของการผนวก Muse เข้ากับ WhatsApp",
                "cons":  [
-                            "งบลงทุน Q3 2026 สูงถึง $34.91B ทำให้กระแสเงินสดอิสระติดลบ -$2.12B และทั้งปีคาดใช้เงิน $135–$145B",
-                            "S\u0026P ปรับแนวโน้มเครดิต AA- เป็นลบ (30 ต.ค.) ขณะที่ Meta ออกหุ้นกู้ $15B และ €9B ในเดือน พ.ย. เพื่อหนุนงบ AI",
-                            "หน่วยงาน CMA อังกฤษเปิดสอบสวนการผูกขาด (9 ธ.ค.) กรณีจำกัด AI agent คู่แข่งบน WhatsApp เพื่อดัน Muse",
-                            "ธุรกิจ Reality Labs ยังกดดันกำไร โดยคาดว่าทั้งปี 2026 จะขาดทุนจากการดำเนินงานสูงถึง $18–$19B"
+                            "งบลงทุน (CapEx) ปี 2026 ที่ $135B–$145B กดดันกระแสเงินสดอิสระ Q3 2026 ให้ติดลบ $2.12B",
+                            "วันที่ 24 ธ.ค. 2026 ศาลดัตช์สั่งห้ามขายแว่นอัจฉริยะของ Meta และห้ามนำข้อมูลบันทึกชาวดัตช์ไปฝึก AI",
+                            "หน่วยงานกำกับในอังกฤษ (14 ธ.ค.) และข้อร้องเรียนในอินเดียท้าทายการปิดกั้น AI คู่แข่งบน WhatsApp",
+                            "RSI 14 อยู่ที่ 68.64 ใกล้เขตซื้อมากเกินไป ขณะที่วอลุ่มวันที่ 24 ธ.ค. อยู่ที่เพียง 38% ของค่าเฉลี่ย 20 วัน",
+                            "อัตรากำไรจากการดำเนินงาน Q3 2026 ลดเหลือ 20% จากค่าใช้จ่ายทางกฎหมายครั้งเดียว $9.89B"
                         ],
-               "fundamental":  "Meta อยู่ในฝั่งผู้ลงทุนโครงสร้างพื้นฐาน AI รายใหญ่ โดยทุ่มสร้างดาต้าเซ็นเตอร์ขนาดมหึมาเพื่อขับเคลื่อนระบบโฆษณา Advantage+ และโมเดล Muse จากทีม Superintelligence Labs ธุรกิจหลักยังแข็งแกร่งมาก รายได้ Q3 2026 (ประกาศ 21 ต.ค.) โต 26% YoY แตะ $64.60 พันล้าน ยอดแสดงโฆษณาเพิ่ม 10% และราคาโฆษณาเฉลี่ยพุ่ง 14% พร้อมคาดการณ์รายได้ Q4 ที่ $73–$76 พันล้าน หากไม่รวมค่าชดเชยคดีเยาวชน $9.89 พันล้าน อัตรากำไรจากการดำเนินงานอยู่ที่ 35.4% จุดตึงตัวคือกระแสเงินสด โดยงบลงทุน Q3 ที่ $34.91 พันล้านกดให้กระแสเงินสดอิสระติดลบ -$2.12 พันล้าน จนต้องออกหุ้นกู้ดอลลาร์ $15 พันล้าน และยูโร €9 พันล้านในเดือน พ.ย. เพื่อรองรับแผนลงทุนทั้งปี $135–$145 พันล้าน",
-               "headline":  "เปิดตัว Muse ใน EU ดันหุ้น Meta ฟื้น แต่งบ AI และคดีผูกขาดยังกดดัน",
+               "fundamental":  "Meta เป็นเจ้าของเครือข่ายโฆษณาโซเชียลที่ใหญ่ที่สุดในโลกผ่าน Facebook, Instagram, WhatsApp และ Threads โดยมีผู้ใช้งานรายวันกลุ่มแอป 3.64 พันล้านคนในเดือนกันยายน 2026 ไตรมาส 3 ปี 2026 (ประกาศ 21 ต.ค. 2026) รายได้โต 26% YoY แตะ $64.60 พันล้าน จากจำนวนการแสดงผลโฆษณาเพิ่ม 10% และราคาโฆษณาเฉลี่ยเพิ่ม 14% เพราะ AI ช่วยเพิ่มความแม่นยำและอัตราคอนเวอร์ชัน Meta ไม่ใช่ผู้ผลิตชิปขาย แต่เป็นผู้ซื้อรายใหญ่ทั้ง Nvidia, AMD และคลาวด์ โดยตั้งงบลงทุนปี 2026 สูงถึง $135–$145 พันล้านเพื่อสร้างดาต้าเซ็นเตอร์ขนาดกิกะวัตต์ ส่งผลให้กระแสเงินสดอิสระ Q3 ติดลบ $2.12 พันล้าน แม้กำไรจากการดำเนินงานไม่รวมค่าปรับคดีความ $9.89 พันล้านยังอยู่ที่ $22.88 พันล้าน ด้านรายได้ปี 2025 รวม $200.97 พันล้าน มาจากโฆษณาถึง 97.6% รายได้อื่นกลุ่มแอป 1.3% และ Reality Labs 1.1%",
+               "headline":  "Muse ดันหุ้น META ใกล้ $737 ท่ามกลางแรงต้านด้านกฎระเบียบ",
                "news":  [
-                            "10 ธ.ค. 2026: ศาลยุติธรรมสหภาพยุโรป (CJEU) ปัดตกคำอุทธรณ์ของ Meta (คดี C-496/23 P และ C-497/23 P) ยืนยันอำนาจคณะกรรมาธิการยุโรปในการเรียกเอกสารสอบสวนการผูกขาด สอดคล้องกับจังหวะที่ราคาหุ้นชะลอตัวแถว $673.42",
-                            "9 ธ.ค. 2026: หน่วยงาน CMA ของสหราชอาณาจักรเปิดสอบสวนการผูกขาดกรณี Meta จำกัดการเข้าถึง AI agent คู่แข่งบน WhatsApp พร้อมดัน Muse ของตนเอง โดยส่งสัญญาณอาจออกมาตรการชั่วคราวบังคับเปิดระบบ",
-                            "7 ธ.ค. 2026: Meta เปิดตัวผู้ช่วย AI ส่วนตัว Muse ทั่วสหภาพยุโรป (ต่อจากสหราชอาณาจักรเมื่อ 23 พ.ย.) โดยรันเครื่องเสมือนแยกเฉพาะผู้ใช้บนคลาวด์ของ Meta ช่วยหนุนราคาหุ้นฟื้นตัวจากความเชื่อมั่นด้านการผ่านเกณฑ์ EU",
-                            "12 พ.ย. 2026: Meta ปิดดีลออกหุ้นกู้สกุลยูโรครั้งแรกมูลค่า €9 พันล้าน (มียอดจอง €53 พันล้าน) ต่อจากหุ้นกู้ดอลลาร์ $15 พันล้านช่วงต้นเดือน พ.ย. เพื่อระดมทุนสร้างดาต้าเซ็นเตอร์ AI หลัง S\u0026P ปรับแนวโน้มเครดิตเป็นลบเมื่อ 30 ต.ค."
+                            "เมื่อวันที่ 24 ธ.ค. 2026 ศาลแขวงอัมสเตอร์ดัมสั่งให้ Meta หยุดจำหน่ายแว่นอัจฉริยะที่มีกล้องในเนเธอร์แลนด์ และห้ามนำภาพหรือเสียงชาวดัตช์ไปฝึก AI ด้วยเหตุผลด้านความเป็นส่วนตัว โดยมีค่าปรับวันละ €100,000 เริ่ม 18 ม.ค. 2027 ด้าน Meta เตรียมยื่นอุทธรณ์",
+                            "เมื่อวันที่ 14 ธ.ค. 2026 หน่วยงานแข่งขันทางการค้าอังกฤษ (CMA) ออกมาตรการชั่วคราวบังคับให้ Meta เปิดทางให้ AI เอเจนต์คู่แข่งใช้งานบน WhatsApp ได้อย่างไม่เลือกปฏิบัติ หลังเริ่มสอบสวนกรณีเปิดตัว Muse ในอังกฤษเพียง 5 วัน",
+                            "Meta เปิดตัว AI เอเจนต์ส่วนตัว Muse ในอังกฤษ (23–24 พ.ย. 2026) และอินเดีย (15–16 ธ.ค. 2026) พร้อมเชื่อมต่อร้านค้าและบริการท้องถิ่นบน WhatsApp ขณะที่ปลายเดือนธันวาคม องค์กรไม่แสวงหากำไรในอินเดียยื่นเรื่องร้องเรียนการผูกขาดต่อ CCI",
+                            "กลางเดือนธันวาคม 2026 มีรายงานว่า Meta ได้รับเงื่อนไขการชำระเงินนาน 90 วันจาก Nvidia สำหรับการสั่งซื้อชิป AI ท่ามกลางต้นทุนโครงสร้างพื้นฐานที่พุ่งสูง",
+                            "นักวิเคราะห์ยังมองบวกในเดือนธันวาคม โดย Scotiabank ปรับเป้าขึ้นจาก $650 เป็น $750 (1 ธ.ค.) KeyBanc ปรับเป้าเป็น $880 จาก $905 โดยคงคำแนะนำ Buy (22 ธ.ค.) และ Monness, Crespi \u0026 Hardt คงคำแนะนำ Buy เป้า $875 (24 ธ.ค.)"
                         ],
-               "opportunity":  "ฐานผู้ใช้มหาศาลบน Facebook, Instagram และ WhatsApp ทำให้ Meta สามารถกระจายผลิตภัณฑ์ AI อย่าง Muse สู่คนหลายพันล้านได้โดยแทบไม่มีต้นทุนหาลูกค้าเพิ่ม ขณะเดียวกันเครื่องมือโฆษณา AI (Advantage+) ช่วยดันราคาโฆษณาขึ้นจริง (+14% ใน Q3 2026) รายได้อื่นของกลุ่มแอปโต 59% YoY แตะ $1.1 พันล้านจากธุรกิจข้อความ WhatsApp และแว่นตา Ray-Ban AI ยังเป็นทางเลือกเติบโตด้านฮาร์ดแวร์ในระยะยาว",
-               "opportunityCheck":  "โครงสร้างคะแนนโอกาสด้าน AI บนหน้าเว็บโดยรวมถือว่าสมเหตุสมผล ฐานผู้ใช้ขนาดใหญ่ให้ทางเลือกต่อยอดสูง ขณะที่บทบาทผู้ซื้อชิปทำให้คะแนนอำนาจต่อรองคอขวดต่ำตามจริง อย่างไรก็ตาม ควรปรับลดคะแนนสัดส่วนรายได้ AI ลงเล็กน้อย เพราะแม้งบลงทุนปี 2026 จะพุ่งถึง $135–$145 พันล้านและเพิ่งเปิดตัว Muse ในยุโรป แต่รายได้ปี 2025 กว่า 97.6% ยังมาจากโฆษณาและรายได้ AI โดยตรงยังไม่ชัดเจน รวมถึงต้องจับตาคะแนนตำแหน่งตลาดหาก CMA อังกฤษบังคับให้ WhatsApp เปิดรับ AI คู่แข่ง",
+               "opportunity":  "จุดแข็งด้านฐานผู้ใช้หลายพันล้านคนช่วยให้ AI เอเจนต์ Muse เข้าถึงผู้บริโภคบน WhatsApp, Instagram และ Facebook ได้ทันทีด้วยต้นทุนการหาลูกค้าที่ต่ำกว่าคู่แข่งมาก การเปิดตัวในอังกฤษและอินเดียที่เชื่อมกับร้านค้าปลีก บริการท่องเที่ยว และแพ็กเกจสมาชิกแบบชำระเงิน เปิดทางสร้างรายได้ใหม่นอกเหนือจากโฆษณา หาก AI ยังคงช่วยดันราคาโฆษณาและชิปที่พัฒนาเอง (MTIA) ช่วยลดต้นทุนประมวลผล กระแสเงินสดอิสระมีโอกาสฟื้นตัวแรงเมื่อการสร้างดาต้าเซ็นเตอร์ผ่านจุดสูงสุด",
+               "opportunityCheck":  "มุมมองด้านโอกาส AI ของหน้าเว็บอยู่ในเกณฑ์เหมาะสมแล้ว แต่สัดส่วนความเชื่อมโยงกับรายได้และโอกาสต่อยอด (optionality) ดูอนุรักษ์นิยมไปเล็กน้อยหลังความคืบหน้าช่วงปลายปี 2026 เพราะ AI ช่วยเพิ่มยอดแสดงผลและราคาโฆษณาจริงแล้ว ขณะที่การเปิดตัว Muse ในอังกฤษและอินเดียพร้อมแพ็กเกจสมาชิกและเชื่อมต่ออีคอมเมิร์ซสร้างทางเลือกการทำเงินใหม่นอกเหนือจากโฆษณา ดังนั้นควรขยับ optionality ขึ้นเล็กน้อย อย่างไรก็ตาม คะแนนด้านคอขวดและอำนาจกำหนดราคาควรอยู่ในระดับต่ำ เพราะ Meta เป็นผู้ซื้อชิป AI รายใหญ่ และกำลังถูกหน่วยงานกำกับในอังกฤษ ยุโรป และอินเดียจำกัดไม่ให้กีดกันคู่แข่งบน WhatsApp",
                "pros":  [
-                            "รายได้ Q3 2026 โต 26% YoY แตะ $64.60B โดยราคาโฆษณาเฉลี่ยเพิ่ม 14% จากแรงหนุน AI และคาด Q4 แตะ $73–$76B",
-                            "เปิดตัวผู้ช่วย AI ส่วนตัว Muse ในสหราชอาณาจักร (23 พ.ย.) และ EU (7 ธ.ค.) พิสูจน์ความสามารถฝ่ากฎระเบียบยุโรป",
-                            "รายได้อื่นของกลุ่มแอปโต 59% YoY สู่ $1.1B ใน Q3 2026 จากบริการข้อความธุรกิจ WhatsApp และสมาชิก Meta Verified",
-                            "หุ้นกู้สกุลยูโรชุดแรก €9B (12 พ.ย.) มียอดจองล้น €53B สะท้อนความสามารถเข้าถึงแหล่งทุนดอกเบี้ยสถาบันเพื่อลุย AI"
+                            "รายได้ Q3 2026 โต 26% YoY แตะ $64.60B หนุนจากราคาโฆษณาเฉลี่ยเพิ่ม 14% และจำนวนโฆษณาเพิ่ม 10%",
+                            "เปิดตัว AI เอเจนต์ส่วนตัว Muse ในอังกฤษ (23–24 พ.ย.) และอินเดีย (15–16 ธ.ค.) พร้อมพาร์ทเนอร์ร้านค้าท้องถิ่น",
+                            "โครงสร้างเทคนิคเป็นขาขึ้นชัดเจน ราคา $736.89 ยืนเหนือ EMA 50 ($661.88), EMA 100 ($651.72) และ EMA 200 ($644.46)",
+                            "นักวิเคราะห์ยังสนับสนุนในเดือนธันวาคม โดยมี KeyBanc ($880) และ Monness, Crespi \u0026 Hardt ($875) คงมุมมอง Buy"
                         ],
                "risks":  [
-                             "กระแสเงินสดอิสระติดลบต่อเนื่องและหนี้สินเพิ่ม หากงบลงทุน AI ปีละ $135–$145B คืนทุนช้ากว่าคาด",
-                             "มาตรการชั่วคราวของ CMA อังกฤษหรือคำสั่ง EU ที่อาจจำกัดการผูก Muse เข้ากับ WhatsApp",
-                             "ความเสี่ยงค่าปรับด้านข้อมูลส่วนบุคคล กฎหมาย DSA ยุโรป และคดีเยาวชน หลังเพิ่งตั้งสำรอง $9.89B ใน Q3",
-                             "ผลขาดทุนจากการดำเนินงานของ Reality Labs ที่ยังสูงถึง $18–$19B ต่อปี กดดันอัตรากำไรรวม"
+                             "งบลงทุน AI ระดับ $135B–$145B ต่อปี อาจกดดันกระแสเงินสดอิสระและเพิ่มค่าเสื่อมราคาในระยะถัดไป",
+                             "การบังคับใช้กฎหมายแข่งขันทางการค้าในอังกฤษ ยุโรป และอินเดีย อาจลดความได้เปรียบของ Muse บน WhatsApp",
+                             "คำสั่งห้ามขายแว่นอัจฉริยะในเนเธอร์แลนด์อาจกลายเป็นบรรทัดฐานด้านความเป็นส่วนตัวทั่วภูมิภาคยุโรป",
+                             "ราคาหุ้นที่พุ่งขึ้นมาเร็วทำให้มีส่วนเผื่อความปลอดภัยน้อย หากงบ Q4 2026 หรือแผนลงทุนปี 2027 ออกมาผิดคาด"
                          ],
-               "summary":  "หุ้น Meta Platforms ($649.34 ณ 10 ธ.ค. 2026) ฟื้นตัวจากช่วงพักฐานกลางเดือน พ.ย. แถว $560 หลังเปิดตัวผู้ช่วย AI ส่วนตัว Muse ในสหราชอาณาจักร (23 พ.ย.) และสหภาพยุโรป (7 ธ.ค.) พื้นฐานธุรกิจหลักยังโตเด่นด้วยรายได้ Q3 2026 พุ่ง 26% YoY แตะ $64.60 พันล้าน แต่งบลงทุนทั้งปี $135–$145 พันล้านที่กดกระแสเงินสดอิสระ Q3 ติดลบ (-$2.12 พันล้าน) การออกหุ้นกู้ยูโร €9 พันล้าน และคดีผูกขาดใหม่ในอังกฤษกับ EU ยังจำกัดการปรับขึ้นแถว $673",
-               "technical":  "ที่ราคา $649.34 ณ 10 ธ.ค. 2026 META กลับมามีโครงสร้างเชิงบวกหลังดีดตัวจากฐานกลางเดือน พ.ย. แถว $560 ราคาปิดยืนเหนือเส้นค่าเฉลี่ยเคลื่อนที่แบบถ่วงน้ำหนัก (EMA — เส้นวัดแนวโน้ม) ทั้ง 50, 100 และ 200 วันที่ $640.71, $640.27 และ $638.31 เรียงตัวในลำดับขาขึ้น โดยกลุ่ม EMA ที่เกาะกันแน่นบริเวณ $638–$641 ทำหน้าที่เป็นแนวรับสำคัญระยะสั้น โมเมนตัมยืนยันการฟื้นตัวด้วย MACD (ตัวชี้วัดแรงส่งแนวโน้ม) ที่ 2.63 เหนือเส้น Signal ที่ -3.59 และค่า Histogram บวก +6.22 ส่วน RSI 14 (มาตรวัดแรงซื้อขาย 0–100; เกิน 70 ซื้อมากเกินไป ต่ำกว่า 30 ขายมากเกินไป) อยู่ที่ 54.02 เป็นโซนกลางค่อนบวกยังไม่ร้อนแรงเกินไป ในกรอบ Bollinger Bands 20 วัน (แถบวัดความผันผวน $576.50–$673.79 กึ่งกลาง $625.15) ราคาอยู่ครึ่งบน แต่จุดสูงสุดระหว่างวัน 10 ธ.ค. ที่ $673.42 ชนขอบบน $673.79 แล้วชะลอตัวหลังข่าวศาล EU ทำให้ $673–$674 เป็นแนวต้านทันที ปัจจุบันราคาอยู่กลางกรอบ 52 สัปดาห์ ($520.26–$779.82) ด้วยปริมาณซื้อขาย 14.84 ล้านหุ้น ใกล้เคียงค่าเฉลี่ย 20 วันที่ 14.65 ล้านหุ้น สะท้อนแรงซื้อที่ทยอยสะสมอย่างสม่ำเสมอ"
+               "summary":  "Meta Platforms (NASDAQ:META) ฟื้นตัวแข็งแกร่งช่วงปลายปี ปิดที่ $736.89 ณ วันที่ 24 ธ.ค. 2026 ห่างจากจุดสูงสุดรอบ 52 สัปดาห์ ($779.82) ราว 5.5% ปัจจัยหนุนหลักมาจากการเปิดตัว AI เอเจนต์ Muse ในอังกฤษ (23–24 พ.ย.) และอินเดีย (15–16 ธ.ค.) รวมถึงรายได้โฆษณา Q3 2026 ที่โต 26% YoY แตะ $64.60 พันล้าน อย่างไรก็ตาม งบลงทุน AI ปี 2026 ที่สูงถึง $135B–$145B กดดันให้กระแสเงินสดอิสระ Q3 ติดลบ $2.12B และแรงกดดันด้านกฎระเบียบล่าสุด ทั้งคำสั่งศาลดัตช์ห้ามขายแว่นอัจฉริยะ (24 ธ.ค.) และคำสั่ง CMA อังกฤษเรื่อง WhatsApp (14 ธ.ค.) ยังคงเป็นความเสี่ยงสำคัญ",
+               "technical":  "โครงสร้างเทคนิคของ META ณ วันที่ 24 ธ.ค. 2026 อยู่ในทิศทางขาขึ้น ราคาที่ $736.89 ยืนเหนือเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียลทั้งสามเส้น ได้แก่ EMA 50 ($661.88), EMA 100 ($651.72) และ EMA 200 ($644.46) ซึ่งเรียงตัวแบบขาขึ้นชัดเจน (เส้นสั้นอยู่เหนือเส้นยาว) ด้านโมเมนตัมยังคงเป็นบวกโดย MACD (12/26/9) ซึ่งเป็นเครื่องมือวัดแนวโน้มและโมเมนตัม อยู่ที่ 25.24 สูงกว่าเส้นสัญญาณ 16.31 และมีฮิสโตแกรมเป็นบวก 8.93 อย่างไรก็ตาม RSI 14 ซึ่งวัดโมเมนตัมบนสเกล 0–100 (เกิน 70 คือซื้อมากเกินไป) ปรับขึ้นมาที่ 68.64 บ่งชี้ว่าราคาเริ่มเข้าใกล้เขตตึงตัว เช่นเดียวกับตำแหน่งราคาที่อยู่ใกล้ขอบบนของ Bollinger Bands (20/2) หรือกรอบความผันผวนระหว่าง $598.22–$745.94 และอยู่โซนบนของกรอบ 52 สัปดาห์ ($520.26–$779.82) แนวต้านสำคัญอยู่ที่ $745.94 และ $779.82 ส่วนแนวรับเบื้องต้นอยู่ที่ $672.08 (เส้นกลาง) และ $661.88 (EMA 50) ทั้งนี้ปริมาณซื้อขายวันที่ 24 ธ.ค. อยู่ที่ 5.39 ล้านหุ้น เทียบกับค่าเฉลี่ย 20 วันที่ 14.09 ล้านหุ้น (0.38 เท่า) เนื่องจากเป็นวันซื้อขายครึ่งวันก่อนคริสต์มาส จึงยังยืนยันแรงซื้อไม่เต็มที่"
            },
     "sources":  [
-                    {
-                        "date":  "2026-12-09",
-                        "publisher":  "UK Competition and Markets Authority (CMA)",
-                        "title":  "Suspected abuse of a dominant position by Meta in relation to its treatment of third-party AI assistants and agents on its WhatsApp platform in the UK",
-                        "url":  "https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk"
-                    },
-                    {
-                        "date":  "2026-12-07",
-                        "publisher":  "Meta Newsroom",
-                        "title":  "Meet Muse: Your Personal AI Agent, Now in the EU",
-                        "url":  "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
-                    },
-                    {
-                        "date":  "2026-10-30",
-                        "publisher":  "S\u0026P Global Ratings",
-                        "title":  "Meta Platforms Inc. Outlook Revised To Negative On Elevated Capex And Cash Flow Risks",
-                        "url":  "https://www.spglobal.com/ratings/en/research/articles/261030-meta-platforms-inc-outlook-revised-to-negative-on-elevated-capex-and-cash-flow-risks-13834316"
-                    },
                     {
                         "date":  "2026-10-21",
                         "publisher":  "Meta Investor Relations",
                         "title":  "Meta Reports Third Quarter 2026 Results",
-                        "url":  "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx"
+                        "url":  "https://investor.atmeta.com"
                     },
                     {
                         "date":  "2026-01-28",
-                        "publisher":  "Meta Investor Relations",
-                        "title":  "Meta Reports Fourth Quarter and Full Year 2025 Results",
-                        "url":  "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx"
+                        "publisher":  "U.S. Securities and Exchange Commission",
+                        "title":  "Meta Platforms, Inc. FY2025 Form 10-K / Full Year 2025 Financial Results",
+                        "url":  "https://www.sec.gov"
+                    },
+                    {
+                        "date":  "2026-12-24",
+                        "publisher":  "The Guardian",
+                        "title":  "Dutch court orders immediate ban on Meta smart glasses sales",
+                        "url":  "https://www.theguardian.com"
+                    },
+                    {
+                        "date":  "2026-12-14",
+                        "publisher":  "UK Competition and Markets Authority (GOV.UK)",
+                        "title":  "Interim measures directions regarding AI agents on WhatsApp",
+                        "url":  "https://www.gov.uk"
+                    },
+                    {
+                        "date":  "2026-12-15",
+                        "publisher":  "Meta Newsroom",
+                        "title":  "Meta rolls out Muse AI agent in India and UK",
+                        "url":  "https://about.fb.com"
+                    },
+                    {
+                        "date":  "2026-12-24",
+                        "publisher":  "StockAnalysis",
+                        "title":  "Meta Platforms (META) Stock Forecast \u0026 Analyst Ratings",
+                        "url":  "https://stockanalysis.com"
                     }
                 ],
     "revenueMix":  {
@@ -749,22 +761,22 @@
                                         {
                                             "ai":  "partly",
                                             "name":  "Advertising",
-                                            "name_th":  "โฆษณา (Advertising)",
+                                            "name_th":  "โฆษณา",
                                             "pct":  97.6
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "Family of Apps Other",
-                                            "name_th":  "รายได้อื่นของกลุ่มแอป (WhatsApp และสมาชิก)",
+                                            "name_th":  "รายได้อื่นกลุ่ม Family of Apps",
                                             "pct":  1.3
                                         },
                                         {
                                             "ai":  "partly",
                                             "name":  "Reality Labs",
-                                            "name_th":  "Reality Labs (แว่นตา AI และอุปกรณ์ VR)",
+                                            "name_th":  "Reality Labs (แว่นอัจฉริยะและ VR)",
                                             "pct":  1.1
                                         }
                                     ],
-                       "source":  "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx"
+                       "source":  "https://www.sec.gov"
                    }
 }

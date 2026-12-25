@@ -2,85 +2,47 @@
     "ticker":  "CRDO",
     "name":  "Credo Technology",
     "symbol":  "NASDAQ:CRDO",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:21:22Z",
+    "generatedAt":  "2026-12-25T02:43:28Z",
     "costUsd":  null,
+    "durationSec":  78,
+    "tokens":  null,
     "stance":  "bearish",
     "thesis":  "watch",
     "indicators":  {
                        "symbol":  "NASDAQ:CRDO",
                        "yahoo":  "CRDO",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:18:30Z",
-                       "price":  86.78,
-                       "open":  92.4,
-                       "high":  96.25,
-                       "low":  86.62,
-                       "volume":  7203600,
-                       "avgVolume20":  8911550,
-                       "changePct":  -7.92,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T02:42:12Z",
+                       "price":  94.15,
+                       "open":  95.32,
+                       "high":  96.88,
+                       "low":  93.12,
+                       "volume":  2710800,
+                       "avgVolume20":  8525580,
+                       "changePct":  -2.93,
                        "historyDays":  501,
-                       "ema50":  138.36,
-                       "ema100":  161.17,
-                       "ema200":  167.19,
+                       "ema50":  123.99,
+                       "ema100":  149.1,
+                       "ema200":  160.15,
                        "bb":  {
-                                  "upper":  139.38,
-                                  "middle":  112.05,
-                                  "lower":  84.71
+                                  "upper":  121.85,
+                                  "middle":  99.63,
+                                  "lower":  77.41
                               },
                        "macd":  {
-                                    "macd":  -14.42,
-                                    "signal":  -13.69,
-                                    "hist":  -0.73
+                                    "macd":  -8.52,
+                                    "signal":  -10.77,
+                                    "hist":  2.24
                                 },
-                       "rsi14":  33.61,
+                       "rsi14":  42.39,
                        "high52w":  308.67,
-                       "low52w":  86.49,
+                       "low52w":  83.52,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         272.01
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         268.99
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         268.03
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         238
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         245.68
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         271.95
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         259.09
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         241.91
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         265.55
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         246.4
-                                     ],
                                      [
                                          "2026-07-08",
                                          258.69
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          86.78
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         88.39
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         83.7
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         84.31
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         92.63
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         107.14
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         102.41
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         100.83
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         93.31
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         96.99
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         94.15
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          207.47,
-                                          209.88,
-                                          212.16,
-                                          213.18,
-                                          214.45,
-                                          216.71,
-                                          218.37,
-                                          219.29,
-                                          221.11,
-                                          222.1,
                                           223.53,
                                           225.18,
                                           226.46,
@@ -642,93 +634,113 @@
                                           144.45,
                                           142.35,
                                           140.46,
-                                          138.36
+                                          138.36,
+                                          136.4,
+                                          134.33,
+                                          132.37,
+                                          130.81,
+                                          129.88,
+                                          128.81,
+                                          127.71,
+                                          126.36,
+                                          125.21,
+                                          123.99
                                       ]
                    },
     "en":  {
-               "caution":  "The biggest near-term trap is treating a 72% drawdown as automatically safe while the downtrend remains unbroken. With roughly 50%–51% of Q2 FY2027 revenue tied to a single customer (xAI), any deployment pause could hit revenue sharply. Meanwhile, Marvell\u0027s branded AECs reach general availability in Q1 2027, creating real risk of share loss or pricing pressure just as Credo\u0027s optical mix shift trims non-GAAP gross margins toward 65%–67%.",
+               "caution":  "The main risk is severe customer concentration: one customer generated 51% of Q2 FY2027 revenue and the top two accounted for 72%. Any capex pause or dual-sourcing move by a mega-customer would hit orders hard. Meanwhile, sequential non-GAAP gross margin compression (from 67.6% toward 65.0%–67.0%) during the optical ramp and rising competition from Marvell and MaxLinear in AECs and 1.6T optics could weigh on pricing power.",
                "cons":  [
-                            "Roughly 50%–51% of Q2 FY2027 revenue came from one customer (xAI), creating acute concentration risk.",
-                            "Marvell launched competing branded AECs with Amphenol and Molex on Dec 8, 2026, targeting Q1 2027 availability.",
-                            "Q3 FY2027 non-GAAP gross margin guidance of 65.0%–67.0% signals compression from Q2\u0027s 67.6% as optics scale.",
-                            "Shares sit at $86.78, down 72% from the $308.67 52-week high and deeply below all major EMAs."
+                            "Single customer generated 51% of Q2 FY2027 revenue, with the top two at 72%.",
+                            "Non-GAAP gross margin guidance slipped to 65.0%–67.0% for Q3 FY2027 as lower-margin optics ramp.",
+                            "Competition is intensifying as Marvell and MaxLinear push into AECs and 1.6T optical interconnects.",
+                            "Share price sits 41.2% below its 200-day EMA and 69.5% off its $308.67 52-week high."
                         ],
-               "fundamental":  "Credo sits in a critical AI data-center bottleneck: high-speed copper and optical links connecting GPUs and switches inside hyperscale clusters. Operationally, execution remains rapid. After FY2026 revenue tripled (+205.7%) to $1.335 billion, Q2 FY2027 (ended Oct 31, 2026) revenue rose 101.5% year-over-year to $540.2 million with $271.1 million in non-GAAP net income and $872.6 million in cash. Management guided Q3 FY2027 revenue to $645–$655 million. However, two structural issues now require monitoring: single-customer reliance on xAI (~50%–51% of Q2 revenue) and Marvell\u0027s Dec 8, 2026 entry into finished AECs, which challenges Credo\u0027s historical 80%–90% share. Management is pushing ZeroFlap optics and OmniConnect to diversify beyond copper.",
-               "headline":  "CRDO Nears 52-Week Low as Marvell AEC Threat Overshadows 101% Growth",
+               "fundamental":  "Credo supplies high-speed connectivity—active electrical cables (AECs), SerDes chips, and optical DSPs—that link GPUs and switches inside AI data centers. In FY2026 (ended May 2, 2026), revenue surged 205.7% to $1,335.1 million. Momentum continued in Q2 FY2027 (ended Oct 31, 2026), with revenue jumping 101.5% year-over-year to $540.2 million, non-GAAP diluted EPS reaching $1.36, and cash and short-term investments ending at $872.6 million. Management guided Q3 FY2027 revenue to $645–$655 million, confirming strong hyperscaler demand. Its strategic pivot into ZeroFlap optical transceivers and Active Light Cables targets higher-reach 800G/1.6T links and is expected to scale beyond $600 million in FY2027, though initial optical mix is weighing modestly on gross margins.",
+               "headline":  "Hyper-growth AI demand meets margin pressure and deep technical downtrend",
                "news":  [
-                            "Dec 1, 2026: Credo reported Q2 FY2027 revenue of $540.2 million (+101.5% YoY) and non-GAAP EPS of $1.36, beating estimates, and guided Q3 revenue to $645–$655 million, though Q3 non-GAAP gross margin guidance of 65%–67% flagged mix-driven compression.",
-                            "Dec 2, 2026: Management presented at the Barclays Global Technology Conference to highlight multi-year growth engines including ZeroFlap optics and OmniConnect after earnings disclosures revealed ~50%–51% customer concentration in xAI.",
-                            "Dec 8, 2026: Marvell Technology launched vertically integrated, Marvell-branded Active Electrical Cables with Amphenol, Molex, and Infraeo (800G/1.6T, general availability Q1 2027), directly entering Credo\u0027s core AEC stronghold.",
-                            "Dec 10, 2026: CRDO slid 7.92% to $86.78 alongside optical and networking peers after Ciena\u0027s earnings miss and inventory charges deepened broader AI networking sell-off pressure."
+                            "On Dec 1, 2026, Credo reported Q2 FY2027 revenue of $540.2 million (+101.5% YoY) and non-GAAP diluted EPS of $1.36, beating consensus, while guiding Q3 FY2027 revenue to $645–$655 million and lower non-GAAP gross margin of 65.0%–67.0%.",
+                            "Q2 FY2027 disclosures highlighted steep customer concentration, with one customer accounting for 51% of quarterly revenue and the top two totaling 72%.",
+                            "On Dec 9, 2026, CEO Bill Brennan and CFO Dan Fleming presented at the Barclays Global Technology Conference on optical expansion and concentration; Barclays reiterated a Buy rating and $300 target on Dec 10, 2026.",
+                            "In mid-December 2026, Piper Sandler initiated coverage at Overweight/Buy with a $115 target on next-gen optical interconnect growth, while Needham trimmed its target to $200 (from $250) on margin mix.",
+                            "On Dec 23, 2026, Credo appointed ex-Intel/LSI veteran D. Jeffrey Richardson to its board (effective Dec 17), while COO Yat-Tung (Job) Lam moved to GM for APAC \u0026 China and stepped off the board."
                         ],
-               "opportunity":  "For long-term AI infrastructure investors, the disconnect between Credo\u0027s stock price and revenue trajectory is striking: revenue is guided to jump roughly 20% sequentially to $645–$655 million in Q3 FY2027, backed by $872.6 million in cash and high profitability. If Credo defends its AEC share through superior reliability and scales ZeroFlap optics and OmniConnect into FY2028, broadening beyond xAI could restore confidence once technical stabilization appears above key support.",
-               "opportunityCheck":  "The page\u0027s sub-scores need two adjustments based on December 2026 disclosures. First, AI revenue exposure deserves a slight bump upward: FY2026 filings show product sales for hyperscale AI data centers now represent roughly 99% of revenue, above the page\u0027s prior estimate. Second, bottleneck and pricing power should move down meaningfully. Marvell\u0027s Dec 8 launch of branded finished AECs with Amphenol and Molex gives hyperscalers a credible second source by Q1 2027, while Credo\u0027s Q3 gross-margin guidance already reflects optical mix dilution.",
+               "opportunity":  "If Credo successfully ramps its ZeroFlap optical transceivers and Active Light Cables past $600 million in FY2027 while diversifying beyond its top two customers, revenue durability should improve significantly. Strong balance-sheet liquidity ($872.6 million in cash and short-term investments) supports R\u0026D for 800G and 1.6T generations. Technically, the steep drawdown has compressed expectations near the $83.52 52-week low, offering potential stabilization if gross margins trough as guided.",
+               "opportunityCheck":  "AI revenue exposure and market growth are rightly rated high given Credo’s 101.5% YoY Q2 FY2027 revenue surge and $645–$655 million Q3 outlook. However, bottleneck and pricing power looks slightly generous and could be lowered one notch: gross margins are guiding down during the optical ramp, Marvell and MaxLinear are entering AECs and 1.6T optics, and a single customer drives 51% of revenue, giving buyers leverage. Conversely, optionality has modest upside if ZeroFlap optics successfully scale past $600 million in FY2027.",
                "pros":  [
-                            "Q2 FY2027 revenue surged 101.5% YoY to $540.2 million, with Q3 guided even higher to $645–$655 million.",
-                            "Strong profitability with 67.6% non-GAAP gross margin, $271.1 million non-GAAP net income, and $872.6 million in cash.",
-                            "FY2026 revenue tripled (+205.7%) to $1.335 billion, proving deep hyperscaler adoption of Credo\u0027s AECs.",
-                            "Expanding beyond copper into ZeroFlap optics and OmniConnect widens the multi-year AI interconnect runway."
+                            "Q2 FY2027 revenue more than doubled (+101.5% YoY) to $540.2 million, beating guidance and consensus.",
+                            "Q3 FY2027 revenue guidance of $645–$655 million implies roughly 20% sequential growth at the midpoint.",
+                            "ZeroFlap optical transceivers and Active Light Cables are expanding the addressable market beyond copper AECs.",
+                            "Balance sheet remains strong with $872.6 million in cash and short-term investments and no near-term liquidity strain."
                         ],
                "risks":  [
-                             "Heavy customer concentration (~50%–51% of Q2 FY2027 revenue from xAI) magnifies order-lumpiness risk.",
-                             "Direct AEC competition from Marvell (GA in Q1 2027) with Amphenol and Molex could erode market share and pricing power.",
-                             "Ongoing gross margin compression as lower-margin optical products grow as a share of revenue.",
-                             "High-beta exposure to AI infrastructure capex sentiment and networking peer misses."
+                             "Customer concentration: 51% of Q2 FY2027 revenue from one customer and 72% from the top two.",
+                             "Gross margin dilution as newer optical products scale against more established copper AECs.",
+                             "Competitive threats from larger rivals (Marvell, Broadcom) and challengers (MaxLinear) in 1.6T connectivity.",
+                             "Short-term technical breakdown with limited proven support below the $83.52 52-week low.",
+                             "APAC and China operational exposure following recent leadership transition in the region."
                          ],
-               "summary":  "Credo Technology (CRDO) closed at $86.78 on Dec 10, 2026, down 7.92% on the day and just above its $86.49 52-week low, despite posting 101.5% YoY revenue growth to $540.2 million in Q2 FY2027 on Dec 1 and guiding Q3 to $645–$655 million. The sell-off reflects three mounting worries: ~50%–51% revenue concentration in xAI, guided Q3 non-GAAP gross margin easing to 65%–67%, and Marvell\u0027s Dec 8 entry into finished Active Electrical Cables (AECs). Technically bearish, while the long-term moat moves to watch.",
-               "technical":  "CRDO\u0027s technical posture is firmly bearish. At $86.78 on Dec 10, 2026, the stock trades far below its Exponential Moving Averages (EMAs, which track average trend prices): EMA 50 ($138.36), EMA 100 ($161.17), and EMA 200 ($167.19) are stacked in bearish order, confirming a steep downtrend roughly 72% below the $308.67 52-week high. Momentum remains weak: MACD (12/26/9, a trend-momentum indicator) stands at -14.42 below its -13.69 signal line with a -0.73 histogram, while RSI 14 (a 0–100 momentum gauge; under 30 is oversold) sits at 33.61—stretched, but not yet oversold. Price hugs the lower Bollinger Band (20/2, a volatility channel) at $84.71, well below the $112.05 middle band and $139.38 upper band. Dec 10\u0027s 7.92% drop came on 7.20 million shares versus the 8.91 million 20-day average, showing lighter-than-average volume rather than a capitulation spike. Immediate support lies at the $86.49 52-week low and $84.71 lower band; overhead resistance sits near $112.05 and $138.36."
+               "summary":  "Credo Technology (CRDO) delivered another blowout quarter on Dec 1, 2026, with Q2 FY2027 revenue jumping 101.5% YoY to $540.2 million and Q3 guidance rising to $645–$655 million. Yet the stock closed at $94.15 on Dec 24, 2026—down 69.5% from its $308.67 52-week high—as investors weighed lower gross margin guidance (65.0%–67.0% non-GAAP), 51% single-customer concentration, and rising AEC/optical competition from Marvell and MaxLinear. Technically the trend remains bearish below all key EMAs, though a positive MACD histogram (+2.24) hints at early stabilization near support.",
+               "technical":  "As of Dec 24, 2026, CRDO trades at $94.15 (-2.93%), firmly in a bearish primary trend. Price sits below all three exponential moving averages (EMAs—smoothed trend lines): 24.1% below the 50-day ($123.99), 36.8% below the 100-day ($149.10), and 41.2% below the 200-day ($160.15), which are stacked in bearish order. Momentum is weak yet stabilizing: MACD (12/26/9—a trend-momentum crossover gauge) remains negative at -8.52, but has crossed above its signal line (-10.77), producing a positive histogram of +2.24 that signals easing selling pressure. RSI 14 (a 0–100 momentum gauge; under 30 is oversold) stands at 42.39, weak but not oversold. Within Bollinger Bands (20/2—a volatility envelope around the 20-day average), price lies in the lower half below the $99.63 middle band, between $77.41 support and $121.85 resistance. CRDO sits near the bottom of its $83.52–$308.67 52-week range (12.7% above the low). Volume was just 2.71 million shares versus an 8.53 million 20-day average (31.8%), reflecting holiday-shortened Dec 24 trading rather than heavy institutional selling. Key support is $83.52 and $77.41; resistance sits at $99.63 and $121.85–$123.99."
            },
     "th":  {
-               "caution":  "กับดักระยะสั้นที่ต้องระวังคือการมองว่าราคาที่ร่วงลง 72% จะปลอดภัยทันทีทั้งที่แนวโน้มขาลงยังไม่จบ ด้วยรายได้ที่กระจุกตัวในลูกค้ารายเดียว (xAI) สูงถึง 50%–51% ใน Q2 FY2027 หากลูกค้าชะลอคำสั่งซื้อจะกระทบรายได้แรงทันที ขณะเดียวกันสาย AEC แบรนด์ Marvell จะเริ่มวางจำหน่ายจริงใน Q1 2027 ซึ่งอาจกดดันส่วนแบ่งตลาดและราคาขายในช่วงที่มาร์จิ้นของ Credo กำลังถูกกดดันจากสัดส่วนสินค้าออปติคอลที่เพิ่มขึ้น",
+               "caution":  "ความเสี่ยงสำคัญที่สุดคือการกระจุกตัวของลูกค้าอย่างรุนแรง โดยลูกค้ารายเดียวสร้างรายได้ถึง 51% ใน Q2 FY2027 และสองรายแรกรวมกัน 72% หากลูกค้ารายใหญ่ชะลอการลงทุนหรือกระจายซัพพลายเออร์จะกระทบคำสั่งซื้อทันที นอกจากนี้ แนวโน้มอัตรากำไรขั้นต้นแบบ non-GAAP ที่ลดลง (จาก 67.6% สู่กรอบ 65.0%–67.0%) ช่วงเริ่มเร่งยอดขายสินค้าออปติคอล และการแข่งขันที่รุนแรงขึ้นจาก Marvell และ MaxLinear ในตลาด AEC และออปติคอล 1.6T อาจกดดันอำนาจการตั้งราคาของบริษัท",
                "cons":  [
-                            "รายได้ Q2 FY2027 ราว 50%–51% พึ่งพิงลูกค้ารายเดียว (xAI) สร้างความเสี่ยงด้านการกระจุกตัวสูง",
-                            "Marvell เปิดตัวสาย AEC แบรนด์ตนเองร่วมกับ Amphenol และ Molex เมื่อ 8 ธ.ค. 2026 เตรียมวางขาย Q1 2027",
-                            "คาดการณ์ Non-GAAP gross margin ไตรมาส 3 ที่ 65.0%–67.0% ลดลงจาก 67.6% ใน Q2 จากสัดส่วนออปติคอลที่เพิ่ม",
-                            "ราคาหุ้น $86.78 ร่วงลง 72% จากจุดสูงสุด 52 สัปดาห์ที่ $308.67 และอยู่ต่ำกว่าเส้น EMA หลักทุกเส้น"
+                            "ลูกค้ารายเดียวมีสัดส่วน 51% ของรายได้ Q2 FY2027 และสองรายแรกรวมกันสูงถึง 72%",
+                            "คาดการณ์อัตรากำไรขั้นต้น non-GAAP ใน Q3 FY2027 ลดลงเหลือ 65.0%–67.0% จากสัดส่วนสินค้าออปติคอลที่มีมาร์จิ้นเริ่มต้นต่ำกว่า",
+                            "การแข่งขันสูงขึ้นเมื่อ Marvell และ MaxLinear รุกเข้าตลาด AEC และออปติคอล 1.6T",
+                            "ราคาหุ้นอยู่ต่ำกว่า EMA 200 ถึง 41.2% และต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($308.67) ถึง 69.5%"
                         ],
-               "fundamental":  "Credo ยืนอยู่ในจุดคอขวดสำคัญของดาต้าเซ็นเตอร์ AI อย่างระบบเชื่อมต่อความเร็วสูงทั้งสายทองแดงและออปติคอลระหว่าง GPU และสวิตช์ ในเชิงการดำเนินงานบริษัทยังเติบโตแรงมาก หลังรายได้ FY2026 พุ่ง 205.7% แตะ $1.335 พันล้าน และ Q2 FY2027 (สิ้นสุด 31 ต.ค. 2026) ทำรายได้ $540.2 ล้าน (+101.5% YoY) กำไรสุทธิ Non-GAAP $271.1 ล้าน พร้อมเงินสด $872.6 ล้าน และคาดการณ์รายได้ Q3 ที่ $645–$655 ล้าน อย่างไรก็ตาม มีสองปัจจัยโครงสร้างที่ต้องจับตาใกล้ชิด คือ การพึ่งพิง xAI ถึง 50%–51% ของรายได้ Q2 และการที่ Marvell กระโดดเข้าตลาดสาย AEC สำเร็จรูปเมื่อ 8 ธ.ค. 2026 ท้าทายส่วนแบ่งตลาด 80%–90% เดิมของ Credo ทำให้บริษัทต้องเร่งขยาย ZeroFlap optics และ OmniConnect เพื่อกระจายความเสี่ยง",
-               "headline":  "CRDO จ่อจุดต่ำสุด 52 สัปดาห์ แม้รายได้โต 101% หลัง Marvell บุกตลาด AEC",
+               "fundamental":  "Credo พัฒนาโซลูชันเชื่อมต่อความเร็วสูง ทั้งสายไฟฟ้าแอ็กทีฟ (AEC), ชิป SerDes และ optical DSP เพื่อเชื่อม GPU และสวิตช์ภายในดาต้าเซ็นเตอร์ AI ในปีงบประมาณ FY2026 (สิ้นสุด 2 พ.ค. 2026) รายได้โตแรง 205.7% แตะ $1,335.1 ล้าน และแรงส่งยังต่อเนื่องใน Q2 FY2027 (สิ้นสุด 31 ต.ค. 2026) ด้วยรายได้ $540.2 ล้าน (+101.5% YoY) กำไรต่อหุ้น non-GAAP $1.36 และมีเงินสดรวมเงินลงทุนระยะสั้น $872.6 ล้าน ผู้บริหารคาดการณ์รายได้ Q3 FY2027 ที่ $645–$655 ล้าน ยืนยันความต้องการจากไฮเปอร์สเกลเลอร์ที่แข็งแกร่ง ขณะที่การขยายสู่ผลิตภัณฑ์ออปติคอล ZeroFlap และ Active Light Cables สำหรับลิงก์ 800G/1.6T ถูกวางเป้าให้โตเกิน $600 ล้านใน FY2027 แม้ช่วงแรกจะกดดันอัตรากำไรขั้นต้นเล็กน้อยก็ตาม",
+               "headline":  "รายได้ AI โตแรงต่อเนื่อง แต่มาร์จิ้นกดดันและกราฟยังเป็นขาลงชัดเจน",
                "news":  [
-                            "1 ธ.ค. 2026: Credo รายงานรายได้ Q2 FY2027 ที่ $540.2 ล้าน (+101.5% YoY) และ Non-GAAP EPS ที่ $1.36 สูงกว่าคาด พร้อมคาดการณ์รายได้ Q3 ที่ $645–$655 ล้าน แต่คาดการณ์ Non-GAAP gross margin ที่ 65%–67% สะท้อนแรงกดดันด้านมาร์จิ้น",
-                            "2 ธ.ค. 2026: ผู้บริหารขึ้นเวที Barclays Global Technology Conference เน้นย้ำเครื่องยนต์การเติบโตระยะยาวอย่าง ZeroFlap optics และ OmniConnect หลังงบการเงินเผยสัดส่วนรายได้จาก xAI สูงถึง 50%–51%",
-                            "8 ธ.ค. 2026: Marvell Technology เปิดตัวสาย Active Electrical Cable (AEC) สำเร็จรูปแบรนด์ Marvell ร่วมกับ Amphenol, Molex และ Infraeo (รองรับ 800G/1.6T วางจำหน่าย Q1 2027) เข้ามาแข่งขันโดยตรงกับธุรกิจหลักของ Credo",
-                            "10 ธ.ค. 2026: หุ้น CRDO ร่วง 7.92% ปิดที่ $86.78 ตามแรงเทขายกลุ่มเครือข่าย AI และออปติคอล หลัง Ciena รายงานผลประกอบการต่ำกว่าคาดและมีการตั้งสำรองสินค้าคงคลัง"
+                            "วันที่ 1 ธ.ค. 2026 Credo รายงานรายได้ Q2 FY2027 ที่ $540.2 ล้าน (+101.5% YoY) และกำไรต่อหุ้น non-GAAP $1.36 ดีกว่าคาด พร้อมให้กรอบรายได้ Q3 ที่ $645–$655 ล้าน แต่คาดอัตรากำไรขั้นต้น non-GAAP ลดลงเหลือ 65.0%–67.0%",
+                            "เอกสารงบการเงิน Q2 FY2027 ชี้ถึงความเสี่ยงการกระจุกตัวของลูกค้า โดยมีลูกค้ารายเดียวคิดเป็น 51% ของรายได้ และสองรายแรกรวมกัน 72%",
+                            "วันที่ 9 ธ.ค. 2026 ซีอีโอ Bill Brennan และซีเอฟโอ Dan Fleming ขึ้นเวทีงาน Barclays Global Technology Conference พูดถึงการขยายตลาดออปติคอลและการบริหารความเสี่ยงลูกค้า จากนั้น 10 ธ.ค. Barclays คงคำแนะนำ Buy และเป้าหมาย $300",
+                            "กลางเดือน ธ.ค. 2026 Piper Sandler เริ่มบทวิเคราะห์ด้วยเรตติ้ง Overweight/Buy และเป้าหมาย $115 จากธีมการเติบโตของออปติคอล ขณะที่ Needham ปรับลดเป้าหมายจาก $250 เหลือ $200 จากแรงกดดันมาร์จิ้น",
+                            "วันที่ 23 ธ.ค. 2026 บริษัทแต่งตั้ง D. Jeffrey Richardson อดีตผู้บริหาร Intel และ LSI เข้าเป็นกรรมการอิสระ (มีผล 17 ธ.ค.) และย้าย Yat-Tung (Job) Lam จาก COO ไปดูแลตำแหน่ง GM ประจำ APAC และจีน พร้อมพ้นจากตำแหน่งกรรมการ"
                         ],
-               "opportunity":  "สำหรับนักลงทุนโครงสร้างพื้นฐาน AI ระยะยาว ความสวนทางระหว่างราคาหุ้นกับพื้นฐานถือว่าชัดเจนมาก โดยรายได้ Q3 FY2027 ถูกคาดการณ์ว่าจะโตต่อราว 20% จากไตรมาสก่อนหน้าสู่ $645–$655 ล้าน พร้อมเงินสดในมือ $872.6 ล้านและความสามารถทำกำไรสูง หาก Credo รักษาส่วนแบ่งตลาด AEC ด้วยความเสถียรของสินค้าและขยายยอดขาย ZeroFlap optics กับ OmniConnect เพื่อลดการพึ่งพิง xAI ได้สำเร็จ ความเชื่อมั่นมีโอกาสฟื้นตัวเมื่อสัญญาณเทคนิคเริ่มตั้งฐานเหนือแนวรับสำคัญ",
-               "opportunityCheck":  "คะแนนโอกาส AI บนหน้าเว็บควรปรับสองจุดตามข้อมูลเดือน ธ.ค. 2026 จุดแรกคือสัดส่วนรายได้จาก AI ควรปรับขึ้นเล็กน้อย เพราะรายงาน FY2026 ชี้ว่ายอดขายผลิตภัณฑ์เชื่อมต่อดาต้าเซ็นเตอร์ AI ครองสัดส่วนราว 99% ของรายได้รวม สูงกว่าประมาณการเดิมของหน้าเว็บ จุดที่สองคือคะแนนด้านคอขวดและอำนาจกำหนดราคาควรปรับลดลงอย่างมีนัยสำคัญ เนื่องจากการที่ Marvell จับมือ Amphenol และ Molex เปิดตัวสาย AEC แบรนด์ตนเองเมื่อ 8 ธ.ค. ทำให้ลูกค้ารายใหญ่มีทางเลือกที่สองใน Q1 2027 ขณะที่คาดการณ์มาร์จิ้น Q3 ของ Credo ก็เริ่มสะท้อนแรงกดดันแล้ว",
+               "opportunity":  "หาก Credo สามารถขยายรายได้จากผลิตภัณฑ์ออปติคอล ZeroFlap และ Active Light Cables ให้ทะลุ $600 ล้านใน FY2027 พร้อมกระจายฐานลูกค้านอกเหนือจากสองรายแรกได้สำเร็จ ความมั่นคงของรายได้จะดีขึ้นมาก ฐานะการเงินที่แข็งแกร่ง (เงินสดและเงินลงทุนระยะสั้น $872.6 ล้าน) ช่วยหนุนการวิจัยและพัฒนาเทคโนโลยี 800G และ 1.6T ได้เต็มที่ ส่วนในเชิงเทคนิค การปรับฐานลงลึกใกล้จุดต่ำสุดรอบ 52 สัปดาห์ที่ $83.52 ทำให้ความคาดหวังตลาดผ่อนคลายลง หากอัตรากำไรขั้นต้นเริ่มทรงตัวได้ตามคาดก็มีโอกาสสร้างฐานฟื้นตัว",
+               "opportunityCheck":  "คะแนนด้านสัดส่วนรายได้ AI และการเติบโตของตลาดอยู่ในระดับสูงอย่างเหมาะสม จากยอดขาย Q2 FY2027 ที่โต 101.5% YoY และกรอบรายได้ Q3 ที่ $645–$655 ล้าน อย่างไรก็ตาม คะแนนด้านคอขวดและอำนาจการตั้งราคาอาจสูงเกินไปเล็กน้อยและควรลดลงหนึ่งขั้น เพราะแนวโน้มอัตรากำไรขั้นต้นกำลังชะลอตัวจากการเร่งยอดออปติคอล คู่แข่งอย่าง Marvell และ MaxLinear เริ่มรุกเข้ามาใน AEC และ 1.6T อีกทั้งลูกค้ารายเดียวมีสัดส่วนถึง 51% ทำให้ผู้ซื้อมีอำนาจต่อรองสูง ส่วนด้านโอกาสเติบโตเพิ่มเติม (optionality) ยังมีช่องขยับขึ้นหาก ZeroFlap optics ทำยอดขายเกิน $600 ล้านได้ตามแผน",
                "pros":  [
-                            "รายได้ Q2 FY2027 พุ่ง 101.5% YoY สู่ $540.2 ล้าน และคาดการณ์ Q3 โตต่อเป็น $645–$655 ล้าน",
-                            "ทำกำไรแข็งแกร่งด้วย Non-GAAP gross margin 67.6% กำไรสุทธิ Non-GAAP $271.1 ล้าน และเงินสด $872.6 ล้าน",
-                            "รายได้ทั้งปี FY2026 โตสามเท่า (+205.7%) แตะ $1.335 พันล้าน ยืนยันการใช้งานสาย AEC ในกลุ่ม hyperscaler",
-                            "ขยายไลน์สินค้าสู่ ZeroFlap optics และ OmniConnect เพิ่มโอกาสเติบโตระยะยาวนอกเหนือจากสายทองแดง"
+                            "รายได้ Q2 FY2027 เติบโตกว่าเท่าตัว (+101.5% YoY) แตะ $540.2 ล้าน สูงกว่ากรอบคาดการณ์และฉันทามติตลาด",
+                            "กรอบรายได้ Q3 FY2027 ที่ $645–$655 ล้าน สะท้อนการเติบโตราว 20% จากไตรมาสก่อน ณ ค่ากลาง",
+                            "ผลิตภัณฑ์ออปติคอล ZeroFlap และ Active Light Cables ช่วยขยายตลาดเป้าหมายออกไปไกลกว่าสายทองแดง AEC",
+                            "ฐานะการเงินมั่นคงด้วยเงินสดและเงินลงทุนระยะสั้น $872.6 ล้าน รองรับการลงทุน R\u0026D ได้ต่อเนื่อง"
                         ],
                "risks":  [
-                             "ความเสี่ยงกระจุกตัวของลูกค้าระดับสูง โดย xAI คิดเป็น 50%–51% ของรายได้ Q2 FY2027",
-                             "การแข่งขันโดยตรงในตลาดสาย AEC จาก Marvell (วางจำหน่าย Q1 2027) ร่วมกับ Amphenol และ Molex อาจกดดันส่วนแบ่งตลาดและราคา",
-                             "อัตรากำไรขั้นต้นมีแนวโน้มชะลอตัวเมื่อสัดส่วนสินค้าออปติคอลซึ่งมาร์จิ้นต่ำกว่าเพิ่มขึ้น",
-                             "หุ้นมีความผันผวนสูง (high beta) อ่อนไหวต่อมุมมองงบลงทุน AI และงบของหุ้นกลุ่มเครือข่าย"
+                             "การกระจุกตัวของลูกค้าสูง: 51% ของรายได้ Q2 FY2027 มาจากรายเดียว และ 72% มาจากสองรายแรก",
+                             "แรงกดดันต่ออัตรากำไรขั้นต้นในช่วงเร่งสัดส่วนสินค้าออปติคอลใหม่เทียบกับสาย AEC เดิม",
+                             "การแข่งขันจากรายใหญ่อย่าง Marvell, Broadcom และคู่แข่งอย่าง MaxLinear ในตลาด 1.6T",
+                             "โครงสร้างราคาทางเทคนิคเป็นขาลง และมีแนวรับทดสอบสำคัญไม่มากหากหลุด $83.52",
+                             "ความเสี่ยงด้านการดำเนินงานในภูมิภาค APAC และจีนหลังการปรับเปลี่ยนผู้บริหารดูแลพื้นที่"
                          ],
-               "summary":  "หุ้น Credo Technology (CRDO) ปิดที่ $86.78 เมื่อ 10 ธ.ค. 2026 ลดลง 7.92% และจ่อจุดต่ำสุดรอบ 52 สัปดาห์ที่ $86.49 แม้งบ Q2 FY2027 (1 ธ.ค.) จะทำรายได้พุ่ง 101.5% YoY สู่ $540.2 ล้าน และคาดการณ์ Q3 ที่ $645–$655 ล้าน แรงขายมาจากสามความกังวลหลัก ได้แก่ การพึ่งพิง xAI ราว 50%–51% ของรายได้ คาดการณ์ Non-GAAP gross margin ไตรมาส 3 ลดลงสู่ 65%–67% และการที่ Marvell เปิดตัวสาย AEC สำเร็จรูปเมื่อ 8 ธ.ค. ภาพเทคนิคยังเป็นขาลง ส่วนความได้เปรียบระยะยาวปรับสถานะเป็นต้องจับตา (watch)",
-               "technical":  "ภาพเทคนิคของ CRDO อยู่ในภาวะขาลงชัดเจน ณ วันที่ 10 ธ.ค. 2026 ราคาปิด $86.78 อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA ซึ่งสะท้อนแนวโน้มราคาเฉลี่ย) ทุกเส้น โดย EMA 50 ($138.36) อยู่ต่ำกว่า EMA 100 ($161.17) และ EMA 200 ($167.19) เรียงตัวแบบขาลงชัดเจน และราคาปรับลดลงราว 72% จากจุดสูงสุด 52 สัปดาห์ที่ $308.67 ด้านโมเมนตัมยังอ่อนแรง โดย MACD (12/26/9 ตัวชี้วัดแรงส่งแนวโน้ม) อยู่ที่ -14.42 ต่ำกว่าเส้น signal ที่ -13.69 และ histogram ติดลบ -0.73 ส่วน RSI 14 (มาตรวัดแรงซื้อขาย 0–100 ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 33.61 ใกล้เขตขายมากเกินไปแต่ยังไม่ถึง ราคาเกาะขอบล่างของ Bollinger Bands (20/2 กรอบความผันผวน) ที่ $84.71 ห่างจากเส้นกลาง $112.05 และขอบบน $139.38 การร่วงลง 7.92% ในวันที่ 10 ธ.ค. เกิดบนวอลุ่ม 7.20 ล้านหุ้น ต่ำกว่าค่าเฉลี่ย 20 วันที่ 8.91 ล้านหุ้น ยังไม่ใช่วอลุ่มเทขายล้างพอร์ต แนวรับสำคัญอยู่ที่จุดต่ำสุด 52 สัปดาห์ $86.49 และขอบล่าง $84.71 ส่วนแนวต้านอยู่แถว $112.05 และ $138.36"
+               "summary":  "Credo Technology (CRDO) รายงานงบ Q2 FY2027 เมื่อวันที่ 1 ธ.ค. 2026 ด้วยรายได้โตแรง 101.5% YoY แตะ $540.2 ล้าน พร้อมคาดการณ์รายได้ Q3 เพิ่มขึ้นเป็น $645–$655 ล้าน แต่ราคาหุ้น ณ วันที่ 24 ธ.ค. 2026 กลับปิดที่ $94.15 ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($308.67) ถึง 69.5% เพราะนักลงทุนกังวลเรื่องคาดการณ์อัตรากำไรขั้นต้นที่ลดลง (65.0%–67.0% non-GAAP) การกระจุกตัวของลูกค้ารายเดียวที่ 51% และการแข่งขันจาก Marvell และ MaxLinear ด้านเทคนิคแนวโน้มยังเป็นขาลงใต้เส้น EMA หลักทั้งสาม แต่ค่า MACD histogram ที่เป็นบวก (+2.24) เริ่มส่งสัญญาณชะลอแรงขายใกล้แนวรับ",
+               "technical":  "ณ วันที่ 24 ธ.ค. 2026 ราคาหุ้น CRDO ปิดที่ $94.15 (-2.93%) อยู่ในแนวโน้มขาลงชัดเจน โดยราคาอยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA — เส้นวัดแนวโน้มราคา) ทั้งสามเส้นและเรียงตัวแบบขาลง คือต่ำกว่า EMA 50 ($123.99) อยู่ 24.1%, ต่ำกว่า EMA 100 ($149.10) อยู่ 36.8% และต่ำกว่า EMA 200 ($160.15) อยู่ 41.2% ด้านโมเมนตัมยังอ่อนแรงแต่เริ่มนิ่งขึ้น โดย MACD 12/26/9 (เครื่องมือวัดแรงส่งและจุดตัดแนวโน้ม) ยังติดลบที่ -8.52 แต่ตัดเหนือเส้น signal (-10.77) จนได้ค่า histogram +2.24 สะท้อนแรงขายระยะสั้นที่แผ่วลง ขณะที่ RSI 14 (มาตรวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 42.39 อ่อนแอแต่ยังไม่เข้าเขต oversold เมื่อเทียบกับ Bollinger Bands 20/2 (กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่ครึ่งล่างใต้เส้นกลาง $99.63 ระหว่างแนวรับ $77.41 และแนวต้าน $121.85 และอยู่ใกล้ก้นกรอบรอบ 52 สัปดาห์ ($83.52–$308.67) ด้านปริมาณการซื้อขายอยู่ที่ 2.71 ล้านหุ้น เทียบค่าเฉลี่ย 20 วันที่ 8.53 ล้านหุ้น (31.8%) ซึ่งเบาบางตามวันซื้อขายสั้นก่อนคริสต์มาส ไม่ใช่แรงเทขายหนักจากสถาบัน แนวรับสำคัญอยู่ที่ $83.52 และ $77.41 ส่วนแนวต้านอยู่ที่ $99.63 และ $121.85–$123.99"
            },
     "sources":  [
                     {
+                        "date":  "2026-06-15",
+                        "publisher":  "U.S. Securities and Exchange Commission (EDGAR)",
+                        "title":  "Credo Technology Group Holding Ltd Form 10-K (FY2026 ended May 2, 2026)",
+                        "url":  "https://www.sec.gov/Archives/edgar/data/1807794/000162828026043303/0001628280-26-043303-index.htm"
+                    },
+                    {
+                        "date":  "2026-12-01",
+                        "publisher":  "U.S. Securities and Exchange Commission (EDGAR)",
+                        "title":  "Credo Technology Group Holding Ltd Filings \u0026 Q2 FY2027 Results (CIK 0001807794)",
+                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0001807794"
+                    },
+                    {
                         "date":  "2026-12-01",
                         "publisher":  "Credo Technology Investor Relations",
-                        "title":  "Credo Technology Group Holding Ltd Reports Second Quarter of Fiscal Year 2027 Financial Results",
-                        "url":  "https://investors.credosemi.com/news-events/news/default.aspx"
+                        "title":  "Credo Technology Group Holding Ltd Investor Relations \u0026 Q2 FY2027 Financial Results",
+                        "url":  "https://investors.credosemi.com/"
                     },
                     {
-                        "date":  "2026-12-08",
-                        "publisher":  "Marvell Technology",
-                        "title":  "Marvell Introduces Industry-Leading Active Electrical Cable Product Line to Extend Copper Reach for AI Infrastructure",
-                        "url":  "https://www.marvell.com/content/dam/marvell/en/company/newsroom/marvell-introduces-industry-leading-active-electrical-cable-product-line-to-extend-copper-reach-for-ai-infrastructure.pdf"
-                    },
-                    {
-                        "date":  "2026-06-15",
-                        "publisher":  "U.S. SEC EDGAR",
-                        "title":  "Credo Technology Group Holding Ltd Form 10-K (FY2026 ended May 2, 2026) and FY2027 Filings",
-                        "url":  "https://www.sec.gov/edgar/browse/?CIK=1807794"
+                        "date":  "2026-12-23",
+                        "publisher":  "Credo Technology Newsroom",
+                        "title":  "Credo Technology News Releases (December 2026 Board \u0026 Conference Updates)",
+                        "url":  "https://credosemi.com/news"
                     }
                 ],
     "revenueMix":  {
@@ -736,17 +748,23 @@
                        "segments":  [
                                         {
                                             "ai":  "ai",
-                                            "name":  "AI Data-Center Connectivity Products \u0026 Engineering Services (AECs, DSPs, ICs)",
-                                            "name_th":  "ผลิตภัณฑ์เชื่อมต่อดาต้าเซ็นเตอร์ AI และบริการวิศวกรรม (AEC, DSP, IC)",
-                                            "pct":  99
+                                            "name":  "AI data-center connectivity products (AECs, optical DSPs, retimers)",
+                                            "name_th":  "ผลิตภัณฑ์เชื่อมต่อดาต้าเซ็นเตอร์ AI (AEC, Optical DSP, Retimer)",
+                                            "pct":  90
+                                        },
+                                        {
+                                            "ai":  "none",
+                                            "name":  "Other connectivity (telecom, consumer)",
+                                            "name_th":  "ผลิตภัณฑ์เชื่อมต่ออื่นๆ (โทรคมนาคม, ผู้บริโภค)",
+                                            "pct":  7
                                         },
                                         {
                                             "ai":  "partly",
-                                            "name":  "SerDes IP Licensing \u0026 Related Services",
-                                            "name_th":  "ค่าลิขสิทธิ์ทรัพย์สินทางปัญญา SerDes IP และบริการที่เกี่ยวข้อง",
-                                            "pct":  1
+                                            "name":  "IP licensing and engineering services",
+                                            "name_th":  "ค่าลิขสิทธิ์ IP และบริการวิศวกรรม",
+                                            "pct":  3
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/edgar/browse/?CIK=1807794"
+                       "source":  "https://www.sec.gov/Archives/edgar/data/1807794/000162828026043303/0001628280-26-043303-index.htm"
                    }
 }

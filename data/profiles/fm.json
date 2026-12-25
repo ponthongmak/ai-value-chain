@@ -1,17 +1,17 @@
 {
     "sector":  "fm",
-    "generatedAt":  "2026-12-11T18:41:12Z",
-    "durationSec":  764,
-    "secPerStock":  191,
-    "tokens":  379673,
+    "generatedAt":  "2026-12-25T15:41:52Z",
+    "durationSec":  517,
+    "secPerStock":  129,
+    "tokens":  230982,
     "complete":  true,
     "steps":  [
                   {
                       "role":  "draft",
                       "account":  "codex",
                       "model":  "gpt-6.2-astra",
-                      "sec":  113,
-                      "tokens":  182804,
+                      "sec":  85,
+                      "tokens":  107810,
                       "calls":  1,
                       "errors":  [
 
@@ -21,8 +21,8 @@
                       "role":  "revise",
                       "account":  "claude",
                       "model":  "claude-opus-5-5",
-                      "sec":  195,
-                      "tokens":  196869,
+                      "sec":  112,
+                      "tokens":  123172,
                       "calls":  1,
                       "errors":  [
 
@@ -32,7 +32,7 @@
                       "role":  "check",
                       "account":  "antigravity",
                       "model":  "gemini-4-neon-high",
-                      "sec":  451,
+                      "sec":  314,
                       "tokens":  null,
                       "calls":  2,
                       "errors":  [
@@ -44,50 +44,49 @@
                    "ANT":  {
                                "aiLevel":  "core",
                                "en":  {
-                                          "oneLine":  "Builds Claude, an AI assistant that answers questions, works through documents and helps people write software.",
-                                          "sells":  "The Claude API lets other companies build Claude into their own apps and pay for what they use. Anthropic also sells monthly Claude subscriptions for individuals and companies, and Claude Code, a tool that writes and fixes software.",
-                                          "buyers":  "Businesses, software makers and individual subscribers pay for Claude. Microsoft, for example, offers Claude inside GitHub Copilot and Microsoft 365 Copilot. [Microsoft partnership](https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships)",
-                                          "money":  "Businesses mostly pay by usage, meaning a fee for the text Claude reads and writes, and 44% of revenue comes through the cloud stores of Amazon, Google and Microsoft. In the first nine months of 2026 revenue was $33.2 billion, but the net loss was $104.0 billion, mostly an accounting charge on convertible notes (loans that can turn into shares) and similar financing deals rather than cash spent. [IPO prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)",
-                                          "ai":  "AI is the whole business: Anthropic trains its own AI models, sells access to them and builds its own products on top. Almost all revenue comes from Claude. For example, Claude Code can read a project\u0027s files, fix a bug and run tests to check the fix works.",
+                                          "oneLine":  "Builds Claude, an AI assistant that answers questions, works with documents and helps people write software.",
+                                          "sells":  "Claude Platform lets developers build Claude into their own apps and pay for what they use. Anthropic also sells paid Claude plans for people and companies, and Claude Code, a tool that helps programmers write and fix code.",
+                                          "buyers":  "Individuals, software developers and companies, including drugmaker Bristol Myers Squibb, which chose Claude as its company-wide AI tool. [Customer story](https://claude.com/customers/bristol-myers-squibb)",
+                                          "money":  "Anthropic earns recurring subscription fees and charges developers for how much their apps use Claude. It is not yet profitable, because running the models for customers and training new ones costs a lot.",
+                                          "ai":  "AI is Anthropic\u0027s whole business: it builds the Claude models and sells them. The same models power Anthropic\u0027s own Claude app and features inside other companies\u0027 software, such as a tool that summarizes long reports. To get more computing power, it rents capacity from cloud and data center companies, including SpaceX\u0027s Colossus 1. [Anthropic](https://www.anthropic.com/news/higher-limits-spacex)",
                                           "layers":  [
                                                          {
                                                              "n":  5,
-                                                             "text":  "Anthropic trains the Claude family of AI models. These models power everything it sells."
+                                                             "text":  "Anthropic trains the Claude family of AI models. They can handle many tasks, from explaining a document to writing code."
                                                          },
                                                          {
                                                              "n":  6,
-                                                             "text":  "Developers connect their software to Claude directly, or through cloud services such as Amazon Bedrock, Google Cloud and Microsoft Foundry."
+                                                             "text":  "Developers can connect their software to Claude directly, or use it through cloud services such as Amazon Bedrock, Google Cloud and Microsoft Foundry."
                                                          },
                                                          {
                                                              "n":  7,
-                                                             "text":  "People use the Claude app for tasks such as comparing two contracts. Programmers use Claude Code to write, change and test software."
+                                                             "text":  "Anthropic also makes finished apps. People can ask the Claude app to draft a report, or use Claude Code to find and fix a bug in a program."
                                                          }
                                                      ]
                                       },
                                "th":  {
-                                          "oneLine":  "พัฒนา Claude ผู้ช่วย AI ที่ตอบคำถาม ช่วยจัดการเอกสาร และช่วยคนเขียนซอฟต์แวร์",
-                                          "sells":  "Claude API เปิดให้บริษัทอื่นนำ Claude ไปใส่ในแอปของตัวเองและจ่ายตามที่ใช้จริง นอกจากนี้ Anthropic ยังขายแพ็กเกจสมาชิก Claude รายเดือนให้ทั้งบุคคลและองค์กร และ Claude Code เครื่องมือที่ช่วยเขียนและแก้ซอฟต์แวร์",
-                                          "buyers":  "ผู้จ่ายเงินมีทั้งธุรกิจทั่วไป บริษัทซอฟต์แวร์ และสมาชิกรายบุคคล ตัวอย่างเช่น Microsoft ที่นำ Claude ไปให้บริการใน GitHub Copilot และ Microsoft 365 Copilot [Microsoft partnership](https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships)",
-                                          "money":  "ลูกค้าธุรกิจส่วนใหญ่จ่ายตามการใช้งาน คือคิดค่าบริการตามปริมาณข้อความที่ Claude อ่านและเขียน และ 44% ของรายได้มาผ่านร้านค้าบนคลาวด์ของ Amazon, Google และ Microsoft ในช่วงเก้าเดือนแรกของปี 2026 บริษัทมีรายได้ 3.32 หมื่นล้านดอลลาร์ แต่ขาดทุนสุทธิ 1.04 แสนล้านดอลลาร์ ซึ่งส่วนใหญ่เป็นค่าใช้จ่ายทางบัญชีจากหุ้นกู้แปลงสภาพ (เงินกู้ที่แปลงเป็นหุ้นได้) และสัญญาทางการเงินที่คล้ายกัน ไม่ใช่เงินสดที่จ่ายออกไปจริง [IPO prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)",
-                                          "ai":  "AI คือธุรกิจทั้งหมดของบริษัท Anthropic ฝึกโมเดล AI เอง ขายสิทธิ์การใช้งาน และสร้างผลิตภัณฑ์ของตัวเองบนโมเดลนั้น รายได้แทบทั้งหมดมาจาก Claude ตัวอย่างเช่น Claude Code สามารถอ่านไฟล์ในโปรเจกต์ แก้บั๊ก แล้วรันการทดสอบเพื่อตรวจว่าแก้ได้จริง",
+                                          "oneLine":  "พัฒนา Claude ผู้ช่วย AI ที่ตอบคำถาม ช่วยทำงานกับเอกสาร และช่วยเขียนโปรแกรม",
+                                          "sells":  "Claude Platform เปิดให้นักพัฒนานำ Claude ไปใส่ในแอปของตัวเองและจ่ายตามการใช้งาน นอกจากนี้ Anthropic ยังขายแพ็กเกจ Claude แบบเสียเงินให้ทั้งบุคคลและองค์กร รวมถึง Claude Code เครื่องมือช่วยโปรแกรมเมอร์เขียนและแก้โค้ด",
+                                          "buyers":  "ลูกค้ามีทั้งบุคคลทั่วไป นักพัฒนาซอฟต์แวร์ และองค์กร เช่น Bristol Myers Squibb บริษัทยาที่เลือก Claude เป็นเครื่องมือ AI สำหรับทั้งองค์กร [กรณีศึกษาลูกค้า](https://claude.com/customers/bristol-myers-squibb)",
+                                          "money":  "Anthropic มีรายได้ประจำจากค่าสมาชิก และเก็บค่าบริการนักพัฒนาตามปริมาณที่แอปของพวกเขาใช้ Claude ปัจจุบันบริษัทยังไม่มีกำไร เพราะค่าเดินระบบให้ลูกค้าใช้งานและค่าฝึกโมเดลรุ่นใหม่สูงมาก",
+                                          "ai":  "AI คือธุรกิจทั้งหมดของ Anthropic บริษัทสร้างโมเดล Claude และขายการใช้งานโมเดลเหล่านี้ โมเดลชุดเดียวกันนี้ขับเคลื่อนทั้งแอป Claude ของบริษัทเองและฟีเจอร์ในซอฟต์แวร์ของบริษัทอื่น เช่น เครื่องมือสรุปรายงานยาว ๆ เพื่อให้มีกำลังประมวลผลพอ บริษัทเช่าความจุจากผู้ให้บริการคลาวด์และศูนย์ข้อมูล รวมถึง Colossus 1 ของ SpaceX [Anthropic](https://www.anthropic.com/news/higher-limits-spacex)",
                                           "layers":  [
                                                          {
                                                              "n":  5,
-                                                             "text":  "Anthropic ฝึกโมเดล AI ตระกูล Claude ซึ่งเป็นแกนหลักของทุกผลิตภัณฑ์ที่บริษัทขาย"
+                                                             "text":  "Anthropic ฝึกโมเดล AI ตระกูล Claude ซึ่งทำงานได้หลายอย่าง ตั้งแต่อธิบายเนื้อหาในเอกสารไปจนถึงเขียนโปรแกรม"
                                                          },
                                                          {
                                                              "n":  6,
-                                                             "text":  "นักพัฒนาเชื่อมซอฟต์แวร์เข้ากับ Claude ได้โดยตรง หรือใช้ผ่านบริการคลาวด์อย่าง Amazon Bedrock, Google Cloud และ Microsoft Foundry"
+                                                             "text":  "นักพัฒนาเชื่อมซอฟต์แวร์ของตนเข้ากับ Claude ได้โดยตรง หรือใช้ผ่านบริการคลาวด์อย่าง Amazon Bedrock, Google Cloud และ Microsoft Foundry"
                                                          },
                                                          {
                                                              "n":  7,
-                                                             "text":  "ผู้ใช้ทั่วไปใช้แอป Claude ทำงานอย่างการเปรียบเทียบสัญญาสองฉบับ ส่วนโปรแกรมเมอร์ใช้ Claude Code เขียน แก้ไข และทดสอบซอฟต์แวร์"
+                                                             "text":  "Anthropic ยังทำแอปสำเร็จรูปด้วย ผู้ใช้สั่งให้แอป Claude ร่างรายงาน หรือใช้ Claude Code ช่วยหาและแก้ข้อผิดพลาดในโปรแกรมได้"
                                                          }
                                                      ]
                                       },
                                "issues":  [
-                                              "Updated money from H1 2026 S-1 figures to the November 2026 IPO prospectus covering the first nine months of 2026 ($33.2 billion revenue, $104.0 billion net loss, and 44% of revenue via cloud stores).",
-                                              "Clarified in money that the non-cash accounting charge includes similar financing deals alongside convertible notes."
+
                                           ],
                                "checked":  true,
                                "by":  {
@@ -95,26 +94,26 @@
                                           "revise":  "claude-opus-5-5",
                                           "check":  "gemini-4-neon-high"
                                       },
-                               "at":  "2026-12-11T18:41:12Z"
+                               "at":  "2026-12-25T15:41:52Z"
                            },
                    "BABA":  {
                                 "aiLevel":  "part",
                                 "en":  {
-                                           "oneLine":  "Runs China\u0027s biggest shopping websites, rents computing power to businesses and builds the Qwen AI models.",
-                                           "sells":  "Taobao and Tmall: websites where merchants sell to shoppers in China, with AliExpress doing the same abroad. Alibaba Cloud: renting out computing power, storage and AI models over the internet.",
-                                           "buyers":  "Merchants and brands pay to reach shoppers, shoppers buy goods Alibaba sells itself, and companies pay to run their software and AI on Alibaba Cloud.",
-                                           "money":  "Merchants pay ad fees and a commission on sales, and cloud customers pay for what they use. Alibaba is spending heavily on AI: the unit behind the Qwen models and Qwen app lost about RMB 10.5 billion in the September 2026 quarter. [Quarterly results](https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_ex99-1.htm)",
-                                           "ai":  "Alibaba builds the Qwen AI models, many free to download, and earns money when businesses run AI on its cloud. In the September 2026 quarter, cloud revenue grew 53%, and AI products made up 49% of the cloud\u0027s recurring revenue from outside customers. Shopping still brings in most of the group\u0027s revenue. [Earnings call](https://data.alibabagroup.com/ecms-files/1508695866/87d58f6a-5e0e-4114-a706-92716642156a/EN%20Sep%202026%20Q%20-%20Alibaba%20Earnings%20Call.pdf)",
+                                           "oneLine":  "Runs China\u0027s biggest online shopping sites, rents out computing power and builds the Qwen AI models.",
+                                           "sells":  "Taobao and Tmall are online marketplaces where merchants sell to shoppers in China, and Taobao Instant Commerce delivers food and goods within about an hour. Alibaba Cloud rents out computing power and storage over the internet, plus access to AI models; AliExpress sells to shoppers abroad.",
+                                           "buyers":  "Merchants and brands pay to reach shoppers, consumers buy goods and deliveries, and businesses pay for cloud services.",
+                                           "money":  "Most money comes from fees and ads that merchants pay on Taobao and Tmall, plus goods Alibaba sells itself. Cloud customers pay for the computing power and storage they use, often as recurring fees.",
+                                           "ai":  "Alibaba builds the Qwen AI models and rents out the computing power that companies use to run AI. Its AI cloud business made about a fifth of group revenue in the September 2026 quarter and grew 53% from a year earlier, while shopping still brings in most revenue. One example is QwenWork E-commerce, which helps merchants run their stores, study sales and answer shoppers. [Quarterly results](https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_ex99-1.htm)",
                                            "layers":  [
 
                                                       ]
                                        },
                                 "th":  {
-                                           "oneLine":  "เปิดเว็บไซต์ช้อปปิ้งรายใหญ่ที่สุดของจีน ให้ธุรกิจเช่ากำลังประมวลผล และพัฒนาโมเดล AI ตระกูล Qwen",
-                                           "sells":  "Taobao และ Tmall คือเว็บไซต์ที่ร้านค้าใช้ขายสินค้าให้ผู้ซื้อในจีน ส่วน AliExpress ทำแบบเดียวกันในต่างประเทศ ขณะที่ Alibaba Cloud ให้เช่ากำลังประมวลผล พื้นที่เก็บข้อมูล และโมเดล AI ผ่านอินเทอร์เน็ต",
-                                           "buyers":  "ร้านค้าและแบรนด์จ่ายเงินเพื่อเข้าถึงผู้ซื้อ ผู้บริโภคซื้อสินค้าที่ Alibaba ขายเอง และบริษัทต่าง ๆ จ่ายค่าใช้ Alibaba Cloud เพื่อรันซอฟต์แวร์และ AI ของตน",
-                                           "money":  "ร้านค้าจ่ายค่าโฆษณาและค่าคอมมิชชันจากยอดขาย ส่วนลูกค้าคลาวด์จ่ายตามการใช้งานจริง Alibaba กำลังลงทุนหนักใน AI โดยหน่วยธุรกิจที่พัฒนาโมเดลและแอป Qwen ขาดทุนราว 1.05 หมื่นล้านหยวนในไตรมาสสิ้นสุดเดือนกันยายน 2026 [Quarterly results](https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_ex99-1.htm)",
-                                           "ai":  "Alibaba พัฒนาโมเดล AI ตระกูล Qwen ซึ่งหลายรุ่นดาวน์โหลดไปใช้ได้ฟรี และมีรายได้เมื่อธุรกิจต่าง ๆ รัน AI บนคลาวด์ของบริษัท ในไตรมาสสิ้นสุดเดือนกันยายน 2026 รายได้คลาวด์เติบโต 53% และผลิตภัณฑ์ AI คิดเป็น 49% ของรายได้ประจำที่คลาวด์ได้จากลูกค้าภายนอก อย่างไรก็ตาม ธุรกิจช้อปปิ้งยังเป็นแหล่งรายได้หลักของทั้งกลุ่ม [Earnings call](https://data.alibabagroup.com/ecms-files/1508695866/87d58f6a-5e0e-4114-a706-92716642156a/EN%20Sep%202026%20Q%20-%20Alibaba%20Earnings%20Call.pdf)",
+                                           "oneLine":  "ให้บริการเว็บช้อปปิ้งออนไลน์รายใหญ่ที่สุดของจีน ให้เช่ากำลังประมวลผล และพัฒนาโมเดล AI ตระกูล Qwen",
+                                           "sells":  "Taobao และ Tmall เป็นตลาดออนไลน์ที่ร้านค้าขายสินค้าให้ผู้ซื้อในจีน ส่วน Taobao Instant Commerce ส่งอาหารและสินค้าถึงมือภายในราวหนึ่งชั่วโมง ด้าน Alibaba Cloud ให้เช่ากำลังประมวลผลและพื้นที่เก็บข้อมูลผ่านอินเทอร์เน็ต พร้อมเปิดให้ใช้โมเดล AI ขณะที่ AliExpress ขายสินค้าให้ผู้ซื้อในต่างประเทศ",
+                                           "buyers":  "ร้านค้าและแบรนด์จ่ายเงินเพื่อเข้าถึงผู้ซื้อ ผู้บริโภคจ่ายค่าสินค้าและค่าจัดส่ง ส่วนองค์กรต่าง ๆ จ่ายค่าบริการคลาวด์",
+                                           "money":  "รายได้ส่วนใหญ่มาจากค่าธรรมเนียมและค่าโฆษณาที่ร้านค้าจ่ายบน Taobao และ Tmall รวมถึงสินค้าที่ Alibaba ขายเอง ส่วนลูกค้าคลาวด์จ่ายตามกำลังประมวลผลและพื้นที่เก็บข้อมูลที่ใช้ ซึ่งมักเป็นรายได้ต่อเนื่อง",
+                                           "ai":  "Alibaba พัฒนาโมเดล AI ตระกูล Qwen และให้เช่ากำลังประมวลผลที่บริษัทต่าง ๆ ใช้รัน AI ในไตรมาสสิ้นสุดเดือนกันยายน 2026 ธุรกิจคลาวด์ด้าน AI ทำรายได้ราวหนึ่งในห้าของทั้งกลุ่ม และโต 53% จากปีก่อน แต่รายได้ส่วนใหญ่ยังมาจากธุรกิจช้อปปิ้ง ตัวอย่างหนึ่งคือ QwenWork E-commerce ที่ช่วยร้านค้าดูแลร้าน วิเคราะห์ยอดขาย และตอบคำถามลูกค้า [ผลประกอบการรายไตรมาส](https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_ex99-1.htm)",
                                            "layers":  [
 
                                                       ]
@@ -128,26 +127,26 @@
                                            "revise":  "claude-opus-5-5",
                                            "check":  "gemini-4-neon-high"
                                        },
-                                "at":  "2026-12-11T18:41:12Z"
+                                "at":  "2026-12-25T15:41:52Z"
                             },
                    "BIDU":  {
                                 "aiLevel":  "large",
                                 "en":  {
-                                           "oneLine":  "Runs China\u0027s biggest search engine, rents AI computing power to businesses and streams video through iQIYI.",
-                                           "sells":  "Online ads shown in Baidu search results and news feeds. AI Cloud: renting computing power and AI models such as ERNIE to businesses; iQIYI: a video streaming service paid for by subscriptions and ads.",
-                                           "buyers":  "Advertisers pay to reach search users and viewers, companies and government bodies buy cloud services, and households subscribe to iQIYI.",
-                                           "money":  "Advertisers pay per click or per view, cloud customers pay for usage or under contracts, and iQIYI members pay monthly fees. Ads are still the biggest source of money but are shrinking: ad revenue fell 22% in the September 2026 quarter. [Quarterly results](https://www.sec.gov/Archives/edgar/data/0001329099/000119312526462286/d767848dex991.htm)",
-                                           "ai":  "Baidu builds the ERNIE AI models and its own Kunlun AI chips, and rents AI computing power through its cloud. In the September 2026 quarter, AI businesses made up 53% of revenue in its main business (which excludes iQIYI). AI cloud revenue alone rose 94% to RMB 8.2 billion. [Quarterly results](https://www.sec.gov/Archives/edgar/data/0001329099/000119312526462286/d767848dex991.htm)",
+                                           "oneLine":  "Runs China\u0027s top search engine, streams video through iQIYI and rents AI computing power to businesses.",
+                                           "sells":  "Baidu\u0027s biggest business is ads shown next to search results. Baidu AI Cloud rents out computing power and lets businesses use its ERNIE AI models, and iQIYI sells video memberships and ads.",
+                                           "buyers":  "Advertisers pay to reach people who search or watch videos, viewers pay for iQIYI memberships, and companies and public bodies buy cloud and AI services.",
+                                           "money":  "Baidu earns ad fees when people see or click an ad; this is still its largest income but fell 22% from a year earlier in the September 2026 quarter. Video memberships bring recurring fees, and cloud customers pay for usage or sign service contracts.",
+                                           "ai":  "Baidu builds the ERNIE AI models and designs its own Kunlun AI chips, and sells AI computing power through its cloud. In the September 2026 quarter, AI cloud, AI apps and AI-based ads made up 53% of revenue in Baidu\u0027s main business, which excludes iQIYI. For example, its search engine now uses ERNIE to answer questions directly. [Quarterly results](https://ir.baidu.com/news-releases/news-release-details/baidu-announces-third-quarter-2026-results)",
                                            "layers":  [
 
                                                       ]
                                        },
                                 "th":  {
-                                           "oneLine":  "ให้บริการเสิร์ชเอนจินรายใหญ่ที่สุดของจีน ให้ธุรกิจเช่ากำลังประมวลผล AI และให้บริการดูวิดีโอผ่าน iQIYI",
-                                           "sells":  "ขายโฆษณาบนหน้าผลการค้นหาและฟีดข่าวของ Baidu ส่วน AI Cloud ให้ธุรกิจเช่ากำลังประมวลผลและโมเดล AI อย่าง ERNIE และ iQIYI เป็นบริการสตรีมมิงวิดีโอที่มีรายได้จากค่าสมาชิกและโฆษณา",
-                                           "buyers":  "ผู้ลงโฆษณาจ่ายเงินเพื่อเข้าถึงคนที่ค้นหาข้อมูลและผู้ชมวิดีโอ บริษัทและหน่วยงานรัฐซื้อบริการคลาวด์ ส่วนครัวเรือนสมัครสมาชิก iQIYI",
-                                           "money":  "ผู้ลงโฆษณาจ่ายตามจำนวนคลิกหรือจำนวนครั้งที่โฆษณาแสดง ลูกค้าคลาวด์จ่ายตามการใช้งานหรือตามสัญญา และสมาชิก iQIYI จ่ายค่าบริการรายเดือน โฆษณายังเป็นแหล่งรายได้ใหญ่ที่สุดแต่กำลังหดตัว โดยรายได้โฆษณาลดลง 22% ในไตรมาสสิ้นสุดเดือนกันยายน 2026 [Quarterly results](https://www.sec.gov/Archives/edgar/data/0001329099/000119312526462286/d767848dex991.htm)",
-                                           "ai":  "Baidu พัฒนาโมเดล AI ตระกูล ERNIE และชิป AI ของตัวเองชื่อ Kunlun พร้อมให้เช่ากำลังประมวลผล AI ผ่านคลาวด์ ในไตรมาสสิ้นสุดเดือนกันยายน 2026 ธุรกิจ AI คิดเป็น 53% ของรายได้ธุรกิจหลัก (ไม่รวม iQIYI) เฉพาะรายได้ AI Cloud เพิ่มขึ้น 94% เป็น 8.2 พันล้านหยวน [Quarterly results](https://www.sec.gov/Archives/edgar/data/0001329099/000119312526462286/d767848dex991.htm)",
+                                           "oneLine":  "ให้บริการเสิร์ชเอนจินอันดับหนึ่งของจีน สตรีมวิดีโอผ่าน iQIYI และให้ธุรกิจเช่ากำลังประมวลผลสำหรับ AI",
+                                           "sells":  "ธุรกิจใหญ่ที่สุดของ Baidu คือโฆษณาที่แสดงข้างผลการค้นหา ส่วน Baidu AI Cloud ให้เช่ากำลังประมวลผลและเปิดให้ธุรกิจใช้โมเดล AI ตระกูล ERNIE ขณะที่ iQIYI ขายสมาชิกดูวิดีโอและพื้นที่โฆษณา",
+                                           "buyers":  "ผู้ลงโฆษณาจ่ายเงินเพื่อเข้าถึงคนที่ค้นข้อมูลหรือดูวิดีโอ ผู้ชมจ่ายค่าสมาชิก iQIYI ส่วนบริษัทและหน่วยงานรัฐซื้อบริการคลาวด์และ AI",
+                                           "money":  "Baidu ได้ค่าโฆษณาเมื่อมีคนเห็นหรือคลิกโฆษณา ซึ่งยังเป็นรายได้ก้อนใหญ่ที่สุด แต่ในไตรมาสสิ้นสุดเดือนกันยายน 2026 ลดลง 22% จากปีก่อน ธุรกิจวิดีโอมีรายได้ประจำจากค่าสมาชิก และลูกค้าคลาวด์จ่ายตามการใช้งานหรือทำสัญญาบริการ",
+                                           "ai":  "Baidu พัฒนาโมเดล AI ตระกูล ERNIE ออกแบบชิป AI ของตัวเองชื่อ Kunlun และขายกำลังประมวลผลสำหรับ AI ผ่านคลาวด์ ในไตรมาสสิ้นสุดเดือนกันยายน 2026 คลาวด์ AI แอป AI และโฆษณาที่ใช้ AI รวมกันคิดเป็น 53% ของรายได้ธุรกิจหลักของ Baidu ซึ่งไม่รวม iQIYI ตัวอย่างเช่น เสิร์ชเอนจินของบริษัทใช้ ERNIE ตอบคำถามผู้ใช้ได้โดยตรง [ผลประกอบการรายไตรมาส](https://ir.baidu.com/news-releases/news-release-details/baidu-announces-third-quarter-2026-results)",
                                            "layers":  [
 
                                                       ]
@@ -161,32 +160,32 @@
                                            "revise":  "claude-opus-5-5",
                                            "check":  "gemini-4-neon-high"
                                        },
-                                "at":  "2026-12-11T18:41:12Z"
+                                "at":  "2026-12-25T15:41:52Z"
                             },
                    "SPCX":  {
                                 "aiLevel":  "large",
                                 "en":  {
-                                           "oneLine":  "Launches rockets, sells internet from satellites, builds the Grok AI models and rents AI computing power to others.",
-                                           "sells":  "Starlink: internet beamed from satellites to homes, businesses, ships and planes. Launches: carrying satellites, cargo and astronauts into orbit. AI: renting computing power, plus the Grok chatbot, the Cursor coding tool and the X social network.",
-                                           "buyers":  "Households, businesses and governments buy Starlink, satellite companies and NASA buy launches, and AI companies such as Anthropic rent computing power. [Anthropic agreement](https://www.anthropic.com/news/higher-limits-spacex)",
-                                           "money":  "Most income repeats: Starlink and software subscriptions, ads on X and computing rental contracts, while launches are paid per mission. Two customers made up about half of revenue in the September 2026 quarter, one of them 34.5% on its own. [Quarterly filing](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm)",
-                                           "ai":  "SpaceX merged with xAI in February 2026; it builds the Grok models and runs large AI computer centres called Colossus. In the September 2026 quarter its AI unit, which also includes X and Cursor, made up 52% of revenue. For example, Anthropic agreed in May 2026 to use all of the Colossus 1 data center to run Claude. [Quarterly filing](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm)",
+                                           "oneLine":  "Launches rockets, sells satellite internet, builds Grok AI and rents out powerful computers for AI.",
+                                           "sells":  "Its AI business, the largest by revenue, rents out computing power for AI and sells AI tools such as Grok, a chat assistant, and Grok Build (formerly Cursor), which helps programmers write code. Starlink sells internet service from satellites, and SpaceX gets paid to launch satellites, crews and cargo into space.",
+                                           "buyers":  "AI companies such as Anthropic rent computing power, households and businesses buy Starlink, and satellite operators and government agencies such as NASA buy launches. [Anthropic agreement](https://www.anthropic.com/news/higher-limits-spacex)",
+                                           "money":  "SpaceX earns recurring fees from computing contracts, software plans and Starlink subscriptions, plus one-off payments for Starlink equipment and launch missions. One unnamed AI customer made up about a third of total revenue in the September 2026 quarter, so a lot depends on a few deals. [Quarterly report](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm)",
+                                           "ai":  "Through xAI, which it combined with, SpaceX builds the Grok AI models and runs huge AI data centers called Colossus. It also rents that computing power to other AI companies; for example, Anthropic agreed to use all of Colossus 1. Its AI business brought in $7.6 billion of the group\u0027s $14.6 billion revenue in the September 2026 quarter, mostly from computing contracts.",
                                            "layers":  [
 
                                                       ]
                                        },
                                 "th":  {
-                                           "oneLine":  "ส่งจรวดขึ้นอวกาศ ขายอินเทอร์เน็ตผ่านดาวเทียม พัฒนาโมเดล AI ตระกูล Grok และให้เช่ากำลังประมวลผล AI",
-                                           "sells":  "Starlink ส่งสัญญาณอินเทอร์เน็ตจากดาวเทียมถึงบ้าน ธุรกิจ เรือ และเครื่องบิน งานส่งจรวดคือการนำดาวเทียม สัมภาระ และนักบินอวกาศขึ้นสู่วงโคจร ส่วนธุรกิจ AI ให้เช่ากำลังประมวลผล และมีแชตบอต Grok เครื่องมือเขียนโค้ด Cursor และโซเชียลมีเดีย X",
-                                           "buyers":  "ครัวเรือน ธุรกิจ และหน่วยงานรัฐซื้อบริการ Starlink บริษัทดาวเทียมและ NASA จ้างส่งจรวด ส่วนบริษัท AI อย่าง Anthropic เช่ากำลังประมวลผล [Anthropic agreement](https://www.anthropic.com/news/higher-limits-spacex)",
-                                           "money":  "รายได้ส่วนใหญ่เป็นรายได้ต่อเนื่อง ทั้งค่าสมาชิก Starlink และซอฟต์แวร์ ค่าโฆษณาบน X และสัญญาเช่ากำลังประมวลผล ส่วนงานส่งจรวดคิดเงินเป็นรายเที่ยว ในไตรมาสสิ้นสุดเดือนกันยายน 2026 ลูกค้าเพียงสองรายสร้างรายได้ราวครึ่งหนึ่งของบริษัท โดยรายหนึ่งคิดเป็น 34.5% [Quarterly filing](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm)",
-                                           "ai":  "SpaceX ควบรวมกับ xAI เมื่อเดือนกุมภาพันธ์ 2026 จึงเป็นผู้พัฒนาโมเดล Grok และเป็นเจ้าของศูนย์คอมพิวเตอร์ AI ขนาดใหญ่ชื่อ Colossus ในไตรมาสสิ้นสุดเดือนกันยายน 2026 หน่วยธุรกิจ AI ซึ่งรวม X และ Cursor ด้วย คิดเป็น 52% ของรายได้ ตัวอย่างเช่น Anthropic ตกลงเมื่อเดือนพฤษภาคม 2026 ที่จะใช้ศูนย์ข้อมูล Colossus 1 ทั้งหมดเพื่อรัน Claude [Quarterly filing](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm)",
+                                           "oneLine":  "ส่งจรวดสู่อวกาศ ขายอินเทอร์เน็ตดาวเทียม พัฒนา AI ชื่อ Grok และให้เช่าคอมพิวเตอร์กำลังสูงสำหรับ AI",
+                                           "sells":  "ธุรกิจ AI ซึ่งทำรายได้มากที่สุด ให้เช่ากำลังประมวลผลสำหรับงาน AI และขายเครื่องมือ AI อย่าง Grok ผู้ช่วยแชต และ Grok Build (เดิมชื่อ Cursor) ที่ช่วยโปรแกรมเมอร์เขียนโค้ด ส่วน Starlink ขายบริการอินเทอร์เน็ตผ่านดาวเทียม และ SpaceX รับจ้างส่งดาวเทียม นักบินอวกาศ และสัมภาระขึ้นสู่อวกาศ",
+                                           "buyers":  "บริษัท AI อย่าง Anthropic เช่ากำลังประมวลผล ครัวเรือนและธุรกิจซื้อบริการ Starlink ส่วนผู้ให้บริการดาวเทียมและหน่วยงานรัฐอย่าง NASA จ้างปล่อยจรวด [ข้อตกลงกับ Anthropic](https://www.anthropic.com/news/higher-limits-spacex)",
+                                           "money":  "SpaceX มีรายได้ต่อเนื่องจากสัญญาเช่ากำลังประมวลผล ค่าสมาชิกซอฟต์แวร์ และค่าสมาชิก Starlink บวกกับรายได้ครั้งเดียวจากการขายอุปกรณ์ Starlink และภารกิจปล่อยจรวด ในไตรมาสสิ้นสุดเดือนกันยายน 2026 ลูกค้า AI รายหนึ่งที่ไม่เปิดเผยชื่อคิดเป็นราวหนึ่งในสามของรายได้ทั้งหมด รายได้จึงพึ่งพาสัญญาไม่กี่ฉบับค่อนข้างมาก [รายงานรายไตรมาส](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm)",
+                                           "ai":  "SpaceX พัฒนาโมเดล AI ตระกูล Grok ผ่าน xAI ที่ควบรวมเข้ามา และเปิดศูนย์ข้อมูล AI ขนาดยักษ์ชื่อ Colossus บริษัทยังให้บริษัท AI รายอื่นเช่ากำลังประมวลผลเหล่านี้ เช่น Anthropic ที่ตกลงใช้ Colossus 1 ทั้งหมด ในไตรมาสสิ้นสุดเดือนกันยายน 2026 ธุรกิจ AI ทำรายได้ 7.6 พันล้านดอลลาร์ จากรายได้รวม 14.6 พันล้านดอลลาร์ โดยส่วนใหญ่มาจากสัญญาเช่ากำลังประมวลผล",
                                            "layers":  [
 
                                                       ]
                                        },
                                 "issues":  [
-
+                                               "Updated Cursor to its new official name, Grok Build (formerly Cursor), following SpaceX\u0027s November 2026 rebrand."
                                            ],
                                 "checked":  true,
                                 "by":  {
@@ -194,7 +193,7 @@
                                            "revise":  "claude-opus-5-5",
                                            "check":  "gemini-4-neon-high"
                                        },
-                                "at":  "2026-12-11T18:41:12Z"
+                                "at":  "2026-12-25T15:41:52Z"
                             }
                }
 }

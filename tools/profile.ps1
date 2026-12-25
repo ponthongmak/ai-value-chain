@@ -5,6 +5,7 @@
     1. draft   Codex gpt-6.2-astra         writes every field in English and Thai
     2. revise  Claude claude-opus-5-5      makes it simpler and clearer, fixes errors
     3. check   Antigravity gemini-4-neon   checks the facts, changes only what is wrong, lists each change
+  Each step can be switched off and its model changed on the page (Update panel or AI accounts).
   A step whose account is not signed in, or that hits a usage limit during the job, is skipped and the remaining
   models carry on: the next model drafts if the drafter is out; without the checker the profiles are marked
   "not checked". A failed revise or check keeps the previous step's text. The job fails only when all three are out.
@@ -39,12 +40,12 @@ try {
   # ---- which steps can run (signed-in accounts only)
   Write-JobStatus $key 'running' 'Checking which AI accounts are signed in'
   $acc = Get-Accounts; $avail = @{}
-  foreach ($s in @(Get-ProfileSteps)) {
+  foreach ($s in @(Get-ProfileSteps | Where-Object { Test-PanelOn $_ })) {   # steps switched off on the page are left out
     $prof = @($acc.profiles | Where-Object { $_.id -eq $s.profile })[0]
     if ($prof -and (Get-ProfileStatus $prof).signedIn) { $avail[[string]$s.role] = $s }
   }
   $draft = $avail['draft']; $revise = $avail['revise']; $check = $avail['check']
-  if (-not ($draft -or $revise -or $check)) { throw 'None of the three profile accounts is signed in. Sign in under AI accounts.' }
+  if (-not ($draft -or $revise -or $check)) { throw 'None of the chosen profile models is signed in. Sign in under AI accounts, or switch another model on.' }
   # Accounts that hit a usage limit or lost their sign-in during this job: the remaining models carry on without them.
   # Accounts other jobs found out of usage (until they reset) count as stopped from the start.
   $dead = @{}

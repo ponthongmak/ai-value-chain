@@ -42,7 +42,7 @@ function Get-ResultFile([string]$key) {
   if ($key -match '^P-([a-z]+)$') { return Join-Path $DataDir "profiles\$($Matches[1]).json" }
   return Join-Path $AiDir "$key.json"
 }
-function Get-JobPart([string]$key) { if ($key -eq 'FUND') { 'figures' } elseif ($key -match '^L[1-7]$') { 'news' } elseif ($key -match '^J-') { 'judge' } elseif ($key -match '^P-') { 'profile' } else { 'analysis' } }
+function Get-JobPart([string]$key) { if ($key -eq 'FUND') { 'figures' } elseif ($key -match '^L[1-7]$') { 'news' } elseif ($key -match '^J-') { 'judge' } elseif ($key -match '^P-') { 'profile' } elseif ($key -match '^C-') { 'criteria' } else { 'analysis' } }
 # The first few KB of a file: time stamps, durationSec and tokens sit near the top of every result file,
 # and reading whole files from Google Drive is slow.
 function Read-Head([string]$path, [int]$bytes = 4096) {
@@ -70,6 +70,13 @@ function Get-ResultAgeDays([string]$key) {
   } catch { return [double]::MaxValue }
 }
 function Test-Fresh([string]$key) { return (Get-ResultAgeDays $key) -lt $FreshDays[(Get-JobPart $key)] }
+
+# Were a judge's saved scores given by the model chosen now? Scores from another model version do not count as fresh.
+function Test-JudgeModel([string]$key, [string]$model) {
+  if (-not $model) { return $true }
+  $t = Get-ResultHead (Get-ResultFile $key); if (-not $t) { return $false }
+  return [regex]::Match($t, '"model"\s*:\s*"([^"]*)"').Groups[1].Value -eq $model
+}
 
 # Median seconds per job and average tokens per job from saved results (durationSec / tokens), with fallbacks.
 $Global:PartStatsCache = @{}
@@ -143,7 +150,7 @@ function Get-UpdatePlan([string]$Scope = 'all', [string[]]$Target, [string[]]$Pa
     $lenses = @($tick | ForEach-Object { $lensMap[$_] } | Where-Object { $_ } | Select-Object -Unique)
     foreach ($l in $lenses) { foreach ($j in @($Judges)) {
       $k = "J-$l-$($j.profile)"
-      if ($skipFresh -and (Test-Fresh $k)) { $skipped += $k; continue }
+      if ($skipFresh -and (Test-Fresh $k) -and (Test-JudgeModel $k $j.model)) { $skipped += $k; continue }
       $judge += @{ key = $k; args = @('-Sector', $l, '-Judge', $j.profile) + $(if ($Scope -eq 'stock') { @('-Ticker', ($tick -join ',')) } else { @() }) }
     } }
   }
@@ -334,10 +341,13 @@ function Get-ProfileSteps {
   if ($acc.PSObject.Properties['profileSteps'] -and $acc.profileSteps) { return @($acc.profileSteps) }
   return @($DefaultProfileSteps | ForEach-Object { [pscustomobject]$_ })
 }
-# Judges whose account is signed in right now.
+# Panel members can be switched off (on = false in ai-accounts.json, or the checkboxes on the page): 1, 2 or 3 models run.
+# A judge that is off is not asked for new scores; the scores it gave earlier still count in the page's average.
+function Test-PanelOn($x) { return -not ($x.PSObject.Properties['on'] -and $x.on -eq $false) }
+# Judges that can run right now: switched on, not out of usage, signed in.
 function Get-ActiveJudges {
-  $acc = Get-Accounts
-  return @(Get-Judges | Where-Object { $p = $_.profile; $prof = @($acc.profiles | Where-Object { $_.id -eq $p })[0]; (Get-ProfileStatus $prof).signedIn })
+  $acc = Get-Accounts; $lim = Get-AccountLimits
+  return @(Get-Judges | Where-Object { (Test-PanelOn $_) -and -not $lim.ContainsKey([string]$_.profile) } | Where-Object { $p = $_.profile; $prof = @($acc.profiles | Where-Object { $_.id -eq $p })[0]; (Get-ProfileStatus $prof).signedIn })
 }
 # ticker -> sector key (lens) from the CO table.
 function Get-LensMap {
@@ -528,6 +538,17 @@ function Test-TransientLimit([string]$msg) { return $msg -match '(?i)overloaded|
 function Get-LimitResetTime([string]$msg) {
   $now = Get-Date
   $m = [regex]::Match($msg, '(?i)(?:again|reset)[^\n]{0,40}?\b(\d{1,2})(?::(\d{2}))?\s*([ap])\.?m\b')
+  # A date in the message ("try again at Dec 30th, 2026 2:12 AM") matters for limits that last several days.
+  $d = [regex]::Match($msg, '(?i)(?:again|reset)[^\n]{0,20}?\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+(\d{1,2})(?:st|nd|rd|th)?\b(?:,?\s+(\d{4}))?')
+  if ($d.Success) {
+    try {
+      $mon = [array]::IndexOf(@('jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'), $d.Groups[1].Value.ToLower()) + 1
+      $t = New-Object datetime $(if ($d.Groups[3].Success) { [int]$d.Groups[3].Value } else { $now.Year }), $mon, ([int]$d.Groups[2].Value)
+      if (-not $d.Groups[3].Success -and $t -lt $now.AddDays(-180)) { $t = $t.AddYears(1) }   # "Jan 2" read in December
+      if ($m.Success) { $h = [int]$m.Groups[1].Value % 12; if ($m.Groups[3].Value -match '(?i)p') { $h += 12 }; $t = $t.AddHours($h).AddMinutes([int]('0' + $m.Groups[2].Value)) }
+      return $(if ($t -gt $now) { $t } else { $now.AddHours(1) })
+    } catch {}
+  }
   if ($m.Success) {
     $h = [int]$m.Groups[1].Value % 12; if ($m.Groups[3].Value -match '(?i)p') { $h += 12 }
     $t = $now.Date.AddHours($h).AddMinutes([int]('0' + $m.Groups[2].Value))
@@ -556,8 +577,11 @@ function Test-AccountLimited([string]$profileId) { return (Get-AccountLimits).Co
 function Get-LimitNote([string]$profileId) {
   $l = (Get-AccountLimits)[$profileId]; if (-not $l) { return '' }
   $p = @((Get-Accounts).profiles | Where-Object { $_.id -eq $profileId })[0]
-  return "$(if ($p) { $p.label } else { $profileId }) is out of usage until $(([datetime]$l.until).ToLocalTime().ToString('HH:mm'))"
+  $u = ([datetime]$l.until).ToLocalTime()
+  return "$(if ($p) { $p.label } else { $profileId }) is out of usage until $($u.ToString($(if ($u.Date -eq (Get-Date).Date) { 'HH:mm' } else { 'd MMM HH:mm' }), [Globalization.CultureInfo]::InvariantCulture))"
 }
+# profile id -> reset time (UTC) of the accounts that are out of usage now, for the page.
+function Get-LimitUntil { $o = [ordered]@{}; foreach ($e in (Get-AccountLimits).GetEnumerator()) { $o[[string]$e.Key] = ([datetime]$e.Value.until).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ') }; return $o }
 
 # Models to use on each other account when a task's own account is out (same class of model).
 $Global:FallbackModels = @{

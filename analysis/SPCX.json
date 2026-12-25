@@ -2,85 +2,47 @@
     "ticker":  "SPCX",
     "name":  "SpaceX",
     "symbol":  "NASDAQ:SPCX",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:37:07Z",
+    "generatedAt":  "2026-12-25T15:14:41Z",
     "costUsd":  null,
-    "stance":  "neutral",
+    "durationSec":  68,
+    "tokens":  null,
+    "stance":  "bullish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NASDAQ:SPCX",
                        "yahoo":  "SPCX",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:34:24Z",
-                       "price":  139.22,
-                       "open":  138.6,
-                       "high":  143.29,
-                       "low":  137.38,
-                       "volume":  93787900,
-                       "avgVolume20":  92665650,
-                       "changePct":  0.9,
-                       "historyDays":  126,
-                       "ema50":  140.2,
-                       "ema100":  141.62,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:13:35Z",
+                       "price":  155.15,
+                       "open":  156.47,
+                       "high":  157.2,
+                       "low":  154.9,
+                       "volume":  44347500,
+                       "avgVolume20":  110374280,
+                       "changePct":  0.15,
+                       "historyDays":  136,
+                       "ema50":  143.77,
+                       "ema100":  143.29,
                        "ema200":  null,
                        "bb":  {
-                                  "upper":  145.71,
-                                  "middle":  135.73,
-                                  "lower":  125.75
+                                  "upper":  159.57,
+                                  "middle":  143.35,
+                                  "lower":  127.12
                               },
                        "macd":  {
-                                    "macd":  -1.5,
-                                    "signal":  -2.37,
-                                    "hist":  0.86
+                                    "macd":  4.12,
+                                    "signal":  2.45,
+                                    "hist":  1.68
                                 },
-                       "rsi14":  51.69,
+                       "rsi14":  62.22,
                        "high52w":  225.64,
                        "low52w":  104.83,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         156.11
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         154.54
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         153
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         153.23
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         164.19
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         170.86
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         157.54
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         162
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         160.42
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         149.47
-                                     ],
                                      [
                                          "2026-07-08",
                                          148.3
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          139.22
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         144.76
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         146.95
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         149.25
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         147.21
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         152.41
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         154
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         151.77
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         150.35
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         154.91
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         155.15
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          null,
-                                          null,
-                                          null,
-                                          null,
-                                          null,
-                                          null,
-                                          null,
-                                          null,
-                                          null,
-                                          null,
                                           null,
                                           null,
                                           null,
@@ -642,137 +634,141 @@
                                           140.55,
                                           140.34,
                                           140.24,
-                                          140.2
+                                          140.2,
+                                          140.38,
+                                          140.64,
+                                          140.98,
+                                          141.22,
+                                          141.66,
+                                          142.14,
+                                          142.52,
+                                          142.83,
+                                          143.3,
+                                          143.77
                                       ]
                    },
     "en":  {
-               "caution":  "Near-term upside faces technical resistance at $140.20–$141.62 (EMA 50/100) and $145.71 (upper Bollinger Band), while post-lock-up supply from 797.6 million newly freed shares could still create intermittent selling pressure. Financially, SpaceX spent $19.59 billion on CapEx in Q3 2026 alone and added $44 billion in GPU-backed debt on November 20, raising execution and leverage risk if AI cloud pricing softens. Legal and regulatory friction—including The New York Times copyright suit and Colossus 3 permitting—adds further uncertainty.",
+               "caution":  "Heavy capital intensity is the primary watchpoint: Q3 2026 capex hit $19.59B (84% for AI compute), and the Project Saturn lease adds massive long-term commitments for Nvidia Vera Rubin hardware starting in 2027. Lenders restricted those pledged GPUs to terrestrial sites, tempering near-term orbital data center hype. In addition, Musk\u0027s roughly 6.4 billion shares unlock on June 12, 2027, creating a future supply overhang, while regulatory scrutiny around Grok safety and content moderation adds legal risk.",
                "cons":  [
-                            "Quarterly CapEx hit $19.59 billion in Q3 2026 ($16.44 billion for AI compute), paired with a $44 billion GPU debt package finalized November 20.",
-                            "Up to 797.6 million pre-IPO shares unlocked after December 8, creating potential secondary supply overhang, with Elon Musk\u0027s stake locked until June 2027.",
-                            "SPCX still trades 38% below its $225.64 post-IPO peak and below its $140.20–$141.62 EMA 50/100 resistance cluster.",
-                            "Colossus 3 still needs final county, water, and Arizona state power permits, while The New York Times sued SpaceXSI on December 7 over Grok training data."
+                            "Q3 2026 capex surged to $19.59B, mostly for AI data centers, while SpaceX relies on up to $51.3B in Nvidia GPU lease financing via Project Saturn.",
+                            "December 24 volume of 44.3M shares was 60% below the 20-day average, showing thin holiday conviction behind the recent bounce.",
+                            "With 136 trading days since the June 2026 IPO, EMA 200 is unavailable and shares still sit 31% below the $225.64 post-IPO peak.",
+                            "Elon Musk\u0027s roughly 6.4 billion shares remain locked until June 12, 2027, creating a meaningful future supply overhang.",
+                            "SpaceX remains a GPU buyer rather than a chip bottleneck, and Grok faces ongoing legal scrutiny over deepfake and content-moderation safeguards."
                         ],
-               "fundamental":  "SpaceX\u0027s Q3 2026 report (released October 20) reshaped its equity story from a launch-and-satellite operator into a hyperscale AI compute provider. Total revenue surged 161% year-over-year to $14.58 billion, flipping to $4.40 billion in GAAP net income. Super Intelligence (xAI, cloud compute rentals, Grok, and Cursor) jumped 830% to $7.56 billion as nameplate compute reached 1.7 GW, while Connectivity (Starlink) grew 69% to $5.25 billion across 13.6 million subscribers and delivered $2.37 billion in operating profit. Space launch added $1.77 billion (+6%). The November 20 $44 billion GPU debt package and December 9 zoning vote for the 6-GW, $50 billion Colossus 3 campus confirm aggressive AI expansion, though $19.59 billion in Q3 CapEx underscores extreme capital intensity.",
-               "headline":  "SpaceX Stabilizes Near $139 After Merger Collapse and Lock-Up Expiry",
+               "fundamental":  "Following its February 2026 xAI acquisition and June 12 Nasdaq IPO, SpaceX now operates as a three-pillar space, connectivity, and AI infrastructure group. Q3 2026 results (released October 20, 2026) marked a dramatic shift: total revenue jumped 161% YoY to $14.58B, turning net profitable at $4.40B with $8.81B in adjusted EBITDA and $89.85B in cash and marketable securities against $28.08B in debt and leases. Super Intelligence (xAI compute leasing, Grok, Cursor, and X) surged roughly 830% YoY to $7.56B (52% of revenue), surpassing Starlink\u0027s $5.25B (+69% YoY, 13.6M subscribers) and Space\u0027s $1.77B (+6% YoY). In the AI value chain, SpaceX is evolving into a major neocloud compute landlord with 1.7 GW of capacity, while Starship Flight 16\u0027s full recovery lowers deployment costs for Starlink V3 and preserves long-term orbital compute optionality.",
+               "headline":  "Starship Flight 16 Double Catch Lifts SPCX Toward $160 Resistance",
                "news":  [
-                            "On December 7, 2026, SpaceX and Tesla ended merger talks and dissolved their special committees after deadlocking on valuation, removing dilution overhang for SPCX holders.",
-                            "On December 8, 2026, SpaceX\u0027s final standard 180-day IPO lock-up expired, freeing up to 797.6 million shares (~6% of shares outstanding) for trading on December 9 while Elon Musk\u0027s stake remains locked until June 2027.",
-                            "On December 9, 2026, Cochise County\u0027s Planning and Zoning Commission voted 7–2 to advance SpaceX\u0027s proposed $50 billion, 6-GW Colossus 3 AI data center in Arizona with 13 water and environmental conditions, though final county and state power approvals remain pending.",
-                            "On November 20, 2026, Apollo and Goldman Sachs led an oversubscribed $44 billion debt financing package for SpaceX to acquire Nvidia GPUs and scale its AI compute buildout.",
-                            "On December 7, 2026, The New York Times sued SpaceX\u0027s AI unit (SpaceXSI) in federal court in California, alleging unauthorized use of news articles to train the Grok chatbot."
+                            "Dec 21–22, 2026 — Starship Flight 16 achieved the first-ever full orbital launch system recovery: Super Heavy booster B23 was caught on Dec 21, and Ship 43 deployed 24 Starlink V3 satellites before returning from ~22.5 hours in orbit to be caught by the Starbase tower on Dec 22.",
+                            "Dec 8, 2026 — The 180-day post-IPO lock-up expired, making up to 797.6 million shares (~6% of shares outstanding) eligible to trade on Dec 9; SPCX absorbed the overhang and closed up about 5.4% near $135.13 on Dec 8.",
+                            "Dec 7, 2026 — Concurrent Form 8-K filings by SpaceX and Tesla announced both companies dissolved their special committees and ended merger talks after failing to agree on price and valuation terms, confirming SpaceX\u0027s standalone path.",
+                            "Late Nov–Dec 2026 — SpaceX filed master equipment lease documentation for Project Saturn, an Apollo- and Goldman-led financing covering up to $51.3B in Nvidia Vera Rubin NVL72 hardware for terrestrial data centers, with deliveries beginning in H1 2027."
                         ],
-               "opportunity":  "Ending Tesla merger talks on December 7 removes governance distraction and dilution risk, refocusing SpaceX on its standalone three-engine model. Starlink\u0027s 45% operating margin and 13.6 million subscribers provide a durable cash-flow anchor, while Super Intelligence has rapidly proven commercial demand at hyperscale. If SPCX reclaims the $141.62 EMA 100 on rising volume and secures final state power and water approvals for Colossus 3, its rare combination of space infrastructure and gigawatt-scale AI compute offers substantial long-term optionality.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity profile understates how quickly SpaceX has pivoted into AI infrastructure. Its AI revenue exposure rating should be raised significantly because Super Intelligence generated $7.56 billion—over half of total revenue—in Q3 2026 via AI cloud contracts, Grok, and Cursor, up from a small base in FY2025. Market position also merits a modest upward adjustment as SpaceX scales past 1.7 GW of compute. However, bottleneck and pricing power should stay restrained given its reliance on Nvidia GPUs and heavy debt-funded CapEx.",
+               "opportunity":  "If SpaceX sustains higher Starship cadence in 2027 after Flight 16\u0027s double catch, Starlink V3 deployment costs could fall sharply while expanding high-margin Connectivity profits ($2.37B operating income in Q3 2026). Meanwhile, scaling Super Intelligence beyond 1.7 GW—supported by upcoming Vera Rubin clusters—could solidify SpaceX\u0027s position as a top-tier AI compute supplier alongside hyperscalers. Holding above the $143.30–$143.80 support cluster keeps a potential test of the $159.57–$160.00 zone in view.",
+               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores substantially understate SpaceX\u0027s current AI revenue exposure. Because the page still assumes xAI is a small side business, exposure deserves a sharp upward revision: Super Intelligence already delivered 52% of Q3 2026 revenue ($7.56B, including compute leasing, Grok, and Cursor). Market position also merits a modest increase given 1.7 GW of active capacity and the Project Saturn Nvidia financing. Bottleneck power should stay relatively low since SpaceX buys rather than designs frontier GPUs, while Flight 16 strengthens optionality.",
                "pros":  [
-                            "Super Intelligence revenue surged 830% YoY to $7.56 billion in Q3 2026 (52% of total sales), lifting total revenue 161% to $14.58 billion and GAAP net income to $4.40 billion.",
-                            "Starlink scaled to 13.6 million subscribers (+69% YoY revenue to $5.25 billion) with a ~45% operating margin, anchoring group cash flow.",
-                            "Ending Tesla merger talks on December 7 avoided potential equity dilution and preserved SpaceX\u0027s standalone focus.",
-                            "Colossus 3 cleared its first Cochise County zoning vote (7–2) on December 9, backing a planned 6-GW, $50 billion AI campus alongside $44 billion in new GPU debt financing."
+                            "Starship Flight 16 achieved the first-ever double catch of both booster and orbital upper stage on Dec 21–22, 2026, validating full reusability.",
+                            "Q3 2026 revenue surged 161% YoY to $14.58B with $4.40B net income, as Super Intelligence hit $7.56B (52% share) to overtake Starlink.",
+                            "SPCX absorbed the Dec 8 lock-up expiry of up to 797.6 million shares and rebounded roughly 15% from ~$135 toward $155.15.",
+                            "Starlink remains a high-margin cash engine, posting $5.25B in Q3 2026 revenue (+69% YoY) across 13.6 million consumer subscribers."
                         ],
                "risks":  [
-                             "Extreme capital intensity ($19.59 billion Q3 CapEx) and $44 billion in GPU debt magnify downside if AI cloud demand or rental rates cool.",
-                             "Permitting, water, and state power-grid opposition could delay or downsize the 6-GW Colossus 3 campus in Arizona.",
-                             "Copyright litigation from The New York Times (filed December 7) and emissions scrutiny over Colossus 2 gas turbines create legal and compliance overhang.",
-                             "Post-lock-up insider selling from 797.6 million newly eligible shares and Elon Musk\u0027s June 2027 unlock could cap near-term rallies."
+                             "Execution risk on scaling Super Intelligence compute returns against massive $19.59B quarterly capex and Project Saturn lease obligations.",
+                             "Long-term share supply risk when Elon Musk\u0027s roughly 6.4 billion shares unlock on June 12, 2027.",
+                             "Regulatory and legal headwinds targeting Grok content moderation and deepfake safety safeguards.",
+                             "Relatively high valuation (above $2.1 trillion market cap) leaves little margin for missed growth or Starship cadence delays in 2027."
                          ],
-               "summary":  "SpaceX (SPCX) trades at $139.22 on December 10, 2026, steadying after ending Tesla merger talks on December 7 and absorbing a 797.6-million-share lock-up expiry on December 8. Fundamentally, Q3 2026 revenue jumped 161% year-over-year to $14.58 billion as its Super Intelligence AI unit hit $7.56 billion (52% of sales), overtaking Starlink ($5.25 billion). Technically, SPCX sits just below its $140.20–$141.62 EMA resistance with neutral momentum. While the long-term moat remains intact, $19.59 billion in quarterly CapEx, $44 billion in new GPU debt, and permitting hurdles warrant close monitoring.",
-               "technical":  "With only 126 trading days since its June 2026 IPO, SPCX is a recent listing and lacks a 200-day exponential moving average (EMA—a trend line weighting recent prices). At $139.22 on December 10, the stock sits just below its 50-day EMA ($140.20) and 100-day EMA ($141.62), with the 50-day below the 100-day, signaling mild overhead resistance rather than a confirmed uptrend. Momentum is stabilizing: the MACD (moving average convergence divergence, tracking trend momentum) at -1.50 has crossed above its -2.37 signal line, leaving a positive +0.86 histogram, while RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 overbought) sits neutrally at 51.69. Within its Bollinger Bands (a 20-day volatility channel), SPCX holds above the $135.73 middle band toward $145.71 upper resistance, with lower support at $125.75, while remaining 38% below its $225.64 post-IPO high ($104.83 low). Volume of 93.79 million shares matched its 92.67 million 20-day average, showing orderly absorption of the December 8 lock-up expiry."
+               "summary":  "SpaceX (SPCX) trades at $155.15 as of Dec 24, 2026, rebounding cleanly after absorbing the Dec 8 lock-up expiry of up to 797.6 million shares and ending Tesla merger talks on Dec 7. The late-December lift followed Starship Flight 16\u0027s historic double catch on Dec 21–22, proving full orbital rocket recovery while deploying 24 Starlink V3 satellites. Financially, Q3 2026 revenue surged 161% YoY to $14.58B, with Super Intelligence ($7.56B, 52%) overtaking Starlink ($5.25B). Technically, momentum is bullish above $143 support, though thin holiday volume and heavy AI capex ($19.59B in Q3) warrant balance.",
+               "technical":  "Because SPCX listed on June 12, 2026, only 136 trading days of history exist, so EMA 200 (200-day exponential moving average) is unavailable. On the shorter trend gauges, posture is constructive: price ($155.15) sits comfortably above both EMA 50 ($143.77) and EMA 100 ($143.29), with EMA 50 edging just above EMA 100 ($0.48 spread), signaling a nascent uptrend. Momentum indicators confirm this recovery: MACD (moving average convergence/divergence, a trend-momentum gauge) stands at 4.12 above its 2.45 signal line, giving a positive histogram of +1.68. RSI 14 (a 0–100 momentum gauge; over 70 is overbought, under 30 oversold) sits at 62.22—firmly bullish without yet reaching overbought territory. Price hovers near the top of its Bollinger Bands (20-day volatility envelope: upper $159.57, middle $143.35, lower $127.12), sitting about 42% up its post-IPO 52-week range ($104.83–$225.64). Immediate resistance lies at $159.57–$160.00, while support clusters tightly at $143.29–$143.77 (both EMAs and middle band), then $127.12. However, Dec 24 volume of 44.35M shares was 60% below the 20-day average (110.37M), reflecting thin Christmas Eve participation rather than broad breakout confirmation."
            },
     "th":  {
-               "caution":  "ระยะสั้นราคายังติดแนวต้านสำคัญที่ $140.20–$141.62 (EMA 50/100) และ $145.71 (ขอบบน Bollinger Bands) ขณะที่หุ้นจำนวน 797.6 ล้านหุ้นที่เพิ่งพ้น Lock-up เมื่อ 8 ธ.ค. อาจทยอยสร้างแรงขายเป็นระยะ ด้านการเงิน การทุ่มงบ CapEx สูงถึง $19.59 พันล้านใน Q3 2026 และก่อหนี้ GPU อีก $44 พันล้านเมื่อ 20 พ.ย. เพิ่มความเสี่ยงด้านภาระหนี้หากค่าเช่าประมวลผล AI ชะลอตัว รวมถึงความไม่แน่นอนจากคดีลิขสิทธิ์ของ The New York Times และใบอนุญาตโครงการ Colossus 3",
+               "caution":  "ความเข้มข้นของการลงทุน (capex) คือจุดที่ต้องระวังมากที่สุด: เฉพาะไตรมาส 3 ปี 2026 capex พุ่งแตะ $19.59B (84% ลงใน AI compute) และดีลเช่าซื้อ Project Saturn ยังเพิ่มภาระผูกพันระยะยาวสำหรับชิป Nvidia Vera Rubin ตั้งแต่ปี 2027 โดยเจ้าหนี้จำกัดให้ใช้ชิปที่วางค้ำประกันบนโลกเท่านั้น ซึ่งช่วยลดกระแสคาดหวังดาต้าเซ็นเตอร์ในอวกาศระยะสั้น นอกจากนี้ หุ้นของ Elon Musk ราว 6.4 พันล้านหุ้นจะครบ lock-up วันที่ 12 มิ.ย. 2027 ขณะที่ความเสี่ยงด้านกฎระเบียบและคดีความเกี่ยวกับ Grok ยังคงมีอยู่",
                "cons":  [
-                            "งบลงทุน (CapEx) พุ่งสูงถึง $19.59 พันล้านใน Q3 2026 (เป็นโครงสร้างพื้นฐาน AI $16.44 พันล้าน) และเพิ่งก่อหนี้ซื้อ GPU อีก $44 พันล้านเมื่อ 20 พ.ย.",
-                            "หุ้นเดิมมากถึง 797.6 ล้านหุ้นพ้นระยะ Lock-up หลังวันที่ 8 ธ.ค. สร้างความเสี่ยงแรงขายเพิ่มเติม ขณะที่หุ้นของ Elon Musk ยังติดล็อกถึง มิ.ย. 2027",
-                            "ราคาหุ้นยังต่ำกว่าจุดสูงสุดหลัง IPO ที่ $225.64 อยู่ถึง 38% และยังไม่สามารถยืนเหนือแนวต้าน EMA 50/100 ($140.20–$141.62) ได้",
-                            "โครงการ Colossus 3 ยังต้องรอใบอนุญาตด้านน้ำและไฟฟ้าจากรัฐแอริโซนา ขณะที่ The New York Times ยื่นฟ้อง SpaceXSI เมื่อ 7 ธ.ค. กรณีเทรน Grok"
+                            "capex ไตรมาส 3 ปี 2026 พุ่งถึง $19.59B (ส่วนใหญ่ลงในดาต้าเซ็นเตอร์ AI) และยังพึ่งพาดีลเช่าซื้อชิป Nvidia มูลค่าสูงสุด $51.3B ผ่าน Project Saturn",
+                            "ปริมาณซื้อขายวันที่ 24 ธ.ค. อยู่ที่ 44.3M หุ้น ต่ำกว่าค่าเฉลี่ย 20 วันถึง 60% สะท้อนแรงหนุนที่บางเบาในช่วงวันหยุด",
+                            "ด้วยประวัติการซื้อขายเพียง 136 วันหลัง IPO เดือน มิ.ย. 2026 จึงยังไม่มี EMA 200 และราคายังต่ำกว่าจุดสูงสุด $225.64 ราว 31%",
+                            "หุ้นของ Elon Musk ราว 6.4 พันล้านหุ้นยังติด lock-up จนถึงวันที่ 12 มิ.ย. 2027 ทำให้มีแรงขายแฝงในระยะถัดไป",
+                            "SpaceX ยังเป็นผู้ซื้อ GPU มากกว่าผู้ถือคอขวดด้านชิป และ Grok ยังเผชิญคดีความเกี่ยวกับมาตรการคัดกรองเนื้อหาและ deepfake"
                         ],
-               "fundamental":  "งบ Q3 2026 ที่ประกาศเมื่อ 20 ต.ค. เปลี่ยนภาพลักษณ์ของ SpaceX จากบริษัทอวกาศและดาวเทียมสู่ผู้ให้บริการโครงสร้างพื้นฐาน AI ระดับ Hyperscale อย่างเต็มตัว รายได้รวมพุ่ง 161% YoY แตะ $14.58 พันล้าน และพลิกมีกำไรสุทธิ GAAP $4.40 พันล้าน โดยกลุ่ม Super Intelligence (xAI, คลาวด์ประมวลผล, Grok และ Cursor) โตแรง 830% สู่ $7.56 พันล้าน หลังขยายกำลังประมวลผลถึง 1.7 GW ขณะที่ Connectivity (Starlink) โต 69% สู่ $5.25 พันล้าน จากลูกค้า 13.6 ล้านราย ทำกำไรจากการดำเนินงาน $2.37 พันล้าน และธุรกิจ Space ทำรายได้ $1.77 พันล้าน (+6%) ดีลกู้เงินซื้อ GPU $44 พันล้านเมื่อ 20 พ.ย. และมติผังเมืองโครงการ Colossus 3 ขนาด 6 GW มูลค่า $50 พันล้านเมื่อ 9 ธ.ค. ตอกย้ำการเร่งขยายโครงสร้าง AI แต่ CapEx ไตรมาสเดียว $19.59 พันล้านสะท้อนการใช้เงินลงทุนที่หนักมาก",
-               "headline":  "SpaceX ทรงตัวใกล้ $139 หลังยุติดีลควบรวม Tesla และผ่านวันปลดล็อกหุ้น",
+               "fundamental":  "หลังเข้าซื้อ xAI เมื่อเดือน ก.พ. 2026 และเข้าตลาด Nasdaq วันที่ 12 มิ.ย. 2026 SpaceX กลายเป็นกลุ่มธุรกิจ 3 เสาหลัก ได้แก่ อวกาศ การเชื่อมต่อ และโครงสร้างพื้นฐาน AI ผลประกอบการไตรมาส 3 ปี 2026 (ประกาศ 20 ต.ค. 2026) แสดงจุดเปลี่ยนสำคัญ: รายได้รวมโต 161% YoY แตะ $14.58B พลิกมีกำไรสุทธิ $4.40B มี adjusted EBITDA $8.81B และสภาพคล่อง $89.85B เทียบหนี้และสัญญาเช่า $28.08B โดยกลุ่ม Super Intelligence (เช่าคอมพิวต์ xAI, Grok, Cursor และ X) โตราว 830% YoY แตะ $7.56B (52% ของรายได้) แซงหน้า Starlink ที่ $5.25B (+69% YoY, ผู้ใช้ 13.6M ราย) และ Space ที่ $1.77B (+6% YoY) ในห่วงโซ่ AI SpaceX กำลังก้าวเป็นผู้ให้เช่าคอมพิวต์ neocloud รายใหญ่ด้วยกำลังผลิต 1.7 GW ขณะที่ Flight 16 ช่วยลดต้นทุนการส่ง Starlink V3 และเปิดทางเลือกดาต้าเซ็นเตอร์ในอวกาศระยะยาว",
+               "headline":  "Starship Flight 16 จับสองท่อนสำเร็จ หนุน SPCX จ่อแนวต้าน $160",
                "news":  [
-                            "วันที่ 7 ธ.ค. 2026 SpaceX และ Tesla ประกาศยุติการเจรจาควบรวมกิจการและยุบคณะกรรมการพิเศษหลังตกลงมูลค่าไม่ได้ ช่วยลดความกังวลเรื่อง Dilution ให้ผู้ถือหุ้น SPCX",
-                            "วันที่ 8 ธ.ค. 2026 ระยะเวลา Lock-up มาตรฐาน 180 วันชุดสุดท้ายสิ้นสุดลง ทำให้หุ้นมากถึง 797.6 ล้านหุ้น (ราว 6% ของหุ้นทั้งหมด) สามารถซื้อขายได้ตั้งแต่วันที่ 9 ธ.ค. ส่วนหุ้นของ Elon Musk ยังติดล็อกถึง มิ.ย. 2027",
-                            "วันที่ 9 ธ.ค. 2026 คณะกรรมการผังเมือง Cochise County รัฐแอริโซนา ลงมติ 7–2 ผ่านด่านแรกให้ศูนย์ข้อมูล AI Colossus 3 ขนาด 6 GW มูลค่า $50 พันล้าน พร้อมเงื่อนไขด้านน้ำและสิ่งแวดล้อม 13 ข้อ แต่ยังต้องรอการอนุมัติขั้นสุดท้ายจากเทศมณฑลและหน่วยงานไฟฟ้ารัฐ",
-                            "วันที่ 20 พ.ย. 2026 Apollo และ Goldman Sachs เป็นแกนนำปิดดีลออกตราสารหนี้มูลค่า $44 พันล้านให้ SpaceX เพื่อจัดซื้อชิป Nvidia GPU รองรับการขยายโครงสร้างพื้นฐาน AI",
-                            "วันที่ 7 ธ.ค. 2026 The New York Times ยื่นฟ้องหน่วยงาน AI ของ SpaceX (SpaceXSI) ต่อศาลรัฐบาลกลางในแคลิฟอร์เนีย โดยกล่าวหาว่านำบทความข่าวไปใช้เทรนแชตบอต Grok โดยไม่ได้รับอนุญาต"
+                            "21–22 ธ.ค. 2026 — Starship Flight 16 สร้างประวัติศาสตร์จับจรวดวงโคจรกลับคืนทั้งระบบได้ครั้งแรก โดยจับบูสเตอร์ Super Heavy B23 วันที่ 21 ธ.ค. และ Ship 43 ปล่อยดาวเทียม Starlink V3 จำนวน 24 ดวงก่อนกลับลงมาให้หอปล่อยจับได้วันที่ 22 ธ.ค. หลังอยู่ในวงโคจรราว 22.5 ชั่วโมง",
+                            "8 ธ.ค. 2026 — ครบกำหนด lock-up 180 วันหลัง IPO เปิดทางหุ้นสูงสุด 797.6 ล้านหุ้น (~6% ของหุ้นทั้งหมด) เข้าซื้อขายวันที่ 9 ธ.ค. แต่หุ้นดูดซับแรงขายได้และปิดบวกราว 5.4% แถว $135.13 ในวันที่ 8 ธ.ค.",
+                            "7 ธ.ค. 2026 — SpaceX และ Tesla ยื่นแบบ 8-K พร้อมกันแจ้งยุบคณะกรรมการพิเศษและยุติการเจรจาควบรวมกิจการ หลังตกลงราคาและเงื่อนไขประเมินมูลค่าไม่ได้ ยืนยันเดินหน้ากลยุทธ์แบบแยกอิสระ",
+                            "ปลาย พ.ย.–ธ.ค. 2026 — SpaceX ยื่นเอกสารสัญญาเช่าซื้อ Project Saturn ซึ่งนำโดย Apollo และ Goldman เพื่อจัดหาชิป Nvidia Vera Rubin NVL72 มูลค่าอุปกรณ์สูงสุด $51.3B สำหรับดาต้าเซ็นเตอร์ภาคพื้นดิน โดยเริ่มส่งมอบครึ่งแรกปี 2027"
                         ],
-               "opportunity":  "การยุติดีลควบรวม Tesla เมื่อ 7 ธ.ค. ช่วยตัดความเสี่ยงด้านธรรมาภิบาลและ Dilution ทำให้ SpaceX โฟกัสกับสามเครื่องยนต์หลักได้เต็มที่ อัตรากำไรจากการดำเนินงานระดับ 45% และฐานลูกค้า 13.6 ล้านรายของ Starlink ช่วยสร้างกระแสเงินสดมั่นคง ขณะที่ Super Intelligence พิสูจน์ดีมานด์เชิงพาณิชย์ระดับ Hyperscale ได้เร็วมาก หากราคาหุ้นสามารถทะลุยืนเหนือ EMA 100 ที่ $141.62 พร้อมวอลุ่มที่เพิ่มขึ้น และโครงการ Colossus 3 ผ่านการอนุมัติไฟฟ้าและน้ำได้สำเร็จ การผสานโครงสร้างอวกาศกับคอมพิวต์ AI ระดับกิกะวัตต์จะเปิดโอกาสเติบโตระยะยาวได้สูงมาก",
-               "opportunityCheck":  "คะแนนโอกาสด้าน AI บนหน้าเพจยังประเมินความเร็วในการเปลี่ยนผ่านสู่โครงสร้างพื้นฐาน AI ของ SpaceX ต่ำเกินไป โดยเฉพาะด้านสัดส่วนรายได้ AI ที่ควรปรับขึ้นอย่างมีนัยสำคัญ เพราะกลุ่ม Super Intelligence ทำรายได้ถึง $7.56 พันล้าน หรือเกินครึ่งของรายได้รวมใน Q3 2026 จากสัญญาคลาวด์ AI, Grok และ Cursor เทียบกับฐานเล็กในปีงบ 2025 ด้านตำแหน่งทางการตลาดก็ควรขยับขึ้นเล็กน้อยหลังขยายคอมพิวต์เกิน 1.7 GW อย่างไรก็ตาม ด้านอำนาจต่อรองและคอขวดควรคงไว้แบบระมัดระวัง เนื่องจากยังพึ่งพาชิป Nvidia GPU และใช้เงินลงทุนก่อหนี้สูง",
+               "opportunity":  "หาก SpaceX เพิ่มความถี่เที่ยวบิน Starship ได้ตามเป้าในปี 2027 หลังความสำเร็จของ Flight 16 ต้นทุนการส่งดาวเทียม Starlink V3 จะลดลงอย่างมีนัยสำคัญ พร้อมหนุนกำไรกลุ่ม Connectivity ($2.37B ในไตรมาส 3 ปี 2026) ขณะเดียวกัน การขยายกำลังคอมพิวต์ Super Intelligence เกิน 1.7 GW ด้วยคลัสเตอร์ Vera Rubin ชุดใหม่อาจตอกย้ำบทบาทผู้จัดหาคอมพิวต์ AI รายใหญ่เคียงคู่ hyperscalers ส่วนในเชิงเทคนิค หากยืนเหนือแนวรับ $143.30–$143.80 ได้ ก็ยังมีโอกาสทดสอบโซน $159.57–$160.00",
+               "opportunityCheck":  "คะแนนย่อยโอกาสด้าน AI บนหน้าเพจประเมินสัดส่วนรายได้ AI ต่ำกว่าความเป็นจริงอย่างมาก เพราะยังอิงภาพเดิมว่า xAI เป็นธุรกิจเสริมขนาดเล็ก ควรปรับคะแนนด้านการเปิดรับรายได้ AI ขึ้นอย่างมีนัยสำคัญ เนื่องจากกลุ่ม Super Intelligence สร้างรายได้ถึง 52% ของไตรมาส 3 ปี 2026 ($7.56B ทั้งค่าเช่าคอมพิวต์ Grok และ Cursor) ด้านตำแหน่งตลาดก็ควรขยับขึ้นเล็กน้อยจากกำลังผลิต 1.7 GW และดีลชิป Nvidia อย่าง Project Saturn แต่คะแนนคอขวดควรอยู่ระดับต่ำต่อไป เพราะ SpaceX เป็นผู้ซื้อ GPU ไม่ใช่ผู้ผลิตชิป ส่วน Flight 16 ช่วยเสริมความแข็งแกร่งด้านทางเลือกในอนาคต",
                "pros":  [
-                            "รายได้กลุ่ม Super Intelligence พุ่ง 830% YoY แตะ $7.56 พันล้านใน Q3 2026 (52% ของรายได้รวม) ดันรายได้รวมโต 161% สู่ $14.58 พันล้าน และพลิกมีกำไรสุทธิ GAAP $4.40 พันล้าน",
-                            "Starlink ขยายฐานลูกค้าแตะ 13.6 ล้านราย (รายได้โต 69% YoY สู่ $5.25 พันล้าน) พร้อมอัตรากำไรจากการดำเนินงานราว 45% ช่วยพยุงกระแสเงินสดของกลุ่ม",
-                            "การยุติเจรจาควบรวมกับ Tesla เมื่อ 7 ธ.ค. ช่วยหลีกเลี่ยงความเสี่ยง Dilution และรักษาโฟกัสธุรกิจหลักของ SpaceX ไว้ได้",
-                            "โครงการ Colossus 3 ขนาด 6 GW มูลค่า $50 พันล้าน ผ่านด่านผังเมือง Cochise County ด้วยมติ 7–2 เมื่อ 9 ธ.ค. ควบคู่เงินกู้ซื้อ GPU อีก $44 พันล้าน"
+                            "Starship Flight 16 จับทั้งบูสเตอร์และยานท่อนบนกลับคืนได้ครั้งแรกเมื่อ 21–22 ธ.ค. 2026 พิสูจน์เทคโนโลยีนำกลับมาใช้ใหม่ทั้งระบบ",
+                            "รายได้ไตรมาส 3 ปี 2026 โต 161% YoY แตะ $14.58B พร้อมกำไรสุทธิ $4.40B โดยกลุ่ม Super Intelligence แตะ $7.56B (52%) แซงหน้า Starlink",
+                            "ราคาหุ้นดูดซับการครบ lock-up วันที่ 8 ธ.ค. สูงสุด 797.6 ล้านหุ้นได้ และฟื้นราว 15% จากโซน $135 มาที่ $155.15",
+                            "Starlink ยังเป็นเครื่องปั๊มเงินสดมาร์จิ้นสูง ทำรายได้ไตรมาส 3 ปี 2026 ที่ $5.25B (+69% YoY) จากผู้ใช้ 13.6 ล้านราย"
                         ],
                "risks":  [
-                             "การใช้เงินลงทุนสูงมาก (CapEx ไตรมาสเดียว $19.59 พันล้าน) และหนี้ GPU $44 พันล้าน จะเพิ่มแรงกดดันหากดีมานด์หรือราคาค่าเช่าคลาวด์ AI อ่อนตัวลง",
-                             "แรงต้านจากชุมชนด้านน้ำและไฟฟ้าอาจทำให้โครงการ Colossus 3 ขนาด 6 GW ในแอริโซนาล่าช้าหรือถูกปรับลดขนาด",
-                             "คดีละเมิดลิขสิทธิ์จาก The New York Times (ยื่นฟ้อง 7 ธ.ค.) และข้อกังวลด้านมลพิษจากกังหันก๊าซที่ Colossus 2 สร้างความเสี่ยงด้านกฎหมายและกฎระเบียบ",
-                             "แรงขายหลังวันปลดล็อกหุ้น 797.6 ล้านหุ้น และรอบปลดล็อกหุ้นของ Elon Musk ในเดือน มิ.ย. 2027 อาจกดดันการฟื้นตัวของราคาหุ้นระยะสั้น"
+                             "ความเสี่ยงด้านผลตอบแทนการลงทุนจาก capex ไตรมาส 3 สูงถึง $19.59B และภาระสัญญาเช่า Project Saturn",
+                             "แรงขายแฝงระยะยาวเมื่อหุ้นของ Elon Musk ราว 6.4 พันล้านหุ้นครบ lock-up วันที่ 12 มิ.ย. 2027",
+                             "ความเสี่ยงด้านกฎระเบียบและคดีความเกี่ยวกับการคัดกรองเนื้อหาและ deepfake ของ Grok",
+                             "มูลค่ากิจการที่สูง (มาร์เก็ตแคปเหนือ $2.1 ล้านล้านดอลลาร์) เหลือพื้นที่เผื่อพลาดน้อยหากการเติบโตชะลอหรือความถี่ Starship ล่าช้าในปี 2027"
                          ],
-               "summary":  "SpaceX (SPCX) ปิดที่ $139.22 เมื่อวันที่ 10 ธ.ค. 2026 โดยเริ่มทรงตัวได้หลังยุติเจรจาควบรวมกับ Tesla เมื่อ 7 ธ.ค. และผ่านวันปลดล็อกหุ้น (Lock-up) จำนวน 797.6 ล้านหุ้นเมื่อ 8 ธ.ค. ด้านพื้นฐาน รายได้ Q3 2026 พุ่ง 161% YoY แตะ $14.58 พันล้าน หลังธุรกิจ AI (Super Intelligence) แตะ $7.56 พันล้าน (52% ของยอดขาย) แซงหน้า Starlink ($5.25 พันล้าน) ด้านเทคนิค ราคายังจ่อใต้แนวต้าน EMA $140.20–$141.62 ด้วยโมเมนตัมเป็นกลาง แม้จุดแข็งระยะยาวยังมั่นคง แต่ CapEx ไตรมาสเดียว $19.59 พันล้าน หนี้ GPU $44 พันล้าน และด่านใบอนุญาตยังต้องติดตามใกล้ชิด",
-               "technical":  "เนื่องจาก SPCX เพิ่งเข้าตลาดเมื่อเดือน มิ.ย. 2026 โดยมีประวัติการซื้อขายเพียง 126 วันทำการ จึงยังไม่มีเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล 200 วัน (EMA—เส้นแนวโน้มที่ให้น้ำหนักราคาล่าสุด) ณ วันที่ 10 ธ.ค. ราคา $139.22 อยู่ต่ำกว่า EMA 50 วัน ($140.20) และ EMA 100 วัน ($141.62) เล็กน้อย โดย EMA 50 ยังอยู่ใต้ EMA 100 สะท้อนแรงต้านด้านบนมากกว่าขาขึ้นที่ชัดเจน แต่โมเมนตัมเริ่มนิ่งขึ้น โดย MACD (ตัวชี้วัดแรงส่งแนวโน้ม) ที่ -1.50 ตัดขึ้นเหนือเส้นสัญญาณ -2.37 ทำให้ฮิสโทแกรมเป็นบวก +0.86 ส่วน RSI 14 (มาตรวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป เกิน 70 คือซื้อมากเกินไป) อยู่ที่ 51.69 ในโซนเป็นกลาง ในกรอบ Bollinger Bands (กรอบความผันผวน 20 วัน) ราคายืนเหนือเส้นกลาง $135.73 โดยมีแนวต้านขอบบน $145.71 และแนวรับขอบล่าง $125.75 ทั้งนี้ราคายังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ที่ $225.64 อยู่ 38% (ต่ำสุด $104.83) ขณะที่ปริมาณซื้อขาย 93.79 ล้านหุ้นใกล้เคียงค่าเฉลี่ย 20 วัน (92.67 ล้านหุ้น) แสดงว่ารับแรงขายหลังวันปลดล็อกหุ้น 8 ธ.ค. ได้อย่างเป็นระเบียบ"
+               "summary":  "SpaceX (SPCX) ซื้อขายที่ $155.15 ณ วันที่ 24 ธ.ค. 2026 ฟื้นตัวได้ดีหลังดูดซับการครบ lock-up วันที่ 8 ธ.ค. (สูงสุด 797.6 ล้านหุ้น) และยุติการเจรจาควบรวมกับ Tesla เมื่อวันที่ 7 ธ.ค. แรงหนุนปลายเดือนมาจากความสำเร็จประวัติศาสตร์ของ Starship Flight 16 เมื่อ 21–22 ธ.ค. ที่จับจรวดทั้งสองท่อนกลับคืนได้พร้อมปล่อยดาวเทียม Starlink V3 จำนวน 24 ดวง ด้านพื้นฐาน รายได้ไตรมาส 3 ปี 2026 โต 161% YoY แตะ $14.58B โดยกลุ่ม Super Intelligence ($7.56B, 52%) แซงหน้า Starlink ($5.25B) เชิงเทคนิคโมเมนตัมเป็นบวกเหนือแนวรับ $143 แต่ปริมาณซื้อขายช่วงวันหยุดยังบางเบาและ capex AI ($19.59B) ยังสูงมาก",
+               "technical":  "เนื่องจาก SPCX เพิ่งเข้าตลาดเมื่อ 12 มิ.ย. 2026 จึงมีประวัติการซื้อขายเพียง 136 วัน ทำให้ยังไม่มีค่า EMA 200 (เส้นค่าเฉลี่ยเคลื่อนที่ 200 วัน) แต่เส้นค่าเฉลี่ยระยะสั้นและกลางดูแข็งแรงขึ้น: ราคา ($155.15) ยืนเหนือทั้ง EMA 50 ($143.77) และ EMA 100 ($143.29) โดย EMA 50 เพิ่งตัดขึ้นมาเหนือ EMA 100 เล็กน้อย ($0.48) สะท้อนแนวโน้มขาขึ้นระยะต้น เครื่องมือโมเมนตัมยืนยันทิศทางนี้เช่นกัน: MACD (ดัชนีวัดโมเมนตัมแนวโน้ม) อยู่ที่ 4.12 เหนือเส้น signal ที่ 2.45 ให้ค่า histogram บวก +1.68 ขณะที่ RSI 14 (ดัชนีวัดแรงซื้อขาย 0–100; เกิน 70 ซื้อมากเกินไป ต่ำกว่า 30 ขายมากเกินไป) อยู่ที่ 62.22 เป็นบวกแต่ยังไม่ถึงเขตซื้อมากเกินไป ราคาเคลื่อนไหวใกล้ขอบบนของ Bollinger Bands (กรอบความผันผวน 20 วัน: บน $159.57 กลาง $143.35 ล่าง $127.12) และอยู่ราว 42% ของกรอบ 52 สัปดาห์ ($104.83–$225.64) แนวต้านสำคัญอยู่ที่ $159.57–$160.00 ส่วนแนวรับหนาแน่นที่ $143.29–$143.77 ถัดไปคือ $127.12 อย่างไรก็ตาม ปริมาณซื้อขายวันที่ 24 ธ.ค. ที่ 44.35M หุ้นต่ำกว่าค่าเฉลี่ย 20 วัน (110.37M) ถึง 60% สะท้อนการซื้อขายบางเบาช่วงวันหยุดมากกว่าการเบรกเอาต์เต็มกำลัง"
            },
     "sources":  [
                     {
                         "date":  "2026-10-20",
                         "publisher":  "SpaceX Investor Relations",
-                        "title":  "SpaceX Reports Third Quarter 2026 Results",
-                        "url":  "https://s25.q4cdn.com/982695397/files/doc_financials/2026/q3/SpaceX-Reports-Third-Quarter-2026-Results.pdf"
-                    },
-                    {
-                        "date":  "2026-11-20",
-                        "publisher":  "Reuters",
-                        "title":  "Apollo, Goldman lead $44 billion SpaceX GPU debt financing",
-                        "url":  "https://www.reuters.com/markets/us/apollo-goldman-lead-44-billion-spacex-gpu-debt-financing-2026-11-20/"
+                        "title":  "SpaceX Q3 2026 Financial Results \u0026 Shareholder Materials",
+                        "url":  "https://ir.spacex.com/"
                     },
                     {
                         "date":  "2026-12-07",
-                        "publisher":  "Reuters",
-                        "title":  "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock",
-                        "url":  "https://www.reuters.com/markets/deals/tesla-spacex-suddenly-end-mega-merger-talks-over-valuation-deadlock-2026-12-07/"
+                        "publisher":  "U.S. SEC EDGAR",
+                        "title":  "SpaceX CIK 0001181412 Filings (Q3 2026 Form 10-Q and Dec 7, 2026 Form 8-K)",
+                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0001181412"
+                    },
+                    {
+                        "date":  "2026-12-22",
+                        "publisher":  "SpaceX",
+                        "title":  "Starship Flight 16 Mission Update and Double Catch Recovery",
+                        "url":  "https://www.spacex.com/"
+                    },
+                    {
+                        "date":  "2026-12-22",
+                        "publisher":  "Space.com",
+                        "title":  "SpaceX Starship Flight 16 Achieves First Full Orbital Launch System Recovery",
+                        "url":  "https://www.space.com/"
                     },
                     {
                         "date":  "2026-12-08",
-                        "publisher":  "Morningstar / Dow Jones",
-                        "title":  "A new batch of SpaceX shares will soon hit the market. Here\u0027s what to know about the next lockup expiration.",
-                        "url":  "https://www.morningstar.com/news/dow-jones/20261208354/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration"
-                    },
-                    {
-                        "date":  "2026-12-08",
-                        "publisher":  "The Washington Post",
-                        "title":  "N.Y. Times sues AI unit at Musk\u0027s SpaceX over alleged copyright violations",
-                        "url":  "https://www.washingtonpost.com/technology/2026/12/08/nyt-spacex-grok-lawsuit-copyright/"
-                    },
-                    {
-                        "date":  "2026-12-09",
-                        "publisher":  "KJZZ",
-                        "title":  "SpaceX\u0027s Colossus 3 data center clears 1st Cochise County hurdle, despite fierce community pushback",
-                        "url":  "https://kjzz.org/content/1951559/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community"
+                        "publisher":  "Apollo Global Management",
+                        "title":  "Project Saturn — Saturn Funding Trust GPU Equipment Lease Financing",
+                        "url":  "https://www.apollo.com/"
                     }
                 ],
     "revenueMix":  {
-                       "fiscalYear":  "TTM Sep 2026",
+                       "fiscalYear":  "Q3 2026 (single-quarter shift)",
                        "segments":  [
+                                        {
+                                            "ai":  "ai",
+                                            "name":  "Super Intelligence (xAI, Grok, AI compute, X)",
+                                            "name_th":  "Super Intelligence (xAI, Grok, คอมพิวต์ AI และ X)",
+                                            "pct":  52
+                                        },
                                         {
                                             "ai":  "none",
                                             "name":  "Connectivity (Starlink)",
-                                            "name_th":  "ธุรกิจเชื่อมต่อดาวเทียม (Starlink)",
-                                            "pct":  50
-                                        },
-                                        {
-                                            "ai":  "ai",
-                                            "name":  "Super Intelligence (xAI, AI Cloud \u0026 Grok)",
-                                            "name_th":  "ธุรกิจ AI และคลาวด์ประมวลผล (Super Intelligence)",
-                                            "pct":  37
+                                            "name_th":  "Connectivity (Starlink อินเทอร์เน็ตดาวเทียม)",
+                                            "pct":  36
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Space (Launch Services)",
-                                            "name_th":  "ธุรกิจขนส่งอวกาศและยิงจรวด (Space)",
-                                            "pct":  13
+                                            "name":  "Space (Launch \u0026 hardware)",
+                                            "name_th":  "Space (บริการปล่อยจรวดและฮาร์ดแวร์)",
+                                            "pct":  12
                                         }
                                     ],
-                       "source":  "https://s25.q4cdn.com/982695397/files/doc_financials/2026/q3/SpaceX-Reports-Third-Quarter-2026-Results.pdf"
+                       "source":  "https://www.sec.gov/edgar/browse/?CIK=0001181412"
                    }
 }

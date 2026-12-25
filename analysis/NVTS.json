@@ -2,85 +2,47 @@
     "ticker":  "NVTS",
     "name":  "Navitas Semiconductor",
     "symbol":  "NASDAQ:NVTS",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:29:56Z",
+    "generatedAt":  "2026-12-25T14:50:44Z",
     "costUsd":  null,
+    "durationSec":  78,
+    "tokens":  null,
     "stance":  "bearish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NASDAQ:NVTS",
                        "yahoo":  "NVTS",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:27:16Z",
-                       "price":  6.9,
-                       "open":  7.07,
-                       "high":  7.35,
-                       "low":  6.87,
-                       "volume":  10166100,
-                       "avgVolume20":  12098110,
-                       "changePct":  -5.87,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T14:49:29Z",
+                       "price":  7.09,
+                       "open":  7,
+                       "high":  7.23,
+                       "low":  6.97,
+                       "volume":  4333800,
+                       "avgVolume20":  9510580,
+                       "changePct":  0,
                        "historyDays":  501,
-                       "ema50":  8.81,
-                       "ema100":  10.33,
-                       "ema200":  11.19,
+                       "ema50":  8.29,
+                       "ema100":  9.77,
+                       "ema200":  10.8,
                        "bb":  {
-                                  "upper":  9.26,
-                                  "middle":  7.6,
-                                  "lower":  5.94
+                                  "upper":  8.6,
+                                  "middle":  7.45,
+                                  "lower":  6.29
                               },
                        "macd":  {
-                                    "macd":  -0.41,
-                                    "signal":  -0.44,
-                                    "hist":  0.03
+                                    "macd":  -0.25,
+                                    "signal":  -0.32,
+                                    "hist":  0.06
                                 },
-                       "rsi14":  41.97,
+                       "rsi14":  45.06,
                        "high52w":  34.17,
                        "low52w":  5.83,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         21.4
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         18.32
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         17.7
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         17.3
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         17.74
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         17.92
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         16.53
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         14.46
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         15.23
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         13.99
-                                     ],
                                      [
                                          "2026-07-08",
                                          13.36
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          6.9
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         6.96
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         6.66
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         6.68
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         6.92
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         7.66
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         8.09
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         7.82
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         7.15
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         7.09
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         7.09
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          20.72,
-                                          20.62,
-                                          20.51,
-                                          20.38,
-                                          20.28,
-                                          20.19,
-                                          20.04,
-                                          19.83,
-                                          19.65,
-                                          19.42,
                                           19.19,
                                           18.99,
                                           18.77,
@@ -642,135 +634,145 @@
                                           9.02,
                                           8.95,
                                           8.88,
-                                          8.81
+                                          8.81,
+                                          8.73,
+                                          8.65,
+                                          8.58,
+                                          8.51,
+                                          8.48,
+                                          8.46,
+                                          8.44,
+                                          8.39,
+                                          8.34,
+                                          8.29
                                       ]
                    },
     "en":  {
-               "caution":  "Despite improving quarterly growth, Navitas remains deeply unprofitable on a GAAP basis, posting a $37.1 million GAAP net loss on just $14.0 million of revenue in Q3 2026. Integrating Claros raises quarterly non-GAAP operating expenses toward $25.0 million, pushing breakeven further out. Meanwhile, escalating patent and trade-secret litigation with Renesas adds legal costs and competitive distraction. Investors must also watch for future dilution risk if high-power revenue ramps slower than expected, especially with the stock still in a clear technical downtrend near $5.83 support.",
+               "caution":  "Execution and dilution risks remain significant. Even with Q4 2026 revenue guided to $16.0M, non-GAAP operating expenses are expected around $25M, keeping Navitas deeply unprofitable while it funds up to $100M in X-FAB prepayments. Investors also saw heavy 2026 equity dilution via at-the-market offerings and the Claros stock-and-cash deal, alongside renewed patent uncertainty if the USPTO reexaminations fail to invalidate Wolfspeed\u0027s claims.",
                "cons":  [
-                            "GAAP net loss reached $37.1M in Q3 2026 on just $14.0M revenue, while Q4 non-GAAP operating expenses rise to ~$25.0M post-Claros.",
-                            "Shares trade at $6.90—down ~80% from the $34.17 52-week high—and remain trapped below all major EMAs in a bearish trend.",
-                            "Escalating patent and trade-secret litigation with Renesas adds legal costs and underscores fierce GaN competition from larger rivals.",
-                            "800V AI data-center rack deployments remain early, leaving near-term revenue small relative to market expectations and valuation."
+                            "Revenue of $14.0M in Q3 2026 remains tiny against $25M guided quarterly non-GAAP operating expenses.",
+                            "Stock trades below its EMA 50, 100 and 200 and sits 79% below its $34.17 52-week high.",
+                            "Heavy 2026 equity issuance and the $232.8M Claros acquisition diluted shareholders.",
+                            "December analyst updates turned cautious, with Jefferies cutting its target to $8 and Susquehanna initiating Hold at $7.",
+                            "Up to $100M in X-FAB capacity prepayments commits capital ahead of large-scale SiC demand."
                         ],
-               "fundamental":  "Navitas designs gallium-nitride (GaN) and silicon-carbide (SiC) power chips aimed at megawatt-scale AI data centers transitioning to 800-volt DC power architectures. Under its \"Navitas 2.0\" pivot, management has largely exited low-margin mobile chargers to focus on high-power AI infrastructure, grid, and industrial markets. Q3 2026 results (Nov 3, 2026) marked an inflection: revenue rose 33% sequentially and 38% year-over-year to $14.0 million—its first annual growth since 2024—while non-GAAP gross margin reached 40.0% and non-GAAP net loss narrowed to $6.9 million. Q4 2026 revenue is guided to $16.0 million (±$0.5M). Closing the Claros acquisition adds integrated voltage regulator (IVR) technology, completing a grid-to-xPU power stack alongside NVIDIA MGX 800V reference designs, backed by $531.5 million in cash.",
-               "headline":  "AI Power Pivot Accelerates in Q3, Yet Shares Languish Near 52-Week Lows",
+               "fundamental":  "Navitas designs gallium-nitride (GaN) and silicon-carbide (SiC) power chips moving from low-margin phone chargers toward high-power AI data centers and energy grids under its \"Navitas 2.0\" pivot. Q3 2026 revenue hit $14.0M (+33% QoQ, +38% YoY), its first annual growth since 2024, with 40.0% non-GAAP gross margin and a -$0.03 non-GAAP EPS loss (GAAP -$0.14). Management guided Q4 2026 revenue to $16.0M ± $0.5M (+119% YoY at midpoint), citing \u003e50% sequential high-power growth and AI infrastructure tracking above 40% of sales by year-end. Its October 2026 Claros acquisition adds vertical power delivery aimed at NVIDIA\u0027s 800V DC AI racks, and the December 15 X-FAB agreement secures U.S. SiC wafer supply through 2035. With $531.5M cash at Q3 end (~$405M pro forma post-Claros), the balance sheet can fund the pivot, though operating losses remain wide.",
+               "headline":  "X-FAB deal and Q3 rebound strengthen thesis, but chart stays bearish",
                "news":  [
-                            "On Nov 3, 2026, Navitas reported Q3 2026 revenue of $14.0M (+33% QoQ, +38% YoY) with 40.0% non-GAAP gross margin, $531.5M in cash, and Q4 revenue guidance of $16.0M (±$0.5M), while confirming completion of the Claros IVR acquisition.",
-                            "On Nov 4, 2026, following Q3 results, Rosenblatt upgraded NVTS from Neutral to Buy ($13 target) while Needham maintained a Buy rating but lowered its target from $21 to $15, highlighting mixed near-term valuation views.",
-                            "On Nov 12, 2026, Navitas filed a second patent infringement lawsuit in the Eastern District of Texas asserting six counts against Renesas Electronics\u0027 newly announced 650V SuperGaN and 100V REXGaN transistors.",
-                            "In a Form 8-K filed Nov 27, 2026, Navitas disclosed a Nov 20 agreement to acquire a flash-memory patent portfolio from Longitude entities for $5M upfront (plus a $5M contingent milestone and 1.5% royalty share) to strengthen IP leverage."
+                            "On December 15, 2026, Navitas and X-FAB expanded a long-term U.S. SiC wafer pact through 2035, with Navitas co-investing up to $100M in prepayments through 2028 to scale Lubbock, Texas capacity toward 14,000 wafer starts per month by 2030.",
+                            "In December 2026, a Delaware federal court stayed Wolfspeed\u0027s patent lawsuit against Navitas after the USPTO granted five ex parte reexaminations covering all asserted patents.",
+                            "On November 3, 2026, Navitas posted Q3 2026 revenue of $14.0M (+38% YoY) and guided Q4 revenue to $16.0M ± $0.5M (+119% YoY at midpoint), projecting AI infrastructure to exceed 40% of sales by year-end.",
+                            "Wall Street split in November–December: Craig-Hallum and Rosenblatt upgraded NVTS to Buy ($13 targets), while Needham trimmed its Buy target to $12, Susquehanna initiated Hold ($7) on December 16, and Jefferies cut its Hold target to $8 on December 18."
                         ],
-               "opportunity":  "If hyperscalers standardize on 800-volt DC racks for next-generation NVIDIA MGX AI factories, Navitas is positioned as a pure-play beneficiary. Its combined GaN, SiC, and newly acquired Claros integrated voltage regulator stack addresses power conversion from the utility grid directly to the GPU, cutting copper usage and energy losses. With $531.5 million in cash, Navitas has the financial runway to fund R\u0026D through the 2027–2028 ramp. Technically, holding $5.83–$5.94 support and reclaiming the $7.60 Bollinger midline would be early signs of a durable base.",
-               "opportunityCheck":  "The page\u0027s AI revenue exposure score looks understated now. Following the Q3 2026 mobile-charger exit, high-power revenue jumped over 50% sequentially and AI infrastructure is projected to exceed 40% of sales exiting 2026, warranting a higher exposure score. Market growth and optionality look well calibrated given 800V DC rack adoption and the Claros acquisition. Market position and bottleneck power should remain modest for now: at $14 million in quarterly sales, Navitas is still an early-stage supplier facing much larger GaN and SiC competitors like Renesas.",
+               "opportunity":  "For long-term AI-infrastructure investors, Navitas is transitioning from a niche charger supplier into a grid-to-GPU power platform just as hyperscalers prepare 800V DC racks to solve copper and thermal bottlenecks. Combining GaNFast, GeneSiC, and Claros\u0027s vertical power delivery expands its addressable market, while U.S.-based X-FAB capacity reduces supply-chain risk. Early Q3 revenue inflection and a stayed Wolfspeed lawsuit give the company room to execute over the next two to three years.",
+               "opportunityCheck":  "The page\u0027s AI-exposure input looks materially too low and should move up. Navitas has exited most low-margin mobile chargers, and management expects AI data-center and grid infrastructure to exceed 40% of sales by the end of 2026, making the outdated mobile-heavy estimate obsolete. Market growth and optionality deserve strong marks given the Claros acquisition and 800V DC collaborations. Position and bottleneck should stay modest for now: revenue is still small, competitors are far larger, and patent litigation is paused rather than resolved.",
                "pros":  [
-                            "Q3 2026 revenue hit $14.0M (+33% QoQ, +38% YoY) with Q4 guided to $16.0M, marking a return to growth after exiting low-margin mobile chargers.",
-                            "AI infrastructure is scaling toward over 40% of revenue by year-end 2026, supported by NVIDIA MGX 800V power-board collaborations.",
-                            "The completed Claros acquisition adds integrated voltage regulator (IVR) tech, rounding out Navitas\u0027s grid-to-xPU AI power portfolio.",
-                            "A $531.5M cash balance at Q3-end provides a multi-year liquidity runway to fund R\u0026D and weather near-term losses."
+                            "Q3 2026 revenue rebounded 38% YoY to $14.0M, with Q4 guided to $16.0M (+119% YoY at midpoint).",
+                            "December 15 X-FAB pact commits up to $100M to lock in U.S. SiC wafer supply through 2035.",
+                            "Delaware court stayed Wolfspeed\u0027s patent lawsuit in December after USPTO granted five reexaminations.",
+                            "Pro forma cash near $405M after the Claros close supports near-term AI R\u0026D and capacity prepayments.",
+                            "NVIDIA 800V DC power-delivery board collaborations position Navitas for next-generation AI racks."
                         ],
                "risks":  [
-                             "Continued GAAP net losses ($37.1M in Q3 2026) and elevated operating expenses ($25.0M non-GAAP guided for Q4) delay profitability.",
-                             "Slower-than-expected hyperscaler adoption of 800V DC data-center architectures could push volume ramps beyond 2027.",
-                             "Intense competition and active patent/trade-secret litigation with larger rivals such as Renesas could pressure margins or legal costs.",
-                             "Historical equity issuance and insider selling weigh on investor sentiment and create future dilution risk if cash burn persists."
+                             "Sustained cash burn with quarterly non-GAAP OpEx guided at $25M versus $16.0M revenue.",
+                             "Further shareholder dilution if additional equity is raised to fund growth past 2028.",
+                             "Adverse outcomes once the USPTO completes reexamination of Wolfspeed\u0027s five SiC patents.",
+                             "Fierce competition from larger GaN/SiC power-chip rivals winning hyperscaler design slots.",
+                             "Customer adoption delays for 800V DC AI rack architectures shifting revenue timing right."
                          ],
-               "summary":  "Navitas Semiconductor (NVTS) trades at $6.90 as of Dec 10, 2026, down nearly 80% from its $34.17 52-week high and stuck in a bearish technical trend below all key moving averages. Fundamentally, however, Q3 2026 results (Nov 3) showed an operational turning point: revenue grew 38% year-over-year to $14.0 million, non-GAAP gross margin reached 40.0%, and the Claros acquisition closed alongside a $531.5 million cash buffer. While heavy GAAP losses ($37.1 million) and Renesas patent litigation keep shares pressured, the long-term AI power moat thesis remains intact.",
-               "technical":  "As of Dec 10, 2026, NVTS sits in a clear bearish trend at $6.90 (-5.87% on the day), trading well below its 50-day ($8.81), 100-day ($10.33), and 200-day ($11.19) exponential moving averages (EMAs), which are stacked in bearish order. Price is down roughly 80% from its $34.17 52-week high and hovers near its $5.83 52-week low. Within the 20-day Bollinger Bands (a volatility envelope around the 20-day average), price rests in the lower half below the $7.60 middle band, with the lower band at $5.94 aligning with major support at $5.83. Momentum is weak but attempting to stabilize: RSI 14 (a 0–100 momentum gauge; under 30 is oversold) reads 41.97, while MACD (a trend-momentum gauge) at -0.41 has nudged slightly above its -0.44 signal line for a faint +0.03 histogram. Daily volume of 10.17 million shares was 16% below the 12.10 million 20-day average, indicating no panic selling. Key resistance levels stand at $7.60 and $8.81."
+               "summary":  "Navitas Semiconductor (NVTS) ended December 24, 2026 at $7.09, down 79% from its $34.17 52-week high and stuck beneath key moving averages. Yet fundamentals are inflecting: Q3 2026 revenue grew 38% YoY to $14.0M, Q4 guidance implies 119% YoY growth, and AI infrastructure is tracking above 40% of sales. A December 15 X-FAB Texas SiC expansion (up to $100M) and a stayed Wolfspeed patent suit reinforce the long-term AI power thesis, though ongoing losses and dilution keep sentiment cautious.",
+               "technical":  "As of December 24, 2026, NVTS closed flat at $7.09 in a well-defined downtrend. Price sits below a bearish stack of exponential moving averages (EMAs, trend-tracking averages): EMA 50 at $8.29, EMA 100 at $9.77, and EMA 200 at $10.80, leaving it about 14.5% under the 50-day line and 34.4% below the 200-day. Momentum shows slight stabilization rather than reversal. MACD (a trend-momentum crossover gauge) sits below zero at -0.25, though slightly above its -0.32 signal line for a modest +0.06 histogram, hinting selling pressure has cooled. RSI 14 (a 0–100 momentum gauge; under 30 is oversold) reads 45.06—neutral, below 50. Within Bollinger Bands (20-day volatility envelope from $6.29 to $8.60), price sits below the $7.45 middle band. Near the bottom of its $5.83–$34.17 52-week range, $5.83 marks key support, while $7.45 and $8.29–$8.60 act as resistance. Volume of 4.33M shares was less than half the 20-day average (9.51M), showing weak conviction."
            },
     "th":  {
-               "caution":  "แม้รายได้รายไตรมาสเริ่มฟื้นตัว แต่ Navitas ยังขาดทุนสุทธิตามมาตรฐาน GAAP สูงถึง $37.1 ล้านใน Q3 2026 จากรายได้เพียง $14.0 ล้าน ขณะที่การรวมกิจการ Claros ทำให้ค่าใช้จ่ายดำเนินงาน Non-GAAP ใน Q4 ขยับขึ้นเป็นราว $25.0 ล้านต่อไตรมาส ยืดระยะเวลาจุดคุ้มทุนออกไปอีก ด้านคดีสิทธิบัตรและความลับทางการค้ากับ Renesas ยังเพิ่มภาระค่ากฎหมายและดึงความสนใจผู้บริหาร นักลงทุนยังต้องระวังความเสี่ยงการเพิ่มทุนหากยอดขายชิปกำลังไฟสูงเติบโตช้ากว่าคาด ท่ามกลางกราฟขาลงใกล้แนวรับ $5.83",
+               "caution":  "ความเสี่ยงด้านการดำเนินงานและการเพิ่มทุนยังอยู่ในระดับสูง แม้ Q4 2026 จะคาดการณ์รายได้ $16.0M แต่ค่าใช้จ่ายดำเนินงานแบบ non-GAAP ยังอยู่ที่ราว $25M ทำให้บริษัทยังขาดทุนหนักขณะที่ต้องจ่ายเงินล่วงหน้าให้ X-FAB สูงสุด $100M นอกจากนี้ ผู้ถือหุ้นยังเผชิญแรงไดลูทตลอดปี 2026 จากการออกหุ้นเพิ่มทุน ATM และดีลเข้าซื้อ Claros รวมถึงความเสี่ยงด้านสิทธิบัตรหากการทบทวนของ USPTO ไม่สามารถเพิกถอนสิทธิบัตรของ Wolfspeed ได้",
                "cons":  [
-                            "ขาดทุนสุทธิ GAAP สูงถึง $37.1 ล้านใน Q3 2026 บนรายได้เพียง $14.0 ล้าน และค่าใช้จ่ายดำเนินงาน Non-GAAP ไตรมาส 4 เพิ่มเป็น ~$25.0 ล้านหลังรวม Claros",
-                            "ราคาหุ้นที่ $6.90 ปรับลงราว 80% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $34.17 และยังอยู่ต่ำกว่าเส้น EMA หลักทั้งหมดในแนวโน้มขาลง",
-                            "คดีฟ้องร้องสิทธิบัตรและความลับทางการค้าที่ยืดเยื้อกับ Renesas เพิ่มค่าใช้จ่ายทางกฎหมายและสะท้อนการแข่งขัน GaN ที่รุนแรงจากคู่แข่งรายใหญ่",
-                            "การใช้งานระบบไฟ 800V ในศูนย์ข้อมูล AI ยังอยู่ในช่วงเริ่มต้น ทำให้ฐานรายได้ระยะสั้นยังเล็กเมื่อเทียบกับความคาดหวังของตลาด"
+                            "รายได้ Q3 2026 ที่ $14.0M ยังเล็กมากเมื่อเทียบกับค่าใช้จ่ายดำเนินงาน non-GAAP ไตรมาสละ $25M",
+                            "ราคาหุ้นอยู่ต่ำกว่า EMA 50, 100 และ 200 และร่วงลงมาถึง 79% จากจุดสูงสุดในรอบ 52 สัปดาห์ที่ $34.17",
+                            "การออกหุ้นเพิ่มทุนในปี 2026 และดีล Claros มูลค่า $232.8M ทำให้เกิดการไดลูทผู้ถือหุ้นเดิม",
+                            "บทวิเคราะห์เดือนธันวาคมเริ่มระมัดระวังมากขึ้น โดย Jefferies ลดเป้าเหลือ $8 และ Susquehanna เริ่มให้คำแนะนำ Hold ที่ $7",
+                            "พันธสัญญาจ่ายล่วงหน้าสูงสุด $100M ให้กับ X-FAB ต้องใช้เงินทุนจำนวนมากก่อนดีมานด์ SiC ระดับใหญ่จะมาเต็มที่"
                         ],
-               "fundamental":  "Navitas ออกแบบชิปพลังงานแกลเลียมไนไตรด์ (GaN) และซิลิคอนคาร์ไบด์ (SiC) สำหรับศูนย์ข้อมูล AI ระดับเมกะวัตต์ที่กำลังเปลี่ยนผ่านสู่สถาปัตยกรรมไฟกระแสตรง 800 โวลต์ (800V DC) ภายใต้กลยุทธ์ \"Navitas 2.0\" บริษัทถอนตัวจากตลาดชาร์จเจอร์มือถือมาร์จิ้นต่ำเกือบทั้งหมด เพื่อมุ่งสู่โครงสร้างพื้นฐาน AI โครงข่ายไฟฟ้า และอุตสาหกรรม ผลประกอบการ Q3 2026 (3 พ.ย. 2026) ส่งสัญญาณจุดเปลี่ยน โดยรายได้โต 33% จากไตรมาสก่อน และโต 38% เทียบปีก่อน สู่ $14.0 ล้าน (โต YoY ครั้งแรกตั้งแต่ปี 2024) อัตรากำไรขั้นต้น Non-GAAP แตะ 40.0% และขาดทุนสุทธิ Non-GAAP แคบลงเหลือ $6.9 ล้าน พร้อมคาดการณ์รายได้ Q4 2026 ที่ $16.0 ล้าน (±$0.5 ล้าน) การปิดดีลซื้อ Claros ช่วยเสริมเทคโนโลยี Integrated Voltage Regulator (IVR) เติมเต็มโซลูชันตั้งแต่โครงข่ายไฟฟ้าถึงชิปประมวลผลร่วมกับระบบ NVIDIA MGX 800V โดยมีเงินสด $531.5 ล้านรองรับ",
-               "headline":  "ธุรกิจพลังงาน AI เริ่มฟื้นใน Q3 แต่ราคาหุ้นยังอ่อนแรงใกล้จุดต่ำสุดรอบปี",
+               "fundamental":  "Navitas ออกแบบชิปพลังงานแบบ gallium-nitride (GaN) และ silicon-carbide (SiC) โดยกำลังเปลี่ยนผ่านจากตลาดหัวชาร์จมือถือมาร์จิ้นต่ำไปสู่ตลาดกำลังไฟสูงอย่าง AI ดาต้าเซ็นเตอร์และโครงข่ายพลังงานภายใต้แผน \"Navitas 2.0\" ใน Q3 2026 บริษัทมีรายได้ $14.0M (+33% QoQ, +38% YoY) ซึ่งเป็นการเติบโตแบบรายปีครั้งแรกตั้งแต่ปี 2024 มีอัตรากำไรขั้นต้น non-GAAP ที่ 40.0% และขาดทุน non-GAAP EPS -$0.03 (GAAP -$0.14) พร้อมคาดการณ์รายได้ Q4 2026 ที่ $16.0M ± $0.5M (+119% YoY ที่ค่ากลาง) โดยตลาดโครงสร้างพื้นฐาน AI กำลังมุ่งหน้าสู่สัดส่วนเกิน 40% ของรายได้รวมภายในสิ้นปี ดีลซื้อกิจการ Claros ในเดือนตุลาคม 2026 ช่วยเติมเต็มเทคโนโลยีจ่ายไฟแนวตั้งสำหรับแร็ก AI 800V DC ของ NVIDIA ขณะที่ดีล X-FAB วันที่ 15 ธันวาคม ช่วยล็อกกำลังการผลิตเวเฟอร์ SiC ในสหรัฐฯ ถึงปี 2035 ด้วยเงินสด $531.5M ณ สิ้น Q3 (ราว $405M หลังปิดดีล Claros) บริษัทมีเงินทุนรองรับแผนเปลี่ยนผ่านได้ แม้อัตราการขาดทุนยังสูงอยู่",
+               "headline":  "ดีล X-FAB และงบ Q3 ฟื้นหนุนพื้นฐาน แต่กราฟยังอยู่ในขาลง",
                "news":  [
-                            "วันที่ 3 พ.ย. 2026 Navitas รายงานรายได้ Q3 2026 ที่ $14.0 ล้าน (+33% QoQ, +38% YoY) อัตรากำไรขั้นต้น Non-GAAP 40.0% เงินสด $531.5 ล้าน คาดการณ์รายได้ Q4 ที่ $16.0 ล้าน (±$0.5 ล้าน) และปิดดีลซื้อกิจการ Claros แล้วเสร็จ",
-                            "วันที่ 4 พ.ย. 2026 หลังงบ Q3 Rosenblatt ปรับคำแนะนำ NVTS จาก Neutral เป็น Buy (เป้าหมาย $13) ขณะที่ Needham คงคำแนะนำ Buy แต่ปรับลดเป้าหมายจาก $21 เหลือ $15 สะท้อนมุมมองมูลค่าหุ้นที่ยังต่างกัน",
-                            "วันที่ 12 พ.ย. 2026 Navitas ยื่นฟ้องละเมิดสิทธิบัตรครั้งที่สองต่อ Renesas Electronics ในศาลรัฐเท็กซัส รวม 6 ข้อกล่าวหา เกี่ยวกับชิป 650V SuperGaN และ 100V REXGaN รุ่นใหม่ของ Renesas",
-                            "แบบฟอร์ม 8-K วันที่ 27 พ.ย. 2026 เปิดเผยว่าเมื่อ 20 พ.ย. Navitas ทำสัญญาซื้อพอร์ตสิทธิบัตรหน่วยความจำแฟลชจากกลุ่ม Longitude มูลค่าจ่ายล่วงหน้า $5 ล้าน (พร้อมเงื่อนไขเพิ่ม $5 ล้านและส่วนแบ่งค่าลิขสิทธิ์ 1.5%) เพื่อเสริมอำนาจต่อรองด้านทรัพย์สินทางปัญญา"
+                            "วันที่ 15 ธันวาคม 2026 Navitas และ X-FAB ขยายความร่วมมือระยะยาวถึงปี 2035 โดย Navitas จะร่วมลงทุนจ่ายล่วงหน้าสูงสุด $100M ถึงปี 2028 เพื่อขยายกำลังการผลิต SiC ที่โรงงาน Lubbock รัฐเท็กซัส สู่เป้าหมาย 14,000 เวเฟอร์ต่อเดือนภายในปี 2030",
+                            "เดือนธันวาคม 2026 ศาลรัฐบาลกลางรัฐเดลาแวร์สั่งระงับคดีละเมิดสิทธิบัตรที่ Wolfspeed ฟ้อง Navitas ชั่วคราว หลัง USPTO อนุมัติคำขอทบทวนสิทธิบัตรใหม่ทั้ง 5 ฉบับที่เกี่ยวข้อง",
+                            "วันที่ 3 พฤศจิกายน 2026 Navitas รายงานรายได้ Q3 2026 ที่ $14.0M (+38% YoY) และคาดการณ์ Q4 ที่ $16.0M ± $0.5M (+119% YoY ที่ค่ากลาง) โดยคาดว่าโครงสร้างพื้นฐาน AI จะเกิน 40% ของยอดขายภายในสิ้นปี",
+                            "นักวิเคราะห์เสียงแตกในเดือนพฤศจิกายน–ธันวาคม: Craig-Hallum และ Rosenblatt ปรับขึ้นเป็น Buy (เป้า $13) แต่ Needham ลดเป้า Buy เหลือ $12, Susquehanna เริ่มให้คำแนะนำ Hold ($7) วันที่ 16 ธันวาคม และ Jefferies ลดเป้า Hold เหลือ $8 วันที่ 18 ธันวาคม"
                         ],
-               "opportunity":  "หากผู้ให้บริการคลาวด์รายใหญ่หันมาใช้ตู้แร็กไฟ 800V DC เป็นมาตรฐานสำหรับโรงงาน AI บนแพลตฟอร์ม NVIDIA MGX Navitas จะเป็นผู้ได้ประโยชน์โดยตรงในฐานะผู้เล่นเฉพาะทาง การผสานชิป GaN, SiC และเทคโนโลยี IVR จาก Claros ช่วยจัดการพลังงานตั้งแต่โครงข่ายไฟฟ้าจนถึง GPU ลดปริมาณสายทองแดงและการสูญเสียพลังงาน เงินสดในมือ $531.5 ล้านช่วยให้บริษัทวิจัยและพัฒนาต่อได้ถึงช่วงเร่งผลิตปี 2027–2028 ด้านเทคนิค หากราคายืนเหนือแนวรับ $5.83–$5.94 และกลับไปยืนเหนือเส้นกลาง Bollinger ที่ $7.60 ได้ จะเป็นสัญญาณตั้งฐานแรก",
-               "opportunityCheck":  "คะแนนสัดส่วนรายได้ AI บนหน้าเพจดูต่ำเกินไปเมื่อเทียบกับข้อมูลล่าสุด หลังถอนตัวจากตลาดชาร์จเจอร์มือถือ รายได้กลุ่มกำลังไฟสูงใน Q3 2026 โตกว่า 50% จากไตรมาสก่อน และโครงสร้างพื้นฐาน AI กำลังจะเกิน 40% ของยอดขายสิ้นปี 2026 จึงควรปรับคะแนนส่วนนี้ขึ้น ส่วนคะแนนการเติบโตตลาดและโอกาสต่อยอดเหมาะสมแล้วตามเทรนด์ 800V DC และดีล Claros ขณะที่ตำแหน่งตลาดและอำนาจต่อรองควรคงไว้ระดับต่ำไปก่อน เพราะฐานรายได้ยังเล็กเพียง $14 ล้านต่อไตรมาส และต้องแข่งกับยักษ์ใหญ่อย่าง Renesas",
+               "opportunity":  "สำหรับนักลงทุนระยะยาวในโครงสร้างพื้นฐาน AI Navitas กำลังเปลี่ยนผ่านจากผู้ขายชิปหัวชาร์จรายย่อยไปสู่แพลตฟอร์มพลังงานแบบ grid-to-GPU ในจังหวะที่ไฮเปอร์สเกลเลอร์เตรียมขยับสู่แร็ก 800V DC เพื่อแก้คอขวดด้านทองแดงและความร้อน การผสาน GaNFast, GeneSiC และเทคโนโลยีจ่ายไฟแนวตั้งของ Claros ช่วยขยายตลาดเป้าหมาย ส่วนกำลังการผลิตในสหรัฐฯ กับ X-FAB ช่วยลดความเสี่ยงซัพพลายเชน การฟื้นตัวของรายได้ Q3 และการพักคดี Wolfspeed เปิดพื้นที่ให้บริษัทเร่งพิสูจน์การเติบโตใน 2–3 ปีข้างหน้า",
+               "opportunityCheck":  "คะแนนสัดส่วนรายได้ AI บนหน้าเพจดูต่ำเกินไปอย่างชัดเจนและควรปรับขึ้น เนื่องจาก Navitas ได้ถอนตัวออกจากตลาดหัวชาร์จมือถือมาร์จิ้นต่ำเป็นส่วนใหญ่แล้ว และผู้บริหารคาดว่า AI ดาต้าเซ็นเตอร์รวมกับโครงข่ายพลังงานจะมีสัดส่วนเกิน 40% ของยอดขายภายในสิ้นปี 2026 ทำให้ประมาณการเดิมที่อิงมือถือล้าสมัยไปแล้ว ด้านการเติบโตของตลาดและโอกาสต่อยอด (optionality) ถือว่าแข็งแกร่งจากดีล Claros และความร่วมมือระบบไฟ 800V DC ส่วนตำแหน่งในตลาดและอำนาจต่อรองควรให้ไว้ระดับปานกลางถึงระมัดระวังเพราะรายได้ยังเล็ก คู่แข่งมีขนาดใหญ่กว่ามาก และคดีสิทธิบัตรเป็นเพียงการพักคดีชั่วคราว",
                "pros":  [
-                            "รายได้ Q3 2026 แตะ $14.0 ล้าน (+33% QoQ, +38% YoY) พร้อมคาดการณ์ Q4 ที่ $16.0 ล้าน สะท้อนการกลับมาเติบโตหลังทิ้งตลาดชาร์จเจอร์มือถือมาร์จิ้นต่ำ",
-                            "สัดส่วนรายได้โครงสร้างพื้นฐาน AI กำลังเร่งขึ้นเกิน 40% ภายในสิ้นปี 2026 หนุนด้วยความร่วมมือบอร์ดพลังงาน 800V บนแพลตฟอร์ม NVIDIA MGX",
-                            "การปิดดีลซื้อ Claros เพิ่มเทคโนโลยี Integrated Voltage Regulator (IVR) ทำให้พอร์ตพลังงาน AI ครบวงจรตั้งแต่โครงข่ายไฟฟ้าถึงตัวชิป",
-                            "ฐานะเงินสดแข็งแกร่งถึง $531.5 ล้าน ณ สิ้นไตรมาส 3 ช่วยให้มีสภาพคล่องรองรับการวิจัยและผลขาดทุนได้อีกหลายปี"
+                            "รายได้ Q3 2026 ฟื้นตัว 38% YoY สู่ $14.0M และคาด Q4 แตะ $16.0M (+119% YoY ที่ค่ากลาง)",
+                            "ดีล X-FAB วันที่ 15 ธันวาคม ทุ่มสูงสุด $100M เพื่อล็อกกำลังการผลิตเวเฟอร์ SiC ในสหรัฐฯ ถึงปี 2035",
+                            "ศาลเดลาแวร์สั่งพักคดีสิทธิบัตรของ Wolfspeed ในเดือนธันวาคม หลัง USPTO รับคำขอทบทวนครบทั้ง 5 ฉบับ",
+                            "เงินสดสุทธิราว $405M หลังปิดดีล Claros เพียงพอรองรับการวิจัย AI และเงินมัดจำกำลังการผลิตระยะสั้น",
+                            "ความร่วมมือบอร์ดจ่ายไฟ 800V DC กับ NVIDIA วางตำแหน่งให้ Navitas พร้อมรับยุคแร็ก AI รุ่นถัดไป"
                         ],
                "risks":  [
-                             "การขาดทุนสุทธิ GAAP ที่ยังสูง ($37.1 ล้านใน Q3 2026) และค่าใช้จ่ายดำเนินงาน Non-GAAP ที่เพิ่มเป็น ~$25.0 ล้านใน Q4 ยืดระยะเวลาการทำกำไร",
-                             "หากผู้ให้บริการศูนย์ข้อมูลปรับใช้ระบบไฟ 800V DC ช้ากว่าคาด การเร่งยอดขายเชิงพาณิชย์อาจเลื่อนออกไปหลังปี 2027",
-                             "การแข่งขันที่รุนแรงและคดีความด้านสิทธิบัตรกับคู่แข่งรายใหญ่อย่าง Renesas อาจกดดันอัตรากำไรและเพิ่มภาระค่าใช้จ่ายทางกฎหมาย",
-                             "ประวัติการออกหุ้นเพิ่มทุนและการขายหุ้นของผู้บริหารยังคงกดดันความเชื่อมั่นและสร้างความเสี่ยง Dilution หากยังเผาผลาญเงินสดต่อเนื่อง"
+                             "อัตราการเผาเงินสดยังสูง โดยค่าใช้จ่ายดำเนินงาน non-GAAP ไตรมาสละ $25M สูงกว่ารายได้ $16.0M",
+                             "ความเสี่ยงจากการเพิ่มทุนเพิ่มและไดลูทผู้ถือหุ้น หากต้องระดมทุนเพิ่มหลังปี 2028",
+                             "ผลคำตัดสินจาก USPTO เมื่อการทบทวนสิทธิบัตร SiC ทั้ง 5 ฉบับของ Wolfspeed เสร็จสิ้น",
+                             "การแข่งขันรุนแรงจากผู้ผลิตชิปพลังงาน GaN/SiC รายใหญ่ในการแย่งชิงออเดอร์จากไฮเปอร์สเกลเลอร์",
+                             "ความล่าช้าในการปรับใช้สถาปัตยกรรมไฟ 800V DC ในดาต้าเซ็นเตอร์ ซึ่งอาจทำให้รายได้เลื่อนออกไป"
                          ],
-               "summary":  "ณ วันที่ 10 ธ.ค. 2026 หุ้น Navitas Semiconductor (NVTS) ปิดที่ $6.90 ร่วงลงราว 80% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $34.17 และยังอยู่ในแนวโน้มขาลงต่ำกว่าเส้นค่าเฉลี่ยหลักทั้งหมด อย่างไรก็ตาม งบ Q3 2026 (3 พ.ย.) แสดงจุดเปลี่ยนเชิงพื้นฐานชัดเจน โดยรายได้โต 38% เทียบปีก่อนสู่ $14.0 ล้าน อัตรากำไรขั้นต้น Non-GAAP แตะ 40.0% ปิดดีล Claros สำเร็จ และมีเงินสดสูงถึง $531.5 ล้าน แม้ผลขาดทุน GAAP ($37.1 ล้าน) และคดีสิทธิบัตรกับ Renesas ยังกดดันราคาหุ้น แต่จุดแข็งระยะยาวด้านชิปพลังงาน AI ยังคงอยู่",
-               "technical":  "ณ วันที่ 10 ธ.ค. 2026 NVTS อยู่ในแนวโน้มขาลงชัดเจนที่ราคา $6.90 (-5.87% ในวันเดียว) อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA) ทั้งสามเส้น ได้แก่ EMA 50 ($8.81), EMA 100 ($10.33) และ EMA 200 ($11.19) ซึ่งเรียงตัวแบบขาลง ราคาปรับลดราว 80% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $34.17 และเคลื่อนไหวใกล้จุดต่ำสุดรอบปีที่ $5.83 ในกรอบ Bollinger Bands (20/2 — กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่ครึ่งล่างใต้เส้นกลางที่ $7.60 โดยมีกรอบล่าง $5.94 เป็นแนวรับใกล้เคียงกับ $5.83 ด้านโมเมนตัมยังอ่อนแอแต่เริ่มทรงตัว โดย RSI 14 (มาตรวัดแรงซื้อขาย 0–100 ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 41.97 ส่วน MACD (ตัวชี้วัดโมเมนตัมตามแนวโน้ม) ที่ -0.41 ขยับเหนือเส้นสัญญาณ -0.44 เล็กน้อยให้ค่าฮิสโตแกรม +0.03 ปริมาณซื้อขาย 10.17 ล้านหุ้น ต่ำกว่าค่าเฉลี่ย 20 วันที่ 12.10 ล้านหุ้นราว 16% บ่งชี้ว่ายังไม่มีแรงขายตื่นตระหนก แนวต้านสำคัญอยู่ที่ $7.60 และ $8.81"
+               "summary":  "Navitas Semiconductor (NVTS) ปิดวันที่ 24 ธันวาคม 2026 ที่ $7.09 ลดลง 79% จากจุดสูงสุด 52 สัปดาห์ที่ $34.17 และยังอยู่ต่ำกว่าเส้นค่าเฉลี่ยสำคัญ อย่างไรก็ตาม พื้นฐานเริ่มฟื้นตัว โดยรายได้ Q3 2026 โต 38% YoY เป็น $14.0M และคาด Q4 โต 119% YoY ขณะที่ธุรกิจโครงสร้างพื้นฐาน AI กำลังจะเกิน 40% ของยอดขาย ดีลขยายโรงงาน SiC ในเท็กซัสกับ X-FAB (สูงสุด $100M) และการพักคดีสิทธิบัตร Wolfspeed ช่วยหนุนธีมระยะยาว แต่การขาดทุนต่อเนื่องและการไดลูทหุ้นยังกดดันความเชื่อมั่น",
+               "technical":  "ณ วันที่ 24 ธันวาคม 2026 NVTS ปิดทรงตัวที่ $7.09 ภายใต้แนวโน้มขาลงที่ชัดเจน ราคาอยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA — เส้นวัดแนวโน้มราคา) เรียงตัวแบบขาลงครบทั้ง 3 เส้น ได้แก่ EMA 50 ที่ $8.29, EMA 100 ที่ $9.77 และ EMA 200 ที่ $10.80 โดยต่ำกว่า EMA 50 ราว 14.5% และต่ำกว่า EMA 200 ถึง 34.4% ด้านโมเมนตัมเริ่มเห็นการชะลอตัวมากกว่าการกลับตัว เส้น MACD (เครื่องมือดูแรงส่งและการตัดกันของค่าเฉลี่ย) ยังติดลบที่ -0.25 แต่อยู่เหนือเส้น signal ที่ -0.32 เล็กน้อย ทำให้ฮิสโตแกรมเป็นบวกบางๆ ที่ +0.06 สะท้อนแรงขายที่เบาลง ค่า RSI 14 (ดัชนีโมเมนตัม 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 45.06 เป็นกลางแต่ยังต่ำกว่าระดับ 50 ในกรอบ Bollinger Bands (กรอบความผันผวน 20 วัน ระหว่าง $6.29–$8.60) ราคาอยู่ครึ่งล่างใต้เส้นกลางที่ $7.45 และเกาะใกล้จุดต่ำสุดในกรอบ 52 สัปดาห์ ($5.83–$34.17) โดยมีแนวรับสำคัญที่ $5.83 และแนวต้านที่ $7.45 และ $8.29–$8.60 ปริมาณซื้อขาย 4.33M หุ้น ต่ำกว่าครึ่งของค่าเฉลี่ย 20 วัน (9.51M) บ่งชี้แรงหนุนยังอ่อนแอ"
            },
     "sources":  [
                     {
+                        "date":  "2026-12-15",
+                        "publisher":  "X-FAB Silicon Foundries",
+                        "title":  "X-FAB and Navitas Semiconductor Expand Strategic Partnership for U.S. SiC Manufacturing in Lubbock, Texas",
+                        "url":  "https://www.xfab.com"
+                    },
+                    {
                         "date":  "2026-11-03",
-                        "publisher":  "Navitas Semiconductor Investor Relations",
-                        "title":  "Navitas Semiconductor Quarterly Results (Q3 2026)",
-                        "url":  "https://ir.navitassemi.com/financial-information/quarterly-results"
+                        "publisher":  "Navitas Semiconductor IR",
+                        "title":  "Navitas Semiconductor Announces Third Quarter 2026 Financial Results",
+                        "url":  "https://www.navitassemi.com"
                     },
                     {
-                        "date":  "2026-11-23",
+                        "date":  "2026-12-18",
+                        "publisher":  "Stock Analysis",
+                        "title":  "Navitas Semiconductor (NVTS) Stock Analyst Ratings \u0026 Price Targets",
+                        "url":  "https://stockanalysis.com/stocks/nvts/ratings/"
+                    },
+                    {
+                        "date":  "2026-11-03",
                         "publisher":  "Semiconductor Today",
-                        "title":  "Navitas Q3 2026 Financial Results and Claros Acquisition Coverage",
-                        "url":  "https://www.semiconductor-today.com/news/2026/nov/navitas-231126.htm"
+                        "title":  "Navitas Q3 2026 Results and Q4 Guidance",
+                        "url":  "https://www.semiconductor-today.com"
                     },
                     {
-                        "date":  "2026-11-12",
-                        "publisher":  "Navitas Semiconductor",
-                        "title":  "Navitas Files Patent Infringement Lawsuit Against Newly Announced Renesas GaN Products",
-                        "url":  "https://navitassemi.com/navitas-files-patent-infringement-lawsuit-against-newly-announced-renesas-gan-products/"
-                    },
-                    {
-                        "date":  "2026-11-27",
-                        "publisher":  "U.S. Securities and Exchange Commission (EDGAR)",
-                        "title":  "Navitas Semiconductor Corp. Filings (Q3 2026 Form 10-Q \u0026 Nov 27, 2026 Form 8-K)",
-                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0001821769"
-                    },
-                    {
-                        "date":  "2026-10-15",
-                        "publisher":  "Navitas Semiconductor",
-                        "title":  "Navitas AI Data Center 800V Power Solutions",
-                        "url":  "https://navitassemi.com/ai-data-center/"
+                        "date":  "2026-08-01",
+                        "publisher":  "U.S. SEC",
+                        "title":  "Navitas Semiconductor FY2025 Form 10-K and 2026 Filings",
+                        "url":  "https://www.sec.gov"
                     }
                 ],
     "revenueMix":  {
-                       "fiscalYear":  "TTM Sep 2026",
+                       "fiscalYear":  "FY2026 exit run-rate (per Q3 2026 disclosure)",
                        "segments":  [
                                         {
                                             "ai":  "ai",
-                                            "name":  "AI Data Centers \u0026 AI Infrastructure",
-                                            "name_th":  "ศูนย์ข้อมูล AI และโครงสร้างพื้นฐานพลังงาน AI",
-                                            "pct":  35
+                                            "name":  "AI data center \u0026 grid infrastructure",
+                                            "name_th":  "โครงสร้างพื้นฐาน AI ดาต้าเซ็นเตอร์และกริด",
+                                            "pct":  40
                                         },
                                         {
                                             "ai":  "partly",
-                                            "name":  "Grid, Energy \u0026 Industrial Electrification",
-                                            "name_th":  "ระบบโครงข่ายไฟฟ้า พลังงาน และอุตสาหกรรม",
-                                            "pct":  35
-                                        },
-                                        {
-                                            "ai":  "partly",
-                                            "name":  "Performance Computing, EV \u0026 Other",
-                                            "name_th":  "คอมพิวเตอร์สมรรถนะสูง ยานยนต์ไฟฟ้า และอื่นๆ",
-                                            "pct":  15
+                                            "name":  "Industrial, EV \u0026 performance computing",
+                                            "name_th":  "อุตสาหกรรม ยานยนต์ไฟฟ้า และคอมพิวเตอร์ประสิทธิภาพสูง",
+                                            "pct":  45
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Mobile \u0026 Consumer Chargers (Legacy)",
-                                            "name_th":  "ชาร์จเจอร์มือถือและสินค้าอุปโภคบริโภค (ธุรกิจเดิม)",
+                                            "name":  "Mobile \u0026 consumer chargers (exiting)",
+                                            "name_th":  "ที่ชาร์จมือถือและสินค้าผู้บริโภค (กำลังทยอยถอนตัว)",
                                             "pct":  15
                                         }
                                     ],
-                       "source":  "https://ir.navitassemi.com/financial-information/quarterly-results"
+                       "source":  "https://www.navitassemi.com"
                    }
 }

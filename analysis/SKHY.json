@@ -2,42 +2,44 @@
     "ticker":  "SKHY",
     "name":  "SK hynix",
     "symbol":  "NASDAQ:SKHY",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:09:52Z",
+    "generatedAt":  "2026-12-25T15:19:04Z",
     "costUsd":  null,
+    "durationSec":  72,
+    "tokens":  null,
     "stance":  "bearish",
-    "thesis":  "intact",
+    "thesis":  "watch",
     "indicators":  {
                        "symbol":  "NASDAQ:SKHY",
                        "yahoo":  "SKHY",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:06:53Z",
-                       "price":  124.62,
-                       "open":  130.5,
-                       "high":  133.65,
-                       "low":  124.46,
-                       "volume":  16425700,
-                       "avgVolume20":  20721505,
-                       "changePct":  -6.85,
-                       "historyDays":  108,
-                       "ema50":  138.62,
-                       "ema100":  152.63,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:17:54Z",
+                       "price":  124.43,
+                       "open":  125.59,
+                       "high":  127.6,
+                       "low":  123.4,
+                       "volume":  6930200,
+                       "avgVolume20":  16860175,
+                       "changePct":  -2.4,
+                       "historyDays":  118,
+                       "ema50":  135.02,
+                       "ema100":  148.11,
                        "ema200":  null,
                        "bb":  {
-                                  "upper":  143.12,
-                                  "middle":  125.14,
-                                  "lower":  107.16
+                                  "upper":  139.53,
+                                  "middle":  128.62,
+                                  "lower":  117.71
                               },
                        "macd":  {
-                                    "macd":  -2.94,
-                                    "signal":  -4.77,
-                                    "hist":  1.83
+                                    "macd":  -1.5,
+                                    "signal":  -2,
+                                    "hist":  0.49
                                 },
-                       "rsi14":  46.38,
+                       "rsi14":  46.77,
                        "high52w":  199.87,
                        "low52w":  101.91,
                        "spark":  [
@@ -472,6 +474,46 @@
                                      [
                                          "2026-12-10",
                                          124.62
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         128.85
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         124.14
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         117.46
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         128.35
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         136.82
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         132.26
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         131.37
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         125.34
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         127.49
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         124.43
                                      ]
                                  ],
                        "sparkEma50":  [
@@ -582,76 +624,90 @@
                                           139.89,
                                           139.41,
                                           139.19,
-                                          138.62
+                                          138.62,
+                                          138.23,
+                                          137.68,
+                                          136.89,
+                                          136.55,
+                                          136.56,
+                                          136.4,
+                                          136.2,
+                                          135.77,
+                                          135.45,
+                                          135.02
                                       ]
                    },
     "en":  {
-               "caution":  "Long-term holders should separate HBM strength from legal and geopolitical noise, yet neither risk is trivial. The November 14, 2026 antitrust ruling opens a multi-year discovery process that can weigh on U.S. ADR sentiment. Meanwhile, Washington\u0027s equipment curbs on Dalian already derailed Solidigm\u0027s $45B New York fab on December 3, 2026, showing how export controls can disrupt capital plans. Watch Samsung\u0027s HBM4 yield ramp and 2027 NAND price declines closely, as both could test margins if cloud spending pauses.",
+               "caution":  "Avoid chasing rebounds until SKHY reclaims EMA 50 ($135.02) on stronger volume than the thin 6.93M shares seen on Dec 24, 2026. Key risks include U.S. export-control friction on servicing Wuxi and Dalian fabs, discovery in the U.S. DRAM antitrust suit, and potential cyclicality after an 80% operating margin in Q3 2026. Also monitor whether the twin $10 billion AI fund commitments dilute focus on core manufacturing returns.",
                "cons":  [
-                            "Solidigm canceled its $45B New York NAND fab plan on December 3, 2026, amid U.S. export-control friction over its Dalian, China plant.",
-                            "A U.S. judge refused to dismiss a DRAM price-fixing class-action suit on November 14, 2026, sparking securities-law probes into SKHY.",
-                            "Samsung\u0027s HBM4 ramp trimmed SK hynix\u0027s overall HBM revenue share toward roughly 44% in late 2026.",
-                            "TrendForce projected on November 19, 2026, that NAND flash prices will fall in 2027 due to weaker Chinese cloud orders."
+                            "Stock sits 37.7% below its $199.87 post-listing peak, below both EMA 50 ($135.02) and EMA 100 ($148.11).",
+                            "U.S. Export Controls Modernization Act (Dec 2026) adds equipment-servicing hurdles for China fabs in Wuxi and Dalian.",
+                            "U.S. judge refused to dismiss a DRAM antitrust class-action lawsuit (Nov 2026), advancing it to discovery.",
+                            "Global HBM revenue share narrowed from ~58% in Q1 2026 to ~44% in Q3 2026 as Samsung ramped supply.",
+                            "Reports in Dec 2026 flagged Chinese tech buyers seeking to renegotiate long-term memory volumes."
                         ],
-               "fundamental":  "SK hynix\u0027s fundamentals remain extraordinary. On October 28, 2026, it reported Q3 2026 revenue of KRW 104.62 trillion (+328% YoY) and operating profit of KRW 83.33 trillion—an 80% operating margin—powered by surging DRAM prices, server DDR5 growth, and initial HBM4 mass production. Management expects HBM4 to overtake HBM3E in Q4 2026, backed by roughly 70% of NVIDIA\u0027s Vera Rubin HBM4 allocation and long-term agreements locking in over half of 2027–2028 capacity. A KRW 100 trillion FY2026 shareholder return plan further supports value. While canceling Solidigm\u0027s $45B New York NAND project and softer 2027 NAND forecasts weigh on the smaller flash division, the core AI memory oligopoly remains intact.",
-               "headline":  "Record HBM4 profits clash with antitrust ruling and NY fab cancellation",
+               "fundamental":  "SK hynix is the core memory supplier for AI accelerators, anchored by HBM3E/HBM4 leadership and high-capacity server DDR5 alongside enterprise SSDs via Solidigm. In Q3 2026 (reported Oct 28, 2026), revenue topped KRW 100 trillion in a single quarter for the first time at KRW 104.62 trillion (+32% QoQ, +328% YoY), exceeding all of FY2025 (KRW 97.15 trillion). Operating profit hit KRW 83.33 trillion—an unprecedented 80% operating margin—though net profit fell 58% QoQ to KRW 39.78 trillion on FX and investment-valuation losses. DRAM drove roughly 75% of Q3 2026 revenue as ASPs jumped in the high-20% range and HBM4 began ramping; NAND accounted for ~24% on higher enterprise SSD pricing. Multi-year customer lock-ins now extend toward seven years, though Samsung\u0027s HBM ramp narrowed SK hynix\u0027s market share in Q3 2026.",
+               "headline":  "Record Q3 AI margins clash with Dec export, legal and chart pressure",
                "news":  [
-                            "On December 11, 2026, The Korea Herald reported SK hynix\u0027s board approved a legacy memory packaging and testing plant in Malaysia targeting 2028 production, diversifying conventional back-end operations away from China while keeping HBM in Korea and the U.S.",
-                            "On December 9, 2026, RBC Capital reiterated its Outperform rating and $200 price target on SKHY, underscoring continued analyst conviction in AI memory demand despite the ADR\u0027s pullback.",
-                            "On December 3, 2026, U.S. subsidiary Solidigm terminated its land option for a $45B New York NAND fab after Washington withheld export clearances for equipment bound for SK hynix\u0027s Dalian, China facility alongside softer NAND pricing.",
-                            "On November 19, 2026, TrendForce forecast NAND flash prices to decline in 2027 as Chinese cloud provider order cuts outweigh North American demand, contrasting with tighter DRAM and HBM supply.",
-                            "On November 14, 2026, U.S. District Judge Noël Wise denied a motion to dismiss the DRAM price-fixing class-action suit against SK hynix, Samsung, and Micron, advancing discovery and prompting U.S. investor-rights probes."
+                            "Dec 24, 2026: SK hynix filed to commit $10 billion (KRW 13.4 trillion) in cash during 2027 to an externally managed AI and semiconductor fund, paid quarterly starting January. Combined with its $10 billion U.S. HYAICO venture, AI fund commitments reach $20 billion, while management kept its 2025–2027 shareholder return policy (≥50% FCF) intact.",
+                            "Dec 2026: U.S. Congress passed the Export Controls Modernization Act of 2026 (including MATCH, AI Overwatch and Chip Security Acts), keeping an exemption for existing foreign-owned China fabs while tightening licensing for servicing and maintaining equipment there.",
+                            "Dec 2026: Reports indicated SK hynix and Samsung extended maximum long-term memory supply agreements from five to seven years (through 2033–2034) as cloud giants lock in AI capacity; meanwhile, separate reports flagged Chinese buyers seeking to trim committed volumes.",
+                            "Mid-Dec 2026: At IEDM 2026 in San Francisco, SK hynix showcased its HBM STCO integrated AI memory platform and 176-layer 4D Ferroelectric NAND (FeNAND) research.",
+                            "Mid-Nov 2026: A U.S. federal judge in California denied a motion to dismiss the Garciaguirre v. Samsung DRAM antitrust class action against SK hynix, Samsung and Micron, allowing claims of coordinated supply cuts to proceed into discovery."
                         ],
-               "opportunity":  "For patient AI-infrastructure investors, the disconnect between SKHY\u0027s 37.6% pullback from its $199.87 post-IPO high and its 80% Q3 2026 operating margin is notable. HBM4 is ramping into NVIDIA\u0027s Vera Rubin cycle with over half of 2027–2028 supply contracted under long-term agreements, while the KRW 100 trillion FY2026 capital-return program provides a substantial cushion. Monitoring whether price stabilizes above the $107.16 lower Bollinger Band or reclaims the $138.62 EMA 50 can help gauge when legal and macro selling fades.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores are broadly on target but warrant one modest downward adjustment. Revenue exposure, market growth, and bottleneck power remain well supported by Q3 2026\u0027s 80% operating margin, HBM4 mass production, and multi-year supply agreements covering over half of 2027–2028 capacity. However, market position should be trimmed slightly as Samsung\u0027s aggressive HBM4 qualification and 1c DRAM expansion narrowed SK hynix\u0027s overall HBM revenue share toward roughly 44%. Optionality stays appropriately conservative after Solidigm scrapped its $45B New York NAND expansion.",
+               "opportunity":  "Long-term holders benefit from scarce advanced memory capacity locked under up to seven-year agreements as HBM4 scales for next-generation AI accelerators. SK hynix\u0027s Q3 2026 earnings power funds both fab expansion and its shareholder-return policy without stretching the balance sheet. If selling pressure cools near the Bollinger lower band ($117.71) and Q4 results confirm intact HBM4 pricing, the current pullback may reflect macro and regulatory noise rather than broken demand.",
+               "opportunityCheck":  "The page\u0027s AI-opportunity profile is broadly fair, though two dimensions deserve adjustment. AI revenue exposure looks slightly understated after Q3 2026 revenue reached KRW 104.62 trillion—above all of FY2025—with AI-linked DRAM and enterprise SSDs dominating margins. Conversely, position and bottleneck pricing power warrant a modest trim: SK hynix\u0027s global HBM revenue share narrowed from ~58% in Q1 2026 to ~44% in Q3 2026 as Samsung ramped supply, and peak 80% margins invite antitrust scrutiny and customer pushback. Optionality remains appropriately restrained given the passive, externally managed $10 billion fund announced Dec 24, 2026.",
                "pros":  [
-                            "Q3 2026 revenue hit a record KRW 104.62 trillion (+328% YoY) with an 80% operating margin on October 28, 2026.",
-                            "Full-scale HBM4 mass production began in Q3 2026, with SK hynix securing roughly 70% of NVIDIA\u0027s Vera Rubin HBM4 allocation.",
-                            "Long-term supply agreements already cover over half of projected 2027–2028 production capacity, alongside a KRW 100 trillion FY2026 shareholder return program.",
-                            "Board approval of a Malaysian packaging plant reported on December 11, 2026, diversifies conventional back-end operations away from China."
+                            "Q3 2026 revenue hit a record KRW 104.62 trillion (+328% YoY) with an 80% operating margin (KRW 83.33 trillion).",
+                            "Long-term memory supply agreements extended up to seven years (through 2033–2034), securing AI demand visibility.",
+                            "Board reaffirmed its 2025–2027 shareholder return target of at least 50% of free cash flow alongside the Dec 24 fund filing.",
+                            "HBM4 commercial ramp and server DDR5 strength pushed DRAM average selling prices up in the high-20% range QoQ.",
+                            "MACD histogram turned slightly positive (+0.49), signaling near-term selling momentum is easing above $117.71 support."
                         ],
                "risks":  [
-                             "Escalating U.S.-China semiconductor export controls restricting upgrades at SK hynix\u0027s Dalian and Wuxi fabs.",
-                             "Multi-year legal and financial overhang from the U.S. DRAM antitrust class-action lawsuit entering discovery.",
-                             "Faster-than-expected HBM4 market-share gains by Samsung Electronics or Micron pressuring future pricing.",
-                             "Cyclical NAND flash oversupply and potential cloud capex digestion weighing on non-HBM revenue in 2027."
+                             "Memory cyclicality: peak 80% operating margins could compress quickly if AI hyperscaler capex slows or industry supply catches up.",
+                             "Regulatory and legal drag from U.S. export-control servicing limits in China and the advancing DRAM antitrust lawsuit.",
+                             "Competitive pressure as Samsung and Micron expand HBM4 output and compete for NVIDIA Rubin allocations.",
+                             "Capital-allocation risk from committing $20 billion combined across HYAICO and an externally managed public-tech AI fund."
                          ],
-               "summary":  "SK hynix\u0027s NASDAQ ADR (SKHY) dropped 6.85% on December 10, 2026, to $124.62—37.6% below its $199.87 post-IPO peak—pressured by a November 14 U.S. DRAM antitrust ruling, Solidigm\u0027s December 3 cancellation of its $45B New York NAND fab, and softer 2027 NAND forecasts. Yet core AI fundamentals remain intact: Q3 2026 revenue topped KRW 104.62 trillion with an 80% operating margin as HBM4 mass production ramped for NVIDIA\u0027s Vera Rubin platform. Near-term technicals stay bearish, but the long-term HBM oligopoly moat holds.",
-               "technical":  "Because SKHY listed on NASDAQ on July 10, 2026, it has only 108 trading days of history, so the long-term EMA 200 (200-day exponential moving average) is unavailable. Within its available history, the trend is bearish: at $124.62 on December 10, 2026 (-6.85%), price trades below both EMA 50 ($138.62) and EMA 100 ($152.63), with EMA 50 stacked below EMA 100. SKHY sits in the lower quarter of its $101.91–$199.87 post-IPO range. Momentum is mixed rather than capitulating. MACD (12/26/9, a trend-momentum gauge) remains negative at -2.94, yet above its -4.77 signal line with a +1.83 histogram, showing downward pressure had been easing prior to December 10. RSI 14 (a 0–100 momentum gauge; under 30 is oversold) sits neutrally at 46.38. In Bollinger Bands (20/2, a 20-day volatility channel), price slipped just below the $125.14 middle band; key support lies near the $107.16 lower band and $101.91 low, with resistance at $138.62 and $143.12. Volume of 16.43M was 21% below the 20.72M 20-day average, showing limited panic selling."
+               "summary":  "SK hynix (SKHY) closed at $124.43 on Dec 24, 2026, down 2.4% on thin holiday volume and 37.7% below its $199.87 post-listing peak. Fundamentals remain extraordinary: Q3 2026 revenue hit KRW 104.62 trillion (+328% YoY) with an 80% operating margin, while Dec 24 brought a $10 billion external AI fund pledge. However, U.S. export-control legislation, a DRAM antitrust lawsuit moving to discovery, and Samsung narrowing SK hynix\u0027s HBM share keep the chart bearish and the moat thesis on watch.",
+               "technical":  "SKHY is a relatively new U.S. listing (Nasdaq ADRs launched July 10, 2026), with only 118 trading days of price history—so EMA 200 (the 200-day exponential moving average) is not yet available, and long-term trend calls should stay cautious. Within its available history, the posture is bearish. At $124.43 on Dec 24, 2026 (-2.4%), price sits below both EMA 50 ($135.02) and EMA 100 ($148.11), with the shorter average below the longer one. In Bollinger Bands (20-day volatility envelope), SKHY trades in the lower half between the lower band ($117.71) and middle band ($128.62), sitting roughly 22% above its post-listing low ($101.91) and 38% below its high ($199.87). Momentum shows early stabilization: MACD (trend-momentum gauge) remains negative at -1.5 but crossed above its signal line (-2.0), leaving a +0.49 histogram. RSI 14 (0–100 momentum gauge; under 30 is oversold) is neutral at 46.77. Volume of 6.93M shares was just 41% of the 20-day average (16.86M), reflecting light holiday trading rather than conviction selling."
            },
     "th":  {
-               "caution":  "นักลงทุนระยะยาวควรแยกความแข็งแกร่งของ HBM ออกจากปัจจัยรบกวนด้านกฎหมายและภูมิรัฐศาสตร์ แต่ไม่ควรมองข้ามทั้งสองประเด็น คำสั่งศาลสหรัฐฯ วันที่ 14 พ.ย. 2026 เปิดทางสู่กระบวนการไต่สวนที่อาจกดดันบรรยากาศหุ้น ADR ยาวนานหลายปี ขณะที่มาตรการคุมส่งออกต่อโรงงานต้าเหลียนทำให้ Solidigm ต้องยกเลิกแผนโรงงานนิวยอร์ก $45B เมื่อ 3 ธ.ค. 2026 สะท้อนผลกระทบเชิงโครงสร้างต่อแผนลงทุน ควรติดตามการเร่งผลิต HBM4 ของ Samsung และราคา NAND ปี 2027 อย่างใกล้ชิด",
+               "caution":  "หลีกเลี่ยงการไล่ราคาดีดกลับจนกว่า SKHY จะกลับมายืนเหนือ EMA 50 ($135.02) พร้อมปริมาณซื้อขายที่สูงกว่า 6.93M หุ้นในช่วงวันหยุด 24 ธ.ค. 2026 ความเสี่ยงหลักคือข้อจำกัดการซ่อมบำรุงเครื่องจักรโรงงานในจีน (Wuxi/Dalian) จากกฎหมายสหรัฐฯ คดีผูกขาด DRAM ที่เข้าสู่ขั้นไต่สวนหลักฐาน และความผันผวนตามวัฏจักรหลังอัตรากำไร Q3 2026 พุ่งถึง 80% รวมถึงต้องติดตามว่าการลงเงินกองทุน AI ภายนอก $10 billion สองก้อนจะลดความคมชัดของผลตอบแทนธุรกิจหลักหรือไม่",
                "cons":  [
-                            "Solidigm ยกเลิกแผนสร้างโรงงาน NAND มูลค่า $45B ในนิวยอร์กเมื่อ 3 ธ.ค. 2026 หลังติดปัญหาใบอนุญาตส่งออกเครื่องจักรไปโรงงานต้าเหลียนในจีน",
-                            "ศาลสหรัฐฯ ไม่รับคำร้องยกฟ้องคดีฮั้วราคา DRAM เมื่อ 14 พ.ย. 2026 ส่งผลให้บริษัทกฎหมายหลายแห่งเริ่มสอบสวนเพื่อฟ้องร้องในนามผู้ถือหุ้น SKHY",
-                            "การเร่งผลิต HBM4 ของ Samsung ทำให้ส่วนแบ่งรายได้ HBM รวมของ SK hynix ลดลงสู่ราว 44% ในช่วงปลายปี 2026",
-                            "TrendForce คาดการณ์เมื่อ 19 พ.ย. 2026 ว่าราคา NAND Flash จะปรับลงในปี 2027 จากคำสั่งซื้อคลาวด์จีนที่ชะลอตัว"
+                            "ราคาหุ้นต่ำกว่าจุดสูงสุดหลังเข้าตลาด ($199.87) ถึง 37.7% และหลุดทั้ง EMA 50 ($135.02) และ EMA 100 ($148.11)",
+                            "กฎหมาย Export Controls Modernization Act ของสหรัฐฯ (ธ.ค. 2026) เพิ่มข้อจำกัดการซ่อมบำรุงเครื่องจักรในโรงงานจีน",
+                            "ศาลรัฐบาลกลางสหรัฐฯ ไม่ยกฟ้องคดีผูกขาด DRAM (พ.ย. 2026) ทำให้คดีเดินหน้าเข้าสู่ขั้นค้นหาพยานหลักฐาน",
+                            "ส่วนแบ่งรายได้ HBM ทั่วโลกลดลงจาก ~58% ใน Q1 2026 เหลือ ~44% ใน Q3 2026 หลัง Samsung เร่งกำลังผลิต",
+                            "มีรายงานในเดือน ธ.ค. 2026 ว่าลูกค้ารายใหญ่ในจีนพยายามเจรจาปรับลดปริมาณสัญญาระยะยาว"
                         ],
-               "fundamental":  "ปัจจัยพื้นฐานของ SK hynix ยังแข็งแกร่งมาก โดยเมื่อ 28 ต.ค. 2026 บริษัทรายงานรายได้ Q3 2026 สูงสุดเป็นประวัติการณ์ที่ KRW 104.62 ล้านล้าน (+328% YoY) และกำไรจากการดำเนินงาน KRW 83.33 ล้านล้าน คิดเป็นอัตรากำไรจากการดำเนินงานถึง 80% จากราคา DRAM ที่พุ่งขึ้น ยอดส่งมอบ Server DDR5 และการเริ่มผลิต HBM4 เชิงพาณิชย์ ซึ่งคาดว่าจะแซง HBM3E ใน Q4 2026 บริษัทยังได้สัดส่วนจัดสรร HBM4 ราว 70% สำหรับแพลตฟอร์ม Vera Rubin ของ NVIDIA มีสัญญาระยะยาวครอบคลุมกว่าครึ่งหนึ่งของกำลังผลิตปี 2027–2028 และประกาศแผนคืนผลตอบแทนผู้ถือหุ้นปี 2026 มูลค่า KRW 100 ล้านล้าน แม้การยกเลิกโรงงาน NAND ในนิวยอร์กจะกระทบธุรกิจแฟลช แต่จุดแข็งในตลาดผูกขาดน้อยรายของ HBM ยังไม่เปลี่ยน",
-               "headline":  "กำไร HBM4 ทำสถิติ แต่หุ้นถูกกดดันจากคดีผูกขาดและยกเลิกโรงงานนิวยอร์ก",
+               "fundamental":  "SK hynix เป็นผู้ผลิตหน่วยความจำหลักสำหรับชิปเร่ง AI โดยยืนหนึ่งด้าน HBM3E/HBM4 และ server DDR5 ควบคู่กับ enterprise SSD ผ่านบริษัทย่อย Solidigm ในไตรมาส 3 ปี 2026 (ประกาศ 28 ต.ค. 2026) รายได้ทะลุ KRW 100 trillion ต่อไตรมาสเป็นครั้งแรกที่ KRW 104.62 trillion (+32% QoQ, +328% YoY) สูงกว่ารายได้ทั้งปี FY2025 (KRW 97.15 trillion) กำไรจากการดำเนินงานพุ่งแตะ KRW 83.33 trillion หรืออัตรากำไรสูงเป็นประวัติการณ์ถึง 80% แม้กำไรสุทธิลดลง 58% QoQ เหลือ KRW 39.78 trillion จากขาดทุนอัตราแลกเปลี่ยนและการตีมูลค่าเงินลงทุน DRAM สร้างรายได้ราว 75% จากราคาขายเฉลี่ยที่พุ่งเกือบ 30% และเริ่มส่งมอบ HBM4 ขณะที่ NAND คิดเป็น ~24% จากราคา enterprise SSD ที่สูงขึ้น ทั้งนี้สัญญาซื้อขายระยะยาวถูกขยายเป็น 7 ปี แต่การเร่งเครื่องของ Samsung ทำให้ส่วนแบ่ง HBM ใน Q3 2026 แคบลง",
+               "headline":  "กำไร AI ไตรมาส 3 ทุบสถิติ แต่กราฟและปัจจัยกฎหมาย-ส่งออกกดดัน",
                "news":  [
-                            "11 ธ.ค. 2026 The Korea Herald รายงานว่าบอร์ด SK hynix อนุมัติแผนสร้างโรงงานบรรจุและทดสอบชิปหน่วยความจำทั่วไปในมาเลเซีย เป้าหมายเดินเครื่องปี 2028 เพื่อกระจายฐานการผลิตส่วนหลังออกจากจีน ขณะที่ยังเก็บสายผลิต HBM ไว้ในเกาหลีและสหรัฐฯ",
-                            "9 ธ.ค. 2026 RBC Capital คงคำแนะนำ Outperform และราคาเป้าหมาย $200 สำหรับ SKHY สะท้อนความเชื่อมั่นของนักวิเคราะห์ต่ออุปสงค์หน่วยความจำ AI แม้ราคาหุ้น ADR ปรับตัวลง",
-                            "3 ธ.ค. 2026 Solidigm บริษัทลูกในสหรัฐฯ ยกเลิกสิทธิ์เช่าที่ดินสำหรับโครงการโรงงาน NAND มูลค่า $45B ในนิวยอร์ก หลังรัฐบาลสหรัฐฯ ชะลอใบอนุญาตส่งออกเครื่องจักรให้โรงงานต้าเหลียนในจีน ประกอบกับแนวโน้มราคา NAND ที่อ่อนตัว",
-                            "19 พ.ย. 2026 TrendForce คาดการณ์ว่าราคา NAND Flash จะลดลงในปี 2027 เนื่องจากผู้ให้บริการคลาวด์จีนลดคำสั่งซื้อ มากกว่าแรงหนุนจากฝั่งอเมริกาเหนือ สวนทางกับตลาด DRAM และ HBM ที่ยังตึงตัว",
-                            "14 พ.ย. 2026 ผู้พิพากษาศาลสหรัฐฯ Noël Wise ปฏิเสธคำร้องยกฟ้องคดีแบบกลุ่มข้อหาฮั้วราคา DRAM ต่อ SK hynix, Samsung และ Micron ทำให้คดีเดินหน้าสู่ชั้นสืบพยานและกระตุ้นการสอบสวนจากบริษัทกฎหมายในสหรัฐฯ"
+                            "24 ธ.ค. 2026: SK hynix แจ้งแผนใส่เงินสด $10 billion (KRW 13.4 trillion) ตลอดปี 2027 ในกองทุนลงทุนด้าน AI และเซมิคอนดักเตอร์ที่บริหารโดยผู้จัดการภายนอก จ่ายรายไตรมาสเริ่ม ม.ค. 2027 รวมกับเงินลงทุนใน HYAICO สหรัฐฯ อีก $10 billion เป็น $20 billion โดยยืนยันนโยบายคืนผลตอบแทนผู้ถือหุ้นปี 2025–2027 (≥50% ของ FCF) ไม่เปลี่ยน",
+                            "ธ.ค. 2026: สภาคองเกรสสหรัฐฯ ผ่านกฎหมาย Export Controls Modernization Act of 2026 (รวม MATCH, AI Overwatch และ Chip Security Act) ซึ่งยังยกเว้นโรงงานต่างชาติเดิมในจีน แต่เข้มงวดเรื่องใบอนุญาตซ่อมบำรุงและบริการเครื่องจักรมากขึ้น",
+                            "ธ.ค. 2026: มีรายงานว่า SK hynix และ Samsung ขยายกรอบสัญญาส่งมอบหน่วยความจำระยะยาว (LTA) จาก 5 ปีเป็น 7 ปี (ถึงปี 2033–2034) เพื่อรองรับความต้องการ AI ขณะเดียวกันมีรายงานฝั่งผู้ซื้อจีนขอเจรจาลดปริมาณบางส่วน",
+                            "กลาง ธ.ค. 2026: ในงาน IEDM 2026 ที่ซานฟรานซิสโก SK hynix เปิดตัวแพลตฟอร์มหน่วยความจำ AI รุ่นถัดไปอย่าง HBM STCO และงานวิจัย 176-layer 4D FeNAND",
+                            "กลาง พ.ย. 2026: ศาลรัฐบาลกลางสหรัฐฯ ยกคำร้องขอให้จำหน่ายคดีฟ้องร้องผูกขาด DRAM (Garciaguirre v. Samsung) ต่อ SK hynix, Samsung และ Micron ส่งผลให้คดีเดินหน้าต่อสู่ขั้นค้นหาพยานหลักฐาน"
                         ],
-               "opportunity":  "สำหรับนักลงทุนระยะยาวในโครงสร้างพื้นฐาน AI ช่องว่างระหว่างราคา SKHY ที่ปรับฐานลง 37.6% จากจุดสูงสุดหลัง IPO ที่ $199.87 กับอัตรากำไรจากการดำเนินงาน Q3 2026 ที่สูงถึง 80% ถือว่าน่าจับตา HBM4 กำลังเร่งส่งมอบเข้าสู่วงจร Vera Rubin ของ NVIDIA โดยมีสัญญาระยะยาวรองรับกำลังผลิตปี 2027–2028 กว่าครึ่ง พร้อมแผนคืนเงินผู้ถือหุ้น KRW 100 ล้านล้านในปี 2026 การดูว่าราคาจะสร้างฐานเหนือแนวรับ $107.16 หรือกลับไปยืนเหนือ EMA 50 ที่ $138.62 ได้หรือไม่ จะช่วยประเมินจังหวะที่แรงขายจากข่าวลบเริ่มคลี่คลาย",
-               "opportunityCheck":  "คะแนนโอกาสด้าน AI บนหน้าเว็บโดยรวมเหมาะสมดี แต่ควรปรับลดหนึ่งหัวข้อเล็กน้อย สัดส่วนรายได้ AI การเติบโตของตลาด และอำนาจต่อรองจากคอขวดการผลิตยังสอดคล้องกับอัตรากำไรจากการดำเนินงาน 80% ใน Q3 2026 การเริ่มผลิต HBM4 และสัญญาระยะยาวปี 2027–2028 อย่างไรก็ตาม คะแนนด้านตำแหน่งทางการตลาดควรถูกปรับลงเล็กน้อย เนื่องจาก Samsung เร่งผ่านการรับรอง HBM4 และขยายกระบวนการ 1c DRAM จนทำให้ส่วนแบ่งรายได้ HBM รวมของ SK hynix แคบลงมาอยู่ราว 44% ส่วนคะแนนทางเลือกการเติบโตเพิ่มเติมถือว่าระมัดระวังเหมาะสมแล้วหลังยกเลิกโครงการโรงงาน NAND ในนิวยอร์ก",
+               "opportunity":  "ผู้ถือระยะยาวได้ประโยชน์จากกำลังผลิตหน่วยความจำขั้นสูงที่หายากและถูกล็อกด้วยสัญญาระยะยาวสูงสุด 7 ปี ขณะที่ HBM4 กำลังขยายตัวเพื่อรองรับชิปเร่ง AI รุ่นใหม่ กำไรระดับประวัติการณ์ใน Q3 2026 ช่วยหนุนทั้งการขยายโรงงานและนโยบายคืนเงินผู้ถือหุ้นโดยไม่กดดันงบดุล หากแรงขายชะลอตัวแถวขอบล่าง Bollinger ($117.71) และผลประกอบการ Q4 ยืนยันราคา HBM4 ที่แข็งแกร่ง การปรับฐานรอบนี้อาจสะท้อนแรงกดดันด้านข่าวสารมากกว่าความต้องการที่หายไป",
+               "opportunityCheck":  "ภาพรวมคะแนนโอกาส AI บนหน้าเว็บบอกทิศทางได้เหมาะสม แต่มีสองจุดที่ควรปรับเล็กน้อย ด้านสัดส่วนรายได้จาก AI ดูต่ำไปเล็กน้อยหลังรายได้ Q3 2026 พุ่งถึง KRW 104.62 trillion สูงกว่าทั้งปี FY2025 โดยมาจาก DRAM และ enterprise SSD ฝั่ง AI เป็นหลัก ในทางกลับกัน ด้านตำแหน่งตลาดและอำนาจกำหนดราคาควรลดลงเล็กน้อย เพราะส่วนแบ่งรายได้ HBM ของ SK hynix ลดลงจาก ~58% ใน Q1 2026 เหลือ ~44% ใน Q3 2026 จากการเร่งเครื่องของ Samsung และมาร์จิ้น 80% เริ่มดึงดูดแรงเสียดทานด้านกฎระเบียบและคดีความ ส่วนด้านทางเลือกในอนาคตยังเหมาะสมที่ระดับกลางๆ เพราะกองทุน $10 billion ล่าสุดเป็นการบริหารแบบภายนอก",
                "pros":  [
-                            "รายได้ Q3 2026 ทำสถิติสูงสุดที่ KRW 104.62 ล้านล้าน (+328% YoY) พร้อมอัตรากำไรจากการดำเนินงาน 80% (ประกาศ 28 ต.ค. 2026)",
-                            "เริ่มผลิตและส่งมอบ HBM4 เชิงพาณิชย์ใน Q3 2026 โดยครองสัดส่วนจัดสรรราว 70% สำหรับแพลตฟอร์ม Vera Rubin ของ NVIDIA",
-                            "มีสัญญาระยะยาวรองรับกำลังผลิตปี 2027–2028 แล้วกว่าครึ่งหนึ่ง พร้อมแผนคืนผลตอบแทนผู้ถือหุ้นปี 2026 มูลค่า KRW 100 ล้านล้าน",
-                            "บอร์ดอนุมัติแผนสร้างโรงงานบรรจุชิปในมาเลเซีย (รายงาน 11 ธ.ค. 2026) ช่วยกระจายความเสี่ยงฐานการผลิตส่วนหลังออกจากจีน"
+                            "รายได้ Q3 2026 ทำสถิติใหม่ KRW 104.62 trillion (+328% YoY) พร้อมอัตรากำไรจากการดำเนินงานสูงถึง 80% (KRW 83.33 trillion)",
+                            "ขยายกรอบสัญญาส่งมอบหน่วยความจำระยะยาวเป็น 7 ปี (ถึงปี 2033–2034) ช่วยเพิ่มความชัดเจนของรายได้ AI",
+                            "บอร์ดย้ำเป้าหมายคืนผลตอบแทนผู้ถือหุ้นปี 2025–2027 ที่ไม่ต่ำกว่า 50% ของกระแสเงินสดอิสระควบคู่ประกาศกองทุนใหม่วันที่ 24 ธ.ค.",
+                            "การเริ่มผลิตเชิงพาณิชย์ของ HBM4 และดีมานด์ server DDR5 ดันราคาขายเฉลี่ย DRAM ขึ้นเกือบ 30% QoQ",
+                            "ฮิสโตแกรมของ MACD พลิกเป็นบวกเล็กน้อย (+0.49) สะท้อนแรงขายระยะสั้นเริ่มชะลอตัวเหนือแนวรับ $117.71"
                         ],
                "risks":  [
-                             "มาตรการควบคุมการส่งออกชิประหว่างสหรัฐฯ และจีนที่อาจจำกัดการอัปเกรดโรงงานต้าเหลียนและอู๋ซีของ SK hynix",
-                             "ภาระทางกฎหมายและค่าใช้จ่ายระยะยาวจากคดีฟ้องร้องแบบกลุ่มข้อหาฮั้วราคา DRAM ในสหรัฐฯ ที่เข้าสู่ขั้นตอนสืบพยาน",
-                             "การชิงส่วนแบ่งตลาด HBM4 ที่เร็วกว่าคาดจาก Samsung Electronics หรือ Micron ซึ่งอาจกดดันอำนาจตั้งราคาในอนาคต",
-                             "ภาวะอุปทานล้นตลาดในกลุ่ม NAND Flash หรือการชะลอการลงทุนดาต้าเซ็นเตอร์ที่อาจกดดันรายได้ส่วนอื่นในปี 2027"
+                             "ความเสี่ยงวัฏจักรหน่วยความจำ: อัตรากำไรจากการดำเนินงาน 80% อาจหดตัวเร็วหากงบลงทุน AI ของ hyperscaler ชะลอหรืออุปทานตามทัน",
+                             "แรงกดดันด้านกฎหมายและกฎระเบียบจากข้อจำกัดการซ่อมบำรุงเครื่องจักรในจีนและคดีผูกขาด DRAM ในสหรัฐฯ",
+                             "การแข่งขันรุนแรงขึ้นเมื่อ Samsung และ Micron ขยายกำลังผลิต HBM4 เพื่อแย่งโควตาชิป NVIDIA Rubin",
+                             "ความเสี่ยงการจัดสรรเงินทุนจากการผูกพันเงินรวม $20 billion ใน HYAICO และกองทุนหุ้นเทค AI ที่บริหารโดยภายนอก"
                          ],
-               "summary":  "หุ้น ADR ของ SK hynix (SKHY) ร่วงลง 6.85% เมื่อ 10 ธ.ค. 2026 มาปิดที่ $124.62 ต่ำกว่าจุดสูงสุดหลัง IPO ที่ $199.87 อยู่ 37.6% จากแรงกดดัน 3 เรื่อง ได้แก่ ศาลสหรัฐฯ ไม่รับคำร้องยกฟ้องคดีฮั้วราคา DRAM (14 พ.ย.) Solidigm ยกเลิกแผนสร้างโรงงาน NAND มูลค่า $45B ในนิวยอร์ก (3 ธ.ค.) และแนวโน้มราคา NAND ปี 2027 ที่อ่อนตัว อย่างไรก็ดี พื้นฐาน AI ยังแข็งแกร่งมาก รายได้ Q3 2026 ทะลุ KRW 104.62 ล้านล้าน อัตรากำไรจากการดำเนินงาน 80% พร้อมเดินเครื่อง HBM4 ให้ NVIDIA แม้เทคนิคระยะสั้นเป็นขาลง แต่ความได้เปรียบเชิงโครงสร้างใน HBM ยังไม่เปลี่ยน",
-               "technical":  "เนื่องจาก SKHY เพิ่งเข้าจดทะเบียนในตลาด NASDAQ เมื่อ 10 ก.ค. 2026 จึงมีประวัติการซื้อขายเพียง 108 วัน ทำให้ยังไม่มีค่า EMA 200 (เส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โพเนนเชียล 200 วัน) จากข้อมูลที่มี แนวโน้มถือเป็นขาลง โดยราคาปิด $124.62 เมื่อ 10 ธ.ค. 2026 (-6.85%) อยู่ต่ำกว่าทั้ง EMA 50 ($138.62) และ EMA 100 ($152.63) ซึ่งเรียงตัวในลักษณะขาลง และอยู่ในโซนล่างของกรอบตั้งแต่เข้าตลาดที่ $101.91–$199.87 ด้านโมเมนตัมยังผสมผสาน MACD (12/26/9 เครื่องมือวัดแรงส่งแนวโน้ม) ยังติดลบที่ -2.94 แต่อยู่เหนือเส้น Signal (-4.77) โดยมี Histogram บวก +1.83 สะท้อนแรงขายที่เริ่มแผ่วลงก่อนการร่วงวันล่าสุด ส่วน RSI 14 (ดัชนีวัดแรงซื้อขาย 0–100 ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 46.38 เป็นกลาง ในกรอบความผันผวน Bollinger Bands (20/2) ราคาหลุดเส้นกลาง $125.14 เล็กน้อย โดยมีแนวรับสำคัญที่กรอบล่าง $107.16 และจุดต่ำสุด $101.91 แนวต้านอยู่ที่ $138.62 และ $143.12 ปริมาณซื้อขาย 16.43 ล้านหุ้น ต่ำกว่าค่าเฉลี่ย 20 วันที่ 20.72 ล้านหุ้นราว 21% บ่งชี้ว่ายังไม่เกิดแรงเทขายตื่นตระหนก"
+               "summary":  "SK hynix (SKHY) ปิดที่ $124.43 เมื่อวันที่ 24 ธ.ค. 2026 ลดลง 2.4% ท่ามกลางปริมาณซื้อขายเบาบางช่วงวันหยุด และอยู่ต่ำกว่าจุดสูงสุด $199.87 ถึง 37.7% ปัจจัยพื้นฐานยังโดดเด่นมาก โดยรายได้ Q3 2026 พุ่งทำสถิติ KRW 104.62 trillion (+328% YoY) อัตรากำไรจากการดำเนินงาน 80% พร้อมประกาศตั้งกองทุน AI ภายนอก $10 billion เมื่อ 24 ธ.ค. อย่างไรก็ตาม กฎหมายคุมส่งออกสหรัฐฯ คดีผูกขาด DRAM ที่เดินหน้าต่อ และส่วนแบ่ง HBM ที่แคบลงจาก Samsung ทำให้ภาพเทคนิคยังเป็นขาลงและต้องจับตาคูเมืองธุรกิจอย่างใกล้ชิด",
+               "technical":  "SKHY เป็นหุ้นเข้าตลาดสหรัฐฯ ค่อนข้างใหม่ (ADR เข้า Nasdaq เมื่อ 10 ก.ค. 2026) มีประวัติการซื้อขายเพียง 118 วัน ทำให้ยังไม่มีค่า EMA 200 (เส้นค่าเฉลี่ยเคลื่อนที่แบบถ่วงน้ำหนัก 200 วัน) จึงควรประเมินแนวโน้มระยะยาวอย่างระมัดระวัง ภาพรวมจากข้อมูลที่มีเป็นฝั่งขาลง (bearish) โดยราคาปิดวันที่ 24 ธ.ค. 2026 ที่ $124.43 (-2.4%) อยู่ต่ำกว่าทั้ง EMA 50 ($135.02) และ EMA 100 ($148.11) และเส้นระยะสั้นอยู่ต่ำกว่าระยะยาว ในกรอบ Bollinger Bands (แถบความผันผวน 20 วัน) ราคาเคลื่อนไหวในครึ่งล่างระหว่างขอบล่าง $117.71 กับเส้นกลาง $128.62 สูงกว่าจุดต่ำสุดหลังเข้าตลาด ($101.91) ราว 22% แต่ต่ำกว่าจุดสูงสุด ($199.87) ราว 38% ด้านโมเมนตัมเริ่มทรงตัว MACD (ตัวชี้วัดแนวโน้มและโมเมนตัม) ยังติดลบที่ -1.5 แต่ตัดขึ้นเหนือเส้น signal (-2.0) ทำให้ฮิสโตแกรมเป็นบวก +0.49 ส่วน RSI 14 (ดัชนีแรงเหวี่ยง 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 46.77 โซนกลาง ปริมาณซื้อขาย 6.93M หุ้นคิดเป็นเพียง 41% ของค่าเฉลี่ย 20 วัน (16.86M) สะท้อนการซื้อขายเบาบางช่วงคริสต์มาสอีฟมากกว่าแรงเทขายจริงจัง"
            },
     "sources":  [
                     {
@@ -661,64 +717,52 @@
                         "url":  "https://news.skhynix.com/sk-hynix-announces-3q26-financial-results/"
                     },
                     {
-                        "date":  "",
+                        "date":  "2026-01-28",
                         "publisher":  "SK hynix Newsroom",
                         "title":  "SK hynix Announces FY25 Financial Results",
                         "url":  "https://news.skhynix.com/sk-hynix-announces-fy25-financial-results/"
                     },
                     {
-                        "date":  "2026-12-11",
-                        "publisher":  "The Korea Herald",
-                        "title":  "SK hynix to build memory chip packaging plant in Malaysia",
-                        "url":  "https://www.koreaherald.com/view.php?ud=20261211050519"
+                        "date":  "2026-07-10",
+                        "publisher":  "SK hynix Newsroom",
+                        "title":  "SK hynix Lists ADRs on Nasdaq, Elevating Global Status at the Heart of Capital Markets",
+                        "url":  "https://news.skhynix.com/sk-hynix-lists-adrs-on-nasdaq-elevating-global-status-at-the-heart-of-capital-markets/"
                     },
                     {
-                        "date":  "2026-12-06",
-                        "publisher":  "KED Global",
-                        "title":  "SK Hynix scraps $45 bn US NAND plant plan amid Washington\u0027s export curbs",
-                        "url":  "https://www.kedglobal.com/korean-chipmakers/news/ked202612060001"
+                        "date":  "2026-11-16",
+                        "publisher":  "PYMNTS",
+                        "title":  "Samsung, SK Hynix and Micron Lose Bid to Dismiss US DRAM Antitrust Suit",
+                        "url":  "https://www.pymnts.com/cpi_posts/samsung-sk-hynix-and-micron-lose-bid-to-dismiss-us-dram-antitrust-suit/"
                     },
                     {
-                        "date":  "2026-12-04",
-                        "publisher":  "Investing.com",
-                        "title":  "SK Hynix\u0027s Solidigm drops $45B New York chip factory plan",
-                        "url":  "https://www.investing.com/news/stock-market-news/sk-hynixs-solidigm-drops-45b-new-york-chip-factory-plan-432FA-4402636"
-                    },
-                    {
-                        "date":  "2026-11-19",
-                        "publisher":  "TrendForce",
-                        "title":  "NAND Flash Prices Set to Decline in 2027 as Chinese CSP Order Cuts Outweigh North American Demand Growth, Says TrendForce",
-                        "url":  "https://www.trendforce.com/presscenter/news/20261119-13619.html"
-                    },
-                    {
-                        "date":  "2026-12-09",
-                        "publisher":  "GuruFocus",
-                        "title":  "SKHY Reiterated Outperform by RBC Capital, $200 Target",
-                        "url":  "https://www.gurufocus.com/news/3058252/skhy-reiterated-outperform-by-rbc-capital-200-target"
+                        "date":  "2026-12-22",
+                        "publisher":  "The Korea Times",
+                        "title":  "US export control legislation impact on Korean chipmakers in China",
+                        "url":  "https://www.koreatimes.co.kr/www/tech/2026/12/129_388914.html"
                     }
                 ],
     "revenueMix":  {
-                       "fiscalYear":  "FY2025",
+                       "fiscalYear":  "Q3 2026",
                        "segments":  [
                                         {
                                             "ai":  "ai",
-                                            "name":  "HBM (High-Bandwidth Memory)",
-                                            "name_th":  "หน่วยความจำ HBM สำหรับ AI",
-                                            "pct":  34
-                                        },
-                                        {
-                                            "ai":  "partly",
-                                            "name":  "Other DRAM (Server, PC \u0026 Mobile)",
-                                            "name_th":  "DRAM ทั่วไป (เซิร์ฟเวอร์ พีซี มือถือ)",
-                                            "pct":  43
+                                            "name":  "DRAM (incl. HBM \u0026 Server DDR5)",
+                                            "name_th":  "DRAM (รวม HBM และ Server DDR5)",
+                                            "pct":  75
                                         },
                                         {
                                             "ai":  "partly",
                                             "name":  "NAND Flash \u0026 Enterprise SSD",
-                                            "name_th":  "NAND Flash และ SSD องค์กร",
-                                            "pct":  23
+                                            "name_th":  "NAND Flash และ Enterprise SSD",
+                                            "pct":  24
+                                        },
+                                        {
+                                            "ai":  "none",
+                                            "name":  "Other",
+                                            "name_th":  "อื่นๆ",
+                                            "pct":  1
                                         }
                                     ],
-                       "source":  "https://news.skhynix.com/sk-hynix-announces-fy25-financial-results/"
+                       "source":  "https://news.skhynix.com/sk-hynix-announces-3q26-financial-results/"
                    }
 }

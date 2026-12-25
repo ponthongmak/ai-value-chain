@@ -2,85 +2,47 @@
     "ticker":  "PWR",
     "name":  "Quanta Services",
     "symbol":  "NYSE:PWR",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:25:24Z",
+    "generatedAt":  "2026-12-25T14:28:55Z",
     "costUsd":  null,
-    "stance":  "bearish",
+    "durationSec":  74,
+    "tokens":  null,
+    "stance":  "bullish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NYSE:PWR",
                        "yahoo":  "PWR",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:22:27Z",
-                       "price":  598.57,
-                       "open":  628.67,
-                       "high":  635.52,
-                       "low":  597.52,
-                       "volume":  1292900,
-                       "avgVolume20":  1431545,
-                       "changePct":  -6.52,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T14:27:45Z",
+                       "price":  667.85,
+                       "open":  666.38,
+                       "high":  673.38,
+                       "low":  663.01,
+                       "volume":  362700,
+                       "avgVolume20":  1401875,
+                       "changePct":  0.45,
                        "historyDays":  501,
-                       "ema50":  618.32,
-                       "ema100":  625.25,
-                       "ema200":  606.53,
+                       "ema50":  624.47,
+                       "ema100":  627.06,
+                       "ema200":  608.98,
                        "bb":  {
-                                  "upper":  678.41,
-                                  "middle":  611.63,
-                                  "lower":  544.84
+                                  "upper":  699.83,
+                                  "middle":  633.12,
+                                  "lower":  566.42
                               },
                        "macd":  {
-                                    "macd":  6.9,
-                                    "signal":  5.42,
-                                    "hist":  1.48
+                                    "macd":  13.36,
+                                    "signal":  7.91,
+                                    "hist":  5.44
                                 },
-                       "rsi14":  47.11,
+                       "rsi14":  59.04,
                        "high52w":  788.75,
                        "low52w":  408.36,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         702.29
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         701.88
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         718.59
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         687.87
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         714.45
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         720.04
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         691.4
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         668.31
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         674.04
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         656.79
-                                     ],
                                      [
                                          "2026-07-08",
                                          666.33
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          598.57
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         596.07
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         589.16
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         581.31
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         606.01
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         652.51
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         658.01
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         662.64
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         657.25
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         664.85
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         667.85
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          685.42,
-                                          686.06,
-                                          687.34,
-                                          687.36,
-                                          688.42,
-                                          689.66,
-                                          689.73,
-                                          688.89,
-                                          688.31,
-                                          687.07,
                                           686.26,
                                           685.55,
                                           684.49,
@@ -642,93 +634,119 @@
                                           618.14,
                                           618.26,
                                           619.12,
-                                          618.32
+                                          618.32,
+                                          617.44,
+                                          616.33,
+                                          614.96,
+                                          614.61,
+                                          616.1,
+                                          617.74,
+                                          619.5,
+                                          620.98,
+                                          622.7,
+                                          624.47
                                       ]
                    },
     "en":  {
-               "caution":  "At $598.57, PWR still trades around 33x the midpoint of FY2026 adjusted EPS guidance ($17.90–$18.30), leaving little room for sentiment slips. The December 10 drop of 6.52% broke below the 200-day EMA ($606.53), signaling that near-term momentum is fragile whenever broader AI-infrastructure names wobble. Rapid acquisition integration and fixed-price project execution risks also bear watching as backlog scales to $63.7 billion.",
+               "caution":  "After surging more than 50% in 2026, PWR trades at a richer multiple and still sits about 15% below its $788.75 52-week high. Both Truist (from $967 to $882) and Citi (from $882 to $851) trimmed targets on December 14, 2026, reflecting tighter valuation discipline. Execution across a $63.7B backlog, integration of recent acquisitions, and any slowdown in utility or hyperscale data-center capex remain key watchpoints.",
                "cons":  [
-                            "Shares fell 6.52% on December 10, 2026, breaking below the 200-day EMA ($606.53) and sitting 24.1% off the 52-week high.",
-                            "Valuation remains demanding at roughly 33x FY2026 adjusted EPS guidance, prompting Morgan Stanley\u0027s Equal-Weight initiation ($636 target) on November 17.",
-                            "Short-term trading has been volatile alongside broader AI-infrastructure valuation jitters, including drops on December 7 and December 10.",
-                            "Heavy reliance on M\u0026A (including 2026 deals like Phalcon and Enerfab) and complex mega-projects introduces integration and margin-execution risk."
+                            "Shares trade about 15% below the $788.75 52-week high after a sharp 2026 rally left valuation elevated.",
+                            "Truist ($967 to $882) and Citi ($882 to $851) cut price targets on December 14, 2026, despite keeping Buy ratings.",
+                            "The 50-day EMA ($624.47) remains slightly below the 100-day EMA ($627.06), so the bullish trend stack is not fully aligned.",
+                            "December 24 volume (362,700 shares) was only 26% of the 20-day average, offering weak confirmation on the holiday-shortened session.",
+                            "Rapid M\u0026A ($1.8B across five deals in 9M 2026) and a $63.7B backlog heighten integration and skilled-labor execution risk."
                         ],
-               "fundamental":  "Quanta Services is the premier picks-and-shovels builder for North American grid modernization and hyperscale data center power, anchored by roughly 69,500 employees—the industry\u0027s largest skilled-craft workforce. In Q3 2026 (reported October 29, 2026), revenue jumped 57.4% year-over-year to $12.01 billion, with Electric Infrastructure Solutions generating $9.80 billion (81.6% of total) and Underground Utility \u0026 Infrastructure $2.22 billion. Adjusted diluted EPS surged 82.0% to $6.06, free cash flow doubled to $1.20 billion, and backlog hit a record $63.73 billion. Management raised FY2026 guidance to $41.3–$41.6 billion in revenue and $17.90–$18.30 in adjusted diluted EPS, reinforced by 2026 electrical and mechanical acquisitions expanding its data center scope.",
-               "headline":  "PWR slips below 200-day EMA on AI-sector jitters despite record $63.7B backlog",
+               "fundamental":  "Quanta Services is the premier contractor for North American electric grid modernization, transmission, substations, and large-load data-center electrical work. Its FY2025 Form 10-K shows $28.48B in revenue: 80.8% from Electric Infrastructure Solutions ($23.00B) and 19.2% from Underground Utility and Infrastructure Solutions ($5.48B). Q3 2026 (reported October 29, 2026) accelerated sharply, with revenue up 57% YoY to $12.01B ($9.80B Electric, $2.22B Underground), adjusted diluted EPS up 82% to $6.06, adjusted EBITDA of $1.4B (12.1% margin), and $1.2B in free cash flow. Management raised FY2026 guidance to $41.3B–$41.6B in revenue and $17.90–$18.30 adjusted diluted EPS, backed by a record $63.7B backlog ($51.9B Electric) and an 85%–90% self-perform model that remains the core bottleneck moat.",
+               "headline":  "Grid backlog and Q3 surge keep PWR intact despite valuation trims",
                "news":  [
-                            "On November 17, 2026, Quanta raised its quarterly cash dividend 18% to $0.13 per share ($0.52 annualized), marking its eighth consecutive year of double-digit dividend growth.",
-                            "On November 17, 2026, Morgan Stanley initiated coverage at Equal-Weight with a $636 price target, noting that Quanta\u0027s strong power-grid scale is largely reflected in its valuation.",
-                            "On December 2, 2026, CEO Duke Austin and CFO Jayshree Desai spoke at the UBS Global Industrials and Transportation Conference, highlighting Quanta\u0027s shift toward full turnkey utility and data center power solutions.",
-                            "Between December 7 and December 10, 2026, PWR pulled back sharply—including a 6.52% drop on December 10—amid broader AI-infrastructure valuation pressure tied to hyperscaler capex scrutiny, with no negative company-specific announcement."
+                            "On December 14, 2026, Truist cut its PWR price target from $967 to $882 and Citi trimmed its target from $882 to $851, though both kept Buy ratings; Piper Sandler maintained Buy at $701 on December 2 and Bernstein stayed Buy at $804 in late November.",
+                            "At the UBS Global Industrials and Transportation Conference on December 2, 2026, CEO Duke Austin and CFO Jayshree Desai highlighted Quanta\u0027s 85%–90% self-perform moat, 30%–40% organic Electric growth, and expanding 5–6 million sq ft manufacturing and supply-chain base.",
+                            "On November 17, 2026, the board raised the quarterly cash dividend ~18% to $0.13 per share ($0.52 annualized), marking eight straight years of double-digit increases, payable January 13, 2027.",
+                            "Investor focus through late 2026 also reflects carryover from Q3 2026 results (October 29, 2026), where revenue jumped 57% YoY to $12.01B, backlog hit $63.7B, and full-year 2026 guidance was lifted."
                         ],
-               "opportunity":  "The pullback from $788.75 to $598.57 has reset valuation without any deterioration in Quanta\u0027s fundamentals or $63.73 billion backlog. Multi-year utility transmission upgrades, renewable interconnections, and gigawatt-scale AI data center campuses require scarce skilled labor that few competitors can match. If PWR stabilizes near the 200-day EMA ($606.53) or lower Bollinger Band ($544.84), long-term investors gain exposure to a durable grid bottleneck.",
-               "opportunityCheck":  "Most of the page\u0027s AI-opportunity sub-scores fit well: Quanta\u0027s skilled-labor moat, market leadership, and grid bottleneck power are clearly validated by its $63.7 billion backlog and 57% Q3 revenue growth. However, AI revenue exposure looks slightly too low. Electric Infrastructure Solutions now represents 81% of revenue (higher than the page\u0027s 75% estimate) and is accelerating on hyperscale data center electrical, substation, and mechanical build-outs. Nudging exposure modestly higher is warranted, while keeping it below pure-play AI names since regulated utility work remains the core.",
+               "opportunity":  "Quanta stands at the physical bottleneck of AI power delivery and North American grid modernization. Multi-year high-voltage 765-kV transmission programs in Texas, Ohio, and the MISO region, combined with hyperscale data-center interconnections and expanding in-house fabrication, give rare multi-year earnings visibility. With Q3 backlog surging roughly $10B sequentially to $63.7B and management framing 15%–20% adjusted EPS growth for 2027, execution on this pipeline can compound cash flows long past the current cycle.",
+               "opportunityCheck":  "The page\u0027s sub-scores broadly fit Quanta\u0027s profile: strong marks for market growth, competitive position, and bottleneck power reflect its unmatched skilled-craft workforce and 85%–90% self-perform model. However, AI revenue exposure looks slightly conservative and warrants a modest nudge higher, because Electric Infrastructure Solutions actually represents about 81% of FY2025 revenue (higher than the page\u0027s 75% estimate) and Q3 2026 Electric revenue surged 58.8% YoY alongside $51.9B in segment backlog tied heavily to grid and data-center power. Optionality could also edge up slightly as five 2026 acquisitions expand fabrication and front-end engineering depth.",
                "pros":  [
-                            "Record $63.73 billion backlog (+44.9% YTD) and Q3 2026 revenue of $12.01 billion (+57.4% YoY) confirm booming grid and data center demand.",
-                            "Management raised FY2026 guidance to $41.3–$41.6 billion in revenue and $17.90–$18.30 in adjusted diluted EPS on October 29, 2026.",
-                            "Quarterly dividend rose 18% to $0.13 per share on November 17, 2026—its eighth straight year of double-digit increases—backed by $1.20 billion in Q3 free cash flow.",
-                            "North America\u0027s largest skilled-craft workforce (~69,500 employees) remains a scarce bottleneck for multi-year utility and gigawatt data center projects."
+                            "Record $63.7B backlog ($51.9B Electric) provides multi-year revenue visibility across grid upgrades and data-center connections.",
+                            "Q3 2026 revenue jumped 57% YoY to $12.01B with adjusted EPS up 82% to $6.06, prompting raised FY2026 guidance of $41.3B–$41.6B.",
+                            "85%–90% self-perform model and largest skilled-craft workforce reinforce pricing power as a key grid-build bottleneck.",
+                            "Quarterly dividend rose ~18% on November 17, 2026, to $0.13 per share, marking eight consecutive years of double-digit hikes.",
+                            "Constructive technical rebound places price ($667.85) above all three EMAs with positive MACD momentum."
                         ],
                "risks":  [
-                             "Valuation compression if AI data center capex timelines slip or utility financing costs rise.",
-                             "Project execution, labor-cost inflation, or permitting delays across multi-billion-dollar transmission and generation jobs.",
-                             "Acquisition integration risk from frequent electrical and mechanical contractor buyouts.",
-                             "Technical breakdown extending toward the $544.84 lower Bollinger Band if $597–$606 support fails to hold."
+                             "Valuation compression if utility or hyperscale AI data-center power capex slows after a 50%+ rally in 2026.",
+                             "Skilled-labor shortages, project delays, or cost overruns while executing a record $63.7B backlog.",
+                             "Acquisition integration risk after roughly $1.8B deployed across five deals during the first nine months of 2026.",
+                             "Permitting, regulatory, or interconnection bottlenecks delaying major transmission and 765-kV line schedules."
                          ],
-               "summary":  "Quanta Services (PWR) dropped 6.52% to $598.57 on December 10, 2026, slipping below its 200-day moving average despite no negative company news. Fundamentals remain exceptionally strong following Q3 2026 revenue of $12.01 billion (+57.4% YoY), a record $63.73 billion backlog, raised FY2026 guidance, and an 18% dividend hike on November 17. The pullback reflects valuation sensitivity—echoed by Morgan Stanley\u0027s November 17 Equal-Weight initiation—and broader AI-infrastructure volatility rather than any crack in Quanta\u0027s skilled-labor moat.",
-               "technical":  "As of December 10, 2026, PWR closed at $598.57 (-6.52%), right near its $597.52 intraday low, shifting its near-term technical posture to bearish. Price has broken below all three exponential moving averages (EMAs, which track average trend price with more weight on recent days): EMA 50 ($618.32), EMA 100 ($625.25), and the long-term EMA 200 ($606.53). Because EMA 50 sits below EMA 100 while both remain above EMA 200, medium-term momentum has rolled over even as the broader multi-year structure has not fully inverted. On Bollinger Bands (20-day volatility channels), PWR fell below the $611.63 middle line toward lower-band support at $544.84, with $606–$625 now acting as overhead resistance. Momentum is mixed: RSI 14 (a 0–100 momentum gauge; under 30 is oversold) cooled to 47.11, below the 50 midline, while MACD (a trend-momentum indicator) stays slightly positive at 6.90 versus its 5.42 signal line (+1.48 histogram), though at risk of turning down. Price sits exactly at the 50% midpoint of its $408.36–$788.75 52-week range. Encouragingly, December 10 volume of 1.29 million was 9.7% below the 20-day average (1.43 million), indicating light-volume selling rather than panic capitulation."
+               "summary":  "Quanta Services (PWR) closes December 24, 2026 at $667.85 (+0.45%), trading back above its 50-, 100-, and 200-day exponential moving averages (EMAs) after an autumn pullback from its $788.75 high. Fundamentals remain unusually strong: Q3 2026 revenue rose 57% YoY to $12.01B, backlog reached $63.7B, and management raised full-year guidance. November\u0027s 18% dividend hike and December 2 UBS conference reinforced the 85%–90% self-perform moat. The main offset is valuation caution after Truist and Citi trimmed targets on December 14, alongside thin holiday volume on December 24. Overall, the technical posture is bullish and the long-term moat thesis stays intact.",
+               "technical":  "With 501 trading days of history, PWR\u0027s technical posture as of December 24, 2026 is constructive. At $667.85 (+0.45%), price sits above all three EMAs (exponential moving averages that smooth trend direction): EMA 50 at $624.47 (+6.9%), EMA 100 at $627.06 (+6.5%), and EMA 200 at $608.98 (+9.7%). However, EMA 50 remains $2.59 below EMA 100, showing the recovery has not yet restored a fully aligned bullish stack. Momentum confirms the rebound: MACD (12/26/9 — a trend-following momentum gauge) sits at 13.36 above its signal line at 7.91, giving a positive histogram of 5.44. RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 overbought) is 59.04, healthy and well below overbought territory. Within the Bollinger Bands (20/2 — volatility bands around the 20-day average), price sits in the upper half between the midline support ($633.12) and upper-band resistance ($699.83), and at roughly 68% of its 52-week range ($408.36–$788.75). Volume of 362,700 shares was just 26% of the 1,401,875 20-day average, typical of the pre-holiday session, so volume confirmation is currently weak."
            },
     "th":  {
-               "caution":  "ที่ราคา $598.57 หุ้น PWR ยังซื้อขายราว 33 เท่าของค่ากลางประมาณการ Adjusted EPS ปี FY2026 ($17.90–$18.30) ทำให้มีพื้นที่รับแรงกระแทกด้านมูลค่าจำกัด การร่วงลง 6.52% เมื่อวันที่ 10 ธันวาคมจนหลุด EMA 200 ($606.53) สะท้อนว่าโมเมนตัมระยะสั้นเปราะบางเมื่อหุ้นโครงสร้างพื้นฐาน AI ผันผวน นอกจากนี้การควบรวมกิจการถี่ขึ้นและความเสี่ยงในการส่งมอบโครงการขนาดใหญ่จาก backlog $63.7 พันล้านยังต้องติดตามใกล้ชิด",
+               "caution":  "หลังจากราคาพุ่งขึ้นกว่า 50% ในปี 2026 หุ้น PWR ซื้อขายที่มูลค่าตึงตัวขึ้นและยังต่ำกว่าจุดสูงสุด 52 สัปดาห์ ($788.75) ราว 15% นักวิเคราะห์ Truist (ลดจาก $967 เหลือ $882) และ Citi (ลดจาก $882 เหลือ $851) ปรับลดราคาเป้าหมายเมื่อวันที่ 14 ธันวาคม 2026 สะท้อนความระมัดระวังด้าน valuation นอกจากนี้ การบริหาร backlog มูลค่า $63.7B การควบรวมกิจการใหม่ๆ และความเสี่ยงหากงบลงทุนของโรงไฟฟ้าหรือดาต้าเซ็นเตอร์ชะลอตัว ยังเป็นประเด็นที่ต้องติดตามใกล้ชิด",
                "cons":  [
-                            "ราคาหุ้นร่วง 6.52% เมื่อวันที่ 10 ธันวาคม 2026 หลุดเส้น EMA 200 ($606.53) และต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ถึง 24.1%",
-                            "มูลค่าหุ้นยังตึงตัวราว 33 เท่าของประมาณการ Adjusted EPS ปี FY2026 โดย Morgan Stanley เริ่มบทวิเคราะห์เมื่อ 17 พฤศจิกายนที่ Equal-Weight (เป้า $636)",
-                            "ราคาผันผวนแรงตามความกังวลด้านมูลค่าของกลุ่มโครงสร้างพื้นฐาน AI โดยปรับลดลงทั้งวันที่ 7 และ 10 ธันวาคม 2026",
-                            "การเติบโตผ่านการเข้าซื้อกิจการต่อเนื่อง (เช่น Phalcon และ Enerfab ในปี 2026) และโครงการขนาดใหญ่เพิ่มความเสี่ยงด้านการผสานธุรกิจและควบคุมต้นทุน"
+                            "ราคาหุ้นยังต่ำกว่าจุดสูงสุด 52 สัปดาห์ ($788.75) ราว 15% หลังวิ่งแรงในปี 2026 จน valuation ตึงตัวขึ้น",
+                            "Truist ($967 เหลือ $882) และ Citi ($882 เหลือ $851) ปรับลดราคาเป้าหมายเมื่อวันที่ 14 ธันวาคม 2026 แม้ยังคงคำแนะนำ Buy",
+                            "EMA 50 ($624.47) ยังอยู่ต่ำกว่า EMA 100 ($627.06) เล็กน้อย ทำให้โครงสร้างขาขึ้นระยะกลางยังไม่เรียงตัวสมบูรณ์",
+                            "ปริมาณการซื้อขายวันที่ 24 ธันวาคม (362,700 หุ้น) อยู่ที่เพียง 26% ของค่าเฉลี่ย 20 วัน จึงยืนยันแรงซื้อได้ไม่ชัดในช่วงก่อนวันหยุด",
+                            "การเร่งเข้าซื้อกิจการ ($1.8B จาก 5 ดีลใน 9M 2026) และ backlog สูงสุดเป็นประวัติการณ์ $63.7B เพิ่มความเสี่ยงด้านการควบรวมและการบริหารแรงงาน"
                         ],
-               "fundamental":  "Quanta Services เป็นผู้รับเหมาวิศวกรรมและก่อสร้างโครงสร้างพื้นฐานไฟฟ้าชั้นนำของอเมริกาเหนือ ทั้งระบบสายส่ง สถานีไฟฟ้าย่อย และงานระบบไฟฟ้าของดาต้าเซ็นเตอร์ โดยมีจุดแข็งคือแรงงานช่างฝีมือราว 69,500 คนซึ่งใหญ่ที่สุดในอุตสาหกรรม ผลประกอบการ Q3 2026 (ประกาศ 29 ตุลาคม 2026) รายได้พุ่ง 57.4% YoY สู่ $12.01 พันล้าน โดยกลุ่ม Electric Infrastructure Solutions ทำได้ $9.80 พันล้าน (81.6%) และ Underground Utility $2.22 พันล้าน กำไร Adjusted EPS โต 82.0% สู่ $6.06 กระแสเงินสดอิสระเพิ่มเท่าตัวเป็น $1.20 พันล้าน และ backlog ทำสถิติ $63.73 พันล้าน ผู้บริหารจึงปรับเพิ่มเป้ารายได้ FY2026 เป็น $41.3–$41.6 พันล้าน และ Adjusted EPS เป็น $17.90–$18.30 พร้อมเสริมแกร่งงานดาต้าเซ็นเตอร์ผ่านการเข้าซื้อกิจการในปี 2026",
-               "headline":  "PWR หลุด EMA 200 จากแรงขายกลุ่ม AI แม้ backlog ทำสถิติ $63.7 พันล้าน",
+               "fundamental":  "Quanta Services เป็นผู้รับเหมาชั้นนำด้านการปรับปรุงโครงข่ายไฟฟ้า สายส่ง สถานีไฟฟ้าย่อย และงานระบบไฟฟ้าสำหรับดาต้าเซ็นเตอร์ในอเมริกาเหนือ ตามรายงาน 10-K ปี FY2025 รายได้รวมอยู่ที่ $28.48B มาจากกลุ่ม Electric Infrastructure Solutions 80.8% ($23.00B) และกลุ่ม Underground Utility and Infrastructure Solutions 19.2% ($5.48B) ขณะที่ผลประกอบการ Q3 2026 (ประกาศ 29 ตุลาคม 2026) เร่งตัวแรง รายได้โต 57% YoY แตะ $12.01B (กลุ่ม Electric $9.80B และ Underground $2.22B) adjusted diluted EPS โต 82% แตะ $6.06 adjusted EBITDA อยู่ที่ $1.4B (มาร์จิ้น 12.1%) และกระแสเงินสดอิสระ $1.2B ผู้บริหารปรับเพิ่มเป้าปี FY2026 เป็นรายได้ $41.3B–$41.6B และ adjusted diluted EPS $17.90–$18.30 หนุนโดย backlog สูงสุดเป็นประวัติการณ์ $63.7B ($51.9B อยู่ในกลุ่ม Electric) และโมเดลลงมือทำเอง 85%–90% ซึ่งเป็นคูเมืองหลักของธุรกิจ",
+               "headline":  "Backlog สูงสุดเป็นประวัติการณ์หนุน PWR แกร่ง แม้โดนปรับลดเป้า valuation",
                "news":  [
-                            "วันที่ 17 พฤศจิกายน 2026 Quanta ประกาศเพิ่มเงินปันผลรายไตรมาส 18% เป็น $0.13 ต่อหุ้น ($0.52 ต่อปี) นับเป็นการเพิ่มปันผลระดับเลขสองหลักต่อเนื่องเป็นปีที่ 8",
-                            "วันที่ 17 พฤศจิกายน 2026 Morgan Stanley เริ่มต้นบทวิเคราะห์หุ้น PWR ด้วยคำแนะนำ Equal-Weight และราคาเป้าหมาย $636 โดยมองว่าความแข็งแกร่งด้านโครงข่ายไฟฟ้าสะท้อนในราคาหุ้นไปมากแล้ว",
-                            "วันที่ 2 ธันวาคม 2026 ซีอีโอ Duke Austin และซีเอฟโอ Jayshree Desai ร่วมเสวนาในงาน UBS Global Industrials and Transportation Conference โดยย้ำบทบาทผู้ให้บริการโซลูชันไฟฟ้าครบวงจรสำหรับสาธารณูปโภคและดาต้าเซ็นเตอร์",
-                            "ช่วงวันที่ 7–10 ธันวาคม 2026 หุ้น PWR ปรับตัวลงแรง รวมถึงร่วง 6.52% ในวันที่ 10 ธันวาคม ตามแรงขายทำกำไรและความกังวลเรื่องงบลงทุนกลุ่มโครงสร้างพื้นฐาน AI ในภาพรวม โดยไม่มีข่าวลบเฉพาะบริษัท"
+                            "วันที่ 14 ธันวาคม 2026 Truist ปรับลดราคาเป้าหมาย PWR จาก $967 เหลือ $882 และ Citi ลดจาก $882 เหลือ $851 แต่ทั้งคู่ยังคงคำแนะนำ Buy ส่วน Piper Sandler คงคำแนะนำ Buy ที่ $701 เมื่อ 2 ธันวาคม และ Bernstein คงคำแนะนำ Buy ที่ $804 ช่วงปลายพฤศจิกายน",
+                            "ในงาน UBS Global Industrials and Transportation Conference วันที่ 2 ธันวาคม 2026 ซีอีโอ Duke Austin และซีเอฟโอ Jayshree Desai เน้นย้ำจุดแข็งด้านการทำงานเอง 85%–90% การเติบโตแบบออร์แกนิกของกลุ่ม Electric ที่ 30%–40% และการขยายฐานการผลิตและซัพพลายเชนสู่เป้าหมาย 5–6 ล้านตารางฟุต",
+                            "วันที่ 17 พฤศจิกายน 2026 บอร์ดอนุมัติเพิ่มเงินปันผลรายไตรมาสราว 18% เป็น $0.13 ต่อหุ้น ($0.52 ต่อปี) นับเป็นปีที่ 8 ติดต่อกันที่เพิ่มปันผลในอัตราสองหลัก โดยกำหนดจ่ายวันที่ 13 มกราคม 2027",
+                            "ความเคลื่อนไหวของหุ้นช่วงปลายปี 2026 ยังได้แรงหนุนต่อเนื่องจากงบ Q3 2026 (29 ตุลาคม 2026) ที่รายได้พุ่ง 57% YoY แตะ $12.01B backlog ทะลุ $63.7B และการปรับเพิ่มคาดการณ์ทั้งปี 2026"
                         ],
-               "opportunity":  "การย่อตัวจากจุดสูงสุด $788.75 ลงมาที่ $598.57 ช่วยลดความร้อนแรงของมูลค่าหุ้นโดยที่พื้นฐานและ backlog $63.73 พันล้านยังไม่เปลี่ยนแปลง การอัปเกรดโครงข่ายไฟฟ้า ระบบเชื่อมโยงพลังงานหมุนเวียน และโครงการดาต้าเซ็นเตอร์ระดับกิกะวัตต์ล้วนต้องพึ่งพาแรงงานช่างฝีมือที่ขาดแคลน หากราคาหุ้นเริ่มทรงตัวแถว EMA 200 ($606.53) หรือกรอบล่าง Bollinger Band ($544.84) จะเปิดโอกาสติดตามจุดรับของธุรกิจคอขวดพลังงานระยะยาว",
-               "opportunityCheck":  "คะแนนโอกาส AI ของหน้าเว็บส่วนใหญ่เหมาะสมแล้ว ทั้งความเป็นผู้นำตลาด แรงงานช่างฝีมือที่เป็นคอขวด และการเติบโตของตลาด ซึ่งสะท้อนผ่าน backlog $63.7 พันล้านและรายได้ Q3 ที่โต 57% อย่างไรก็ตาม คะแนนสัดส่วนรายได้จาก AI ดูต่ำไปเล็กน้อย เพราะกลุ่ม Electric Infrastructure Solutions คิดเป็นถึง 81% ของรายได้รวม (สูงกว่าที่หน้าเว็บประเมินไว้ 75%) และกำลังเร่งตัวจากงานระบบไฟฟ้าและเครื่องกลของดาต้าเซ็นเตอร์ จึงควรขยับคะแนนด้านนี้ขึ้นเล็กน้อย แต่ยังต่ำกว่าหุ้น AI โดยตรงเนื่องจากงานสาธารณูปโภคไฟฟ้าหลักยังเป็นฐานสำคัญ",
+               "opportunity":  "Quanta ยืนอยู่ตรงคอขวดสำคัญของโครงสร้างพื้นฐานด้านพลังงานสำหรับ AI และการอัปเกรดกริดไฟฟ้าในอเมริกาเหนือ โครงการสายส่งแรงสูง 765-kV หลายปีในเท็กซัส โอไฮโอ และภูมิภาค MISO รวมถึงการเชื่อมต่อไฟฟ้าให้ดาต้าเซ็นเตอร์ขนาดใหญ่และการขยายโรงงานผลิตชิ้นส่วนภายใน ช่วยสร้างความชัดเจนของรายได้ระยะยาวที่หาได้ยาก เมื่อรวมกับ backlog Q3 ที่พุ่งขึ้นราว $10B ในไตรมาสเดียวแตะ $63.7B และเป้าหมายการเติบโตของ adjusted EPS ปี 2027 ที่ 15%–20% จึงเป็นแรงหนุนกระแสเงินสดระยะยาวได้ต่อเนื่อง",
+               "opportunityCheck":  "คะแนนย่อยบนหน้าเว็บโดยรวมสอดคล้องกับพื้นฐานของ Quanta โดยเฉพาะคะแนนการเติบโตของตลาด ตำแหน่งทางการแข่งขัน และอำนาจต่อรองจากคอขวด ที่สะท้อนถึงแรงงานทักษะสูงขนาดใหญ่ที่สุดและโมเดลทำงานเอง 85%–90% อย่างไรก็ตาม คะแนนการเปิดรับรายได้จาก AI ดูค่อนข้างต่ำเกินไปเล็กน้อยและควรขยับขึ้น เพราะสัดส่วนจริงของกลุ่ม Electric Infrastructure Solutions ใน FY2025 อยู่ที่ราว 81% (สูงกว่าที่หน้าเว็บประเมินไว้ 75%) และรายได้กลุ่ม Electric ใน Q3 2026 พุ่งถึง 58.8% YoY พร้อม backlog กลุ่มนี้ $51.9B ที่ผูกกับกริดและดาต้าเซ็นเตอร์ นอกจากนี้ คะแนน optionality อาจขยับขึ้นได้เล็กน้อยจากการซื้อกิจการ 5 ดีลในปี 2026 ที่เสริมด้านวิศวกรรมและการผลิตภายใน",
                "pros":  [
-                            "Backlog ทำสถิติสูงสุด $63.73 พันล้าน (+44.9% YTD) และรายได้ Q3 2026 พุ่ง 57.4% YoY สู่ $12.01 พันล้าน สะท้อนดีมานด์โครงข่ายไฟฟ้าและดาต้าเซ็นเตอร์แข็งแกร่ง",
-                            "ผู้บริหารปรับเพิ่มเป้าหมาย FY2026 เมื่อ 29 ตุลาคม 2026 เป็นรายได้ $41.3–$41.6 พันล้าน และ Adjusted EPS $17.90–$18.30",
-                            "ขึ้นเงินปันผลรายไตรมาส 18% เป็น $0.13 ต่อหุ้นเมื่อ 17 พฤศจิกายน 2026 ต่อเนื่องเป็นปีที่ 8 หนุนด้วยกระแสเงินสดอิสระ Q3 สูงถึง $1.20 พันล้าน",
-                            "มีแรงงานช่างฝีมือขนาดใหญ่ที่สุดในอเมริกาเหนือ (~69,500 คน) ซึ่งเป็นคอขวดสำคัญของการขยายสายส่งและโครงการดาต้าเซ็นเตอร์ระดับกิกะวัตต์"
+                            "Backlog สูงสุดเป็นประวัติการณ์ $63.7B (กลุ่ม Electric $51.9B) สร้างความชัดเจนของรายได้หลายปีจากงานกริดไฟฟ้าและดาต้าเซ็นเตอร์",
+                            "งบ Q3 2026 รายได้พุ่ง 57% YoY แตะ $12.01B และ adjusted EPS โต 82% แตะ $6.06 พร้อมปรับเพิ่มเป้ารายได้ FY2026 เป็น $41.3B–$41.6B",
+                            "โมเดลทำงานเอง 85%–90% และแรงงานช่างทักษะขนาดใหญ่ที่สุด ช่วยรักษาอำนาจตั้งราคาในฐานะคอขวดหลักของการขยายกริด",
+                            "บอร์ดขึ้นเงินปันผลรายไตรมาสราว 18% เป็น $0.13 ต่อหุ้นเมื่อ 17 พฤศจิกายน 2026 นับเป็นปีที่ 8 ติดต่อกันที่เพิ่มระดับสองหลัก",
+                            "ภาพเทคนิคฟื้นตัวดีขึ้น โดยราคา ($667.85) ยืนเหนือเส้น EMA ทั้งสามเส้นพร้อมแรงส่ง MACD เป็นบวก"
                         ],
                "risks":  [
-                             "แรงกดดันด้านมูลค่าหุ้นหากแผนลงทุนดาต้าเซ็นเตอร์ AI ล่าช้าหรือต้นทุนทางการเงินของกลุ่มสาธารณูปโภคสูงขึ้น",
-                             "ความเสี่ยงด้านการบริหารโครงการ ค่าแรงปรับขึ้น หรือความล่าช้าในการขอใบอนุญาตสายส่งไฟฟ้าขนาดใหญ่",
-                             "ความเสี่ยงในการผสานกิจการจากการเข้าซื้อผู้รับเหมาระบบไฟฟ้าและเครื่องกลหลายแห่งอย่างต่อเนื่อง",
-                             "สัญญาณเทคนิคอาจไหลลงต่อสู่แนวรับกรอบล่าง Bollinger Band ที่ $544.84 หากไม่สามารถยืนเหนือโซน $597–$606 ได้"
+                             "ความเสี่ยงที่ valuation จะถูกบีบตัว หากงบลงทุนด้านไฟฟ้าของสาธารณูปโภคหรือดาต้าเซ็นเตอร์ AI ชะลอลงหลังหุ้นพุ่งกว่า 50% ในปี 2026",
+                             "ภาวะขาดแคลนแรงงานช่างทักษะ โครงการล่าช้า หรือต้นทุนบานปลายระหว่างส่งมอบ backlog $63.7B",
+                             "ความเสี่ยงด้านการควบรวมกิจการ หลังใช้เงินราว $1.8B เข้าซื้อ 5 บริษัทในช่วง 9 เดือนแรกของปี 2026",
+                             "ความล่าช้าด้านใบอนุญาต กฎระเบียบ หรือการเชื่อมต่อระบบสำหรับโครงการสายส่งแรงสูง 765-kV"
                          ],
-               "summary":  "หุ้น Quanta Services (PWR) ร่วงลง 6.52% ปิดที่ $598.57 เมื่อวันที่ 10 ธันวาคม 2026 จนหลุดเส้นค่าเฉลี่ย 200 วัน แม้ไม่มีข่าวลบเฉพาะบริษัท พื้นฐานธุรกิจยังแกร่งมากจากรายได้ Q3 2026 ที่ $12.01 พันล้าน (+57.4% YoY) backlog สูงเป็นประวัติการณ์ $63.73 พันล้าน การปรับเพิ่มเป้าทั้งปี FY2026 และขึ้นปันผล 18% เมื่อ 17 พฤศจิกายน แรงขายล่าสุดจึงเกิดจากความกังวลเรื่องมูลค่าหุ้น—สอดคล้องกับที่ Morgan Stanley ให้ Equal-Weight—และความผันผวนของกลุ่มโครงสร้างพื้นฐาน AI มากกว่าความอ่อนแอของคูเมืองธุรกิจ",
-               "technical":  "ณ วันที่ 10 ธันวาคม 2026 หุ้น PWR ปิดที่ $598.57 (-6.52%) ใกล้จุดต่ำสุดระหว่างวันที่ $597.52 ทำให้ภาพเทคนิคระยะสั้นเปลี่ยนเป็นขาลง (bearish) ราคาหลุดต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA ซึ่งให้น้ำหนักราคาล่าสุดมากกว่าเพื่อดูแนวโน้ม) ทั้งสามเส้น ได้แก่ EMA 50 ($618.32), EMA 100 ($625.25) และเส้นระยะยาว EMA 200 ($606.53) โดย EMA 50 ตัดลงต่ำกว่า EMA 100 แล้ว สะท้อนแรงส่งระยะกลางที่อ่อนลง แม้ทั้งสองเส้นยังอยู่เหนือ EMA 200 ด้าน Bollinger Bands (กรอบความผันผวน 20 วัน) ราคาหลุดเส้นกลาง $611.63 ลงสู่โซนครึ่งล่าง โดยมีแนวรับถัดไปที่กรอบล่าง $544.84 และมีแนวต้านด้านบนในช่วง $606–$625 ด้านโมเมนตัมยังผสมผสาน: RSI 14 (ดัชนีวัดแรงส่ง 0–100; ต่ำกว่า 30 คือขายมากเกินไป) ลดลงมาที่ 47.11 ต่ำกว่าเส้นกลาง 50 ขณะที่ MACD (ตัวชี้วัดโมเมนตัมแนวโน้ม) ยังเป็นบวกเล็กน้อยที่ 6.90 เหนือเส้น Signal ที่ 5.42 (ฮิสโตแกรม +1.48) แต่เสี่ยงหักหัวลง ราคาปัจจุบันอยู่กึ่งกลางพอดีของกรอบ 52 สัปดาห์ ($408.36–$788.75) จุดที่พอช่วยบรรเทาคือปริมาณซื้อขายวันที่ 10 ธันวาคมอยู่ที่ 1.29 ล้านหุ้น ต่ำกว่าค่าเฉลี่ย 20 วัน (1.43 ล้านหุ้น) ราว 9.7% บ่งชี้ว่าเป็นแรงขายที่ไม่ใช่ภาวะตื่นตระหนกเต็มรูปแบบ"
+               "summary":  "Quanta Services (PWR) ปิดตลาดวันที่ 24 ธันวาคม 2026 ที่ $667.85 (+0.45%) ฟื้นตัวกลับมายืนเหนือเส้นค่าเฉลี่ยเคลื่อนที่ EMA 50, 100 และ 200 วันได้อีกครั้งหลังพักฐานจากจุดสูงสุด $788.75 ด้านพื้นฐานยังแข็งแกร่งมาก งบ Q3 2026 รายได้โต 57% YoY แตะ $12.01B backlog พุ่งแตะ $63.7B และผู้บริหารปรับเพิ่มคาดการณ์ทั้งปี การขึ้นปันผล 18% ในเดือนพฤศจิกายนและข้อมูลจากงาน UBS วันที่ 2 ธันวาคมช่วยตอกย้ำคูเมืองด้านการทำงานเอง 85%–90% ข้อควรระวังหลักคือ valuation หลัง Truist และ Citi ปรับลดราคาเป้าหมายเมื่อ 14 ธันวาคม และวอลุ่มช่วงก่อนวันหยุดที่เบาบาง ภาพเทคนิคยังเป็น bullish และสมมติฐานคูเมืองระยะยาวยัง intact",
+               "technical":  "จากข้อมูลย้อนหลัง 501 วันทำการ ภาพเทคนิคของ PWR ณ วันที่ 24 ธันวาคม 2026 อยู่ในทิศทางสร้างสรรค์ ราคาปิด $667.85 (+0.45%) ยืนเหนือเส้น EMA (เส้นค่าเฉลี่ยเคลื่อนที่แบบให้น้ำหนักข้อมูลล่าสุดเพื่อดูแนวโน้ม) ทั้งสามเส้น ได้แก่ EMA 50 ที่ $624.47 (+6.9%), EMA 100 ที่ $627.06 (+6.5%) และ EMA 200 ที่ $608.98 (+9.7%) อย่างไรก็ตาม EMA 50 ยังต่ำกว่า EMA 100 อยู่ $2.59 บ่งชี้ว่าการฟื้นตัวยังไม่ทำให้เส้นค่าเฉลี่ยเรียงตัวเป็นขาขึ้นสมบูรณ์ ด้านโมเมนตัม MACD (12/26/9 — เครื่องมือวัดแรงส่งตามแนวโน้ม) อยู่ที่ 13.36 เหนือเส้น signal ที่ 7.91 ทำให้ histogram เป็นบวก +5.44 ขณะที่ RSI 14 (มาตรวัดโมเมนตัม 0–100; ต่ำกว่า 30 คือขายมากเกินไป เกิน 70 คือซื้อมากเกินไป) อยู่ที่ 59.04 อยู่ในโซนแข็งแรงแต่ยังไม่ร้อนแรงเกินไป บน Bollinger Bands (20/2 — กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่ครึ่งบนระหว่างแนวรับเส้นกลาง ($633.12) กับแนวต้านกรอบบน ($699.83) และอยู่ราว 68% ของกรอบ 52 สัปดาห์ ($408.36–$788.75) ส่วนปริมาณซื้อขาย 362,700 หุ้น อยู่ที่เพียง 26% ของค่าเฉลี่ย 20 วัน (1,401,875 หุ้น) ตามลักษณะวันก่อนคริสต์มาส จึงยังไม่ยืนยันแรงซื้ออย่างหนักแน่น"
            },
     "sources":  [
                     {
                         "date":  "2026-02-19",
                         "publisher":  "SEC EDGAR",
-                        "title":  "Quanta Services, Inc. FY2025 Annual Report (Form 10-K)",
+                        "title":  "Quanta Services FY2025 Form 10-K Annual Report",
                         "url":  "https://www.sec.gov/Archives/edgar/data/1050915/000105091526000006/pwr-20251231.htm"
                     },
                     {
                         "date":  "2026-10-29",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "Quanta Services, Inc. Q3 2026 Quarterly Report (Form 10-Q)",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1050915/000105091526000041/pwr-20260930.htm"
+                        "publisher":  "Quanta Services Investor Relations",
+                        "title":  "Quanta Services Reports Third Quarter 2026 Results",
+                        "url":  "https://investors.quantaservices.com"
+                    },
+                    {
+                        "date":  "2026-11-17",
+                        "publisher":  "Quanta Services Investor Relations",
+                        "title":  "Quanta Services Announces Quarterly Cash Dividend Increase to $0.13 per Share",
+                        "url":  "https://investors.quantaservices.com"
                     },
                     {
                         "date":  "2026-12-02",
-                        "publisher":  "Quanta Services Investor Relations",
-                        "title":  "Quanta Services Press Releases (Q3 2026 Results, Dividend Increase, and UBS Conference)",
-                        "url":  "https://investors.quantaservices.com/news-events/press-releases"
+                        "publisher":  "Investing.com",
+                        "title":  "Quanta Services at UBS Global Industrials and Transportation Conference Highlights",
+                        "url":  "https://www.investing.com"
+                    },
+                    {
+                        "date":  "2026-12-14",
+                        "publisher":  "Stock Analysis",
+                        "title":  "Quanta Services (PWR) Analyst Ratings and Price Targets",
+                        "url":  "https://stockanalysis.com/stocks/pwr/forecast/"
                     }
                 ],
     "revenueMix":  {
@@ -737,13 +755,13 @@
                                         {
                                             "ai":  "partly",
                                             "name":  "Electric Infrastructure Solutions",
-                                            "name_th":  "โครงสร้างพื้นฐานไฟฟ้าและระบบส่งกำลัง",
+                                            "name_th":  "โซลูชันโครงสร้างพื้นฐานไฟฟ้า (สายส่ง สถานีไฟฟ้า ดาต้าเซ็นเตอร์)",
                                             "pct":  81
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "Underground Utility \u0026 Infrastructure Solutions",
-                                            "name_th":  "สาธารณูปโภคใต้ดินและโครงสร้างพื้นฐานท่อส่ง",
+                                            "name_th":  "สาธารณูปโภคและโครงสร้างพื้นฐานใต้ดิน",
                                             "pct":  19
                                         }
                                     ],

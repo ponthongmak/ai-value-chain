@@ -2,85 +2,47 @@
     "ticker":  "PANW",
     "name":  "Palo Alto Networks",
     "symbol":  "NASDAQ:PANW",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:59:37Z",
+    "generatedAt":  "2026-12-25T14:46:42Z",
     "costUsd":  null,
+    "durationSec":  97,
+    "tokens":  null,
     "stance":  "bullish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NASDAQ:PANW",
                        "yahoo":  "PANW",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:56:55Z",
-                       "price":  439.12,
-                       "open":  447.55,
-                       "high":  461.15,
-                       "low":  437.3,
-                       "volume":  6641100,
-                       "avgVolume20":  9532345,
-                       "changePct":  -3.67,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T14:45:09Z",
+                       "price":  500.95,
+                       "open":  497.9,
+                       "high":  506.91,
+                       "low":  496.8,
+                       "volume":  2876200,
+                       "avgVolume20":  8228370,
+                       "changePct":  0.88,
                        "historyDays":  501,
-                       "ema50":  380.38,
-                       "ema100":  358.39,
-                       "ema200":  317.44,
+                       "ema50":  410.92,
+                       "ema100":  378.91,
+                       "ema200":  331.97,
                        "bb":  {
-                                  "upper":  494.17,
-                                  "middle":  385.02,
-                                  "lower":  275.87
+                                  "upper":  522.84,
+                                  "middle":  451.23,
+                                  "lower":  379.62
                               },
                        "macd":  {
-                                    "macd":  27.99,
-                                    "signal":  18.7,
-                                    "hist":  9.29
+                                    "macd":  31.66,
+                                    "signal":  28.05,
+                                    "hist":  3.6
                                 },
-                       "rsi14":  61.62,
-                       "high52w":  481.24,
+                       "rsi14":  72.24,
+                       "high52w":  506.91,
                        "low52w":  139.57,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         290.92
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         285.26
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         293.09
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         304.2
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         332
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         341.02
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         352.04
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         348.06
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         357.53
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         337.04
-                                     ],
                                      [
                                          "2026-07-08",
                                          320.59
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          439.12
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         439.82
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         430.13
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         439.64
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         455.27
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         465.99
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         487.45
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         493.26
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         492.88
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         496.6
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         500.95
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          241.01,
-                                          242.74,
-                                          244.72,
-                                          247.05,
-                                          250.38,
-                                          253.93,
-                                          257.78,
-                                          261.32,
-                                          265.1,
-                                          267.92,
                                           269.98,
                                           272.66,
                                           274.75,
@@ -642,111 +634,129 @@
                                           370.87,
                                           374.8,
                                           377.98,
-                                          380.38
+                                          380.38,
+                                          382.71,
+                                          384.57,
+                                          386.73,
+                                          389.41,
+                                          392.42,
+                                          396.14,
+                                          399.95,
+                                          403.6,
+                                          407.24,
+                                          410.92
                                       ]
                    },
     "en":  {
-               "caution":  "After rallying more than 40% in a month to $481.24, PANW carries elevated valuation and execution risk. Investors must absorb multiple simultaneous integrations—CyberArk, Chronosphere, and now Applied Compute—while GAAP operating margins compress under acquisition and stock-based compensation costs. Committing ~$3 billion in GPU CapEx through FY2030 also moves Palo Alto Networks away from its historically asset-light software profile, competing closer to hyperscalers. Any slowdown in platformization billings or broader software multiple compression could trigger a sharp retest of the $380–$385 support zone.",
+               "caution":  "At $500.95, PANW trades near 106x–116x forward earnings and over 800x trailing GAAP earnings, leaving little room for error if integration stumbles or growth slows. With RSI 14 at 72.24 and price far above EMA 50 ($410.92), short-term pullback risk is elevated. Watch execution on the $4.5B Applied Compute deal, the pending Terra and Clutch integrations, and any developments in Dan McGill\u0027s November 2026 accounting lawsuit.",
                "cons":  [
-                            "The $4.5 billion all-stock Applied Compute deal and 15 million new incentive shares approved on December 8 increase equity dilution.",
-                            "Plans for over 100 MW of inference capacity and ~$3 billion in GPU CapEx through FY2030 raise capital intensity.",
-                            "GAAP operating income fell to $96 million in Q1 FY2027 from $309 million a year earlier amid acquisition and R\u0026D expenses.",
-                            "After surging over 40% in a month, shares trade at a rich multiple and remain sensitive to software-sector pullbacks."
+                            "Valuation is stretched at roughly 106x–116x forward earnings and over 800x trailing GAAP earnings.",
+                            "RSI 14 sits at 72.24 in overbought territory, while Dec 24 volume was 65% below the 20-day average.",
+                            "A late-November 2026 whistleblower lawsuit alleges premature revenue booking, creating legal overhang despite company denial.",
+                            "Rapid M\u0026A, including the $4.5B Applied Compute all-stock deal, raises dilution and integration-execution risk.",
+                            "FY2026 GAAP net income fell to $307M from $1.13B on higher stock-based compensation and acquisition costs."
                         ],
-               "fundamental":  "Palo Alto Networks is the largest cybersecurity consolidator, spanning network firewalls, cloud security, identity (via the $25 billion CyberArk deal closed February 11, 2026), observability (Chronosphere, closed January 29, 2026), and Cortex AI security operations. In FY2026 (ended July 31, 2026), revenue rose 25% to $11.48 billion, split 80% subscription and support ($9.20 billion) and 20% product ($2.28 billion). Q1 FY2027 (ended October 31, 2026) accelerated further: revenue jumped 39% to $3.44 billion, RPO hit $21.0 billion (+35%), and adjusted free cash flow reached $1.9 billion (56.2% margin), though GAAP operating income dropped to $96 million on acquisition and R\u0026D costs. The November 18 $4.5 billion Applied Compute deal extends PANW into secure open-weight AI model hosting, deepening its AI value-chain role while adding GPU CapEx.",
-               "headline":  "Strong Q1 beat and AI expansion drive rally, with healthy pullback",
+               "fundamental":  "Palo Alto Networks is executing its platform consolidation strategy at scale, shifting customers from point tools onto integrated network, cloud, and Cortex security operations. In Q1 FY2027 (ended Oct 31, 2026), revenue jumped 39% YoY to $3.44B, non-GAAP operating margin reached 30.7%, and remaining performance obligations climbed 35% to $21.0B. Management raised full-year FY2027 revenue guidance to $14.52B–$14.57B. In the AI value chain, PANW sells the security layer enterprises need to deploy AI safely: Prisma AIRS hit nearly $170M ARR in five quarters, while the $4.5B Applied Compute, Clutch Security, and Terra Security deals push it into open-weight model post-training, AI-agent identity, and automated offensive testing.",
+               "headline":  "PANW hits record highs on AI deals and raised guidance, but valuation looks stretched",
                "news":  [
-                            "On November 18, 2026, PANW reported Q1 FY2027 revenue of $3.44 billion (+39% YoY) and non-GAAP EPS of $1.05, beating estimates and raising full-year FY2027 revenue guidance to $14.52–$14.57 billion.",
-                            "Also on November 18, 2026, PANW agreed to acquire enterprise open-weight AI startup Applied Compute for $4.5 billion in stock (expected to close Q3 FY2027) and outlined ~$3 billion in GPU CapEx through FY2030 for 100+ MW of inference capacity.",
-                            "In early December 2026, CEO Nikesh Arora warned on CNBC that post-quantum encryption upgrades represent a \"Y2K event\" with timelines compressed toward March 2027 following NSA directives, fueling a cybersecurity rally that lifted PANW to $481.24.",
-                            "On December 8, 2026, shareholders approved reserving 15 million additional shares for the 2021 Equity Incentive Plan, while Wall Street firms including Jefferies ($550) and Wedbush ($525) raised price targets before shares dipped 3.67% on December 10 amid broader software weakness."
+                            "On Dec 23, 2026, Palo Alto Networks announced plans to acquire Terra Security (reported ~$550M) for agentic offensive security, integrating AI-driven attack simulation and penetration testing into Cortex and Unit 42.",
+                            "On Dec 17, 2026, PANW agreed to acquire Clutch Security to discover and protect non-human and AI-agent identities inside Prisma AIRS, alongside smaller December Israeli deals including Tamnoon, Beacon Security, and Botanica Software Labs.",
+                            "On Nov 18, 2026, PANW reported Q1 FY2027 revenue of $3.44B (+39% YoY), NGS ARR of $9.73B (+66% YoY), non-GAAP EPS of $1.05, raised FY2027 revenue guidance to $14.52B–$14.57B, and announced the $4.5B all-stock Applied Compute acquisition.",
+                            "In late November 2026, former Regional VP Dan McGill filed a Sarbanes-Oxley retaliation lawsuit in New York alleging premature revenue booking via resellers; PANW called the claims completely meritless.",
+                            "Between Dec 2026 notes, Wall Street raised targets on AI-security demand—including Bank of America ($560), Yorkville Ives ($550 on Dec 24), Wells Fargo ($540), Citizens JMP ($525), and Robert W. Baird ($520)."
                         ],
-               "opportunity":  "Palo Alto Networks sits at the intersection of two urgent enterprise spending waves: securing AI deployments and upgrading to post-quantum cryptography. With 170 net new platformizations in Q1 FY2027 and $21.0 billion in remaining performance obligations, large enterprises are visibly consolidating point security tools onto PANW\u0027s unified stack. If Applied Compute successfully pairs open-weight AI model serving with Prisma AIRS and Cortex governance, PANW could capture durable recurring budgets from AI infrastructure adoption—backed by $1.9 billion in quarterly adjusted free cash flow.",
-               "opportunityCheck":  "The page\u0027s AI revenue exposure score looks slightly too low now and deserves a modest upward revision. Palo Alto Networks is no longer just adding AI features to legacy tools: Prisma AIRS and Cortex are driving rapid Next-Generation Security growth, and the November 18 Applied Compute acquisition plus a 100+ MW inference buildout directly target enterprise AI infrastructure. Optionality also skews higher with post-quantum cryptography demand. However, the modest bottleneck score remains appropriate—cybersecurity software lacks physical supply-chain scarcity, and funding GPUs introduces new capital risk.",
+               "opportunity":  "AI accelerates both attack volume and enterprise security complexity, making consolidated platforms more valuable over time. If PANW successfully integrates Applied Compute, Clutch, and Terra, it can expand beyond firewalls and security operations into securing the full enterprise AI lifecycle—from open-weight model training to agent identities and automated testing—while continuing to convert customers onto higher-margin recurring subscriptions.",
+               "opportunityCheck":  "The AI-opportunity sub-scores look mostly reasonable, though optionality deserves a modest bump upward. Direct AI revenue exposure should stay low because Prisma AIRS, despite rapid growth to nearly $170M ARR, remains a small slice of FY2026\u0027s $11.48B revenue base. Market growth and competitive position reflect strong platformization traction and rising AI-driven threats, while bottleneck power rightly stays moderate due to capable peers. However, pending deals for Applied Compute, Clutch Security, and Terra Security meaningfully widen PANW\u0027s future addressable market across open-weight model security, AI-agent identities, and autonomous offensive testing.",
                "pros":  [
-                            "Q1 FY2027 revenue jumped 39% YoY to $3.44 billion, prompting management to raise full-year guidance to $14.52–$14.57 billion.",
-                            "Platform consolidation accelerated with 170 net new platformizations, lifting Next-Generation Security ARR 66% YoY to $9.73 billion.",
-                            "Post-quantum cryptography urgency and AI-driven cyber threats are compressing enterprise security upgrade timelines into early 2027.",
-                            "Technical structure stays bullish at $439.12, holding well above the EMA 50 ($380.38) with lighter volume on the pullback."
+                            "Q1 FY2027 revenue rose 39% YoY to $3.44B as NGS ARR surged 66% to $9.73B.",
+                            "Management raised full-year FY2027 revenue guidance to $14.52B–$14.57B with record 30.7% non-GAAP operating margin.",
+                            "Late-2026 acquisitions (Applied Compute, Clutch, Terra) expand PANW across AI model, agent-identity, and offensive security.",
+                            "Added roughly 170 net new platformizations in Q1 FY2027, reinforcing its core consolidation moat.",
+                            "Prisma AIRS reached nearly $170M ARR in five quarters, becoming the company\u0027s fastest-growing product."
                         ],
                "risks":  [
-                             "Multi-deal integration risk across CyberArk ($25B), Chronosphere ($3.35B), and Applied Compute ($4.5B) while maintaining platform execution.",
-                             "Share dilution from the $4.5B all-stock Applied Compute deal and 15 million newly reserved equity-incentive shares.",
-                             "Higher capital intensity and margin pressure from committing ~$3B in GPU CapEx through FY2030 to build inference capacity.",
-                             "Valuation compression if software-sector sentiment weakens or platformization billings growth moderates."
+                             "Heavy M\u0026A integration and equity dilution from the $4.5B Applied Compute all-stock deal plus multiple December 2026 startup purchases.",
+                             "Accounting and reputational overhang from the late-November 2026 whistleblower lawsuit alleging premature reseller revenue recognition.",
+                             "Valuation compression risk if NGS ARR growth slows from 66% or FY2027 guidance disappoints.",
+                             "Compressed GAAP profitability from stock-based compensation, amortization, and integration expenses.",
+                             "Intense competition in cloud and AI security from major platform and point-solution rivals."
                          ],
-               "summary":  "Palo Alto Networks (PANW) rallied to a 52-week high of $481.24 before easing 3.67% to $439.12 on December 10, 2026. The surge followed a November 18 Q1 FY2027 beat—revenue up 39% YoY to $3.44 billion and Next-Generation Security ARR up 66% to $9.73 billion—alongside a $4.5 billion all-stock deal for AI startup Applied Compute and early-December post-quantum encryption tailwinds. Technicals remain bullish above all key moving averages, and the platform-consolidation moat is intact, though rich valuation, equity dilution, and a new $3 billion GPU CapEx plan add execution risk.",
-               "technical":  "PANW maintains a strong bullish trend despite a 3.67% pullback to $439.12 on December 10, 2026. Price sits well above all three exponential moving averages (EMAs—trend-following averages weighted toward recent prices), stacked in bullish order: EMA 50 at $380.38, EMA 100 at $358.39, and EMA 200 at $317.44. Momentum remains constructive. The MACD (12/26/9—a trend-momentum gauge comparing two moving averages) sits at 27.99, well above its 18.70 signal line with a +9.29 histogram. Meanwhile, RSI 14 (a 0–100 momentum gauge where over 70 signals overbought) cooled to 61.62, easing prior froth. Within its Bollinger Bands (20/2—a volatility envelope around the 20-day average), PANW sits in the upper half between the $385.02 middle band and $494.17 upper band, roughly 9% below its $481.24 52-week high ($139.57 low). Crucially, December 10 volume of 6.64 million was 30% below the 9.53 million 20-day average, pointing to routine profit-taking rather than heavy distribution. Support sits near $380–$385 (EMA 50 and middle band), with resistance at $481.24–$494.17."
+               "summary":  "Palo Alto Networks closed at $500.95 on Dec 24, 2026, matching a new 52-week intraday high ($506.91) after a strong late-year rally. Q1 FY2027 earnings on Nov 18 delivered 39% revenue growth ($3.44B), 66% Next-Generation Security ARR growth ($9.73B), and raised FY2027 guidance. Aggressive AI acquisitions—Applied Compute ($4.5B), Clutch Security (Dec 17), and Terra Security (Dec 23)—reinforce its platform-consolidation moat. However, RSI 14 above 72 signals overbought conditions, valuation sits above 106x forward earnings, and a former executive\u0027s late-November accounting lawsuit adds headline risk.",
+               "technical":  "The primary trend is firmly bullish. At $500.95 on Dec 24, 2026, PANW trades well above all three exponential moving averages (trend-smoothing averages), stacked in bullish order: EMA 50 ($410.92) above EMA 100 ($378.91) above EMA 200 ($331.97). That wide gap—about 22% above EMA 50 and 51% above EMA 200—shows strong upward momentum but also leaves the stock stretched. Momentum indicators confirm strength yet flag near-term heat: MACD (12/26/9, a trend-momentum gauge) sits at 31.66 above its 28.05 signal line with a positive histogram (+3.60), while RSI 14 (a 0–100 momentum gauge where above 70 is overbought) reads 72.24. In volatility and range terms, price sits near the top of its 52-week range ($139.57–$506.91) and in the upper part of the Bollinger Bands (20/2, a volatility envelope) between the middle band ($451.23) and upper band ($522.84). Volume confirmation was weak on the holiday-shortened Dec 24 session: 2.88M shares versus a 20-day average of 8.23M. Near-term resistance sits at $506.91 and $522.84, with initial support around $451.23 and $410.92."
            },
     "th":  {
-               "caution":  "หลังราคาพุ่งกว่า 40% ในหนึ่งเดือนสู่ $481.24 หุ้น PANW มีความเสี่ยงด้านมูลค่าที่ตึงตัวและการบริหารจัดการมากขึ้น นักลงทุนต้องติดตามการควบรวมหลายดีลพร้อมกัน ทั้ง CyberArk, Chronosphere และ Applied Compute ขณะที่อัตรากำไรจากการดำเนินงานแบบ GAAP ถูกกดดันจากค่าใช้จ่ายควบรวมและหุ้นตอบแทนพนักงาน นอกจากนี้ แผนลงทุน GPU CapEx ราว $3 พันล้านถึง FY2030 ยังทำให้บริษัทขยับออกจากโมเดลซอฟต์แวร์ที่ใช้ทุนต่ำและเข้าใกล้การแข่งขันกับ hyperscalers หากยอดบิลลิ่งจาก platformization ชะลอหรือกลุ่มซอฟต์แวร์ถูกขายทำกำไร หุ้นอาจย่อทดสอบแนวรับ $380–$385 ได้",
+               "caution":  "ที่ราคา $500.95 หุ้น PANW ซื้อขายที่ forward P/E ราว 106–116 เท่า และ trailing GAAP P/E สูงกว่า 800 เท่า ทำให้มีพื้นที่ให้ผิดพลาดได้น้อยมากหากการรวมกิจการสะดุดหรือการเติบโตชะลอลง ขณะที่ RSI 14 อยู่ที่ 72.24 และราคาอยู่สูงกว่า EMA 50 ($410.92) ค่อนข้างมาก จึงมีความเสี่ยงของการย่อตัวระยะสั้น ควรติดตามการปิดดีล Applied Compute มูลค่า $4.5B การผสานรวม Terra และ Clutch รวมถึงความคืบหน้าคดีฟ้องร้องด้านบัญชีที่ยื่นเมื่อปลายเดือนพฤศจิกายน 2026",
                "cons":  [
-                            "ดีลซื้อ Applied Compute มูลค่า $4.5 พันล้านแบบจ่ายเป็นหุ้นทั้งหมด และมติผู้ถือหุ้นวันที่ 8 ธ.ค. อนุมัติสำรองหุ้นเพิ่ม 15 ล้านหุ้น เพิ่มแรงไดลูชัน",
-                            "แผนสร้างกำลังประมวลผล inference กว่า 100 MW และลงทุน GPU CapEx ราว $3 พันล้านถึง FY2030 เพิ่มความเข้มข้นในการใช้เงินทุน",
-                            "กำไรจากการดำเนินงานแบบ GAAP ใน Q1 FY2027 ลดลงเหลือ $96 ล้าน จาก $309 ล้านในปีก่อน จากค่าใช้จ่ายควบรวมและ R\u0026D",
-                            "หลังราคาขึ้นแรงกว่า 40% ในรอบเดือน มูลค่าหุ้นอยู่ในระดับสูงและเปราะบางต่อแรงขายในกลุ่มซอฟต์แวร์"
+                            "มูลค่าหุ้นตึงตัวที่ forward P/E ราว 106–116 เท่า และ trailing GAAP P/E สูงกว่า 800 เท่า",
+                            "RSI 14 อยู่ที่ 72.24 เข้าเขตซื้อมากเกินไป ขณะที่ปริมาณซื้อขายวันที่ 24 ธ.ค. ต่ำกว่าค่าเฉลี่ย 20 วันถึง 65%",
+                            "คดีฟ้องร้องจากอดีตผู้บริหารปลายเดือน พ.ย. 2026 กล่าวหาเรื่องการรับรู้รายได้ล่วงหน้า สร้างความเสี่ยงด้านข่าวสารแม้บริษัทปฏิเสธ",
+                            "การเข้าซื้อกิจการถี่ รวมถึงดีลแลกหุ้น Applied Compute มูลค่า $4.5B เพิ่มความเสี่ยงด้าน dilution และการรวมระบบ",
+                            "กำไรสุทธิ GAAP ปี FY2026 ลดลงเหลือ $307M จาก $1.13B จากค่าใช้จ่ายหุ้นพนักงานและต้นทุนการเข้าซื้อกิจการ"
                         ],
-               "fundamental":  "Palo Alto Networks คือผู้นำด้านการรวมแพลตฟอร์มความปลอดภัยไซเบอร์ ครอบคลุมไฟร์วอลล์ คลาวด์ ความปลอดภัยอัตลักษณ์ (จากดีลซื้อ CyberArk มูลค่า $25 พันล้านที่ปิด 11 ก.พ. 2026) ระบบสังเกตการณ์คลาวด์ (Chronosphere ปิด 29 ม.ค. 2026) และ Cortex AI ในปี FY2026 (สิ้นสุด 31 ก.ค. 2026) รายได้โต 25% เป็น $11.48 พันล้าน แบ่งเป็นสมาชิกและบริการสนับสนุน 80% ($9.20 พันล้าน) และผลิตภัณฑ์ 20% ($2.28 พันล้าน) งบ Q1 FY2027 (สิ้นสุด 31 ต.ค. 2026) เร่งตัวขึ้นอีก รายได้พุ่ง 39% เป็น $3.44 พันล้าน RPO แตะ $21.0 พันล้าน (+35%) และกระแสเงินสดอิสระปรับปรุง $1.9 พันล้าน (มาร์จิน 56.2%) แม้กำไรดำเนินงาน GAAP ลดลงเหลือ $96 ล้าน ดีลซื้อ Applied Compute เมื่อ 18 พ.ย. ช่วยขยายบทบาทสู่โครงสร้างพื้นฐาน AI แบบ open-weight แต่แลกกับภาระ GPU CapEx ที่สูงขึ้น",
-               "headline":  "งบ Q1 แกร่งและรุก AI หนุนขาขึ้น ก่อนย่อพักฐานอย่างมีสุขภาพดี",
+               "fundamental":  "Palo Alto Networks กำลังขับเคลื่อนกลยุทธ์รวมแพลตฟอร์มความปลอดภัย (platform consolidation) ได้อย่างแข็งแกร่ง โดยดึงลูกค้าให้ย้ายจากเครื่องมือแยกส่วนมาใช้ระบบไฟร์วอลล์ คลาวด์ และ Cortex แบบครบวงจร ในไตรมาส 1 FY2027 (สิ้นสุด 31 ต.ค. 2026) รายได้พุ่ง 39% YoY เป็น $3.44B อัตรากำไรจากการดำเนินงาน non-GAAP อยู่ที่ 30.7% และ RPO (ภาระผูกพันที่ยังไม่รับรู้รายได้) โต 35% เป็น $21.0B พร้อมปรับเพิ่มคาดการณ์รายได้ทั้งปี FY2027 เป็น $14.52B–$14.57B ในห่วงโซ่คุณค่า AI บริษัทรับบทเป็นผู้สร้างชั้นความปลอดภัยให้องค์กรนำ AI ไปใช้ได้อย่างมั่นใจ โดย Prisma AIRS ทำ ARR เกือบ $170M ในห้าไตรมาส และดีล Applied Compute ($4.5B), Clutch Security และ Terra Security ช่วยขยายสู่การเทรนโมเดล open-weight ตัวตนของ AI agent และการทดสอบเจาะระบบอัตโนมัติ",
+               "headline":  "PANW ทำจุดสูงสุดใหม่รับดีล AI และปรับเพิ่มเป้า แต่ราคาหุ้นเริ่มตึงตัว",
                "news":  [
-                            "วันที่ 18 พ.ย. 2026 PANW รายงานงบ Q1 FY2027 รายได้ $3.44 พันล้าน (+39% YoY) และ non-GAAP EPS $1.05 ดีกว่าคาด พร้อมปรับเพิ่มเป้ารายได้ทั้งปี FY2027 เป็น $14.52–$14.57 พันล้าน",
-                            "วันเดียวกัน 18 พ.ย. 2026 บริษัทประกาศซื้อสตาร์ทอัพ AI ด้าน open-weight ชื่อ Applied Compute มูลค่า $4.5 พันล้านด้วยหุ้นทั้งหมด (คาดปิดดีล Q3 FY2027) พร้อมแผนลงทุน GPU CapEx ราว $3 พันล้านถึง FY2030 สำหรับกำลัง inference กว่า 100 MW",
-                            "ต้นเดือน ธ.ค. 2026 ซีอีโอ Nikesh Arora ให้สัมภาษณ์ CNBC เตือนว่าการเปลี่ยนผ่านสู่การเข้ารหัส post-quantum เป็นเหมือน \"เหตุการณ์ Y2K\" ที่องค์กรต้องเร่งทำภายใน มี.ค. 2027 ตามแนวทาง NSA จุดกระแสหุ้นไซเบอร์และดัน PANW แตะ $481.24",
-                            "วันที่ 8 ธ.ค. 2026 ผู้ถือหุ้นอนุมัติสำรองหุ้นเพิ่ม 15 ล้านหุ้นสำหรับแผนจูงใจพนักงาน ขณะที่โบรกเกอร์อย่าง Jefferies ($550) และ Wedbush ($525) ปรับเพิ่มเป้าราคา ก่อนหุ้นย่อ 3.67% วันที่ 10 ธ.ค. ตามแรงขายทำกำไรในกลุ่มซอฟต์แวร์"
+                            "วันที่ 23 ธ.ค. 2026 Palo Alto Networks ประกาศแผนเข้าซื้อ Terra Security (มีรายงานมูลค่าราว $550M) ด้าน agentic offensive security เพื่อรวมระบบจำลองการโจมตีด้วย AI เข้ากับ Cortex และ Unit 42",
+                            "วันที่ 17 ธ.ค. 2026 บริษัทตกลงเข้าซื้อ Clutch Security เพื่อค้นหาและปกป้องตัวตนที่ไม่ใช่มนุษย์และ AI agent บน Prisma AIRS พร้อมดีลสตาร์ทอัพอิสราเอลขนาดเล็กอื่นๆ ในเดือนเดียวกัน เช่น Tamnoon, Beacon Security และ Botanica Software Labs",
+                            "วันที่ 18 พ.ย. 2026 PANW รายงานงบ Q1 FY2027 รายได้ $3.44B (+39% YoY) NGS ARR $9.73B (+66% YoY) non-GAAP EPS $1.05 ปรับเพิ่มคาดการณ์รายได้ทั้งปี FY2027 เป็น $14.52B–$14.57B และประกาศดีลแลกหุ้น Applied Compute มูลค่า $4.5B",
+                            "ปลายเดือน พ.ย. 2026 อดีตรองประธานภูมิภาค Dan McGill ยื่นฟ้องต่อศาลนิวยอร์กภายใต้กฎหมาย Sarbanes-Oxley โดยกล่าวหาว่ามีการกดดันให้รับรู้รายได้ล่วงหน้าผ่านตัวแทนจำหน่าย ซึ่งบริษัทปฏิเสธว่าข้อกล่าวหาไม่มีมูลความจริง",
+                            "ในเดือน ธ.ค. 2026 โบรกเกอร์หลายแห่งปรับเพิ่มราคาเป้าหมายจากกระแสความปลอดภัย AI เช่น Bank of America ($560), Yorkville Ives ($550 วันที่ 24 ธ.ค.), Wells Fargo ($540), Citizens JMP ($525) และ Robert W. Baird ($520)"
                         ],
-               "opportunity":  "Palo Alto Networks ยืนอยู่ตรงจุดตัดของสองคลื่นการใช้จ่ายไอทีเร่งด่วน คือการป้องกันระบบ AI และการอัปเกรดสู่การเข้ารหัส post-quantum ยอด platformization ใหม่ 170 รายใน Q1 FY2027 และภาระผูกพันรอรับรู้รายได้ (RPO) สูงถึง $21.0 พันล้านสะท้อนชัดว่าองค์กรขนาดใหญ่กำลังยุบรวมเครื่องมือความปลอดภัยมาอยู่บนแพลตฟอร์มเดียว หากการผสาน Applied Compute เข้ากับ Prisma AIRS และ Cortex สำเร็จ PANW จะดึงงบโครงสร้างพื้นฐาน AI แบบรายได้ประจำได้ยาวนาน โดยมีกระแสเงินสดอิสระปรับปรุง $1.9 พันล้านต่อไตรมาสช่วยหนุน",
-               "opportunityCheck":  "คะแนนสัดส่วนรายได้จาก AI บนหน้าเว็บดูต่ำไปเล็กน้อยและควรปรับขึ้นแบบค่อยเป็นค่อยไป เพราะ PANW ไม่ได้แค่เสริมฟีเจอร์ AI บนสินค้าเดิม แต่ Prisma AIRS และ Cortex กำลังเร่งการเติบโตของ Next-Generation Security อย่างรวดเร็ว ขณะที่ดีล Applied Compute วันที่ 18 พ.ย. และแผนสร้างกำลัง inference กว่า 100 MW ทำให้บริษัทเข้าสู่รายได้โครงสร้างพื้นฐาน AI โดยตรง ส่วนคะแนน optionality ก็มีแรงหนุนเพิ่มจากกระแส post-quantum ขณะที่คะแนนคอขวดระดับปานกลางยังเหมาะสม เพราะซอฟต์แวร์ไซเบอร์ไม่ได้ขาดแคลนเชิงกายภาพ และการลงทุน GPU เพิ่มความเสี่ยงด้านเงินทุน",
+               "opportunity":  "AI ทำให้ทั้งปริมาณการโจมตีไซเบอร์และความซับซ้อนของระบบองค์กรเพิ่มขึ้น ส่งผลให้แพลตฟอร์มความปลอดภัยแบบรวมศูนย์มีมูลค่าสูงขึ้นในระยะยาว หาก PANW สามารถผสานรวม Applied Compute, Clutch และ Terra ได้สำเร็จ บริษัทจะขยายบทบาทจากไฟร์วอลล์และศูนย์ปฏิบัติการความปลอดภัย ไปสู่การปกป้องวงจรชีวิต AI ขององค์กรอย่างครบวงจร ตั้งแต่การปรับแต่งโมเดล open-weight ตัวตนของ AI agent ไปจนถึงการทดสอบช่องโหว่อัตโนมัติ พร้อมต่อยอดรายได้สมาชิกประจำที่มีอัตรากำไรสูง",
+               "opportunityCheck":  "คะแนนย่อยโอกาสทาง AI บนหน้าเว็บโดยรวมถือว่าสมเหตุสมผล แต่หมวด optionality น่าจะขยับขึ้นได้เล็กน้อย สัดส่วนรายได้จาก AI โดยตรงควรอยู่ในระดับต่ำต่อไป เพราะแม้ Prisma AIRS จะเติบโตเร็วแตะเกือบ $170M ARR แต่ยังเป็นเพียงส่วนเล็กเมื่อเทียบกับรายได้รวม FY2026 ที่ $11.48B ส่วนการเติบโตของตลาดและตำแหน่งทางการแข่งขันสะท้อนแรงหนุนจาก platformization และภัยคุกคาม AI ได้ดี ขณะที่อำนาจการเป็นคอขวดไม่สูงมากนักเพราะยังมีคู่แข่งรายใหญ่ อย่างไรก็ตาม ดีล Applied Compute, Clutch Security และ Terra Security ช่วยเปิดตลาดใหม่ในอนาคตอย่างมีนัยสำคัญ",
                "pros":  [
-                            "รายได้ Q1 FY2027 พุ่ง 39% YoY แตะ $3.44 พันล้าน ทำให้ผู้บริหารปรับเพิ่มเป้ารายได้ทั้งปีเป็น $14.52–$14.57 พันล้าน",
-                            "กลยุทธ์รวมแพลตฟอร์มเร่งตัวด้วยลูกค้า platformization ใหม่ 170 ราย ดัน Next-Generation Security ARR โต 66% YoY สู่ $9.73 พันล้าน",
-                            "ความเร่งด่วนด้านการเข้ารหัส post-quantum และภัยคุกคามไซเบอร์จาก AI บีบให้องค์กรต้องเร่งอัปเกรดระบบภายในต้นปี 2027",
-                            "โครงสร้างเทคนิคยังเป็นขาขึ้นแข็งแกร่งที่ $439.12 ยืนเหนือ EMA 50 ($380.38) ชัดเจน โดยวันย่อตัวมีวอลุ่มเบาบางกว่าค่าเฉลี่ย"
+                            "รายได้ Q1 FY2027 โต 39% YoY เป็น $3.44B ขณะที่ NGS ARR พุ่ง 66% แตะ $9.73B",
+                            "ปรับเพิ่มคาดการณ์รายได้ปี FY2027 เป็น $14.52B–$14.57B พร้อมอัตรากำไรจากการดำเนินงาน non-GAAP สูงเป็นประวัติการณ์ที่ 30.7%",
+                            "ดีลปลายปี 2026 (Applied Compute, Clutch, Terra) ขยายสู่ความปลอดภัยโมเดล AI ตัวตน agent และการโจมตีเชิงรุกอัตโนมัติ",
+                            "เพิ่มลูกค้ารวมแพลตฟอร์มใหม่สุทธิราว 170 รายในไตรมาส 1 FY2027 ตอกย้ำคูเมืองทางธุรกิจ",
+                            "Prisma AIRS ทำ ARR เกือบ $170M ในห้าไตรมาส เป็นผลิตภัณฑ์ที่เติบโตเร็วที่สุดในประวัติศาสตร์บริษัท"
                         ],
                "risks":  [
-                             "ความเสี่ยงจากการควบรวมหลายดีลใหญ่พร้อมกัน ทั้ง CyberArk ($25B), Chronosphere ($3.35B) และ Applied Compute ($4.5B)",
-                             "แรงไดลูชันต่อผู้ถือหุ้นจากดีล Applied Compute แบบจ่ายเป็นหุ้นทั้งหมด $4.5B และหุ้นสำรองใหม่ 15 ล้านหุ้น",
-                             "ความเข้มข้นในการใช้เงินทุนและแรงกดดันมาร์จินจากแผน GPU CapEx ราว $3B ถึง FY2030 เพื่อสร้างกำลังประมวลผล inference",
-                             "ความเสี่ยงด้านมูลค่าหุ้นหากแรงขายในกลุ่มซอฟต์แวร์รุนแรงขึ้นหรือการเติบโตของยอดบิลลิ่งชะลอตัว"
+                             "ความเสี่ยงด้านการรวมกิจการและ dilution จากดีลแลกหุ้น Applied Compute มูลค่า $4.5B รวมถึงดีลสตาร์ทอัพหลายแห่งในเดือน ธ.ค. 2026",
+                             "ความเสี่ยงด้านกฎหมายและชื่อเสียงจากคดีฟ้องร้องปลายเดือน พ.ย. 2026 เรื่องการรับรู้รายได้ล่วงหน้าผ่านตัวแทนจำหน่าย",
+                             "ความเสี่ยงที่มูลค่าหุ้นจะถูกปรับลด (valuation compression) หากการเติบโตของ NGS ARR ชะลอลงจาก 66% หรือคาดการณ์ FY2027 ต่ำกว่าที่ตลาดหวัง",
+                             "ความสามารถในการทำกำไร GAAP ถูกกดดันจากค่าใช้จ่ายหุ้นพนักงาน ค่าตัดจำหน่าย และต้นทุนการรวมกิจการ",
+                             "การแข่งขันรุนแรงในตลาดความปลอดภัยคลาวด์และ AI จากทั้งผู้เล่นแพลตฟอร์มรายใหญ่และผู้เชี่ยวชาญเฉพาะทาง"
                          ],
-               "summary":  "Palo Alto Networks (PANW) พุ่งทำจุดสูงสุดรอบ 52 สัปดาห์ที่ $481.24 ก่อนย่อพักฐาน 3.67% ปิดที่ $439.12 เมื่อ 10 ธ.ค. 2026 แรงหนุนมาจากงบ Q1 FY2027 วันที่ 18 พ.ย. ที่รายได้โต 39% YoY แตะ $3.44 พันล้าน และ Next-Generation Security ARR พุ่ง 66% สู่ $9.73 พันล้าน ควบคู่ดีลซื้อสตาร์ทอัพ AI Applied Compute มูลค่า $4.5 พันล้าน และกระแสการเข้ารหัส post-quantum ต้นเดือน ธ.ค. เทคนิคยังเป็นขาขึ้นเหนือเส้นค่าเฉลี่ยสำคัญทั้งหมด และคูเมืองการรวมแพลตฟอร์มยังแข็งแกร่ง แต่ต้องจับตามูลค่าหุ้นที่สูง แรงไดลูชัน และแผนลงทุน GPU CapEx $3 พันล้าน",
-               "technical":  "PANW ยังอยู่ในแนวโน้มขาขึ้นแข็งแกร่งแม้ย่อตัว 3.67% มาที่ $439.12 เมื่อวันที่ 10 ธ.ค. 2026 ราคาซื้อขายสูงกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA—เส้นค่าเฉลี่ยที่ให้น้ำหนักราคาล่าสุดมากกว่า) ทั้งสามเส้นซึ่งเรียงตัวเป็นขาขึ้นสมบูรณ์ ได้แก่ EMA 50 ที่ $380.38, EMA 100 ที่ $358.39 และ EMA 200 ที่ $317.44 ด้านโมเมนตัมยังแข็งแกร่ง ค่า MACD (12/26/9—ตัววัดแรงส่งแนวโน้มจากส่วนต่างเส้นค่าเฉลี่ยสองเส้น) อยู่ที่ 27.99 สูงกว่าเส้นสัญญาณ 18.70 โดยมีฮิสโทแกรมบวก +9.29 ขณะที่ RSI 14 (มาตรวัดโมเมนตัม 0–100 โดยเกิน 70 คือซื้อมากเกินไป) คลายความร้อนแรงลงมาอยู่ที่ 61.62 ในกรอบ Bollinger Bands (20/2—กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคายังอยู่ในครึ่งบนระหว่างเส้นกลาง $385.02 กับขอบบน $494.17 และต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ที่ $481.24 ราว 9% (ต่ำสุด $139.57) จุดสำคัญคือวอลุ่มวันที่ 10 ธ.ค. อยู่ที่ 6.64 ล้านหุ้น ต่ำกว่าค่าเฉลี่ย 20 วันที่ 9.53 ล้านหุ้นถึง 30% สะท้อนแรงขายทำกำไรปกติมากกว่าแรงเทขายรุนแรง แนวรับสำคัญอยู่แถว $380–$385 และแนวต้านที่ $481.24–$494.17"
+               "summary":  "Palo Alto Networks ปิดที่ $500.95 เมื่อวันที่ 24 ธ.ค. 2026 ใกล้เคียงจุดสูงสุดระหว่างวันในรอบ 52 สัปดาห์ ($506.91) หลังวิ่งขึ้นแรงช่วงปลายปี งบ Q1 FY2027 เมื่อ 18 พ.ย. โตโดดเด่นด้วยรายได้ $3.44B (+39% YoY) และ NGS ARR $9.73B (+66% YoY) พร้อมปรับเพิ่มคาดการณ์ปี FY2027 การเข้าซื้อกิจการด้าน AI เชิงรุก ทั้ง Applied Compute ($4.5B), Clutch Security (17 ธ.ค.) และ Terra Security (23 ธ.ค.) ช่วยเสริมคูเมืองแพลตฟอร์ม อย่างไรก็ตาม RSI 14 เกิน 72 บ่งชี้ภาวะซื้อมากเกินไป forward P/E เกิน 106 เท่า และคดีฟ้องร้องด้านบัญชีของอดีตผู้บริหารยังเป็นปัจจัยเสี่ยงที่ต้องจับตา",
+               "technical":  "แนวโน้มหลักเป็นขาขึ้นชัดเจน ที่ราคา $500.95 เมื่อวันที่ 24 ธ.ค. 2026 หุ้น PANW ยืนเหนือเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โพเนนเชียล (EMA เส้นค่าเฉลี่ยราคาเพื่อดูแนวโน้ม) ทั้งสามเส้นซึ่งเรียงตัวเป็นขาขึ้นสมบูรณ์: EMA 50 ($410.92) เหนือ EMA 100 ($378.91) เหนือ EMA 200 ($331.97) อย่างไรก็ตาม ราคาอยู่ห่างจาก EMA 50 ราว 22% และ EMA 200 ราว 51% สะท้อนแรงซื้อที่แรงมากแต่เริ่มตึงตัว ตัวชี้วัดโมเมนตัมยืนยันความแข็งแกร่งแต่เตือนเรื่องความร้อนแรง: MACD (12/26/9 ตัววัดแรงส่งและแนวโน้ม) อยู่ที่ 31.66 เหนือเส้น signal ที่ 28.05 โดยมีค่าฮิสโตแกรมเป็นบวก (+3.60) ส่วน RSI 14 (ดัชนีแรงส่ง 0–100 หากเกิน 70 คือซื้อมากเกินไป) อยู่ที่ 72.24 ด้านความผันผวน ราคาอยู่เกือบติดขอบบนของกรอบ 52 สัปดาห์ ($139.57–$506.91) และอยู่ในโซนบนของ Bollinger Bands (20/2 กรอบความผันผวน) ระหว่างเส้นกลาง ($451.23) กับขอบบน ($522.84) แต่ปริมาณซื้อขายวันที่ 24 ธ.ค. ซึ่งเป็นวันก่อนวันหยุดค่อนข้างบางที่ 2.88M หุ้น เทียบค่าเฉลี่ย 20 วัน 8.23M หุ้น แนวต้านระยะสั้นอยู่ที่ $506.91 และ $522.84 ส่วนแนวรับเบื้องต้นอยู่ที่ $451.23 และ $410.92"
            },
     "sources":  [
                     {
+                        "date":  "2026-12-23",
+                        "publisher":  "Palo Alto Networks",
+                        "title":  "Palo Alto Networks Announces Intent to Acquire Terra Security",
+                        "url":  "https://www.paloaltonetworks.com"
+                    },
+                    {
+                        "date":  "2026-12-17",
+                        "publisher":  "Palo Alto Networks",
+                        "title":  "Palo Alto Networks Announces Intent to Acquire Clutch Security",
+                        "url":  "https://www.paloaltonetworks.com"
+                    },
+                    {
                         "date":  "2026-11-18",
-                        "publisher":  "SEC EDGAR (Palo Alto Networks Form 8-K)",
-                        "title":  "Palo Alto Networks Reports Fiscal First Quarter 2027 Financial Results",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/"
-                    },
-                    {
-                        "date":  "2026-11-19",
-                        "publisher":  "SEC EDGAR (Palo Alto Networks Form 10-Q)",
-                        "title":  "Form 10-Q for the Quarterly Period Ended October 31, 2026",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000033/"
-                    },
-                    {
-                        "date":  "2026-11-18",
-                        "publisher":  "PR Newswire",
-                        "title":  "Palo Alto Networks to Acquire Applied Compute, Bringing Secure Open-Weight AI to the Enterprise",
-                        "url":  "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-applied-compute-bringing-secure-open-weight-ai-to-the-enterprise-302944421.html"
-                    },
-                    {
-                        "date":  "2026-09-10",
-                        "publisher":  "SEC EDGAR (Palo Alto Networks Form 10-K)",
-                        "title":  "Form 10-K for the Fiscal Year Ended July 31, 2026",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000023/"
-                    },
-                    {
-                        "date":  "2026-12-09",
-                        "publisher":  "Quartz",
-                        "title":  "Palo Alto Networks CEO calls post-quantum encryption shift a Y2K event",
-                        "url":  "https://qz.com/palo-alto-networks-ceo-calls-post-quantum-encryption-shi-1851765876"
-                    },
-                    {
-                        "date":  "2026-12-08",
                         "publisher":  "Palo Alto Networks Investor Relations",
-                        "title":  "SEC Filings (Annual Meeting of Stockholders \u0026 Equity Incentive Plan Amendment)",
-                        "url":  "https://investors.paloaltonetworks.com/sec-filings"
+                        "title":  "Palo Alto Networks Reports Fiscal First Quarter 2027 Financial Results and Applied Compute Acquisition",
+                        "url":  "https://investors.paloaltonetworks.com"
+                    },
+                    {
+                        "date":  "2026-09-01",
+                        "publisher":  "SEC EDGAR (Form 10-K FY2026)",
+                        "title":  "Palo Alto Networks FY2026 Annual Report (Revenue Breakdown)",
+                        "url":  "https://www.sec.gov"
+                    },
+                    {
+                        "date":  "2026-12-24",
+                        "publisher":  "Stock Analysis",
+                        "title":  "Palo Alto Networks (PANW) Analyst Ratings, Targets and Valuation",
+                        "url":  "https://stockanalysis.com"
+                    },
+                    {
+                        "date":  "2026-11-25",
+                        "publisher":  "Seeking Alpha",
+                        "title":  "Palo Alto Networks Former Executive Files Whistleblower Accounting Lawsuit",
+                        "url":  "https://seekingalpha.com"
                     }
                 ],
     "revenueMix":  {
@@ -754,17 +764,23 @@
                        "segments":  [
                                         {
                                             "ai":  "partly",
-                                            "name":  "Subscription \u0026 support (incl. Prisma, Cortex \u0026 AI security)",
-                                            "name_th":  "รายได้สมาชิกและบริการสนับสนุน (รวม Prisma, Cortex และ AI security)",
-                                            "pct":  80
+                                            "name":  "Subscriptions (cloud, SaaS, Cortex \u0026 AI security)",
+                                            "name_th":  "ค่าสมาชิก (คลาวด์, SaaS, Cortex และความปลอดภัย AI)",
+                                            "pct":  54
+                                        },
+                                        {
+                                            "ai":  "none",
+                                            "name":  "Support \u0026 maintenance",
+                                            "name_th":  "บริการสนับสนุนและบำรุงรักษา",
+                                            "pct":  26
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "Product (firewalls \u0026 software licenses)",
-                                            "name_th":  "ผลิตภัณฑ์ (ไฟร์วอลล์และไลเซนส์ซอฟต์แวร์)",
+                                            "name_th":  "ผลิตภัณฑ์ (ไฟร์วอลล์และใบอนุญาตซอฟต์แวร์)",
                                             "pct":  20
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000023/"
+                       "source":  "https://www.sec.gov"
                    }
 }

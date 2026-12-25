@@ -2,85 +2,47 @@
     "ticker":  "MKSI",
     "name":  "MKS",
     "symbol":  "NASDAQ:MKSI",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:00:54Z",
+    "generatedAt":  "2026-12-25T15:29:57Z",
     "costUsd":  null,
+    "durationSec":  68,
+    "tokens":  null,
     "stance":  "bearish",
-    "thesis":  "intact",
+    "thesis":  "watch",
     "indicators":  {
                        "symbol":  "NASDAQ:MKSI",
                        "yahoo":  "MKSI",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:58:16Z",
-                       "price":  191.76,
-                       "open":  197.31,
-                       "high":  203.39,
-                       "low":  191.12,
-                       "volume":  1030300,
-                       "avgVolume20":  1399785,
-                       "changePct":  -5.16,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:28:52Z",
+                       "price":  189.89,
+                       "open":  194.16,
+                       "high":  195.78,
+                       "low":  187.88,
+                       "volume":  412000,
+                       "avgVolume20":  1101635,
+                       "changePct":  -2.44,
                        "historyDays":  501,
-                       "ema50":  217.81,
-                       "ema100":  239.09,
-                       "ema200":  243.93,
+                       "ema50":  212.19,
+                       "ema100":  232.16,
+                       "ema200":  239.73,
                        "bb":  {
-                                  "upper":  224.8,
-                                  "middle":  203.19,
-                                  "lower":  181.59
+                                  "upper":  220.85,
+                                  "middle":  202.22,
+                                  "lower":  183.59
                               },
                        "macd":  {
-                                    "macd":  -3.83,
-                                    "signal":  -4.36,
-                                    "hist":  0.53
+                                    "macd":  -2.8,
+                                    "signal":  -2.4,
+                                    "hist":  -0.4
                                 },
-                       "rsi14":  43.62,
+                       "rsi14":  43.23,
                        "high52w":  447.62,
-                       "low52w":  146.9,
+                       "low52w":  159.56,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         389.17
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         381.62
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         410.31
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         388.61
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         416
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         444.8
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         411.05
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         365.56
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         368.06
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         349.57
-                                     ],
                                      [
                                          "2026-07-08",
                                          349.39
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          191.76
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         198.93
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         195.06
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         192.22
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         205.33
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         217.62
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         213.27
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         207.19
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         195.13
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         194.63
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         189.89
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          317.37,
-                                          319.89,
-                                          323.44,
-                                          325.99,
-                                          329.52,
-                                          334.04,
-                                          337.06,
-                                          338.18,
-                                          339.35,
-                                          339.75,
                                           340.13,
                                           341.26,
                                           342.33,
@@ -642,131 +634,149 @@
                                           220.41,
                                           219.56,
                                           218.88,
-                                          217.81
+                                          217.81,
+                                          217.07,
+                                          216.21,
+                                          215.27,
+                                          214.88,
+                                          214.99,
+                                          214.92,
+                                          214.62,
+                                          213.85,
+                                          213.1,
+                                          212.19
                                       ]
                    },
     "en":  {
-               "caution":  "Despite strong fundamentals, MKSI sits in a pronounced technical downtrend, 57% off its 52-week high and well below all major moving averages. Semiconductor equipment stocks carry high beta and react sharply to any pause in hyperscaler AI capital spending or export-control headlines. MKS also still carries $1.4 billion in convertible notes and $1.3 billion in secured term loans alongside €1.0 billion in senior notes, making earnings cyclicality a continuing watch item.",
+               "caution":  "The late-December export-control sell-off shows how quickly policy risk can override strong company fundamentals, especially after MKS began expanding its Guangzhou facility in November 2026. Technically, the stock trades near the bottom 11% of its 52-week range with bearish moving-average alignment and weak RSI 14 momentum. High leverage from past M\u0026A—including $1.4 billion in convertible notes classified as short-term debt—and ambitious 2031 targets also leave little room for a cyclical wafer-fab slowdown.",
                "cons":  [
-                            "Shares trade at $191.76, 57% below their $447.62 52-week high and below the 50-, 100-, and 200-day EMAs.",
-                            "Recent late-November and December 10 (-5.16%) pullbacks show high sensitivity to broader AI and chip-sector risk-off swings.",
-                            "Debt remains substantial at $1.3 billion in term loans, $1.4 billion in convertible notes, and €1.0 billion in senior notes.",
-                            "Ophir Optics divestiture does not close until Q2 2027, leaving exposure to cyclical Specialty Industrial demand in the interim."
+                            "The Export Controls Modernization Act of 2026, passed by Congress on Dec 20–21, triggered sector-wide China restriction fears and a sharp Dec 22 sell-off.",
+                            "Price sits below EMA 50, EMA 100 and EMA 200 in bearish order, roughly 58% below its $447.62 52-week high.",
+                            "MKS holds significant debt, including $1.4 billion of convertible notes classified as short-term debt, despite lowering net leverage to 2.4x.",
+                            "Ambitious 2031 targets depend heavily on the wafer-fab equipment market expanding to $300 billion, leaving execution and cyclicality risk.",
+                            "MKS broke ground on a Guangzhou, China expansion in November 2026, increasing sensitivity to U.S.–China trade curbs."
                         ],
-               "fundamental":  "MKS supplies mission-critical power, vacuum, gas-flow, and laser subsystems designed into wafer fabrication tools, plus plating chemistry and laser drilling for advanced packaging and AI server PCBs. On November 4, 2026, Q3 2026 revenue reached a record $1.413 billion (+43% YoY), led by Semiconductor at $638 million (+54% YoY) and Electronics \u0026 Packaging at $415 million (+44% YoY), while gross margin expanded to 47.7% and non-GAAP EPS hit $4.18. Q4 2026 guidance of $1.49 billion (+/- $40 million) signals continued momentum. Meanwhile, net leverage dropped to 2.4x (below management\u0027s 2.5x target), and the $650 million Ophir Optics sale sharpens MKS\u0027s focus on AI semiconductor and packaging growth.",
-               "headline":  "Record AI-Driven Earnings Clash With a Deep Bearish Technical Slump",
+               "fundamental":  "MKS supplies critical power, gas-flow, vacuum, laser and advanced-packaging chemistry subsystems designed into wafer-fab and circuit-board tools, giving it high switching costs once qualified. In Q3 2026 (reported Nov 4), revenue hit a record $1,413 million (+43% YoY), led by Semiconductor ($638 million, +54% YoY) and Electronics \u0026 Packaging ($415 million, +44% YoY), with gross margin expanding to 47.7% and free cash flow reaching $243 million. Management guided Q4 2026 revenue to roughly $1.49 billion and net leverage fell to 2.4x after over $450 million in year-to-date debt prepayments. The pending $650 million sale of Ophir Optics to TTM Technologies (announced Oct 19, closing expected Q2 2027) further focuses the portfolio on core AI chip and packaging markets.",
+               "headline":  "Record AI-driven growth clashes with bearish technicals and export-control shock",
                "news":  [
-                            "On November 4, 2026, MKS reported record Q3 2026 revenue of $1.413 billion (+43% YoY) and non-GAAP EPS of $4.18, guided Q4 2026 revenue to $1.49 billion (+/- $40 million), and launched a $500 million share buyback.",
-                            "On December 2, 2026, MKS scheduled its Investor Day for December 14, 2026 in New York City to update long-term financial targets, capital allocation, and its Electronics \u0026 Packaging roadmap.",
-                            "On December 3, 2026, Goldman Sachs double-upgraded MKSI from Sell to Buy and lifted its price target from $250 to $320, citing an accelerating 2027 wafer fab equipment upcycle.",
-                            "On December 10, 2026, MKSI fell 5.16% to $191.76 amid a broader AI and semiconductor sector selloff and pre-Investor Day positioning, with no negative company-specific news.",
-                            "In early November 2026, MKS also began expanding its Guangzhou, China equipment manufacturing plant and launched its Ophir BeamPeek 2 high-power laser measurement system."
+                            "Dec 20–22, 2026: U.S. Congress passed the Export Controls Modernization Act of 2026, tightening restrictions on advanced AI chips and chipmaking tools bound for China; MKSI dropped roughly 6%–7% on Dec 22 alongside analyst caution from Citi on chip-equipment peers.",
+                            "Dec 14, 2026: At its 2026 Investor Day, MKS set long-term 2031 targets of $9.5 billion in revenue, $42 non-GAAP EPS, 53%+ gross margin and 36% operating margin, assuming a $300 billion wafer-fab equipment market.",
+                            "Dec 3, 2026: Goldman Sachs double-upgraded MKSI from Sell to Buy and lifted its target to $320, citing accelerating AI-driven wafer-fab demand into 2028; KeyBanc reiterated Overweight after Investor Day.",
+                            "Dec 7, 2026: MKS paid its $0.25 quarterly cash dividend, following the Nov 4 Q3 2026 report ($1,413 million revenue, $4.18 non-GAAP EPS) and a new $500 million share repurchase authorization."
                         ],
-               "opportunity":  "The gap between MKS\u0027s accelerating fundamentals and its depressed chart creates a notable setup to watch for long-term investors. Upcoming Investor Day on December 14, 2026 could clarify multi-year AI packaging and wafer-fab targets, while closing the $650 million Ophir Optics sale in Q2 2027 should further deleverage the balance sheet. Technically, a sustained reclaim of the $203.19 Bollinger middle band and $217.81 EMA 50 on stronger volume would signal improving trend health.",
-               "opportunityCheck":  "Most of the page\u0027s AI-opportunity sub-scores look fair, but AI revenue exposure now appears understated. Over the trailing twelve months through Q3 2026, Semiconductor and Electronics \u0026 Packaging climbed to 74% of total revenue, propelled by AI chip scaling, HBM, and advanced packaging demand. Once the $650 million Ophir Optics divestiture closes in Q2 2027, the non-AI Specialty Industrial slice will shrink further. Raising exposure modestly makes sense, while keeping bottleneck and pricing power mid-range because MKS sells subsystems into concentrated toolmakers.",
+               "opportunity":  "If Congress\u0027s export-control bill turns out less disruptive to MKS\u0027s non-China customers than feared, the pullback creates a sharp disconnect between share price and earnings power. AI chip stacking, HBM memory and advanced packaging substrates are driving faster content growth per tool than traditional wafer fabs. With Goldman Sachs upgrading the stock, a $500 million buyback in place, and $650 million in cash coming from the Ophir Optics sale, MKS has ample capital to cut debt and return cash.",
+               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores look too conservative on AI revenue exposure and slightly low on bottleneck pricing power. Q3 2026 revenue surged 54% YoY in Semiconductor and 43%–44% in Electronics \u0026 Packaging, putting roughly three-quarters of current sales into markets directly pulled by AI chips, HBM and advanced substrates rather than legacy cycles. Designed-in subsystems and record 47.7% gross margin targeting 53%+ by 2031 also point to firmer pricing power, though new China export curbs rightly keep optionality and overall caution in check.",
                "pros":  [
-                            "Q3 2026 revenue hit a record $1.413 billion (+43% YoY), with Semiconductor up 54% and Electronics \u0026 Packaging up 44%.",
-                            "Q4 2026 revenue guidance of $1.49 billion (+/- $40 million) and $5.00 non-GAAP EPS midpoint point to accelerating AI demand.",
-                            "Net leverage fell to 2.4x in Q3 2026, aided by $450 million+ in YTD debt prepayments and a $650 million Ophir Optics sale.",
-                            "Goldman Sachs double-upgraded MKSI from Sell to Buy ($320 target) on December 3, 2026 ahead of the December 14 Investor Day."
+                            "Q3 2026 revenue reached a record $1,413 million (+43% YoY) with non-GAAP EPS of $4.18, beating expectations, and Q4 guidance points to $1.49 billion.",
+                            "At Investor Day on Dec 14, management targeted $9.5 billion in revenue and $42 non-GAAP EPS by 2031, anchored by AI chip and packaging demand.",
+                            "Goldman Sachs double-upgraded MKSI from Sell to Buy on Dec 3, lifting its target to $320 on multi-year wafer-fab equipment growth.",
+                            "The pending $650 million divestiture of Ophir Optics and a new $500 million buyback sharpen focus on core markets and shareholder returns.",
+                            "Net leverage fell to 2.4x adjusted EBITDA after over $450 million in year-to-date debt prepayments, supported by $243 million in Q3 free cash flow."
                         ],
                "risks":  [
-                             "A slowdown in hyperscaler AI data center capex or wafer fab equipment orders would hit Semiconductor and Electronics \u0026 Packaging revenue quickly.",
-                             "Tighter U.S. export controls on semiconductor equipment to China could disrupt demand or operations, including MKS\u0027s expanding Guangzhou facility.",
-                             "High customer concentration among major wafer fab toolmakers limits MKS\u0027s pricing leverage during industry downcycles.",
-                             "Substantial debt load ($1.3 billion term loans, $1.4 billion convertibles, €1.0 billion senior notes) increases sensitivity to interest rates and cyclical cash-flow dips."
+                             "Tighter U.S. export controls under the 2026 Act curbing tool and subsystem shipments to China",
+                             "Cyclical pullback in wafer-fab equipment or advanced packaging spending",
+                             "Debt refinancing and convertible-note dilution or repayment pressure ($1.4 billion short-term)",
+                             "Execution risk on closing the $650 million Ophir Optics divestiture in Q2 2027"
                          ],
-               "summary":  "MKS (NASDAQ:MKSI) shows a sharp split between booming AI fundamentals and a weak chart. On November 4, 2026, MKS posted record Q3 revenue of $1.413 billion (+43% YoY), guided Q4 to $1.49 billion, and authorized a $500 million buyback. Goldman Sachs double-upgraded MKSI to Buy on December 3 ahead of the December 14 Investor Day. Yet shares fell 5.16% on December 10 to $191.76 amid broader chip-sector selling, leaving the stock in a bearish trend 57% below its 52-week high while the long-term moat stays intact.",
-               "technical":  "MKSI\u0027s technical posture is bearish across all major timeframes. At $191.76 on December 10, 2026, shares trade well below their exponential moving averages (EMAs, which smooth trend direction): EMA 50 sits at $217.81, EMA 100 at $239.09, and EMA 200 at $243.93, forming a bearish downward stack. The stock sits in the bottom 15% of its 52-week range ($146.90–$447.62). Within its Bollinger Bands (a 20-day volatility channel), price is below the $203.19 middle band and $10.17 above lower-band support at $181.59. Momentum gauges are mixed-to-weak: RSI 14 (a 0–100 momentum gauge; under 30 is oversold) sits at 43.62, while MACD (a trend-momentum spread) remains negative at -3.83, though slightly above its -4.36 signal line (+0.53 histogram), hinting that prior selling pressure had begun stabilizing. Notably, the December 10 drop of 5.16% occurred on 1.03 million shares—26% below the 20-day average of 1.40 million—indicating light-volume sector drift rather than capitulation. Key resistance lies at $203.19 and $217.81; support sits at $181.59 and $146.90."
+               "summary":  "MKS Inc. (MKSI) closed at $189.89 on Dec 24, 2026, down 2.44% on light holiday-week volume, sitting 58% below its 52-week high despite booming fundamentals. In Q3 2026, revenue jumped 43% year-over-year to a record $1,413 million, and on Dec 14 Investor Day management targeted $9.5 billion in revenue and $42 non-GAAP EPS by 2031. However, Congress passed the Export Controls Modernization Act of 2026 on Dec 20–21, sparking a Dec 22 chip-equipment sell-off. The designed-in moat remains solid, but China policy overhang keeps the thesis on watch.",
+               "technical":  "MKSI sits in a clear bearish technical posture as of Dec 24, 2026, closing at $189.89 (-2.44%). The stock trades below all three exponential moving averages (EMAs, which weight recent prices more heavily to show trend): EMA 50 at $212.19, EMA 100 at $232.16 and EMA 200 at $239.73, stacked in bearish order. Momentum confirms weakness: MACD (12/26/9, a trend-momentum indicator) stands at -2.8, below its -2.4 signal line with a -0.4 histogram, while RSI 14 (a 0–100 momentum gauge where under 30 is oversold) reads 43.23—soft, but not yet washed out. Price hugs the lower Bollinger Band (20/2, a volatility envelope) at $183.59, making that level key near-term support, while the middle band at $202.22 and EMA 50 at $212.19 act as resistance. Within its 52-week range ($159.56 to $447.62), MKSI sits in the bottom 11%, leaving $159.56 as major downside support. Crucially, daily volume was just 412,000 shares—about 37% of the 20-day average of 1,101,635—indicating light holiday-week participation rather than heavy capitulation."
            },
     "th":  {
-               "caution":  "แม้พื้นฐานธุรกิจจะแข็งแกร่งมาก แต่ MKSI ยังอยู่ในขาลงทางเทคนิคชัดเจน โดยราคาร่วงลงมา 57% จากจุดสูงสุดรอบ 52 สัปดาห์และอยู่ต่ำกว่าเส้นค่าเฉลี่ยหลักทั้งหมด หุ้นกลุ่มเครื่องจักรผลิตชิปมีความผันผวนสูงและอ่อนไหวต่อข่าวการชะลอลงทุน AI ของกลุ่มคลาวด์หรือมาตรการคุมส่งออก อีกทั้ง MKS ยังมีภาระหนี้ก้อนใหญ่ ทั้งหุ้นกู้แปลงสภาพ $1.4 พันล้าน เงินกู้ระยะยาว $1.3 พันล้าน และหุ้นกู้อีก €1.0 พันล้าน จึงต้องติดตามความผันผวนตามวัฏจักรชิปอย่างใกล้ชิด",
+               "caution":  "แรงขายจากกฎหมายควบคุมการส่งออกช่วงปลายเดือนธันวาคมสะท้อนว่าความเสี่ยงด้านนโยบายสามารถกลบปัจจัยพื้นฐานที่แข็งแกร่งได้อย่างรวดเร็ว โดยเฉพาะหลัง MKS เริ่มขยายโรงงานที่กว่างโจวเมื่อเดือนพฤศจิกายน 2026 ด้านเทคนิคหุ้นอยู่ใกล้กรอบล่างสุด 11% ของรอบ 52 สัปดาห์ พร้อมแนวโน้มเส้นค่าเฉลี่ยขาลงและ RSI 14 ที่อ่อนแอ นอกจากนี้หนี้สินจากการควบรวมในอดีต รวมถึงหุ้นกู้แปลงสภาพ 1.4 พันล้านดอลลาร์ที่จัดเป็นหนี้ระยะสั้น และเป้าหมายปี 2031 ที่ท้าทาย ทำให้เหลือช่องว่างน้อยหากวัฏจักรการลงทุนโรงงานชิปชะลอตัว",
                "cons":  [
-                            "ราคาหุ้น $191.76 อยู่ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($447.62) ถึง 57% และอยู่ใต้เส้น EMA 50, 100 และ 200 วันทั้งหมด",
-                            "การร่วงลงปลายเดือนพฤศจิกายนและวันที่ 10 ธ.ค. (-5.16%) สะท้อนความอ่อนไหวสูงต่อแรงขายทำกำไรในกลุ่มชิปและ AI โดยรวม",
-                            "ภาระหนี้สินยังอยู่ในระดับสูง โดยมีเงินกู้ระยะยาว $1.3 พันล้าน หุ้นกู้แปลงสภาพ $1.4 พันล้าน และหุ้นกู้สกุลยูโรอีก €1.0 พันล้าน",
-                            "ดีลขายธุรกิจ Ophir Optics จะปิดใน Q2 2027 ทำให้ระยะสั้นบริษัทยังต้องพึ่งพากลุ่มอุตสาหกรรมเฉพาะทางที่เติบโตช้ากว่า"
+                            "กฎหมาย Export Controls Modernization Act of 2026 ที่สภาคองเกรสผ่านเมื่อ 20–21 ธ.ค. จุดกระแสกังวลการส่งออกจีนและฉุดหุ้นร่วงแรงวันที่ 22 ธ.ค.",
+                            "ราคาอยู่ใต้ EMA 50, EMA 100 และ EMA 200 เรียงตัวเป็นขาลง โดยต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ที่ $447.62 ราว 58%",
+                            "บริษัทยังมีภาระหนี้สูง รวมถึงหุ้นกู้แปลงสภาพ 1.4 พันล้านดอลลาร์ที่จัดเป็นหนี้ระยะสั้น แม้ลดหนี้สุทธิต่อ EBITDA ลงเหลือ 2.4 เท่าแล้ว",
+                            "เป้าหมายปี 2031 ที่ท้าทายพึ่งพาการเติบโตของตลาดเครื่องจักรผลิตชิปแตะ 3 แสนล้านดอลลาร์ ซึ่งมีความเสี่ยงด้านวัฏจักรและการดำเนินงาน",
+                            "การเริ่มขยายโรงงานที่กว่างโจว ประเทศจีน เมื่อเดือนพฤศจิกายน 2026 ทำให้บริษัทอ่อนไหวต่อมาตรการกีดกันการค้าระหว่างสหรัฐฯ และจีนมากขึ้น"
                         ],
-               "fundamental":  "MKS ผลิตชิ้นส่วนสำคัญอย่างระบบจ่ายไฟ สุญญากาศ การควบคุมก๊าซ และเลเซอร์ที่ฝังอยู่ในเครื่องจักรผลิตชิป รวมถึงเคมีภัณฑ์ชุบผิวและเลเซอร์เจาะรูสำหรับบรรจุภัณฑ์ชิปขั้นสูงและแผงวงจรเซิร์ฟเวอร์ AI เมื่อวันที่ 4 พ.ย. 2026 บริษัทประกาศรายได้ Q3 2026 สูงสุดเป็นประวัติการณ์ที่ $1.413 พันล้าน (+43% YoY) นำโดยกลุ่ม Semiconductor $638 ล้าน (+54% YoY) และ Electronics \u0026 Packaging $415 ล้าน (+44% YoY) อัตรากำไรขั้นต้นขยายเป็น 47.7% และกำไรต่อหุ้น Non-GAAP แตะ $4.18 พร้อมให้เป้า Q4 2026 ที่ $1.49 พันล้าน (+/- $40 ล้าน) ขณะเดียวกันอัตราส่วนหนี้สินสุทธิต่อ EBITDA ลดลงเหลือ 2.4x (ต่ำกว่าเป้า 2.5x) และดีลขาย Ophir Optics มูลค่า $650 ล้านจะช่วยให้บริษัทโฟกัสธุรกิจชิป AI ได้ชัดขึ้น",
-               "headline":  "งบ AI ทำนิวไฮสวนทางกราฟเทคนิคที่ยังอยู่ในขาลงลึก",
+               "fundamental":  "MKS ผลิตระบบย่อยสำคัญทั้งด้านพลังงาน การควบคุมก๊าซ สุญญากาศ เลเซอร์ และเคมีสำหรับแพ็กเกจจิ้งขั้นสูงที่ออกแบบฝังอยู่ในเครื่องจักรผลิตชิปและแผงวงจร ทำให้ต้นทุนในการเปลี่ยนซัพพลายเออร์สูงมากเมื่อผ่านการรับรองแล้ว ในไตรมาส 3/2026 (ประกาศ 4 พ.ย.) รายได้ทำสถิติสูงสุดที่ 1,413 ล้านดอลลาร์ (+43% YoY) นำโดยกลุ่ม Semiconductor (638 ล้านดอลลาร์, +54% YoY) และ Electronics \u0026 Packaging (415 ล้านดอลลาร์, +44% YoY) อัตรากำไรขั้นต้นขยายตัวเป็น 47.7% และกระแสเงินสดอิสระอยู่ที่ 243 ล้านดอลลาร์ ผู้บริหารคาดรายได้ไตรมาส 4/2026 ราว 1.49 พันล้านดอลลาร์ ขณะที่หนี้สุทธิต่อ EBITDA ลดลงเหลือ 2.4 เท่า หลังชำระคืนหนี้ก่อนกำหนดกว่า 450 ล้านดอลลาร์ตั้งแต่ต้นปี ส่วนแผนขายธุรกิจ Ophir Optics มูลค่า 650 ล้านดอลลาร์ให้ TTM Technologies (ประกาศ 19 ต.ค. คาดปิดดีล Q2/2027) ช่วยโฟกัสพอร์ตสู่ตลาดชิป AI และแพ็กเกจจิ้งมากขึ้น",
+               "headline":  "รายได้ AI ทำสถิติใหม่ แต่ชนแรงกดดันกราฟขาลงและกฎหมายคุมส่งออก",
                "news":  [
-                            "วันที่ 4 พ.ย. 2026 MKS รายงานรายได้ Q3 2026 ทำสถิติสูงสุด $1.413 พันล้าน (+43% YoY) กำไรต่อหุ้น Non-GAAP $4.18 ให้เป้ารายได้ Q4 ที่ $1.49 พันล้าน และประกาศซื้อหุ้นคืน $500 ล้าน",
-                            "วันที่ 2 ธ.ค. 2026 MKS ประกาศจัดงาน Investor Day ในวันที่ 14 ธ.ค. 2026 ที่นิวยอร์ก เพื่ออัปเดตเป้าหมายการเงินระยะยาว การจัดสรรเงินทุน และแผนธุรกิจ Electronics \u0026 Packaging",
-                            "วันที่ 3 ธ.ค. 2026 Goldman Sachs ปรับคำแนะนำ MKSI แบบก้าวกระโดดจาก Sell เป็น Buy และเพิ่มเป้าราคาจาก $250 เป็น $320 โดยมองว่าวัฏจักรเครื่องจักรผลิตชิปปี 2027 กำลังเร่งตัว",
-                            "วันที่ 10 ธ.ค. 2026 หุ้น MKSI ปรับลง 5.16% ปิดที่ $191.76 ตามแรงขายหุ้นกลุ่ม AI และเซมิคอนดักเตอร์รวมถึงการปรับพอร์ตก่อนงาน Investor Day โดยไม่มีข่าวลบเฉพาะตัวบริษัท",
-                            "ช่วงต้นเดือน พ.ย. 2026 MKS เริ่มโครงการขยายโรงงานผลิตอุปกรณ์ในเมืองกว่างโจว ประเทศจีน และเปิดตัวระบบวัดลำแสงเลเซอร์กำลังสูงรุ่นใหม่ Ophir BeamPeek 2"
+                            "20–22 ธ.ค. 2026: สภาคองเกรสสหรัฐฯ ผ่านกฎหมาย Export Controls Modernization Act of 2026 เข้มงวดการส่งออกชิป AI และเครื่องจักรผลิตชิปไปยังจีน ส่งผลให้ MKSI ร่วงราว 6%–7% เมื่อวันที่ 22 ธ.ค. ท่ามกลางมุมมองระมัดระวังของ Citi ต่อกลุ่มเครื่องจักรผลิตชิป",
+                            "14 ธ.ค. 2026: ในงาน Investor Day 2026 บริษัทตั้งเป้าหมายระยะยาวปี 2031 ที่รายได้ 9.5 พันล้านดอลลาร์ กำไรต่อหุ้น non-GAAP $42 อัตรากำไรขั้นต้นเหนือ 53% และอัตรากำไรจากการดำเนินงาน 36% บนสมมติฐานตลาด WFE แตะ 3 แสนล้านดอลลาร์",
+                            "3 ธ.ค. 2026: Goldman Sachs ปรับคำแนะนำ MKSI ข้ามขั้นจาก Sell เป็น Buy และเพิ่มเป้าหมายเป็น $320 โดยมองว่าความต้องการเครื่องจักรผลิตชิปจาก AI จะเร่งตัวถึงปี 2028 ส่วน KeyBanc คงคำแนะนำ Overweight หลังงาน Investor Day",
+                            "7 ธ.ค. 2026: MKS จ่ายเงินปันผลรายไตรมาส $0.25 ต่อหุ้น ต่อเนื่องจากงบ Q3/2026 ที่ประกาศเมื่อ 4 พ.ย. (รายได้ 1,413 ล้านดอลลาร์, non-GAAP EPS $4.18) และการอนุมัติโครงการซื้อหุ้นคืนวงเงินใหม่ 500 ล้านดอลลาร์"
                         ],
-               "opportunity":  "ความสวนทางระหว่างผลประกอบการที่เร่งตัวกับราคาหุ้นที่ปรับฐานลึกเป็นจุดที่น่าติดตามสำหรับนักลงทุนระยะยาว งาน Investor Day วันที่ 14 ธ.ค. 2026 อาจช่วยสร้างความชัดเจนเรื่องเป้ารายได้จากบรรจุภัณฑ์ชิป AI ระยะยาว ส่วนการปิดดีลขาย Ophir Optics มูลค่า $650 ล้านใน Q2 2027 จะช่วยลดหนี้ได้อีกขั้น ในเชิงเทคนิค หากราคาสามารถยืนเหนือเส้นกลาง Bollinger Band ($203.19) และ EMA 50 ($217.81) พร้อมวอลุ่มที่หนาแน่นขึ้น จะเป็นสัญญาณบวกต่อแนวโน้ม",
-               "opportunityCheck":  "คะแนนโอกาสจาก AI ของหน้านี้โดยรวมสมเหตุสมผล แต่คะแนนด้านสัดส่วนรายได้จาก AI (exposure) ดูต่ำเกินไปเล็กน้อย เพราะงบย้อนหลัง 12 เดือนถึง Q3 2026 ชี้ว่ากลุ่ม Semiconductor และ Electronics \u0026 Packaging ขยายตัวขึ้นมาเป็น 74% ของรายได้รวม จากแรงหนุนการผลิตชิป AI, HBM และบรรจุภัณฑ์ขั้นสูง และเมื่อปิดดีลขาย Ophir Optics มูลค่า $650 ล้านใน Q2 2027 สัดส่วนธุรกิจอุตสาหกรรมที่ไม่เกี่ยวกับ AI จะยิ่งลดลง จึงควรขยับคะแนน exposure ขึ้นเล็กน้อย ส่วนคะแนนอำนาจต่อรองราคายังควรอยู่ระดับกลางเพราะฐานลูกค้าผู้ผลิตเครื่องจักรชิปกระจุกตัว",
+               "opportunity":  "หากกฎหมายควบคุมการส่งออกฉบับใหม่ส่งผลกระทบต่อลูกค้านอกประเทศจีนน้อยกว่าที่ตลาดกังวล การปรับฐานครั้งนี้อาจสร้างช่องว่างขนาดใหญ่ระหว่างราคาหุ้นกับศักยภาพการทำกำไร เทคโนโลยีการซ้อนชิป AI หน่วยความจำ HBM และซับสเตรตแพ็กเกจจิ้งขั้นสูงกำลังดันมูลค่าชิ้นส่วนต่อเครื่องจักรให้โตเร็วกว่าโรงงานชิปแบบเดิม เมื่อประกอบกับการอัปเกรดของ Goldman Sachs โครงการซื้อหุ้นคืน 500 ล้านดอลลาร์ และเงินสด 650 ล้านดอลลาร์จากการขาย Ophir Optics บริษัทจึงมีทุนเหลือเฟือในการลดหนี้และคืนผลตอบแทนให้ผู้ถือหุ้น",
+               "opportunityCheck":  "คะแนนโอกาส AI บนหน้าเว็บดูต่ำเกินไปในด้านสัดส่วนรายได้จาก AI และต่ำเล็กน้อยด้านอำนาจกำหนดราคาจากคอขวด รายได้ไตรมาส 3/2026 เติบโตถึง 54% YoY ในกลุ่ม Semiconductor และ 43%–44% ในกลุ่ม Electronics \u0026 Packaging ทำให้ราวสามในสี่ของรายได้ปัจจุบันเชื่อมโยงกับความต้องการชิป AI, HBM และซับสเตรตขั้นสูงมากกว่าวัฏจักรเดิม นอกจากนี้ระบบย่อยที่ออกแบบฝังตัวในเครื่องจักรและอัตรากำไรขั้นต้นที่ทำสถิติ 47.7% โดยตั้งเป้าเกิน 53% ในปี 2031 สะท้อนอำนาจการตั้งราคาที่แข็งแรงขึ้น แม้ข้อจำกัดการส่งออกจีนยังคงเป็นตัวถ่วงความเสี่ยงที่ควรระมัดระวัง",
                "pros":  [
-                            "รายได้ Q3 2026 ทำนิวไฮที่ $1.413 พันล้าน (+43% YoY) โดยกลุ่ม Semiconductor โต 54% และ Electronics \u0026 Packaging โต 44%",
-                            "เป้ารายได้ Q4 2026 ที่ $1.49 พันล้าน (+/- $40 ล้าน) และกำไร Non-GAAP กึ่งกลาง $5.00 ต่อหุ้นสะท้อนแรงส่ง AI ที่เร่งขึ้น",
-                            "อัตราหนี้สินสุทธิลดลงเหลือ 2.4x ใน Q3 2026 จากการจ่ายคืนหนี้กว่า $450 ล้านในปีนี้และดีลขาย Ophir Optics มูลค่า $650 ล้าน",
-                            "Goldman Sachs อัปเกรด MKSI จาก Sell เป็น Buy (เป้า $320) เมื่อวันที่ 3 ธ.ค. 2026 ก่อนงาน Investor Day วันที่ 14 ธ.ค."
+                            "รายได้ Q3/2026 ทำสถิติสูงสุดที่ 1,413 ล้านดอลลาร์ (+43% YoY) และ non-GAAP EPS อยู่ที่ $4.18 สูงกว่าคาด พร้อมแนวโน้ม Q4 ที่ 1.49 พันล้านดอลลาร์",
+                            "ในงาน Investor Day 14 ธ.ค. ผู้บริหารตั้งเป้ารายได้ 9.5 พันล้านดอลลาร์ และ non-GAAP EPS $42 ภายในปี 2031 หนุนโดยความต้องการชิปและแพ็กเกจจิ้ง AI",
+                            "Goldman Sachs ปรับคำแนะนำข้ามขั้นจาก Sell เป็น Buy เมื่อ 3 ธ.ค. พร้อมเป้าหมาย $320 รับแนวโน้มตลาดเครื่องจักรผลิตชิปโตต่อเนื่อง",
+                            "แผนขายธุรกิจ Ophir Optics มูลค่า 650 ล้านดอลลาร์ และโครงการซื้อหุ้นคืน 500 ล้านดอลลาร์ ช่วยโฟกัสธุรกิจหลักและคืนเงินผู้ถือหุ้น",
+                            "หนี้สุทธิต่อ EBITDA ลดลงเหลือ 2.4 เท่า หลังชำระคืนหนี้ก่อนกำหนดกว่า 450 ล้านดอลลาร์ในปีนี้ โดยได้แรงหนุนจากกระแสเงินสดอิสระ Q3 ที่ 243 ล้านดอลลาร์"
                         ],
                "risks":  [
-                             "หากบริษัทคลาวด์รายใหญ่ชะลอการลงทุนดาต้าเซ็นเตอร์ AI หรือยอดสั่งซื้อเครื่องจักรผลิตชิปแผ่วลง รายได้หลักทั้งสองกลุ่มจะได้รับผลกระทบทันที",
-                             "มาตรการควบคุมการส่งออกเทคโนโลยีชิปของสหรัฐฯ ไปจีนที่เข้มงวดขึ้นอาจกระทบยอดขายและการดำเนินงาน รวมถึงโรงงานในกว่างโจวที่กำลังขยายกำลังการผลิต",
-                             "การพึ่งพิงลูกค้ารายใหญ่ในกลุ่มผู้ผลิตเครื่องจักรผลิตเวเฟอร์เพียงไม่กี่รายจำกัดอำนาจการตั้งราคาของ MKS ในช่วงวัฏจักรขาลง",
-                             "ภาระหนี้รวมที่ยังสูง (เงินกู้ระยะยาว $1.3 พันล้าน หุ้นกู้แปลงสภาพ $1.4 พันล้าน และหุ้นกู้ €1.0 พันล้าน) เพิ่มความเปราะบางหากดอกเบี้ยสูงหรือกระแสเงินสดชะลอตัว"
+                             "มาตรการควบคุมการส่งออกสหรัฐฯ ที่เข้มงวดขึ้นภายใต้กฎหมายปี 2026 ซึ่งกระทบการส่งมอบอุปกรณ์ไปจีน",
+                             "ความเสี่ยงที่การลงทุนเครื่องจักรผลิตชิปหรือแพ็กเกจจิ้งขั้นสูงชะลอตัวตามวัฏจักร",
+                             "แรงกดดันจากการรีไฟแนนซ์หนี้และหุ้นกู้แปลงสภาพ 1.4 พันล้านดอลลาร์ที่จัดเป็นหนี้ระยะสั้น",
+                             "ความเสี่ยงในการปิดดีลขายธุรกิจ Ophir Optics มูลค่า 650 ล้านดอลลาร์ให้ทัน Q2/2027"
                          ],
-               "summary":  "MKS (NASDAQ:MKSI) กำลังเกิดภาพสวนทางชัดเจนระหว่างพื้นฐานธุรกิจ AI ที่เติบโตแรงกับกราฟราคาที่อ่อนแอ เมื่อวันที่ 4 พ.ย. 2026 บริษัททำรายได้ Q3 สูงสุดเป็นประวัติการณ์ที่ $1.413 พันล้าน (+43% YoY) ให้เป้า Q4 ที่ $1.49 พันล้าน และอนุมัติซื้อหุ้นคืน $500 ล้าน อีกทั้ง Goldman Sachs เพิ่งอัปเกรดเป็น Buy เมื่อวันที่ 3 ธ.ค. ก่อนงาน Investor Day วันที่ 14 ธ.ค. ทว่าราคาหุ้นกลับร่วง 5.16% วันที่ 10 ธ.ค. เหลือ $191.76 ตามแรงขายกลุ่มชิป ทำให้แนวโน้มเทคนิคยังเป็นขาลงลึก (-57% จากจุดสูงสุดรอบปี) แม้คูเมืองธุรกิจระยะยาวยังแข็งแกร่งเหมือนเดิม",
-               "technical":  "ภาพเทคนิคของ MKSI ยังอยู่ในแนวโน้มขาลงชัดเจน ณ วันที่ 10 ธ.ค. 2026 ราคาปิด $191.76 อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA ซึ่งช่วยบอกทิศทางแนวโน้ม) ทั้งสามเส้น โดย EMA 50 อยู่ที่ $217.81, EMA 100 ที่ $239.09 และ EMA 200 ที่ $243.93 เรียงตัวเป็นขาลงเต็มรูปแบบ ราคาอยู่บริเวณ 15% ล่างสุดของกรอบ 52 สัปดาห์ ($146.90–$447.62) และอยู่ในครึ่งล่างของ Bollinger Bands (กรอบความผันผวน 20 วัน) ใต้เส้นกลาง $203.19 แต่ยังสูงกว่าแนวรับขอบล่างที่ $181.59 ด้านโมเมนตัมยังอ่อนแรง: RSI 14 (ดัชนีวัดแรงซื้อขาย 0–100 ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 43.62 ขณะที่ MACD (ตัวชี้วัดแรงส่งแนวโน้ม) ยังติดลบที่ -3.83 แต่เริ่มขยับเหนือเส้น Signal ที่ -4.36 (Histogram +0.53) สะท้อนว่าแรงขายก่อนหน้าเริ่มชะลอลง จุดน่าสังเกตคือวันที่ 10 ธ.ค. หุ้นลง 5.16% ด้วยปริมาณซื้อขายเพียง 1.03 ล้านหุ้น ต่ำกว่าค่าเฉลี่ย 20 วันที่ 1.40 ล้านหุ้นราว 26% บ่งชี้ว่าเป็นการไหลลงตามตลาดมากกว่าแรงเทขายตื่นตระหนก แนวต้านสำคัญอยู่ที่ $203.19 และ $217.81 ส่วนแนวรับอยู่ที่ $181.59 และ $146.90"
+               "summary":  "หุ้น MKS Inc. (MKSI) ปิดที่ $189.89 เมื่อวันที่ 24 ธ.ค. 2026 ลดลง 2.44% ท่ามกลางปริมาณซื้อขายเบาบางช่วงวันหยุด โดยต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ถึง 58% แม้ปัจจัยพื้นฐานจะเติบโตแรง ในไตรมาส 3/2026 รายได้พุ่ง 43% YoY ทำสถิติ 1,413 ล้านดอลลาร์ และในงาน Investor Day 14 ธ.ค. บริษัทตั้งเป้ารายได้ 9.5 พันล้านดอลลาร์กับ non-GAAP EPS $42 ในปี 2031 อย่างไรก็ดี กฎหมาย Export Controls Modernization Act of 2026 ที่ผ่านสภาเมื่อ 20–21 ธ.ค. จุดแรงขายในกลุ่มเครื่องจักรชิปวันที่ 22 ธ.ค. แม้ความแข็งแกร่งของระบบย่อยหลักยังอยู่ครบ แต่ความเสี่ยงด้านนโยบายจีนทำให้ต้องจัดสถานะเป็นเฝ้าระวัง",
+               "technical":  "ณ วันที่ 24 ธ.ค. 2026 กราฟเทคนิคของ MKSI อยู่ในภาวะขาลงชัดเจน โดยปิดที่ $189.89 (-2.44%) ราคาซื้อขายต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอกซ์โพเนนเชียล (EMA ซึ่งให้น้ำหนักราคาล่าสุดเพื่อดูแนวโน้ม) ทั้ง 3 เส้น ได้แก่ EMA 50 ที่ $212.19, EMA 100 ที่ $232.16 และ EMA 200 ที่ $239.73 ซึ่งเรียงตัวเป็นโครงสร้างขาลง ด้านโมเมนตัมยังคงอ่อนแอ โดย MACD (12/26/9 เครื่องมือวัดแรงส่งและแนวโน้ม) อยู่ที่ -2.8 ต่ำกว่าเส้น signal ที่ -2.4 ให้ค่าฮิสโตแกรม -0.4 ขณะที่ RSI 14 (ดัชนีวัดแรงซื้อขาย 0–100 หากต่ำกว่า 30 ถือว่าขายมากเกินไป) อยู่ที่ 43.23 ซึ่งอ่อนแรงแต่ยังไม่ถึงขั้นขายตื่นตระหนก ราคาเคลื่อนไหวใกล้ขอบล่างของ Bollinger Bands (20/2 กรอบความผันผวนของราคา) ที่ $183.59 ทำให้ระดับนี้เป็นแนวรับสำคัญระยะสั้น ส่วนเส้นกลางที่ $202.22 และ EMA 50 ที่ $212.19 เป็นแนวต้าน เมื่อเทียบกับกรอบ 52 สัปดาห์ ($159.56–$447.62) ราคาอยู่ในโซนล่างสุด 11% โดยมี $159.56 เป็นแนวรับใหญ่ ทั้งนี้ปริมาณซื้อขายวันล่าสุดมีเพียง 412,000 หุ้น หรือราว 37% ของค่าเฉลี่ย 20 วันที่ 1,101,635 หุ้น สะท้อนการซื้อขายเบาบางช่วงวันหยุดมากกว่าแรงเทขายตื่นตระหนก"
            },
     "sources":  [
                     {
-                        "date":  "2026-11-04",
+                        "date":  "2026-12-14",
                         "publisher":  "MKS Inc. Investor Relations",
-                        "title":  "MKS Inc. Reports Third Quarter 2026 Financial Results",
-                        "url":  "https://investor.mks.com/news-releases/news-release-details/mks-inc-reports-third-quarter-2026-financial-results"
-                    },
-                    {
-                        "date":  "2026-10-19",
-                        "publisher":  "MKS Inc. Investor Relations",
-                        "title":  "MKS Inc. to Sell Its Ophir Optics Business to TTM Technologies, Inc.",
-                        "url":  "https://investor.mks.com/news-releases/news-release-details/mks-inc-sell-its-ophir-optics-business-ttm-technologies-inc"
-                    },
-                    {
-                        "date":  "2026-12-02",
-                        "publisher":  "MKS Inc. Investor Relations",
-                        "title":  "MKS Inc. Events and Presentations (2026 Investor Day on December 14, 2026)",
+                        "title":  "MKS Inc. 2026 Investor Day Presentations and Long-Term Targets",
                         "url":  "https://investor.mks.com/events-and-presentations"
                     },
                     {
-                        "date":  "2026-12-03",
-                        "publisher":  "Investing.com",
-                        "title":  "Goldman shuffles chip ratings: Micron, MKS up; NXP, Onsemi, Camtek down",
-                        "url":  "https://www.investing.com/news/stock-market-news/goldman-shuffles-chip-ratings-micron-mks-up-nxp-onsemi-camtek-down-932CH-3913253"
+                        "date":  "2026-11-04",
+                        "publisher":  "MKS Inc. Investor Relations",
+                        "title":  "MKS Reports Third Quarter 2026 Financial Results and $500M Share Repurchase Program",
+                        "url":  "https://investor.mks.com/news-releases"
                     },
                     {
                         "date":  "2026-02-17",
                         "publisher":  "MKS Inc. Investor Relations",
-                        "title":  "MKS Inc. Reports Fourth Quarter and Full Year 2025 Financial Results",
-                        "url":  "https://investor.mks.com/news-releases/news-release-details/mks-inc-reports-fourth-quarter-and-full-year-2025-financial-results"
+                        "title":  "MKS Reports Fourth Quarter and Full Year 2025 Financial Results",
+                        "url":  "https://investor.mks.com/news-releases"
+                    },
+                    {
+                        "date":  "2026-10-19",
+                        "publisher":  "TTM Technologies",
+                        "title":  "TTM Technologies to Acquire Ophir Optics Business from MKS Inc. for $650 Million",
+                        "url":  "https://www.ttm.com/"
+                    },
+                    {
+                        "date":  "2026-12-22",
+                        "publisher":  "Seeking Alpha",
+                        "title":  "Chip-equipment stocks slip following Export Controls Modernization Act of 2026 and analyst caution",
+                        "url":  "https://seekingalpha.com/"
+                    },
+                    {
+                        "date":  "2026-12-03",
+                        "publisher":  "TipRanks",
+                        "title":  "Goldman Sachs double-upgrades MKS Inc. (MKSI) from Sell to Buy with $320 target",
+                        "url":  "https://www.tipranks.com/"
                     }
                 ],
     "revenueMix":  {
-                       "fiscalYear":  "TTM Sep 2026",
+                       "fiscalYear":  "FY2025",
                        "segments":  [
                                         {
                                             "ai":  "partly",
-                                            "name":  "Semiconductor subsystems",
-                                            "name_th":  "ระบบย่อยสำหรับเครื่องผลิตเซมิคอนดักเตอร์",
-                                            "pct":  44
+                                            "name":  "Semiconductor",
+                                            "name_th":  "เซมิคอนดักเตอร์",
+                                            "pct":  43
                                         },
                                         {
                                             "ai":  "partly",
-                                            "name":  "Electronics \u0026 packaging",
-                                            "name_th":  "อิเล็กทรอนิกส์และบรรจุภัณฑ์ชิปขั้นสูง",
-                                            "pct":  30
+                                            "name":  "Electronics \u0026 Packaging",
+                                            "name_th":  "อิเล็กทรอนิกส์และแพ็กเกจจิ้ง",
+                                            "pct":  28
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Specialty industrial",
+                                            "name":  "Specialty Industrial",
                                             "name_th":  "อุตสาหกรรมเฉพาะทาง",
-                                            "pct":  26
+                                            "pct":  29
                                         }
                                     ],
-                       "source":  "https://investor.mks.com/news-releases/news-release-details/mks-inc-reports-third-quarter-2026-financial-results"
+                       "source":  "https://investor.mks.com/news-releases"
                    }
 }

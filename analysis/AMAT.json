@@ -2,85 +2,47 @@
     "ticker":  "AMAT",
     "name":  "Applied Materials",
     "symbol":  "NASDAQ:AMAT",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:05:31Z",
+    "generatedAt":  "2026-12-25T15:10:26Z",
     "costUsd":  null,
+    "durationSec":  75,
+    "tokens":  null,
     "stance":  "bearish",
-    "thesis":  "intact",
+    "thesis":  "watch",
     "indicators":  {
                        "symbol":  "NASDAQ:AMAT",
                        "yahoo":  "AMAT",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:02:48Z",
-                       "price":  296.9,
-                       "open":  315.23,
-                       "high":  323.5,
-                       "low":  296.29,
-                       "volume":  9370100,
-                       "avgVolume20":  8182005,
-                       "changePct":  -8.92,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:09:14Z",
+                       "price":  297.52,
+                       "open":  301.2,
+                       "high":  302.48,
+                       "low":  294.43,
+                       "volume":  2477700,
+                       "avgVolume20":  7218225,
+                       "changePct":  -1.52,
                        "historyDays":  501,
-                       "ema50":  376.1,
-                       "ema100":  411.83,
-                       "ema200":  409.6,
+                       "ema50":  353.45,
+                       "ema100":  392.91,
+                       "ema200":  399.77,
                        "bb":  {
-                                  "upper":  376,
-                                  "middle":  333.7,
-                                  "lower":  291.41
+                                  "upper":  347.47,
+                                  "middle":  316.09,
+                                  "lower":  284.71
                               },
                        "macd":  {
-                                    "macd":  -19.6,
-                                    "signal":  -20.42,
-                                    "hist":  0.82
+                                    "macd":  -14.16,
+                                    "signal":  -15.92,
+                                    "hist":  1.76
                                 },
-                       "rsi14":  38.22,
+                       "rsi14":  41.61,
                        "high52w":  739.67,
-                       "low52w":  246.92,
+                       "low52w":  255.96,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         585.88
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         588.97
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         668
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         626.84
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         694.64
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         723
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         650.91
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         603.04
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         592.79
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         554.5
-                                     ],
                                      [
                                          "2026-07-08",
                                          570.5
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          296.9
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         309.87
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         297.27
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         290.13
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         304.9
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         326.57
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         328.26
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         317.75
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         299.95
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         302.12
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         297.52
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          470.75,
-                                          475.39,
-                                          482.94,
-                                          488.58,
-                                          496.66,
-                                          505.54,
-                                          511.24,
-                                          514.84,
-                                          517.9,
-                                          519.33,
                                           521.34,
                                           523.98,
                                           527.06,
@@ -642,105 +634,103 @@
                                           384.17,
                                           381.51,
                                           379.33,
-                                          376.1
+                                          376.1,
+                                          373.5,
+                                          370.51,
+                                          367.36,
+                                          364.91,
+                                          363.41,
+                                          362.03,
+                                          360.29,
+                                          357.93,
+                                          355.74,
+                                          353.45
                                       ]
                    },
     "en":  {
-               "caution":  "Catching a falling knife carries real timing risk while AMAT trades far below its EMA 50 ($376.10) on heavy selling volume. Wafer-fab equipment stocks historically swing sharply when macro rates tighten or investors fear a 2027 capex peak. China still represented 27% of FY2026 revenue ($9.33 billion), leaving earnings exposed to further U.S. export restrictions or Southeast Asia compliance scrutiny highlighted by Citi on December 10.",
+               "caution":  "Wait for clarity on how the Commerce Department implements the Export Controls Modernization Act before assuming worst-case or best-case outcomes. Licensing rules that extend to maintenance, spare parts, and upgrades could pressure Applied Global Services margins and slow China revenue well beyond FY2026\u0027s 27% share. On the chart, a close below the $284.71 lower Bollinger Band would put the $255.96 52-week low back in play, while weak holiday volume means intraday bounces lack institutional confirmation.",
                "cons":  [
-                            "Shares dropped 8.92% on December 10, 2026 to $296.90 on above-average volume, sitting nearly 60% below the $739.67 52-week high.",
-                            "China still accounted for 27% of FY2026 revenue ($9.33 billion), keeping U.S. export controls and Southeast Asia scrutiny an active overhang.",
-                            "Macro rate and AI-financing concerns have triggered sharp multiple compression across wafer-fab equipment peers heading into 2027.",
-                            "All key trend indicators remain bearish, with price far below EMA 50 ($376.10) and EMA 200 ($409.60) and RSI 14 not yet oversold."
+                            "Congress passed the Export Controls Modernization Act (Dec 20–21, 2026), tightening statutory licensing on chip-tool sales and servicing.",
+                            "China still generated $9.33 billion (27% of FY2026 revenue), leaving sales and service streams exposed to U.S. restrictions.",
+                            "Wells Fargo, Cantor Fitzgerald, and Susquehanna all trimmed price targets in December 2026 despite keeping bullish ratings.",
+                            "Stock trades 59.8% below its 52-week high ($739.67) and sits well beneath EMA 50, EMA 100, and EMA 200."
                         ],
-               "fundamental":  "Applied Materials sits at the core of the AI semiconductor supply chain, supplying deposition, etch, CMP, and process-control tools essential for gate-all-around (GAA) logic, high-bandwidth memory (HBM/DRAM), and advanced packaging. On November 12, 2026, AMAT reported record FY2026 revenue of $34.45 billion (+21% YoY), GAAP EPS of $12.62, and Q4 non-GAAP EPS of $4.16 (+92% YoY) with a 35.3% non-GAAP operating margin. Semiconductor Systems contributed 76% of FY2026 sales, while Applied Global Services added 20% in recurring spares and service contracts. Its $5 billion Silicon Valley EPIC Center has scaled to 15 R\u0026D engagements, deepening customer lock-in and reinforcing its broad-portfolio moat.",
-               "headline":  "Record AI-Driven FY2026 Results Clash With a Steep Technical Selloff",
+               "fundamental":  "AMAT is the world\u0027s largest wafer-fab equipment maker, supplying deposition, etch, inspection, and packaging tools plus recurring installed-base services. On November 12, 2026, it reported record FY2026 revenue of $34.45 billion (+21.4% YoY) and non-GAAP EPS of $12.89; Q4 revenue surged 53% YoY to $10.41 billion with a 50.6% non-GAAP gross margin. For Q1 FY2027 (a 14-week quarter), management guided revenue to $11.1 billion (±$500 million) and non-GAAP EPS to $4.35 (±$0.20), projecting \u003e30% WFE growth in 2027. The October 12, 2026 unveiling of its $5 billion EPIC Center with TSMC, Intel, Samsung, Micron, and SK hynix deepens its R\u0026D moat. However, FY2026\u0027s 10-K shows China still represented $9.33 billion (27% of revenue, down from 30% in FY2025), leaving substantial earnings exposed to the December 2026 U.S. export law.",
+               "headline":  "Record AI-Driven FY2026 Meets U.S. Export Bill; Chart Remains Bearish",
                "news":  [
-                            "On November 12, 2026, AMAT reported record Q4 FY2026 revenue of $10.41 billion (+53% YoY) and non-GAAP EPS of $4.16 (+92% YoY), taking full-year revenue to $34.45 billion (+21% YoY). Management guided Q1 FY2027 revenue to $11.10 billion (±$500 million) and noted its Silicon Valley EPIC Center has reached 15 R\u0026D engagements.",
-                            "On December 8, 2026, TD Cowen named Applied Materials to its Best Ideas 2027 list, maintaining a Buy rating and $500 price target on compressed valuation multiples and 2027 DRAM and leading-edge foundry tailwinds.",
-                            "On December 10, 2026, Citigroup maintained a Buy rating while lowering its price target from $580 to $525, flagging mid-to-late-cycle volatility and Southeast Asia export scrutiny ahead of an expected second-half 2027 recovery.",
-                            "On December 10, 2026, AMAT fell 8.92% to $296.90 on 9.37 million shares traded as a broader tech and AI-hardware selloff deepened amid interest-rate, inflation, and AI-financing worries."
+                            "Export Controls Modernization Act passed Congress (Dec 20–21, 2026): The Senate passed S. 6088 unanimously on Dec 20 and the House cleared it 331–0 on Dec 21, codifying stricter licensing on advanced chipmaking equipment and potentially servicing installed tools in China.",
+                            "Analyst price-target cuts (December 2026): Wells Fargo ($500 to $380), Cantor Fitzgerald ($550 to $425), and Susquehanna ($900 to $800) kept Overweight/Positive ratings while trimming targets to reflect China regulatory risk and multiple compression.",
+                            "Quarterly dividend declared (Dec 11, 2026): Applied Materials declared its regular $0.53 per share quarterly cash dividend, maintaining the 15% increase enacted earlier in March 2026.",
+                            "Record Q4 \u0026 FY2026 earnings (Nov 12, 2026): Q4 revenue jumped 53% YoY to $10.41 billion with $4.16 non-GAAP EPS, while Q1 FY2027 guidance of $11.1 billion (±$500 million) topped estimates on AI logic, DRAM, and packaging demand."
                         ],
-               "opportunity":  "The disconnect between AMAT\u0027s record fundamentals and its ~60% drawdown from the $739.67 52-week high creates a notable setup for long-term AI-infrastructure investors to monitor. Management guided Q1 FY2027 revenue to $11.10 billion on strong DRAM and leading-edge foundry demand, and TD Cowen added AMAT to its Best Ideas 2027 list on December 8. Stabilizing near the $291.41 or $246.92 support zones could signal seller exhaustion.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity framework looks directionally sound on market position and optionality, but I would raise AI revenue exposure and nudge bottleneck pricing power higher. In Q4 FY2026, Semiconductor Systems jumped 64% YoY to $8.00 billion as DRAM equipment roughly doubled for AI memory and non-GAAP gross margin hit a record 50.6%. Taiwan also surpassed China as the largest region in Q4, showing AI infrastructure is now a stronger direct earnings engine than the current profile reflects.",
+               "opportunity":  "If upcoming regulatory rules spare mature-node tools or non-restricted servicing, AMAT\u0027s steep 59.8% drawdown from its $739.67 peak contrasts sharply with accelerating fundamentals: Q4 revenue up 53% YoY, Q1 FY2027 guidance of $11.1 billion, and \u003e30% projected 2027 WFE growth driven by AI logic, HBM DRAM, and advanced packaging. Sustained stabilization above the $284.71 support zone, followed by reclaiming the $316.09 middle Bollinger Band and $353.45 EMA 50 on stronger volume, would signal repairing technical structure.",
+               "opportunityCheck":  "The AI-opportunity profile looks broadly sensible, with one upward tweak and one note of caution. AI revenue exposure merits a modest nudge higher: Semiconductor Systems jumped 22% YoY in FY2026 to $26.14 billion, DRAM rose to 33% of Q4 systems sales on HBM demand, and management projects over 30% WFE market growth in 2027. Conversely, bottleneck and pricing power warrant restraint until Congress\u0027s December 2026 export-control law clarifies licensing rules for servicing China\u0027s installed base. Market position and growth look well calibrated.",
                "pros":  [
-                            "Record Q4 FY2026 revenue reached $10.41 billion (+53% YoY) with non-GAAP EPS up 92% to $4.16 on November 12, 2026.",
-                            "Q1 FY2027 revenue guidance of $11.10 billion (±$500 million) signals accelerating AI-era wafer-fab equipment demand into 2027.",
-                            "Non-GAAP gross margin expanded to a record 50.6% as DRAM equipment sales roughly doubled YoY and Taiwan overtook China at 28% of Q4 revenue.",
-                            "The $5 billion EPIC Center reached 15 R\u0026D engagements, while TD Cowen added AMAT to its Best Ideas 2027 list on December 8, 2026."
+                            "Record Q4 FY2026 revenue of $10.41 billion (+53% YoY) and FY2026 revenue of $34.45 billion (+21.4% YoY) beat expectations.",
+                            "Q1 FY2027 revenue guidance of $11.1 billion (±$500 million) and \u003e30% 2027 WFE growth forecast reflect surging AI demand.",
+                            "DRAM rose to 33% of Q4 Semiconductor Systems revenue (up from 28% a year earlier) on HBM memory buildouts.",
+                            "Unveiled the $5 billion EPIC Center on October 12, 2026 with TSMC, Intel, Samsung, Micron, and SK hynix, reinforcing its R\u0026D moat."
                         ],
                "risks":  [
-                             "Escalating U.S. export controls or licensing restrictions affecting China (27% of FY2026 revenue) and Southeast Asia shipments.",
-                             "Cyclical pullback or delays in wafer-fab equipment capex by major foundries and memory makers if AI data center financing slows.",
-                             "Further valuation multiple compression if interest rates remain elevated or high-multiple tech selloffs continue.",
-                             "Intense competition in deposition, etch, and advanced packaging from peers such as Lam Research, Tokyo Electron, and ASML."
+                             "Statutory expansion of U.S. export licensing to tool maintenance, spares, and software upgrades in China.",
+                             "Potential Chinese retaliation or accelerated domestic substitution of deposition and etch tools.",
+                             "Cyclical digestion in wafer-fab equipment spending if hyperscaler AI capex pauses after 2027 ramps.",
+                             "Breakdown below the $284.71 lower Bollinger Band exposing the $255.96 52-week low."
                          ],
-               "summary":  "Applied Materials delivered record Q4 FY2026 revenue of $10.41 billion (+53% YoY) on November 12, 2026, and guided Q1 FY2027 higher to $11.10 billion on surging AI logic and DRAM demand. Yet AMAT shares dropped 8.92% on December 10, 2026 to $296.90—nearly 60% below their $739.67 52-week high—caught in broad tech multiple compression and macro selling. Technicals remain firmly bearish below all key moving averages, though the long-term moat thesis stays intact.",
-               "technical":  "AMAT\u0027s chart as of December 10, 2026 is firmly bearish. Closing at $296.90 after an 8.92% single-day drop, the stock sits well below its Exponential Moving Averages (EMAs—weighted trend averages): EMA 50 at $376.10, EMA 200 at $409.60, and EMA 100 at $411.83, with the shorter EMA 50 below the EMA 200 confirming a sustained downtrend. Momentum is weak: RSI 14 (a 0–100 momentum gauge; under 30 is oversold) sits at 38.22, while MACD (a trend-momentum difference between fast and slow averages) is deeply negative at -19.60, only marginally above its -20.42 signal line (+0.82 histogram). Price is hugging the lower Bollinger Band (a 20-day volatility envelope) at $291.41 and trades in the bottom 10% of its $246.92–$739.67 52-week range. Volume of 9.37 million shares exceeded the 8.18 million 20-day average by 14.5%, confirming distribution. Near-term support sits at $291.41 and $246.92; resistance lies at $333.70 (midline) and $376.00."
+               "summary":  "Applied Materials closed at $297.52 on December 24, 2026, down 59.8% from its 52-week high of $739.67 despite posting record Q4 FY2026 revenue of $10.41 billion (+53% YoY) on November 12. The disconnect stems from Washington: Congress passed the Export Controls Modernization Act on December 20–21, putting statutory licensing risk on chip-tool sales and servicing in China, which generated 27% ($9.33 billion) of FY2026 revenue. Technically bearish below all major EMAs, AMAT balances surging AI chipmaking demand against acute geopolitical and regulatory uncertainty.",
+               "technical":  "As of December 24, 2026, AMAT trades at $297.52 (down 1.52% on the day) in a clear bearish trend. Price sits well below all three exponential moving averages (EMAs, trend lines that weight recent prices more heavily): 15.8% under EMA 50 ($353.45), 24.3% under EMA 100 ($392.91), and 25.6% under EMA 200 ($399.77), with a bearish stack (EMA 50 below EMA 100 below EMA 200). On volatility, AMAT lies in the lower half of its Bollinger Bands (20-day volatility envelope around a $316.09 middle band), about $12.81 above the $284.71 lower band. It sits in the bottom 9% of its 52-week range ($255.96–$739.67), 59.8% off the peak. Momentum is weak but no longer accelerating lower: RSI 14 (a 0–100 momentum gauge; under 30 is oversold) reads 41.61, while MACD (a moving-average momentum spread) remains deeply negative at -14.16 against a -15.92 signal line, yielding a small positive histogram (+1.76). Volume was just 2.48 million shares—roughly 34% of the 7.22 million 20-day average—typical of light holiday-week trading rather than strong conviction. Key support sits at $284.71 and $255.96; resistance stands at $316.09, $347.47, and $353.45."
            },
     "th":  {
-               "caution":  "การรีบรับมีดมีความเสี่ยงด้านจังหวะสูงตราบใดที่ AMAT ยังเทรดต่ำกว่า EMA 50 ($376.10) มากพร้อมแรงขายที่หนาแน่น หุ้นกลุ่มอุปกรณ์ผลิตชิปมักผันผวนรุนแรงเมื่อดอกเบี้ยตึงตัวหรือตลาดกังวลว่ายอดลงทุนปี 2027 อาจถึงจุดสูงสุด นอกจากนี้ จีนยังคิดเป็น 27% ของรายได้ปี FY2026 ($9.33 พันล้าน) ทำให้ยังอ่อนไหวต่อมาตรการคุมส่งออกของสหรัฐฯ และการตรวจสอบในเอเชียตะวันออกเฉียงใต้ตามที่ Citi เตือนเมื่อ 10 ธ.ค.",
+               "caution":  "ควรรอความชัดเจนว่ากระทรวงพาณิชย์สหรัฐฯ จะบังคับใช้ Export Controls Modernization Act อย่างไร ก่อนประเมินผลกระทบด้านดีหรือร้ายสุดโต่ง หากใบอนุญาตส่งออกครอบคลุมถึงงานซ่อมบำรุง อะไหล่ และอัปเกรดซอฟต์แวร์ อาจกดดันมาร์จิ้นของ Applied Global Services และฉุดรายได้จีนมากกว่าระดับ 27% ใน FY2026 ด้านเทคนิค หากหลุดแนวรับ $284.71 จะเปิดความเสี่ยงทดสอบจุดต่ำสุด 52 สัปดาห์ที่ $255.96 ขณะที่วอลุ่มช่วงวันหยุดยังบางมากทำให้การดีดตัวระหว่างวันขาดแรงหนุนจากสถาบัน",
                "cons":  [
-                            "หุ้นร่วง 8.92% เมื่อ 10 ธ.ค. 2026 ปิดที่ $296.90 ด้วยวอลุ่มสูงกว่าค่าเฉลี่ย และปรับลงเกือบ 60% จากจุดสูงสุด 52 สัปดาห์ที่ $739.67",
-                            "จีนยังคิดเป็น 27% ของรายได้ปี FY2026 ($9.33 พันล้าน) ทำให้ความเสี่ยงมาตรการคุมส่งออกสหรัฐฯ และการตรวจสอบในเอเชียตะวันออกเฉียงใต้ยังกดดันอยู่",
-                            "ความกังวลด้านดอกเบี้ยและต้นทุนเงินทุนโครงสร้างพื้นฐาน AI กดดันการปรับลดพีอี (multiple compression) ของหุ้นกลุ่มอุปกรณ์ผลิตชิปทั้งกลุ่ม",
-                            "โครงสร้างเทคนิคยังเป็นขาลงชัดเจน ราคาอยู่ต่ำกว่า EMA 50 ($376.10) และ EMA 200 ($409.60) มาก ขณะที่ RSI 14 ยังไม่เข้าเขตขายมากเกินไป"
+                            "สภาคองเกรสผ่านร่าง Export Controls Modernization Act (20–21 ธ.ค. 2026) เข้มงวดการออกใบอนุญาตขายและซ่อมบำรุงเครื่องจักรในจีน",
+                            "จีนยังสร้างรายได้ $9.33 พันล้าน (27% ของ FY2026) ทำให้ทั้งยอดขายเครื่องและรายได้บริการเสี่ยงต่อมาตรการคุมเข้ม",
+                            "Wells Fargo, Cantor Fitzgerald และ Susquehanna ปรับลดราคาเป้าหมายในเดือน ธ.ค. 2026 แม้คงคำแนะนำเชิงบวก",
+                            "ราคาหุ้นต่ำกว่าจุดสูงสุด 52 สัปดาห์ ($739.67) ถึง 59.8% และอยู่ต่ำกว่า EMA 50, EMA 100 และ EMA 200 อย่างชัดเจน"
                         ],
-               "fundamental":  "Applied Materials เป็นแกนหลักของห่วงโซ่อุปทานชิป AI ด้วยเครื่องจักรด้าน deposition, etch, CMP และตรวจสอบกระบวนการผลิตที่จำเป็นต่อชิปตรรกะแบบ gate-all-around (GAA), หน่วยความจำ HBM/DRAM และ advanced packaging เมื่อ 12 พ.ย. 2026 บริษัทรายงานรายได้ปี FY2026 สูงสุดเป็นประวัติการณ์ที่ $34.45 พันล้าน (+21% YoY), GAAP EPS $12.62 และ non-GAAP EPS ไตรมาส 4 ที่ $4.16 (+92% YoY) พร้อมอัตรากำไรจากการดำเนินงาน non-GAAP 35.3% โดย Semiconductor Systems ทำรายได้ 76% และ Applied Global Services สร้างรายได้ประจำจากบริการและอะไหล่อีก 20% ขณะที่ศูนย์ EPIC Center มูลค่า $5 พันล้านขยายความร่วมมือวิจัยครบ 15 โครงการ ยิ่งตอกย้ำคูเมืองทางธุรกิจระยะยาว",
-               "headline":  "งบ FY2026 ทำสถิติสูงสุดจากกระแส AI แต่กราฟยังโดนเทขายหนัก",
+               "fundamental":  "AMAT เป็นผู้ผลิตเครื่องจักรผลิตเวเฟอร์รายใหญ่ที่สุดของโลก ทั้งกลุ่ม deposition, etch, inspection, packaging พร้อมบริการหลังการขายจากฐานเครื่องจักรที่ติดตั้งแล้ว วันที่ 12 พ.ย. 2026 บริษัทรายงานรายได้ FY2026 สูงสุดเป็นประวัติการณ์ที่ $34.45 พันล้าน (+21.4% YoY) และ non-GAAP EPS $12.89 โดยรายได้ Q4 พุ่ง 53% YoY สู่ $10.41 พันล้าน พร้อม non-GAAP gross margin 50.6% สำหรับ Q1 FY2027 (รอบ 14 สัปดาห์) ผู้บริหารคาดรายได้ $11.1 พันล้าน (±$500 ล้าน) และ non-GAAP EPS $4.35 (±$0.20) รวมถึงคาดตลาด WFE ปี 2027 โตเกิน 30% การเปิดตัวศูนย์วิจัย EPIC Center มูลค่า $5 พันล้านเมื่อ 12 ต.ค. 2026 ร่วมกับ TSMC, Intel, Samsung, Micron และ SK hynix ช่วยตอกย้ำความแข็งแกร่งด้าน R\u0026D อย่างไรก็ดี รายงาน 10-K ปี FY2026 ชี้ว่าจีนยังคิดเป็น $9.33 พันล้าน (27% ลดลงจาก 30% ใน FY2025) จึงยังเปราะบางต่อกฎหมายส่งออกฉบับใหม่ของสหรัฐฯ",
+               "headline":  "งบปี 2026 ทำสถิติจาก AI แต่กฎหมายส่งออกสหรัฐฯ กดดันกราฟขาลง",
                "news":  [
-                            "เมื่อ 12 พ.ย. 2026 AMAT รายงานรายได้ Q4 FY2026 สูงสุดเป็นประวัติการณ์ที่ $10.41 พันล้าน (+53% YoY) และ non-GAAP EPS ที่ $4.16 (+92% YoY) ดันรายได้ทั้งปีแตะ $34.45 พันล้าน (+21% YoY) พร้อมให้เป้ารายได้ Q1 FY2027 ที่ $11.10 พันล้าน (±$500 ล้าน) และเผยว่าศูนย์ EPIC Center มีความร่วมมือวิจัยครบ 15 โครงการแล้ว",
-                            "เมื่อ 8 ธ.ค. 2026 TD Cowen คัดเลือก AMAT เข้าสู่รายชื่อ Best Ideas 2027 โดยคงคำแนะนำ Buy และราคาเป้าหมาย $500 มองว่าระดับมูลค่าที่ถูกลงและแรงหนุนจากเครื่องจักร DRAM กับ foundry ชั้นนำในปี 2027 น่าสนใจ",
-                            "เมื่อ 10 ธ.ค. 2026 Citigroup คงคำแนะนำ Buy แต่ปรับลดราคาเป้าหมายจาก $580 เหลือ $525 โดยเตือนความผันผวนช่วงกลางถึงปลายวัฏจักรและการตรวจสอบการส่งออกในเอเชียตะวันออกเฉียงใต้ ก่อนคาดว่าจะฟื้นตัวในครึ่งหลังปี 2027",
-                            "เมื่อ 10 ธ.ค. 2026 หุ้น AMAT ร่วงแรง 8.92% ปิดที่ $296.90 ด้วยวอลุ่ม 9.37 ล้านหุ้น ท่ามกลางแรงเทขายหุ้นเทคโนโลยีและฮาร์ดแวร์ AI ทั่วตลาดจากความกังวลเรื่องดอกเบี้ย เงินเฟ้อ และภาวะการเงินของโครงการ AI"
+                            "Export Controls Modernization Act ผ่านสภาคองเกรส (20–21 ธ.ค. 2026): วุฒิสภามีมติเอกฉันท์เมื่อ 20 ธ.ค. และสภาผู้แทนฯ ผ่าน 331–0 เมื่อ 21 ธ.ค. ยกระดับการคุมเข้มใบอนุญาตเครื่องจักรผลิตชิปขั้นสูงและอาจรวมถึงบริการซ่อมบำรุงในจีน",
+                            "นักวิเคราะห์ปรับลดราคาเป้าหมาย (ธ.ค. 2026): Wells Fargo ($500 เป็น $380), Cantor Fitzgerald ($550 เป็น $425) และ Susquehanna ($900 เป็น $800) คงคำแนะนำ Overweight/Positive แต่ลดเป้าหมายสะท้อนความเสี่ยงจีนและการหดตัวของ P/E",
+                            "ประกาศจ่ายปันผลรายไตรมาส (11 ธ.ค. 2026): Applied Materials ประกาศปันผล $0.53 ต่อหุ้น คงระดับที่ปรับขึ้น 15% มาตั้งแต่เดือนมีนาคม 2026",
+                            "ผลประกอบการ Q4 และ FY2026 ทำสถิติสูงสุด (12 พ.ย. 2026): รายได้ Q4 โต 53% YoY ที่ $10.41 พันล้าน non-GAAP EPS $4.16 และคาดรายได้ Q1 FY2027 ที่ $11.1 พันล้าน (±$500 ล้าน) หนุนโดยชิป AI, DRAM และ advanced packaging"
                         ],
-               "opportunity":  "ความสวนทางระหว่างพื้นฐานที่ทำสถิติสูงสุดกับราคาหุ้นที่ร่วงลงราว 60% จากจุดสูงสุด 52 สัปดาห์ ($739.67) เป็นจังหวะที่น่าติดตามสำหรับนักลงทุนระยะยาวในโครงสร้างพื้นฐาน AI ผู้บริหารยังให้เป้ารายได้ Q1 FY2027 สูงถึง $11.10 พันล้านจากดีมานด์ DRAM และ foundry ชั้นนำ ขณะที่ TD Cowen ยกให้เป็น Best Ideas 2027 เมื่อ 8 ธ.ค. หากราคาสร้างฐานได้ใกล้แนวรับ $291.41 หรือ $246.92 อาจเป็นสัญญาณว่าแรงขายเริ่มซาลง",
-               "opportunityCheck":  "กรอบคะแนนโอกาส AI ของหน้าเว็บดูสมเหตุสมผลในด้านตำแหน่งตลาดและทางเลือกเติบโต แต่ควรปรับเพิ่มคะแนนสัดส่วนรายได้จาก AI และขยับคะแนนอำนาจตั้งราคาขึ้นเล็กน้อย เพราะใน Q4 FY2026 กลุ่ม Semiconductor Systems โตถึง 64% YoY แตะ $8.00 พันล้าน โดยเครื่องจักร DRAM โตเกือบเท่าตัวจากดีมานด์หน่วยความจำ AI และอัตรากำไรขั้นต้น non-GAAP ทำสถิติ 50.6% อีกทั้งไต้หวันยังแซงจีนขึ้นเป็นตลาดใหญ่สุดในไตรมาส 4 สะท้อนว่า AI เป็นแรงขับเคลื่อนกำไรโดยตรงมากกว่าที่คะแนนเดิมประเมินไว้",
+               "opportunity":  "หากกฎระเบียบที่ตามมายังผ่อนปรนให้เครื่องจักรระดับ mature-node หรือบริการซ่อมบำรุงที่ไม่ต้องห้าม การที่ราคาหุ้นย่อตัวลง 59.8% จากจุดสูงสุด $739.67 จะสวนทางกับปัจจัยพื้นฐานที่เร่งตัวขึ้นอย่างมาก ทั้งรายได้ Q4 ที่โต 53% YoY เป้าหมาย Q1 FY2027 ที่ $11.1 พันล้าน และการคาดการณ์ตลาด WFE ปี 2027 โตเกิน 30% จากชิปลอจิก AI, HBM DRAM และ advanced packaging หากราคาประคองตัวเหนือแนวรับ $284.71 และกลับมายืนเหนือเส้นกลาง Bollinger Band $316.09 กับ EMA 50 ที่ $353.45 พร้อมวอลุ่มที่หนาขึ้น จะเป็นสัญญาณการฟื้นตัวของโครงสร้างกราฟ",
+               "opportunityCheck":  "ภาพรวมการประเมินโอกาสจาก AI ถือว่าสมเหตุสมผล แต่อาจปรับเพิ่มด้านสัดส่วนรายได้จาก AI เล็กน้อยและระมัดระวังด้านอำนาจต่อรอง/คอขวด กลุ่ม Semiconductor Systems เติบโต 22% YoY ใน FY2026 แตะ $26.14 พันล้าน โดยสัดส่วน DRAM ใน Q4 พุ่งเป็น 33% จากความต้องการ HBM และผู้บริหารคาดตลาด WFE ปี 2027 โตเกิน 30% ในทางกลับกัน ความเสี่ยงกฎหมายส่งออกเดือน ธ.ค. 2026 ที่อาจคุมเข้มงานซ่อมบำรุงฐานเครื่องจักรในจีนทำให้ควรระมัดระวังด้าน bottleneck และ pricing power ส่วนตำแหน่งในตลาดและการเติบโตถือว่าเหมาะสมดีแล้ว",
                "pros":  [
-                            "รายได้ Q4 FY2026 ทำสถิติสูงสุดที่ $10.41 พันล้าน (+53% YoY) และ non-GAAP EPS พุ่ง 92% แตะ $4.16 เมื่อ 12 พ.ย. 2026",
-                            "คาดการณ์รายได้ Q1 FY2027 ที่ $11.10 พันล้าน (±$500 ล้าน) สะท้อนแรงสั่งซื้อเครื่องจักรผลิตชิปยุค AI ที่ยังเร่งตัวเข้าสู่ปี 2027",
-                            "อัตรากำไรขั้นต้น non-GAAP ขยายตัวทำสถิติใหม่ที่ 50.6% โดยยอดขายเครื่องจักร DRAM โตเกือบเท่าตัว YoY และไต้หวันแซงจีนเป็นตลาดอันดับหนึ่งที่ 28% ในไตรมาส 4",
-                            "ศูนย์วิจัย EPIC Center มูลค่า $5 พันล้านมีโครงการร่วมพัฒนาแล้ว 15 รายการ และ TD Cowen เลือก AMAT เป็น Best Ideas 2027 เมื่อ 8 ธ.ค. 2026"
+                            "รายได้ Q4 FY2026 ทำสถิติ $10.41 พันล้าน (+53% YoY) และทั้งปี FY2026 ที่ $34.45 พันล้าน (+21.4% YoY) เหนือคาดการณ์",
+                            "คาดรายได้ Q1 FY2027 ที่ $11.1 พันล้าน (±$500 ล้าน) และประเมินตลาด WFE ปี 2027 โตเกิน 30% จากแรงหนุน AI",
+                            "สัดส่วนรายได้ DRAM ในกลุ่ม Semiconductor Systems ไตรมาส 4 พุ่งขึ้นเป็น 33% (จาก 28% ปีก่อน) ตามการขยายกำลังผลิต HBM",
+                            "เปิดตัว EPIC Center มูลค่า $5 พันล้านเมื่อ 12 ต.ค. 2026 ร่วมกับ TSMC, Intel, Samsung, Micron และ SK hynix ตอกย้ำคูเมืองด้าน R\u0026D"
                         ],
                "risks":  [
-                             "มาตรการควบคุมการส่งออกหรือใบอนุญาตของสหรัฐฯ ที่เข้มงวดขึ้นต่อตลาดจีน (27% ของรายได้ FY2026) และการส่งออกผ่านเอเชียตะวันออกเฉียงใต้",
-                             "ความเสี่ยงที่โรงงานผลิตชิปและผู้ผลิตหน่วยความจำอาจชะลอการสั่งซื้อเครื่องจักรตามวัฏจักร หากแหล่งเงินทุนสร้างศูนย์ข้อมูล AI ตึงตัวขึ้น",
-                             "แรงกดดันด้านการปรับลดระดับมูลค่าหุ้น (multiple compression) หากอัตราดอกเบี้ยยังทรงตัวสูงและหุ้นเทคโนโลยียังถูกเทขายต่อเนื่อง",
-                             "การแข่งขันสูงในเครื่องจักรกลุ่ม deposition, etch และ advanced packaging จากคู่แข่งอย่าง Lam Research, Tokyo Electron และ ASML"
+                             "การขยายข้อกำหนดใบอนุญาตส่งออกสหรัฐฯ ไปยังงานซ่อมบำรุง อะไหล่ และการอัปเกรดซอฟต์แวร์ในจีน",
+                             "ความเสี่ยงการตอบโต้จากจีนหรือการเร่งพัฒนาเครื่องจักร deposition และ etch ทดแทนภายในประเทศ",
+                             "ภาวะชะลอตัวเชิงวัฏจักรของงบลงทุน WFE หาก hyperscaler ชะลอ capex ด้าน AI หลังรอบเร่งตัวปี 2027",
+                             "หากหลุดกรอบล่าง Bollinger Band ที่ $284.71 อาจลงไปทดสอบจุดต่ำสุด 52 สัปดาห์ที่ $255.96"
                          ],
-               "summary":  "Applied Materials รายงานรายได้ Q4 FY2026 สูงสุดเป็นประวัติการณ์ที่ $10.41 พันล้าน (+53% YoY) เมื่อ 12 พ.ย. 2026 และให้เป้ารายได้ Q1 FY2027 สูงขึ้นเป็น $11.10 พันล้านจากดีมานด์ชิป AI และ DRAM ที่เร่งตัว ทว่าหุ้น AMAT กลับร่วง 8.92% เมื่อ 10 ธ.ค. 2026 เหลือ $296.90 ต่ำกว่าจุดสูงสุด 52 สัปดาห์ ($739.67) เกือบ 60% ตามแรงเทขายหุ้นเทคโนโลยีทั้งตลาด ภาพเทคนิคยังเป็นขาลงชัดเจนต่ำกว่าเส้นค่าเฉลี่ยหลักทั้งหมด แต่คูเมืองทางธุรกิจระยะยาวยังคงแข็งแกร่งเหมือนเดิม",
-               "technical":  "กราฟของ AMAT ณ วันที่ 10 ธ.ค. 2026 อยู่ในภาวะขาลงชัดเจน ราคาปิด $296.90 หลังร่วงวันเดียว 8.92% อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบถ่วงน้ำหนัก (EMA) ทั้งสามเส้น ได้แก่ EMA 50 ที่ $376.10, EMA 200 ที่ $409.60 และ EMA 100 ที่ $411.83 โดยที่ EMA 50 ตัดลงต่ำกว่า EMA 200 ยืนยันแนวโน้มขาลงต่อเนื่อง ด้านโมเมนตัมยังอ่อนแรง โดย RSI 14 (ดัชนีวัดแรงส่ง 0–100 ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 38.22 ขณะที่ MACD (ตัวชี้วัดโมเมนตัมจากส่วนต่างค่าเฉลี่ยเร็วและช้า) ติดลบลึกที่ -19.60 แม้จะอยู่เหนือเส้น signal ที่ -20.42 เล็กน้อย (histogram +0.82) ราคาเกาะติดขอบล่างของ Bollinger Bands (กรอบความผันผวน 20 วัน) ที่ $291.41 และอยู่ช่วงล่างสุด 10% ของกรอบ 52 สัปดาห์ ($246.92–$739.67) ปริมาณซื้อขาย 9.37 ล้านหุ้น สูงกว่าค่าเฉลี่ย 20 วันที่ 8.18 ล้านหุ้นราว 14.5% ยืนยันแรงขายชัดเจน แนวรับใกล้สุดอยู่ที่ $291.41 และ $246.92 ส่วนแนวต้านอยู่ที่ $333.70 (เส้นกลาง) และ $376.00"
+               "summary":  "Applied Materials ปิดที่ $297.52 ณ วันที่ 24 ธ.ค. 2026 ร่วงลง 59.8% จากจุดสูงสุด 52 สัปดาห์ที่ $739.67 แม้รายงานรายได้ Q4 FY2026 ทำสถิติสูงสุด $10.41 พันล้าน (+53% YoY) เมื่อ 12 พ.ย. ความสวนทางนี้เกิดจากแรงกดดันในวอชิงตัน หลังสภาคองเกรสผ่านร่าง Export Controls Modernization Act เมื่อ 20–21 ธ.ค. เพิ่มความเสี่ยงด้านใบอนุญาตส่งออกและการซ่อมบำรุงเครื่องจักรในจีนซึ่งคิดเป็น 27% ($9.33 พันล้าน) ของรายได้ FY2026 ด้านเทคนิคกราฟยังเป็นขาลงใต้เส้น EMA หลักทุกเส้น สะท้อนภาพความต้องการชิป AI ที่แข็งแกร่งแต่ถูกถ่วงด้วยความไม่แน่นอนด้านภูมิรัฐศาสตร์",
+               "technical":  "ณ วันที่ 24 ธ.ค. 2026 ราคาหุ้น AMAT อยู่ที่ $297.52 (-1.52% ในวัน) อยู่ในแนวโน้มขาลงชัดเจน ราคาอยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA ซึ่งให้น้ำหนักราคาล่าสุดมากกว่า) ทั้งสามเส้น ได้แก่ ต่ำกว่า EMA 50 ($353.45) 15.8%, ต่ำกว่า EMA 100 ($392.91) 24.3% และต่ำกว่า EMA 200 ($399.77) 25.6% โดยเส้นเรียงตัวแบบขาลง (EMA 50 \u003c EMA 100 \u003c EMA 200) ด้านความผันผวน ราคาอยู่ในครึ่งล่างของ Bollinger Bands (กรอบความผันผวน 20 วันรอบเส้นกลาง $316.09) สูงกว่าขอบล่าง $284.71 อยู่ราว $12.81 และอยู่ช่วงล่าง 9% ของกรอบ 52 สัปดาห์ ($255.96–$739.67) ด้านโมเมนตัมยังอ่อนแรงแต่แรงขายเริ่มชะลอ: RSI 14 (มาตรวัดโมเมนตัม 0–100 ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 41.61 ส่วน MACD (ส่วนต่างเส้นค่าเฉลี่ยที่ใช้วัดแรงส่ง) ยังติดลบที่ -14.16 แต่ตัดเหนือเส้น signal (-15.92) เล็กน้อย ทำให้ฮิสโตแกรมเป็นบวก +1.76 ปริมาณซื้อขายอยู่ที่ 2.48 ล้านหุ้น หรือราว 34% ของค่าเฉลี่ย 20 วัน (7.22 ล้านหุ้น) ซึ่งเป็นภาวะวอลุ่มบางช่วงสัปดาห์วันหยุด แนวรับสำคัญอยู่ที่ $284.71 และ $255.96 แนวต้านอยู่ที่ $316.09, $347.47 และ $353.45"
            },
     "sources":  [
                     {
                         "date":  "2026-11-12",
-                        "publisher":  "Applied Materials",
-                        "title":  "Applied Materials Announces Fourth Quarter and Fiscal Year 2026 Results",
-                        "url":  "https://ir.appliedmaterials.com/news/detail/471/applied-materials-announces-fourth-quarter-and-fiscal-year-2026-results"
+                        "publisher":  "Applied Materials Investor Relations",
+                        "title":  "Applied Materials Reports Fourth Quarter and Fiscal Year 2026 Results",
+                        "url":  "https://ir.appliedmaterials.com"
                     },
                     {
-                        "date":  "2026-11-12",
-                        "publisher":  "U.S. SEC (Applied Materials)",
-                        "title":  "Form 8-K: Fourth Quarter and Fiscal Year 2026 Financial Results",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/amat-20261112.htm"
+                        "date":  "2026-12-01",
+                        "publisher":  "U.S. SEC EDGAR",
+                        "title":  "Applied Materials, Inc. (CIK 0000006951) FY2026 Form 10-K \u0026 Filings",
+                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0000006951"
                     },
                     {
-                        "date":  "2026-12-08",
-                        "publisher":  "GuruFocus",
-                        "title":  "TD Cowen Names Applied Materials (AMAT) a Top 2027 Pick With $500 Target",
-                        "url":  "https://www.gurufocus.com/news/2988182/td-cowen-names-applied-materials-amat-a-top-2027-pick-with-500-target"
-                    },
-                    {
-                        "date":  "2026-12-10",
-                        "publisher":  "TipRanks",
-                        "title":  "Applied Materials price target lowered to $525 from $580 at Citi",
-                        "url":  "https://www.tipranks.com/news/the-fly/applied-materials-price-target-lowered-to-525-from-580-at-citi"
-                    },
-                    {
-                        "date":  "2026-12-10",
-                        "publisher":  "24/7 Wall St.",
-                        "title":  "Applied Materials Tumbles 8% as a Broad Tech Selloff Deepens, Leaving the Chip Equipment Maker Down 19% in a Month",
-                        "url":  "https://247wallst.com/market-movers/2026/12/10/applied-materials-tumbles-8-as-a-broad-tech-selloff-deepens-leaving-the-chip-equipment-maker-down-19-in-a-month/"
+                        "date":  "2026-12-11",
+                        "publisher":  "Applied Materials Investor Relations",
+                        "title":  "Applied Materials SEC Filings \u0026 Quarterly Dividend Disclosures",
+                        "url":  "https://investor.appliedmaterials.com/sec-filings"
                     }
                 ],
     "revenueMix":  {
@@ -749,22 +739,22 @@
                                         {
                                             "ai":  "partly",
                                             "name":  "Semiconductor Systems",
-                                            "name_th":  "ระบบอุปกรณ์ผลิตเซมิคอนดักเตอร์",
+                                            "name_th":  "ระบบอุปกรณ์เซมิคอนดักเตอร์ (Semiconductor Systems)",
                                             "pct":  76
                                         },
                                         {
-                                            "ai":  "partly",
+                                            "ai":  "none",
                                             "name":  "Applied Global Services",
-                                            "name_th":  "บริการและอะไหล่หลังการขาย (AGS)",
+                                            "name_th":  "บริการติดตั้งและบำรุงรักษา (Applied Global Services)",
                                             "pct":  20
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Other (Display \u0026 Corporate)",
-                                            "name_th":  "อื่นๆ (อุปกรณ์จอภาพและส่วนกลาง)",
+                                            "name":  "Other (Display \u0026 Adjacent Markets)",
+                                            "name_th":  "อื่น ๆ (จอแสดงผลและตลาดข้างเคียง)",
                                             "pct":  4
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/amat-20261112.htm"
+                       "source":  "https://www.sec.gov/edgar/browse/?CIK=0000006951"
                    }
 }

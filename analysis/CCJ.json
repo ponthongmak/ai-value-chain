@@ -2,85 +2,47 @@
     "ticker":  "CCJ",
     "name":  "Cameco",
     "symbol":  "NYSE:CCJ",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:34:26Z",
+    "generatedAt":  "2026-12-25T14:34:39Z",
     "costUsd":  null,
+    "durationSec":  77,
+    "tokens":  null,
     "stance":  "bearish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NYSE:CCJ",
                        "yahoo":  "CCJ",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:32:02Z",
-                       "price":  62.6,
-                       "open":  65.03,
-                       "high":  65.46,
-                       "low":  62.55,
-                       "volume":  3071300,
-                       "avgVolume20":  3601570,
-                       "changePct":  -5.02,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T14:33:26Z",
+                       "price":  67.65,
+                       "open":  67.34,
+                       "high":  67.94,
+                       "low":  67.07,
+                       "volume":  1396800,
+                       "avgVolume20":  2715510,
+                       "changePct":  -0.07,
                        "historyDays":  501,
-                       "ema50":  73.27,
-                       "ema100":  81.64,
-                       "ema200":  88.11,
+                       "ema50":  70.94,
+                       "ema100":  78.83,
+                       "ema200":  85.96,
                        "bb":  {
-                                  "upper":  71.4,
-                                  "middle":  64.71,
-                                  "lower":  58.01
+                                  "upper":  69.21,
+                                  "middle":  65.83,
+                                  "lower":  62.46
                               },
                        "macd":  {
-                                    "macd":  -2.56,
-                                    "signal":  -3.28,
-                                    "hist":  0.72
+                                    "macd":  -0.6,
+                                    "signal":  -1.43,
+                                    "hist":  0.83
                                 },
-                       "rsi14":  38.45,
+                       "rsi14":  51.6,
                        "high52w":  135.24,
                        "low52w":  56.75,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         108.89
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         106.64
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         103.58
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         104.49
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         103.47
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         101.86
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         97.39
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         96.54
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         97.5
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         94.67
-                                     ],
                                      [
                                          "2026-07-08",
                                          94.73
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          62.6
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         63.53
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         63.57
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         63.81
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         64.29
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         67.82
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         67.8
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         67.38
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         66.69
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         67.7
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         67.65
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          109.97,
-                                          109.84,
-                                          109.6,
-                                          109.39,
-                                          109.16,
-                                          108.88,
-                                          108.43,
-                                          107.96,
-                                          107.55,
-                                          107.04,
                                           106.56,
                                           106.14,
                                           105.74,
@@ -642,113 +634,115 @@
                                           74.38,
                                           74.03,
                                           73.71,
-                                          73.27
+                                          73.27,
+                                          72.89,
+                                          72.53,
+                                          72.18,
+                                          71.88,
+                                          71.72,
+                                          71.56,
+                                          71.4,
+                                          71.21,
+                                          71.08,
+                                          70.94
                                       ]
                    },
     "en":  {
-               "caution":  "Even with a 54% drawdown from its $135.24 peak, Cameco remains in a confirmed downtrend below every major moving average, and catching a falling stock before $56.75 support holds carries real downside risk. Near-term earnings are still digesting higher unit costs from the Key Lake outage, while management\u0027s refusal to chase spot volumes can keep quarterly deliveries lumpy. Investors should also remember that Paducah laser enrichment still requires a Final Investment Decision and will not generate commercial revenue until around 2030.",
+               "caution":  "CCJ remains in a clear technical downtrend, roughly 50% below its 52-week high ($135.24) and underneath all three major EMAs ($70.94, $78.83, $85.96). Key Lake mill maintenance drove higher unit costs and squeezed Q3 2026 gross profit down 28% year-over-year, while analyst target cuts from National Bank, Desjardins, and BofA show ongoing valuation compression. Further operational hiccups or a risk-off pullback in AI/nuclear stocks could retest support near $62.46 and $56.75.",
                "cons":  [
-                            "Extended Key Lake mill maintenance cut Q3 2026 uranium output 20% year-over-year to 3.5 million lbs and narrowed full-year output guidance to 19.5–20.5 million lbs.",
-                            "Q3 2026 swung to an adjusted net loss of CAD $2 million, with adjusted EBITDA down 14% to CAD $267 million on higher unit costs.",
-                            "Shares trade 54% below their $135.24 52-week high and remain below bearish-stacked 50-, 100-, and 200-day EMAs after recent Wall Street target trims.",
-                            "Near-term AI data-center power demand is still mostly multi-year upside rather than immediate revenue, leaving the stock sensitive to tech and nuclear multiple compression."
+                            "Q3 2026 gross profit dropped 28% year-over-year to C$122M after extended Key Lake mill maintenance raised unit costs.",
+                            "Price ($67.65) sits below EMA 50 ($70.94), EMA 100 ($78.83), and EMA 200 ($85.96), about 50% below its 52-week high.",
+                            "National Bank, Desjardins, and Bank of America all trimmed price targets in late November and December 2026.",
+                            "Direct AI data-center revenue is still minimal, with consolidated sales driven by traditional utility uranium contracts.",
+                            "Westinghouse\u0027s 49% stake is equity-accounted and contributed a net loss of C$24M in Q3 2026 despite higher adjusted EBITDA."
                         ],
-               "fundamental":  "Cameco sits at the core of the Western nuclear fuel cycle, supplying uranium and conversion services while owning 49% of reactor maker Westinghouse. In FY2025, consolidated revenue rose 11% to CAD $3,482 million—83% Uranium (CAD $2,874 million), 16% Fuel Services (CAD $562 million), and 1% Other—while Westinghouse is equity-accounted and contributes through earnings and EBITDA rather than top-line revenue. In Q3 2026 (reported October 30), revenue edged up 1% to CAD $619 million, but the extended Key Lake maintenance shutdown cut output 20% and pushed adjusted earnings to a CAD $2 million loss. Underneath that temporary outage, Westinghouse\u0027s share of adjusted EBITDA grew to CAD $143 million (from CAD $124 million), liquidity stayed strong (CAD $860 million cash, CAD $1.0 billion undrawn credit line), and the November 30 NRC license for GLE\u0027s Paducah plant deepens Cameco\u0027s long-term moat.",
-               "headline":  "Cameco Slides Near 52-Week Lows Despite Landmark U.S. Enrichment License",
+               "fundamental":  "Cameco is a core Western supplier across the nuclear fuel cycle, earning C$3,482M in FY2025 consolidated revenue—82.5% from uranium (C$2,874M), 16.2% from fuel services (C$562M), and 1.3% other (C$46M). Unlike the page\u0027s prior estimate, Westinghouse (49% owned) is equity-accounted under IFRS, so it adds 0% to consolidated revenue, though it delivered C$780M of Cameco\u0027s FY2025 adjusted EBITDA. In Q3 2026 (reported Oct 30, 2026), revenue edged up 1% year-over-year to C$619M, but gross profit fell 28% to C$122M and adjusted EBITDA fell 14% to C$267M after an extended Key Lake outage; full-year 2026 uranium production guidance narrowed to 19.5–20.5M lbs. AI value-chain upside comes through Westinghouse\u0027s $80B+ U.S. government reactor partnership, the U.S.–South Korea framework, and Poland AP1000 progress.",
+               "headline":  "Downtrend lingers on target cuts and costs, though nuclear moat stays intact",
                "news":  [
-                            "On November 30, 2026, the U.S. Nuclear Regulatory Commission granted a 40-year construction and operating license to Global Laser Enrichment (49% Cameco) for the Paducah Laser Enrichment Facility in Kentucky—the first new commercial U.S. enrichment license in over a decade.",
-                            "On October 30, 2026, Cameco reported Q3 2026 revenue of CAD $619 million and an adjusted net loss of CAD $2 million as an extended Key Lake mill outage cut uranium output 20% and narrowed 2026 production guidance to 19.5–20.5 million lbs.",
-                            "In late November and early December 2026, Bank of America lowered its price target from $133 to $112 and Desjardins trimmed its target to C$165 on softer near-term estimates, though consensus ratings remained Buy.",
-                            "Uranium spot prices held firm around $88–$90/lb while long-term contract prices hit highs near $98–$98.50/lb in November 2026, diverging sharply from CCJ\u0027s sell-off.",
-                            "Cameco\u0027s annual dividend of CAD $0.24 per share passed its November 30, 2026 record date ahead of its December 15 payout."
+                            "Dec 18, 2026: National Bank kept an Outperform rating on Cameco but lowered its TSX target from C$178 to C$130 (implied US ~$90), citing sector multiple compression and near-term cost headwinds.",
+                            "Dec 15, 2026: Cameco paid its 2026 annual dividend of C$0.24 per common share to shareholders of record as of November 30, 2026.",
+                            "Dec 7, 2026: Desjardins maintained a Buy rating while trimming its price target from C$175 to C$165 amid broader uranium equity repricing.",
+                            "Late Nov 2026: Bank of America kept a Buy rating but cut its target from $133 to $112 as CCJ pulled back alongside broader AI and nuclear risk-off selling.",
+                            "Context (Oct 30, 2026): Q3 2026 results showed adjusted net loss of C$2M (vs C$32M profit a year earlier) and narrowed 2026 production guidance to 19.5–20.5M lbs; Cameco also named Leah Hipperson to succeed retiring CFO Heidi Shockey starting Jan 1, 2027."
                         ],
-               "opportunity":  "The current disconnect between Cameco\u0027s equity price and underlying uranium fundamentals creates a notable setup to watch for patient long-term investors. While CCJ has fallen near its $56.75 52-week low, long-term uranium contract prices reached roughly $98–$98.50/lb in November 2026, locking in higher future realizations as Cameco\u0027s contract book rolls over. Combined with rising Westinghouse underlying EBITDA and the newly licensed Paducah laser enrichment option for LEU+ and HALEU fuel, any technical stabilization above support could attract long-horizon nuclear infrastructure capital.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity profile looks broadly well calibrated: direct AI revenue exposure is still modest because traditional utility contracting drives near-term cash flow, while Cameco\u0027s Western market position and fuel-cycle bottleneck power are genuinely strong. Based on November 30, 2026 news, I would raise the optionality score slightly. Securing the NRC construction and operating license for Global Laser Enrichment\u0027s Paducah facility—paired with Cameco\u0027s 100% offtake agreement—adds a credible domestic pathway into LEU+ and HALEU fuels needed by next-generation reactors supporting AI data centers.",
+               "opportunity":  "Cameco\u0027s tier-one Canadian mines and 49% stake in Westinghouse position it directly behind long-term nuclear buildouts tied to AI power demand. Westinghouse\u0027s confidential Form S-1 IPO filing (July 31, 2026) could crystallize the value of that stake, while the $80B+ U.S. government partnership and U.S.–South Korea framework expand the AP1000/AP300 reactor pipeline. With long-term uranium prices near record levels and C$860M in cash plus an undrawn C$1.0B credit line, fundamentals remain well supported once mill operations normalize.",
+               "opportunityCheck":  "The low AI revenue-exposure score looks right today because Cameco\u0027s consolidated sales remain dominated by conventional utility uranium and fuel-services contracts, not direct hyperscaler agreements. However, I would nudge the optionality score higher: Westinghouse\u0027s confidential Form S-1 IPO filing (July 31, 2026), the $80B+ U.S. government reactor partnership, and the U.S.–South Korea framework create substantial upside tied to AI data-center power buildouts. Meanwhile, bottleneck and pricing-power strength is genuine in Western mining and conversion, though extended Key Lake maintenance highlights execution friction in capturing near-term volumes.",
                "pros":  [
-                            "On November 30, 2026, the NRC granted a 40-year license to Global Laser Enrichment (49% Cameco) for the Paducah plant, backed by Cameco\u0027s 100% offtake deal.",
-                            "Long-term uranium contract prices reached highs near $98–$98.50/lb in November 2026 while spot held steady at $88–$90/lb, underpinning future margins.",
-                            "Cameco\u0027s share of Westinghouse adjusted EBITDA rose 15% year-over-year to CAD $143 million in Q3 2026, showing resilient core reactor-services demand.",
-                            "Balance sheet remains solid with CAD $860 million in cash, CAD $1.0 billion in debt, and a fully undrawn CAD $1.0 billion credit facility."
+                            "Long-term moat stays intact with tier-one Canadian uranium mines and a 49% Westinghouse stake.",
+                            "Westinghouse\u0027s confidential S-1 IPO filing (July 31, 2026) and $80B+ U.S. reactor framework underpin AI-nuclear optionality.",
+                            "Cameco\u0027s share of Westinghouse adjusted EBITDA rose to C$143M in Q3 2026 from C$124M a year earlier.",
+                            "Strong balance sheet with C$860M cash, C$1.0B debt, and an undrawn C$1.0B revolving credit facility.",
+                            "Consensus analyst ratings stay overwhelmingly Buy despite late-2026 target resets."
                         ],
                "risks":  [
-                             "Operational execution and further maintenance delays at key Saskatchewan assets (McArthur River, Key Lake, Cigar Lake) or JV Inkai in Kazakhstan.",
-                             "Final Investment Decision, capital-cost, and commercialization risks for the Paducah Laser Enrichment Facility ahead of its ~2030 target.",
-                             "Valuation compression if AI data-center power timelines slip or high-multiple nuclear equities remain out of favor.",
-                             "Lumpy quarterly earnings from contract delivery timing and non-recurring Westinghouse project milestones."
+                             "Operational outages at key mills like Key Lake can reduce output and lift unit costs.",
+                             "Equity-market valuation risk as CCJ still trades alongside volatile AI and nuclear sentiment.",
+                             "Long timelines and execution risk for new AP1000/AP300 reactor projects in the U.S. and Europe.",
+                             "Westinghouse IPO timing and valuation remain subject to SEC review and market conditions."
                          ],
-               "summary":  "Cameco (CCJ) closed at $62.60 on December 10, 2026—down 5.02% on the day and 54% below its $135.24 52-week high—after an extended Key Lake mill shutdown drove a Q3 adjusted net loss of CAD $2 million and narrowed 2026 output guidance to 19.5–20.5 million lbs. Yet underlying fundamentals remain intact: long-term uranium prices hit ~$98–$98.50/lb in November, Westinghouse\u0027s quarterly adjusted EBITDA grew 15% to CAD $143 million, and on November 30 the NRC licensed GLE\u0027s Paducah laser enrichment plant (49% Cameco). Near-term chart pressure contrasts with an intact long-term moat.",
-               "technical":  "CCJ\u0027s technical picture is decisively bearish. At $62.60 on December 10, the stock sits well below its three exponential moving averages (EMAs, trend-following averages that weight recent prices): EMA 50 ($73.27), EMA 100 ($81.64), and EMA 200 ($88.11), which are stacked in bearish order (50 \u003c 100 \u003c 200). Price also rests in the lower half of its 20-day Bollinger Bands (a volatility channel from $58.01 to $71.40, middle $64.71) and just 7.5% above its 52-week low of $56.75 (52-week high: $135.24). Momentum is weak but no longer accelerating downward: RSI 14 (a 0–100 momentum gauge; under 30 is oversold) reads 38.45, while MACD (a trend-momentum gauge comparing fast and slow averages) sits at -2.56 above its -3.28 signal line for a +0.72 histogram—indicating tentative stabilization deep in negative territory rather than a reversal. Notably, December 10\u0027s 5.02% drop came on 3.07 million shares versus the 3.60 million 20-day average, showing lighter-than-average volume rather than panic capitulation. Key support lies at $58.01 and $56.75; resistance stands at $64.71, $71.40, and $73.27."
+               "summary":  "Cameco (CCJ) closed at $67.65 on December 24, 2026, roughly 50% below its 52-week high ($135.24) and beneath all major moving averages. Over the past 30 days, analysts at National Bank (Dec 18), Desjardins (Dec 7), and Bank of America (late Nov) kept bullish ratings but trimmed price targets after Q3 2026 margin pressure from extended Key Lake mill maintenance. While technical posture is bearish, the long-term moat—tier-one uranium mines plus 49% of Westinghouse—remains intact as AI power demand backs nuclear frameworks.",
+               "technical":  "As of December 24, 2026, CCJ trades at $67.65 (-0.07% on the day) in a bearish technical trend. Price sits below all three exponential moving averages (EMAs, which track average price weighted toward recent days): EMA 50 at $70.94, EMA 100 at $78.83, and EMA 200 at $85.96—a bearish alignment where shorter averages stay beneath longer ones. Short-term momentum shows mild stabilization: MACD (12/26/9, a trend-momentum gauge) has its main line (-0.60) above the signal line (-1.43) with a positive histogram (+0.83), though both remain below zero. RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 is overbought) sits neutrally at 51.6. Within Bollinger Bands (20/2, a volatility envelope), CCJ is in the upper half between the $65.83 middle line and $69.21 upper band (lower band $62.46). However, it remains in the bottom 14% of its $56.75–$135.24 52-week range. Session volume (1.40M) was roughly half the 20-day average (2.72M), so the rebound lacks confirmation. Resistance lies near $69.21 and $70.94; support near $65.83, $62.46, and $56.75."
            },
     "th":  {
-               "caution":  "แม้ว่าราคาหุ้นจะปรับฐานลงมาแล้ว 54% จากจุดสูงสุดที่ $135.24 แต่โครงสร้างกราฟยังอยู่ในขาลงชัดเจนต่ำกว่าค่าเฉลี่ยหลักทุกเส้น การเข้าช้อนซื้อก่อนเห็นแนวรับ $56.75 ยืนอยู่ยังมีความเสี่ยงด้านขาลง งบระยะสั้นยังต้องรับผลกระทบจากต้นทุนต่อหน่วยที่สูงขึ้นหลังปิดซ่อมโรงงาน Key Lake และนโยบายไม่เร่งขายในตลาด Spot ทำให้ปริมาณส่งมอบรายไตรมาสผันผวนได้ อีกทั้งโรงงานเสริมสมรรถนะ Paducah ยังต้องรอการตัดสินใจลงทุนขั้นสุดท้าย (FID) และกว่าจะเริ่มผลิตเชิงพาณิชย์ต้องรอถึงราวปี 2030",
+               "caution":  "ราคาหุ้น CCJ ยังอยู่ในแนวโน้มขาลงชัดเจน ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($135.24) ราว 50% และอยู่ใต้เส้น EMA ทั้งสามเส้น ($70.94, $78.83, $85.96) การปิดซ่อมบำรุงโรงงาน Key Lake ที่นานกว่าปกติทำให้ต้นทุนต่อหน่วยพุ่งและกดดันกำไรขั้นต้น Q3 2026 ลดลง 28% YoY ขณะที่นักวิเคราะห์หลายรายปรับลดราคาเป้าหมาย สะท้อนแรงกดดันด้านมูลค่าหุ้น หากมีปัญหาด้านการผลิตเพิ่มเติมหรือแรงขายกลุ่ม AI/นิวเคลียร์ ราคาอาจลงทดสอบแนวรับ $62.46 และ $56.75",
                "cons":  [
-                            "การปิดซ่อมบำรุงโรงงาน Key Lake ที่ยาวนานกว่าปกติฉุดผลผลิตยูเรเนียม Q3 2026 ลดลง 20% เหลือ 3.5 ล้านปอนด์ และทำให้บริษัทปรับกรอบเป้าหมายผลผลิตทั้งปีลงเหลือ 19.5–20.5 ล้านปอนด์",
-                            "งบ Q3 2026 พลิกเป็นขาดทุนสุทธิปรับปรุง CAD $2 ล้าน ขณะที่ Adjusted EBITDA ลดลง 14% เหลือ CAD $267 ล้านจากต้นทุนต่อหน่วยที่สูงขึ้น",
-                            "ราคาหุ้นร่วง 54% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $135.24 และยังเคลื่อนไหวต่ำกว่าเส้น EMA 50, 100 และ 200 วัน ท่ามกลางการปรับลดราคาเป้าหมายของนักวิเคราะห์หลายแห่ง",
-                            "อุปสงค์ไฟฟ้าจากดาต้าเซ็นเตอร์ AI ยังเป็นแรงหนุนระยะยาวมากกว่ารายได้ทันที ทำให้ราคาหุ้นอ่อนไหวต่อแรงขายลดมูลค่าในกลุ่มหุ้นนิวเคลียร์และ AI"
+                            "กำไรขั้นต้น Q3 2026 ลดลง 28% YoY เหลือ C$122M หลังการปิดซ่อมบำรุงโรงงาน Key Lake ที่ยืดเยื้อทำให้ต้นทุนต่อหน่วยสูงขึ้น",
+                            "ราคาหุ้น ($67.65) อยู่ต่ำกว่า EMA 50 ($70.94), EMA 100 ($78.83) และ EMA 200 ($85.96) และต่ำกว่าจุดสูงสุด 52 สัปดาห์ราว 50%",
+                            "นักวิเคราะห์ National Bank, Desjardins และ Bank of America ต่างปรับลดราคาเป้าหมายในปลายเดือน พ.ย.–ธ.ค. 2026",
+                            "รายได้โดยตรงจากดาต้าเซ็นเตอร์ AI ยังมีสัดส่วนน้อย โดยยอดขายหลักยังมาจากสัญญายูเรเนียมของโรงไฟฟ้าดั้งเดิม",
+                            "สัดส่วนถือหุ้น 49% ใน Westinghouse บันทึกด้วยวิธีส่วนได้เสียและรับรู้ขาดทุนสุทธิ C$24M ใน Q3 2026 แม้ Adjusted EBITDA จะเติบโต"
                         ],
-               "fundamental":  "Cameco เป็นแกนหลักของห่วงโซ่อุปทานเชื้อเพลิงนิวเคลียร์ฝั่งตะวันตก ครอบคลุมตั้งแต่เหมืองยูเรเนียม บริการแปรรูปเชื้อเพลิง ไปจนถึงการถือหุ้น 49% ในผู้ผลิตเตาปฏิกรณ์ Westinghouse ในปี FY2025 รายได้รวมเติบโต 11% เป็น CAD $3,482 ล้าน แบ่งเป็นยูเรเนียม 83% (CAD $2,874 ล้าน) บริการเชื้อเพลิง 16% (CAD $562 ล้าน) และอื่นๆ 1% ส่วน Westinghouse บันทึกแบบส่วนได้เสียจึงไม่ได้รวมในบรรทัดรายได้หลักแต่สะท้อนผ่านส่วนแบ่งกำไรและ EBITDA สำหรับงบ Q3 2026 (ประกาศ 30 ต.ค.) รายได้โต 1% เป็น CAD $619 ล้าน แต่การปิดซ่อม Key Lake ที่ยืดเยื้อฉุดผลผลิตลง 20% จนมีขาดทุนสุทธิปรับปรุง CAD $2 ล้าน อย่างไรก็ดี ส่วนแบ่ง Adjusted EBITDA จาก Westinghouse ยังโตเป็น CAD $143 ล้าน (จาก CAD $124 ล้าน) ฐานะการเงินแข็งแกร่งด้วยเงินสด CAD $860 ล้าน และวงเงินกู้ที่ยังไม่เบิกใช้ CAD $1.0 พันล้าน ขณะที่ใบอนุญาต NRC เมื่อ 30 พ.ย. ยิ่งเสริมความแข็งแกร่งของคูเมืองระยะยาว",
-               "headline":  "หุ้น CCJ ร่วงใกล้จุดต่ำสุดรอบปี สวนทางข่าวใหญ่ได้ใบอนุญาตเสริมสมรรถนะยูเรเนียมสหรัฐฯ",
+               "fundamental":  "Cameco เป็นผู้เล่นหลักฝั่งตะวันตกในห่วงโซ่เชื้อเพลิงนิวเคลียร์ โดยมีรายได้รวม FY2025 ที่ C$3,482M แบ่งเป็นยูเรเนียม 82.5% (C$2,874M) บริการเชื้อเพลิงนิวเคลียร์ 16.2% (C$562M) และอื่นๆ 1.3% (C$46M) ทั้งนี้ แตกต่างจากประมาณการเดิมบนหน้าเว็บ เพราะหุ้น 49% ใน Westinghouse บันทึกบัญชีด้วยวิธีส่วนได้เสีย (equity-accounted) ตามมาตรฐาน IFRS จึงไม่รวมอยู่ในรายได้รวม (คิดเป็น 0%) แม้จะสร้าง Adjusted EBITDA ตามสัดส่วนให้ Cameco สูงถึง C$780M ในปี FY2025 ส่วนงบ Q3 2026 (ประกาศ 30 ต.ค. 2026) มีรายได้ C$619M (+1% YoY) แต่กำไรขั้นต้นลดลง 28% เหลือ C$122M และ Adjusted EBITDA ลดลง 14% เหลือ C$267M จากการหยุดซ่อมบำรุงที่ Key Lake พร้อมปรับกรอบคาดการณ์การผลิตยูเรเนียมทั้งปี 2026 เหลือ 19.5–20.5M lbs ด้านโอกาสจาก AI มาผ่านความร่วมมือสร้างเตาปฏิกรณ์กับรัฐบาลสหรัฐฯ มูลค่ากว่า $80B กรอบความร่วมมือสหรัฐฯ–เกาหลีใต้ และความคืบหน้าโครงการ AP1000 ในโปแลนด์",
+               "headline":  "หุ้นยังซึมจากแรงปรับเป้าและต้นทุน แต่ป้อมปราการนิวเคลียร์ยังแข็งแกร่ง",
                "news":  [
-                            "เมื่อวันที่ 30 พฤศจิกายน 2026 คณะกรรมการกำกับดูแลนิวเคลียร์สหรัฐฯ (NRC) อนุมัติใบอนุญาตก่อสร้างและดำเนินงานอายุ 40 ปีให้ Global Laser Enrichment (Cameco ถือหุ้น 49%) สำหรับโรงงาน Paducah Laser Enrichment Facility ในรัฐเคนทักกี นับเป็นใบอนุญาตเสริมสมรรถนะยูเรเนียมเชิงพาณิชย์แห่งแรกของสหรัฐฯ ในรอบกว่าทศวรรษ",
-                            "เมื่อวันที่ 30 ตุลาคม 2026 Cameco รายงานงบ Q3 2026 มีรายได้ CAD $619 ล้าน และขาดทุนสุทธิปรับปรุง CAD $2 ล้าน จากการปิดซ่อมบำรุงโรงงาน Key Lake ที่ยาวนานขึ้นจนผลผลิตยูเรเนียมลดลง 20% และต้องปรับกรอบเป้าหมายผลผลิตทั้งปี 2026 ลงเหลือ 19.5–20.5 ล้านปอนด์",
-                            "ช่วงปลายพฤศจิกายนถึงต้นธันวาคม 2026 Bank of America ปรับลดราคาเป้าหมายจาก $133 เหลือ $112 และ Desjardins ปรับลดเหลือ C$165 ตามประมาณการกำไรระยะสั้นที่อ่อนลง แต่คำแนะนำเฉลี่ยของตลาดยังคงเป็น Buy",
-                            "ราคายูเรเนียมตลาด Spot ทรงตัวแข็งแกร่งแถว $88–$90 ต่อปอนด์ ขณะที่ราคาสัญญาระยะยาวทำจุดสูงสุดแถว $98–$98.50 ต่อปอนด์ในเดือนพฤศจิกายน 2026 สวนทางกับราคาหุ้น CCJ ที่ร่วงลงหนัก",
-                            "เงินปันผลประจำปีของ Cameco ที่ CAD $0.24 ต่อหุ้น ผ่านวันปิดสมุดทะเบียน 30 พฤศจิกายน 2026 แล้ว โดยมีกำหนดจ่ายวันที่ 15 ธันวาคม 2026"
+                            "18 ธ.ค. 2026: National Bank คงคำแนะนำ Outperform แต่ปรับลดราคาเป้าหมายบนตลาด TSX จาก C$178 เหลือ C$130 (เทียบเท่าฝั่งสหรัฐฯ ราว $90) จากการบีบตัวของมูลค่าหุ้นในอุตสาหกรรมและแรงกดดันต้นทุนระยะสั้น",
+                            "15 ธ.ค. 2026: Cameco จ่ายเงินปันผลประจำปี 2026 อัตรา C$0.24 ต่อหุ้น ให้แก่ผู้ถือหุ้นที่มีรายชื่อ ณ วันที่ 30 พ.ย. 2026",
+                            "7 ธ.ค. 2026: Desjardins คงคำแนะนำ Buy แต่ปรับลดราคาเป้าหมายจาก C$175 เหลือ C$165 ท่ามกลางการปรับมูลค่าของหุ้นกลุ่มยูเรเนียม",
+                            "ปลาย พ.ย. 2026: Bank of America คงคำแนะนำ Buy แต่ลดราคาเป้าหมายจาก $133 เหลือ $112 ขณะที่หุ้น CCJ ย่อตัวตามแรงขายลดความเสี่ยงในกลุ่ม AI และนิวเคลียร์",
+                            "บริบท (30 ต.ค. 2026): งบ Q3 2026 พลิกเป็นขาดทุนสุทธิที่ปรับปรุงแล้ว C$2M (เทียบกับกำไร C$32M ปีก่อน) และปรับกรอบการผลิตปี 2026 เหลือ 19.5–20.5M lbs พร้อมแต่งตั้ง Leah Hipperson ขึ้นเป็น CFO แทน Heidi Shockey ซึ่งจะเกษียณอายุ มีผล 1 ม.ค. 2027"
                         ],
-               "opportunity":  "ส่วนต่างระหว่างราคาหุ้นที่ปรับฐานแรงกับปัจจัยพื้นฐานตลาดยูเรเนียมที่ยังแข็งแกร่งสร้างจังหวะที่น่าจับตาสำหรับนักลงทุนระยะยาว ขณะที่ CCJ ถอยลงมาใกล้แนวรับจุดต่ำสุดรอบปีที่ $56.75 ราคาสัญญายูเรเนียมระยะยาวกลับขึ้นไปอยู่แถว $98–$98.50 ต่อปอนด์ในเดือนพฤศจิกายน 2026 ซึ่งจะทยอยหนุนราคาขายเฉลี่ยเมื่อสัญญาเดิมหมดอายุ ผสานกับกำไรจากการดำเนินงานของ Westinghouse ที่เติบโตและทางเลือกใหม่จากโรงงานเสริมสมรรถนะด้วยเลเซอร์ Paducah หากกราฟเริ่มสร้างฐานเหนือแนวรับได้ อาจดึงดูดเม็ดเงินลงทุนโครงสร้างพื้นฐานพลังงานนิวเคลียร์กลับเข้ามา",
-               "opportunityCheck":  "คะแนนโอกาสจาก AI บนหน้าเพจถือว่าสมเหตุสมผลโดยรวม สัดส่วนรายได้ตรงจาก AI ยังไม่สูงนักเพราะกระแสเงินสดหลักยังมาจากสัญญาระยะยาวกับโรงไฟฟ้าแบบดั้งเดิม ขณะที่จุดแข็งด้านส่วนแบ่งตลาดและคอขวดห่วงโซ่เชื้อเพลิงนิวเคลียร์ตะวันตกสะท้อนความเป็นจริงได้ดี จากข่าววันที่ 30 พฤศจิกายน 2026 ควรปรับเพิ่มคะแนนด้านทางเลือกเติบโตในอนาคต (optionality) ขึ้นเล็กน้อย เพราะใบอนุญาต NRC สำหรับโรงงาน Paducah ของ GLE ผสานสิทธิ์รับซื้อผลผลิต 100% ของ Cameco เปิดประตูสู่ตลาดเชื้อเพลิง LEU+ และ HALEU สำหรับเตาปฏิกรณ์รุ่นใหม่ที่รองรับดาต้าเซ็นเตอร์ AI",
+               "opportunity":  "เหมืองยูเรเนียมชั้นนำในแคนาดาและหุ้น 49% ใน Westinghouse ทำให้ Cameco อยู่ในตำแหน่งที่ได้ประโยชน์โดยตรงจากการขยายโรงไฟฟ้านิวเคลียร์เพื่อรองรับความต้องการไฟฟ้าของ AI การยื่นคำขอ IPO แบบไม่เปิดเผย (Form S-1) ของ Westinghouse เมื่อ 31 ก.ค. 2026 อาจช่วยสะท้อนมูลค่าที่ซ่อนอยู่ ขณะที่ความร่วมมือกับรัฐบาลสหรัฐฯ มูลค่ากว่า $80B และกรอบความร่วมมือสหรัฐฯ–เกาหลีใต้ช่วยขยายท่อโครงการ AP1000/AP300 ประกอบกับราคายูเรเนียมระยะยาวที่ยังใกล้ระดับสูงสุดเป็นประวัติการณ์ และงบดุลที่มีเงินสด C$860M พร้อมวงเงินสินเชื่อที่ยังไม่เบิกใช้ C$1.0B",
+               "opportunityCheck":  "คะแนนการพึ่งพารายได้จาก AI ที่อยู่ในระดับต่ำถือว่าเหมาะสมกับสภาพปัจจุบัน เพราะรายได้รวมของ Cameco ยังมาจากสัญญายูเรเนียมและบริการเชื้อเพลิงกับโรงไฟฟ้าแบบดั้งเดิมเป็นหลัก ไม่ใช่สัญญาตรงกับไฮเปอร์สเกลเลอร์ อย่างไรก็ตาม คะแนนด้านโอกาสทางเลือก (optionality) น่าจะปรับสูงขึ้นได้เล็กน้อย จากการยื่นคำขอ IPO แบบลับของ Westinghouse (31 ก.ค. 2026) ความร่วมมือเตาปฏิกรณ์กับรัฐบาลสหรัฐฯ มูลค่ากว่า $80B และกรอบสหรัฐฯ–เกาหลีใต้ ส่วนความได้เปรียบด้านคอขวดและอำนาจกำหนดราคายังแข็งแกร่งจริง แม้เหตุหยุดซ่อมที่ Key Lake จะสะท้อนข้อจำกัดในการเร่งปริมาณผลิตระยะสั้น",
                "pros":  [
-                            "วันที่ 30 พฤศจิกายน 2026 หน่วยงาน NRC อนุมัติใบอนุญาตอายุ 40 ปีให้ Global Laser Enrichment (Cameco ถือหุ้น 49%) สร้างโรงงาน Paducah โดยมีสัญญารับซื้อผลผลิต 100% รองรับ",
-                            "ราคาสัญญายูเรเนียมระยะยาวพุ่งแตะระดับสูงสุดราว $98–$98.50 ต่อปอนด์ในเดือนพฤศจิกายน 2026 ขณะที่ราคา Spot ยืนมั่นคงแถว $88–$90 ต่อปอนด์ หนุนอัตรากำไรในอนาคต",
-                            "ส่วนแบ่ง Adjusted EBITDA จาก Westinghouse ใน Q3 2026 เติบโต 15% เมื่อเทียบปีก่อนเป็น CAD $143 ล้าน สะท้อนความต้องการบริการโรงไฟฟ้านิวเคลียร์ที่ยังแข็งแกร่ง",
-                            "งบดุลแข็งแกร่งด้วยเงินสด CAD $860 ล้าน หนี้สิน CAD $1.0 พันล้าน และวงเงินสินเชื่อหมุนเวียนที่ยังไม่เบิกใช้อีก CAD $1.0 พันล้าน"
+                            "ป้อมปราการธุรกิจระยะยาวยังแข็งแกร่งจากเหมืองยูเรเนียมชั้นนำในแคนาดาและหุ้น 49% ใน Westinghouse",
+                            "การยื่น Form S-1 แบบไม่เปิดเผยของ Westinghouse (31 ก.ค. 2026) และโครงการรัฐสหรัฐฯ กว่า $80B หนุนโอกาสระยะยาวด้าน AI-นิวเคลียร์",
+                            "ส่วนแบ่ง Adjusted EBITDA จาก Westinghouse ใน Q3 2026 เพิ่มขึ้นเป็น C$143M จาก C$124M ในปีก่อน",
+                            "งบดุลแข็งแกร่งด้วยเงินสด C$860M หนี้สิน C$1.0B และวงเงินสินเชื่อหมุนเวียนที่ยังไม่เบิกใช้ C$1.0B",
+                            "ฉันทามตินักวิเคราะห์ส่วนใหญ่มากยังให้คำแนะนำ Buy แม้จะมีการปรับลดราคาเป้าหมายช่วงปลายปี 2026"
                         ],
                "risks":  [
-                             "ความเสี่ยงด้านการดำเนินงานและการปิดซ่อมบำรุงที่อาจยืดเยื้อในเหมืองหลักแคนาดา (McArthur River, Key Lake, Cigar Lake) หรือโครงการ JV Inkai ในคาซัคสถาน",
-                             "ความเสี่ยงด้านการตัดสินใจลงทุนขั้นสุดท้าย (FID) งบลงทุน และความล่าช้าเชิงพาณิชย์ของโรงงาน Paducah ก่อนเป้าหมายราวปี 2030",
-                             "แรงกดดันด้าน Valuation หากแผนขยายกำลังไฟฟ้าสำหรับดาต้าเซ็นเตอร์ AI ล่าช้า หรือตลาดยังลดน้ำหนักหุ้นพลังงานนิวเคลียร์ที่มีค่าพีอีสูง",
-                             "กำไรรายไตรมาสที่ผันผวนตามรอบการส่งมอบสัญญาและรายได้ตามงวดงานขนาดใหญ่ของ Westinghouse"
+                             "การหยุดซ่อมบำรุงที่เหมืองหรือโรงงานสำคัญอย่าง Key Lake อาจลดปริมาณผลิตและดันต้นทุนต่อหน่วยสูงขึ้น",
+                             "ความเสี่ยงด้านมูลค่าหุ้นเนื่องจาก CCJ ยังเคลื่อนไหวตามอารมณ์ตลาดหุ้นกลุ่ม AI และนิวเคลียร์ที่ผันผวน",
+                             "ระยะเวลาพัฒนาที่ยาวนานและความเสี่ยงด้านการก่อสร้างโครงการเตาปฏิกรณ์ AP1000/AP300 แห่งใหม่ในสหรัฐฯ และยุโรป",
+                             "กำหนดเวลาและมูลค่า IPO ของ Westinghouse ยังขึ้นอยู่กับการพิจารณาของ SEC และภาวะตลาด"
                          ],
-               "summary":  "หุ้น Cameco (CCJ) ปิดที่ $62.60 เมื่อวันที่ 10 ธันวาคม 2026 ร่วงลง 5.02% ในวันเดียว และต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ที่ $135.24 ถึง 54% หลังการปิดซ่อมโรงงาน Key Lake ที่ยาวนานขึ้นฉุดงบ Q3 2026 ขาดทุนสุทธิปรับปรุง CAD $2 ล้าน และต้องปรับกรอบเป้าหมายผลผลิตทั้งปีลงเหลือ 19.5–20.5 ล้านปอนด์ ทว่าพื้นฐานระยะยาวยังไม่เปลี่ยน ราคายูเรเนียมสัญญาระยะยาวขึ้นแตะ ~$98–$98.50/ปอนด์ในเดือนพฤศจิกายน ส่วนแบ่ง Adjusted EBITDA จาก Westinghouse โต 15% เป็น CAD $143 ล้าน และเมื่อ 30 พ.ย. NRC เพิ่งอนุมัติใบอนุญาตโรงงานเสริมสมรรถนะ Paducah แรงกดดันทางเทคนิคระยะสั้นจึงสวนทางกับคูเมืองธุรกิจที่ยังแข็งแกร่ง",
-               "technical":  "ภาพรวมทางเทคนิคของ CCJ ยังเป็นขาลงชัดเจน ที่ราคา $62.60 เมื่อวันที่ 10 ธันวาคม หุ้นอยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA ซึ่งเป็นตัวชี้วัดแนวโน้มที่ให้น้ำหนักราคาล่าสุดมากกว่า) ทั้งสามเส้น ได้แก่ EMA 50 ($73.27), EMA 100 ($81.64) และ EMA 200 ($88.11) โดยเรียงตัวในลำดับขาลงเต็มรูปแบบ (50 \u003c 100 \u003c 200) ราคาอยู่ในครึ่งล่างของกรอบ Bollinger Bands 20 วัน (กรอบวัดความผันผวนระหว่าง $58.01 ถึง $71.40 เส้นกลาง $64.71) และสูงกว่าจุดต่ำสุดรอบ 52 สัปดาห์ที่ $56.75 เพียง 7.5% (จุดสูงสุดรอบปี $135.24) ด้านโมเมนตัมยังอ่อนแอแต่แรงลงเริ่มชะลอ: RSI 14 (มาตรวัดแรงซื้อขาย 0–100 ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 38.45 ส่วน MACD (ตัวชี้วัดโมเมนตัมแนวโน้มจากส่วนต่างค่าเฉลี่ยเร็วและช้า) อยู่ที่ -2.56 เหนือเส้น Signal ที่ -3.28 ให้ค่าฮิสโตแกรม +0.72 สะท้อนการชะลอแรงลงในแดนลบมากกว่าการกลับตัว จุดน่าสังเกตคือการร่วง 5.02% วันที่ 10 ธ.ค. เกิดบนวอลุ่ม 3.07 ล้านหุ้น ต่ำกว่าค่าเฉลี่ย 20 วันที่ 3.60 ล้านหุ้น ไม่ใช่แรงเทขายตื่นตระหนก แนวรับสำคัญอยู่ที่ $58.01 และ $56.75 ส่วนแนวต้านอยู่ที่ $64.71, $71.40 และ $73.27"
+               "summary":  "Cameco (CCJ) ปิดที่ $67.65 เมื่อวันที่ 24 ธ.ค. 2026 ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($135.24) ราว 50% และอยู่ใต้เส้นค่าเฉลี่ยหลักทั้งหมด ในรอบ 30 วันที่ผ่านมา นักวิเคราะห์ทั้ง National Bank (18 ธ.ค.), Desjardins (7 ธ.ค.) และ Bank of America (ปลาย พ.ย.) ต่างคงมุมมองเชิงบวกแต่ปรับลดราคาเป้าหมายหลังงบ Q3 2026 เผชิญแรงกดดันต้นทุนจากการซ่อมบำรุงที่ Key Lake แม้กราฟทางเทคนิคยังเป็นขาลง แต่มุมมองระยะยาวยังคงเดิมจากเหมืองยูเรเนียมชั้นนำและหุ้น 49% ใน Westinghouse ท่ามกลางกระแสไฟฟ้านิวเคลียร์สำหรับ AI",
+               "technical":  "ณ วันที่ 24 ธ.ค. 2026 หุ้น CCJ ซื้อขายที่ $67.65 (-0.07% รายวัน) ในแนวโน้มขาลงทางเทคนิค ราคาอยู่ใต้เส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA ซึ่งให้น้ำหนักราคาล่าสุดมากกว่า) ทั้งสามเส้น ได้แก่ EMA 50 ที่ $70.94, EMA 100 ที่ $78.83 และ EMA 200 ที่ $85.96 เรียงตัวแบบขาลงอย่างชัดเจน อย่างไรก็ตาม โมเมนตัมระยะสั้นเริ่มทรงตัว โดย MACD (12/26/9 เครื่องมือวัดแนวโน้มและโมเมนตัม) มีเส้นหลัก (-0.60) อยู่เหนือเส้น Signal (-1.43) พร้อมค่า Histogram เป็นบวก (+0.83) แม้ทั้งสองเส้นยังต่ำกว่าศูนย์ ส่วน RSI 14 (ดัชนีโมเมนตัม 0–100 ต่ำกว่า 30 คือขายมากเกินไป เกิน 70 คือซื้อมากเกินไป) อยู่ที่ 51.6 ในโซนกลาง ด้าน Bollinger Bands (20/2 กรอบวัดความผันผวน) ราคาอยู่ในครึ่งบนระหว่างเส้นกลาง $65.83 และขอบบน $69.21 (ขอบล่าง $62.46) แต่ยังอยู่ช่วงล่างราว 14% ของกรอบ 52 สัปดาห์ ($56.75–$135.24) ปริมาณซื้อขายวันล่าสุด (1.40M) ต่ำกว่าค่าเฉลี่ย 20 วัน (2.72M) เกือบครึ่ง จึงยังไม่ยืนยันการกลับตัว แนวต้านอยู่ที่ $69.21 และ $70.94 แนวรับอยู่ที่ $65.83, $62.46 และ $56.75"
            },
     "sources":  [
                     {
+                        "date":  "2026-03-19",
+                        "publisher":  "U.S. SEC (EDGAR)",
+                        "title":  "Cameco Corporation Form 40-F Annual Report (FY2025)",
+                        "url":  "https://www.sec.gov/Archives/edgar/data/1009001/000119312526116229/d34605d40f.htm"
+                    },
+                    {
                         "date":  "2026-10-30",
                         "publisher":  "Cameco Corporation",
-                        "title":  "Cameco Reports 2026 Third Quarter Results",
-                        "url":  "https://www.cameco.com/media/news/cameco-reports-2026-third-quarter-results"
+                        "title":  "Cameco News Releases (Q3 2026 Results, Dividend \u0026 CFO Succession)",
+                        "url":  "https://www.cameco.com/media/news/"
                     },
                     {
-                        "date":  "2026-02-20",
-                        "publisher":  "Cameco Corporation",
-                        "title":  "Cameco 2025 Annual Report \u0026 Financial Statements",
-                        "url":  "https://www.cameco.com/invest/financials/annual-reports"
+                        "date":  "2026-10-30",
+                        "publisher":  "Westinghouse Electric Company",
+                        "title":  "Westinghouse News (U.S. $80B+ Partnership \u0026 Poland AP1000 Updates)",
+                        "url":  "https://www.westinghousenuclear.com/news"
                     },
                     {
-                        "date":  "2026-12-10",
-                        "publisher":  "Kalkine Media",
-                        "title":  "Cameco (NYSE:CCJ) Secures Key Regulatory Approval for Enrichment Plant",
-                        "url":  "https://kalkinemedia.com/news/world-news/cameco-nyseccj-secures-key-regulatory-approval-for-enrichment-plant"
-                    },
-                    {
-                        "date":  "2026-09-15",
-                        "publisher":  "World Nuclear News",
-                        "title":  "Cameco in offtake agreement for US laser enrichment plant",
-                        "url":  "https://www.world-nuclear-news.org/articles/cameco-in-offtake-agreement-for-us-laser-enrichment-plant"
-                    },
-                    {
-                        "date":  "2026-12-10",
-                        "publisher":  "TIKR",
-                        "title":  "Cameco Has Lost Half Its Value Since January. Wall Street Still Sees $114",
-                        "url":  "https://tikr.com/blog/cameco-has-lost-half-its-value-since-january-wall-street-still-sees-114/"
-                    },
-                    {
-                        "date":  "2026-12-11",
-                        "publisher":  "GuruFocus",
-                        "title":  "A Look at Cameco Corp (CCJ) After 5.0% Decline",
-                        "url":  "https://www.gurufocus.com/news/2984121/a-look-at-cameco-corp-ccj-after-50-decline--gf-value-6836-vs-price-6260"
+                        "date":  "2026-12-18",
+                        "publisher":  "StockAnalysis",
+                        "title":  "Cameco (CCJ) Analyst Ratings and Forecast",
+                        "url":  "https://stockanalysis.com/stocks/ccj/forecast/"
                     }
                 ],
     "revenueMix":  {
@@ -758,21 +752,21 @@
                                             "ai":  "partly",
                                             "name":  "Uranium",
                                             "name_th":  "ยูเรเนียม",
-                                            "pct":  83
+                                            "pct":  82.5
                                         },
                                         {
                                             "ai":  "partly",
-                                            "name":  "Fuel Services",
+                                            "name":  "Fuel services",
                                             "name_th":  "บริการเชื้อเพลิงนิวเคลียร์",
-                                            "pct":  16
+                                            "pct":  16.2
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "Other",
                                             "name_th":  "อื่นๆ",
-                                            "pct":  1
+                                            "pct":  1.3
                                         }
                                     ],
-                       "source":  "https://www.cameco.com/invest/financials/annual-reports"
+                       "source":  "https://www.sec.gov/Archives/edgar/data/1009001/000119312526116229/d34605d40f.htm"
                    }
 }

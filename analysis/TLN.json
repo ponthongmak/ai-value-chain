@@ -2,85 +2,47 @@
     "ticker":  "TLN",
     "name":  "Talen Energy",
     "symbol":  "NASDAQ:TLN",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:50:41Z",
+    "generatedAt":  "2026-12-25T15:27:44Z",
     "costUsd":  null,
-    "stance":  "neutral",
+    "durationSec":  58,
+    "tokens":  null,
+    "stance":  "bullish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NASDAQ:TLN",
                        "yahoo":  "TLN",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:48:20Z",
-                       "price":  357.98,
-                       "open":  371.22,
-                       "high":  375.46,
-                       "low":  357.59,
-                       "volume":  893500,
-                       "avgVolume20":  943260,
-                       "changePct":  -5.44,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:26:49Z",
+                       "price":  439.32,
+                       "open":  438.55,
+                       "high":  444.09,
+                       "low":  434.37,
+                       "volume":  350200,
+                       "avgVolume20":  906845,
+                       "changePct":  0.41,
                        "historyDays":  501,
-                       "ema50":  355.79,
-                       "ema100":  350.56,
-                       "ema200":  347.43,
+                       "ema50":  371.27,
+                       "ema100":  359.73,
+                       "ema200":  352.26,
                        "bb":  {
-                                  "upper":  397.45,
-                                  "middle":  366.97,
-                                  "lower":  336.48
+                                  "upper":  437.19,
+                                  "middle":  387.23,
+                                  "lower":  337.28
                               },
                        "macd":  {
-                                    "macd":  5.84,
-                                    "signal":  6.87,
-                                    "hist":  -1.03
+                                    "macd":  18.06,
+                                    "signal":  11.47,
+                                    "hist":  6.59
                                 },
-                       "rsi14":  48.3,
+                       "rsi14":  70.29,
                        "high52w":  449.84,
                        "low52w":  279.77,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         411.92
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         405.89
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         416.8
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         404.09
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         399.34
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         384.26
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         360.79
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         364.67
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         377.79
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         366.66
-                                     ],
                                      [
                                          "2026-07-08",
                                          367.88
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          357.98
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         360.81
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         367.98
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         372.35
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         375.3
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         389.58
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         409.15
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         422.12
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         421.49
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         437.54
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         439.32
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          371.59,
-                                          372.93,
-                                          374.65,
-                                          375.81,
-                                          376.73,
-                                          377.03,
-                                          376.39,
-                                          375.93,
-                                          376,
-                                          375.64,
                                           375.33,
                                           375.69,
                                           376.09,
@@ -642,107 +634,113 @@
                                           354.32,
                                           354.76,
                                           355.7,
-                                          355.79
+                                          355.79,
+                                          355.98,
+                                          356.45,
+                                          357.08,
+                                          357.79,
+                                          359.04,
+                                          361,
+                                          363.4,
+                                          365.68,
+                                          368.5,
+                                          371.27
                                       ]
                    },
     "en":  {
-               "caution":  "Short-term volatility is elevated while PJM\u0027s 2029/2030 capacity auction runs December 9–15, 2026 under political scrutiny. State consumer advocates and PJM\u0027s market monitor have challenged data-center load forecasts, creating ongoing regulatory cap risk. Financially, GAAP net income fell YoY in Q3 2026 due to higher interest expense after the $3.5B Cornerstone deal and derivative swings. Technically, a clean close below the EMA 50 ($355.79) and EMA 200 ($347.43) cluster would open room toward the lower Bollinger Band at $336.48.",
+               "caution":  "With RSI 14 at 70.29 and price ($439.32) closing above the upper Bollinger Band ($437.19) on volume roughly 61% below its 20-day average, TLN looks technically stretched near its $449.84 52-week high. Near-term pullbacks toward the Bollinger middle band ($387.23) or EMA 50 ($371.27) would be normal after a rapid rally. Fundamentally, heavy debt from the $3.5 billion gas-plant acquisitions, PJM regulatory shifts, and commodity-price swings remain key watchpoints.",
                "cons":  [
-                            "PJM\u0027s 2029/2030 capacity auction (Dec 9–15, 2026) faces pushback from seven state consumer advocates over data-center power costs.",
-                            "Q3 2026 GAAP net income fell to $138M from $207M YoY on higher interest expense and mark-to-market derivative losses.",
-                            "Most near-term revenue remains tied to merchant PJM gas and wholesale power rather than fixed-price AWS contracts.",
-                            "Late-November and early-December Form 4 filings showed insider stock sales, including roughly $5.6M by the Chief Asset Development Officer."
+                            "Short-term momentum is stretched, with RSI 14 at 70.29 and price above the upper Bollinger Band ($437.19).",
+                            "Holiday-thin trading volume of 350,200 shares (39% of the 20-day average) offers weak confirmation of the latest breakout.",
+                            "Full-year 2025 results do not separately break out AI revenue, and the 1,920 MW AWS PPA only ramps to full volume by 2032.",
+                            "The $3.5 billion net Freedom and Guernsey gas-plant acquisition in November 2025 increased debt leverage and fossil-fuel exposure."
                         ],
-               "fundamental":  "Talen Energy has evolved from a single-asset nuclear story into a scaled PJM power producer. Its landmark Amazon Web Services (AWS) deal—restructured in June 2025 into a grid-connected 1,920 MW nuclear PPA through 2042—anchors long-term cash flows from Susquehanna, ramping to full volume by 2032. Meanwhile, the June 15, 2026 Cornerstone acquisition added 2.6 GW of PJM gas generation, propelling Q3 2026 revenue up 63.4% YoY to $1,327M, Adjusted EBITDA up 84% to $669M, and Adjusted Free Cash Flow up 94% to $433M. Management guided 2027 Adjusted EBITDA to $2,500M–$2,850M (~26% growth) and backed it with a $3.0B buyback authorization, including a $1.5B accelerated repurchase finishing by Q1 2027.",
-               "headline":  "Strong 2027 guidance and capacity deal offset by PJM auction jitters",
+               "fundamental":  "Talen Energy pairs its 90%-owned Susquehanna nuclear plant (~2.2 GW) with an expanded PJM natural gas fleet after completing the $3.5 billion net acquisition of the Freedom (1,045 MW) and Guernsey (1,836 MW) plants on November 25, 2025. In Q3 2026 (reported November 3), operating revenue rose 63.4% year-over-year to $1.327 billion, Adjusted EBITDA reached $669 million, and management guided initial 2027 Adjusted EBITDA to $2.50–$2.85 billion alongside a $3.0 billion buyback authorization ($1.5 billion ASR). In FY2025, total operating revenue was $2,581 million ($2,141 million energy and other, $485 million capacity, and -$45 million unrealized derivative losses), meaning AI-linked revenue is still ramping. Its restructured June 2025 front-of-the-meter PPA with AWS supplies up to 1,920 MW through 2042, reducing earlier behind-the-meter FERC friction while locking in multi-decade baseload demand.",
+               "headline":  "Strong PJM auction lifts TLN near highs, though RSI signals stretch",
                "news":  [
-                            "On November 3, 2026, Talen reported Q3 Adjusted EBITDA of $669M (+84% YoY) and Adjusted FCF of $433M (+94% YoY), narrowed 2026 Adjusted EBITDA guidance to $2,050M–$2,200M, and guided 2027 to $2,500M–$2,850M alongside a $1.5B accelerated share repurchase.",
-                            "On November 11, 2026, Talen signed a seven-year, 750 MW capacity agreement from its Guernsey Power Station with an investment-grade PJM counterparty for delivery years 2029/2030–2035/2036, adding roughly $100M in predictable annual revenue.",
-                            "Between November 12 and December 9, 2026, PJM\u0027s market monitor and seven state consumer advocates urged delays to the 2029/2030 capacity auction over data-center load forecasts; PJM\u0027s board refused on November 25, and the auction is underway December 9–15.",
-                            "In November 2026, Oppenheimer maintained its Outperform rating on TLN and lifted its price target from $400 to $450 on tightening PJM supply-demand fundamentals.",
-                            "SEC Form 4 filings in late November and early December 2026 disclosed routine insider stock sales by executives and a director, including about $5.6M by Chief Asset Development Officer Dale Lebsack Jr."
+                            "December 22, 2026: Talen cleared 7,827 MW in the PJM 2029/2030 Base Residual Auction at $337.83/MW-day, representing roughly $965 million in capacity revenue for that delivery year (excluding ~2.9 GW of separate contracted capacity).",
+                            "December 22, 2026: Barclays analyst Nicholas Campanella maintained an Overweight rating and lifted his price target from $387 to $459, following November target increases from Oppenheimer and Evercore ISI.",
+                            "November 11, 2026: Talen signed a 7-year, 750 MW capacity agreement from its Guernsey Power Station with an investment-grade PJM counterparty for delivery years 2029/2030 through 2035/2036, expected to generate about $100 million annually.",
+                            "November 3, 2026: Q3 2026 revenue grew 63.4% YoY to $1.327 billion and Adjusted EBITDA hit $669 million; Talen introduced 2027 Adjusted EBITDA guidance of $2.50–$2.85 billion and upsized its buyback program to $3.0 billion including a $1.5 billion ASR.",
+                            "Late November–December 1, 2026: Form 4 filings showed routine executive sales, including CAO Andrew Wright selling 15,000 shares, executed under pre-arranged Rule 10b5-1 trading plans."
                         ],
-               "opportunity":  "The pullback to the EMA 50–200 support band ($347.43–$355.79) arrives just as Talen\u0027s multi-year earnings power is stepping up. Management projects roughly $6B in cumulative Adjusted Free Cash Flow through 2029, supported by a $1.5B accelerated buyback running into Q1 2027 that should meaningfully shrink the share count. Beyond the 1,920 MW AWS PPA and the new 750 MW bilateral capacity deal, Talen still holds uncontracted PJM generation and potential Susquehanna nuclear uprates to capture tightening grid demand.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity profile is broadly sensible, though two adjustments are warranted. First, market position looks understated: expanding the Amazon deal to a 1,920 MW grid-connected PPA through 2042 and closing the 2.6 GW Cornerstone acquisition on June 15, 2026 give Talen far greater scale in PJM. Second, near-term AI revenue exposure should stay moderate rather than rise, because AWS volumes ramp gradually through 2032 and FY2025 revenue remained overwhelmingly PJM wholesale energy and capacity. Bottleneck strength is real, yet political pushback on PJM auction prices limits unchecked pricing power.",
+               "opportunity":  "Long-term structural demand for reliable, dispatchable power from AI data centers continues to tighten the PJM grid, giving Talen rare pricing power across both nuclear baseload and modern combined-cycle gas plants. The December 22, 2026 PJM auction ($337.83/MW-day) and the 750 MW Guernsey contract extend multi-year cash-flow visibility into the 2030s, while the 1,920 MW AWS nuclear PPA, potential Susquehanna uprates, and future small modular reactor (SMR) evaluations offer further multi-decade growth levers alongside a shrinking share count from the $1.5 billion ASR.",
+               "opportunityCheck":  "The page\u0027s sub-scores look broadly reasonable but slightly misaligned on two dimensions. First, AI revenue exposure reads slightly high for current results because Talen\u0027s FY2025 10-K does not break out Amazon separately and the 1,920 MW AWS PPA only ramps to full volume by 2032. Second, market position deserves a modest upward adjustment: the November 2025 Freedom and Guernsey gas-plant acquisitions (~2.9 GW) plus the November 11, 2026 750 MW Guernsey capacity deal strengthen Talen\u0027s scale beside Susquehanna. Bottleneck power is well supported by $337.83/MW-day PJM 2029/2030 clearing prices.",
                "pros":  [
-                            "Q3 2026 Adjusted EBITDA jumped 84% YoY to $669M, with 2027 guidance of $2,500M–$2,850M implying ~26% midpoint growth.",
-                            "A $3.0B buyback plan through 2028 includes a $1.5B accelerated share repurchase concluding by Q1 2027.",
-                            "A new 7-year, 750 MW PJM capacity deal signed November 11, 2026 locks in ~$100M in annual revenue starting 2029/2030.",
-                            "The expanded 1,920 MW Amazon nuclear PPA through 2042 anchors long-term cash flow from the 2.5 GW Susquehanna plant."
+                            "PJM 2029/2030 auction cleared 7,827 MW at $337.83/MW-day, locking in about $965 million in future capacity revenue.",
+                            "Initial 2027 Adjusted EBITDA guidance of $2.50–$2.85 billion implies roughly 26% growth at the midpoint over 2026 guidance.",
+                            "Expanded $3.0 billion share buyback authorization includes a $1.5 billion accelerated repurchase finishing by end of Q1 2027.",
+                            "Seven-year 750 MW Guernsey capacity deal (~$100 million/year) and the 1,920 MW AWS nuclear PPA through 2042 anchor cash flows.",
+                            "Bullish EMA alignment supports the primary uptrend, with price roughly 18% above the EMA 50 ($371.27)."
                         ],
                "risks":  [
-                             "Regulatory or FERC intervention capping PJM capacity auction prices or altering data-center load-forecast rules.",
-                             "Higher debt load and interest expense following the $3.5B Cornerstone gas-plant acquisition.",
-                             "Natural gas and wholesale PJM power price volatility impacting uncontracted generation margins.",
-                             "Execution or outage risk at the Susquehanna nuclear facility, which represents the core of Talen\u0027s zero-carbon moat."
+                             "Regulatory risk: FERC or PJM market-rule changes affecting capacity auctions, cost allocation, or nuclear-to-data-center contracting.",
+                             "Execution and leverage risk: higher debt load following the $3.5 billion net Freedom and Guernsey acquisitions in late 2025.",
+                             "Commodity and hedging volatility: natural gas and power-price swings can drive GAAP earnings noise, as seen in unrealized derivative losses.",
+                             "Counterparty and ramp risk: the 1,920 MW AWS PPA scales gradually through 2032, delaying full contracted revenue realization."
                          ],
-               "summary":  "Talen Energy (TLN) fell 5.44% to $357.98 on December 10, 2026, pulling back to its 50-day moving average despite strong Q3 results on November 3 (Adjusted EBITDA up 84% YoY to $669M; 2027 guidance up ~26%) and a new 750 MW, $100M/year PJM capacity deal on November 11. The dip reflects sector profit-taking, routine insider sales, and regulatory noise around PJM\u0027s December 9–15 capacity auction rather than thesis erosion. Long-term AI power fundamentals remain intact, though near-term momentum has cooled.",
-               "technical":  "As of December 10, 2026, TLN trades at $357.98 after a sharp 5.44% single-day drop from its $371.22 open. The longer-term trend remains constructive: price sits above all three exponential moving averages (EMA — trendlines weighting recent prices more heavily), which are bullishly stacked with EMA 50 at $355.79, EMA 100 at $350.56, and EMA 200 at $347.43. However, short-term momentum has rolled over. MACD (12/26/9 — a trend-following momentum gauge) is positive at 5.84 but has slipped below its 6.87 signal line, leaving a negative -1.03 histogram. RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 is overbought) sits at a neutral 48.3. Within Bollinger Bands (20/2 — a volatility envelope around the 20-day average), price sits in the lower half below the $366.97 middle band, with lower-band support at $336.48 and upper resistance at $397.45. TLN is mid-range within its 52-week band ($279.77–$449.84). Notably, December 10 volume of 893,500 was 5.3% below the 20-day average (943,260), suggesting profit-taking rather than heavy institutional exit. Key support sits at $347.43–$355.79."
+               "summary":  "Talen Energy (TLN) trades at $439.32 as of December 24, 2026, near its 52-week high of $449.84, after a strong December 22 PJM 2029/2030 capacity auction clearing 7,827 MW at $337.83/MW-day (~$965 million in capacity revenue). That news builds on Q3 2026 results (revenue $1.327 billion, Adjusted EBITDA $669 million), initial 2027 EBITDA guidance of $2.50–$2.85 billion, and a $3.0 billion buyback plan. While the long-term AI power-scarcity thesis remains intact, RSI 14 at 70.29 and thin holiday volume suggest short-term overheating.",
+               "technical":  "With 501 trading days of history, TLN\u0027s primary trend is firmly bullish. As of December 24, 2026, price ($439.32, +0.41%) sits well above its three rising exponential moving averages in classic bullish order: EMA 50 ($371.27), EMA 100 ($359.73), and EMA 200 ($352.26)—putting price roughly 18.3% above EMA 50 and 24.7% above EMA 200. Momentum confirms the uptrend: MACD (12/26/9 — a trend-momentum indicator) stands at 18.06, well above its signal line (11.47) with a positive histogram (+6.59). However, short-term tension is building. RSI 14 (a 0–100 momentum gauge; above 70 is overbought) sits at 70.29, and price closed slightly above the upper Bollinger Band (20/2 — a volatility envelope around the 20-day average) of $437.19, sitting near 94% of its 52-week range ($279.77–$449.84). Volume was only 350,200 shares versus a 20-day average of 906,845 (~39%), typical of a holiday-thin session and offering weak breakout confirmation. Key resistance lies at $449.84; pullbacks could test support at the Bollinger middle band ($387.23) and EMA 50 ($371.27)."
            },
     "th":  {
-               "caution":  "ความผันผวนระยะสั้นยังสูงระหว่างที่การประมูลค่าความพร้อมจ่ายไฟ PJM ปี 2029/2030 กำลังดำเนินอยู่ช่วง 9–15 ธ.ค. 2026 ท่ามกลางแรงกดดันจากหน่วยงานผู้บริโภคและผู้กำกับตลาด ซึ่งอาจนำไปสู่มาตรการคุมเพดานราคาในอนาคต ด้านงบการเงิน กำไรสุทธิ GAAP ไตรมาส 3/2026 ลดลง YoY จากดอกเบี้ยจ่ายที่สูงขึ้นหลังดีล Cornerstone มูลค่า $3.5B และผลขาดทุนทางบัญชีจากอนุพันธ์ ทางเทคนิค หากราคาปิดหลุดแนวรับกลุ่ม EMA 50 ($355.79) และ EMA 200 ($347.43) อาจเปิดทางลงไปทดสอบกรอบล่าง Bollinger Band ที่ $336.48",
+               "caution":  "เมื่อ RSI 14 อยู่ที่ 70.29 และราคา ($439.32) ปิดเหนือกรอบบน Bollinger Band ($437.19) ท่ามกลางปริมาณซื้อขายที่เบาบางกว่าค่าเฉลี่ย 20 วันราว 61% หุ้น TLN จึงมีภาวะตึงตัวระยะสั้นใกล้แนวต้านจุดสูงสุดรอบ 52 สัปดาห์ที่ $449.84 การย่อตัวพักฐานลงไปทดสอบเส้นกลาง Bollinger Band ($387.23) หรือ EMA 50 ($371.27) จึงอาจเกิดขึ้นได้เป็นปกติ ในเชิงพื้นฐานยังต้องติดตามภาระหนี้จากการเข้าซื้อโรงไฟฟ้าก๊าซ $3.5 พันล้านดอลลาร์ การเปลี่ยนแปลงกฎระเบียบ PJM และความผันผวนของราคาพลังงาน",
                "cons":  [
-                            "การประมูลค่าความพร้อมจ่ายไฟ PJM ปี 2029/2030 (9–15 ธ.ค. 2026) เผชิญแรงต้านจากตัวแทนผู้บริโภค 7 รัฐเรื่องค่าไฟจากดาต้าเซ็นเตอร์",
-                            "กำไรสุทธิ GAAP ไตรมาส 3/2026 ลดลงเหลือ $138M จาก $207M YoY จากดอกเบี้ยจ่ายที่เพิ่มขึ้นและผลขาดทุนทางบัญชีจากอนุพันธ์",
-                            "รายได้ระยะสั้นส่วนใหญ่ยังอิงตลาดขายส่งไฟฟ้าและโรงไฟฟ้าก๊าซใน PJM มากกว่าสัญญาราคาคงที่กับ AWS",
-                            "เอกสาร Form 4 ช่วงปลาย พ.ย.–ต้น ธ.ค. 2026 แสดงการขายหุ้นของผู้บริหารตามแผน รวมถึงราว $5.6M จาก Chief Asset Development Officer"
+                            "โมเมนตัมระยะสั้นเริ่มตึงตัว โดย RSI 14 อยู่ที่ 70.29 และราคาปิดเหนือกรอบบน Bollinger Band ($437.19)",
+                            "ปริมาณซื้อขายวันที่ 24 ธ.ค. อยู่ที่ 350,200 หุ้น (39% ของค่าเฉลี่ย 20 วัน) จึงยังไม่ช่วยยืนยันการทะลุกรอบด้านบนอย่างแข็งแรง",
+                            "งบปี FY2025 ไม่ได้แยกสัดส่วนรายได้จาก AI ออกมาโดยตรง และสัญญา PPA ขนาด 1,920 MW กับ AWS จะทยอยส่งมอบเต็มที่ภายในปี 2032",
+                            "การเข้าซื้อโรงไฟฟ้าก๊าซ Freedom และ Guernsey มูลค่าสุทธิ $3.5 พันล้านดอลลาร์ในเดือน พ.ย. 2025 เพิ่มภาระหนี้และสัดส่วนเชื้อเพลิงฟอสซิล"
                         ],
-               "fundamental":  "Talen Energy ขยายตัวจากผู้เล่นโรงไฟฟ้านิวเคลียร์เดี่ยวสู่ผู้ผลิตไฟฟ้ารายใหญ่ในตลาด PJM สัญญาหลักกับ Amazon Web Services (AWS) ที่ปรับโครงสร้างใน มิ.ย. 2025 เป็นสัญญาซื้อขายไฟฟ้าผ่านกริดขนาด 1,920 MW จากโรงไฟฟ้านิวเคลียร์ Susquehanna ถึงปี 2042 จะทยอยส่งมอบเต็มกำลังภายในปี 2032 ขณะเดียวกัน ดีลเข้าซื้อโรงไฟฟ้าก๊าซ Cornerstone กำลังผลิต 2.6 GW ที่ปิดไปเมื่อ 15 มิ.ย. 2026 ช่วยหนุนรายได้ไตรมาส 3/2026 พุ่ง 63.4% YoY สู่ $1,327M, Adjusted EBITDA โต 84% เป็น $669M และ Adjusted FCF โต 94% เป็น $433M ผู้บริหารตั้งเป้า Adjusted EBITDA ปี 2027 ที่ $2,500M–$2,850M (โตราว 26%) พร้อมโครงการซื้อหุ้นคืน $3.0B ซึ่งรวม ASR $1.5B ที่จะจบในไตรมาส 1/2027",
-               "headline":  "เป้าปี 2027 แกร่งและดีลไฟใหม่หนุน แต่ตลาดกังวลประมูล PJM",
+               "fundamental":  "Talen Energy ผสานจุดแข็งของโรงไฟฟ้านิวเคลียร์ Susquehanna (ถือหุ้น 90% กำลังผลิต ~2.2 GW) เข้ากับฝูงโรงไฟฟ้าก๊าซธรรมชาติในตลาด PJM ที่ขยายตัวขึ้นหลังปิดดีลซื้อโรงไฟฟ้า Freedom (1,045 MW) และ Guernsey (1,836 MW) มูลค่าสุทธิ $3.5 พันล้านดอลลาร์เมื่อวันที่ 25 พ.ย. 2025 ในไตรมาส 3 ปี 2026 (ประกาศ 3 พ.ย.) รายได้จากการดำเนินงานโต 63.4% YoY แตะ $1.327 พันล้านดอลลาร์ Adjusted EBITDA อยู่ที่ $669 ล้านดอลลาร์ พร้อมเปิดคาดการณ์ Adjusted EBITDA ปี 2027 ที่ $2.50–$2.85 พันล้านดอลลาร์ และขยายวงเงินซื้อหุ้นคืนเป็น $3.0 พันล้านดอลลาร์ ($1.5 พันล้านดอลลาร์เป็น ASR) สำหรับปี FY2025 รายได้รวมอยู่ที่ $2,581 ล้านดอลลาร์ แบ่งเป็นรายได้ขายไฟฟ้าและอื่น ๆ $2,141 ล้านดอลลาร์ รายได้ค่ากำลังการผลิต $485 ล้านดอลลาร์ และขาดทุนที่ยังไม่เกิดขึ้นจริงจากอนุพันธ์ -$45 ล้านดอลลาร์ สะท้อนว่ารายได้ฝั่ง AI ยังอยู่ช่วงทยอยเติบโต โดยสัญญา PPA แบบ front-of-the-meter กับ AWS สูงสุด 1,920 MW ถึงปี 2042 ช่วยลดข้อติดขัดเดิมจาก FERC ได้อย่างชัดเจน",
+               "headline":  "ผลประมูล PJM หนุน TLN ใกล้ไฮเดิม แต่ RSI ส่งสัญญาณตึงตัว",
                "news":  [
-                            "3 พ.ย. 2026 Talen รายงานงบไตรมาส 3/2026 มี Adjusted EBITDA ที่ $669M (+84% YoY) และ Adjusted FCF ที่ $433M (+94% YoY) พร้อมปรับกรอบเป้าปี 2026 แคบลงที่ $2,050M–$2,200M ตั้งเป้าปี 2027 ที่ $2,500M–$2,850M และประกาศซื้อหุ้นคืนแบบเร่งด่วน (ASR) $1.5B",
-                            "11 พ.ย. 2026 บริษัทลงนามสัญญาขายค่าความพร้อมจ่ายไฟระยะยาว 7 ปี ขนาด 750 MW จากโรงไฟฟ้า Guernsey กับคู่ค้าระดับ investment-grade ในตลาด PJM สำหรับปีส่งมอบ 2029/2030–2035/2036 สร้างรายได้ราว $100M ต่อปี",
-                            "ช่วง 12 พ.ย.–9 ธ.ค. 2026 ผู้กำกับตลาดอิสระของ PJM และตัวแทนผู้บริโภค 7 รัฐเรียกร้องให้เลื่อนประมูลค่าความพร้อมจ่ายไฟปี 2029/2030 จากข้อกังวลคาดการณ์โหลดดาต้าเซ็นเตอร์ แต่บอร์ด PJM ปฏิเสธเมื่อ 25 พ.ย. และการประมูลเดินหน้าต่อช่วง 9–15 ธ.ค. 2026",
-                            "ในเดือน พ.ย. 2026 Oppenheimer คงคำแนะนำ Outperform สำหรับ TLN พร้อมปรับเพิ่มเป้าราคาจาก $400 เป็น $450 จากภาวะอุปสงค์-อุปทานไฟฟ้าในตลาด PJM ที่ตึงตัวขึ้น",
-                            "เอกสาร Form 4 ช่วงปลาย พ.ย.–ต้น ธ.ค. 2026 รายงานการขายหุ้นของผู้บริหารและกรรมการตามรอบปกติ รวมถึงการขายมูลค่าราว $5.6M โดย Chief Asset Development Officer Dale Lebsack Jr."
+                            "22 ธ.ค. 2026: Talen ประมูลขายกำลังการผลิตในตลาด PJM สำหรับปี 2029/2030 ได้ 7,827 MW ที่ราคา $337.83/MW-day คิดเป็นรายได้ค่ากำลังการผลิตราว $965 ล้านดอลลาร์ (ไม่รวมกำลังการผลิตอีก ~2.9 GW ที่มีสัญญาแยกต่างหาก)",
+                            "22 ธ.ค. 2026: นักวิเคราะห์ Barclays (Nicholas Campanella) คงคำแนะนำ Overweight และปรับเป้าหมายราคาจาก $387 เป็น $459 ตามหลัง Oppenheimer และ Evercore ISI ที่ปรับเป้าขึ้นในเดือน พ.ย.",
+                            "11 พ.ย. 2026: Talen ลงนามสัญญาขายกำลังการผลิตระยะ 7 ปี ขนาด 750 MW จากโรงไฟฟ้า Guernsey ให้คู่ค้าระดับ investment-grade ใน PJM สำหรับปีส่งมอบ 2029/2030–2035/2036 คาดสร้างรายได้ราว $100 ล้านดอลลาร์ต่อปี",
+                            "3 พ.ย. 2026: ประกาศงบ Q3 2026 รายได้โต 63.4% YoY แตะ $1.327 พันล้านดอลลาร์ Adjusted EBITDA อยู่ที่ $669 ล้านดอลลาร์ พร้อมให้เป้า Adjusted EBITDA ปี 2027 ที่ $2.50–$2.85 พันล้านดอลลาร์ และเพิ่มโครงการซื้อหุ้นคืนเป็น $3.0 พันล้านดอลลาร์ (รวม ASR $1.5 พันล้านดอลลาร์)",
+                            "ปลาย พ.ย.–1 ธ.ค. 2026: เอกสาร Form 4 รายงานการขายหุ้นตามรอบของฝ่ายบริหาร เช่น Andrew Wright (CAO) ขาย 15,000 หุ้น ภายใต้แผนการซื้อขายล่วงหน้า Rule 10b5-1"
                         ],
-               "opportunity":  "การพักฐานลงมาทดสอบโซนแนวรับ EMA 50–200 ($347.43–$355.79) เกิดขึ้นในช่วงที่ฐานกำไรระยะหลายปีของ Talen กำลังยกตัวขึ้น ผู้บริหารคาดการณ์กระแสเงินสดอิสระสะสม (Adjusted FCF) ราว $6B จนถึงปี 2029 ควบคู่กับโครงการซื้อหุ้นคืนเร่งด่วน $1.5B ถึงไตรมาส 1/2027 ที่ช่วยลดจำนวนหุ้นลงอย่างมีนัยสำคัญ นอกเหนือจากสัญญา AWS 1,920 MW และดีล 750 MW ล่าสุด บริษัทยังมีกำลังผลิตใน PJM ที่ยังไม่ติดสัญญาและแผนเพิ่มกำลังผลิตนิวเคลียร์ Susquehanna เพื่อรับความต้องการไฟที่ตึงตัว",
-               "opportunityCheck":  "โครงสร้างคะแนนโอกาส AI บนหน้าเว็บถือว่าสมเหตุสมผลโดยรวม แต่มีสองจุดที่ควรปรับ ประการแรก ด้านตำแหน่งทางการตลาดดูต่ำไปเล็กน้อย เพราะการขยายสัญญา AWS เป็น 1,920 MW ถึงปี 2042 และการปิดดีล Cornerstone เพิ่มกำลังผลิต 2.6 GW เมื่อ 15 มิ.ย. 2026 ช่วยยกระดับขนาดและความได้เปรียบในตลาด PJM อย่างชัดเจน ประการที่สอง สัดส่วนรายได้จาก AI ระยะสั้นไม่ควรปรับขึ้นสูงเกินไป เนื่องจากสัญญา AWS จะทยอยส่งมอบถึงปี 2032 และรายได้ปี 2025 ส่วนใหญ่ยังมาจากตลาดขายส่งไฟฟ้า PJM ส่วนความได้เปรียบด้านคอขวดมีอยู่จริง แต่แรงต้านทางการเมืองเรื่องค่าไฟจำกัดอำนาจตั้งราคาบางส่วน",
+               "opportunity":  "ความต้องการไฟฟ้าฐานที่เสถียรและสั่งจ่ายได้จากศูนย์ข้อมูล AI ยังคงทำให้กำลังการผลิตในโครงข่าย PJM ตึงตัวต่อเนื่อง ส่งผลให้ Talen มีอำนาจกำหนดราคาทั้งจากโรงไฟฟ้านิวเคลียร์และโรงไฟฟ้าก๊าซรุ่นใหม่ ผลประมูล PJM เมื่อวันที่ 22 ธ.ค. 2026 ($337.83/MW-day) และสัญญา Guernsey 750 MW ช่วยเพิ่มความชัดเจนของกระแสเงินสดไปจนถึงทศวรรษ 2030 ขณะที่สัญญา PPA นิวเคลียร์ 1,920 MW กับ AWS แผนเพิ่มกำลังผลิตของ Susquehanna และการศึกษา SMR รวมถึงโครงการ ASR $1.5 พันล้านดอลลาร์ เป็นปัจจัยหนุนการเติบโตระยะยาว",
+               "opportunityCheck":  "คะแนนย่อยบนหน้าเพจอยู่ในเกณฑ์สมเหตุสมผลโดยรวม แต่มี 2 ด้านที่คลาดเคลื่อนเล็กน้อย ด้านแรก สัดส่วนการรับรู้รายได้จาก AI ดูสูงเกินจริงเมื่อเทียบกับงบปัจจุบัน เพราะงบ 10-K ปี FY2025 ไม่ได้แยกตัวเลขรายได้จาก Amazon ออกมาต่างหาก และสัญญา PPA ขนาด 1,920 MW กับ AWS จะทยอยส่งมอบเต็มที่ในปี 2032 ด้านที่สอง สถานะทางการตลาดควรถูกปรับขึ้นเล็กน้อย หลังปิดดีลซื้อโรงไฟฟ้าก๊าซ Freedom และ Guernsey (~2.9 GW) ใน พ.ย. 2025 และเซ็นสัญญาขายกำลังการผลิต 750 MW เพิ่มเติม ส่วนความได้เปรียบด้านคอขวดและอำนาจกำหนดราคานั้นสอดคล้องชัดเจนกับราคาประมูล PJM ปี 2029/2030 ที่ $337.83/MW-day",
                "pros":  [
-                            "Adjusted EBITDA ไตรมาส 3/2026 พุ่ง 84% YoY สู่ $669M และเป้าปี 2027 ที่ $2,500M–$2,850M สะท้อนการเติบโตราว 26%",
-                            "โครงการซื้อหุ้นคืน $3.0B ถึงปี 2028 รวมโปรแกรมเร่งซื้อคืน $1.5B ที่จะเสร็จสิ้นภายในไตรมาส 1/2027",
-                            "สัญญาค่าความพร้อมจ่ายไฟ PJM ระยะเวลา 7 ปี ขนาด 750 MW ที่เซ็นเมื่อ 11 พ.ย. 2026 ล็อกรายได้ราว $100M ต่อปีตั้งแต่ปี 2029/2030",
-                            "สัญญาขายไฟนิวเคลียร์ให้ Amazon ขนาด 1,920 MW ถึงปี 2042 ช่วยสร้างความแน่นอนให้กระแสเงินสดจากโรงไฟฟ้า Susquehanna"
+                            "ผลประมูล PJM ปี 2029/2030 ได้ 7,827 MW ที่ราคา $337.83/MW-day หนุนรายได้ค่ากำลังการผลิตราว $965 ล้านดอลลาร์",
+                            "คาดการณ์ Adjusted EBITDA ปี 2027 ที่ $2.50–$2.85 พันล้านดอลลาร์ สะท้อนการเติบโตเฉลี่ยราว 26% จากเป้าปี 2026",
+                            "ขยายโครงการซื้อหุ้นคืนเป็น $3.0 พันล้านดอลลาร์ โดยรวม ASR $1.5 พันล้านดอลลาร์ที่จะแล้วเสร็จภายในไตรมาส 1 ปี 2027",
+                            "สัญญาขายกำลังการผลิต Guernsey 750 MW (7 ปี ราว $100 ล้าน/ปี) และสัญญา PPA นิวเคลียร์ 1,920 MW กับ AWS ถึงปี 2042 ช่วยล็อกกระแสเงินสด",
+                            "แนวโน้มหลักเป็นขาขึ้นชัดเจนจากโครงสร้าง EMA เรียงตัวสวย โดยราคาสูงกว่า EMA 50 ($371.27) ราว 18%"
                         ],
                "risks":  [
-                             "ความเสี่ยงด้านกฎระเบียบจาก FERC หรือ PJM ที่อาจคุมเพดานราคาประมูลค่าความพร้อมจ่ายไฟหรือปรับเกณฑ์คาดการณ์โหลดดาต้าเซ็นเตอร์",
-                             "ภาระหนี้และดอกเบี้ยจ่ายที่เพิ่มขึ้นหลังดีลซื้อโรงไฟฟ้าก๊าซ Cornerstone มูลค่า $3.5B",
-                             "ความผันผวนของราคาก๊าซธรรมชาติและราคาไฟฟ้าขายส่งใน PJM ที่กระทบมาร์จิ้นของกำลังผลิตส่วนที่ไม่ได้ทำสัญญาระยะยาว",
-                             "ความเสี่ยงด้านการเดินเครื่องหรือการหยุดซ่อมบำรุงของโรงไฟฟ้านิวเคลียร์ Susquehanna ซึ่งเป็นแกนหลักของคูเมืองธุรกิจ"
+                             "ความเสี่ยงด้านกฎระเบียบ: การปรับเปลี่ยนกฎเกณฑ์ตลาดหรือการประมูลของ FERC และ PJM ที่อาจกระทบรายได้ค่ากำลังการผลิตหรือการจัดสรรต้นทุน",
+                             "ความเสี่ยงด้านภาระหนี้: ระดับหนี้ที่สูงขึ้นหลังปิดดีลเข้าซื้อโรงไฟฟ้า Freedom และ Guernsey มูลค่าสุทธิ $3.5 พันล้านดอลลาร์ช่วงปลายปี 2025",
+                             "ความผันผวนของราคาพลังงานและการป้องกันความเสี่ยง: ราคาไฟและก๊าซที่แกว่งตัวอาจกดดันกำไรสุทธิทางบัญชีจากขาดทุนอนุพันธ์ที่ยังไม่เกิดขึ้นจริง",
+                             "ความเสี่ยงด้านระยะเวลาส่งมอบสัญญา: สัญญา PPA ขนาด 1,920 MW กับ AWS ทยอยปรับเพิ่มปริมาณถึงปี 2032 จึงต้องใช้เวลากว่าจะรับรู้รายได้เต็มจำนวน"
                          ],
-               "summary":  "หุ้น Talen Energy (TLN) ปรับลง 5.44% มาปิดที่ $357.98 เมื่อ 10 ธ.ค. 2026 ลงมาทดสอบเส้นค่าเฉลี่ย 50 วัน แม้พื้นฐานล่าสุดยังแข็งแกร่งจากงบไตรมาส 3 เมื่อ 3 พ.ย. (Adjusted EBITDA โต 84% YoY สู่ $669M พร้อมเป้าปี 2027 โตราว 26%) และสัญญาขายไฟ PJM ใหม่ 750 MW มูลค่าราว $100M/ปี เมื่อ 11 พ.ย. แรงขายรอบนี้สะท้อนการทำกำไรในกลุ่มหุ้นไฟฟ้า AI การขายหุ้นผู้บริหารตามรอบ และความกังวลต่อการประมูล PJM ช่วง 9–15 ธ.ค. มากกว่าพื้นฐานที่เปลี่ยนไป ธีมระยะยาวยัง intact แต่โมเมนตัมระยะสั้นชะลอตัว",
-               "technical":  "ณ วันที่ 10 ธ.ค. 2026 ราคา TLN อยู่ที่ $357.98 ลดลง 5.44% ในวันเดียวจากราคาเปิด $371.22 ภาพแนวโน้มระยะกลาง-ยาวยังคงเป็นขาขึ้น โดยราคายืนเหนือเส้นค่าเฉลี่ยเคลื่อนที่แบบถ่วงน้ำหนัก (EMA — เส้นแนวโน้มที่ให้น้ำหนักราคาล่าสุดมากกว่า) ทั้งสามเส้นซึ่งเรียงตัวเชิงบวก ได้แก่ EMA 50 ($355.79), EMA 100 ($350.56) และ EMA 200 ($347.43) อย่างไรก็ดี โมเมนตัมระยะสั้นเริ่มอ่อนแรง โดย MACD (12/26/9 — ตัวชี้วัดโมเมนตัมตามแนวโน้ม) ยังเป็นบวกที่ 5.84 แต่ตัดลงต่ำกว่าเส้นสัญญาณ 6.87 ทำให้ค่า Histogram ติดลบที่ -1.03 ขณะที่ RSI 14 (มาตรวัดแรงซื้อขายระดับ 0–100; ต่ำกว่า 30 คือขายมากเกินไป สูงกว่า 70 คือซื้อมากเกินไป) อยู่ที่ระดับเป็นกลาง 48.3 ด้าน Bollinger Bands (20/2 — กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาลงมาอยู่ครึ่งล่างใต้เส้นกลาง $366.97 โดยมีแนวรับกรอบล่าง $336.48 และแนวต้านกรอบบน $397.45 และอยู่ช่วงกลางของกรอบ 52 สัปดาห์ ($279.77–$449.84) ปริมาณซื้อขายวันที่ 10 ธ.ค. อยู่ที่ 893,500 หุ้น ต่ำกว่าค่าเฉลี่ย 20 วัน (943,260) ราว 5.3% บ่งชี้แรงขายทำกำไรมากกว่าการเทขายของสถาบัน โดยมีโซนแนวรับสำคัญที่ $347.43–$355.79"
+               "summary":  "Talen Energy (TLN) ปิดที่ $439.32 ณ วันที่ 24 ธ.ค. 2026 ใกล้จุดสูงสุดรอบ 52 สัปดาห์ ($449.84) หลังผลประมูลกำลังการผลิต PJM ปี 2029/2030 เมื่อวันที่ 22 ธ.ค. ออกมาแข็งแกร่งที่ $337.83/MW-day จำนวน 7,827 MW (ราว $965 ล้านดอลลาร์) ต่อยอดจากงบ Q3 2026 (รายได้ $1.327 พันล้านดอลลาร์, Adjusted EBITDA $669 ล้านดอลลาร์) เป้าปี 2027 ที่ $2.50–$2.85 พันล้านดอลลาร์ และโครงการซื้อหุ้นคืน $3.0 พันล้านดอลลาร์ ภาพรวมระยะยาวยังแข็งแกร่ง แต่ RSI 14 ที่ 70.29 และวอลุ่มช่วงวันหยุดที่บางบ่งชี้ความร้อนแรงระยะสั้น",
+               "technical":  "จากข้อมูลย้อนหลัง 501 วันทำการ แนวโน้มหลักของ TLN เป็นขาขึ้นอย่างชัดเจน ณ วันที่ 24 ธ.ค. 2026 ราคาหุ้น ($439.32, +0.41%) เคลื่อนไหวเหนือเส้นค่าเฉลี่ยเคลื่อนที่ทั้งสามเส้นซึ่งเรียงตัวแบบขาขึ้นสมบูรณ์ ได้แก่ EMA 50 ($371.27), EMA 100 ($359.73) และ EMA 200 ($352.26) โดยราคาสูงกว่า EMA 50 ราว 18.3% และสูงกว่า EMA 200 ราว 24.7% ด้านโมเมนตัม MACD (12/26/9 — ตัวชี้วัดแรงส่งแนวโน้ม) อยู่ที่ 18.06 เหนือเส้น signal (11.47) พร้อมค่า histogram บวก (+6.59) ยืนยันแรงซื้อที่ยังมีกำลัง อย่างไรก็ตาม ระยะสั้นเริ่มตึงตัว เพราะ RSI 14 (มาตรวัดโมเมนตัม 0–100; เกิน 70 คือภาวะซื้อมากเกินไป) อยู่ที่ 70.29 และราคาปิดทะลุกรอบบน Bollinger Band (20/2 — กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ที่ $437.19 เล็กน้อย คิดเป็นราว 94% ของกรอบราคา 52 สัปดาห์ ($279.77–$449.84) ขณะที่ปริมาณซื้อขายอยู่ที่เพียง 350,200 หุ้น เทียบค่าเฉลี่ย 20 วันที่ 906,845 หุ้น (ราว 39%) ซึ่งมักพบในช่วงวันหยุดและยังไม่ช่วยยืนยันการทะลุกรอบด้านบน แนวต้านสำคัญอยู่ที่ $449.84 ส่วนแนวรับกรณีพักฐานอยู่ที่เส้นกลาง Bollinger Band ($387.23) และ EMA 50 ($371.27)"
            },
     "sources":  [
                     {
-                        "date":  "2026-11-03",
-                        "publisher":  "Talen Energy Investor Relations",
-                        "title":  "Talen Energy Reports Third Quarter 2026 Results, Reaffirms 2026 Guidance and Introduces 2027 Guidance",
-                        "url":  "https://ir.talenenergy.com/news-releases/news-release-details/talen-energy-reports-third-quarter-2026-results-reaffirms-2026"
+                        "date":  "2026-12-22",
+                        "publisher":  "GlobeNewswire / Talen Energy",
+                        "title":  "Talen Energy Reports PJM Auction Results for the 2029/2030 Planning Year",
+                        "url":  "https://www.globenewswire.com/news-release/2026/12/22/3110287/0/en/Talen-Energy-Reports-PJM-Auction-Results-for-the-2029-2030-Planning-Year.html"
                     },
                     {
                         "date":  "2026-11-11",
-                        "publisher":  "Talen Energy Investor Relations",
+                        "publisher":  "GlobeNewswire / Talen Energy",
                         "title":  "Talen Signs 750 MW Long-Term Capacity Agreement",
-                        "url":  "https://ir.talenenergy.com/news-releases/news-release-details/talen-signs-750-mw-long-term-capacity-agreement"
+                        "url":  "https://www.globenewswire.com/news-release/2026/11/11/3092040/0/en/Talen-Signs-750-MW-Long-Term-Capacity-Agreement.html"
+                    },
+                    {
+                        "date":  "2026-11-03",
+                        "publisher":  "GlobeNewswire / Talen Energy",
+                        "title":  "Talen Energy Reports Third Quarter 2026 Results, Reaffirms 2026 Guidance and Introduces 2027 Guidance",
+                        "url":  "https://www.globenewswire.com/news-release/2026/11/03/3082531/0/en/Talen-Energy-Reports-Third-Quarter-2026-Results-Reaffirms-2026-Guidance-and-Introduces-2027-Guidance.html"
                     },
                     {
                         "date":  "2026-02-26",
-                        "publisher":  "U.S. SEC (EDGAR)",
-                        "title":  "Talen Energy Corporation FY2025 Form 10-K",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000017/tln-20251231.htm"
-                    },
-                    {
-                        "date":  "",
-                        "publisher":  "Investing.com",
-                        "title":  "Oppenheimer raises Talen Energy stock price target on power demand",
-                        "url":  "https://www.investing.com/news/stock-market-news/oppenheimer-raises-talen-energy-stock-price-target-on-power-demand-3829045"
-                    },
-                    {
-                        "date":  "",
-                        "publisher":  "Utility Dive",
-                        "title":  "PJM urged to delay base capacity auction over data center load forecasts",
-                        "url":  "https://www.utilitydive.com/news/pjm-urged-to-delay-base-capacity-auction-data-centers-forecast/733367/"
+                        "publisher":  "Talen Energy Investor Relations",
+                        "title":  "Talen Energy Investor Relations \u0026 SEC Filings (FY2025 Form 10-K)",
+                        "url":  "https://ir.talenenergy.com/"
                     }
                 ],
     "revenueMix":  {
@@ -750,29 +748,17 @@
                        "segments":  [
                                         {
                                             "ai":  "partly",
-                                            "name":  "Electricity sales \u0026 ancillary services (ISO/RTO)",
-                                            "name_th":  "ขายไฟฟ้าและบริการเสริมในตลาดขายส่ง (ISO/RTO)",
-                                            "pct":  75
+                                            "name":  "Energy and other revenues",
+                                            "name_th":  "รายได้จากการขายไฟฟ้าและอื่น ๆ",
+                                            "pct":  82
                                         },
                                         {
                                             "ai":  "partly",
-                                            "name":  "Capacity revenues (PJM auctions \u0026 RMR)",
-                                            "name_th":  "รายได้ค่าความพร้อมจ่ายไฟฟ้า (PJM และสัญญา RMR)",
-                                            "pct":  19
-                                        },
-                                        {
-                                            "ai":  "partly",
-                                            "name":  "Bilateral power contracts (incl. AWS ramp)",
-                                            "name_th":  "สัญญาซื้อขายไฟฟ้าทวิภาคี (รวมช่วงเริ่มส่งมอบให้ AWS)",
-                                            "pct":  4
-                                        },
-                                        {
-                                            "ai":  "none",
-                                            "name":  "Other operating revenue",
-                                            "name_th":  "รายได้จากการดำเนินงานอื่น ๆ",
-                                            "pct":  2
+                                            "name":  "Capacity revenues",
+                                            "name_th":  "รายได้ค่ากำลังการผลิต (Capacity)",
+                                            "pct":  18
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000017/tln-20251231.htm"
+                       "source":  "https://ir.talenenergy.com/"
                    }
 }

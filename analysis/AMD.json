@@ -2,85 +2,47 @@
     "ticker":  "AMD",
     "name":  "Advanced Micro Devices",
     "symbol":  "NASDAQ:AMD",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:38:31Z",
+    "generatedAt":  "2026-12-25T15:06:08Z",
     "costUsd":  null,
-    "stance":  "bearish",
+    "durationSec":  73,
+    "tokens":  null,
+    "stance":  "neutral",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NASDAQ:AMD",
                        "yahoo":  "AMD",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:35:33Z",
-                       "price":  407.45,
-                       "open":  429.6,
-                       "high":  446.5,
-                       "low":  404.1,
-                       "volume":  26625400,
-                       "avgVolume20":  38285680,
-                       "changePct":  -6.94,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:04:59Z",
+                       "price":  481.1,
+                       "open":  484.7,
+                       "high":  492.17,
+                       "low":  478.03,
+                       "volume":  9152000,
+                       "avgVolume20":  24849740,
+                       "changePct":  -1.34,
                        "historyDays":  501,
-                       "ema50":  489.91,
-                       "ema100":  492.47,
-                       "ema200":  444.01,
+                       "ema50":  483.29,
+                       "ema100":  488.1,
+                       "ema200":  446.09,
                        "bb":  {
-                                  "upper":  558.83,
-                                  "middle":  462.59,
-                                  "lower":  366.35
+                                  "upper":  521.92,
+                                  "middle":  453.83,
+                                  "lower":  385.74
                               },
                        "macd":  {
-                                    "macd":  -23.81,
-                                    "signal":  -22.74,
-                                    "hist":  -1.07
+                                    "macd":  1.41,
+                                    "signal":  -7.49,
+                                    "hist":  8.9
                                 },
-                       "rsi14":  41.05,
+                       "rsi14":  51.97,
                        "high52w":  658.52,
                        "low52w":  188.22,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         519.85
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         519.74
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         532.57
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         521.58
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         539.49
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         580.91
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         540.88
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         517.82
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         552.05
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         516.11
-                                     ],
                                      [
                                          "2026-07-08",
                                          517.41
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          407.45
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         420.28
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         408.5
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         415.79
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         454.45
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         507.18
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         512.84
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         504.94
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         475.64
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         487.62
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         481.1
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          431.89,
-                                          435.34,
-                                          439.15,
-                                          442.38,
-                                          446.19,
-                                          451.48,
-                                          454.98,
-                                          457.45,
-                                          461.16,
-                                          463.31,
                                           465.43,
                                           468.62,
                                           472.12,
@@ -642,137 +634,139 @@
                                           498.66,
                                           495.54,
                                           493.28,
-                                          489.91
+                                          489.91,
+                                          487.18,
+                                          484.09,
+                                          481.41,
+                                          480.36,
+                                          481.41,
+                                          482.64,
+                                          483.52,
+                                          483.21,
+                                          483.38,
+                                          483.29
                                       ]
                    },
     "en":  {
-               "caution":  "Export-control headlines can trigger sudden drawdowns even without proven violations, as seen after the November 19, 2026 Hunterbrook report. Execution risk is also elevated while AMD scales complex liquid-cooled Helios racks and HBM4 supply chains alongside planned 2027 retirements of data-center head Forrest Norrod and GPU engineering leader David Wang. Technically, until price reclaims the 200-day EMA ($444.01), rallies face heavy overhead resistance.",
+               "caution":  "The late-December passage of S. 6088 creates statutory uncertainty over future China-linked AI chip sales, remote cloud access, and compliance costs. Separately, the November 19 Hunterbrook report has drawn securities-law firm inquiries, even though it did not prove a legal violation. At a premium valuation after a triple-digit 2026 rally, any slippage in Q4\u0027s $17.0 billion revenue target or gross margin guidance of roughly 55% could trigger sharp pullbacks.",
                "cons":  [
-                            "Shares dropped 38.1% from October\u0027s $658.52 peak to $407.45, breaking below the 50-, 100-, and 200-day EMAs.",
-                            "Hunterbrook Media\u0027s November 19, 2026 report raised U.S. export-control scrutiny over AMD firmware found in blacklisted IEIT Systems servers.",
-                            "Citi cut its price target from $800 to $720 on December 10, 2026, citing Southeast Asia export scrutiny and late-cycle chip volatility.",
-                            "Veteran leaders Forrest Norrod and David Wang plan 2027 retirements amid complex liquid-cooled Helios rack execution."
+                            "Congress passed S. 6088 on December 21, tightening statutory bans on AI chip exports to China and cloud remote access.",
+                            "Hunterbrook Media\u0027s November 19 short report flagged AMD firmware on blacklisted IEIT servers, triggering legal inquiries despite unproven violations.",
+                            "Erste Group downgraded AMD to Hold in late November, citing a rich valuation near 86x earnings relative to peers.",
+                            "Gaming revenue fell 40% year-over-year to $773 million in Q3 2026, while Client slipped 4% sequentially."
                         ],
-               "fundamental":  "AMD\u0027s business has pivoted decisively toward AI infrastructure. On November 3, 2026, AMD reported record Q3 2026 revenue of $13.38 billion (+45% YoY) and non-GAAP EPS of $2.09 (+74% YoY), with Data Center surging 97% YoY to $8.55 billion—64% of quarterly sales. Management guided Q4 2026 revenue to roughly $17.0 billion (±3%) at a 55% non-GAAP gross margin as Instinct MI450/MI455X GPUs, Helios rack-scale systems, and 6th Gen EPYC \"Venice\" CPUs ramp. Over the trailing twelve months through September 2026 ($45.44 billion total), Data Center expanded to 58% of revenue from 48% in FY2025, while Gaming fell 40% YoY in Q3 as console cycles mature. Multi-gigawatt agreements with Meta, OpenAI, and Anthropic reinforce AMD\u0027s position as the primary merchant alternative to NVIDIA.",
-               "headline":  "Bearish breakdown clashes with record Data Center surge; moat intact",
+               "fundamental":  "AMD\u0027s business has shifted decisively toward AI data-center infrastructure. In Q3 2026 (reported November 3), total revenue hit a record $13.38 billion, up 45% year-over-year, with non-GAAP EPS rising 74% to $2.09. Data Center revenue nearly doubled (+97% YoY) to $8.55 billion, representing 64% of quarterly sales, propelled by EPYC server CPUs and initial Instinct MI450 Series / Helios rack-scale deployments with major cloud providers. Embedded rebounded 29% YoY to $1.11 billion, while Client rose 7% YoY to $2.95 billion and Gaming fell 40% YoY to $773 million. Management guided Q4 2026 revenue to roughly $17.0 billion (+66% YoY) at a 55% non-GAAP gross margin, cementing its role as the leading merchant alternative to NVIDIA.",
+               "headline":  "Export-control sell-off cools AMD rally despite surging AI data-center growth",
                "news":  [
-                            "On December 10, 2026, Citigroup lowered its AMD price target from $800 to $720 while maintaining a Buy rating, citing mid-to-late semiconductor cycle volatility and heightened scrutiny over advanced-chip exports to Southeast Asia.",
-                            "On December 8, 2026, AMD promoted CTO Mark Papermaster to President and CTO, while announcing planned 2027 retirements for Data Center chief Forrest Norrod (September 2027) and GPU engineering SVP David Wang (March 2027).",
-                            "In late November 2026, AWS launched customer previews of Amazon EC2 C9a instances powered by 6th Gen AMD EPYC (\"Venice\") processors, delivering up to 20% higher compute performance and 37% faster CPU-based AI inference versus C8a.",
-                            "On November 19, 2026, short seller Hunterbrook Media published a report alleging AMD BIOS firmware appeared in servers from U.S.-blacklisted Chinese vendor IEIT Systems; AMD denied any violations, and Hunterbrook noted its findings did not prove an export-law breach.",
-                            "On November 3, 2026, AMD posted record Q3 2026 revenue of $13.38 billion (+45% YoY) with Data Center sales up 97% YoY to $8.55 billion, and guided Q4 2026 revenue to approximately $17.0 billion (±3%)."
+                            "On December 21–22, 2026, AMD fell 5.8% to $475.64 on December 22 after the U.S. House passed S. 6088 (Export Controls Modernization Act) 331–0, codifying strict China AI chip export and remote-access limits.",
+                            "On November 19, 2026, short-seller Hunterbrook Media published a report alleging blacklisted Chinese server maker IEIT Systems used newer AMD firmware; AMD rejected the claims and affirmed full export-control compliance.",
+                            "In late November 2026, Erste Group downgraded AMD from Buy to Hold on valuation concerns (citing a roughly 86x P/E), warning much of the near-term upside was already priced in.",
+                            "On November 3, 2026, AMD reported record Q3 2026 revenue of $13.38 billion (+45% YoY) led by $8.55 billion in Data Center sales (+97% YoY), and guided Q4 2026 revenue to $17.0 billion."
                         ],
-               "opportunity":  "AMD\u0027s long-term thesis rests on converting multi-gigawatt Instinct MI450 and Helios rack commitments from Meta, OpenAI, and Anthropic into sustained 2027 revenue while extending EPYC server CPU share via 6th Gen \"Venice\" deployments like AWS C9a. With the stock down 38.1% from its 52-week high despite Q4 2026 revenue guidance jumping to $17.0 billion, stabilizing above the lower Bollinger Band ($366.35) could set up a cleaner base for patient infrastructure holders.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity profile is broadly sensible, but AI revenue exposure now looks understated and should be moved up: Data Center jumped to 58% of trailing-twelve-month revenue through September 2026 and 64% in Q3 alone, well above the FY2025 mix. Market position also merits a modest upward nudge after multi-gigawatt MI450/Helios commitments from Meta, OpenAI, and Anthropic plus AWS\u0027s 6th Gen EPYC preview. Bottleneck and pricing power should remain conservative because NVIDIA\u0027s CUDA ecosystem still anchors rack-scale pricing and U.S. export rules create friction.",
+               "opportunity":  "Full-scale Helios rack shipments powered by Instinct MI450/MI455X GPUs, 6th Gen EPYC \"Venice\" CPUs, and Pensando networking transition AMD from a component vendor to an end-to-end AI infrastructure supplier. Multi-gigawatt commitments across OpenAI, Meta, Microsoft, and Oracle provide multi-year revenue visibility outside China. If AMD executes on its Q4 $17.0 billion ramp and expands ROCm software adoption, its data-center earnings power could sustain strong momentum into 2027.",
+               "opportunityCheck":  "The page\u0027s AI-opportunity profile looks slightly stale on revenue exposure, which reflects FY2025\u0027s older mix rather than 2026\u0027s transformation. I would raise the AI revenue exposure score because Data Center climbed from 48% of FY2025 revenue to 58% over the trailing twelve months through Q3 2026 and 64% in Q3 alone. I would also nudge the market-position score modestly higher as Helios rack-scale wins with OpenAI, Meta, Microsoft, and Oracle broaden AMD\u0027s footprint. Bottleneck and pricing power rightly remains the lowest pillar while NVIDIA still leads the ecosystem.",
                "pros":  [
-                            "Q3 2026 Data Center revenue surged 97% YoY to a record $8.55 billion (64% of total sales), with Q4 revenue guided to $17.0 billion.",
-                            "Multi-gigawatt Instinct MI450 and Helios rack deals with Meta, OpenAI, and Anthropic anchor multi-year AI accelerator demand.",
-                            "AWS launched previews of 6th Gen EPYC (\"Venice\") EC2 C9a instances in late November 2026, reinforcing server CPU leadership.",
-                            "Orderly December 8, 2026 leadership transition elevates Mark Papermaster to President and CTO with multi-quarter handoff runways."
+                            "Q3 2026 Data Center revenue surged 97% year-over-year to $8.55 billion, driving record $13.38 billion total revenue.",
+                            "Q4 2026 guidance of approximately $17.0 billion implies 66% year-over-year and 27% sequential growth.",
+                            "Helios AI rack deployments with Instinct MI450/MI455X GPUs deepen multi-gigawatt ties with OpenAI, Meta, Microsoft, and Oracle.",
+                            "Embedded revenue recovered strongly, rising 29% year-over-year to $1.11 billion at a 41% operating margin."
                         ],
                "risks":  [
-                             "Potential U.S. Commerce Department inquiries or tighter export licensing across China and Southeast Asia affecting AI chip shipments.",
-                             "Execution delays or yield/supply bottlenecks in liquid-cooled Helios racks and HBM4 memory during the 2026–2027 ramp.",
-                             "Fierce competition from NVIDIA\u0027s rack-scale platforms and custom hyperscaler ASICs (XPUs) pressuring margins and share.",
-                             "Senior leadership transitions in Data Center (Forrest Norrod) and GPU engineering (David Wang) through 2027."
+                             "Statutory tightening of U.S. AI chip export controls (S. 6088) and stricter remote-access licensing or chip-tracking rules.",
+                             "Ongoing legal and reputational overhang from the November 19 Hunterbrook firmware report and related investor inquiries.",
+                             "Execution risk scaling Helios rack-scale systems, HBM4 supply, and ROCm software against NVIDIA\u0027s entrenched platform.",
+                             "High valuation sensitivity if AI hyperscaler capital spending pauses or gross margins slip below the ~55% guide."
                          ],
-               "summary":  "AMD shares fell 6.94% on December 10, 2026 to $407.45—now 38.1% below October\u0027s $658.52 peak—after Citi trimmed its target to $720 and sector-wide AI jitters compounded November\u0027s Hunterbrook export-control report. Technically, the stock is bearish below all major moving averages. Fundamentally, however, the long-term moat remains intact: Q3 2026 Data Center revenue nearly doubled (+97% YoY) to $8.55 billion, Q4 revenue guidance jumped to $17.0 billion, and Instinct MI450/Helios racks plus 6th Gen EPYC (\"Venice\") chips are ramping across hyperscalers.",
-               "technical":  "AMD\u0027s technical posture is bearish after a sharp multi-week selloff. Closing at $407.45 on December 10, 2026 (-6.94% on the day), the stock trades below all three Exponential Moving Averages (EMAs — trend lines weighting recent prices): EMA 50 ($489.91), EMA 100 ($492.47), and EMA 200 ($444.01). With EMA 50 below EMA 100 and price 8.2% under EMA 200, the medium-term trend has broken down; $444.01 now acts as key overhead resistance. Momentum confirms weakness: MACD (12/26/9 — a trend-momentum gauge) sits deeply negative at -23.81 below its -22.74 signal line, with a negative -1.07 histogram. RSI 14 (a 0–100 momentum gauge; under 30 is oversold) reads 41.05, reflecting bearish pressure without reaching oversold extremes. Price sits in the lower half of the Bollinger Bands (20/2 — volatility envelopes around the 20-day average of $462.59), leaving nearby support at the lower band ($366.35). At 38.1% off its $658.52 52-week high (and 46.6% of its $188.22–$658.52 range), Thursday\u0027s drop came on 26.63 million shares—30% below the 38.29 million 20-day average—signaling cautious buyers rather than high-volume capitulation."
+               "summary":  "AMD closed December 24, 2026 at $481.10, cooling off from mid-December highs after Congress passed the Export Controls Modernization Act (S. 6088) on December 21 and a November 19 Hunterbrook short report sparked compliance concerns. Fundamentally, AMD\u0027s AI pivot accelerated sharply: Q3 2026 revenue reached $13.38 billion (+45% YoY) as Data Center sales nearly doubled to $8.55 billion, with Q4 guided to $17.0 billion. Near-term technicals are neutral, caught between the 50- and 200-day EMAs, while the long-term moat thesis remains intact.",
+               "technical":  "At $481.10 on December 24, 2026, AMD sits in a neutral technical posture: long-term bullish, but short-to-medium term compressed. Price remains 7.9% above the 200-day EMA (exponential moving average, a long-term trend line) at $446.09, yet trades just below both the 50-day EMA ($483.29) and 100-day EMA ($488.10), which act as immediate resistance. The 50-day EMA sits slightly beneath the 100-day EMA, reflecting recent consolidation. Momentum is improving: MACD 12/26/9 (a trend-momentum gauge) has crossed back above its signal line (-7.49) to +1.41, producing a positive histogram of +8.90. RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 overbought) reads 51.97, firmly neutral. Within Bollinger Bands 20/2 (a volatility envelope around the 20-day average), price sits in the upper half between the $453.83 middle band and $521.92 upper band, with the lower band at $385.74. AMD is 26.9% below its $658.52 52-week high and at 62% of its $188.22–$658.52 range. December 24 volume of 9.15 million shares was just 0.37x the 20-day average (24.85 million) due to shortened Christmas Eve trading, indicating light selling conviction."
            },
     "th":  {
-               "caution":  "ข่าวมาตรการคุมส่งออกสามารถกดดันราคาหุ้นฉับพลันได้แม้ยังไม่พบการทำผิดจริง ดังที่เห็นหลังรายงาน Hunterbrook วันที่ 19 พ.ย. 2026 นอกจากนี้ยังมีความเสี่ยงด้านการผลิตระบบแร็ก Helios แบบระบายความร้อนด้วยของเหลวและซัพพลาย HBM4 ควบคู่การเปลี่ยนผ่านผู้บริหารปี 2027 (Forrest Norrod และ David Wang) ส่วนทางเทคนิค หากราคายังไม่กลับมายืนเหนือ EMA 200 ($444.01) การรีบาวด์จะยังติดแนวต้านหนัก",
+               "caution":  "การผ่านร่างกฎหมาย S. 6088 ช่วงปลายเดือนธันวาคมสร้างความไม่แน่นอนต่อยอดขายชิป AI ที่เชื่อมโยงกับจีน กฎหมายการเข้าถึงผ่านคลาวด์จากระยะไกล และต้นทุนด้านการปฏิบัติตามกฎระเบียบ ขณะเดียวกันรายงานของ Hunterbrook เมื่อวันที่ 19 พฤศจิกายนยังจุดกระแสการตรวจสอบจากสำนักงานกฎหมาย แม้จะยังไม่พบการละเมิดกฎหมายก็ตาม นอกจากนี้ด้วย Valuation ที่สูงหลังราคาพุ่งขึ้นมากกว่าเท่าตัวในปี 2026 หากรายได้ Q4 ต่ำกว่าเป้า 1.7 หมื่นล้านดอลลาร์ หรืออัตรากำไรขั้นต้นหลุดกรอบ 55% อาจทำให้หุ้นถูกขายปรับฐานแรงได้",
                "cons":  [
-                            "ราคาหุ้นร่วง 38.1% จากจุดสูงสุดเดือน ต.ค. ที่ $658.52 ลงมา $407.45 หลุดทั้ง EMA 50, 100 และ 200 วัน",
-                            "รายงาน Hunterbrook วันที่ 19 พ.ย. 2026 จุดกระแสกังวลมาตรการคุมส่งออกสหรัฐฯ จากการพบเฟิร์มแวร์ AMD ในเซิร์ฟเวอร์ IEIT Systems ของจีน",
-                            "Citi หั่นเป้าราคาจาก $800 เหลือ $720 วันที่ 10 ธ.ค. 2026 จากความกังวลคุมส่งออกเอเชียตะวันออกเฉียงใต้และความผันผวนช่วงปลายวัฏจักรชิป",
-                            "ผู้บริหารรุ่นเก๋า Forrest Norrod และ David Wang เตรียมเกษียณในปี 2027 ท่ามกลางช่วงเร่งส่งมอบระบบแร็ก Helios ที่ซับซ้อน"
+                            "สภาคองเกรสผ่านร่างกฎหมาย S. 6088 เมื่อ 21 ธันวาคม เพิ่มข้อจำกัดการส่งออกชิป AI ไปจีนและการเข้าถึงผ่านคลาวด์จากระยะไกล",
+                            "รายงาน short-seller ของ Hunterbrook เมื่อ 19 พฤศจิกายน อ้างว่าพบเฟิร์มแวร์ AMD บนเซิร์ฟเวอร์ IEIT ที่ถูกขึ้นบัญชีดำ กดดันความเชื่อมั่นแม้ยังไม่พิสูจน์ว่าผิดกฎหมาย",
+                            "Erste Group ปรับลดคำแนะนำ AMD เป็น Hold ช่วงปลายเดือนพฤศจิกายน โดยมองว่า P/E แถว 86 เท่าตึงตัวเมื่อเทียบกับกลุ่ม",
+                            "รายได้กลุ่ม Gaming ลดลง 40% YoY เหลือ 773 ล้านดอลลาร์ใน Q3 2026 ขณะที่ Client อ่อนตัว 4% QoQ"
                         ],
-               "fundamental":  "โครงสร้างธุรกิจของ AMD เปลี่ยนผ่านสู่โครงสร้างพื้นฐาน AI อย่างชัดเจน เมื่อวันที่ 3 พ.ย. 2026 บริษัททำรายได้ไตรมาส 3 ปี 2026 สูงสุดเป็นประวัติการณ์ที่ $13.38 พันล้าน (+45% YoY) กำไรต่อหุ้น Non-GAAP อยู่ที่ $2.09 (+74% YoY) โดยกลุ่ม Data Center พุ่ง 97% YoY แตะ $8.55 พันล้าน คิดเป็น 64% ของรายได้รวม พร้อมคาดการณ์รายได้ไตรมาส 4 ปี 2026 ที่ราว $17.0 พันล้าน (±3%) และอัตรากำไรขั้นต้น Non-GAAP 55% จากการเร่งส่งมอบ Instinct MI450/MI455X, ระบบแร็ก Helios และซีพียู EPYC รุ่นที่ 6 (\"Venice\") เมื่อดูย้อนหลัง 12 เดือนถึง ก.ย. 2026 ($45.44 พันล้าน) สัดส่วน Data Center ขยับขึ้นเป็น 58% จาก 48% ในปี 2025 ขณะที่ Gaming ลดลง 40% YoY ในไตรมาส 3 ตามวัฏจักรคอนโซล ส่วนดีลระดับหลายกิกะวัตต์กับ Meta, OpenAI และ Anthropic ตอกย้ำฐานะทางเลือกหลักรองจาก NVIDIA",
-               "headline":  "กราฟเสียทรงขาลง สวนทางรายได้ Data Center พุ่งทำสถิติใหม่; คูเมืองธุรกิจยังแกร่ง",
+               "fundamental":  "โครงสร้างธุรกิจของ AMD พลิกสู่โครงสร้างพื้นฐาน AI data center อย่างชัดเจน ใน Q3 2026 (ประกาศ 3 พฤศจิกายน) รายได้รวมทำสถิติใหม่ที่ 1.338 หมื่นล้านดอลลาร์ (+45% YoY) และ Non-GAAP EPS โต 74% เป็น 2.09 ดอลลาร์ โดยรายได้ Data Center เกือบโตเป็นสองเท่า (+97% YoY) แตะ 8.55 พันล้านดอลลาร์ หรือคิดเป็น 64% ของรายได้ไตรมาส จากแรงหนุนของ CPU EPYC และการเริ่มส่งมอบ Instinct MI450 Series / ระบบแร็ค Helios ให้ผู้ให้บริการคลาวด์รายใหญ่ ด้าน Embedded ฟื้นตัว 29% YoY เป็น 1.11 พันล้านดอลลาร์ ส่วน Client โต 7% YoY เป็น 2.95 พันล้านดอลลาร์ และ Gaming ลดลง 40% YoY เหลือ 773 ล้านดอลลาร์ ผู้บริหารคาดรายได้ Q4 2026 ที่ราว 1.70 หมื่นล้านดอลลาร์ (+66% YoY) พร้อม Non-GAAP gross margin ราว 55% ตอกย้ำฐานะทางเลือกหลักรองจาก NVIDIA",
+               "headline":  "กฎหมายคุมส่งออกกดดัน AMD ระยะสั้น แม้รายได้ Data Center AI พุ่งแรง",
                "news":  [
-                            "วันที่ 10 ธ.ค. 2026 Citigroup ปรับลดเป้าราคา AMD จาก $800 เหลือ $720 แต่ยังคงคำแนะนำ Buy โดยชี้ถึงความผันผวนช่วงกลางถึงปลายวัฏจักรเซมิคอนดักเตอร์และการเข้มงวดตรวจสอบการส่งออกชิปขั้นสูงสู่เอเชียตะวันออกเฉียงใต้",
-                            "วันที่ 8 ธ.ค. 2026 AMD เลื่อนตำแหน่ง CTO Mark Papermaster ขึ้นเป็น President และ CTO พร้อมประกาศแผนเกษียณปี 2027 ของ Forrest Norrod หัวหน้ากลุ่ม Data Center (ก.ย. 2027) และ David Wang รองประธานวิศวกรรม GPU (มี.ค. 2027)",
-                            "ปลายเดือน พ.ย. 2026 AWS เปิดพรีวิว Amazon EC2 C9a ที่ใช้ซีพียู AMD EPYC รุ่นที่ 6 (\"Venice\") ให้ประสิทธิภาพประมวลผลสูงขึ้นสูงสุด 20% และรัน AI inference บนซีพียูเร็วขึ้นสูงสุด 37% เทียบกับรุ่น C8a",
-                            "วันที่ 19 พ.ย. 2026 Hunterbrook Media เผยแพร่รายงานตั้งข้อสังเกตว่าเฟิร์มแวร์ BIOS ของ AMD ปรากฏในเซิร์ฟเวอร์ของ IEIT Systems จีนที่ติดบัญชีดำสหรัฐฯ ซึ่ง AMD ปฏิเสธการละเมิดและย้ำว่าปฏิบัติตามกฎหมายคุมส่งออกอย่างเคร่งครัด ขณะที่รายงานเองก็ระบุว่าไม่ได้พิสูจน์ว่า AMD ทำผิดกฎหมาย",
-                            "วันที่ 3 พ.ย. 2026 AMD รายงานรายได้ไตรมาส 3 ปี 2026 ทำสถิติใหม่ที่ $13.38 พันล้าน (+45% YoY) โดย Data Center โต 97% YoY แตะ $8.55 พันล้าน และให้แนวโน้มรายได้ไตรมาส 4 ราว $17.0 พันล้าน (±3%)"
+                            "วันที่ 21–22 ธันวาคม 2026 หุ้น AMD ร่วง 5.8% ปิดที่ $475.64 เมื่อ 22 ธันวาคม หลังสภาผู้แทนฯ สหรัฐฯ ผ่านร่างกฎหมาย S. 6088 ด้วยคะแนน 331–0 ยกระดับข้อจำกัดการส่งออกชิป AI ไปจีนและการเข้าถึงจากระยะไกล",
+                            "วันที่ 19 พฤศจิกายน 2026 Hunterbrook Media เผยแพร่รายงานอ้างว่าผู้ผลิตเซิร์ฟเวอร์จีนที่ถูกขึ้นบัญชีดำอย่าง IEIT Systems มีการใช้เฟิร์มแวร์ AMD รุ่นใหม่ โดย AMD ปฏิเสธข้อกล่าวหาและยืนยันว่าปฏิบัติตามกฎหมายส่งออกสหรัฐฯ อย่างเคร่งครัด",
+                            "ปลายเดือนพฤศจิกายน 2026 Erste Group ปรับลดคำแนะนำ AMD จาก Buy เป็น Hold โดยชี้ว่า Valuation (P/E ราว 86 เท่า) สูงกว่ากลุ่มและราคาซึมซับข่าวดีระยะสั้นไปมากแล้ว",
+                            "วันที่ 3 พฤศจิกายน 2026 AMD รายงานรายได้ Q3 2026 ทำสถิติใหม่ 1.338 หมื่นล้านดอลลาร์ (+45% YoY) นำโดย Data Center ที่ 8.55 พันล้านดอลลาร์ (+97% YoY) พร้อมให้ guidance Q4 2026 ที่ 1.70 หมื่นล้านดอลลาร์"
                         ],
-               "opportunity":  "จุดแข็งระยะยาวของ AMD อยู่ที่การเปลี่ยนสัญญา Instinct MI450 และแร็ก Helios ระดับหลายกิกะวัตต์จาก Meta, OpenAI และ Anthropic ให้เป็นรายได้ต่อเนื่องในปี 2027 ควบคู่การกินส่วนแบ่งตลาดซีพียูเซิร์ฟเวอร์ด้วย EPYC รุ่นที่ 6 (\"Venice\") อย่าง AWS C9a เมื่อหุ้นปรับฐานลงมา 38.1% จากจุดสูงสุด 52 สัปดาห์สวนทางแนวโน้มรายได้ไตรมาส 4 ที่พุ่งสู่ $17.0 พันล้าน หากราคาเริ่มสร้างฐานเหนือกรอบล่าง Bollinger Band ($366.35) ได้ จะเป็นสัญญาณตั้งหลักที่ดีขึ้นสำหรับนักลงทุนระยะยาว",
-               "opportunityCheck":  "โครงสร้างคะแนน AI-opportunity ของหน้าเว็บถือว่าสมเหตุสมผลในภาพรวม แต่ควรปรับเพิ่มคะแนนด้านสัดส่วนรายได้ AI เพราะกลุ่ม Data Center พุ่งขึ้นเป็น 58% ของรายได้ 12 เดือนย้อนหลังถึง ก.ย. 2026 และแตะ 64% ในไตรมาส 3 สูงกว่าสัดส่วนปี 2025 มาก ขณะที่คะแนนสถานะทางการตลาดมีเหตุผลให้ขยับขึ้นเล็กน้อยจากดีล MI450/Helios ระดับหลายกิกะวัตต์กับ Meta, OpenAI และ Anthropic รวมถึงพรีวิว EPYC รุ่นที่ 6 บน AWS ส่วนด้านอำนาจตั้งราคาควรคงมุมมองระมัดระวังเพราะระบบนิเวศ CUDA ของ NVIDIA ยังคุมเกมราคาและกฎคุมส่งออกยังเป็นแรงเสียดทาน",
+               "opportunity":  "การส่งมอบระบบแร็ค Helios เต็มรูปแบบซึ่งรวม GPU Instinct MI450/MI455X, CPU EPYC รุ่นที่ 6 \"Venice\" และระบบเครือข่าย Pensando ช่วยยกระดับ AMD จากผู้ขายชิ้นส่วนสู่ผู้ให้บริการโครงสร้างพื้นฐาน AI แบบครบวงจร คำสั่งซื้อระดับหลายกิกะวัตต์จาก OpenAI, Meta, Microsoft และ Oracle สร้างความชัดเจนของรายได้นอกประเทศจีนในระยะยาว หากขยายการส่งมอบ Q4 แตะ 1.7 หมื่นล้านดอลลาร์และผลักดันซอฟต์แวร์ ROCm ได้ต่อเนื่อง กำไรจาก Data Center จะเป็นแรงขับเคลื่อนสำคัญสู่ปี 2027",
+               "opportunityCheck":  "คะแนนโอกาส AI บนหน้าเว็บยังดูอิงสัดส่วนรายได้เก่าของปี FY2025 มากกว่าภาพจริงในปี 2026 ผมมองว่าควรปรับคะแนนสัดส่วนรายได้ AI (exposure) ขึ้น เพราะ Data Center เพิ่มจาก 48% ในปี FY2025 มาเป็น 58% ในช่วง 12 เดือนย้อนหลังถึง Q3 2026 และแตะ 64% ในไตรมาสล่าสุด รวมถึงอาจขยับคะแนนตำแหน่งในตลาด (position) ขึ้นเล็กน้อยจากดีลแร็ค Helios กับ OpenAI, Meta, Microsoft และ Oracle ส่วนด้านคอขวดและอำนาจตั้งราคา (bottleneck) ยังเหมาะสมที่จะอยู่ต่ำสุดเมื่อเทียบกับด้านอื่นเพราะ NVIDIA ยังครองระบบนิเวศหลัก",
                "pros":  [
-                            "รายได้ Data Center ไตรมาส 3 ปี 2026 โต 97% YoY ทำสถิติ $8.55 พันล้าน (64% ของรายได้รวม) พร้อมแนวโน้มรายได้รวมไตรมาส 4 แตะ $17.0 พันล้าน",
-                            "สัญญา Instinct MI450 และแร็ก Helios ระดับหลายกิกะวัตต์กับ Meta, OpenAI และ Anthropic ช่วยล็อกความต้องการชิป AI ระยะหลายปี",
-                            "AWS เปิดพรีวิว EC2 C9a ที่ใช้ EPYC รุ่นที่ 6 (\"Venice\") ปลาย พ.ย. 2026 ตอกย้ำความเป็นผู้นำซีพียูเซิร์ฟเวอร์",
-                            "การปรับทัพผู้บริหารวันที่ 8 ธ.ค. 2026 ดัน Mark Papermaster เป็น President และ CTO พร้อมวางกรอบส่งมอบงานอย่างเป็นระบบถึงปี 2027"
+                            "รายได้ Data Center ใน Q3 2026 พุ่ง 97% YoY แตะ 8.55 พันล้านดอลลาร์ ดันรายได้รวมทำสถิติใหม่ 1.338 หมื่นล้านดอลลาร์",
+                            "Guidance รายได้ Q4 2026 ที่ราว 1.70 หมื่นล้านดอลลาร์ คิดเป็นโต 66% YoY และ 27% QoQ",
+                            "การส่งมอบแร็ค AI Helios พร้อม GPU Instinct MI450/MI455X ขยายความร่วมมือระดับหลายกิกะวัตต์กับ OpenAI, Meta, Microsoft และ Oracle",
+                            "กลุ่ม Embedded ฟื้นตัวชัด โต 29% YoY แตะ 1.11 พันล้านดอลลาร์ ด้วยอัตรากำไรจากการดำเนินงาน 41%"
                         ],
                "risks":  [
-                             "ความเสี่ยงที่กระทรวงพาณิชย์สหรัฐฯ อาจตรวจสอบหรือคุมใบอนุญาตส่งออกชิป AI ไปจีนและเอเชียตะวันออกเฉียงใต้เข้มงวดขึ้น",
-                             "ความเสี่ยงด้านการผลิต การระบายความร้อนด้วยของเหลวของแร็ก Helios และซัพพลายหน่วยความจำ HBM4 ในช่วงเร่งส่งมอบปี 2026–2027",
-                             "การแข่งขันดุเดือดจากระบบแร็กของ NVIDIA และชิปเฉพาะทาง (ASIC/XPU) ของคลาวด์ยักษ์ใหญ่ที่อาจกดดันมาร์จิ้นและส่วนแบ่งตลาด",
-                             "การเปลี่ยนผ่านผู้บริหารระดับสูงในสาย Data Center (Forrest Norrod) และวิศวกรรม GPU (David Wang) ตลอดปี 2027"
+                             "กฎหมายควบคุมการส่งออกชิป AI ของสหรัฐฯ (S. 6088) รวมถึงกฎการเข้าถึงผ่านคลาวด์และการติดตามชิปที่เข้มงวดขึ้น",
+                             "แรงกดดันด้านกฎหมายและภาพลักษณ์จากรายงานเฟิร์มแวร์ของ Hunterbrook เมื่อ 19 พฤศจิกายนและการสอบสวนที่ตามมา",
+                             "ความเสี่ยงด้านการส่งมอบแร็ค Helios, ซัพพลาย HBM4 และการแข่งขันของซอฟต์แวร์ ROCm เทียบกับ NVIDIA",
+                             "ความอ่อนไหวด้าน Valuation หากงบลงทุน AI ของ hyperscaler ชะลอตัวหรือ gross margin ต่ำกว่ากรอบราว 55%"
                          ],
-               "summary":  "หุ้น AMD ปิดร่วง 6.94% วันที่ 10 ธ.ค. 2026 ที่ $407.45 ลงมาแล้ว 38.1% จากจุดสูงสุดเดือน ต.ค. ที่ $658.52 หลัง Citi หั่นเป้าราคาเหลือ $720 ผสมแรงกดดันทั้งกลุ่มชิป AI และรายงานคุมส่งออกของ Hunterbrook เดือน พ.ย. ทางเทคนิคกราฟเป็นขาลงชัดเจนใต้เส้นค่าเฉลี่ยหลักทุกเส้น แต่พื้นฐานระยะยาวยังแข็งแกร่ง: รายได้ Data Center ไตรมาส 3 ปี 2026 โต 97% YoY แตะ $8.55 พันล้าน คาดการณ์ไตรมาส 4 พุ่งสู่ $17.0 พันล้าน พร้อมเร่งส่งมอบ MI450/Helios และ EPYC รุ่นที่ 6 ให้กลุ่มไฮเปอร์สเกลเลอร์",
-               "technical":  "ภาพรวมทางเทคนิคของ AMD อยู่ในภาวะขาลง (bearish) หลังปรับฐานต่อเนื่องหลายสัปดาห์ ราคาปิดวันที่ 10 ธ.ค. 2026 ที่ $407.45 (-6.94%) อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA — เส้นแนวโน้มที่ให้น้ำหนักราคาล่าสุด) ทั้ง 3 เส้น ได้แก่ EMA 50 ($489.91), EMA 100 ($492.47) และ EMA 200 ($444.01) โดย EMA 50 ตัดลงต่ำกว่า EMA 100 และราคาหลุด EMA 200 ลงมา 8.2% ทำให้ $444.01 กลายเป็นแนวต้านสำคัญ โมเมนตัมยังอ่อนแรง: MACD (12/26/9 — ตัววัดแรงส่งของแนวโน้ม) ติดลบหนักที่ -23.81 ต่ำกว่าเส้น signal (-22.74) โดยมี histogram -1.07 ขณะที่ RSI 14 (มาตรวัดโมเมนตัม 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 41.05 สะท้อนแรงขายที่ยังไม่ถึงเขต oversold ราคาอยู่ในครึ่งล่างของ Bollinger Bands (20/2 — กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน $462.59) โดยมีแนวรับถัดไปที่กรอบล่าง $366.35 และอยู่ต่ำกว่าจุดสูงสุด 52 สัปดาห์ ($658.52) ถึง 38.1% (46.6% ของกรอบ $188.22–$658.52) ทั้งนี้ วอลุ่มวันที่ 10 ธ.ค. อยู่ที่ 26.63 ล้านหุ้น ต่ำกว่าค่าเฉลี่ย 20 วัน (38.29 ล้านหุ้น) ราว 30% บ่งชี้ว่าผู้ซื้อยังรอดูสถานการณ์มากกว่าจะเป็นแรงเทขายล้างพอร์ต"
+               "summary":  "AMD ปิดวันที่ 24 ธันวาคม 2026 ที่ $481.10 ชะลอตัวลงจากจุดสูงช่วงกลางเดือนหลังสภาคองเกรสผ่านกฎหมาย Export Controls Modernization Act (S. 6088) เมื่อ 21 ธันวาคม และรายงาน short-seller ของ Hunterbrook เมื่อ 19 พฤศจิกายนที่จุดประเด็นเรื่องการส่งออกไปจีน อย่างไรก็ดี พื้นฐานธุรกิจเร่งตัวแรงมาก รายได้ Q3 2026 แตะ 1.338 หมื่นล้านดอลลาร์ (+45% YoY) โดย Data Center เกือบโตเท่าตัวเป็น 8.55 พันล้านดอลลาร์ พร้อม guidance Q4 ที่ 1.70 หมื่นล้านดอลลาร์ ทางเทคนิคอยู่ในโทนกลาง ๆ ขณะที่วิทยานิพนธ์ระยะยาวยังคงอยู่ครบ",
+               "technical":  "ที่ราคา $481.10 ณ วันที่ 24 ธันวาคม 2026 ภาพเทคนิคของ AMD อยู่ในโทนกลาง ๆ คือแนวโน้มระยะยาวยังเป็นขาขึ้นแต่ระยะสั้นถึงกลางถูกบีบอัด ราคาอยู่เหนือ EMA 200 (เส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โพเนนเชียล 200 วัน ดูแนวโน้มระยะยาว) ที่ $446.09 ราว 7.9% แต่ยังต่ำกว่า EMA 50 ($483.29) และ EMA 100 ($488.10) ซึ่งเป็นแนวต้านใกล้ตัว โดยเส้น EMA 50 อยู่ต่ำกว่า EMA 100 เล็กน้อยสะท้อนการพักตัว ด้านโมเมนตัมเริ่มฟื้นตัว MACD 12/26/9 (เครื่องมือวัดแรงส่งแนวโน้ม) ตัดขึ้นเหนือเส้น Signal (-7.49) มาอยู่ที่ +1.41 พร้อมฮิสโตแกรมเป็นบวก +8.90 ส่วน RSI 14 (มาตรวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป เกิน 70 คือซื้อมากเกินไป) อยู่ที่ 51.97 เป็นกลางชัดเจน ในกรอบ Bollinger Bands 20/2 (กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่ครึ่งบนระหว่างเส้นกลาง $453.83 และกรอบบน $521.92 (กรอบล่าง $385.74) และอยู่ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($658.52) ราว 26.9% หรือที่ 62% ของกรอบ $188.22–$658.52 ปริมาณการซื้อขายวันที่ 24 ธันวาคมที่ 9.15 ล้านหุ้น คิดเป็นเพียง 0.37 เท่าของค่าเฉลี่ย 20 วัน (24.85 ล้านหุ้น) เนื่องจากเปิดเทรดครึ่งวันช่วงคริสต์มาสอีฟ แรงขายจึงยังไม่หนาแน่น"
            },
     "sources":  [
                     {
-                        "date":  "2026-12-10",
-                        "publisher":  "TipRanks / TheFly",
-                        "title":  "AMD price target lowered to $720 from $800 at Citi",
-                        "url":  "https://www.tipranks.com/news/thefly/amd-price-target-lowered-to-720-from-800-at-citi"
+                        "date":  "2026-11-03",
+                        "publisher":  "AMD Investor Relations",
+                        "title":  "AMD Reports Third Quarter 2026 Financial Results",
+                        "url":  "https://ir.amd.com/news-events/press-releases/detail/1271/amd-reports-third-quarter-2026-financial-results"
                     },
                     {
-                        "date":  "2026-12-08",
-                        "publisher":  "AMD Investor Relations",
-                        "title":  "AMD Press Releases (Q3 2026 Financial Results and December 2026 Leadership Updates)",
-                        "url":  "https://ir.amd.com/news-events/press-releases"
+                        "date":  "2026-12-22",
+                        "publisher":  "Baker McKenzie",
+                        "title":  "The Export Controls Modernization Act Passes Congress: Tighter AI Chip Controls, Chip Security Requirements, and More",
+                        "url":  "https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/"
+                    },
+                    {
+                        "date":  "2026-12-22",
+                        "publisher":  "StreetInsider",
+                        "title":  "AMD stock drops as export control bill heads to Trump",
+                        "url":  "https://www.streetinsider.com/AMD+stock+drops+as+export+control+bill+heads+to+Trump/24128522.html"
                     },
                     {
                         "date":  "2026-11-19",
                         "publisher":  "Hunterbrook Media",
                         "title":  "AMD Has Its Own China Problem",
-                        "url":  "https://hntrbrk.com/amd-has-its-own-china-problem/"
-                    },
-                    {
-                        "date":  "2026-11-03",
-                        "publisher":  "ServeTheHome",
-                        "title":  "AMD Q3 2026 Earnings Data Center Growth Drives Record Quarter",
-                        "url":  "https://www.servethehome.com/amd-q3-2026-earnings-data-center-growth-drives-record-quarter/"
-                    },
-                    {
-                        "date":  "",
-                        "publisher":  "Amazon Web Services",
-                        "title":  "AWS What\u0027s New (Amazon EC2 C9a Preview Powered by 6th Gen AMD EPYC)",
-                        "url":  "https://aws.amazon.com/about-aws/whats-new/"
+                        "url":  "https://hntrbrk.com/investigations/amd-china"
                     }
                 ],
     "revenueMix":  {
-                       "fiscalYear":  "TTM Sep 2026",
+                       "fiscalYear":  "TTM Q3 2026 (Q4 2025 – Q3 2026)",
                        "segments":  [
                                         {
                                             "ai":  "ai",
                                             "name":  "Data Center (Instinct GPUs \u0026 EPYC CPUs)",
-                                            "name_th":  "ดาต้าเซ็นเตอร์ (GPU Instinct และ CPU EPYC)",
+                                            "name_th":  "Data Center (GPU Instinct และ CPU EPYC)",
                                             "pct":  58
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Client (PC Processors)",
-                                            "name_th":  "ไคลเอนต์ (ซีพียูพีซี)",
+                                            "name":  "Client (PC processors)",
+                                            "name_th":  "Client (ชิปประมวลผล PC)",
                                             "pct":  26
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "Embedded",
-                                            "name_th":  "ชิปฝังตัว (Embedded)",
+                                            "name_th":  "Embedded (ชิปอุตสาหกรรมและยานยนต์)",
                                             "pct":  9
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "Gaming",
-                                            "name_th":  "เกมมิ่ง (Gaming)",
+                                            "name_th":  "Gaming (GPU และชิปคอนโซล)",
                                             "pct":  7
                                         }
                                     ],
-                       "source":  "https://ir.amd.com/news-events/press-releases"
+                       "source":  "https://ir.amd.com/news-events/press-releases/detail/1271/amd-reports-third-quarter-2026-financial-results"
                    }
 }

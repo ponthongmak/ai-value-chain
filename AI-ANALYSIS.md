@@ -43,6 +43,7 @@ The number-based pillars use **trends**: a least-squares line through 4 fiscal y
 | Antigravity | `agy` (Gemini models) | the Google account signed in to Antigravity |
 
 - **Choosing:** pick which account and model runs **Stock analysis**, **Layer news** and **Chat**.
+- **Judging panel and company profiles:** tick 1, 2 or 3 models and pick each one's version (also in the **Update** panel). A model that is out of usage or signed out is skipped and the others run. Switching a judge off stops new scores from it; its earlier scores still count in the average.
 - **Adding accounts:** **Add another account** creates an extra Claude or Codex profile with its own sign-in folder, so several accounts stay signed in.
 - **Sign in / Sign out:** opens the provider's own login window. The choices are saved in `ai-accounts.json`, which holds no secrets.
 

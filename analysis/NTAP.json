@@ -2,85 +2,47 @@
     "ticker":  "NTAP",
     "name":  "NetApp",
     "symbol":  "NASDAQ:NTAP",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:10:29Z",
+    "generatedAt":  "2026-12-25T15:31:30Z",
     "costUsd":  null,
-    "stance":  "neutral",
+    "durationSec":  63,
+    "tokens":  null,
+    "stance":  "bullish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NASDAQ:NTAP",
                        "yahoo":  "NTAP",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:07:57Z",
-                       "price":  172.75,
-                       "open":  180.52,
-                       "high":  183.46,
-                       "low":  172.38,
-                       "volume":  1914500,
-                       "avgVolume20":  2170410,
-                       "changePct":  -4.46,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:30:30Z",
+                       "price":  206.18,
+                       "open":  202.83,
+                       "high":  208,
+                       "low":  202.13,
+                       "volume":  687300,
+                       "avgVolume20":  2134875,
+                       "changePct":  1.65,
                        "historyDays":  501,
-                       "ema50":  184.69,
-                       "ema100":  182.9,
-                       "ema200":  167.3,
+                       "ema50":  186.11,
+                       "ema100":  183.85,
+                       "ema200":  169.18,
                        "bb":  {
-                                  "upper":  185.83,
-                                  "middle":  172.86,
-                                  "lower":  159.88
+                                  "upper":  207.1,
+                                  "middle":  180.6,
+                                  "lower":  154.1
                               },
                        "macd":  {
-                                    "macd":  -4.25,
-                                    "signal":  -6.31,
-                                    "hist":  2.06
+                                    "macd":  5.3,
+                                    "signal":  0.7,
+                                    "hist":  4.6
                                 },
-                       "rsi14":  46.12,
+                       "rsi14":  65.34,
                        "high52w":  240.87,
                        "low52w":  93.69,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         157.82
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         155.56
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         154.59
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         152.45
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         155.06
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         154.76
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         156.38
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         154.17
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         163.55
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         165.78
-                                     ],
                                      [
                                          "2026-07-08",
                                          165.4
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          172.75
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         164.13
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         164.91
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         169.69
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         177.62
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         190.74
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         198.07
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         198.4
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         200.26
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         202.83
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         206.18
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          139.47,
-                                          140.1,
-                                          140.67,
-                                          141.13,
-                                          141.68,
-                                          142.19,
-                                          142.75,
-                                          143.19,
-                                          143.99,
-                                          144.85,
                                           145.65,
                                           146.68,
                                           147.55,
@@ -642,107 +634,123 @@
                                           185.73,
                                           185.36,
                                           185.18,
-                                          184.69
+                                          184.69,
+                                          183.88,
+                                          183.14,
+                                          182.61,
+                                          182.42,
+                                          182.74,
+                                          183.34,
+                                          183.93,
+                                          184.57,
+                                          185.29,
+                                          186.11
                                       ]
                    },
     "en":  {
-               "caution":  "Rising NAND flash and DRAM component costs remain the immediate risk to profitability. In Q2 FY2027, product gross margin dropped to 52.7% and total non-GAAP gross margin missed guidance at 66.5% despite multiple price increases. If flash inflation persists through FY2027, higher hardware mix could keep margins under pressure even while revenue grows rapidly. Technically, a decisive break below the 200-day EMA support at $167.30 would signal deeper downside toward the lower Bollinger Band near $159.88.",
+               "caution":  "Gross margin compression is the clearest near-term warning sign. Non-GAAP gross margin dropped from 72.6% a year ago to 66.5% in Q2 FY27, and management guided Q3 FY27 even lower to 65.4%–66.4% as NAND and enterprise SSD costs rise alongside a heavier hardware mix. If component inflation persists faster than NetApp can reprice systems, operating leverage could fade even while top-line revenue booms. Technically, RSI 14 near 65.34 and price pressing the upper Bollinger Band on thin holiday volume leave room for a short-term pullback.",
                "cons":  [
-                            "Non-GAAP gross margin fell 610 bps YoY to 66.5% in Q2 FY2027, missing the 67%–68% target as NAND flash inflation squeezed product margins to 52.7%.",
-                            "Shares remain 28.3% below the $240.87 52-week high and failed near $183.46 resistance on December 10, dropping 4.46% to $172.75.",
-                            "Analyst targets turned mixed in early December, with Barclays cutting its target to $180 and Evercore ISI trimming its target to $250.",
-                            "Heavier hardware mix (57% of Q2 revenue) increases cyclicality and exposes NetApp to component-cost swings and fierce competition from Pure Storage, Dell, and VAST Data."
+                            "Q2 FY27 non-GAAP gross margin compressed sharply to 66.5% from 72.6% a year earlier on higher NAND and SSD costs.",
+                            "Product gross margin fell to 52.7%, and Q3 FY27 non-GAAP gross margin guidance drops further to 65.4%–66.4%.",
+                            "Consensus analyst ratings lean Neutral/Hold with an average target around $205–$206, close to the current share price.",
+                            "Trading volume of 687,300 shares on December 24 was 68% below the 20-day average, weakening confirmation of the daily bounce."
                         ],
-               "fundamental":  "NetApp sits at the enterprise AI data layer, using its ONTAP operating system to manage unstructured data across on-premises all-flash arrays and native cloud services on AWS, Azure, and Google Cloud. In Q2 FY2027 (reported December 1, 2026), revenue jumped 34.9% YoY to $2.30B and non-GAAP EPS rose 39% to $2.84, with Hybrid Cloud reaching $2.096B (+37% YoY), All-Flash Arrays hitting $1.48B (+45% YoY), and Public Cloud growing 19% to $204M at an 86.3% gross margin. Management raised FY2027 revenue guidance to $8.925B–$9.175B and non-GAAP EPS to $11.10–$11.40, far above FY2026\u0027s $6.93B revenue base. While NAND cost inflation compressed Q2 gross margin to 66.5%, NetApp\u0027s ~450 quarterly AI deals and Novus launch confirm its data-management moat remains intact.",
-               "headline":  "AI storage demand surges, but NAND cost pressure stalls NTAP\u0027s rebound",
+               "fundamental":  "NetApp sells enterprise storage systems and its ONTAP operating system across on-premises data centers and major public clouds, creating high data-management switching costs. In FY2026 (ended April 24, 2026), total revenue was $6.925 billion: 46% product, 38% support, 10% public cloud, and 6% professional services—far more support-heavy than older estimates suggested. In Q2 FY27 (ended October 30, 2026), revenue jumped 35% YoY to a record $2.30 billion, led by Hybrid Cloud ($2.096 billion, +37% YoY), all-flash arrays ($1.48 billion, +45% YoY), and Public Cloud ($204 million, +19% YoY). Non-GAAP operating income reached a record $714 million (31.0% margin), though rising NAND/SSD costs pulled non-GAAP gross margin down to 66.5%. The PEAK:AIO acquisition strengthens ONTAP for large-scale AI storage clusters without altering the core recurring-support moat.",
+               "headline":  "Record AI-led Q2 beat and guidance hike offset by flash margin squeeze",
                "news":  [
-                            "On December 1, 2026, NetApp reported record Q2 FY2027 revenue of $2.30B (+34.9% YoY) and non-GAAP EPS of $2.84, while raising full-year FY2027 revenue guidance to $8.925B–$9.175B.",
-                            "Q2 FY2027 non-GAAP gross margin dropped 610 bps YoY to 66.5% (below the 67%–68% outlook) as surging NAND flash and memory costs compressed product gross margin to 52.7%, triggering post-earnings profit-taking.",
-                            "On November 10, 2026, NetApp announced general availability of NetApp Novus for gigawatt-scale AI factories, with European AI cloud provider Nebul as its first neocloud adopter.",
-                            "Between November 17 and December 4, 2026, NetApp showcased Azure NetApp Files for Microsoft Foundry agents at Microsoft Ignite and Amazon FSx for ONTAP integrations across 50+ AWS services at AWS re:Invent.",
-                            "In late November and early December 2026, Wall Street recalibrated targets: Barclays cut to $180 and Evercore ISI trimmed to $250, while Citi raised to $200 and UBS lifted to $180."
+                            "On December 1, 2026, NetApp reported Q2 FY27 (ended October 30) revenue of $2.30 billion (+35% YoY) and non-GAAP EPS of $2.84 (+39% YoY), beating consensus on record all-flash sales of $1.48 billion (+45% YoY) and billings of $2.29 billion (+39% YoY).",
+                            "Alongside Q2 results, management lifted full-year FY27 revenue guidance by nearly $1 billion at the midpoint to $8.925B–$9.175B and non-GAAP EPS to $11.10–$11.40, while guiding Q3 FY27 revenue to $2.25B–$2.40B and non-GAAP gross margin to 65.4%–66.4%.",
+                            "Non-GAAP gross margin fell to 66.5% in Q2 FY27 from 72.6% a year earlier (product gross margin 52.7%) due to rising NAND memory and enterprise SSD component costs plus a heavier hardware mix.",
+                            "On November 2, 2026, NetApp closed its acquisition of PEAK:AIO to integrate decoupled metadata and parallel file-system technology into NetApp Novus, later adopted in November by European AI cloud Nebul for sovereign AI infrastructure.",
+                            "In early December 2026, Zacks upgraded NTAP to Strong-Buy while UBS nudged its target from $171 to $180 (Hold/Neutral); Barclays and Wedbush held Equal-Weight/Hold views around $180–$219, keeping consensus near $205–$206."
                         ],
-               "opportunity":  "NetApp is converting its installed ONTAP base into an AI data-pipeline engine, closing ~450 AI and data-lake deals in Q2 FY2027 and expanding into sovereign AI clouds via NetApp Novus. Because ONTAP runs natively inside AWS, Azure, and Google Cloud, enterprises can ground AI models on existing files without costly data copies. If NAND flash prices stabilize and recent price hikes flow through backlog, gross margins could recover while elevated FY2027 revenue (~$9.05B midpoint) drives operating leverage.",
-               "opportunityCheck":  "The page\u0027s AI revenue exposure score looks too low and should move higher: Q2 FY2027 revenue accelerated 34.9% YoY to $2.30B with ~450 AI and data-lake deals, all-flash revenue up 45%, and FY2027 guidance lifted to roughly $9.05B. Optionality also merits a slight bump as NetApp Novus opens neocloud AI-factory demand with Nebul. Conversely, the low bottleneck and pricing-power score is validated: Q2 product gross margin fell to 52.7% because NAND flash inflation outpaced NetApp\u0027s price increases.",
+               "opportunity":  "Enterprise AI infrastructure refreshes appear to be entering a stronger phase than previously modeled. Raising full-year FY27 revenue guidance by nearly $1 billion to $8.925B–$9.175B suggests multi-quarter demand visibility across both core all-flash modernization and AI data pipelines. Over the long run, integrating PEAK:AIO into NetApp Novus opens an incremental path into zettabyte-scale AI factories and sovereign neoclouds like Nebul, while ONTAP\u0027s installed base feeds steady, high-margin support renewals once today\u0027s hardware shipments stabilize into recurring software and services revenue.",
+               "opportunityCheck":  "The page\u0027s sub-scores look slightly too conservative on AI revenue exposure and optionality. After Q2 FY27 revenue jumped 35% YoY with all-flash up 45% and full-year FY27 guidance raised nearly $1 billion, AI-driven demand is clearly monetizing faster than reflected, so AI revenue exposure deserves an upward move. Optionality also warrants a slight lift following the PEAK:AIO acquisition and NetApp Novus launch with Nebul. Conversely, bottleneck and pricing power should stay restrained because NAND/SSD cost inflation compressed non-GAAP gross margin to 66.5%, confirming limited component pricing power.",
                "pros":  [
-                            "Record Q2 FY2027 revenue jumped 34.9% YoY to $2.30B on December 1, 2026, lifting FY2027 revenue guidance to $8.925B–$9.175B and non-GAAP EPS to $11.10–$11.40.",
-                            "All-Flash Array revenue surged 45% YoY to a record $1.48B alongside roughly 450 AI and data-lake modernization deals in Q2 FY2027.",
-                            "Public Cloud revenue grew 19% YoY to $204M at an ~86.3% gross margin, anchored by native ONTAP services on AWS, Azure, and Google Cloud.",
-                            "General availability of NetApp Novus on November 10, 2026, with Nebul as launch neocloud customer, expands NetApp into gigawatt-scale AI factories."
+                            "Q2 FY27 revenue hit a record $2.30 billion (+35% YoY) with non-GAAP EPS of $2.84 beating estimates by roughly $0.23.",
+                            "Management raised FY27 revenue guidance to $8.925B–$9.175B (nearly $1 billion above the prior midpoint) and non-GAAP EPS to $11.10–$11.40.",
+                            "All-flash array revenue surged 45% YoY to $1.48 billion while Public Cloud grew 19% YoY to $204 million.",
+                            "Completed PEAK:AIO acquisition on November 2, 2026 and launched NetApp Novus, expanding into zettabyte-scale AI clouds with Nebul."
                         ],
                "risks":  [
-                             "Sustained NAND flash and DRAM memory inflation could further erode product gross margins below 52.7% if price hikes lag component costs.",
-                             "Intense competition in high-performance AI storage from Pure Storage, Dell Technologies, VAST Data, and hyperscaler-native storage tiers.",
-                             "Enterprise IT budget tightening or slower AI pilot-to-production conversion could decelerate hardware bookings after FY2027\u0027s sharp ramp.",
-                             "A heavier hardware product mix (57% of Q2 revenue) reduces near-term margin stability compared with recurring support and cloud software."
+                             "Sustained NAND flash and enterprise SSD price inflation further squeezing product and overall gross margins.",
+                             "Enterprise IT budget pauses or slower-than-expected conversion of AI pilot projects into scaled storage deployments.",
+                             "Intense competition in all-flash and AI parallel file-system storage from Pure Storage, Dell, VAST Data, and hyperscalers.",
+                             "Cyclical hardware slowdown after the current AI-driven refresh cycle peaks."
                          ],
-               "summary":  "NetApp (NASDAQ:NTAP) closed at $172.75 on December 10, 2026, down 4.46% on the day and 28.3% off its $240.87 52-week high. On December 1, 2026, NetApp posted record Q2 FY2027 revenue of $2.30B (+34.9% YoY), closed ~450 AI deals, and raised FY2027 revenue guidance to $8.925B–$9.175B. Yet non-GAAP gross margin fell to 66.5% due to NAND flash inflation, capping the stock below its 50- and 100-day EMAs while long-term support holds at $167.30.",
-               "technical":  "As of December 10, 2026, NTAP trades at $172.75 (-4.46% daily) in a neutral technical posture. Trend signals are mixed: the Exponential Moving Averages (EMAs — trend lines weighting recent prices) remain stacked bullishly, with EMA 50 ($184.69) above EMA 100 ($182.90) and EMA 200 ($167.30), but price has slipped below both the 50- and 100-day EMAs. That makes $182.90–$185.83 a key overhead resistance zone, while the 200-day EMA at $167.30 serves as major long-term support. Momentum is stabilizing but fragile: MACD (12/26/9 — a trend-momentum gauge) sits at -4.25, still below zero yet above its -6.31 signal line with a positive +2.06 histogram, while RSI 14 (a 0–100 momentum gauge; under 30 is oversold) sits in neutral territory at 46.12. Within Bollinger Bands (20/2 — a volatility channel around the 20-day average), price rejected near the $185.83 upper band (intraday high $183.46) and fell back to the $172.86 middle band, with lower-band support at $159.88. At 53.7% of its $93.69–$240.87 52-week range, December 10 volume of 1.91M trailed the 2.17M 20-day average by 11.8%, showing no heavy capitulation."
+               "summary":  "NetApp closed December 24, 2026 at $206.18 after delivering a record Q2 FY27 on December 1: revenue jumped 35% YoY to $2.30 billion, non-GAAP EPS hit $2.84 (+39% YoY), and management lifted full-year revenue guidance by nearly $1 billion to $8.925B–$9.175B. All-flash demand (+45% YoY) and the PEAK:AIO acquisition reinforce the AI data-layer moat, though rising NAND/SSD costs squeezed non-GAAP gross margin to 66.5% (down from 72.6% YoY). Technically, the trend is bullish, but light holiday volume and resistance near the upper Bollinger Band temper near-term follow-through.",
+               "technical":  "NTAP is in an established uptrend as of December 24, 2026. At $206.18 (+1.65% on the day), price trades well above all three exponential moving averages (EMA — smoothed trend averages giving more weight to recent prices): EMA 50 at $186.11, EMA 100 at $183.85, and EMA 200 at $169.18, stacked in bullish order. Momentum is constructive: MACD 12/26/9 (a trend-momentum crossover gauge) sits at 5.3 versus its 0.7 signal line, leaving a +4.6 histogram, while RSI 14 (a 0–100 momentum gauge; above 70 is overbought) reads 65.34—firmly bullish without yet crossing into overbought territory. However, price sits right against the upper Bollinger Band (a 20-day volatility envelope) of $207.10 (middle $180.60, lower $154.10), suggesting short-term extension, and roughly 76% up its 52-week range ($93.69–$240.87). Near-term support sits around $186–$180 (EMA 50 and middle band), with resistance at $207–$208 and the $240.87 high. Volume of 687,300 shares was far below the 20-day average of 2,134,875, likely reflecting quiet Christmas Eve trading, so the latest uptick lacks volume confirmation."
            },
     "th":  {
-               "caution":  "ต้นทุนชิปหน่วยความจำ NAND flash และ DRAM ที่สูงขึ้นยังเป็นแรงกดดันหลักต่อกำไรระยะสั้น โดยใน Q2 FY2027 อัตรากำไรขั้นต้นฝั่งสินค้าลดลงเหลือ 52.7% และ Non-GAAP gross margin รวมหลุดกรอบคาดการณ์มาที่ 66.5% แม้บริษัทจะปรับขึ้นราคาหลายครั้งแล้ว หากต้นทุนหน่วยความจำยังสูงต่อเนื่องตลอด FY2027 สัดส่วนฮาร์ดแวร์ที่เพิ่มขึ้นอาจกดดันมาร์จิ้นต่อไป ส่วนทางเทคนิค หากราคาหลุดแนวรับ EMA 200 ที่ $167.30 อาจเปิดความเสี่ยงลงไปทดสอบกรอบล่าง Bollinger Band ใกล้ $159.88",
+               "caution":  "แรงกดดันด้านอัตรากำไรขั้นต้นคือสัญญาณเตือนสำคัญที่สุดในระยะสั้น อัตรากำไรขั้นต้นแบบ Non-GAAP ลดลงจาก 72.6% ในปีก่อนเหลือ 66.5% ในไตรมาส 2 ปีงบ 2027 และผู้บริหารคาดการณ์ไตรมาส 3 ลดลงอีกที่ 65.4%–66.4% จากต้นทุนหน่วยความจำ NAND และ enterprise SSD ที่สูงขึ้น รวมถึงสัดส่วนรายได้ฮาร์ดแวร์ที่เพิ่มขึ้น หากต้นทุนชิ้นส่วนยังสูงกว่าความสามารถในการปรับขึ้นราคา ความสามารถในการทำกำไรอาจถูกกดดันแม้รายได้โตแรง ขณะที่ทางเทคนิค RSI 14 ที่ 65.34 และราคาติดขอบบน Bollinger Band บนปริมาณการซื้อขายเบาบาง ทำให้มีโอกาสพักฐานระยะสั้น",
                "cons":  [
-                            "Non-GAAP gross margin ใน Q2 FY2027 ลดลง 610 bps YoY เหลือ 66.5% ต่ำกว่ากรอบคาดการณ์ 67%–68% จากต้นทุน NAND flash ที่กดดันมาร์จิ้นสินค้าเหลือ 52.7%",
-                            "ราคาหุ้นยังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ที่ $240.87 อยู่ 28.3% และเพิ่งถูกขายทำกำไรใกล้แนวต้าน $183.46 เมื่อวันที่ 10 ธ.ค. ลงมาปิดที่ $172.75 (-4.46%)",
-                            "มุมมองนักวิเคราะห์ต้นเดือน ธ.ค. แตกต่างกัน โดย Barclays ปรับลดเป้าลงเหลือ $180 และ Evercore ISI ลดเป้าเหลือ $250",
-                            "สัดส่วนรายได้ฝั่งฮาร์ดแวร์ที่เพิ่มเป็น 57% ใน Q2 ทำให้กำไรอ่อนไหวต่อวัฏจักรต้นทุนชิ้นส่วนและการแข่งขันกับ Pure Storage, Dell และ VAST Data มากขึ้น"
+                            "อัตรากำไรขั้นต้นแบบ Non-GAAP ในไตรมาส 2 ปีงบ 2027 ลดลงแรงเหลือ 66.5% จาก 72.6% ในปีก่อน จากต้นทุน NAND และ SSD ที่สูงขึ้น",
+                            "อัตรากำไรขั้นต้นฝั่งผลิตภัณฑ์ร่วงลงเหลือ 52.7% และกรอบคาดการณ์ไตรมาส 3 อยู่ที่ 65.4%–66.4% ซึ่งต่ำลงอีก",
+                            "ฉันทามตินักวิเคราะห์ส่วนใหญ่อยู่ที่ Neutral/Hold โดยมีราคาเป้าหมายเฉลี่ยราว $205–$206 ใกล้เคียงราคาปัจจุบัน",
+                            "ปริมาณการซื้อขายวันที่ 24 ธ.ค. อยู่ที่ 687,300 หุ้น ต่ำกว่าค่าเฉลี่ย 20 วันถึง 68% ทำให้การดีดตัวขาดแรงยืนยันจากวอลุ่ม"
                         ],
-               "fundamental":  "NetApp วางตำแหน่งเป็นชั้นจัดการข้อมูล (data layer) สำหรับ AI ระดับองค์กร โดยมีระบบปฏิบัติการ ONTAP เชื่อมโยงสตอเรจแบบ All-Flash ในองค์กรเข้ากับบริการบนคลาวด์ใหญ่ทั้ง AWS, Azure และ Google Cloud ในงบ Q2 FY2027 (ประกาศ 1 ธ.ค. 2026) รายได้พุ่ง 34.9% YoY แตะ $2.30B และ Non-GAAP EPS โต 39% เป็น $2.84 นำโดย Hybrid Cloud ที่ $2.096B (+37% YoY), All-Flash Array ที่ $1.48B (+45% YoY) และ Public Cloud ที่ $204M (+19% YoY, gross margin 86.3%) ผู้บริหารปรับเพิ่มเป้ารายได้ FY2027 เป็น $8.925B–$9.175B และ Non-GAAP EPS เป็น $11.10–$11.40 สูงกว่าฐานรายได้ FY2026 ที่ $6.93B อย่างชัดเจน แม้ต้นทุน NAND จะกดดันมาร์จิ้นระยะสั้น แต่ดีล AI กว่า 450 ดีลและการเปิดตัว Novus ยืนยันว่าคูเมืองด้านซอฟต์แวร์จัดการข้อมูลยังคงแข็งแกร่ง",
-               "headline":  "ดีมานด์สตอเรจ AI โตแรง แต่ต้นทุน NAND กดดันมาร์จิ้นและเบรกการฟื้นตัวของ NTAP",
+               "fundamental":  "NetApp จำหน่ายระบบจัดเก็บข้อมูลองค์กรและระบบปฏิบัติการ ONTAP ทั้งบนศูนย์ข้อมูลองค์กรและภายในคลาวด์ใหญ่ สร้างต้นทุนการย้ายระบบ (switching costs) ที่สูง ในปีงบ 2026 (สิ้นสุด 24 เม.ย. 2026) มีรายได้รวม $6.925 พันล้าน แบ่งเป็นผลิตภัณฑ์ 46%, บริการสนับสนุน 38%, Public Cloud 10% และบริการให้คำปรึกษา/อื่น ๆ 6% ซึ่งมีสัดส่วนรายได้ซ่อมบำรุงสูงกว่าตัวเลขประมาณการเดิมของหน้าเว็บมาก ส่วนในไตรมาส 2 ปีงบ 2027 (สิ้นสุด 30 ต.ค. 2026) รายได้โต 35% YoY แตะสถิติ $2.30 พันล้าน นำโดย Hybrid Cloud ($2.096 พันล้าน, +37% YoY), all-flash ($1.48 พันล้าน, +45% YoY) และ Public Cloud ($204 ล้าน, +19% YoY) กำไรจากการดำเนินงาน Non-GAAP ทำสถิติที่ $714 ล้าน (มาร์จิ้น 31.0%) แต่ต้นทุน NAND/SSD กดมาร์จิ้นขั้นต้นลงเหลือ 66.5% ทั้งนี้ ดีลซื้อ PEAK:AIO ช่วยเสริมแกร่งให้ ONTAP รองรับคลัสเตอร์ AI ขนาดใหญ่โดยไม่กระทบความแข็งแกร่งของรายได้ซ่อมบำรุงเดิม",
+               "headline":  "งบไตรมาส 2 ทำสถิติใหม่รับกระแส AI แต่แรงกดดันมาร์จิ้นจากต้นทุนแฟลชยังต้องจับตา",
                "news":  [
-                            "วันที่ 1 ธ.ค. 2026 NetApp รายงานงบ Q2 FY2027 ทำสถิติสูงสุดใหม่ด้วยรายได้ $2.30B (+34.9% YoY) และ Non-GAAP EPS $2.84 พร้อมปรับเพิ่มเป้ารายได้ทั้งปี FY2027 เป็น $8.925B–$9.175B",
-                            "Non-GAAP gross margin ไตรมาส Q2 FY2027 ลดลง 610 bps YoY เหลือ 66.5% (ต่ำกว่าเป้า 67%–68%) เนื่องจากราคา NAND flash และหน่วยความจำพุ่งสูงจนกดดันมาร์จิ้นสินค้าเหลือ 52.7% ส่งผลให้เกิดแรงขายหลังงบ",
-                            "วันที่ 10 พ.ย. 2026 NetApp เปิดจำหน่าย NetApp Novus อย่างเป็นทางการสำหรับโรงงาน AI ระดับกิกะวัตต์ โดยมีผู้ให้บริการคลาวด์ AI ยุโรปอย่าง Nebul เป็นลูกค้ารายแรก",
-                            "ช่วง 17 พ.ย.–4 ธ.ค. 2026 NetApp โชว์ศักยภาพ Azure NetApp Files สำหรับ Microsoft Foundry ที่งาน Microsoft Ignite และ Amazon FSx for ONTAP ที่เชื่อมบริการ AWS กว่า 50 รายการในงาน AWS re:Invent",
-                            "ช่วงปลาย พ.ย.–ต้น ธ.ค. 2026 นักวิเคราะห์ปรับเป้าราคาคละเคล้า โดย Barclays ลดเป้าเป็น $180 และ Evercore ISI ลดเป็น $250 ขณะที่ Citi เพิ่มเป็น $200 และ UBS ปรับขึ้นเป็น $180"
+                            "เมื่อวันที่ 1 ธ.ค. 2026 NetApp รายงานผลประกอบการไตรมาส 2 ปีงบ 2027 (สิ้นสุด 30 ต.ค.) รายได้รวม $2.30 พันล้าน (+35% YoY) และกำไรต่อหุ้น Non-GAAP ที่ $2.84 (+39% YoY) สูงกว่าคาดการณ์จากยอดขาย all-flash ที่ทำสถิติ $1.48 พันล้าน (+45% YoY) และ billings $2.29 พันล้าน (+39% YoY)",
+                            "ผู้บริหารปรับเพิ่มคาดการณ์รายได้ทั้งปีงบ 2027 ขึ้นเกือบ $1 พันล้านที่ค่ากลางเป็น $8.925B–$9.175B และกำไรต่อหุ้น Non-GAAP เป็น $11.10–$11.40 พร้อมให้กรอบไตรมาส 3 รายได้ $2.25B–$2.40B และอัตรากำไรขั้นต้น Non-GAAP ที่ 65.4%–66.4%",
+                            "อัตรากำไรขั้นต้น Non-GAAP ลดลงเหลือ 66.5% จาก 72.6% ในปีก่อน (ฝั่งผลิตภัณฑ์อยู่ที่ 52.7%) เนื่องจากต้นทุน NAND และ enterprise SSD ที่ปรับตัวสูงขึ้น รวมถึงสัดส่วนรายได้ฮาร์ดแวร์ที่มากขึ้น",
+                            "เมื่อวันที่ 2 พ.ย. 2026 NetApp ปิดดีลเข้าซื้อ PEAK:AIO เพื่อนำเทคโนโลยีแยกส่วน metadata และ parallel file system มาผสานใน NetApp Novus ซึ่งในเดือนเดียวกัน Nebul ผู้ให้บริการคลาวด์ AI ในยุโรปได้เลือกใช้ Novus สำหรับโครงสร้างพื้นฐาน Sovereign AI",
+                            "ช่วงต้นเดือน ธ.ค. 2026 Zacks ปรับคำแนะนำ NTAP ขึ้นเป็น Strong-Buy ขณะที่ UBS ขยับราคาเป้าหมายจาก $171 เป็น $180 (Hold/Neutral) ด้าน Barclays และ Wedbush คงมุมมอง Equal-Weight/Hold แถว $180–$219 ทำให้ค่าเฉลี่ยฉันทามติอยู่ราว $205–$206"
                         ],
-               "opportunity":  "NetApp กำลังต่อยอดฐานลูกค้า ONTAP เดิมสู่โครงสร้างพื้นฐานข้อมูลสำหรับ AI โดยปิดดีล AI และ data lake ได้ราว 450 ดีลใน Q2 FY2027 และขยายสู่ตลาด neocloud ผ่าน NetApp Novus จุดแข็งคือ ONTAP ทำงานแบบเนทีฟบน AWS, Azure และ Google Cloud ทำให้องค์กรเชื่อมข้อมูลกับโมเดล AI ได้โดยไม่ต้องคัดลอกข้อมูลซ้ำซ้อน หากราคา NAND flash เริ่มทรงตัวและการปรับขึ้นราคาสะท้อนเข้าสู่รายได้ อัตรากำไรขั้นต้นมีโอกาสฟื้นตัวควบคู่กับฐานรายได้ FY2027 ที่ขยายสู่ระดับ ~$9.05B",
-               "opportunityCheck":  "คะแนนด้านสัดส่วนรายได้จาก AI บนหน้าเพจดูต่ำเกินไปและควรปรับขึ้น เพราะรายได้ Q2 FY2027 เร่งตัวถึง 34.9% YoY แตะ $2.30B พร้อมดีล AI ราว 450 ดีล ยอด All-Flash โต 45% และเป้ารายได้ FY2027 ถูกปรับขึ้นสู่ ~$9.05B ส่วนด้าน optionality ควรขยับขึ้นเล็กน้อยหลัง NetApp Novus เริ่มเปิดตลาด AI factory กับ Nebul ขณะที่คะแนนด้านคอขวดและอำนาจตั้งราคาที่อยู่ในระดับต่ำนั้นเหมาะสมแล้ว สะท้อนจากมาร์จิ้นสินค้าที่ลดลงเหลือ 52.7% เมื่อต้นทุน NAND พุ่งเร็วกว่าการขึ้นราคาของบริษัท",
+               "opportunity":  "รอบการอัปเกรดโครงสร้างพื้นฐาน AI ขององค์กรดูเหมือนจะแรงกว่าที่ตลาดเคยประเมิน การปรับเพิ่มคาดการณ์รายได้ปีงบ 2027 ขึ้นเกือบ $1 พันล้านสู่ระดับ $8.925B–$9.175B สะท้อนความชัดเจนของอุปสงค์หลายไตรมาส ทั้งจากการเปลี่ยนผ่านสู่ all-flash และท่อข้อมูล AI ในระยะยาว การผสาน PEAK:AIO เข้ากับ NetApp Novus เปิดโอกาสสู่ตลาด AI factory ระดับ zettabyte และผู้ให้บริการคลาวด์เฉพาะทางอย่าง Nebul ขณะที่ฐานลูกค้า ONTAP เดิมจะช่วยต่อยอดรายได้ซ่อมบำรุงที่มีมาร์จิ้นสูงอย่างสม่ำเสมอเมื่อรอบการส่งมอบฮาร์ดแวร์เข้าสู่ภาวะปกติ",
+               "opportunityCheck":  "คะแนนย่อยบนหน้าเว็บดูระมัดระวังเกินไปเล็กน้อยในด้านสัดส่วนรายได้จาก AI และโอกาสต่อยอด (optionality) หลังรายได้ไตรมาส 2 ปีงบ 2027 โต 35% YoY ยอดขาย all-flash พุ่ง 45% และบริษัทปรับเพิ่มคาดการณ์รายได้ทั้งปีขึ้นเกือบ $1 พันล้าน แสดงว่าดีมานด์ AI สร้างรายได้จริงได้เร็วกว่าที่ประเมิน จึงควรขยับคะแนนด้านสัดส่วนรายได้ AI ขึ้น และเพิ่มคะแนน optionality เล็กน้อยจากดีล PEAK:AIO และการเปิดตัว NetApp Novus กับ Nebul อย่างไรก็ตาม ด้านอำนาจกำหนดราคา (bottleneck) ยังควรอยู่ในระดับต่ำต่อไป เพราะต้นทุน NAND/SSD กดมาร์จิ้นขั้นต้นลงเหลือ 66.5% สะท้อนว่าบริษัทยังไม่สามารถส่งผ่านต้นทุนได้เต็มที่",
                "pros":  [
-                            "รายได้ Q2 FY2027 ทำสถิติสูงสุดที่ $2.30B (+34.9% YoY) เมื่อวันที่ 1 ธ.ค. 2026 พร้อมปรับเพิ่มเป้ารายได้ FY2027 เป็น $8.925B–$9.175B และ Non-GAAP EPS เป็น $11.10–$11.40",
-                            "ยอดขาย All-Flash Array พุ่ง 45% YoY แตะ $1.48B ควบคู่กับการปิดดีล AI และปรับปรุง data lake ราว 450 ดีลในไตรมาสเดียว",
-                            "รายได้ Public Cloud โต 19% YoY เป็น $204M ด้วยอัตรากำไรขั้นต้นสูงราว 86.3% จากบริการ ONTAP บน AWS, Azure และ Google Cloud",
-                            "การเปิดจำหน่าย NetApp Novus วันที่ 10 พ.ย. 2026 โดยมี Nebul เป็นลูกค้ารายแรก ช่วยเปิดตลาดโรงงาน AI ขนาดใหญ่ระดับกิกะวัตต์"
+                            "รายได้ไตรมาส 2 ปีงบ 2027 ทำสถิติ $2.30 พันล้าน (+35% YoY) และกำไรต่อหุ้น Non-GAAP $2.84 สูงกว่าคาดราว $0.23",
+                            "ปรับเพิ่มคาดการณ์รายได้ทั้งปีงบ 2027 เป็น $8.925B–$9.175B (สูงกว่าค่ากลางเดิมเกือบ $1 พันล้าน) และ EPS Non-GAAP เป็น $11.10–$11.40",
+                            "รายได้ระบบ all-flash พุ่ง 45% YoY แตะ $1.48 พันล้าน ขณะที่ Public Cloud โต 19% YoY อยู่ที่ $204 ล้าน",
+                            "ปิดดีลซื้อ PEAK:AIO เมื่อวันที่ 2 พ.ย. 2026 และเปิดตัว NetApp Novus ขยายตลาดสู่ AI cloud ขนาดใหญ่ร่วมกับ Nebul"
                         ],
                "risks":  [
-                             "ต้นทุน NAND flash และ DRAM ที่สูงยืดเยื้ออาจกดดันอัตรากำไรขั้นต้นสินค้าให้ต่ำกว่า 52.7% หากการปรับขึ้นราคาช้ากว่าต้นทุน",
-                             "การแข่งขันรุนแรงในตลาดสตอเรจความเร็วสูงสำหรับ AI จาก Pure Storage, Dell Technologies, VAST Data และบริการสตอเรจของคลาวด์ยักษ์ใหญ่เอง",
-                             "ความเสี่ยงที่งบไอทีองค์กรชะลอตัวหรือการนำโครงการ AI จากขั้นทดลองสู่การใช้งานจริงล่าช้า หลังยอดสั่งซื้อเร่งตัวแรงใน FY2027",
-                             "สัดส่วนรายได้ฮาร์ดแวร์ที่สูงขึ้นเป็น 57% ใน Q2 ทำให้อัตรากำไรผันผวนง่ายกว่ารายได้ประจำจากบริการดูแลและคลาวด์ซอฟต์แวร์"
+                             "ราคาหน่วยความจำ NAND flash และ enterprise SSD ที่อาจทรงตัวสูงต่อเนื่องและกดดันอัตรากำไรขั้นต้นเพิ่มเติม",
+                             "ความเสี่ยงที่องค์กรชะลอกงบไอที หรือเปลี่ยนโครงการทดลอง AI มาเป็นระบบจัดเก็บข้อมูลจริงช้ากว่าที่คาด",
+                             "การแข่งขันรุนแรงในตลาด all-flash และ AI storage จาก Pure Storage, Dell, VAST Data รวมถึงผู้ให้บริการคลาวด์รายใหญ่",
+                             "ความเสี่ยงของวัฏจักรฮาร์ดแวร์ชะลอตัวหลังจากรอบการอัปเกรดโครงสร้างพื้นฐาน AI ผ่านจุดสูงสุด"
                          ],
-               "summary":  "NetApp (NASDAQ:NTAP) ปิดที่ $172.75 เมื่อวันที่ 10 ธ.ค. 2026 ลดลง 4.46% ในวันเดียว และยังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ที่ $240.87 อยู่ 28.3% แม้บริษัทจะประกาศงบ Q2 FY2027 เมื่อ 1 ธ.ค. 2026 ทำสถิติสูงสุดใหม่ด้วยรายได้ $2.30B (+34.9% YoY) ปิดดีล AI ราว 450 ดีล และปรับเพิ่มเป้ารายได้ FY2027 เป็น $8.925B–$9.175B แต่ Non-GAAP gross margin ที่ลดลงเหลือ 66.5% จากต้นทุน NAND ยังกดดันราคาให้ติดใต้เส้น EMA 50 และ 100 โดยมีแนวรับระยะยาวที่ $167.30",
-               "technical":  "ณ วันที่ 10 ธ.ค. 2026 หุ้น NTAP ปิดที่ $172.75 (-4.46% ในวันเดียว) อยู่ในภาพเทคนิคเป็นกลาง (neutral) ด้านแนวโน้ม เส้น EMA (เส้นค่าเฉลี่ยเคลื่อนที่ที่ให้น้ำหนักราคาล่าสุด) ยังเรียงตัวเชิงบวกในระยะยาว โดย EMA 50 ($184.69) อยู่เหนือ EMA 100 ($182.90) และ EMA 200 ($167.30) แต่ราคาปัจจุบันหลุดต่ำกว่าทั้ง EMA 50 และ EMA 100 ทำให้โซน $182.90–$185.83 กลายเป็นแนวต้านสำคัญ ส่วน EMA 200 ที่ $167.30 ทำหน้าที่เป็นแนวรับหลักระยะยาว ด้านโมเมนตัม MACD (12/26/9 — ตัววัดแรงส่งของแนวโน้ม) อยู่ที่ -4.25 แม้ยังติดลบแต่อยู่เหนือเส้น signal ที่ -6.31 ให้ค่า histogram บวก +2.06 สะท้อนแรงฟื้นตัวระยะสั้นที่ยังเปราะบาง ขณะที่ RSI 14 (ดัชนีวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 46.12 ในโซนกลาง ด้านความผันผวนตาม Bollinger Bands (20/2 — กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาไม่ผ่านแนวต้านกรอบบน $185.83 (สูงสุดระหว่างวัน $183.46) และย่อลงมาชิดเส้นกลางที่ $172.86 โดยมีแนวรับกรอบล่างที่ $159.88 ราคาอยู่กึ่งกลางกรอบ 52 สัปดาห์ ($93.69–$240.87) ที่ระดับ 53.7% และวอลุ่ม 1.91 ล้านหุ้นต่ำกว่าค่าเฉลี่ย 20 วัน (2.17 ล้านหุ้น) ราว 11.8% บ่งชี้ว่ายังไม่ใช่แรงเทขายตื่นตระหนก"
+               "summary":  "หุ้น NetApp ปิดวันที่ 24 ธ.ค. 2026 ที่ $206.18 หลังประกาศงบไตรมาส 2 ปีงบ 2027 เมื่อวันที่ 1 ธ.ค. ทำสถิติสูงสุดใหม่ รายได้พุ่ง 35% YoY แตะ $2.30 พันล้าน กำไรต่อหุ้น Non-GAAP อยู่ที่ $2.84 (+39% YoY) พร้อมปรับเพิ่มคาดการณ์รายได้ทั้งปีขึ้นเกือบ $1 พันล้านเป็น $8.925B–$9.175B ดีมานด์ all-flash (+45% YoY) และดีลซื้อ PEAK:AIO ช่วยเสริมแกร่งบทบาท data layer สำหรับ AI แต่ต้นทุน NAND/SSD ที่สูงขึ้นกดอัตรากำไรขั้นต้น Non-GAAP ลงเหลือ 66.5% (จาก 72.6% ปีก่อน) ภาพเทคนิคยังเป็นขาขึ้น แต่วอลุ่มเบาบางช่วงวันหยุดและแนวต้านใกล้ขอบบน Bollinger Band อาจจำกัดแรงไปต่อในระยะสั้น",
+               "technical":  "ณ วันที่ 24 ธ.ค. 2026 NTAP อยู่ในแนวโน้มขาขึ้นชัดเจน ราคาปิดที่ $206.18 (+1.65%) อยู่สูงกว่าเส้นค่าเฉลี่ยเคลื่อนที่ EMA (เส้นเฉลี่ยราคาที่ให้น้ำหนักข้อมูลล่าสุดมากกว่า) ทั้ง 3 เส้น ได้แก่ EMA 50 ที่ $186.11, EMA 100 ที่ $183.85 และ EMA 200 ที่ $169.18 โดยเรียงตัวแบบกระทิง ด้านโมเมนตัม MACD 12/26/9 (อินดิเคเตอร์วัดทิศทางและแรงส่งของแนวโน้ม) อยู่ที่ 5.3 สูงกว่าเส้น signal ที่ 0.7 ให้ค่า histogram +4.6 สอดคล้องกับ RSI 14 (มาตรวัดแรงซื้อขาย 0–100; เกิน 70 คือซื้อมากเกินไป) ที่ 65.34 สะท้อนแรงส่งแข็งแกร่งแต่ยังไม่เข้าเขตซื้อมากเกินไป อย่างไรก็ดี ราคาจ่อขอบบน Bollinger Band (กรอบความผันผวน 20 วัน) ที่ $207.10 (เส้นกลาง $180.60, ขอบล่าง $154.10) และอยู่ที่ราว 76% ของกรอบ 52 สัปดาห์ ($93.69–$240.87) บ่งชี้ว่าระยะสั้นเริ่มตึงตัว แนวรับสำคัญอยู่แถว $186–$180 ส่วนแนวต้านอยู่ที่ $207–$208 และจุดสูงสุดเดิม $240.87 ขณะที่วอลุ่ม 687,300 หุ้นต่ำกว่าค่าเฉลี่ย 20 วัน (2,134,875 หุ้น) มาก ซึ่งน่าจะเป็นผลจากช่วงก่อนคริสต์มาส ทำให้การดีดตัวรอบนี้ยังขาดแรงยืนยันจากปริมาณการซื้อขาย"
            },
     "sources":  [
                     {
                         "date":  "2026-12-01",
                         "publisher":  "NetApp Investor Relations",
                         "title":  "NetApp Reports Second Quarter of Fiscal Year 2027 Results",
-                        "url":  "https://investors.netapp.com"
-                    },
-                    {
-                        "date":  "2026-12-01",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "NetApp, Inc. Form 10-Q and Form 8-K Filings (Q2 FY2027)",
-                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0001002047"
-                    },
-                    {
-                        "date":  "2026-06-05",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "NetApp, Inc. Form 10-K Annual Report for Fiscal Year 2026",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1002047/000119312526259683/0001193125-26-259683-index.htm"
+                        "url":  "https://investors.netapp.com/"
                     },
                     {
                         "date":  "2026-12-01",
                         "publisher":  "Business Wire",
-                        "title":  "NetApp Reports Second Quarter of Fiscal Year 2027 Results",
-                        "url":  "https://www.businesswire.com"
+                        "title":  "NetApp Q2 Fiscal Year 2027 Earnings Release",
+                        "url":  "https://www.businesswire.com/"
                     },
                     {
-                        "date":  "2026-12-01",
-                        "publisher":  "NetApp Investor Relations",
-                        "title":  "NetApp Events and Presentations (Q2 FY2027 Webcast)",
-                        "url":  "https://investors.netapp.com/events-and-presentations/default.aspx"
+                        "date":  "2026-11-02",
+                        "publisher":  "NetApp Newsroom",
+                        "title":  "NetApp Completes Acquisition of PEAK:AIO and Launches NetApp Novus",
+                        "url":  "https://www.netapp.com/"
+                    },
+                    {
+                        "date":  "2026-06-01",
+                        "publisher":  "U.S. SEC",
+                        "title":  "NetApp Inc. Form 10-K (Fiscal Year Ended April 24, 2026)",
+                        "url":  "https://www.sec.gov/"
+                    },
+                    {
+                        "date":  "2026-12-02",
+                        "publisher":  "Nasdaq",
+                        "title":  "NetApp Q2 FY27 Earnings Beat, Gross Margin and Q3 FY27 Guidance Coverage",
+                        "url":  "https://www.nasdaq.com/"
+                    },
+                    {
+                        "date":  "2026-12-02",
+                        "publisher":  "Investing.com",
+                        "title":  "NetApp Analyst Ratings and Post-Earnings Commentary (December 2026)",
+                        "url":  "https://www.investing.com/"
                     }
                 ],
     "revenueMix":  {
@@ -750,29 +758,29 @@
                        "segments":  [
                                         {
                                             "ai":  "partly",
-                                            "name":  "Hybrid Cloud — Product (Storage Systems \u0026 Software)",
-                                            "name_th":  "ไฮบริดคลาวด์ — สินค้า (ระบบจัดเก็บข้อมูลและซอฟต์แวร์)",
+                                            "name":  "Product (all-flash \u0026 hybrid storage)",
+                                            "name_th":  "ผลิตภัณฑ์ฮาร์ดแวร์และระบบจัดเก็บข้อมูล (All-flash และ Hybrid)",
                                             "pct":  46
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Hybrid Cloud — Support",
-                                            "name_th":  "ไฮบริดคลาวด์ — บริการดูแลและบำรุงรักษา",
+                                            "name":  "Support services",
+                                            "name_th":  "บริการสนับสนุนและบำรุงรักษา (Support)",
                                             "pct":  38
                                         },
                                         {
                                             "ai":  "partly",
-                                            "name":  "Public Cloud",
-                                            "name_th":  "พับลิกคลาวด์",
+                                            "name":  "Public cloud services",
+                                            "name_th":  "บริการคลาวด์สาธารณะ (Public Cloud)",
                                             "pct":  10
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Hybrid Cloud — Professional \u0026 Other Services",
-                                            "name_th":  "ไฮบริดคลาวด์ — บริการให้คำปรึกษาและบริการอื่น",
+                                            "name":  "Professional \u0026 other services",
+                                            "name_th":  "บริการให้คำปรึกษาและบริการอื่น ๆ",
                                             "pct":  6
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/1002047/000119312526259683/0001193125-26-259683-index.htm"
+                       "source":  "https://investors.netapp.com/"
                    }
 }

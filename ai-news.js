@@ -2,742 +2,675 @@
 window.AI_NEWS = {"L1":{
     "layer":  1,
     "name":  "Power \u0026 Physical Infrastructure",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
-    "generatedAt":  "2026-12-14T07:25:06Z",
+    "generatedAt":  "2026-12-25T19:30:04Z",
     "period":  [
-                   "2026-11-30",
-                   "2026-12-14"
+                   "2026-12-12",
+                   "2026-12-26"
                ],
     "costUsd":  null,
-    "durationSec":  257,
+    "durationSec":  83,
     "tokens":  null,
     "brief":  {
-                  "en":  "M\u0026A and portfolio reshaping dominated AI power and cooling infrastructure over the past two weeks, led by Samsung\u0027s $14.5 billion cash buyout of Modexus Solutions, onsemi\u0027s $600 million Ferric closing, and Dana shareholder approval of Eaton\u0027s Mobility spin-merger. Underlying equipment demand remained robust—highlighted by GE Vernova\u0027s $250 billion+ 2027 backlog target, Vertiv\u0027s UAE expansion, and a 4.3 GW SpaceX fuel-cell permit listing Bloom Energy—even as financing pauses at Nscale\u0027s West Virginia AI campus and NuScale\u0027s Romania SMR cancellation underscored project execution risks. Meanwhile, PJM\u0027s 2029/2030 capacity auction opened amid tight power supply and rising scrutiny over data-center grid costs.",
-                  "th":  "ช่วง 2 สัปดาห์ที่ผ่านมา กลุ่มโครงสร้างพื้นฐานพลังงานและระบบระบายความร้อน AI เด่นด้วยดีล M\u0026A และการปรับพอร์ตครั้งใหญ่ นำโดย Samsung ซื้อกิจการ Modexus Solutions มูลค่า $14.5 billion, onsemi ปิดดีลซื้อ Ferric มูลค่า $600 million และผู้ถือหุ้น Dana อนุมัติควบรวมธุรกิจ Mobility ของ Eaton ด้านความต้องการอุปกรณ์ยังแข็งแกร่ง เห็นได้จาก GE Vernova ตั้งเป้ายอด backlog ปี 2027 ทะลุ $250 billion, Vertiv ขยายโรงงานใน UAE และใบอนุญาตของ SpaceX ที่ระบุใช้ fuel cell ของ Bloom Energy สูงสุด 4.3 GW อย่างไรก็ตาม การหยุดก่อสร้างชั่วคราวของศูนย์ข้อมูล Nscale ที่กระทบคำสั่งซื้อของ Caterpillar และการยกเลิกโครงการ SMR ในโรมาเนียของ NuScale ตอกย้ำความเสี่ยงด้านการเงินและการดำเนินโครงการ ขณะที่การประมูลกำลังผลิต PJM รอบปี 2029/2030 เริ่มขึ้นท่ามกลางภาวะไฟฟ้าตึงตัวและแรงกดดันด้านต้นทุนค่าไฟ"
+                  "en":  "Power scarcity and data-center dealmaking dominated late December, led by PJM\u0027s 2029/2030 capacity auction clearing at the $337.83/MW-day cap with a 16.3 GW shortfall and Vistra\u0027s 20-year, 1,872 MW Beaver Valley nuclear PPA plus 960 MW SMR partnership with Amazon and X-energy. On the equipment and thermal side, Trane Technologies agreed to buy Baltimore Aircoil for $6.75 billion, Eaton launched its UL-certified NeoCore solid-state transformer for 800V DC AI racks, and a DOE proposed grid-security rule exempted on-site backup generators, lifting overhang for Generac. Meanwhile, capital returns accelerated at GE Vernova, Cummins, and BWX Technologies, even as a natural-gas pipeline delay at Oracle\u0027s Project Jupiter slowed Bloom Energy\u0027s near-term ramp and a securities lawsuit hit Caterpillar.",
+                  "th":  "ปัญหาไฟฟ้าขาดแคลนและดีลจัดหาพลังงานสำหรับดาต้าเซ็นเตอร์เป็นธีมหลักของช่วงปลายเดือนธันวาคม นำโดยผลการประมูลกำลังการผลิต PJM ปี 2029/2030 ที่ชนเพดานราคา $337.83/MW-day พร้อมส่วนขาด 16.3 GW และข้อตกลง PPA นิวเคลียร์ 20 ปี ขนาด 1,872 MW ของ Vistra ที่โรงไฟฟ้า Beaver Valley ควบคู่กับการร่วมพัฒนา SMR ขนาด 960 MW กับ Amazon และ X-energy ด้านอุปกรณ์ไฟฟ้าและระบบระบายความร้อน Trane Technologies ตกลงซื้อ Baltimore Aircoil มูลค่า $6.75 billion, Eaton เปิดตัวหม้อแปลงโซลิดสเตต NeoCore ที่ผ่านมาตรฐาน UL สำหรับสถาปัตยกรรม AI แบบ 800V DC และร่างกฎความมั่นคงโครงข่ายไฟฟ้าของ DOE ยกเว้นเครื่องกำเนิดไฟฟ้าสำรองหน้างานซึ่งช่วยคลายความกังวลต่อ Generac ขณะเดียวกัน GE Vernova, Cummins และ BWX Technologies ประกาศเพิ่มผลตอบแทนผู้ถือหุ้น ส่วน Bloom Energy เผชิญความล่าช้าจากท่อส่งก๊าซในโครงการ Project Jupiter ของ Oracle และ Caterpillar ถูกยื่นฟ้องคดีหลักทรัพย์แบบกลุ่ม"
               },
     "themes":  {
                    "en":  [
-                              "Cooling \u0026 Power M\u0026A",
-                              "Off-Grid \u0026 Gas Generation",
-                              "PJM Capacity \u0026 Grid Crunch",
-                              "AI Project Financing Risks"
+                              "PJM Capacity Crunch",
+                              "Nuclear-AI Power Deals",
+                              "Data-Center Equipment \u0026 Cooling",
+                              "Grid \u0026 Permit Bottlenecks"
                           ],
                    "th":  [
-                              "ดีล M\u0026A พลังงานและระบายความร้อน",
-                              "ไฟฟ้าหน้างานและกังหันก๊าซ",
-                              "ภาวะตึงตัวของโครงข่ายและตลาด PJM",
-                              "ความเสี่ยงด้านเงินทุนโครงการ AI"
+                              "ภาวะไฟฟ้าตึงตัวใน PJM",
+                              "ดีลนิวเคลียร์ป้อน AI",
+                              "อุปกรณ์ไฟฟ้าและระบบความเย็น",
+                              "คอขวดโครงข่ายและใบอนุญาต"
                           ]
                },
     "items":  [
                   {
-                      "date":  "2026-12-09",
+                      "date":  "2026-12-21",
                       "impact":  "positive",
-                      "publisher":  "Samsung Newsroom",
+                      "publisher":  "PR Newswire",
                       "tickers":  [
-                                      "MOD"
+                                      "VST"
                                   ],
-                      "title_en":  "Samsung agrees to acquire Modexus Solutions for $14.5 billion in cash",
-                      "title_th":  "Samsung ตกลงซื้อกิจการ Modexus Solutions ด้วยเงินสด $14.5 billion",
-                      "url":  "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
-                      "why_en":  "The $267.35-per-share buyout values AI data-center cooling capacity at a record premium and marks South Korea\u0027s largest-ever foreign acquisition.",
-                      "why_th":  "การเข้าซื้อกิจการที่ราคา $267.35 ต่อหุ้นสะท้อนมูลค่าระดับสูงของธุรกิจระบบระบายความร้อนศูนย์ข้อมูล AI และเป็นดีลซื้อกิจการต่างประเทศขนาดใหญ่ที่สุดของเกาหลีใต้"
+                      "title_en":  "Vistra signs 1,872 MW nuclear PPA and 960 MW SMR deal with Amazon",
+                      "title_th":  "Vistra เซ็น PPA นิวเคลียร์ 1,872 MW และร่วมพัฒนา SMR 960 MW กับ Amazon",
+                      "url":  "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html",
+                      "why_en":  "Amazon committed to a 20-year PPA for 1,872 MW from Vistra\u0027s Beaver Valley nuclear plant starting in 2027 and co-funds a 960 MW Xe-100 SMR evaluation with X-energy, locking in long-term AI baseload revenue.",
+                      "why_th":  "Amazon ตกลงซื้อไฟฟ้านิวเคลียร์ระยะยาว 20 ปี ขนาด 1,872 MW จากโรงไฟฟ้า Beaver Valley เริ่มปี 2027 พร้อมร่วมลงทุนศึกษาโครงการ SMR ขนาด 960 MW ร่วมกับ X-energy ช่วยล็อกรายได้ไฟฟ้าฐานสำหรับ AI ในระยะยาว"
                   },
                   {
-                      "date":  "2026-12-10",
-                      "impact":  "negative",
-                      "publisher":  "TechCrunch",
-                      "tickers":  [
-                                      "CAT"
-                                  ],
-                      "title_en":  "Nscale pauses West Virginia AI campus tied to Caterpillar generator order",
-                      "title_th":  "Nscale ระงับการก่อสร้างศูนย์ข้อมูล AI ใน West Virginia ชั่วคราว กระทบคำสั่งซื้อเครื่องปั่นไฟ Caterpillar",
-                      "url":  "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-                      "why_en":  "Financing delays halted construction at the Monarch Compute Campus, clouding near-term delivery timing on Caterpillar\u0027s estimated $1.2B–$1.4B natural-gas generator order.",
-                      "why_th":  "ความล่าช้าด้านการจัดหาเงินทุนทำให้โครงการ Monarch Compute Campus ต้องหยุดก่อสร้างชั่วคราว ส่งผลให้กำหนดการส่งมอบเครื่องปั่นไฟก๊าซธรรมชาติของ Caterpillar มูลค่าราว $1.2B–$1.4B มีความไม่แน่นอนในระยะสั้น"
-                  },
-                  {
-                      "date":  "2026-12-01",
+                      "date":  "2026-12-22",
                       "impact":  "positive",
-                      "publisher":  "Quartz",
-                      "tickers":  [
-                                      "BE"
-                                  ],
-                      "title_en":  "SpaceX Texas permit lists up to 4.3 GW of Bloom Energy fuel cells",
-                      "title_th":  "เอกสารขออนุญาตของ SpaceX ใน Texas ระบุแผนใช้ fuel cell ของ Bloom Energy สูงสุด 4.3 GW",
-                      "url":  "https://qz.com/spacex-bloom-energy-texas-ai-data-center-permit-4-3-gw-2059343",
-                      "why_en":  "Although no binding contract is announced, the Starbase AI campus filing highlights massive off-grid demand for Bloom\u0027s on-site fuel cells to bypass multi-year grid queues.",
-                      "why_th":  "แม้ยังไม่มีการประกาศสัญญาผูกพันอย่างเป็นทางการ แต่เอกสารโครงการศูนย์ข้อมูล AI ที่ Starbase สะท้อนความต้องการใช้ fuel cell ผลิตไฟเองหน้างานของ Bloom Energy เพื่อเลี่ยงคิวเชื่อมต่อสายส่งที่ยาวนานหลายปี"
-                  },
-                  {
-                      "date":  "2026-12-03",
-                      "impact":  "positive",
-                      "publisher":  "GE Vernova",
-                      "tickers":  [
-                                      "GEV"
-                                  ],
-                      "title_en":  "GE Vernova projects order backlog reaching at least $250 billion by 2027",
-                      "title_th":  "GE Vernova คาดยอดคำสั่งซื้อคงค้างแตะอย่างน้อย $250 billion ภายในสิ้นปี 2027",
-                      "url":  "https://www.gevernova.com/investors/events",
-                      "why_en":  "CEO Scott Strazik\u0027s target—up from over $200 billion exiting 2026—underscores multi-year revenue visibility in gas turbines and grid equipment driven by AI electrification.",
-                      "why_th":  "เป้าหมายของซีอีโอ Scott Strazik ที่เพิ่มขึ้นจากกว่า $200 billion ณ สิ้นปี 2026 ตอกย้ำความชัดเจนของรายได้ระยะยาวในธุรกิจกังหันก๊าซและอุปกรณ์โครงข่ายไฟฟ้าจากกระแส AI"
-                  },
-                  {
-                      "date":  "2026-12-09",
-                      "impact":  "mixed",
-                      "publisher":  "PJM Inside Lines",
+                      "publisher":  "PR Newswire",
                       "tickers":  [
                                       "CEG",
                                       "VST",
                                       "TLN",
                                       "NRG"
                                   ],
-                      "title_en":  "PJM opens 2029/2030 capacity auction amid tight AI data-center power supply",
-                      "title_th":  "PJM เปิดประมูลกำลังผลิตไฟฟ้ารอบปี 2029/2030 ท่ามกลางภาวะไฟฟ้าศูนย์ข้อมูล AI ตึงตัว",
-                      "url":  "https://insidelines.pjm.com/pjm-capacity-auction-for-2029-2030-delivery-year-opens/",
-                      "why_en":  "Tight reserve margins support strong capacity revenues for PJM generators, though price caps and ratepayer scrutiny could cap upside when results post December 22.",
-                      "why_th":  "กำลังผลิตสำรองที่ตึงตัวช่วยหนุนรายได้ค่าความพร้อมจ่ายของผู้ผลิตไฟฟ้าในตลาด PJM แต่เพดานราคาและแรงกดดันเรื่องค่าไฟประชาชนอาจจำกัดอัพไซด์เมื่อประกาศผลวันที่ 22 ธันวาคม"
+                      "title_en":  "PJM 2029/2030 capacity auction hits $337.83 cap with 16.3 GW shortfall",
+                      "title_th":  "การประมูลกำลังผลิต PJM ปี 2029/2030 ชนเพดาน $337.83 ขาดดุล 16.3 GW",
+                      "url":  "https://www.prnewswire.com/news-releases/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply-302339195.html",
+                      "why_en":  "Clearing at the $337.83/MW-day cap with a 16,313 MW deficit locks in multi-billion-dollar capacity revenue for CEG (18,625 MW), VST (12,529 MW), TLN (7,827 MW, ~$965M), and NRG (6,203 MW).",
+                      "why_th":  "ราคาปิดประมูลที่เพดาน $337.83/MW-day และส่วนขาดกำลังผลิต 16,313 MW ช่วยล็อกรายได้ค่าความพร้อมจ่ายก้อนใหญ่ให้ CEG (18,625 MW), VST (12,529 MW), TLN (7,827 MW หรือราว $965M) และ NRG (6,203 MW)"
                   },
                   {
-                      "date":  "2026-12-10",
-                      "impact":  "negative",
-                      "publisher":  "NuScale Power",
+                      "date":  "2026-12-17",
+                      "impact":  "mixed",
+                      "publisher":  "FERC",
                       "tickers":  [
-                                      "SMR"
+                                      "CEG",
+                                      "VST",
+                                      "TLN",
+                                      "NRG"
                                   ],
-                      "title_en":  "Romania\u0027s Nuclearelectrica ends collaboration on NuScale\u0027s Doicești SMR project",
-                      "title_th":  "Nuclearelectrica ของโรมาเนียยุติความร่วมมือโครงการโรงไฟฟ้านิวเคลียร์ SMR Doicești ของ NuScale",
-                      "url":  "https://www.nuscalepower.com/en/news/press-releases/2026/nuscale-power-comments-on-doicesti-smr-project-status",
-                      "why_en":  "Losing its flagship European commercial deployment removes a major near-term licensing and engineering revenue milestone for NuScale\u0027s small modular reactor rollout.",
-                      "why_th":  "การสูญเสียโครงการเชิงพาณิชย์เรือธงในยุโรปทำให้ NuScale พลาดหมุดหมายสำคัญด้านรายได้ค่าออกแบบและใบอนุญาตสำหรับการนำเตาปฏิกรณ์ SMR สู่การใช้งานจริงในระยะใกล้"
+                      "title_en":  "FERC upholds PJM co-location framework, defers grid reliance charge",
+                      "title_th":  "FERC คงกรอบกติกา co-location ใน PJM และเลื่อนเก็บค่าธรรมเนียมพึ่งพาโครงข่าย",
+                      "url":  "https://www.ferc.gov/media/e-1-el25-49-003",
+                      "why_en":  "FERC kept its 50 MW behind-the-meter netting cap while declining to impose a separate Grid Reliance Charge for now, giving clearer rules for nuclear-data-center deals with unresolved fee risks.",
+                      "why_th":  "FERC คงเพดานการหักลบกำลังผลิตหลังมิเตอร์ที่ 50 MW แต่ยังไม่เก็บค่าธรรมเนียม Grid Reliance Charge แยกต่างหาก ทำให้กติกาดีลนิวเคลียร์กับดาต้าเซ็นเตอร์ชัดขึ้น แม้ประเด็นค่าใช้จ่ายในอนาคตยังไม่ยุติ"
                   },
                   {
-                      "date":  "2026-12-07",
+                      "date":  "2026-12-21",
                       "impact":  "positive",
-                      "publisher":  "SEC",
+                      "publisher":  "Trane Technologies",
                       "tickers":  [
-                                      "ON"
+                                      "TT"
                                   ],
-                      "title_en":  "onsemi closes $600 million acquisition of AI power chipmaker Ferric",
-                      "title_th":  "onsemi ปิดดีลซื้อกิจการ Ferric ผู้พัฒนาชิปจัดการพลังงาน AI มูลค่า $600 million",
-                      "url":  "https://www.sec.gov/Archives/edgar/data/1097864/000114036126047209/0001140361-26-047209-index.htm",
-                      "why_en":  "Adding Ferric\u0027s integrated voltage regulators strengthens onsemi\u0027s AI server power portfolio as management targets doubling AI data-center revenue in 2027.",
-                      "why_th":  "การได้เทคโนโลยี integrated voltage regulator ของ Ferric ช่วยเสริมความแข็งแกร่งให้พอร์ตชิปจ่ายไฟสำหรับเซิร์ฟเวอร์ AI ขณะที่ผู้บริหารตั้งเป้ารายได้กลุ่มศูนย์ข้อมูล AI โตเท่าตัวในปี 2027"
+                      "title_en":  "Trane Technologies to acquire Baltimore Aircoil Company for $6.75 billion",
+                      "title_th":  "Trane Technologies เตรียมซื้อ Baltimore Aircoil มูลค่า $6.75 billion",
+                      "url":  "https://tranetechnologies.com/en/index/news-events/news-releases/2026/trane-technologies-to-acquire-baltimore-aircoil-company.html",
+                      "why_en":  "Adding BAC\u0027s heat-rejection and cooling-tower portfolio ($1.8B projected FY27 revenue) strengthens Trane\u0027s end-to-end AI data-center cooling offering, with closing expected in late Q2 2027.",
+                      "why_th":  "การเพิ่มกลุ่มผลิตภัณฑ์ระบายความร้อนและคูลลิ่งทาวเวอร์ของ BAC (คาดรายได้ปี FY27 ที่ $1.8B) ช่วยเสริมพอร์ตระบบความเย็นดาต้าเซ็นเตอร์ AI แบบครบวงจร โดยคาดว่าดีลจะเสร็จสิ้นช่วงปลาย Q2 2027"
                   },
                   {
-                      "date":  "2026-12-07",
+                      "date":  "2026-12-16",
+                      "impact":  "mixed",
+                      "publisher":  "The Guardian",
+                      "tickers":  [
+                                      "GEV",
+                                      "CAT",
+                                      "CMI",
+                                      "VST",
+                                      "NRG"
+                                  ],
+                      "title_en":  "Report counts 130 dedicated gas plants planned for U.S. AI data centers",
+                      "title_th":  "รายงานพบแผนสร้างโรงไฟฟ้าก๊าซเฉพาะทาง 130 แห่งป้อนดาต้าเซ็นเตอร์ AI ในสหรัฐฯ",
+                      "url":  "https://www.theguardian.com/environment/2026/dec/16/new-gas-powered-us-datacenters-emissions-germany-study",
+                      "why_en":  "The Environmental Integrity Project tallied 191 GW of proposed behind-the-meter gas plants (up 76% since April), underscoring huge turbine demand alongside rising emissions and permitting scrutiny.",
+                      "why_th":  "Environmental Integrity Project รวบรวมแผนโรงไฟฟ้าก๊าซหลังมิเตอร์รวม 191 GW (เพิ่มขึ้น 76% จากเดือนเมษายน) สะท้อนความต้องการกังหันก๊าซมหาศาลท่ามกลางแรงกดดันด้านการปล่อยมลพิษและใบอนุญาตที่สูงขึ้น"
+                  },
+                  {
+                      "date":  "2026-12-15",
                       "impact":  "positive",
-                      "publisher":  "PR Newswire",
+                      "publisher":  "GE Vernova",
+                      "tickers":  [
+                                      "GEV"
+                                  ],
+                      "title_en":  "GE Vernova doubles quarterly dividend to $1.00 and names CEO board chair",
+                      "title_th":  "GE Vernova เพิ่มปันผลรายไตรมาสเท่าตัวเป็น $1.00 และตั้งซีอีโอเป็นประธานบอร์ด",
+                      "url":  "https://www.gevernova.com/news/ge-vernova-doubles-dividend-and-appoints-ceo-scott-strazik-chair-board",
+                      "why_en":  "Doubling the quarterly payout from $0.50 to $1.00 per share signals confidence in cash flow backed by ~$17 billion in cash entering Q4 and a $20 billion buyback authorization.",
+                      "why_th":  "การปรับเพิ่มปันผลจาก $0.50 เป็น $1.00 ต่อหุ้นสะท้อนความเชื่อมั่นต่อกระแสเงินสด โดยบริษัทมีเงินสดราว $17 billion ณ ต้นไตรมาส 4 และวงเงินซื้อหุ้นคืน $20 billion"
+                  },
+                  {
+                      "date":  "2026-12-16",
+                      "impact":  "positive",
+                      "publisher":  "Eaton",
                       "tickers":  [
                                       "ETN"
                                   ],
-                      "title_en":  "Dana stockholders approve merger with Eaton\u0027s Mobility business",
-                      "title_th":  "ผู้ถือหุ้น Dana อนุมัติการควบรวมกิจการกับธุรกิจ Mobility ของ Eaton",
-                      "url":  "https://www.prnewswire.com/news-releases/dana-stockholders-approve-combination-with-eatons-mobility-business-302324976.html",
-                      "why_en":  "With 84.59% approval ahead of an expected Q1 2027 close, divesting Mobility sharpens Eaton\u0027s focus on higher-margin electrical and data-center infrastructure.",
-                      "why_th":  "ด้วยคะแนนเสียงอนุมัติ 84.59% ก่อนกำหนดปิดดีลในไตรมาส 1/2027 การแยกธุรกิจ Mobility ออกไปจะช่วยให้ Eaton มุ่งเน้นธุรกิจไฟฟ้าและโครงสร้างพื้นฐานศูนย์ข้อมูลที่มีมาร์จิ้นสูงกว่าได้เต็มที่"
+                      "title_en":  "Eaton launches UL-certified NeoCore solid-state transformer for 800V DC AI racks",
+                      "title_th":  "Eaton เปิดตัวหม้อแปลง NeoCore มาตรฐาน UL สำหรับดาต้าเซ็นเตอร์ AI 800V DC",
+                      "url":  "https://www.eaton.com/us/en-us/company/news-insights/news-releases/2026/eaton-ul-certified-solid-state-transformer-launch.html",
+                      "why_en":  "NeoCore is the first medium-voltage solid-state transformer certified to UL 2877 (6th ed.), delivering \u003e96% efficiency at 800 VDC and up to 40% smaller footprint for high-density AI campuses.",
+                      "why_th":  "NeoCore เป็นหม้อแปลงโซลิดสเตตแรงดันปานกลางรุ่นแรกที่ผ่านมาตรฐาน UL 2877 ฉบับที่ 6 ให้ประสิทธิภาพเกิน 96% ที่ 800 VDC และลดขนาดพื้นที่ติดตั้งได้สูงสุด 40% สำหรับดาต้าเซ็นเตอร์ AI ความหนาแน่นสูง"
                   },
                   {
-                      "date":  "2026-12-08",
+                      "date":  "2026-12-24",
                       "impact":  "positive",
-                      "publisher":  "Business Wire",
+                      "publisher":  "TradingView (Reuters)",
                       "tickers":  [
-                                      "NEE"
+                                      "GNRC"
                                   ],
-                      "title_en":  "NextEra and Dominion reach $499 million South Carolina merger settlement",
-                      "title_th":  "NextEra และ Dominion บรรลุข้อตกลงเยียวยา $499 million ใน South Carolina ปลดล็อกดีลควบรวม",
-                      "url":  "https://www.businesswire.com/news/home/20261208922247/en/NextEra-Energy-and-Dominion-Energy-reach-South-Carolina-Agreement-and-Stipulation-of-Settlement-to-end-V.C.-Summer-surcharge-early-and-restore-SCEandG",
-                      "why_en":  "Ending the V.C. Summer nuclear surcharge clears a major regulatory hurdle toward closing the merger in 2027 and expanding NextEra\u0027s regulated utility footprint.",
-                      "why_th":  "การยุติค่าธรรมเนียมโครงการนิวเคลียร์ V.C. Summer เร็วขึ้นช่วยปลดล็อกอุปสรรคด้านกฎระเบียบสำคัญเพื่อเดินหน้าปิดดีลควบรวมในปี 2027 และขยายฐานธุรกิจสาธารณูปโภคของ NextEra"
+                      "title_en":  "DOE proposed grid-security rule exempts on-site backup generators, aiding Generac",
+                      "title_th":  "ร่างกฎความมั่นคงโครงข่าย DOE ยกเว้นเครื่องปั่นไฟสำรองหน้างาน ช่วยหนุน Generac",
+                      "url":  "https://www.tradingview.com/news/reuters.com,2026-12-24:generac-s-bulk-power-overhang-is-over-says-jefferies-after-doe-s-power-grid-security-proposal-gnrc-stock-tracks-best-day-in-a-month/",
+                      "why_en":  "By excluding on-site backup generators and UPS units from foreign-equipment restrictions on the bulk-power grid, the DOE draft removes a key overhang on Generac\u0027s data-center backup business ahead of a 60-day comment period.",
+                      "why_th":  "การยกเว้นเครื่องกำเนิดไฟฟ้าสำรองและ UPS หน้างานออกจากข้อจำกัดอุปกรณ์ต่างชาติบนโครงข่ายหลักช่วยปลดล็อกความกังวลด้านกฎระเบียบต่อธุรกิจสำรองไฟดาต้าเซ็นเตอร์ของ Generac ก่อนเปิดรับฟังความเห็น 60 วัน"
                   },
                   {
-                      "date":  "2026-12-08",
+                      "date":  "2026-12-21",
+                      "impact":  "negative",
+                      "publisher":  "The Motley Fool",
+                      "tickers":  [
+                                      "BE"
+                                  ],
+                      "title_en":  "Gas pipeline delay pushes back Oracle Project Jupiter fuel-cell ramp",
+                      "title_th":  "ท่อส่งก๊าซล่าช้ากระทบกำหนดการส่งมอบเซลล์เชื้อเพลิงในโครงการ Project Jupiter ของ Oracle",
+                      "url":  "https://www.fool.com/investing/2026/12/21/another-pipeline-delay-just-hit-the-ai-project-bloom/",
+                      "why_en":  "The Green Chile gas pipeline\u0027s target in-service date slipped to May 17, 2027 (nine months behind original schedule), deferring Bloom Energy\u0027s fuel-cell power delivery and revenue recognition for the campus.",
+                      "why_th":  "ท่อส่งก๊าซ Green Chile เลื่อนกำหนดเปิดใช้งานเป็น 17 พฤษภาคม 2027 (ช้ากว่าแผนเดิม 9 เดือน) ทำให้การจ่ายไฟและรับรู้รายได้จากเซลล์เชื้อเพลิงของ Bloom Energy ในโครงการนี้ต้องขยับออกไป"
+                  },
+                  {
+                      "date":  "2026-12-14",
                       "impact":  "positive",
-                      "publisher":  "Vertiv",
+                      "publisher":  "Cummins",
                       "tickers":  [
-                                      "VRT"
+                                      "CMI"
                                   ],
-                      "title_en":  "Vertiv opens second UAE plant to expand AI data-center busway output",
-                      "title_th":  "Vertiv เปิดโรงงานแห่งที่สองใน UAE เพิ่มกำลังผลิต busway รองรับศูนย์ข้อมูล AI",
-                      "url":  "https://www.vertiv.com/en/about/news-and-insights/news-releases/2026/vertiv-expands-uae-power-manufacturing-capacity-to-support-growing-ai-and-digital-infrastructure-demand/",
-                      "why_en":  "Adding regional PowerBar busway manufacturing in Ras Al Khaimah shortens delivery lead times for hyperscale AI builds across the Middle East and EMEA.",
-                      "why_th":  "การเพิ่มฐานการผลิต PowerBar busway ใน Ras Al Khaimah ช่วยลดระยะเวลารอสินค้าสำหรับโครงการศูนย์ข้อมูล AI ระดับ hyperscale ที่กำลังขยายตัวอย่างรวดเร็วในตะวันออกกลางและภูมิภาค EMEA"
+                      "title_en":  "Cummins board authorizes new $3 billion share repurchase program",
+                      "title_th":  "บอร์ด Cummins อนุมัติโครงการซื้อหุ้นคืนวงเงินใหม่ $3 billion",
+                      "url":  "https://www.cummins.com/news/releases/2026/12/14/cummins-inc-board-authorizes-new-3-billion-share-repurchase-program",
+                      "why_en":  "The $3 billion authorization expands shareholder returns while Cummins scales high-horsepower engine capacity for data-center power generation ahead of 2027 U.S. EPA NOx rules.",
+                      "why_th":  "วงเงินซื้อหุ้นคืน $3 billion ช่วยเพิ่มผลตอบแทนแก่ผู้ถือหุ้น ควบคู่กับการขยายกำลังผลิตเครื่องยนต์ขนาดใหญ่สำหรับตลาดไฟฟ้าดาต้าเซ็นเตอร์ก่อนกฎปล่อยมลพิษ NOx ของ EPA มีผลปี 2027"
                   },
                   {
-                      "date":  "2026-12-09",
-                      "impact":  "positive",
-                      "publisher":  "Business Wire",
-                      "tickers":  [
-                                      "CEG"
-                                  ],
-                      "title_en":  "Constellation Energy appoints data-economy executive Daniel Eggers as President and COO",
-                      "title_th":  "Constellation Energy แต่งตั้ง Daniel Eggers ผู้บริหารสาย Data Economy ขึ้นเป็น President และ COO",
-                      "url":  "https://www.businesswire.com/news/home/20261209238987/en/",
-                      "why_en":  "Promoting the executive who steered the Calpine acquisition and hyperscaler power contracts strengthens operational execution while Joe Dominguez remains Chairman and CEO.",
-                      "why_th":  "การเลื่อนตำแหน่งผู้บริหารที่มีบทบาทหลักในดีลซื้อ Calpine และสัญญาขายไฟให้บิ๊กเทคช่วยเสริมความแข็งแกร่งด้านการบริหารงาน โดย Joe Dominguez ยังคงดำรงตำแหน่งประธานและซีอีโอต่อไป"
-                  },
-                  {
-                      "date":  "2026-12-04",
-                      "impact":  "mixed",
-                      "publisher":  "SEC",
-                      "tickers":  [
-                                      "NRG"
-                                  ],
-                      "title_en":  "NRG clears antitrust review for $4B gas sale, discloses cyber incident",
-                      "title_th":  "NRG ผ่านด่านผูกขาดดีลขายโรงไฟฟ้าก๊าซ $4B พร้อมเปิดเผยเหตุโจมตีไซเบอร์ข้อมูลลูกค้า",
-                      "url":  "https://www.sec.gov/Archives/edgar/data/0001013871/000110465926134787/tm2631255d1_8k.htm",
-                      "why_en":  "Early HSR termination advances NRG\u0027s ~4.9 GW plant divestiture to LS Power toward a Q2 2027 close, while a limited customer data breach left power operations unaffected.",
-                      "why_th":  "การผ่านการตรวจสอบ HSR เร็วกว่ากำหนดช่วยให้ดีลขายโรงไฟฟ้า ~4.9 GW ให้ LS Power เดินหน้าสู่การปิดดีลในไตรมาส 2/2027 ส่วนเหตุข้อมูลลูกค้าบางส่วนรั่วไหลไม่กระทบต่อการเดินเครื่องโรงไฟฟ้าและระบบหลัก"
-                  },
-                  {
-                      "date":  "2026-12-03",
+                      "date":  "2026-12-22",
                       "impact":  "positive",
                       "publisher":  "GlobeNewswire",
                       "tickers":  [
-                                      "HUBB"
+                                      "NVTS"
                                   ],
-                      "title_en":  "Hubbell promotes Utility Solutions chief Greg Gumbs to President and COO",
-                      "title_th":  "Hubbell เลื่อนตำแหน่งหัวหน้ากลุ่ม Utility Solutions นาย Greg Gumbs ขึ้นเป็น President และ COO",
-                      "url":  "https://www.globenewswire.com/news-release/2026/12/03/3103444/0/en/Hubbell-Incorporated-Appoints-Greg-Gumbs-President-and-Chief-Operating-Officer.html",
-                      "why_en":  "Effective January 1, 2027, the promotion pairs grid-modernization leadership with accelerating electrical equipment demand from utilities and AI data centers.",
-                      "why_th":  "การเลื่อนตำแหน่งซึ่งมีผลวันที่ 1 มกราคม 2027 ช่วยผสานความเชี่ยวชาญด้านการปรับปรุงโครงข่ายไฟฟ้าเข้ากับความต้องการอุปกรณ์ไฟฟ้าที่เร่งตัวขึ้นจากกลุ่มสาธารณูปโภคและศูนย์ข้อมูล AI"
+                      "title_en":  "Court stays Wolfspeed patent lawsuit against Navitas pending USPTO review",
+                      "title_th":  "ศาลสั่งพักคดีสิทธิบัตรที่ Wolfspeed ฟ้อง Navitas ระหว่างรอ USPTO ทบทวน",
+                      "url":  "https://www.globenewswire.com/news-release/2026/12/22/3011409/0/en/Wolfspeed-Patent-Infringement-Lawsuit-Against-Navitas.html",
+                      "why_en":  "A Delaware federal court paused the case after the USPTO granted ex parte reexaminations on all five asserted Wolfspeed patents, lowering near-term legal disruption for Navitas\u0027 SiC/GaN push.",
+                      "why_th":  "ศาลรัฐบาลกลางเดลาแวร์สั่งระงับคดีชั่วคราวหลัง USPTO รับคำขอทบทวนสิทธิบัตรทั้ง 5 ฉบับที่ Wolfspeed ใช้ฟ้อง ช่วยลดความเสี่ยงและแรงรบกวนทางกฎหมายระยะสั้นต่อแผนรุกตลาด SiC/GaN ของ Navitas"
                   },
                   {
-                      "date":  "2026-12-07",
+                      "date":  "2026-12-22",
                       "impact":  "positive",
-                      "publisher":  "Oklo",
+                      "publisher":  "Business Wire",
                       "tickers":  [
-                                      "OKLO"
+                                      "BWXT"
                                   ],
-                      "title_en":  "Oklo signs first commercial americium-241 supply deals with Zeno Power",
-                      "title_th":  "Oklo เซ็นสัญญาเชิงพาณิชย์ฉบับแรกส่งมอบ americium-241 ให้ Zeno Power",
-                      "url":  "https://oklo.com/newsroom/oklo-signs-first-major-isotope-supply-contracts-with-zeno-power-to-fuel-space-nuclear-batteries",
-                      "why_en":  "The multi-year space nuclear battery contracts establish early commercial revenue from fuel recycling while Oklo\u0027s first Aurora power plant targets 2028–2029.",
-                      "why_th":  "สัญญาระยะยาวสำหรับแบตเตอรี่นิวเคลียร์ในอวกาศช่วยสร้างรายได้เชิงพาณิชย์ช่วงแรกจากธุรกิจรีไซเคิลเชื้อเพลิง ระหว่างที่โรงไฟฟ้า Aurora แห่งแรกตั้งเป้าเปิดดำเนินการในปี 2028–2029"
+                      "title_en":  "BWX Technologies approves new $375 million share repurchase program",
+                      "title_th":  "BWX Technologies อนุมัติโครงการซื้อหุ้นคืนใหม่วงเงิน $375 million",
+                      "url":  "https://www.businesswire.com/news/home/20261222905619/en/",
+                      "why_en":  "Following completion of its prior $500 million buyback ($347.6M bought in Nov–Dec 2026), the open-ended $375 million plan signals balance-sheet strength as BWXT expands TRISO nuclear fuel capacity.",
+                      "why_th":  "หลังใช้โครงการเดิม $500 million ครบถ้วน (ซื้อไป $347.6M ช่วง พ.ย.–ธ.ค. 2026) วงเงินใหม่ $375 million แบบไม่กำหนดวันหมดอายุสะท้อนฐานะการเงินแข็งแกร่งระหว่างการขยายกำลังผลิตเชื้อเพลิงนิวเคลียร์ TRISO"
                   },
                   {
-                      "date":  "2026-12-10",
-                      "impact":  "positive",
-                      "publisher":  "Investing.com",
+                      "date":  "2026-12-21",
+                      "impact":  "negative",
+                      "publisher":  "Justia Dockets",
                       "tickers":  [
-                                      "FCX"
+                                      "CAT"
                                   ],
-                      "title_en":  "Morgan Stanley upgrades Freeport-McMoRan to Overweight on U.S. leach upside",
-                      "title_th":  "Morgan Stanley ปรับเพิ่มคำแนะนำ Freeport-McMoRan เป็น Overweight ชูเทคโนโลยีสกัดทองแดงในสหรัฐฯ",
-                      "url":  "https://www.investing.com/news/stock-market-news/morgan-stanley-upgrades-freeportmcmoran-stock-rating-cuts-price-target-to-70-93CH-3817348",
-                      "why_en":  "Despite lower 2026 Grasberg volume forecasts, analysts highlighted U.S. copper leach innovation and structural copper demand from grid expansion and AI data centers.",
-                      "why_th":  "แม้ประมาณการยอดผลิตจากเหมือง Grasberg ในปี 2026 จะลดลง แต่นักวิเคราะห์ชี้จุดเด่นจากนวัตกรรมสกัดทองแดงในสหรัฐฯ และอุปสงค์ทองแดงเชิงโครงสร้างจากการขยายโครงข่ายไฟฟ้าและศูนย์ข้อมูล AI"
+                      "title_en":  "Securities class-action lawsuit filed against Caterpillar over data-center demand",
+                      "title_th":  "นักลงทุนยื่นฟ้องคดีหลักทรัพย์แบบกลุ่มต่อ Caterpillar ปมดีมานด์ดาต้าเซ็นเตอร์",
+                      "url":  "https://dockets.justia.com/docket/texas/txndce/3:2026cv04474/461159",
+                      "why_en":  "The federal suit (No. 3:26-cv-04474) adds legal and disclosure overhang around Caterpillar\u0027s data-center generator backlog and inventory commentary following a pause at Nscale\u0027s Monarch project.",
+                      "why_th":  "คดีในศาลรัฐบาลกลาง (หมายเลข 3:26-cv-04474) เพิ่มความเสี่ยงด้านกฎหมายและการเปิดเผยข้อมูลเกี่ยวกับแบ็กล็อกเครื่องกำเนิดไฟฟ้าดาต้าเซ็นเตอร์และสต็อกของ Caterpillar หลังโครงการ Monarch ของ Nscale ชะงักชั่วคราว"
                   }
               ]
 },
 "L2":{
     "layer":  2,
     "name":  "AI Semiconductors \u0026 Manufacturing",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
-    "generatedAt":  "2026-12-14T07:25:19Z",
+    "generatedAt":  "2026-12-25T19:30:01Z",
     "period":  [
-                   "2026-11-30",
-                   "2026-12-14"
+                   "2026-12-12",
+                   "2026-12-26"
                ],
     "costUsd":  null,
-    "durationSec":  270,
+    "durationSec":  80,
     "tokens":  null,
     "brief":  {
-                  "en":  "AI infrastructure demand stayed exceptionally strong across custom silicon, foundry, EDA, and high-capacity storage, led by Broadcom\u0027s $22.3 billion AI chip quarter, TSMC\u0027s 63.5% November revenue surge, and Seagate selling out its entire 2027 HDD capacity. At the same time, physical supply bottlenecks and policy risks stayed front and center, with TSMC flagging tool-delivery constraints at its Arizona Fab 5 groundbreaking and ASML warning that the proposed U.S. MATCH Act could disrupt chip equipment supply chains. In memory, investors weighed near-term cyclical peak warnings and SK hynix\u0027s canceled $45 billion New York NAND plant against disciplined supply and Micron\u0027s unlocked $35.16 billion buyback authorization.",
-                  "th":  "ดีมานด์โครงสร้างพื้นฐาน AI ยังเร่งตัวแรงทั้งฝั่งชิปคัสตอม โรงหล่อชิป ซอฟต์แวร์ออกแบบ และสตอเรจความจุสูง นำโดยรายได้ชิป AI ไตรมาส 4 ของ Broadcom ที่พุ่งแตะ 2.23 หมื่นล้านดอลลาร์ รายได้เดือนพฤศจิกายนของ TSMC ที่โต 63.5% และ Seagate ที่ขายกำลังการผลิต HDD ปี 2027 เต็มหมดแล้ว ขณะเดียวกันคอขวดฝั่งซัพพลายและความเสี่ยงนโยบายยังเป็นแรงกดดันสำคัญ โดย TSMC ชี้ว่าผู้ผลิตเครื่องจักรยังส่งมอบเครื่องไม่ทันระหว่างพิธีวางศิลาฤกษ์ Fab 5 ในแอริโซนา และ ASML เตือนว่าร่างกฎหมายคุมส่งออก MATCH Act ของสหรัฐฯ อาจกระทบซัพพลายเชนชิปโลก ส่วนกลุ่มหน่วยความจำยังผันผวนระหว่างความกังวลจุดสูงสุดของวัฏจักรและการยกเลิกโรงงาน NAND มูลค่า 4.5 หมื่นล้านดอลลาร์ในนิวยอร์กของ SK hynix กับวินัยการคุมซัพพลายและการปลดล็อกวงเงินซื้อหุ้นคืน 3.516 หมื่นล้านดอลลาร์ของ Micron"
+                  "en":  "The final two weeks of December 2026 were dominated by U.S.-China regulatory shockwaves as Congress unanimously passed the Export Controls Modernization Act of 2026 (S. 6088), drawing warnings from ASML and retaliation threats from Beijing while prompting NVIDIA to propose a chip-leasing model. Operationally, AI hardware demand remained exceptionally strong: Micron posted a record $63.61 billion quarter, TSMC committed $22.6 billion to a 2nm Texas fab, SK hynix approved a $10 billion AI fund, and equipment/inspection suppliers Onto Innovation and MKS raised long-term visibility.",
+                  "th":  "ช่วงสองสัปดาห์สุดท้ายของเดือนธันวาคม 2026 ถูกครอบงำด้วยข่าวกฎระเบียบสหรัฐฯ-จีน หลังสภาคองเกรสผ่านกฎหมาย Export Controls Modernization Act of 2026 (S. 6088) อย่างเป็นเอกฉันท์ จน ASML ออกคำเตือนและจีนขู่ตอบโต้ ขณะที่ NVIDIA เสนอโมเดลให้เช่าชิปเพื่อติดตามการใช้งาน ด้านปัจจัยพื้นฐานความต้องการฮาร์ดแวร์ AI ยังคงแข็งแกร่งมาก โดย Micron ทำรายได้สูงสุดเป็นประวัติการณ์ 6.361 หมื่นล้านดอลลาร์ TSMC ประกาศลงทุนโรงงาน 2nm ในเท็กซัสมูลค่า 2.26 หมื่นล้านดอลลาร์ SK hynix อนุมัติกองทุน AI มูลค่า 1 หมื่นล้านดอลลาร์ และผู้ผลิตเครื่องมืออย่าง Onto Innovation กับ MKS ย้ำเป้าระยะยาวที่เติบโตสูง"
               },
     "themes":  {
                    "en":  [
-                              "Custom AI Silicon Boom",
-                              "Packaging \u0026 Tool Bottlenecks",
-                              "Memory Cycle vs. Discipline",
-                              "Export Control Overhang"
+                              "U.S. Export Control Escalation",
+                              "Record AI Memory Cycle",
+                              "U.S. 2nm Fab Expansion",
+                              "Tool \u0026 Packaging Backlog Strength"
                           ],
                    "th":  [
-                              "ชิป AI คัสตอมโตแรง",
-                              "คอขวดแพ็กเกจจิงและเครื่องจักร",
-                              "วัฏจักรหน่วยความจำกับวินัยซัพพลาย",
-                              "แรงกดดันคุมส่งออกสหรัฐฯ"
+                              "กฎคุมส่งออกชิปสหรัฐฯ เข้มงวดขึ้น",
+                              "วัฏจักรหน่วยความจำ AI ทำสถิติสูงสุด",
+                              "การขยายโรงงาน 2nm ในสหรัฐฯ",
+                              "แบ็กล็อกเครื่องมือและแพ็กเกจจิ้งแข็งแกร่ง"
                           ]
                },
     "items":  [
                   {
-                      "date":  "2026-12-09",
-                      "impact":  "positive",
-                      "publisher":  "PR Newswire",
-                      "tickers":  [
-                                      "AVGO"
-                                  ],
-                      "title_en":  "Broadcom Q4 AI chip revenue surges 245% to $22.3 billion",
-                      "title_th":  "รายได้ชิป AI ไตรมาส 4 ของ Broadcom พุ่ง 245% แตะ 2.23 หมื่นล้านดอลลาร์",
-                      "url":  "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-303029143.html",
-                      "why_en":  "Broadcom guided Q1 FY27 AI semiconductor revenue to $26 billion and raised its FY27 AI outlook to $125 billion, confirming massive hyperscaler demand for custom ASICs and Ethernet networking.",
-                      "why_th":  "Broadcom ประเมินรายได้ชิป AI ไตรมาส 1 ปีงบ 2027 แตะ 2.6 หมื่นล้านดอลลาร์ และปรับเป้ารายได้ AI ทั้งปีขึ้นเป็น 1.25 แสนล้านดอลลาร์ ตอกย้ำดีมานด์ชิป ASIC และเครือข่าย Ethernet จากกลุ่มไฮเปอร์สเกลเลอร์ที่ยังพุ่งแรง"
-                  },
-                  {
-                      "date":  "2026-12-01",
-                      "impact":  "positive",
-                      "publisher":  "Cerebras Systems",
+                      "date":  "2026-12-21",
+                      "impact":  "negative",
+                      "publisher":  "U.S. House of Representatives",
                       "tickers":  [
                                       "NVDA",
-                                      "CBRS"
+                                      "AMD",
+                                      "INTC",
+                                      "ASML",
+                                      "AMAT",
+                                      "LRCX",
+                                      "KLAC",
+                                      "SNPS",
+                                      "CDNS",
+                                      "TER"
                                   ],
-                      "title_en":  "NVIDIA and Cerebras partner on disaggregated AI inference systems",
-                      "title_th":  "NVIDIA จับมือ Cerebras พัฒนาระบบประมวลผล AI Inference แบบแยกส่วน",
-                      "url":  "https://investors.cerebras.ai/news-releases/news-release-details/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
-                      "why_en":  "The multiyear collaboration pairs NVIDIA GB300 NVL72 racks for prompt prefill with Cerebras CS-3 wafer-scale engines for token decoding, validating heterogeneous architectures while keeping NVIDIA Dynamo at the center of agentic AI workloads.",
-                      "why_th":  "ความร่วมมือระยะยาวนี้จับคู่ระบบ GB300 NVL72 ของ NVIDIA ในขั้นรับอินพุตเข้ากับชิปขนาดแผ่นเวเฟอร์ CS-3 ของ Cerebras ในขั้นสร้างโทเคน ช่วยยืนยันบทบาทสถาปัตยกรรมแบบผสมผสานโดยมีซอฟต์แวร์ NVIDIA Dynamo เป็นแกนกลางของงาน Agentic AI"
+                      "title_en":  "U.S. Congress passes Export Controls Modernization Act restricting AI chips and tools",
+                      "title_th":  "สภาคองเกรสสหรัฐฯ ผ่านกฎหมาย Export Controls Modernization Act คุมชิป AI และเครื่องมือผลิต",
+                      "url":  "https://www.house.gov",
+                      "why_en":  "The bill caps covered AI chip shipments to China and Macau at 50% of U.S. volumes, raises civil penalties to $1.2 million, and gives allies 150 days to align chip-tool export controls under the MATCH Act.",
+                      "why_th":  "กฎหมายนี้จำกัดโควต้าส่งออกชิป AI ที่เข้าข่ายไปยังจีนและมาเก๊าไม่เกิน 50% ของปริมาณในสหรัฐฯ เพิ่มค่าปรับทางแพ่งเป็น 1.2 ล้านดอลลาร์ และให้เวลาพันธมิตร 150 วันในการปรับเกณฑ์คุมเครื่องมือผลิตชิปตาม MATCH Act"
                   },
                   {
-                      "date":  "2026-12-10",
-                      "impact":  "positive",
-                      "publisher":  "TSMC",
+                      "date":  "2026-12-25",
+                      "impact":  "negative",
+                      "publisher":  "CEO Economy",
                       "tickers":  [
-                                      "TSM"
+                                      "NVDA",
+                                      "AMD",
+                                      "INTC",
+                                      "ASML",
+                                      "AMAT",
+                                      "LRCX",
+                                      "KLAC"
                                   ],
-                      "title_en":  "TSMC November revenue climbs 63.5% year-over-year to NT$561.91 billion",
-                      "title_th":  "รายได้เดือนพฤศจิกายนของ TSMC โต 63.5% YoY แตะ 5.6191 แสนล้านดอลลาร์ไต้หวัน",
-                      "url":  "https://investor.tsmc.com/english/monthly-revenue/2026",
-                      "why_en":  "Year-to-date revenue through November reached NT$5,047.52 billion (+45.3% YoY), underscoring sustained leading-edge wafer and CoWoS packaging utilization across AI customers.",
-                      "why_th":  "รายได้สะสม 11 เดือนแรกแตะ 5.04752 ล้านล้านดอลลาร์ไต้หวัน (+45.3% YoY) สะท้อนอัตราการใช้กำลังการผลิตโหนดขั้นสูงและแพ็กเกจจิง CoWoS จากลูกค้า AI ที่ยังแน่นต่อเนื่อง"
+                      "title_en":  "China vows resolute countermeasures against U.S. chip export-control bill",
+                      "title_th":  "จีนขู่ใช้มาตรการตอบโต้อย่างเด็ดขาดต่อกฎหมายคุมส่งออกชิปของสหรัฐฯ",
+                      "url":  "https://www.ceoeconomy.com",
+                      "why_en":  "Warnings from China\u0027s Commerce and Foreign Ministries raise the risk of retaliatory trade curbs—potentially affecting supply chains and China-exposed revenues—after President Trump signaled he will sign S. 6088.",
+                      "why_th":  "คำเตือนจากกระทรวงพาณิชย์และกระทรวงการต่างประเทศของจีนเพิ่มความเสี่ยงที่จะเกิดมาตรการตอบโต้ทางการค้าซึ่งอาจกระทบห่วงโซ่อุปทานและรายได้ในจีน หลังจากประธานาธิบดีทรัมป์ส่งสัญญาณว่าจะลงนามในกฎหมาย S. 6088"
                   },
                   {
-                      "date":  "2026-12-04",
+                      "date":  "2026-12-22",
+                      "impact":  "negative",
+                      "publisher":  "ASML",
+                      "tickers":  [
+                                      "ASML"
+                                  ],
+                      "title_en":  "ASML warns MATCH Act could weaken China tool servicing and risk IP",
+                      "title_th":  "ASML เตือน MATCH Act กระทบการซ่อมบำรุงเครื่องในจีนและเสี่ยงต่อทรัพย์สินทางปัญญา",
+                      "url":  "https://www.asml.com",
+                      "why_en":  "While noting no immediate operational change and keeping its 30% DUV immersion capacity expansion plan for 2027, ASML warned that restricting aftermarket servicing in China threatens recurring revenue and accelerates domestic rivals.",
+                      "why_th":  "แม้ ASML ระบุว่ายังไม่มีผลกระทบทันทีต่อการดำเนินงานและยังคงแผนขยายกำลังการผลิต DUV immersion อีก 30% ในปี 2027 แต่เตือนว่าการจำกัดบริการหลังการขายในจีนจะกระทบรายได้ประจำและเร่งให้คู่แข่งในจีนพัฒนาเทคโนโลยีทดแทนเร็วขึ้น"
+                  },
+                  {
+                      "date":  "2026-12-22",
+                      "impact":  "mixed",
+                      "publisher":  "Chosun Ilbo",
+                      "tickers":  [
+                                      "NVDA"
+                                  ],
+                      "title_en":  "NVIDIA plans leasing model to track AI chips and build recurring revenue",
+                      "title_th":  "NVIDIA เตรียมใช้โมเดลให้เช่าชิป AI เพื่อติดตามการใช้งานและสร้างรายได้ประจำ",
+                      "url":  "https://www.chosun.com",
+                      "why_en":  "CEO Jensen Huang said NVIDIA will retain ownership and lease hardware in markets with diversion risks, aiming to satisfy compliance rules while shifting toward recurring compute monetization rather than one-time sales.",
+                      "why_th":  "ซีอีโอ Jensen Huang ระบุว่า NVIDIA จะคงกรรมสิทธิ์และปล่อยเช่าฮาร์ดแวร์ในตลาดที่มีความเสี่ยงด้านการลักลอบส่งต่อ เพื่อปฏิบัติตามกฎระเบียบและเปลี่ยนผ่านสู่โมเดลรายได้ประจำแทนการขายขาดครั้งเดียว"
+                  },
+                  {
+                      "date":  "2026-12-17",
+                      "impact":  "positive",
+                      "publisher":  "Micron Technology",
+                      "tickers":  [
+                                      "MU",
+                                      "SKHY",
+                                      "SNDK"
+                                  ],
+                      "title_en":  "Micron posts record $63.61 billion Q1 FY2027 revenue, guides $68 billion",
+                      "title_th":  "Micron ทำรายได้ไตรมาส 1 ปีบัญชี 2027 สูงเป็นประวัติการณ์ 6.361 หมื่นล้านดอลลาร์",
+                      "url":  "https://investors.micron.com",
+                      "why_en":  "Revenue surged from $13.64 billion a year earlier with $39.93 non-GAAP EPS and ~87% gross margin on AI-driven DRAM and HBM demand, reinforcing tight industry supply expected through 2028.",
+                      "why_th":  "รายได้พุ่งจาก 1.364 หมื่นล้านดอลลาร์ในปีก่อนหน้า พร้อมกำไรต่อหุ้น non-GAAP 39.93 ดอลลาร์ และอัตรากำไรขั้นต้นราว 87% จากความต้องการ DRAM และ HBM เพื่อ AI สะท้อนภาวะอุปทานตึงตัวที่คาดว่าจะลากยาวถึงปี 2028"
+                  },
+                  {
+                      "date":  "2026-12-17",
                       "impact":  "positive",
                       "publisher":  "TSMC",
                       "tickers":  [
                                       "TSM",
                                       "ASML",
                                       "AMAT",
-                                      "LRCX"
-                                  ],
-                      "title_en":  "TSMC breaks ground on Arizona Fab 5 as CEO flags tool bottlenecks",
-                      "title_th":  "TSMC วางศิลาฤกษ์ Fab 5 ในแอริโซนา พร้อมชี้คอขวดการส่งมอบเครื่องจักรผลิตชิป",
-                      "url":  "https://pr.tsmc.com/english/news/3358",
-                      "why_en":  "TSMC advanced its $265 billion Arizona expansion covering 2nm and A14/A16 nodes while CEO C.C. Wei warned that equipment delivery constraints remain the main cap on wafer supply, pointing to deep backlogs for toolmakers.",
-                      "why_th":  "TSMC เดินหน้าแผนลงทุน 2.65 แสนล้านดอลลาร์ในแอริโซนาที่รองรับโหนด 2nm ถึง A14/A16 โดยซีอีโอ C.C. Wei ย้ำว่าข้อจำกัดการส่งมอบเครื่องจักรยังเป็นคอขวดหลักของกำลังผลิตเวเฟอร์ สะท้อนแบ็กล็อกที่ยังหนาแน่นของกลุ่มผู้ผลิตเครื่องจักรผลิตชิป"
-                  },
-                  {
-                      "date":  "2026-12-09",
-                      "impact":  "negative",
-                      "publisher":  "Reuters",
-                      "tickers":  [
-                                      "ASML",
-                                      "AMAT",
                                       "LRCX",
                                       "KLAC"
                                   ],
-                      "title_en":  "ASML warns proposed U.S. MATCH Act could disrupt chip supply chains",
-                      "title_th":  "ASML เตือนร่างกฎหมาย MATCH Act ของสหรัฐฯ อาจกระทบซัพพลายเชนชิปโลก",
-                      "url":  "https://www.reuters.com/world/china/asml-warns-us-bill-that-could-curb-its-china-sales-2026-12-09/",
-                      "why_en":  "Proposed U.S. legislation to tighten allied curbs on older-generation equipment and servicing in China adds regulatory uncertainty and puts billions in recurring China tool and service revenue at risk for WFE leaders.",
-                      "why_th":  "ร่างกฎหมายสหรัฐฯ ที่ต้องการคุมเข้มการขายและซ่อมบำรุงเครื่องจักรผลิตชิปรุ่นรองในจีนร่วมกับประเทศพันธมิตร เพิ่มความไม่แน่นอนด้านกฎระเบียบและสร้างความเสี่ยงต่อรายได้เครื่องจักรและบริการมูลค่าหลายพันล้านดอลลาร์ของกลุ่ม WFE"
+                      "title_en":  "TSMC unveils $22.6 billion 2nm fab campus in Brazos County, Texas",
+                      "title_th":  "TSMC ประกาศลงทุนสร้างโรงงานชิป 2nm มูลค่า 2.26 หมื่นล้านดอลลาร์ที่เท็กซัส",
+                      "url":  "https://pr.tsmc.com",
+                      "why_en":  "TSMC\u0027s third U.S. manufacturing site adds leading-edge 2nm capacity backed by $230 million in Texas semiconductor incentives, anchoring multi-year domestic logic and wafer-fab equipment demand.",
+                      "why_th":  "ฐานการผลิตแห่งที่ 3 ในสหรัฐฯ ของ TSMC ช่วยเพิ่มกำลังการผลิตระดับ 2nm โดยได้รับการสนับสนุนจากกองทุนเซมิคอนดักเตอร์เท็กซัส 230 ล้านดอลลาร์ และหนุนความต้องการเครื่องมือผลิตชิปในสหรัฐฯ ระยะยาว"
                   },
                   {
-                      "date":  "2026-12-01",
+                      "date":  "2026-12-24",
+                      "impact":  "positive",
+                      "publisher":  "Anadolu Agency",
+                      "tickers":  [
+                                      "SKHY"
+                                  ],
+                      "title_en":  "SK hynix board approves $10 billion external AI and semiconductor fund",
+                      "title_th":  "บอร์ด SK hynix อนุมัติเงินลงทุน 1 หมื่นล้านดอลลาร์เข้ากองทุน AI และเซมิคอนดักเตอร์",
+                      "url":  "https://www.aa.com.tr",
+                      "why_en":  "SK hynix will contribute roughly 13.4 trillion won in quarterly installments across 2027 to capture AI ecosystem growth without altering its existing dividend or shareholder-return policies.",
+                      "why_th":  "SK hynix จะทยอยใส่เงินสดราว 13.4 ล้านล้านวอนเป็นรายไตรมาสตลอดปี 2027 เพื่อลงทุนในระบบนิเวศ AI โดยไม่กระทบต่อนโยบายเงินปันผลและการคืนผลตอบแทนผู้ถือหุ้นเดิม"
+                  },
+                  {
+                      "date":  "2026-12-22",
+                      "impact":  "mixed",
+                      "publisher":  "TechTarget",
+                      "tickers":  [
+                                      "INTC",
+                                      "TSM"
+                                  ],
+                      "title_en":  "Chinese tech giants commit to over 2 million Intel Crescent Island chips",
+                      "title_th":  "ยักษ์ใหญ่เทคโนโลยีจีนทำข้อผูกมัดซื้อชิป AI Crescent Island ของ Intel กว่า 2 ล้านตัว",
+                      "url":  "https://www.techtarget.com",
+                      "why_en":  "Non-binding commitments from ByteDance, Alibaba and Tencent for the TSMC N3P-built inference GPU imply $16 billion–$22 billion in potential value, though Q2 2027 production and U.S. export controls pose hurdles.",
+                      "why_th":  "ข้อผูกมัดแบบไม่ผูกพันทางกฎหมายจาก ByteDance, Alibaba และ Tencent สำหรับชิป inference ที่ผลิตบนโหนด N3P ของ TSMC มีมูลค่าที่เป็นไปได้สูงถึง 1.6–2.2 หมื่นล้านดอลลาร์ แต่ยังติดข้อจำกัดการผลิตไตรมาส 2 ปี 2027 และกฎคุมส่งออกของสหรัฐฯ"
+                  },
+                  {
+                      "date":  "2026-12-18",
+                      "impact":  "positive",
+                      "publisher":  "AMD",
+                      "tickers":  [
+                                      "AMD"
+                                  ],
+                      "title_en":  "AMD and U.S. DOE deploy Lux AI supercomputer at Oak Ridge",
+                      "title_th":  "AMD และกระทรวงพลังงานสหรัฐฯ เปิดตัวซูเปอร์คอมพิวเตอร์ AI Lux ที่ Oak Ridge",
+                      "url":  "https://www.amd.com",
+                      "why_en":  "The deployment of AMD\u0027s EPYC CPUs, Instinct MI355X GPUs and Pensando networking in the DOE\u0027s Genesis Mission system validates AMD\u0027s full-stack AI platform for sovereign and scientific computing.",
+                      "why_th":  "การนำซีพียู EPYC การ์ดจอ Instinct MI355X และระบบเครือข่าย Pensando มาใช้ในโครงการ Genesis Mission ของกระทรวงพลังงานสหรัฐฯ ช่วยยืนยันศักยภาพแพลตฟอร์ม AI แบบครบวงจรของ AMD ในงานประมวลผลภาครัฐและวิทยาศาสตร์"
+                  },
+                  {
+                      "date":  "2026-12-22",
                       "impact":  "positive",
                       "publisher":  "Marvell Technology",
                       "tickers":  [
                                       "MRVL"
                                   ],
-                      "title_en":  "Marvell Q3 revenue jumps 52% to $3.16 billion on data center surge",
-                      "title_th":  "รายได้ไตรมาส 3 ของ Marvell พุ่ง 52% แตะ 3.16 พันล้านดอลลาร์ หนุนโดยดาต้าเซ็นเตอร์",
-                      "url":  "https://investor.marvell.com/news-events/press-releases/detail/1036/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction",
-                      "why_en":  "Data center revenue rose 75% YoY and management guided Q4 data center sales to more than double YoY while raising FY28 targets, confirming strong custom silicon and optical interconnect momentum.",
-                      "why_th":  "รายได้กลุ่มดาต้าเซ็นเตอร์โต 75% YoY และผู้บริหารคาดว่าไตรมาส 4 จะโตเกินเท่าตัวพร้อมปรับเป้ารายได้ปีงบ 2028 ขึ้น สะท้อนแรงส่งแข็งแกร่งของชิปคัสตอมและอุปกรณ์เชื่อมต่อออปติคัล"
+                      "title_en":  "Marvell files Lumentum merger proxy and earns NIST post-quantum certification",
+                      "title_th":  "Marvell ยื่นเอกสารควบรวม Lumentum และคว้าใบรับรอง NIST ด้าน post-quantum",
+                      "url":  "https://www.marvell.com",
+                      "why_en":  "Advancing the Lumentum proxy moves Marvell closer to expanding optical AI interconnect scale, while NIST certification for its LiquidSecurity 2 HSM strengthens data-center security positioning.",
+                      "why_th":  "ความคืบหน้าการยื่นเอกสารควบรวม Lumentum ช่วยผลักดันแผนขยายธุรกิจ optical interconnect สำหรับ AI ส่วนใบรับรอง NIST สำหรับ LiquidSecurity 2 HSM เสริมความแข็งแกร่งด้านความปลอดภัยในดาต้าเซ็นเตอร์"
                   },
                   {
-                      "date":  "2026-12-08",
+                      "date":  "2026-12-17",
                       "impact":  "positive",
-                      "publisher":  "Synopsys",
+                      "publisher":  "Onto Innovation",
                       "tickers":  [
-                                      "SNPS"
+                                      "ONTO"
                                   ],
-                      "title_en":  "Synopsys posts Q4 beat with record $14 billion backlog and solid FY27 outlook",
-                      "title_th":  "Synopsys โชว์งบไตรมาส 4 เหนือคาด พร้อมแบ็กล็อกนิวไฮ 1.4 หมื่นล้านดอลลาร์",
-                      "url":  "https://news.synopsys.com/2026-12-08-Synopsys-Posts-Financial-Results-for-Fourth-Quarter-and-Fiscal-Year-2026",
-                      "why_en":  "Q4 revenue rose 15.9% YoY to $2.61 billion and backlog jumped $3.1 billion sequentially—boosted by a $1 billion-plus Amazon IP deal—supporting FY27 revenue guidance of $11.1 billion to $11.2 billion.",
-                      "why_th":  "รายได้ไตรมาส 4 โต 15.9% YoY แตะ 2.61 พันล้านดอลลาร์ ขณะที่แบ็กล็อกเพิ่ม 3.1 พันล้านดอลลาร์ในไตรมาสเดียวจากดีล IP มูลค่ากว่า 1 พันล้านดอลลาร์กับ Amazon หนุนเป้ารายได้ปีงบ 2027 ที่ 1.11–1.12 หมื่นล้านดอลลาร์"
+                      "title_en":  "Onto Innovation lifts backlog to $1.5 billion, adds $400 million buyback",
+                      "title_th":  "Onto Innovation เพิ่มยอดแบ็กล็อกแตะ 1.5 พันล้านดอลลาร์ พร้อมซื้อหุ้นคืน 400 ล้านดอลลาร์",
+                      "url":  "https://investors.ontoinnovation.com",
+                      "why_en":  "Backlog climbed $200 million since prior earnings alongside ~$1.49 billion FY2026 revenue guidance (+45% YoY) and a $3 billion–$4 billion long-term target, underscoring strong HBM and advanced-packaging inspection demand.",
+                      "why_th":  "ยอดคำสั่งซื้อคงค้างเพิ่มขึ้น 200 ล้านดอลลาร์จากงวดก่อน พร้อมคาดการณ์รายได้ปี 2026 ราว 1.49 พันล้านดอลลาร์ (+45% YoY) และเป้าหมายระยะยาว 3–4 พันล้านดอลลาร์ สะท้อนความต้องการระบบตรวจสอบสำหรับ HBM และ advanced packaging ที่ร้อนแรง"
                   },
                   {
-                      "date":  "2026-12-09",
+                      "date":  "2026-12-14",
                       "impact":  "positive",
-                      "publisher":  "Tom\u0027s Hardware",
+                      "publisher":  "Nasdaq",
                       "tickers":  [
-                                      "STX",
-                                      "WDC"
+                                      "MKSI"
                                   ],
-                      "title_en":  "Seagate sells out entire 2027 HDD capacity as gross margins hit 60%",
-                      "title_th":  "Seagate ขายกำลังผลิต HDD ปี 2027 เต็มหมดแล้ว ดันอัตรากำไรขั้นต้นพุ่งแตะ 60%",
-                      "url":  "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
-                      "why_en":  "Seagate\u0027s CFO said 14 consecutive quarters of AI data center HDD shortages lifted gross margins from ~20% to ~60% with no price ceiling in sight, signaling exceptional pricing power across nearline HDD makers.",
-                      "why_th":  "CFO ของ Seagate เผยว่าภาวะขาดแคลน HDD ดาต้าเซ็นเตอร์ต่อเนื่อง 14 ไตรมาสช่วยดันอัตรากำไรขั้นต้นจากราว 20% ขึ้นสู่ 60% และยังไม่เห็นเพดานราคา สะท้อนอำนาจการตั้งราคาที่แข็งแกร่งมากของกลุ่มผู้ผลิต HDD ความจุสูง"
-                  },
-                  {
-                      "date":  "2026-12-04",
-                      "impact":  "mixed",
-                      "publisher":  "Reuters",
-                      "tickers":  [
-                                      "SKHY",
-                                      "MU",
-                                      "SNDK"
-                                  ],
-                      "title_en":  "SK hynix drops $45 billion New York NAND fab plan amid flash slowdown",
-                      "title_th":  "SK hynix พับแผนสร้างโรงงาน NAND มูลค่า 4.5 หมื่นล้านดอลลาร์ในนิวยอร์ก",
-                      "url":  "https://www.reuters.com/technology/sk-hynix-drops-45-billion-nand-factory-plan-upstate-new-york-sources-say-2026-12-04/",
-                      "why_en":  "Canceling the Solidigm-linked project reflects softer near-term NAND demand growth, but stricter capex discipline should help limit future industry oversupply.",
-                      "why_th":  "การยกเลิกโครงการที่เชื่อมโยงกับ Solidigm สะท้อนการชะลอตัวของดีมานด์ NAND ระยะสั้น แต่การคุมงบลงทุนอย่างมีวินัยจะช่วยลดความเสี่ยงภาวะโอเวอร์ซัพพลายในระยะถัดไป"
-                  },
-                  {
-                      "date":  "2026-12-07",
-                      "impact":  "negative",
-                      "publisher":  "Seeking Alpha",
-                      "tickers":  [
-                                      "MU",
-                                      "SNDK",
-                                      "SKHY"
-                                  ],
-                      "title_en":  "Bernstein downgrades Micron, warning memory prices may peak within 6–12 months",
-                      "title_th":  "Bernstein หั่นคำแนะนำ Micron เตือนราคาหน่วยความจำอาจถึงจุดสูงสุดใน 6–12 เดือน",
-                      "url":  "https://seekingalpha.com/article/4936355-micron-downgraded-at-bernstein-as-it-sees-memory-prices-peaking-over-next-6-12-months",
-                      "why_en":  "The downgrade highlighted growing cyclical-peak concerns for DRAM and NAND pricing, triggering sharp sector volatility ahead of Micron\u0027s December 17 earnings report.",
-                      "why_th":  "การปรับลดมุมมองตอกย้ำความกังวลว่าวัฏจักรขาขึ้นของราคา DRAM และ NAND กำลังเข้าใกล้จุดสูงสุด กดดันหุ้นกลุ่มหน่วยความจำผันผวนหนักก่อนงบ Micron วันที่ 17 ธันวาคม"
-                  },
-                  {
-                      "date":  "2026-12-12",
-                      "impact":  "positive",
-                      "publisher":  "The Motley Fool",
-                      "tickers":  [
-                                      "MU"
-                                  ],
-                      "title_en":  "Micron CHIPS Act buyback curb expires, unlocking $35.16 billion repurchase authorization",
-                      "title_th":  "ข้อจำกัด CHIPS Act ของ Micron หมดอายุ ปลดล็อกวงเงินซื้อหุ้นคืน 3.516 หมื่นล้านดอลลาร์",
-                      "url":  "https://www.fool.com/investing/2026/12/12/micron-just-unleashed-up-to-35-billion-in-share-bu/",
-                      "why_en":  "The December 9 expiration of two-year CHIPS Act subsidy restrictions restores Micron\u0027s flexibility to return cash to shareholders after a period of record AI-driven cash flow.",
-                      "why_th":  "การสิ้นสุดข้อจำกัดระยะ 2 ปีจากเงินอุดหนุน CHIPS Act เมื่อวันที่ 9 ธันวาคม ช่วยคืนความคล่องตัวให้ Micron ในการคืนเงินสดให้ผู้ถือหุ้นหลังกระแสเงินสดจากดีมานด์ AI พุ่งทำสถิติสูงสุด"
-                  },
-                  {
-                      "date":  "2026-12-08",
-                      "impact":  "mixed",
-                      "publisher":  "AMD",
-                      "tickers":  [
-                                      "AMD"
-                                  ],
-                      "title_en":  "AMD reorganizes leadership ahead of 2027 data center and GPU retirements",
-                      "title_th":  "AMD ปรับโครงสร้างผู้บริหารระดับสูง รับมือแผนเกษียณทีมดาต้าเซ็นเตอร์และ GPU ปี 2027",
-                      "url":  "https://newsroom.amd.com/news/2026-12-08-amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth",
-                      "why_en":  "AMD named Mark Papermaster President and CTO and elevated Dan McNamara and Vamsi Boppana to run Data Center and AI as veterans Forrest Norrod and David Wang plan 2027 retirements, introducing transition risk during its Helios rack-scale ramp.",
-                      "why_th":  "AMD แต่งตั้ง Mark Papermaster เป็น President และ CTO พร้อมดัน Dan McNamara และ Vamsi Boppana คุมกลุ่มดาต้าเซ็นเตอร์และ AI แทนผู้บริหารรุ่นเก๋าที่จะเกษียณในปี 2027 ซึ่งช่วยจัดทัพใหม่แต่เพิ่มความเสี่ยงช่วงเปลี่ยนผ่านระหว่างเร่งผลิตระบบแร็ก Helios"
-                  },
-                  {
-                      "date":  "2026-12-04",
-                      "impact":  "positive",
-                      "publisher":  "Wccftech",
-                      "tickers":  [
-                                      "INTC"
-                                  ],
-                      "title_en":  "Intel Foundry begins mass production of 120x120 mm AI chip packages",
-                      "title_th":  "Intel Foundry เริ่มผลิตจำนวนมากแพ็กเกจชิป AI ขนาดใหญ่พิเศษ 120x120 มม.",
-                      "url":  "https://wccftech.com/intel-becomes-the-only-foundry-able-to-mass-produce-9x-reticle-packages-spanning-120-x-120-mm-with-240-x-240-mm-quarter-panel-designs-in-development/",
-                      "why_en":  "Intel Foundry crossed 150 million combined EMIB and Foveros shipments and completed its first EMIB-T customer tape-out, strengthening its bid to win AI advanced-packaging overflow from TSMC.",
-                      "why_th":  "Intel Foundry ส่งมอบชิปแพ็กเกจ EMIB และ Foveros สะสมทะลุ 150 ล้านชิ้นและทำ EMIB-T tape-out ให้ลูกค้ารายแรกสำเร็จ เพิ่มโอกาสแย่งออเดอร์แพ็กเกจจิง AI ขั้นสูงที่ล้นจาก TSMC"
-                  },
-                  {
-                      "date":  "2026-12-09",
-                      "impact":  "positive",
-                      "publisher":  "Investing News Network",
-                      "tickers":  [
-                                      "GFS"
-                                  ],
-                      "title_en":  "GlobalFoundries finalizes $300 million U.S. CHIPS award for silicon photonics center",
-                      "title_th":  "GlobalFoundries ปิดดีลเงินหนุน CHIPS Act 300 ล้านดอลลาร์ ตั้งศูนย์ Silicon Photonics ในสหรัฐฯ",
-                      "url":  "https://investingnews.com/globalfoundries-us-department-of-commerce-finalize-300-million-rd-award/",
-                      "why_en":  "The finalized Commerce Department R\u0026D funding supports a Malta, New York center focused on 3D hybrid bonding and co-packaged optics to address energy bottlenecks in next-generation AI interconnects.",
-                      "why_th":  "งบวิจัยและพัฒนาจากกระทรวงพาณิชย์สหรัฐฯ จะใช้สร้างศูนย์ในรัฐนิวยอร์กเพื่อพัฒนา 3D hybrid bonding และ Co-Packaged Optics ซึ่งเป็นเทคโนโลยีสำคัญช่วยลดการใช้พลังงานของการเชื่อมต่อในระบบ AI รุ่นใหม่"
-                  },
-                  {
-                      "date":  "2026-12-01",
-                      "impact":  "positive",
-                      "publisher":  "Accesswire",
-                      "tickers":  [
-                                      "AEHR"
-                                  ],
-                      "title_en":  "Aehr Test Systems wins first FOX-XP production order from OpenLight Photonics",
-                      "title_th":  "Aehr Test Systems คว้าออเดอร์ผลิตจริง FOX-XP รายแรกจาก OpenLight Photonics",
-                      "url":  "https://www.accesswire.com/11323232/aehr-test-systems-receives-first-fox-xp-production-wafer-level-burn-in-order-from-openlight-photonics",
-                      "why_en":  "The nine-wafer burn-in cell order expands Aehr\u0027s commercial traction in silicon photonics optical interconnects for AI data centers beyond its legacy silicon-carbide market.",
-                      "why_th":  "ออเดอร์เครื่องทดสอบและเบิร์นอินพร้อมกัน 9 เวเฟอร์นี้ช่วยขยายฐานลูกค้าเชิงพาณิชย์ของ Aehr เข้าสู่ตลาด Silicon Photonics สำหรับการเชื่อมต่อในดาต้าเซ็นเตอร์ AI นอกเหนือจากกลุ่มชิป SiC เดิม"
+                      "title_en":  "MKS sets $9.5 billion base-case 2031 revenue target at Investor Day",
+                      "title_th":  "MKS ตั้งเป้ารายได้ปี 2031 กรณีฐานที่ 9.5 พันล้านดอลลาร์ในงาน Investor Day",
+                      "url":  "https://www.nasdaq.com",
+                      "why_en":  "Management modeled ~13% annual revenue growth, \u003e53% non-GAAP gross margin, 36% operating margin and $42 EPS by 2031 assuming a $300 billion wafer-fab equipment market fueled by AI and advanced packaging.",
+                      "why_th":  "ผู้บริหารคาดการณ์การเติบโตรายได้เฉลี่ยราว 13% ต่อปี อัตรากำไรขั้นต้น non-GAAP สูงกว่า 53% อัตรากำไรจากการดำเนินงาน 36% และกำไรต่อหุ้น 42 ดอลลาร์ในปี 2031 ภายใต้สมมติฐานตลาดเครื่องมือผลิตชิป 3 แสนล้านดอลลาร์จากแรงหนุน AI และ advanced packaging"
                   }
               ]
 },
 "L3":{
     "layer":  3,
     "name":  "AI Servers \u0026 Data Movement",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
-    "generatedAt":  "2026-12-14T07:26:56Z",
+    "generatedAt":  "2026-12-25T19:30:24Z",
     "period":  [
-                   "2026-11-30",
-                   "2026-12-14"
+                   "2026-12-12",
+                   "2026-12-26"
                ],
     "costUsd":  null,
-    "durationSec":  367,
+    "durationSec":  103,
     "tokens":  null,
     "brief":  {
-                  "en":  "Early December earnings from Broadcom, Marvell, Credo, Ciena and NetApp confirmed that hyperscaler demand for AI networking, optical interconnects and rack-scale systems is still accelerating into 2027, with Dell\u0027Oro reporting a 95% jump in Q3 data-center capex. At the same time, tighter U.S. export-control enforcement hit the server channel: NVIDIA revealed plans to retain ownership and lease complete AI systems to regional clouds starting with Vera Rubin, while House testimony disclosed blocked Supermicro deals over Southeast Asia diversion risks. Across optical and interconnect suppliers, order backlogs and 800G/1.6T demand continue to outstrip supply, though component bottlenecks and one-off inventory charges are creating near-term margin friction.",
-                  "th":  "ผลประกอบการต้นเดือนธันวาคมของ Broadcom, Marvell, Credo, Ciena และ NetApp ยืนยันว่าความต้องการระบบเครือข่าย AI, ออปติคอลอินเตอร์คอนเนกต์ และเซิร์ฟเวอร์ระดับแร็คจาก Hyperscaler ยังเร่งตัวต่อเนื่องไปถึงปี 2027 โดย Dell\u0027Oro รายงานว่างบลงทุนดาต้าเซ็นเตอร์ไตรมาส 3 พุ่งขึ้น 95% อย่างไรก็ตาม มาตรการคุมส่งออกของสหรัฐฯ ที่เข้มงวดขึ้นเริ่มกระทบช่องทางขายเซิร์ฟเวอร์ หลัง NVIDIA ประกาศแผนถือกรรมสิทธิ์และปล่อยเช่าระบบ AI ทั้งชุดให้คลาวด์ภูมิภาคตั้งแต่รุ่น Vera Rubin ขณะที่คำให้การต่อสภาคองเกรสเผยว่ามีการระงับดีลของ Supermicro จากความเสี่ยงการลักลอบส่งต่อผ่านเอเชียตะวันออกเฉียงใต้ ด้านผู้ผลิตออปติคอลและชิปเชื่อมต่อยังคงมีคำสั่งซื้อ 800G/1.6T ล้นเกินกำลังการผลิต แต่คอขวดชิ้นส่วนและการตั้งสำรองสินค้าคงคลังเริ่มกดดันอัตรากำไรในระยะสั้น"
+                  "en":  "Regulatory and governance pressure dominated Layer 3 in late December as Congress overwhelmingly passed the Export Controls Modernization Act of 2026 (S. 6088) and S\u0026P downgraded NVIDIA\u0027s credit rating to AA- on control and compliance concerns, triggering sharp pullbacks across optical and AI hardware names. Fundamentally, AI infrastructure demand stayed robust, led by Jabil\u0027s FY27 revenue guidance hike to $50.4B, reported SpaceX plans to buy ~$250B of NVIDIA chips in 2027, Cisco reaching record highs on $9.3B in cumulative AI orders, and bullish Wall Street initiations across optical interconnects.",
+                  "th":  "แรงกดดันด้านกฎระเบียบและธรรมาภิบาลเป็นประเด็นหลักของเลเยอร์ 3 ในช่วงปลายเดือนธันวาคม หลังสภาคองเกรสผ่านร่างกฎหมาย Export Controls Modernization Act of 2026 (S. 6088) อย่างท่วมท้น และ S\u0026P ปรับลดอันดับเครดิต NVIDIA ลงสู่ AA- จากความกังวลด้านการควบคุมภายในและการปฏิบัติตามกฎส่งออก ส่งผลให้หุ้นกลุ่มออปติคอลและฮาร์ดแวร์ AI ปรับตัวลงแรง อย่างไรก็ตาม ปัจจัยพื้นฐานด้านดีมานด์โครงสร้างพื้นฐาน AI ยังแข็งแกร่ง นำโดย Jabil ที่ปรับเพิ่มเป้ารายได้ปี 2027 เป็น 5.04 หมื่นล้านดอลลาร์ รายงานว่า SpaceX เตรียมซื้อชิป NVIDIA ราว 2.5 แสนล้านดอลลาร์ในปี 2027 Cisco ทำจุดสูงสุดใหม่จากยอดสั่งซื้อ AI สะสม 9.3 พันล้านดอลลาร์ และบทวิเคราะห์เชิงบวกต่อกลุ่มออปติคอลอินเตอร์คอนเนกต์"
               },
     "themes":  {
                    "en":  [
-                              "Blockbuster AI networking earnings",
-                              "NVIDIA server leasing shift",
-                              "800G/1.6T optical supply crunch",
-                              "Southeast Asia export scrutiny"
+                              "US export control bill",
+                              "Optical interconnect cycle",
+                              "Hyperscaler AI demand",
+                              "Governance and credit risk"
                           ],
                    "th":  [
-                              "งบกลุ่มเครือข่าย AI โตทะลุเป้า",
-                              "NVIDIA เปลี่ยนโมเดลปล่อยเช่าเซิร์ฟเวอร์",
-                              "ออปติคอล 800G/1.6T ผลิตไม่ทันดีมานด์",
-                              "คุมเข้มส่งออกผ่านอาเซียน"
+                              "กฎหมายคุมส่งออกสหรัฐฯ",
+                              "วัฏจักรออปติคอลอินเตอร์คอนเนกต์",
+                              "ดีมานด์ AI ไฮเปอร์สเกลเลอร์",
+                              "ความเสี่ยงธรรมาภิบาลและเครดิต"
                           ]
                },
     "items":  [
                   {
-                      "date":  "2026-12-09",
-                      "impact":  "positive",
-                      "publisher":  "PR Newswire",
-                      "tickers":  [
-                                      "AVGO"
-                                  ],
-                      "title_en":  "Broadcom Q4 AI chip revenue surges 245% to $22.3 billion",
-                      "title_th":  "Broadcom รายได้ชิป AI ไตรมาส 4 พุ่ง 245% แตะ 22.3 พันล้านดอลลาร์",
-                      "url":  "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html",
-                      "why_en":  "Total Q4 FY26 revenue nearly doubled to $35.44 billion with Q1 AI guidance of $26 billion and a ~$125 billion FY27 AI trajectory, confirming sustained hyperscaler spending on custom ASICs and Ethernet fabrics.",
-                      "why_th":  "รายได้รวม Q4 FY26 โตเกือบเท่าตัวเป็น 35.44 พันล้านดอลลาร์ พร้อมคาดการณ์รายได้ชิป AI ไตรมาสหน้า 26 พันล้านดอลลาร์ และแนวโน้มทั้งปี FY27 ราว 125 พันล้านดอลลาร์ สะท้อนการลงทุนของ Hyperscaler ในชิป Custom ASIC และเครือข่าย Ethernet ที่ยังแรงต่อเนื่อง"
-                  },
-                  {
-                      "date":  "2026-12-10",
-                      "impact":  "mixed",
-                      "publisher":  "Tom\u0027s Hardware",
+                      "date":  "2026-12-21",
+                      "impact":  "negative",
+                      "publisher":  "Manufacturing Dive",
                       "tickers":  [
                                       "NVDA",
-                                      "DELL",
-                                      "SMCI",
-                                      "HPE"
-                                  ],
-                      "title_en":  "NVIDIA plans to lease rather than sell AI systems to regional clouds",
-                      "title_th":  "NVIDIA เตรียมเปลี่ยนมาปล่อยเช่าระบบ AI ให้คลาวด์ภูมิภาคแทนการขายขาด",
-                      "url":  "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them",
-                      "why_en":  "CEO Jensen Huang told the House Intelligence Committee NVIDIA will retain ownership of Vera Rubin systems for overseas regional clouds to curb diversion, tightening compliance for NVIDIA while raising distribution risk for server OEMs like Dell.",
-                      "why_th":  "ซีอีโอ Jensen Huang ชี้แจงต่อคณะกรรมาธิการข่าวกรองสหรัฐฯ ว่า NVIDIA จะคงกรรมสิทธิ์ระบบ Vera Rubin ที่ส่งให้คลาวด์ภูมิภาคต่างประเทศเพื่อกันการลักลอบส่งต่อ ช่วยคุมความเสี่ยงด้านกฎหมายให้ NVIDIA แต่สร้างแรงกดดันต่อรูปแบบการขายของพันธมิตรเซิร์ฟเวอร์อย่าง Dell, SMCI และ HPE"
-                  },
-                  {
-                      "date":  "2026-12-01",
-                      "impact":  "positive",
-                      "publisher":  "Business Wire",
-                      "tickers":  [
+                                      "AVGO",
                                       "MRVL",
-                                      "LITE"
+                                      "COHR",
+                                      "LITE",
+                                      "FN",
+                                      "AAOI",
+                                      "CLS",
+                                      "ALAB",
+                                      "CRDO"
                                   ],
-                      "title_en":  "Marvell Q3 revenue jumps 52% to $3.155 billion; raises FY28 outlook above $22 billion",
-                      "title_th":  "Marvell รายได้ Q3 พุ่ง 52% แตะ 3.155 พันล้านดอลลาร์ พร้อมปรับเพิ่มเป้า FY28 ทะลุ 22 พันล้านดอลลาร์",
-                      "url":  "https://www.businesswire.com/news/home/20261201757612/en/Marvell-Technology-Inc.-Reports-Third-Quarter-of-Fiscal-Year-2027-Financial-Results-and-Provides-Update-on-Lumentum-Transaction",
-                      "why_en":  "Data-center revenue surged 75% year-over-year to $2.65 billion with Q4 guided to $3.9 billion, while Marvell advanced its all-stock Lumentum acquisition targeting $1 billion in cost synergies.",
-                      "why_th":  "รายได้ดาต้าเซ็นเตอร์โต 75% YoY แตะ 2.65 พันล้านดอลลาร์ และคาดการณ์ Q4 พุ่งสู่ 3.9 พันล้านดอลลาร์ ขณะที่ Marvell เดินหน้าดีลควบรวม Lumentum แบบแลกหุ้นโดยตั้งเป้าลดต้นทุนร่วมกันได้ 1 พันล้านดอลลาร์"
+                      "title_en":  "Congress passes Export Controls Modernization Act targeting AI chips",
+                      "title_th":  "สภาคองเกรสผ่านร่างกฎหมาย Export Controls Modernization Act คุมชิป AI เข้มงวดขึ้น",
+                      "url":  "https://www.manufacturingdive.com",
+                      "why_en":  "The Senate passed S. 6088 unanimously and the House voted 331-0 to codify AI chip bans, add location-tracking mandates, license remote cloud access, and pressure allies to align tool controls within 150 days.",
+                      "why_th":  "วุฒิสภาผ่านร่างกฎหมาย S. 6088 เป็นเอกฉันท์และสภาผู้แทนฯ โหวตผ่าน 331-0 เพื่อบังคับใช้การห้ามส่งออกชิป AI เป็นกฎหมายถาวร เพิ่มข้อกำหนดติดตามตำแหน่งชิป คุมการเช่าใช้คลาวด์ทางไกล และกดดันพันธมิตรให้ปรับใช้กฎควบคุมเครื่องมือผลิตชิปภายใน 150 วัน"
                   },
                   {
-                      "date":  "2026-12-10",
+                      "date":  "2026-12-23",
                       "impact":  "mixed",
-                      "publisher":  "Ciena",
+                      "publisher":  "The New York Times",
+                      "tickers":  [
+                                      "NVDA"
+                                  ],
+                      "title_en":  "SpaceX reportedly set to buy $250B of NVIDIA chips in 2027",
+                      "title_th":  "มีรายงานว่า SpaceX เตรียมซื้อชิป NVIDIA มูลค่าราว 2.5 แสนล้านดอลลาร์ในปี 2027",
+                      "url":  "https://www.nytimes.com",
+                      "why_en":  "If realized, roughly $250B in orders would equal about one-third of NVIDIA\u0027s projected 2027 revenue, showing massive AI buildout demand while highlighting customer concentration risk.",
+                      "why_th":  "หากเกิดขึ้นจริง คำสั่งซื้อราว 2.5 แสนล้านดอลลาร์จะคิดเป็นประมาณหนึ่งในสามของรายได้ที่คาดการณ์ในปี 2027 ของ NVIDIA สะท้อนความต้องการโครงสร้างพื้นฐาน AI มหาศาล แต่ก็ตอกย้ำความเสี่ยงจากการพึ่งพิงลูกค้ารายใหญ่"
+                  },
+                  {
+                      "date":  "2026-12-22",
+                      "impact":  "negative",
+                      "publisher":  "S\u0026P Global Ratings",
+                      "tickers":  [
+                                      "NVDA"
+                                  ],
+                      "title_en":  "S\u0026P downgrades NVIDIA credit rating to AA- with negative outlook",
+                      "title_th":  "S\u0026P ปรับลดอันดับเครดิต NVIDIA ลงสู่ AA- พร้อมแนวโน้มเชิงลบ",
+                      "url":  "https://www.spglobal.com",
+                      "why_en":  "S\u0026P cited material internal control weaknesses, executive oversight gaps, regulatory probes, and export-compliance risks rather than core demand, while affirming short-term A-1+ ratings.",
+                      "why_th":  "S\u0026P ระบุถึงจุดอ่อนที่มีนัยสำคัญในการควบคุมภายใน ช่องโหว่ด้านการกำกับดูแลของฝ่ายบริหาร การสอบสวนจากหน่วยงานกำกับดูแล และความเสี่ยงด้านการปฏิบัติตามกฎส่งออก มากกว่าปัญหาความต้องการสินค้า โดยยังคงอันดับระยะสั้นไว้ที่ A-1+"
+                  },
+                  {
+                      "date":  "2026-12-16",
+                      "impact":  "positive",
+                      "publisher":  "Jabil",
+                      "tickers":  [
+                                      "JBL"
+                                  ],
+                      "title_en":  "Jabil beats Q1 FY27 estimates and raises full-year outlook to $50.4B",
+                      "title_th":  "Jabil ทำกำไรไตรมาส 1 ปีบัญชี 2027 เกินคาด พร้อมปรับเพิ่มเป้ารายได้ทั้งปีเป็น 5.04 หมื่นล้านดอลลาร์",
+                      "url":  "https://www.jabil.com",
+                      "why_en":  "Q1 revenue jumped 51% YoY to $12.55B with core EPS of $4.96, and Jabil lifted its FY27 AI-related revenue forecast to $27.6B (+92% YoY) as it adds a third major hyperscaler.",
+                      "why_th":  "รายได้ไตรมาส 1 พุ่งขึ้น 51% YoY แตะ 1.255 หมื่นล้านดอลลาร์ และ EPS ปรับปรุงอยู่ที่ 4.96 ดอลลาร์ พร้อมปรับเพิ่มเป้ารายได้ AI ปี 2027 เป็น 2.76 หมื่นล้านดอลลาร์ (+92% YoY) จากการได้ลูกค้าระดับไฮเปอร์สเกลเลอร์รายใหญ่รายที่สาม"
+                  },
+                  {
+                      "date":  "2026-12-22",
+                      "impact":  "negative",
+                      "publisher":  "Kalkine Media",
+                      "tickers":  [
+                                      "COHR",
+                                      "LITE",
+                                      "FN",
+                                      "AAOI",
+                                      "CLS"
+                                  ],
+                      "title_en":  "Optical and AI hardware stocks slump after chip export vote",
+                      "title_th":  "หุ้นกลุ่มออปติคอลและฮาร์ดแวร์ AI ร่วงหนักหลังสภาผู้แทนฯ ผ่านกฎหมายคุมส่งออกชิป",
+                      "url":  "https://kalkine.com.au",
+                      "why_en":  "Following the House\u0027s 331-0 vote on S. 6088, COHR fell 11.6%, AAOI 8.6%, LITE 8.3%, FN about 7%, and CLS about 7% on cross-border deployment concerns.",
+                      "why_th":  "หลังสภาผู้แทนฯ โหวตผ่านร่าง S. 6088 ด้วยคะแนน 331-0 หุ้น COHR ร่วง 11.6%, AAOI 8.6%, LITE 8.3%, FN ราว 7% และ CLS ราว 7% จากความกังวลด้านการวางระบบข้ามประเทศ"
+                  },
+                  {
+                      "date":  "2026-12-15",
+                      "impact":  "positive",
+                      "publisher":  "TradingView",
+                      "tickers":  [
+                                      "COHR",
+                                      "MTSI",
+                                      "ALAB",
+                                      "CRDO",
+                                      "AAOI"
+                                  ],
+                      "title_en":  "Piper Sandler initiates optical interconnect group at Overweight",
+                      "title_th":  "Piper Sandler เริ่มให้คำแนะนำ Overweight กลุ่มออปติคอลอินเตอร์คอนเนกต์",
+                      "url":  "https://www.tradingview.com",
+                      "why_en":  "Naming Coherent its top pick, Piper Sandler expects the optical interconnect market to double by 2030 as 3.2T switches drive shifts toward NPO and CPO alongside 40% AI capex growth in 2028.",
+                      "why_th":  "Piper Sandler เลือก Coherent เป็นหุ้นเด่น และคาดว่าตลาดออปติคอลอินเตอร์คอนเนกต์จะขยายตัวเท่าตัวภายในปี 2030 เมื่อสวิตช์ความเร็ว 3.2T ผลักดันการเปลี่ยนสู่ NPO และ CPO รวมถึงงบลงทุน AI ที่คาดว่าจะโต 40% ในปี 2028"
+                  },
+                  {
+                      "date":  "2026-12-16",
+                      "impact":  "positive",
+                      "publisher":  "Seeking Alpha",
                       "tickers":  [
                                       "CIEN"
                                   ],
-                      "title_en":  "Ciena hits record $10.9 billion backlog and $5 billion buyback, but inventory charge weighs on EPS",
-                      "title_th":  "Ciena โชว์ Backlog ทำสถิติ 10.9 พันล้านดอลลาร์ พร้อมซื้อหุ้นคืน 5 พันล้าน แต่ตั้งสำรองสินค้ากดดันกำไร",
-                      "url":  "https://www.ciena.com/about/newsroom/press-releases/2026/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results",
-                      "why_en":  "Q4 revenue grew 33% to $1.80 billion and FY27 revenue guidance rose to $8.60 billion on booming cloud optical interconnects, but a $128 million legacy inventory write-down cut adjusted margins by 3.4 percentage points.",
-                      "why_th":  "รายได้ Q4 โต 33% เป็น 1.80 พันล้านดอลลาร์ และปรับเป้ารายได้ FY27 ขึ้นเป็น 8.60 พันล้านดอลลาร์จากดีมานด์เชื่อมโยงดาต้าเซ็นเตอร์คลาวด์ แต่การตั้งสำรองสินค้าคงคลังรุ่นเก่า 128 ล้านดอลลาร์ฉุดอัตรากำไรขั้นต้นปรับปรุงลดลง 3.4 จุดเปอร์เซ็นต์"
+                      "title_en":  "Susquehanna initiates Ciena at Positive on AI data-center interconnect demand",
+                      "title_th":  "Susquehanna เริ่มให้คำแนะนำ Positive แก่ Ciena รับดีมานด์เชื่อมต่อดาต้าเซ็นเตอร์ AI",
+                      "url":  "https://seekingalpha.com",
+                      "why_en":  "The firm highlighted Ciena\u0027s hyperscaler relationships, $10.9B record backlog, and Nubis acquisition for co-packaged optics and active copper cables as underappreciated growth drivers.",
+                      "why_th":  "บริษัทวิจัยชูความสัมพันธ์กับไฮเปอร์สเกลเลอร์ มูลค่างานในมือสูงสุดเป็นประวัติการณ์ 1.09 หมื่นล้านดอลลาร์ และดีลซื้อกิจการ Nubis ด้าน co-packaged optics และสายทองแดงแอกทีฟว่าเป็นแรงหนุนการเติบโตที่ตลาดยังประเมินต่ำไป"
                   },
                   {
-                      "date":  "2026-12-01",
+                      "date":  "2026-12-14",
                       "impact":  "positive",
-                      "publisher":  "Business Wire",
+                      "publisher":  "Morningstar",
                       "tickers":  [
-                                      "CRDO"
+                                      "OSS"
                                   ],
-                      "title_en":  "Credo Q2 revenue doubles to $540.2 million as ZeroFlap optics gain hyperscaler qualification",
-                      "title_th":  "Credo รายได้ Q2 โตเท่าตัวแตะ 540.2 ล้านดอลลาร์ หลัง ZeroFlap Optics ผ่านการรับรองจาก Hyperscaler",
-                      "url":  "https://www.businesswire.com/news/home/20261201416805/en/Credo-Technology-Group-Holding-Ltd-Reports-Second-Quarter-of-Fiscal-Year-2027-Financial-Results",
-                      "why_en":  "Q3 FY27 revenue guidance of $645–$655 million underscores rapid active electrical cable and optical adoption across AI clusters, even as ~50% single-customer concentration remains a watchpoint.",
-                      "why_th":  "การคาดการณ์รายได้ Q3 FY27 ที่ 645–655 ล้านดอลลาร์ตอกย้ำการเติบโตแรงของสาย AEC และอุปกรณ์เชื่อมต่อออปติคอลในคลัสเตอร์ AI แม้การพึ่งพาลูกค้ารายใหญ่ราว 50% ยังเป็นประเด็นที่ต้องติดตาม"
+                      "title_en":  "One Stop Systems acquires Novi Space for $32 million",
+                      "title_th":  "One Stop Systems เข้าซื้อกิจการ Novi Space มูลค่า 32 ล้านดอลลาร์",
+                      "url":  "https://www.morningstar.com",
+                      "why_en":  "The $19M cash and $13M stock deal adds radiation-hardened onboard AI computers for satellites, with OSS guiding for at least 50% consolidated revenue growth in 2027.",
+                      "why_th":  "ดีลเงินสด 19 ล้านดอลลาร์และหุ้น 13 ล้านดอลลาร์ช่วยเพิ่มเทคโนโลยีคอมพิวเตอร์ AI ทนรังสีสำหรับดาวเทียม พร้อมตั้งเป้ารายได้รวมปี 2027 เติบโตอย่างน้อย 50%"
                   },
                   {
-                      "date":  "2026-12-01",
+                      "date":  "2026-12-23",
                       "impact":  "positive",
-                      "publisher":  "NVIDIA",
-                      "tickers":  [
-                                      "NVDA",
-                                      "DELL",
-                                      "HPE",
-                                      "CSCO"
-                                  ],
-                      "title_en":  "NVIDIA launches Vera RTX PRO Server for enterprise AI agents with Dell, HPE and Cisco",
-                      "title_th":  "NVIDIA เปิดตัว Vera RTX PRO Server สำหรับ AI Agent องค์กร ร่วมกับ Dell, HPE และ Cisco",
-                      "url":  "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-US-Technology-Leaders-Make-Agents-Faster-and-Safer/default.aspx",
-                      "why_en":  "The modular MGX platform pairs Vera CPUs, RTX PRO 6000 Blackwell GPUs, ConnectX-9 SuperNICs and BlueField-4 DPUs, opening a new enterprise AI server upgrade cycle shipping in the first half of 2027.",
-                      "why_th":  "แพลตฟอร์ม MGX รุ่นใหม่ผสาน Vera CPU, RTX PRO 6000 Blackwell GPU, ConnectX-9 และ BlueField-4 ช่วยเปิดรอบอัปเกรดเซิร์ฟเวอร์ AI ระดับองค์กรที่ Dell, HPE และ Cisco เตรียมวางจำหน่ายในครึ่งแรกปี 2027"
-                  },
-                  {
-                      "date":  "2026-12-10",
-                      "impact":  "positive",
-                      "publisher":  "PR Newswire",
-                      "tickers":  [
-                                      "DELL",
-                                      "SMCI"
-                                  ],
-                      "title_en":  "Dell\u0027Oro: Q3 data-center capex surged 95% as Dell led branded OEM server revenue",
-                      "title_th":  "Dell\u0027Oro เผยงบลงทุนดาต้าเซ็นเตอร์ Q3 พุ่ง 95% โดย Dell ครองแชมป์ยอดขายเซิร์ฟเวอร์ OEM",
-                      "url":  "https://www.prnewswire.com/news-releases/data-center-capex-surged-95-percent-in-3q-2026-as-ai-infrastructure-investments-broadened-according-to-delloro-group-303328514.html",
-                      "why_en":  "Branded OEMs led by Dell and Supermicro regained market share from white-box builders in Q3 2026, with Dell\u0027s server average selling prices nearly tripling year-over-year on rack-scale GPU deployments.",
-                      "why_th":  "ผู้ผลิตเซิร์ฟเวอร์แบรนด์เนมนำโดย Dell และ Supermicro ชิงส่วนแบ่งตลาดคืนจากกลุ่ม White-box ได้ในไตรมาส 3/2026 โดยราคาขายเฉลี่ยเซิร์ฟเวอร์ของ Dell พุ่งเกือบ 3 เท่า YoY จากระบบ GPU ระดับแร็ค"
-                  },
-                  {
-                      "date":  "2026-12-07",
-                      "impact":  "positive",
-                      "publisher":  "Nasdaq",
-                      "tickers":  [
-                                      "ANET"
-                                  ],
-                      "title_en":  "Arista Networks projects AI networking revenue doubling to $7 billion in 2027",
-                      "title_th":  "Arista Networks คาดรายได้เครือข่าย AI โตเท่าตัวสู่ 7 พันล้านดอลลาร์ในปี 2027",
-                      "url":  "https://www.nasdaq.com/articles/arista-networks-sees-ai-revenue-doubling-to-%247-billion-in-2027",
-                      "why_en":  "At early-December investor conferences, management guided 2027 overall revenue growth of 38%–40% with ~49% operating margins, reinforcing Ethernet\u0027s momentum in hyperscale AI clusters.",
-                      "why_th":  "ผู้บริหารให้แนวทางในงานสัมมนาการลงทุนต้นเดือนธันวาคมว่ารายได้รวมปี 2027 จะโต 38%–40% พร้อมอัตรากำไรจากการดำเนินงานราว 49% ตอกย้ำแรงส่งของเครือข่าย Ethernet ในคลัสเตอร์ AI ขนาดใหญ่"
-                  },
-                  {
-                      "date":  "2026-12-01",
-                      "impact":  "positive",
-                      "publisher":  "Business Wire",
-                      "tickers":  [
-                                      "NTAP"
-                                  ],
-                      "title_en":  "NetApp Q2 revenue jumps 35% to record $2.30 billion on 450 AI customer wins",
-                      "title_th":  "NetApp รายได้ Q2 โต 35% ทำสถิติ 2.30 พันล้านดอลลาร์ หลังคว้าดีลลูกค้า AI ราว 450 ราย",
-                      "url":  "https://www.businesswire.com/news/home/20261201777265/en/NetApp-Reports-Second-Quarter-of-Fiscal-Year-2027-Results",
-                      "why_en":  "All-flash array revenue rose 45% year-over-year and NetApp lifted FY27 revenue guidance to ~$9.05 billion while rolling out its Novus architecture for large GPU clusters, offsetting mild memory-cost margin pressure.",
-                      "why_th":  "ยอดขายสตอเรจ All-flash โต 45% YoY ทำให้ NetApp ปรับเป้ารายได้ทั้งปี FY27 ขึ้นเป็นราว 9.05 พันล้านดอลลาร์ พร้อมเปิดตัวสถาปัตยกรรม Novus สำหรับคลัสเตอร์ GPU ขนาดใหญ่ ชดเชยแรงกดดันต้นทุนหน่วยความจำที่เพิ่มขึ้นเล็กน้อย"
-                  },
-                  {
-                      "date":  "2026-12-08",
-                      "impact":  "negative",
-                      "publisher":  "24/7 Wall St.",
-                      "tickers":  [
-                                      "SMCI",
-                                      "NVDA",
-                                      "DELL"
-                                  ],
-                      "title_en":  "House transcripts show NVIDIA blocked Supermicro AI server deals over diversion risks",
-                      "title_th":  "เอกสารสภาคองเกรสเผย NVIDIA เคยระงับดีลเซิร์ฟเวอร์ Supermicro จากความเสี่ยงส่งต่อชิป",
-                      "url":  "https://247wallst.com/investing/2026/12/08/super-micro-stock-slides-after-nvidia-reveals-it-blocked-deals/",
-                      "why_en":  "Closed-door congressional testimony by NVIDIA\u0027s general counsel highlighted heightened U.S. export-control scrutiny on AI server shipments through Southeast Asia, adding compliance friction for Supermicro and server OEMs.",
-                      "why_th":  "คำให้การแบบปิดของหัวหน้าฝ่ายกฎหมาย NVIDIA ต่อสภาคองเกรสสะท้อนการตรวจสอบมาตรการคุมส่งออกเซิร์ฟเวอร์ AI ผ่านเอเชียตะวันออกเฉียงใต้ที่เข้มงวดขึ้น เพิ่มความเสี่ยงและขั้นตอนการส่งมอบให้ Supermicro และผู้ผลิตเซิร์ฟเวอร์รายอื่น"
-                  },
-                  {
-                      "date":  "2026-12-08",
-                      "impact":  "positive",
-                      "publisher":  "Investing.com",
-                      "tickers":  [
-                                      "ALAB"
-                                  ],
-                      "title_en":  "Astera Labs Scorpio fabric switch line crosses $1 billion annualized revenue run-rate",
-                      "title_th":  "Astera Labs เผยสวิตช์ Scorpio ทำรายได้เทียบเท่าต่อปีทะลุ 1 พันล้านดอลลาร์แล้ว",
-                      "url":  "https://www.investing.com/news/stock-market-news/astera-labs-at-raymond-james-conference-scaling-beyond-the-gpu-93CH-3413552",
-                      "why_en":  "Crossing a $1 billion run-rate makes Scorpio Astera Labs\u0027 largest business segment, validating rapid hyperscaler adoption of its multi-rack AI server connectivity switches.",
-                      "why_th":  "การทำรายได้เทียบเท่าต่อปีทะลุ 1 พันล้านดอลลาร์ทำให้กลุ่มสวิตช์ Scorpio กลายเป็นธุรกิจใหญ่ที่สุดของ Astera Labs ยืนยันการนำไปใช้งานอย่างรวดเร็วในโครงสร้างเซิร์ฟเวอร์ AI แบบหลายแร็คของ Hyperscaler"
-                  },
-                  {
-                      "date":  "2026-12-09",
-                      "impact":  "mixed",
-                      "publisher":  "Investing.com",
-                      "tickers":  [
-                                      "AAOI"
-                                  ],
-                      "title_en":  "Applied Optoelectronics says 800G and 1.6T transceiver demand vastly outstrips supply",
-                      "title_th":  "Applied Optoelectronics เผยดีมานด์ออปติคอล 800G และ 1.6T ล้นเกินกำลังการผลิตมาก",
-                      "url":  "https://www.investing.com/news/stock-market-news/applied-optoelectronics-at-raymond-james-conference-demand-stays-strong-932CH-4663673",
-                      "why_en":  "Management told the Raymond James conference it is aggressively expanding factories in Texas, Taiwan and China to meet hyperscale optical demand, though tight DSP and TIA chip supply constrains near-term ramp speed.",
-                      "why_th":  "ผู้บริหารเปิดเผยในงาน Raymond James ว่ากำลังเร่งขยายโรงงานในเท็กซัส ไต้หวัน และจีนเพื่อรองรับคำสั่งซื้อจากคลาวด์รายใหญ่ แต่ภาวะขาดแคลนชิป DSP และ TIA ยังจำกัดความเร็วในการเพิ่มกำลังการผลิตระยะสั้น"
-                  },
-                  {
-                      "date":  "2026-12-09",
-                      "impact":  "positive",
-                      "publisher":  "Investing.com",
+                      "publisher":  "HigherGov",
                       "tickers":  [
                                       "KEYS"
                                   ],
-                      "title_en":  "Keysight cites unusual FY27 visibility as AI 800G/1.6T testing demand outpaces supply",
-                      "title_th":  "Keysight ชี้เห็นภาพรายได้ FY27 ชัดเจนผิดปกติ หลังดีมานด์ทดสอบลิงก์ AI 800G/1.6T ล้นกำลังผลิต",
-                      "url":  "https://www.investing.com/news/stock-market-news/keysight-at-barclays-tech-conference-ai-demand-powers-growth-93CH-4458321",
-                      "why_en":  "Following Truist\u0027s Dec 8 upgrade to Buy, Keysight told Barclays its elevated backlog supports ~20% base revenue growth in FY27 as data centers qualify faster optical and electrical interconnects.",
-                      "why_th":  "หลัง Truist ปรับเพิ่มคำแนะนำเป็น Buy เมื่อวันที่ 8 ธ.ค. Keysight แจ้งในงาน Barclays ว่า Backlog ที่สูงรองรับการเติบโตของรายได้พื้นฐานราว 20% ในปี FY27 ตามการทดสอบมาตรฐานเชื่อมต่อความเร็วสูงของดาต้าเซ็นเตอร์ AI"
+                      "title_en":  "Keysight wins up to $40.25M U.S. Air Force contract",
+                      "title_th":  "Keysight คว้าสัญญากองทัพอากาศสหรัฐฯ มูลค่าสูงสุด 40.25 ล้านดอลลาร์",
+                      "url":  "https://www.highergov.com",
+                      "why_en":  "The sole-source requirements contract supplies Versatile Diagnostic Analog Test Station (VDATS) assembly kits for military avionics maintenance through December 2031.",
+                      "why_th":  "สัญญาจัดหาแบบเจาะจงรายเดียวนี้ครอบคลุมชุดประกอบสถานีทดสอบ VDATS สำหรับงานซ่อมบำรุงอุปกรณ์อิเล็กทรอนิกส์การบินทางทหารไปจนถึงเดือนธันวาคม 2031"
                   },
                   {
-                      "date":  "2026-12-07",
+                      "date":  "2026-12-24",
                       "impact":  "positive",
-                      "publisher":  "Nasdaq",
+                      "publisher":  "TradingNEWS",
                       "tickers":  [
-                                      "SITM"
+                                      "CSCO"
                                   ],
-                      "title_en":  "SiTime 3-for-1 forward stock split takes effect on December 7",
-                      "title_th":  "SiTime แตกพาร์หุ้น 3 ต่อ 1 มีผลซื้อขายอย่างเป็นทางการวันที่ 7 ธันวาคม",
-                      "url":  "https://www.nasdaq.com/articles/sitime-corporation-reports-amendment-certificate-incorporation-and-forward-stock-split",
-                      "why_en":  "The split triples share count to improve liquidity as SiTime integrates Renesas\u0027s timing business and scales MEMS clock chips across AI data centers.",
-                      "why_th":  "การแตกพาร์ช่วยเพิ่มจำนวนหุ้น 3 เท่าเพื่อเสริมสภาพคล่อง ขณะที่ SiTime เดินหน้าควบรวมธุรกิจชิปจับเวลาจาก Renesas และขยายตลาดชิป MEMS ในดาต้าเซ็นเตอร์ AI"
+                      "title_en":  "Cisco hits all-time high above $133 on AI networking demand",
+                      "title_th":  "Cisco ทำจุดสูงสุดใหม่ตลอดกาลเหนือ 133 ดอลลาร์จากดีมานด์เครือข่าย AI",
+                      "url":  "https://www.tradingnews.com",
+                      "why_en":  "Shares touched $133.49 intraday on Christmas Eve (over $516B market cap), extending a 2026 rally driven by $9.3B in cumulative hyperscaler AI orders and a $9B FY27 AI revenue goal.",
+                      "why_th":  "ราคาหุ้นแตะระดับสูงสุดระหว่างวันที่ 133.49 ดอลลาร์ในวันคริสต์มาสอีฟ (มูลค่าตลาดกว่า 5.16 แสนล้านดอลลาร์) ต่อยอดขาขึ้นปี 2026 จากยอดสั่งซื้อ AI สะสม 9.3 พันล้านดอลลาร์และเป้ารายได้ AI ปีบัญชี 2027 ที่ 9 พันล้านดอลลาร์"
+                  },
+                  {
+                      "date":  "2026-12-16",
+                      "impact":  "negative",
+                      "publisher":  "Cisco",
+                      "tickers":  [
+                                      "CSCO"
+                                  ],
+                      "title_en":  "Cisco warns of actively exploited critical firewall vulnerability",
+                      "title_th":  "Cisco เตือนช่องโหว่ไฟร์วอลล์ระดับวิกฤตที่กำลังถูกโจมตีจริง",
+                      "url":  "https://www.cisco.com",
+                      "why_en":  "CVE-2026-131524 carries a CVSS 10.0 score with no workaround beyond urgent patching across Secure Firewall ASA and FTD software, adding near-term reputational and support risk.",
+                      "why_th":  "ช่องโหว่ CVE-2026-131524 มีคะแนนความรุนแรง CVSS เต็ม 10.0 และไม่มีวิธีหลีกเลี่ยงนอกจากการอัปเดตแพตช์เร่งด่วนบนซอฟต์แวร์ Secure Firewall ASA และ FTD เพิ่มความเสี่ยงด้านชื่อเสียงและงานสนับสนุนลูกค้าในระยะสั้น"
                   }
               ]
 },
 "L4":{
     "layer":  4,
     "name":  "Data Centers \u0026 Cloud",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
-    "generatedAt":  "2026-12-14T07:29:27Z",
+    "generatedAt":  "2026-12-25T19:31:35Z",
     "period":  [
-                   "2026-11-30",
-                   "2026-12-14"
+                   "2026-12-12",
+                   "2026-12-26"
                ],
     "costUsd":  null,
-    "durationSec":  254,
+    "durationSec":  81,
     "tokens":  null,
     "brief":  {
-                  "en":  "Hyperscale AI spending remained red-hot as Dell\u0027Oro reported a 95% year-over-year jump in Q3 global data center capex, backed by Google\u0027s $17 billion Georgia campus and AWS\u0027s Trainium4 and Ergo launches at re:Invent. In contrast, neoclouds faced tighter financing and execution scrutiny after Bloomberg Intelligence slashed its 2027–2030 neocloud spending outlook by 40%, CoreWeave raised $3 billion in equity ahead of its Nasdaq-100 exit, and Kentucky regulators paused TeraWulf\u0027s 1 GW power expansion. Colocation operators showed resilient demand and pricing power, with Digital Realty, Equinix, and Iron Mountain expanding AI-ready capacity across Europe, the U.S., and India.",
-                  "th":  "การลงทุนโครงสร้างพื้นฐาน AI ของกลุ่ม Hyperscaler ยังคงร้อนแรง โดย Dell\u0027Oro รายงานว่างบลงทุนดาต้าเซ็นเตอร์ทั่วโลกไตรมาส 3 พุ่งขึ้น 95% YoY สอดคล้องกับการที่ Google ประกาศลงทุน 17,000 ล้านดอลลาร์ในรัฐจอร์เจีย และ AWS เปิดตัวชิป Trainium4 พร้อมโมเดล Ergo ในงาน re:Invent ในทางกลับกัน กลุ่ม Neocloud เผชิญแรงกดดันด้านต้นทุนเงินทุนและการส่งมอบ หลัง Bloomberg Intelligence หั่นคาดการณ์งบลงทุนปี 2027–2030 ลง 40%, CoreWeave ต้องเพิ่มทุน 3,000 ล้านดอลลาร์ก่อนถูกถอดจากดัชนี Nasdaq-100 และหน่วยงานกำกับดูแลรัฐเคนทักกีสั่งชะลอแผนขยายกำลังไฟ 1 GW ของ TeraWulf ขณะที่ผู้ให้บริการ Colocation อย่าง Digital Realty, Equinix และ Iron Mountain ยังคงขยายกำลังรองรับ AI ได้อย่างแข็งแกร่งทั้งในยุโรป สหรัฐฯ และอินเดีย"
+                  "en":  "Over Dec 12–26, 2026, AI cloud demand remained strong—highlighted by Oracle\u0027s 146% OCI revenue surge, Nebius\u0027s $777 million sovereign deal with Israel, and AWS\u0027s 100 MW Singapore MOU—while execution shifted toward securing power, financing, and grid access. IREN, Cipher Digital, and TeraWulf cleared major power and delivery milestones, and CoreWeave, Digital Realty, Equinix, and Core Scientific tapped institutional capital to fund buildouts. At the same time, policy and operational risks rose after U.S. Congress passed the Export Controls Modernization Act of 2026, Azure experienced a 57-region storage outage, and Cerebras faced an IPO-related securities lawsuit.",
+                  "th":  "ช่วงวันที่ 12–26 ธ.ค. 2026 ความต้องการคลาวด์ AI ยังคงแข็งแกร่ง นำโดยรายได้ OCI ของ Oracle ที่พุ่งขึ้น 146%, ดีลระดับรัฐบาลมูลค่า 777 ล้านดอลลาร์ของ Nebius กับอิสราเอล และ MOU ขยายศูนย์ข้อมูล 100 MW ของ AWS ในสิงคโปร์ ขณะที่โฟกัสหลักของกลุ่มขยับมาที่การจัดหาพลังงาน เงินทุน และสิทธิ์เชื่อมโครงข่ายไฟฟ้า โดย IREN, Cipher Digital และ TeraWulf บรรลุหมุดหมายสำคัญด้านไฟฟ้าและการส่งมอบ ส่วน CoreWeave, Digital Realty, Equinix และ Core Scientific ระดมทุนสถาบันเพื่อรองรับการขยายตัว อย่างไรก็ตาม ความเสี่ยงด้านกฎระเบียบและการดำเนินงานเพิ่มขึ้น หลังสภาคองเกรสสหรัฐฯ ผ่านร่างกฎหมายควบคุมการส่งออกปี 2026 ระบบจัดเก็บข้อมูลของ Azure ล่มกระทบ 57 ภูมิภาค และ Cerebras ถูกฟ้องร้องแบบกลุ่มเกี่ยวกับข้อมูลช่วง IPO"
               },
     "themes":  {
                    "en":  [
-                              "Hyperscaler Capex Surge",
-                              "Neocloud Funding Squeeze",
-                              "Custom AI Silicon Push",
-                              "Colocation Pricing Power"
+                              "Grid power approvals accelerate",
+                              "Debt funds AI buildouts",
+                              "Export control overhang rises",
+                              "Strong cloud backlog growth"
                           ],
                    "th":  [
-                              "งบลงทุน Hyperscaler พุ่งแรง",
-                              "แรงกดดันเงินทุนกลุ่ม Neocloud",
-                              "เร่งพัฒนาชิป AI ของตนเอง",
-                              "อำนาจกำหนดราคาฝั่ง Colocation"
+                              "เร่งอนุมัติไฟฟ้าเข้าศูนย์ข้อมูล",
+                              "ใช้เงินกู้สถาบันขยายฐาน AI",
+                              "แรงกดดันคุมส่งออกชิปเพิ่มขึ้น",
+                              "Backlog คลาวด์ยังโตแข็งแกร่ง"
                           ]
                },
     "items":  [
                   {
-                      "date":  "2026-12-10",
-                      "impact":  "positive",
-                      "publisher":  "Dell\u0027Oro Group",
+                      "date":  "2026-12-14",
+                      "impact":  "mixed",
+                      "publisher":  "Oracle",
+                      "tickers":  [
+                                      "ORCL"
+                                  ],
+                      "title_en":  "Oracle Q2 FY27 cloud infrastructure revenue jumps 146% as backlog hits $638 billion",
+                      "title_th":  "Oracle รายได้ OCI ไตรมาส 2 ปีงบฯ 2027 พุ่ง 146% ดัน Backlog แตะ 6.38 แสนล้านดอลลาร์",
+                      "url":  "https://www.oracle.com/news/announcement/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-2026-12-14/",
+                      "why_en":  "OCI IaaS surged to $10.0 billion and Oracle finished its gigawatt-scale Abilene campus, though $30.8 billion in quarterly CapEx pushed free cash flow to negative $24.4 billion.",
+                      "why_th":  "รายได้ OCI IaaS ทะยานแตะ 1.0 หมื่นล้านดอลลาร์และสร้างแคมปัสระดับกิกะวัตต์ที่ Abilene เสร็จแล้ว แต่งบลงทุนรายไตรมาสที่สูงถึง 3.08 หมื่นล้านดอลลาร์กดกระแสเงินสดอิสระติดลบ 2.44 หมื่นล้านดอลลาร์"
+                  },
+                  {
+                      "date":  "2026-12-21",
+                      "impact":  "negative",
+                      "publisher":  "Baker McKenzie",
                       "tickers":  [
                                       "AMZN",
                                       "MSFT",
@@ -745,904 +678,750 @@ window.AI_NEWS = {"L1":{
                                       "ORCL",
                                       "CRWV",
                                       "NBIS",
-                                      "EQIX",
-                                      "DLR"
-                                  ],
-                      "title_en":  "Global data center IT capex surges 95% YoY in Q3 2026",
-                      "title_th":  "งบลงทุน IT ดาต้าเซ็นเตอร์ทั่วโลกไตรมาส 3/2026 พุ่ง 95% YoY",
-                      "url":  "https://www.delloro.com/data-center-capex-surges-95-as-ai-investments-broaden/",
-                      "why_en":  "Top U.S. cloud providers lifted data center capex 85% year-over-year as agentic AI broadened spending beyond accelerators into general-purpose compute, storage, and networking.",
-                      "why_th":  "ผู้ให้บริการคลาวด์รายใหญ่ของสหรัฐฯ เพิ่มงบลงทุนดาต้าเซ็นเตอร์ถึง 85% YoY โดยความต้องการ Agentic AI ขยายการใช้จ่ายจากชิปเร่งความเร็วไปสู่เซิร์ฟเวอร์ทั่วไป สตอเรจ และระบบเครือข่าย"
-                  },
-                  {
-                      "date":  "2026-12-07",
-                      "impact":  "negative",
-                      "publisher":  "Yahoo Finance",
-                      "tickers":  [
-                                      "CRWV",
-                                      "NBIS",
                                       "IREN",
-                                      "CBRS",
-                                      "APLD",
-                                      "CORZ",
-                                      "CIFR",
-                                      "WULF"
+                                      "CBRS"
                                   ],
-                      "title_en":  "Bloomberg Intelligence cuts 2027–2030 neocloud spending forecast by 40%",
-                      "title_th":  "Bloomberg Intelligence หั่นคาดการณ์งบลงทุน Neocloud ปี 2027–2030 ลง 40%",
-                      "url":  "https://finance.yahoo.com/technology/ai/articles/ai-computing-neoclouds-set-spend-050400364.html",
-                      "why_en":  "Lowering the four-year neocloud capex outlook from $1.27 trillion to $754.8 billion highlights growing bottlenecks in project financing, permitting, construction schedules, and grid power.",
-                      "why_th":  "การปรับลดคาดการณ์งบลงทุน 4 ปีจาก 1.27 ล้านล้านดอลลาร์เหลือ 754,800 ล้านดอลลาร์ สะท้อนคอขวดที่รุนแรงขึ้นทั้งด้านการจัดหาเงินทุน ใบอนุญาต ความล่าช้าในการก่อสร้าง และข้อจำกัดด้านไฟฟ้า"
+                      "title_en":  "U.S. Congress passes Export Controls Modernization Act restricting remote AI cloud access",
+                      "title_th":  "สภาคองเกรสสหรัฐฯ ผ่านกฎหมายควบคุมการส่งออกใหม่ จำกัดการเช่าใช้คลาวด์ AI จากต่างประเทศ",
+                      "url":  "https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/",
+                      "why_en":  "Approved 331–0 in the House after unanimous Senate passage, S. 6088 codifies strict AI chip licensing and restricts remote access to U.S. cloud compute from countries of concern.",
+                      "why_th":  "ร่างกฎหมาย S. 6088 ซึ่งผ่านสภาผู้แทนฯ ด้วยมติ 331–0 และวุฒิสภาเป็นเอกฉันท์ บังคับใช้ใบอนุญาตชิป AI เข้มงวดขึ้นและจำกัดการเข้าถึงพลังประมวลผลคลาวด์สหรัฐฯ จากประเทศที่ถูกเพ่งเล็ง"
                   },
                   {
-                      "date":  "2026-12-01",
+                      "date":  "2026-12-14",
                       "impact":  "positive",
-                      "publisher":  "Amazon",
+                      "publisher":  "CoreWeave Investor Relations",
                       "tickers":  [
-                                      "AMZN"
+                                      "CRWV"
                                   ],
-                      "title_en":  "AWS unveils Trainium4 silicon and Trainium3SR instances at re:Invent 2026",
-                      "title_th":  "AWS เปิดตัวชิป Trainium4 และอินสแตนซ์ Trainium3SR ในงาน re:Invent 2026",
-                      "url":  "https://www.aboutamazon.com/news/aws/amazon-trainium-graviton-nitro-chips-reinvent-2026",
-                      "why_en":  "Trainium4 introduces hardware trellis coding for 4-bit AI workloads with near-zero quality loss, strengthening AWS\u0027s custom-silicon margin edge and reducing dependence on third-party GPUs.",
-                      "why_th":  "Trainium4 เพิ่มเทคโนโลยี Hardware Trellis Coding สำหรับงาน AI แบบ 4-bit โดยแทบไม่สูญเสียความแม่นยำ ช่วยเสริมความได้เปรียบด้านต้นทุนและอัตรากำไรของ AWS พร้อมลดการพึ่งพา GPU จากภายนอก"
+                      "title_en":  "CoreWeave closes $4.3 billion investment-grade term loan for GPU expansion",
+                      "title_th":  "CoreWeave ปิดดีลเงินกู้ระดับ Investment Grade มูลค่า 4.3 พันล้านดอลลาร์ขยายโครงสร้าง GPU",
+                      "url":  "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Closes-4.3-Billion-Investment-Grade-Financing-Facility-Further-Capitalizing-on-the-Strength-of-its-Contracted-Customer-Demand/default.aspx",
+                      "why_en":  "The DDTL 4.5 facility carries A-/Baa1 ratings and a 7.4% implied yield due 2032, helping CoreWeave fund contracted GPU infrastructure at a lower cost of debt.",
+                      "why_th":  "วงเงิน DDTL 4.5 ได้รับเรตติ้ง A-/Baa1 ที่ผลตอบแทนโดยนัย 7.4% ครบกำหนดปี 2032 ช่วยลดต้นทุนการกู้ยืมเพื่อขยายระบบ GPU ตามสัญญาระยะยาวกับลูกค้า"
                   },
                   {
-                      "date":  "2026-12-01",
+                      "date":  "2026-12-22",
                       "impact":  "positive",
-                      "publisher":  "Amazon",
+                      "publisher":  "The Times of Israel",
                       "tickers":  [
-                                      "AMZN"
+                                      "NBIS"
                                   ],
-                      "title_en":  "AWS launches 1.1-trillion-parameter open-weight Amazon Ergo model",
-                      "title_th":  "AWS เปิดตัวโมเดลโอเพ่นเวต Amazon Ergo ขนาด 1.1 ล้านล้านพารามิเตอร์",
-                      "url":  "https://www.aboutamazon.com/news/aws/amazon-ergo-frontier-open-weights-ai-model",
-                      "why_en":  "Integrated into Bedrock and SageMaker AI at over 400 tokens per second on Trainium, Ergo helps AWS retain agentic coding and enterprise workloads inside its cloud ecosystem.",
-                      "why_th":  "การผสานโมเดล Ergo เข้ากับ Bedrock และ SageMaker AI ที่ความเร็วกว่า 400 โทเคนต่อวินาทีบนชิป Trainium ช่วยดึงดูดงานเขียนโค้ดและเวิร์กโหลด Agentic AI ให้อยู่ในระบบนิเวศของ AWS"
-                  },
-                  {
-                      "date":  "2026-12-02",
-                      "impact":  "positive",
-                      "publisher":  "Google",
-                      "tickers":  [
-                                      "GOOGL"
-                                  ],
-                      "title_en":  "Google commits $17 billion to new Georgia AI data center campus",
-                      "title_th":  "Google ประกาศลงทุน 17,000 ล้านดอลลาร์สร้างดาต้าเซ็นเตอร์ AI แห่งใหม่ในจอร์เจีย",
-                      "url":  "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
-                      "why_en":  "The Columbia County campus expands Google Cloud\u0027s AI compute footprint following a similar $17 billion Wyoming commitment, backed by a $15 million local energy-affordability fund to ease community friction.",
-                      "why_th":  "แคมปัสใน Columbia County ช่วยขยายกำลังประมวลผล AI ของ Google Cloud ต่อเนื่องจากการลงทุน 17,000 ล้านดอลลาร์ในรัฐไวโอมิง พร้อมตั้งกองทุนช่วยค่าไฟท้องถิ่น 15 ล้านดอลลาร์เพื่อลดแรงต้านจากชุมชน"
+                      "title_en":  "Nebius signs $777 million six-year AI compute contract with Israel",
+                      "title_th":  "Nebius คว้าสัญญาประมวลผล AI ระยะ 6 ปีกับรัฐบาลอิสราเอลมูลค่า 777 ล้านดอลลาร์",
+                      "url":  "https://www.timesofisrael.com/israel-inks-nis-2-6-billion-nebius-deal-for-nvidia-ai-computing-power/",
+                      "why_en":  "The NIS 2.59 billion sovereign deal secures multi-year NVIDIA accelerator demand starting November 2027 across Israeli academia, government, and enterprises.",
+                      "why_th":  "สัญญามูลค่า 2.59 พันล้านเชเกลนี้ช่วยล็อกรายได้ระยะยาวจากการให้บริการตัวเร่งประมวลผล NVIDIA แก่ภาครัฐ มหาวิทยาลัย และเอกชนอิสราเอล โดยเริ่มให้บริการเดือน พ.ย. 2027"
                   },
                   {
                       "date":  "2026-12-14",
                       "impact":  "negative",
-                      "publisher":  "The Times of India",
+                      "publisher":  "Microsoft Azure Status",
                       "tickers":  [
                                       "MSFT"
                                   ],
-                      "title_en":  "Microsoft Azure suffers global storage outage across more than 30 regions",
-                      "title_th":  "Microsoft Azure เกิดเหตุระบบจัดเก็บข้อมูลล่มทั่วโลกกระทบกว่า 30 ภูมิภาค",
-                      "url":  "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-azure-outage-takes-down-services-worldwide-outage-timeline-services-regions-impacted-and-microsoft-update-on-disruption-cause/articleshow/116298835.cms",
-                      "why_en":  "Memory corruption in Azure\u0027s RDAgent host software disrupted virtual machines, databases, and over 250 IndiGo flights, raising enterprise reliability concerns even though Microsoft ruled out a cyberattack.",
-                      "why_th":  "ปัญหาหน่วยความจำเสียหายในซอฟต์แวร์ RDAgent ส่งผลกระทบต่อ VM ฐานข้อมูล และทำให้สายการบิน IndiGo ต้องยกเลิกกว่า 250 เที่ยวบิน สร้างความกังวลด้านเสถียรภาพแม้ Microsoft ยืนยันว่าไม่ใช่การโจมตีทางไซเบอร์"
+                      "title_en":  "Azure suffers 11-hour storage outage affecting 57 global cloud regions",
+                      "title_th":  "Azure ระบบจัดเก็บข้อมูลล่มนาน 11 ชั่วโมง กระทบศูนย์ข้อมูล 57 ภูมิภาคทั่วโลก",
+                      "url":  "https://azure.status.microsoft/en-us/status/history/",
+                      "why_en":  "An authorized internal security scan triggered a latent Host Agent defect (tracking ID YG6T-SK8), disrupting dependent Azure services before recovery though no customer data was lost.",
+                      "why_th":  "การสแกนความปลอดภัยภายในไปกระตุ้นบั๊กแฝงใน Host Agent (รหัส YG6T-SK8) ทำให้บริการที่เกี่ยวข้องหยุดชะงักก่อนกู้คืนได้สำเร็จโดยไม่มีข้อมูลลูกค้าสูญหาย"
                   },
                   {
-                      "date":  "2026-12-11",
-                      "impact":  "mixed",
-                      "publisher":  "Nasdaq",
-                      "tickers":  [
-                                      "CRWV",
-                                      "NBIS"
-                                  ],
-                      "title_en":  "Nasdaq removes CoreWeave from Nasdaq-100 Index; Nebius remains sole neocloud",
-                      "title_th":  "Nasdaq ถอด CoreWeave ออกจากดัชนี Nasdaq-100 เหลือ Nebius เป็น Neocloud รายเดียว",
-                      "url":  "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index-2026-12-11",
-                      "why_en":  "Effective December 21, CoreWeave\u0027s exit triggers forced selling from index-tracking funds after its market cap fell near $26.7 billion, while leaving Nebius as the only AI neocloud in the benchmark.",
-                      "why_th":  "การถอดออกซึ่งมีผลวันที่ 21 ธันวาคม ทำให้กองทุนดัชนีต้องขายหุ้น CRWV หลังมูลค่าตลาดลดลงเหลือราว 26,700 ล้านดอลลาร์ ขณะที่ NBIS กลายเป็นผู้ให้บริการ AI Neocloud เพียงรายเดียวที่ยังคงอยู่ในดัชนี"
-                  },
-                  {
-                      "date":  "2026-12-07",
-                      "impact":  "mixed",
-                      "publisher":  "Nasdaq",
-                      "tickers":  [
-                                      "CRWV"
-                                  ],
-                      "title_en":  "CoreWeave prices $3.0 billion equity and warrant offering at $60 per share",
-                      "title_th":  "CoreWeave กำหนดราคาเพิ่มทุนและวอร์แรนต์มูลค่า 3,000 ล้านดอลลาร์ที่ 60 ดอลลาร์ต่อหุ้น",
-                      "url":  "https://www.nasdaq.com/press-release/coreweave-announces-the-pricing-of-a-3.0-billion-equity-offering-2026-12-07",
-                      "why_en":  "Paired with a $4.3 billion delayed-draw term loan, the raise funds CoreWeave\u0027s $132.5 billion backlog through 2027 but introduces meaningful shareholder dilution amid heavy leverage.",
-                      "why_th":  "การระดมทุนร่วมกับวงเงินกู้ 4,300 ล้านดอลลาร์ช่วยรองรับการส่งมอบงานในมือมูลค่า 132,500 ล้านดอลลาร์ไปจนถึงปี 2027 แต่สร้างผลกระทบด้านการลดสัดส่วนผู้ถือหุ้นท่ามกลางภาระหนี้สูง"
-                  },
-                  {
-                      "date":  "2026-12-01",
+                      "date":  "2026-12-14",
                       "impact":  "positive",
-                      "publisher":  "NVIDIA",
+                      "publisher":  "About Amazon",
                       "tickers":  [
-                                      "CBRS"
+                                      "AMZN"
                                   ],
-                      "title_en":  "Cerebras and NVIDIA partner on disaggregated agentic AI inference systems",
-                      "title_th":  "Cerebras จับมือ NVIDIA พัฒนาระบบประมวลผล Agentic AI Inference แบบแยกส่วน",
-                      "url":  "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
-                      "why_en":  "Pairing NVIDIA GB300 NVL72 for prefill with Cerebras CS-3 wafer-scale chips for ultrafast decode via NVIDIA Dynamo validates Cerebras inside the dominant GPU ecosystem, launching on Cerebras Cloud before year-end.",
-                      "why_th":  "การผสาน NVIDIA GB300 NVL72 สำหรับขั้นตอน Prefill เข้ากับชิป Wafer-Scale รุ่น CS-3 ของ Cerebras สำหรับขั้นตอน Decode ผ่านซอฟต์แวร์ Dynamo ช่วยยืนยันจุดแข็งของ Cerebras ในระบบนิเวศ NVIDIA โดยจะเปิดให้บริการบน Cerebras Cloud ก่อนสิ้นปีนี้"
+                      "title_en":  "AWS and Singapore EDB sign MOU for 100 MW data center capacity",
+                      "title_th":  "AWS จับมือ EDB สิงคโปร์ลงนาม MOU ขยายศูนย์ข้อมูลเพิ่ม 100 MW",
+                      "url":  "https://www.aboutamazon.com/news/aws/aws-and-edb-sign-memorandum-of-understanding-on-proposed-100mw-of-new-data-centre-capacity-in-singapore",
+                      "why_en":  "The proposed 100 MW allocation expands AWS\u0027s regional AI footprint under Amazon\u0027s S$12 billion Singapore cloud investment plan through 2028.",
+                      "why_th":  "โควตาพลังงานเพิ่มเติม 100 MW ช่วยขยายฐานศูนย์ข้อมูล AI ในเอเชียตะวันออกเฉียงใต้ ภายใต้แผนลงทุนคลาวด์มูลค่า 1.2 หมื่นล้านดอลลาร์สิงคโปร์ถึงปี 2028"
                   },
                   {
-                      "date":  "2026-12-08",
-                      "impact":  "mixed",
-                      "publisher":  "Applied Digital",
+                      "date":  "2026-12-18",
+                      "impact":  "positive",
+                      "publisher":  "GlobeNewswire",
                       "tickers":  [
-                                      "APLD"
+                                      "IREN"
                                   ],
-                      "title_en":  "Applied Digital prices $1.49 billion of 8.500% senior secured notes due 2031",
-                      "title_th":  "Applied Digital ออกหุ้นกู้มีประกันมูลค่า 1,490 ล้านดอลลาร์ ดอกเบี้ย 8.500% ครบกำหนดปี 2031",
-                      "url":  "https://ir.applieddigital.com/news-events/press-releases/detail/2921/applied-digital-announces-pricing-of-1-49-billion-of-senior",
-                      "why_en":  "The bond secures project financing for the 150 MW Delta Forge 1 AI data center in Louisiana and repays bridge loans, though the 8.500% coupon underscores high funding costs for AI landlords.",
-                      "why_th":  "หุ้นกู้นี้ช่วยจัดหาเงินทุนสำหรับดาต้าเซ็นเตอร์ AI โครงการ Delta Forge 1 ขนาด 150 MW ในรัฐลุยเซียนาและนำไปคืนเงินกู้ระยะสั้น แต่อัตราดอกเบี้ย 8.500% สะท้อนต้นทุนการกู้ยืมที่ยังสูงของกลุ่มผู้พัฒนาโครงสร้างพื้นฐาน AI"
+                      "title_en":  "IREN confirms 3.2 GW of Texas projects in ERCOT Batch Zero base load",
+                      "title_th":  "IREN ยืนยันโครงการในเท็กซัส 3.2 GW ได้รับจัดชั้น Base Load ในกระบวนการ ERCOT Batch Zero",
+                      "url":  "https://www.globenewswire.com/news-release/2026/12/18/3410515/0/en/IREN-Confirms-3-2GW-of-Texas-Projects-Included-in-ERCOT-Batch-Zero-Base-Load.html",
+                      "why_en":  "Securing Base Load status across Sweetwater 1, Sweetwater 2, Childress, and Roscoe advances IREN\u0027s grid-connection pipeline toward scaling high-margin AI cloud hosting.",
+                      "why_th":  "การได้สถานะ Base Load ในโครงการ Sweetwater 1, Sweetwater 2, Childress และ Roscoe ช่วยปลดล็อกคอขวดสายส่งไฟฟ้าเพื่อรองรับการขยายบริการคลาวด์ AI ในอนาคต"
                   },
                   {
-                      "date":  "2026-12-11",
-                      "impact":  "negative",
-                      "publisher":  "The Energy Mag",
+                      "date":  "2026-12-16",
+                      "impact":  "positive",
+                      "publisher":  "TeraWulf Investor Relations",
                       "tickers":  [
                                       "WULF"
                                   ],
-                      "title_en":  "Kentucky regulators suspend TeraWulf\u0027s 1 GW Muskie power expansion review",
-                      "title_th":  "หน่วยงานกำกับดูแลรัฐเคนทักกีสั่งระงับการพิจารณาแผนขยายไฟ 1 GW ของ TeraWulf",
-                      "url":  "https://theenergymag.com/kentucky-regulators-suspend-terawulf-deal-to-double-power-to-1-gw/",
-                      "why_en":  "The Kentucky Public Service Commission paused the amended contract doubling Muskie campus power from 500 MW to 1 GW until May 13, 2027, delaying TeraWulf\u0027s expansion timeline even though the original 500 MW deal stays active.",
-                      "why_th":  "คณะกรรมการกำกับกิจการสาธารณูปโภครัฐเคนทักกีเลื่อนการพิจารณาเพิ่มกำลังไฟแคมปัส Muskie จาก 500 MW เป็น 1 GW ออกไปถึงวันที่ 13 พฤษภาคม 2027 ทำให้แผนขยายกำลังรองรับล่าช้าลงแม้สัญญาเดิม 500 MW ยังเดินหน้าต่อได้"
+                      "title_en":  "TeraWulf delivers 168 MW Lake Mariner AI data center for Anthropic workloads",
+                      "title_th":  "TeraWulf ส่งมอบอาคารศูนย์ข้อมูล AI ขนาด 168 MW ที่ Lake Mariner รองรับงาน Anthropic",
+                      "url":  "https://investors.terawulf.com/news-details/2026/TeraWulf-Delivers-168-MW-AI-Data-Center-at-Lake-Mariner-Increasing-Average-Annual-Run-Rate-Lease-Revenue-to-Approximately-500-million/default.aspx",
+                      "why_en":  "Delivered in under 12 months, CB-4 lifts Lake Mariner\u0027s revenue-generating critical IT capacity to 270 MW and annualized lease run-rate revenue to roughly $500 million.",
+                      "why_th":  "อาคาร CB-4 สร้างเสร็จภายในไม่ถึง 12 เดือน ดันกำลังไฟ IT ที่สร้างรายได้ของแคมปัสเพิ่มเป็น 270 MW และรายได้ค่าเช่าต่อปีเฉลี่ยแตะราว 500 ล้านดอลลาร์"
                   },
                   {
-                      "date":  "2026-12-08",
+                      "date":  "2026-12-17",
                       "impact":  "positive",
-                      "publisher":  "Nebius",
+                      "publisher":  "GlobeNewswire",
                       "tickers":  [
-                                      "NBIS"
+                                      "CIFR"
                                   ],
-                      "title_en":  "Nebius and Cloudflare partner to simplify enterprise AI production deployments",
-                      "title_th":  "Nebius จับมือ Cloudflare ยกระดับการนำ AI ขึ้นใช้งานจริงในระดับองค์กร",
-                      "url":  "https://nebius.com/news/cloudflare-and-nebius-partner-to-simplify-and-secure-ai-production-for-enterprises",
-                      "why_en":  "Combining Nebius\u0027s GPU cloud with Cloudflare\u0027s global edge and security stack broadens Nebius\u0027s enterprise distribution channel beyond pure AI labs.",
-                      "why_th":  "การเชื่อมต่อ GPU Cloud ของ Nebius เข้ากับเครือข่าย Edge และระบบความปลอดภัยของ Cloudflare ช่วยขยายฐานลูกค้าองค์กรให้กว้างกว่ากลุ่มบริษัทพัฒนา AI โดยตรง"
+                      "title_en":  "Cipher Digital secures base load status for Colchis and Stingray Texas sites",
+                      "title_th":  "Cipher Digital คว้าสถานะ Base Load โครงการ Colchis และ Stingray ในเท็กซัส",
+                      "url":  "https://www.globenewswire.com/news-release/2026/12/17/3104526/0/en/Cipher-Digital-Achieves-Key-Milestones-Across-Texas-Portfolio.html",
+                      "why_en":  "Cipher also obtained PCLR designations across 2.2 GW of studied load sites, strengthening its pipeline for future hyperscale AI leases.",
+                      "why_th":  "บริษัทยังได้รับสถานะ PCLR ครอบคลุมโหลดไฟที่อยู่ระหว่างศึกษา 2.2 GW ช่วยเสริมความพร้อมของพอร์ตเพื่อดึงดูดสัญญาเช่าจากกลุ่ม Hyperscaler"
                   },
                   {
-                      "date":  "2026-12-08",
+                      "date":  "2026-12-14",
                       "impact":  "positive",
-                      "publisher":  "Digital Realty",
+                      "publisher":  "GlobeNewswire",
                       "tickers":  [
                                       "DLR"
                                   ],
-                      "title_en":  "Digital Realty acquires 65-acre Germany site for 264 MW AI campus",
-                      "title_th":  "Digital Realty ซื้อที่ดิน 65 เอเคอร์ในเยอรมนีสร้างแคมปัสดาต้าเซ็นเตอร์ AI ขนาด 264 MW",
-                      "url":  "https://www.digitalrealty.com/press-releases/digital-realty-expands-rhine-ruhr-presence-with-strategic-land-acquisition-for-new-data-center-campus",
-                      "why_en":  "Converting a decommissioned industrial site in Neuss into a three-building 264 MW campus secures scarce European hyperscale power and land for long-term AI leasing.",
-                      "why_th":  "การนำพื้นที่อุตสาหกรรมเดิมในเมือง Neuss มาพัฒนาเป็นแคมปัส 3 อาคารขนาด 264 MW ช่วยล็อกทรัพยากรไฟฟ้าและที่ดินที่หายากในยุโรปเพื่อรองรับสัญญาเช่าระยะยาวจากกลุ่ม Hyperscaler และ AI"
+                      "title_en":  "Digital Realty secures $600 million APG cornerstone commitment for hyperscale fund",
+                      "title_th":  "Digital Realty ดึง APG ลงทุนตั้งต้น 600 ล้านดอลลาร์ในกองทุนศูนย์ข้อมูล Hyperscale",
+                      "url":  "https://www.globenewswire.com/news-release/2026/12/14/3008405/0/en/APG-Anchors-Digital-Realty-s-Stabilized-Hyperscale-Data-Center-Strategy.html",
+                      "why_en":  "Seeded with 10 stabilized North American facilities totaling over 350 MW, the perpetual private capital strategy helps Digital Realty recycle capital for new AI builds.",
+                      "why_th":  "กองทุนนี้เริ่มต้นด้วยศูนย์ข้อมูล 10 แห่งในอเมริกาเหนือรวมกว่า 350 MW ช่วยให้ Digital Realty หมุนเวียนเงินทุนไปพัฒนาโครงการ AI ใหม่ได้คล่องตัวขึ้น"
                   },
                   {
-                      "date":  "2026-12-09",
+                      "date":  "2026-12-21",
+                      "impact":  "mixed",
+                      "publisher":  "Core Scientific Investor Relations",
+                      "tickers":  [
+                                      "CORZ"
+                                  ],
+                      "title_en":  "Core Scientific draws final $200 million on $1.125 billion bridge credit facility",
+                      "title_th":  "Core Scientific เบิกเงินกู้งวดสุดท้าย 200 ล้านดอลลาร์ ครบวงเงิน Bridge Facility 1.125 พันล้านดอลลาร์",
+                      "url":  "https://investors.corescientific.com/news/news-details/2026/Core-Scientific-Announces-Closing-of-1.125-Billion-Credit-Facility-Drawdown/default.aspx",
+                      "why_en":  "Fully utilizing the Morgan Stanley-arranged delayed-draw facility funds Core Scientific\u0027s AI colocation buildout while raising near-term debt leverage.",
+                      "why_th":  "การเบิกใช้วงเงินเต็มจำนวนที่จัดโดย Morgan Stanley ช่วยเพิ่มสภาพคล่องสำหรับงานก่อสร้างศูนย์ข้อมูล AI แต่ก็เพิ่มภาระหนี้ในระยะสั้นด้วยเช่นกัน"
+                  },
+                  {
+                      "date":  "2026-12-23",
+                      "impact":  "negative",
+                      "publisher":  "Business Wire",
+                      "tickers":  [
+                                      "CBRS"
+                                  ],
+                      "title_en":  "Securities class action lawsuit filed against Cerebras over IPO chip disclosures",
+                      "title_th":  "Cerebras ถูกฟ้องร้องแบบกลุ่มปมเปิดเผยข้อมูลอายุใช้งานชิปช่วง IPO",
+                      "url":  "https://www.businesswire.com/news/home/20261223594042/en/Securities-Fraud-Lawsuit-Filed-Against-Cerebras-Systems-Inc.-The-Law-Offices-of-Frank-R.-Cruz-Outlines-Lead-Plaintiff-Deadline",
+                      "why_en":  "The suit (Rendeiro v. Cerebras Systems) alleges May 2026 IPO documents understated Wafer-Scale Engine wear and stretched depreciation schedules from 1.5–3 years to 3–5 years.",
+                      "why_th":  "คดี Rendeiro v. Cerebras Systems กล่าวหาว่าเอกสาร IPO เดือน พ.ค. 2026 ปกปิดความเสี่ยงการเสื่อมสภาพของชิป Wafer-Scale และยืดอายุค่าเสื่อมราคาจาก 1.5–3 ปีเป็น 3–5 ปี"
+                  },
+                  {
+                      "date":  "2026-12-14",
                       "impact":  "positive",
-                      "publisher":  "Investing.com",
+                      "publisher":  "U.S. SEC",
                       "tickers":  [
                                       "EQIX"
                                   ],
-                      "title_en":  "Equinix reports 12%–15% pricing gains on new enterprise AI deals",
-                      "title_th":  "Equinix เผยราคาสัญญาเช่าใหม่ฝั่ง Enterprise AI ปรับขึ้น 12%–15%",
-                      "url":  "https://www.investing.com/news/cpi-news/equinix-at-wells-fargo-tmt-summit-betting-on-ai-ecosystem-edge-93CH-3315782",
-                      "why_en":  "Management cited tight capacity through 2028 and rising 0.5–5 MW production inference demand at the Wells Fargo TMT Summit, previewing Fabric One and Inference Exchange to monetize AI interconnection.",
-                      "why_th":  "ผู้บริหารระบุในงาน Wells Fargo TMT Summit ว่ากำลังรองรับยังคงตึงตัวไปจนถึงปี 2028 ตามความต้องการ Inference ขนาด 0.5–5 MW พร้อมเปิดตัว Fabric One และ Inference Exchange เพื่อสร้างรายได้จากการเชื่อมต่อโครงข่าย AI"
-                  },
-                  {
-                      "date":  "2026-12-03",
-                      "impact":  "positive",
-                      "publisher":  "The Tech Capital",
-                      "tickers":  [
-                                      "IRM"
-                                  ],
-                      "title_en":  "Iron Mountain breaks ground on 24.8 MW liquid-cooled Chennai AI data center",
-                      "title_th":  "Iron Mountain เริ่มก่อสร้างดาต้าเซ็นเตอร์ AI ระบายความร้อนด้วยของเหลว 24.8 MW ในอินเดีย",
-                      "url":  "https://thetechcapital.com/iron-mountain-expands-indian-data-centre-footprint-with-new-chennai-facility/",
-                      "why_en":  "The CHN2 facility expands Iron Mountain\u0027s Chennai campus to 48 MW of planned high-density capacity, capturing growing cloud and AI colocation demand in India.",
-                      "why_th":  "อาคาร CHN2 ช่วยขยายกำลังรองรับของแคมปัสในเมืองเชนไนเป็น 48 MW เพื่อรองรับความต้องการคลาวด์และ AI Colocation ความหนาแน่นสูงที่เติบโตเร็วในอินเดีย"
+                      "title_en":  "Equinix closes $750 million senior notes offering due 2034",
+                      "title_th":  "Equinix ปิดการออกหุ้นกู้ไม่ด้อยสิทธิ 750 ล้านดอลลาร์ครบกำหนดปี 2034",
+                      "url":  "https://www.sec.gov/Archives/edgar/data/1101239/000110465926135586/tm2630906-2_424b2.htm",
+                      "why_en":  "Issued at 6.300% and hedged into euros at an effective ~4.77% rate, the financing supports global interconnection and AI-ready data center expansion.",
+                      "why_th":  "หุ้นกู้ดอกเบี้ย 6.300% ซึ่งทำสวอปสกุลเงินยูโรได้ต้นทุนสุทธิราว 4.77% ช่วยเสริมเงินทุนสำหรับการขยายโครงสร้างพื้นฐานเชื่อมต่อและศูนย์ข้อมูล AI ทั่วโลก"
                   }
               ]
 },
 "L5":{
     "layer":  5,
     "name":  "Foundation Models",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
-    "generatedAt":  "2026-12-14T07:29:35Z",
+    "generatedAt":  "2026-12-25T19:31:41Z",
     "period":  [
-                   "2026-11-30",
-                   "2026-12-14"
+                   "2026-12-12",
+                   "2026-12-26"
                ],
     "costUsd":  null,
-    "durationSec":  247,
+    "durationSec":  87,
     "tokens":  null,
     "brief":  {
-                  "en":  "Over the past two weeks, foundation model labs raced to lower agentic inference costs through custom silicon and efficient MoE releases—led by AWS\u0027s Amazon Ergo and Trainium3SR debuts at re:Invent, Meta\u0027s 30% price cut on Muse Ember 1.1, and Alibaba\u0027s open-weight Qwen4-35B-A3B. On the corporate front, Anthropic won Fast Entry into the Nasdaq-100 weeks after its $81.3B IPO, SpaceX called off merger talks with Tesla while securing Arizona zoning for its $50B Colossus 3 campus, and Baidu initiated its first $150M cash dividend. Meanwhile, Anthropic\u0027s Model 7 risk disclosure, Microsoft\u0027s call for mandatory U.S. AI safety legislation, and a nine-company post-quantum security pact signaled rising regulatory and security oversight across frontier AI.",
-                  "th":  "ในช่วงสองสัปดาห์ที่ผ่านมา ค่ายโมเดล AI ชั้นนำเร่งลดต้นทุนการประมวลผลสำหรับ Agentic AI ผ่านชิปออกแบบเองและโมเดล MoE ที่ประหยัดต้นทุน นำโดย AWS ที่เปิดตัว Amazon Ergo และชิป Trainium3SR ในงาน re:Invent, Meta ที่ลดราคา API ของ Muse Ember 1.1 ลง 30% และ Alibaba ที่ปล่อยโมเดลเปิด Qwen4-35B-A3B ด้านความเคลื่อนไหวองค์กร Anthropic ได้รับคัดเลือกเข้าดัชนี Nasdaq-100 แบบ Fast Entry หลัง IPO มูลค่า $81.3B, SpaceX ยุติการเจรจาควบรวมกับ Tesla พร้อมผ่านมติผังเมืองรัฐแอริโซนาสำหรับดาต้าเซ็นเตอร์ Colossus 3 มูลค่า $50B และ Baidu ประกาศจ่ายปันผลเงินสดครั้งแรก $150M ขณะเดียวกัน รายงานความเสี่ยง Model 7 ของ Anthropic ข้อเสนอกฎหมายความปลอดภัย AI ของ Microsoft และแถลงการณ์ร่วมด้าน Post-Quantum Cryptography สะท้อนแรงกดดันด้านกฎระเบียบและความปลอดภัยที่เข้มข้นขึ้นทั่วทั้งกลุ่ม"
+                  "en":  "Between Dec 12 and Dec 26, frontier labs focused on inference efficiency, agentic coding, and multimodal upgrades, led by Anthropic\u0027s Claude Opus 5.6 and Sonnet 5.6 (same pricing, live across AWS Bedrock, Google Cloud, and Microsoft Foundry), Google\u0027s Gemini Helium (40%+ fewer output tokens), Meta\u0027s Muse Video 2, Image 2, and open-weight Glimmer 1.5, and SpaceX/xAI\u0027s pivot to a 1.8T looped Grok 4.8. On the policy side, the U.S. Congress passed S. 6088 (Export Controls Modernization Act of 2026) to tighten AI chip and cross-border cloud restrictions, with President Trump confirming he will sign it, creating a direct headwind for China AI platforms BABA and BIDU while adding compliance overhead for global hyperscalers.",
+                  "th":  "ช่วงวันที่ 12–26 ธ.ค. 2026 กลุ่มผู้พัฒนาโมเดลแนวหน้าแข่งกันด้านประสิทธิภาพการประมวลผล งานโค้ดแบบ agentic และมัลติโมดอล นำโดยการเปิดตัว Claude Opus 5.6 และ Sonnet 5.6 ของ Anthropic (ราคาเดิม และพร้อมใช้งานบน AWS Bedrock, Google Cloud และ Microsoft Foundry), Gemini Helium ของ Google ที่ลดการใช้ output token ลงกว่า 40%, Muse Video 2, Image 2 และโอเพ่นเวท Glimmer 1.5 ของ Meta รวมถึงการที่ SpaceX/xAI ปรับแผน Grok 4.8 ไปใช้โมเดลแบบ looped ขนาด 1.8T ด้านนโยบาย สภาคองเกรสสหรัฐฯ ผ่านร่างกฎหมาย S. 6088 (Export Controls Modernization Act of 2026) เพื่อเข้มงวดการส่งออกชิป AI และบริการคลาวด์ข้ามพรมแดน โดยประธานาธิบดี Trump ยืนยันจะลงนามบังคับใช้ ซึ่งเป็นแรงกดดันโดยตรงต่อ BABA และ BIDU รวมถึงเพิ่มภาระด้านการปฏิบัติตามกฎระเบียบสำหรับ hyperscalers ทั่วโลก"
               },
     "themes":  {
                    "en":  [
-                              "Agentic Inference \u0026 Custom Silicon",
-                              "Frontier AI Safety \u0026 Policy",
-                              "Public-Market \u0026 M\u0026A Milestones",
-                              "Open-Weight Model Competition"
+                              "Inference Cost Efficiency",
+                              "Multimodal \u0026 Open Weights",
+                              "U.S. Export Controls Tightening",
+                              "AI Safety \u0026 Security"
                           ],
                    "th":  [
-                              "ชิปออกแบบเองและลดต้นทุน Agentic AI",
-                              "กฎระเบียบและความปลอดภัยโมเดล Frontier",
-                              "ความเคลื่อนไหวตลาดทุนและดีลควบรวม",
-                              "การแข่งขันโมเดล Open-Weights"
+                              "ลดต้นทุนการประมวลผล Inference",
+                              "มัลติโมดอลและโมเดลโอเพ่นเวท",
+                              "สหรัฐฯ เข้มงวดควบคุมส่งออกชิปและคลาวด์",
+                              "ความปลอดภัยและความมั่นคง AI"
                           ]
                },
     "items":  [
                   {
-                      "date":  "2026-12-11",
+                      "date":  "2026-12-21",
                       "impact":  "positive",
-                      "publisher":  "GlobeNewswire",
-                      "tickers":  [
-                                      "ANT"
-                                  ],
-                      "title_en":  "Anthropic earns Fast Entry into Nasdaq-100 Index effective December 21",
-                      "title_th":  "Anthropic ได้รับคัดเลือกเข้าดัชนี Nasdaq-100 แบบ Fast Entry มีผล 21 ธ.ค.",
-                      "url":  "https://www.globenewswire.com/news-release/2026/12/11/3112351/0/en/Nasdaq-Announces-Annual-Reconstitution-of-the-Nasdaq-100-Index.html",
-                      "why_en":  "Joining the Nasdaq-100 triggers passive index-fund demand and cements Anthropic\u0027s institutional standing weeks after its $81.3 billion IPO.",
-                      "why_th":  "การเข้าดัชนี Nasdaq-100 ช่วยหนุนแรงซื้อจากกองทุนดัชนีและตอกย้ำสถานะหุ้นสถาบันของ Anthropic เพียงไม่กี่สัปดาห์หลัง IPO มูลค่า $81.3B"
-                  },
-                  {
-                      "date":  "2026-12-07",
-                      "impact":  "mixed",
-                      "publisher":  "The Guardian",
-                      "tickers":  [
-                                      "SPCX"
-                                  ],
-                      "title_en":  "SpaceX and Tesla end megamerger talks over valuation terms",
-                      "title_th":  "SpaceX และ Tesla ยุติเจรจาควบรวมกิจการหลังตกลงเงื่อนไขมูลค่าไม่ได้",
-                      "url":  "https://www.theguardian.com/technology/2026/dec/07/elon-musks-tesla-and-spacex-end-merger-talks",
-                      "why_en":  "Calling off the deal keeps SpaceX and xAI focused on Starlink, launches, and AI compute without auto-business dilution, though it foregoes deeper robotics synergies.",
-                      "why_th":  "การล้มดีลช่วยให้ SpaceX และ xAI โฟกัสธุรกิจอวกาศ Starlink และโครงสร้างพื้นฐาน AI ได้เต็มที่โดยไม่ถูกเจือจางจากธุรกิจรถยนต์ แต่ก็ตัดโอกาสผสานเทคโนโลยีหุ่นยนต์ร่วมกันในระยะใกล้"
-                  },
-                  {
-                      "date":  "2026-12-09",
-                      "impact":  "positive",
-                      "publisher":  "Tom\u0027s Hardware",
-                      "tickers":  [
-                                      "SPCX"
-                                  ],
-                      "title_en":  "SpaceX wins Arizona zoning vote for $50B, 6-GW Colossus 3 campus",
-                      "title_th":  "SpaceX ผ่านมติผังเมืองแอริโซนาสร้างดาต้าเซ็นเตอร์ Colossus 3 ขนาด 6 GW มูลค่า $50B",
-                      "url":  "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife",
-                      "why_en":  "Clearing local zoning for a 6-gigawatt, $50 billion site removes a major hurdle for scaling Grok training and SpaceX\u0027s external AI compute leasing business.",
-                      "why_th":  "การผ่านมติผังเมืองสำหรับโครงการขนาด 6 GW มูลค่า $50B ช่วยปลดล็อกอุปสรรคสำคัญในการขยายกำลังประมวลผลสำหรับฝึกโมเดล Grok และธุรกิจให้เช่าคลัสเตอร์ AI ของ SpaceX"
-                  },
-                  {
-                      "date":  "2026-12-01",
-                      "impact":  "positive",
-                      "publisher":  "About Amazon",
-                      "tickers":  [
-                                      "AMZN"
-                                  ],
-                      "title_en":  "AWS debuts Amazon Ergo 1.1T open-weights reasoning model at re:Invent",
-                      "title_th":  "AWS เปิดตัว Amazon Ergo โมเดลเหตุผลแบบ Open-Weights ขนาด 1.1T ในงาน re:Invent",
-                      "url":  "https://www.aboutamazon.com/news/aws/introducing-amazon-ergo",
-                      "why_en":  "Launching a 1.1-trillion-parameter MoE model (1M context) on Bedrock at $1/$3 per million tokens strengthens AWS\u0027s in-house model lineup and enterprise stickiness.",
-                      "why_th":  "การเปิดตัวโมเดล MoE ขนาด 1.1 ล้านล้านพารามิเตอร์รองรับ 1M context บน Bedrock ในราคา $1/$3 ต่อล้านโทเค็น ช่วยเสริมแกร่งโมเดลของ AWS เองและดึงดูดลูกค้าองค์กรมากขึ้น"
-                  },
-                  {
-                      "date":  "2026-12-01",
-                      "impact":  "positive",
-                      "publisher":  "About Amazon",
-                      "tickers":  [
-                                      "AMZN"
-                                  ],
-                      "title_en":  "AWS unveils Trainium3SR inference chip and previews Trainium 4 UltraServers",
-                      "title_th":  "AWS เปิดตัวชิป Inference รุ่น Trainium3SR พร้อมเผยโฉม Trainium 4 UltraServers",
-                      "url":  "https://aboutamazon.com/news/aws/amazon-trainium3sr-graviton5-nitro-v7-reinvent-2026",
-                      "why_en":  "Custom Trainium chips already power most Bedrock traffic, and Trainium3SR\u0027s 2,200-token-per-second decode speed lowers inference costs and Nvidia dependence.",
-                      "why_th":  "ชิป Trainium ที่ครองทราฟฟิกส่วนใหญ่บน Bedrock อยู่แล้ว และรุ่นใหม่ Trainium3SR ที่ทำความเร็วได้ถึง 2,200 โทเค็นต่อวินาที ช่วยลดต้นทุนการรันโมเดลและลดการพึ่งพาชิป Nvidia"
-                  },
-                  {
-                      "date":  "2026-12-10",
-                      "impact":  "mixed",
-                      "publisher":  "Anthropic",
-                      "tickers":  [
-                                      "ANT"
-                                  ],
-                      "title_en":  "Anthropic Risk Report reveals internal Model 7 crossed Automated R\u0026D threshold",
-                      "title_th":  "รายงานความเสี่ยง Anthropic เผยโมเดลภายใน Model 7 ข้ามเกณฑ์ Automated R\u0026D แล้ว",
-                      "url":  "https://www.anthropic.com/news/updating-risk-assessments-august-2026",
-                      "why_en":  "More than doubling internal R\u0026D speed shows frontier capability leadership, but acknowledged containment gaps could slow commercial releases and invite tighter oversight.",
-                      "why_th":  "ความเร็วในการวิจัยภายในที่เพิ่มขึ้นกว่าเท่าตัวสะท้อนความเป็นผู้นำเทคโนโลยีของ Anthropic แต่ข้อจำกัดด้านการควบคุมความเสี่ยงที่บริษัทเปิดเผยอาจทำให้การปล่อยโมเดลเชิงพาณิชย์ช้าลงและดึงดูดการกำกับดูแลที่เข้มขึ้น"
-                  },
-                  {
-                      "date":  "2026-12-08",
-                      "impact":  "mixed",
-                      "publisher":  "Microsoft",
-                      "tickers":  [
-                                      "MSFT",
-                                      "ANT",
-                                      "GOOGL",
-                                      "META",
-                                      "SPCX",
-                                      "AMZN"
-                                  ],
-                      "title_en":  "Microsoft urges US Congress to pass mandatory frontier AI safety laws",
-                      "title_th":  "Microsoft เรียกร้องคองเกรสออกกฎหมายความปลอดภัย AI ระดับ Frontier ภายในต้นปี 2027",
-                      "url":  "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait-we-need-bold-action-now-to-protect-the-public/",
-                      "why_en":  "Mandatory pre-deployment government testing for frontier models would raise compliance costs and slow launches, though large incumbents can absorb the burden better than smaller labs.",
-                      "why_th":  "ข้อเสนอให้รัฐบาลทดสอบโมเดล Frontier ก่อนปล่อยใช้งานจริงจะเพิ่มต้นทุนและระยะเวลาการเปิดตัว แต่ผู้เล่นรายใหญ่ที่มีทีมความปลอดภัยพร้อมจะรับมือได้ดีกว่าคู่แข่งรายเล็ก"
-                  },
-                  {
-                      "date":  "2026-12-08",
-                      "impact":  "positive",
-                      "publisher":  "Meta AI",
-                      "tickers":  [
-                                      "META"
-                                  ],
-                      "title_en":  "Meta launches Muse Ember 1.1 with 30% API price cut",
-                      "title_th":  "Meta เปิดตัว Muse Ember 1.1 หั่นราคา API ลง 30% หนุนงาน Agentic AI",
-                      "url":  "https://ai.meta.com/research/muse-ember-1-1/",
-                      "why_en":  "Cutting API pricing 30% to $0.07/$0.35 per million tokens helps Meta run high-volume agent subtasks more efficiently across its data center fleet amid high AI capex scrutiny.",
-                      "why_th":  "การลดราคาลง 30% เหลือ $0.07/$0.35 ต่อล้านโทเค็นช่วยให้ Meta บริหารต้นทุนประมวลผลของงาน Agent ปริมาณมากในดาต้าเซ็นเตอร์ได้ดีขึ้น ท่ามกลางแรงจับตาเรื่องงบลงทุน AI ที่สูงมาก"
-                  },
-                  {
-                      "date":  "2026-12-07",
-                      "impact":  "positive",
-                      "publisher":  "Meta",
-                      "tickers":  [
-                                      "META"
-                                  ],
-                      "title_en":  "Meta expands Muse personal AI agent to the European Union",
-                      "title_th":  "Meta ขยายบริการ Muse ผู้ช่วย AI ส่วนตัวเข้าสู่ตลาดสหภาพยุโรป",
-                      "url":  "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
-                      "why_en":  "Clearing EU rollout opens a major regulated market for Muse\u0027s agent ecosystem, though dedicating cloud Secure Virtual Machines per user adds ongoing inference load.",
-                      "why_th":  "การเปิดให้บริการในสหภาพยุโรปช่วยขยายฐานผู้ใช้ในตลาดที่กฎระเบียบเข้มงวด แม้การรัน Secure Virtual Machine บนคลาวด์แยกให้ผู้ใช้แต่ละรายจะเพิ่มภาระต้นทุนโครงสร้างพื้นฐานก็ตาม"
-                  },
-                  {
-                      "date":  "2026-12-02",
-                      "impact":  "positive",
-                      "publisher":  "Google",
-                      "tickers":  [
-                                      "GOOGL"
-                                  ],
-                      "title_en":  "Google launches Gemini 4 Live and Gemini 4 Live Translate",
-                      "title_th":  "Google เปิดตัว Gemini 4 Live และฟีเจอร์แปลภาษาเรียลไทม์ Gemini 4 Live Translate",
-                      "url":  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-                      "why_en":  "Real-time voice and live translation deepen Gemini 4\u0027s integration across Search, Android, and consumer devices, reinforcing Alphabet\u0027s ecosystem lock-in.",
-                      "why_th":  "ความสามารถด้านเสียงและการแปลภาษาแบบเรียลไทม์ช่วยผสาน Gemini 4 เข้ากับ Search, Android และอุปกรณ์ของ Google ได้แน่นแฟ้นขึ้น เพิ่มความเหนียวแน่นของระบบนิเวศ Alphabet"
-                  },
-                  {
-                      "date":  "2026-12-04",
-                      "impact":  "positive",
-                      "publisher":  "Hugging Face",
-                      "tickers":  [
-                                      "BABA"
-                                  ],
-                      "title_en":  "Alibaba releases open-weight Qwen4-35B-A3B multimodal MoE model",
-                      "title_th":  "Alibaba ปล่อยโมเดลเปิด Qwen4-35B-A3B รองรับมัลติโมดอลและ Context 1 ล้านโทเค็น",
-                      "url":  "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-                      "why_en":  "Releasing an Apache 2.0 multimodal model with 3B active parameters and a 1-million-token context window expands Alibaba\u0027s developer funnel into Alibaba Cloud.",
-                      "why_th":  "การเปิดให้ใช้งานฟรีภายใต้ไลเซนส์ Apache 2.0 ด้วยพารามิเตอร์ทำงานเพียง 3B แต่รองรับ 1M context ช่วยขยายฐานนักพัฒนาเพื่อต่อยอดสู่การใช้งานเชิงพาณิชย์บน Alibaba Cloud"
-                  },
-                  {
-                      "date":  "2026-12-10",
-                      "impact":  "positive",
-                      "publisher":  "Baidu Investor Relations",
-                      "tickers":  [
-                                      "BIDU"
-                                  ],
-                      "title_en":  "Baidu announces inaugural $150M cash dividend as AI cloud scales",
-                      "title_th":  "Baidu ประกาศจ่ายปันผลเงินสดครั้งแรก $150M สะท้อนกระแสเงินสดจากธุรกิจ AI Cloud",
-                      "url":  "https://ir.baidu.com/news-releases/news-release-details/baidu-announces-inaugural-cash-dividend",
-                      "why_en":  "Initiating a $150 million cash dividend ($0.440 per ADS) signals confidence in cash generation from Baidu\u0027s AI cloud transition despite soft legacy search ads.",
-                      "why_th":  "การเริ่มจ่ายเงินปันผลครั้งแรก $150M ($0.440 ต่อ ADS) สะท้อนความมั่นใจต่อกระแสเงินสดจากการเปลี่ยนผ่านสู่ธุรกิจ AI Cloud แม้รายได้โฆษณา Search เดิมยังชะลอตัว"
-                  },
-                  {
-                      "date":  "2026-12-02",
-                      "impact":  "mixed",
                       "publisher":  "Anthropic",
                       "tickers":  [
                                       "ANT",
                                       "AMZN",
                                       "GOOGL",
-                                      "META",
                                       "MSFT"
                                   ],
-                      "title_en":  "Nine tech and AI leaders back accelerated post-quantum cryptography transition",
-                      "title_th":  "9 บริษัทยักษ์ใหญ่เทคและ AI ออกแถลงการณ์ร่วมเร่งเปลี่ยนผ่านสู่ Post-Quantum Cryptography",
-                      "url":  "https://www.anthropic.com/news/joint-statement-on-transition-to-post-quantum-cryptography",
-                      "why_en":  "Coordinated migration to NIST post-quantum standards across nine major tech firms mitigates emerging cyber risks, though upgrading cloud and model infrastructure adds compliance work.",
-                      "why_th":  "ความร่วมมือเร่งเปลี่ยนผ่านสู่มาตรฐานความปลอดภัย Post-Quantum ของ 9 บริษัทยักษ์ใหญ่ช่วยลดความเสี่ยงด้านไซเบอร์ในอนาคต แต่ก็เพิ่มภาระงานปรับปรุงระบบคลาวด์และโมเดล AI"
+                      "title_en":  "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at unchanged pricing",
+                      "title_th":  "Anthropic เปิดตัว Claude Opus 5.6 และ Sonnet 5.6 ในราคาเดิม",
+                      "url":  "https://platform.claude.com/docs/en/release-notes/overview",
+                      "why_en":  "Both models bring a 1M-token context window, always-on adaptive thinking, and stronger coding and spatial reasoning at $4/$20 (Opus) and $2/$10 (Sonnet) per million tokens, rolling out simultaneously on AWS Bedrock, Google Cloud, Microsoft Foundry, and GitHub Copilot.",
+                      "why_th":  "ทั้งสองโมเดลมาพร้อม context window ขนาด 1M token ระบบคิดแบบ adaptive thinking และความสามารถด้านโค้ดกับมิติสัมพันธ์ที่แข็งแกร่งขึ้น ในราคา $4/$20 (Opus) และ $2/$10 (Sonnet) ต่อล้าน token โดยเปิดให้ใช้พร้อมกันบน AWS Bedrock, Google Cloud, Microsoft Foundry และ GitHub Copilot"
                   },
                   {
-                      "date":  "2026-12-07",
-                      "impact":  "negative",
-                      "publisher":  "U.S. House Judiciary Committee Democrats",
+                      "date":  "2026-12-21",
+                      "impact":  "mixed",
+                      "publisher":  "U.S. GovInfo",
+                      "tickers":  [
+                                      "BABA",
+                                      "BIDU",
+                                      "AMZN",
+                                      "GOOGL",
+                                      "MSFT",
+                                      "META",
+                                      "ANT",
+                                      "SPCX"
+                                  ],
+                      "title_en":  "U.S. Congress passes S. 6088 tightening AI chip and cloud export controls",
+                      "title_th":  "สภาคองเกรสสหรัฐฯ ผ่านร่างกฎหมาย S. 6088 เข้มงวดส่งออกชิป AI และคลาวด์",
+                      "url":  "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+                      "why_en":  "After passing the Senate unanimously on Dec 20 and the House 331–0 on Dec 21, President Trump confirmed on Dec 24 he will sign S. 6088, expanding chip lifecycle tracking and cross-border cloud restrictions that weigh on China AI models while raising compliance demands for U.S. hyperscalers.",
+                      "why_th":  "หลังวุฒิสภาผ่านร่างเป็นเอกฉันท์วันที่ 20 ธ.ค. และสภาผู้แทนฯ ผ่านด้วยคะแนน 331–0 วันที่ 21 ธ.ค. ประธานาธิบดี Trump ยืนยันวันที่ 24 ธ.ค. ว่าจะลงนามใน S. 6088 ซึ่งขยายการติดตามชิปและควบคุมการเข้าถึงคลาวด์ข้ามพรมแดน กดดันโมเดล AI จีนและเพิ่มภาระ compliance ให้ hyperscalers สหรัฐฯ"
+                  },
+                  {
+                      "date":  "2026-12-18",
+                      "impact":  "positive",
+                      "publisher":  "Google",
+                      "tickers":  [
+                                      "GOOGL"
+                                  ],
+                      "title_en":  "Google DeepMind releases Gemini Helium with 40% fewer output tokens",
+                      "title_th":  "Google DeepMind เปิดตัว Gemini Helium ลดการใช้ output token กว่า 40%",
+                      "url":  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+                      "why_en":  "Replacing Gemini Hydrogen just five weeks after launch at the same $1.50/$7.50 per million token list price, Helium cuts output token use by over 40% and lowers live coding costs by 20%–30% while supporting a 1M-token context window.",
+                      "why_th":  "Helium เข้ามาแทนที่ Gemini Hydrogen หลังเปิดตัวเพียง 5 สัปดาห์ในราคาเท่าเดิมที่ $1.50/$7.50 ต่อล้าน token แต่ลดการใช้ output token ลงกว่า 40% และลดต้นทุนงาน live coding ลง 20%–30% พร้อมรองรับ context window 1M token"
+                  },
+                  {
+                      "date":  "2026-12-16",
+                      "impact":  "positive",
+                      "publisher":  "Meta",
+                      "tickers":  [
+                                      "META"
+                                  ],
+                      "title_en":  "Meta unveils Muse Video 2 and Muse Image 2 generative models",
+                      "title_th":  "Meta เปิดตัวโมเดลสร้างสื่อ Muse Video 2 และ Muse Image 2",
+                      "url":  "https://about.fb.com/news/2026/12/tell-your-story-with-new-muse-image-and-video-features/",
+                      "why_en":  "Built by Meta Superintelligence Labs, Muse Video 2 generates 4- to 30-second 720p clips with native synchronized audio at roughly $0.08/second on the Meta Model API, expanding creative tools across Instagram, WhatsApp, Messenger, and the Muse app.",
+                      "why_th":  "พัฒนาโดย Meta Superintelligence Labs โดย Muse Video 2 สร้างวิดีโอ 720p ความยาว 4–30 วินาทีพร้อมเสียงที่ซิงก์ในตัวในราคาราว $0.08/วินาทีบน Meta Model API ช่วยขยายเครื่องมือสร้างคอนเทนต์บน Instagram, WhatsApp, Messenger และแอป Muse"
+                  },
+                  {
+                      "date":  "2026-12-18",
+                      "impact":  "positive",
+                      "publisher":  "Meta AI",
+                      "tickers":  [
+                                      "META"
+                                  ],
+                      "title_en":  "Meta releases open-weight Muse Glimmer 1.5 with 1M-token context window",
+                      "title_th":  "Meta ปล่อยโมเดลโอเพ่นเวท Muse Glimmer 1.5 พร้อม context 1M token",
+                      "url":  "https://research.meta.ai/articles/muse-glimmer-1-5/",
+                      "why_en":  "The ~29.6B-parameter dense multimodal model ships under Apache 2.0 with native 4-bit checkpoints that run on a single 24 GB GPU or 32 GB Mac, strengthening Meta\u0027s developer footprint in local agentic coding.",
+                      "why_th":  "โมเดลมัลติโมดอลแบบ dense ขนาดราว 29.6B พารามิเตอร์ เปิดใช้ภายใต้สัญญาอนุญาต Apache 2.0 พร้อม checkpoint 4-bit ที่รันบน GPU 24 GB หรือ Mac 32 GB เครื่องเดียวได้ ช่วยเสริมฐานนักพัฒนาของ Meta ในงาน agentic coding แบบ local"
+                  },
+                  {
+                      "date":  "2026-12-22",
+                      "impact":  "mixed",
+                      "publisher":  "CNET",
+                      "tickers":  [
+                                      "META"
+                                  ],
+                      "title_en":  "Meta adds default-on Interests connector linking Muse chats to ads",
+                      "title_th":  "Meta เพิ่มฟีเจอร์ Interests ใน Muse เชื่อมข้อมูลแชทสู่โฆษณาแบบเปิดเป็นค่าเริ่มต้น",
+                      "url":  "https://www.cnet.com/tech/services-and-software/metas-muse-ai-agent-is-about-to-get-even-creepier-with-targeted-ads/",
+                      "why_en":  "Meta plans to use Muse chat-derived interest summaries to personalize Facebook, Instagram, and Threads ads starting March 31, 2027, creating a new monetization lever while drawing privacy scrutiny over its default-on rollout for new linked users.",
+                      "why_th":  "Meta เตรียมนำสรุปความสนใจจากการแชทกับ Muse ไปปรับแต่งโฆษณาบน Facebook, Instagram และ Threads ตั้งแต่ 31 มี.ค. 2027 เป็นต้นไป ซึ่งช่วยเพิ่มช่องทางสร้างรายได้ แต่ก็ถูกจับตาเรื่องความเป็นส่วนตัวเพราะเปิดใช้งานเป็นค่าเริ่มต้นสำหรับผู้ใช้ใหม่ที่เชื่อมบัญชี"
+                  },
+                  {
+                      "date":  "2026-12-24",
+                      "impact":  "mixed",
+                      "publisher":  "daily.dev",
                       "tickers":  [
                                       "SPCX"
                                   ],
-                      "title_en":  "House Democrats probe SpaceX and xAI over local data center NDAs",
-                      "title_th":  "ส.ส. สหรัฐฯ เปิดสอบ SpaceX และ xAI ปมข้อตกลงปกปิดข้อมูลสร้างดาต้าเซ็นเตอร์",
-                      "url":  "https://democrats-judiciary.house.gov/news/documentsingle.aspx?DocumentID=3211",
-                      "why_en":  "Congressional scrutiny over secretive agreements and power and water usage raises permitting and reputational risks for SpaceX\u0027s rapid Colossus expansion.",
-                      "why_th":  "การตรวจสอบจากสภาคองเกรสเรื่องข้อตกลง NDA และการใช้พลังงาน-น้ำในท้องถิ่น เพิ่มความเสี่ยงด้านใบอนุญาตและภาพลักษณ์ต่อแผนขยายดาต้าเซ็นเตอร์ Colossus ของ SpaceX"
+                      "title_en":  "Elon Musk shifts Grok 4.8 to 1.8T looped model, starts 3.6T run",
+                      "title_th":  "Elon Musk เปลี่ยน Grok 4.8 เป็นโมเดล looped 1.8T และเริ่มเทรนรุ่น 3.6T",
+                      "url":  "https://daily.dev/posts/elon-musk-says-grok-4-8-will-use-a-1-8t-looped-model-instead-of-the-1-7t",
+                      "why_en":  "Musk swapped the planned 1.7T unlooped Grok 4.8 for a stronger 1.8T looped model targeting beta release after Christmas, while starting a ~20-day training run on a 3.6T looped teacher/evaluator model—signaling continued compute intensity without a confirmed public GA date.",
+                      "why_th":  "Musk เปลี่ยนแผนจาก Grok 4.8 แบบ unlooped 1.7T มาใช้โมเดลแบบ looped ขนาด 1.8T ที่ทำผลงานดีกว่าเพื่อออกรุ่น beta หลังคริสต์มาส พร้อมเริ่มเทรนโมเดล looped 3.6T ราว 20 วันเพื่อใช้เป็น teacher/evaluator สะท้อนการใช้พลังประมวลผลต่อเนื่องแต่ยังไม่มีกำหนดเปิดใช้งานทั่วไปชัดเจน"
+                  },
+                  {
+                      "date":  "2026-12-18",
+                      "impact":  "mixed",
+                      "publisher":  "Microsoft",
+                      "tickers":  [
+                                      "MSFT"
+                                  ],
+                      "title_en":  "Microsoft pulls hybrid cryptography transition forward to end of 2027",
+                      "title_th":  "Microsoft เร่งแผนเปลี่ยนผ่านสู่ hybrid cryptography เป็นสิ้นปี 2027",
+                      "url":  "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography",
+                      "why_en":  "Citing AI-accelerated threats to classical encryption math, Azure CTO Mark Russinovich accelerated Microsoft\u0027s hybrid/post-quantum cryptography deadline from 2029 to end-2027, driving near-term security engineering work while positioning Azure for regulated enterprise workloads.",
+                      "why_th":  "Mark Russinovich ประธานเจ้าหน้าที่ฝ่ายเทคโนโลยีของ Azure อ้างถึงภัยคุกคามจาก AI ต่อการเข้ารหัสแบบดั้งเดิม จึงเลื่อนกำหนดการเปลี่ยนสู่ hybrid/post-quantum cryptography เร็วขึ้นจากปี 2029 เป็นสิ้นปี 2027 เพิ่มงานวิศวกรรมด้านความปลอดภัยระยะสั้นแต่เสริมความพร้อมของ Azure สำหรับลูกค้าองค์กรที่ถูกกำกับดูแล"
+                  },
+                  {
+                      "date":  "2026-12-17",
+                      "impact":  "positive",
+                      "publisher":  "Anthropic",
+                      "tickers":  [
+                                      "ANT"
+                                  ],
+                      "title_en":  "Anthropic launches Claude Conjectures biology catalog with $100M in grants",
+                      "title_th":  "Anthropic เปิดตัวคลังสมมติฐานชีววิทยา Claude Conjectures พร้อมทุน $100M",
+                      "url":  "https://www.anthropic.com/news/introducing-claude-conjectures",
+                      "why_en":  "The open catalog publishes candidate biology discoveries generated by Claude agents searching public genomics and protein data, paired with up to $100 million in research grants to reinforce enterprise and scientific credibility.",
+                      "why_th":  "คลังข้อมูลเปิดนี้เผยแพร่ข้อค้นพบทางชีววิทยาที่เป็นไปได้ซึ่งเอเจนต์ Claude สกัดจากข้อมูลจีโนมและโปรตีนสาธารณะ พร้อมเงินทุนวิจัยสูงสุด $100 ล้าน ช่วยตอกย้ำความน่าเชื่อถือในภาคธุรกิจและวิทยาศาสตร์"
+                  },
+                  {
+                      "date":  "2026-12-16",
+                      "impact":  "mixed",
+                      "publisher":  "Baidu",
+                      "tickers":  [
+                                      "BIDU"
+                                  ],
+                      "title_en":  "Baidu announces ERNIE Agent Platform shutdown on December 31, 2026",
+                      "title_th":  "Baidu ประกาศปิดตัว ERNIE Agent Platform วันที่ 31 ธันวาคม 2026",
+                      "url":  "https://agent.baidu.com",
+                      "why_en":  "Baidu will terminate its legacy ERNIE Agent Platform at 00:00 on Dec 31, disabling existing agents, plugins, and workflows as it consolidates developers onto newer agent frameworks amid intense domestic AI competition.",
+                      "why_th":  "Baidu จะยุติการให้บริการ ERNIE Agent Platform รุ่นเดิมเวลา 00:00 น. วันที่ 31 ธ.ค. โดยปิดการใช้งานเอเจนต์ ปลั๊กอิน และเวิร์กโฟลว์เดิม เพื่อรวมกลุ่มนักพัฒนาไปยังเฟรมเวิร์กเอเจนต์ใหม่ท่ามกลางการแข่งขัน AI ในจีนที่ดุเดือด"
                   }
               ]
 },
 "L6":{
     "layer":  6,
     "name":  "AI Platforms, Distribution \u0026 Edge",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
-    "generatedAt":  "2026-12-14T07:31:15Z",
+    "generatedAt":  "2026-12-25T19:32:03Z",
     "period":  [
-                   "2026-11-30",
-                   "2026-12-14"
+                   "2026-12-12",
+                   "2026-12-26"
                ],
     "costUsd":  null,
-    "durationSec":  253,
+    "durationSec":  90,
     "tokens":  null,
     "brief":  {
-                  "en":  "Early December was defined by two major shifts across AI platforms and edge security: enterprise software earnings proved that agentic AI usage is scaling fast at Salesforce and Snowflake even as Adobe and MongoDB highlighted monetization friction, while a U.S.-backed warning on AI-accelerated cryptographic risks triggered an urgent post-quantum security upgrade cycle. At AWS re:Invent, Amazon deepened ties with Anthropic, ServiceNow, and IBM to push governed and on-premises AI agents, and Anthropic secured fast-entry inclusion into the Nasdaq-100 following its November IPO.",
-                  "th":  "ช่วงต้นเดือนธันวาคมถูกขับเคลื่อนด้วย 2 ประเด็นใหญ่ในกลุ่มแพลตฟอร์ม AI และความปลอดภัยระดับ Edge ได้แก่ ผลประกอบการซอฟต์แวร์องค์กรที่สะท้อนว่าการใช้งาน AI Agent เติบโตแรงในฝั่ง Salesforce และ Snowflake ขณะที่ Adobe และ MongoDB ยังเผชิญแรงกดดันด้านการสร้างรายได้ และคำเตือนจากรัฐบาลสหรัฐฯ ร่วมกับยักษ์ใหญ่เทคโนโลยีเรื่องความเสี่ยงที่ AI เร่งการถอดรหัส ซึ่งจุดกระแสการอัปเกรดระบบสู่ Post-Quantum Cryptography เร็วกว่ากำหนด ด้านงาน AWS re:Invent Amazon เดินหน้าจับมือ Anthropic, ServiceNow และ IBM เพื่อผลักดัน AI Agent ระดับองค์กรและแบบ On-Premises ส่วน Anthropic ได้รับคัดเลือกเข้าดัชนี Nasdaq-100 แบบ Fast Entry หลังเพิ่งเข้าตลาดในเดือนพฤศจิกายน"
+                  "en":  "Enterprise AI infrastructure and agentic security dominated Layer 6 between Dec 12 and Dec 26, led by Cloudflare’s $8.6B+ AI compute contract, Oracle’s $42B in new cloud bookings, and back-to-back AI-security acquisitions at Palo Alto Networks. On the policy front, Congress passed the Export Controls Modernization Act (S. 6088), codifying tighter AI-chip, remote cloud-access, and model-distillation restrictions across the stack. Meanwhile, Apple’s $8.5B U.S.-made modem memory deal with Micron and Qualcomm’s job cuts underscored diverging trajectories in on-device silicon.",
+                  "th":  "ระหว่างวันที่ 12–26 ธันวาคม 2026 โครงสร้างพื้นฐาน AI ระดับองค์กรและความมั่นคงปลอดภัยสำหรับ AI agent เป็นประเด็นหลักของเลเยอร์ 6 นำโดยสัญญาประมวลผล AI มูลค่ากว่า $8.6B ของ Cloudflare คำสั่งซื้อคลาวด์ใหม่ $42B ของ Oracle และการเข้าซื้อสตาร์ทอัพด้านความปลอดภัย AI สองดีลติดของ Palo Alto Networks ด้านนโยบาย รัฐสภาสหรัฐฯ ผ่านกฎหมาย Export Controls Modernization Act (S. 6088) เพื่อคุมเข้มการส่งออกชิป AI การเข้าถึงคลาวด์จากระยะไกล และการขโมยโมเดล ขณะที่ข้อตกลงหน่วยความจำโมเด็มมูลค่า $8.5B ของ Apple กับ Micron และการลดพนักงานของ Qualcomm สะท้อนทิศทางที่แตกต่างกันในกลุ่มชิปบนอุปกรณ์ปลายทาง"
               },
     "themes":  {
                    "en":  [
-                              "Post-Quantum Security Urgency",
-                              "Agentic AI Monetization Divide",
-                              "AWS re:Invent Enterprise Push",
-                              "Anthropic Nasdaq-100 Entry"
+                              "Agentic AI security consolidation",
+                              "U.S. AI export controls",
+                              "Cloud backlog vs capex",
+                              "Custom edge silicon shifts"
                           ],
                    "th":  [
-                              "เร่งอัปเกรดความปลอดภัย Post-Quantum",
-                              "ความต่างในการสร้างรายได้ AI Agent",
-                              "AWS re:Invent รุกตลาดองค์กร",
-                              "Anthropic เข้าดัชนี Nasdaq-100"
+                              "การควบรวมความปลอดภัย AI agent",
+                              "มาตรการคุมส่งออก AI สหรัฐฯ",
+                              "Backlog คลาวด์กับภาระ capex",
+                              "การปรับเปลี่ยนชิป edge เฉพาะทาง"
                           ]
                },
     "items":  [
                   {
-                      "date":  "2026-12-03",
-                      "impact":  "positive",
-                      "publisher":  "Nasdaq / GlobeNewswire",
+                      "date":  "2026-12-21",
+                      "impact":  "negative",
+                      "publisher":  "U.S. House of Representatives",
                       "tickers":  [
-                                      "ANT"
-                                  ],
-                      "title_en":  "Anthropic selected for fast-entry inclusion in the Nasdaq-100 Index",
-                      "title_th":  "Anthropic ได้รับคัดเลือกเข้าดัชนี Nasdaq-100 แบบ Fast Entry",
-                      "url":  "https://www.globenewswire.com/news-release/2026/12/03/3000570/0/en/Anthropic-PBC-to-Join-the-Nasdaq-100-Index-Inclusion-to-Coincide-with-Annual-December-Reconstitution.html",
-                      "why_en":  "Joining the Nasdaq-100 alongside its December reconstitution brings major passive index inflows and institutional visibility to the newly listed AI lab following its $117.6B IPO and private placement.",
-                      "why_th":  "การเข้าคำนวณในดัชนี Nasdaq-100 รอบปรับพอร์ตเดือนธันวาคมจะดึงเม็ดเงินลงทุนจากกองทุน Passive และเพิ่มการยอมรับจากสถาบัน หลังเพิ่งระดมทุน IPO และ Private Placement รวม $117.6B"
-                  },
-                  {
-                      "date":  "2026-12-02",
-                      "impact":  "mixed",
-                      "publisher":  "Anthropic",
-                      "tickers":  [
-                                      "ANT",
-                                      "GOOGL",
                                       "MSFT",
                                       "AMZN",
-                                      "AAPL",
-                                      "ORCL"
+                                      "GOOGL",
+                                      "ORCL",
+                                      "ANT",
+                                      "QCOM",
+                                      "LSCC"
                                   ],
-                      "title_en":  "Major AI platforms and U.S. agencies urge rapid post-quantum cryptography transition",
-                      "title_th":  "ยักษ์ใหญ่ AI และหน่วยงานสหรัฐฯ เตือนเร่งเปลี่ยนผ่านสู่ Post-Quantum Cryptography",
-                      "url":  "https://www.anthropic.com/news/joint-statement-on-transition-to-post-quantum-cryptography",
-                      "why_en":  "AI breakthroughs exposing encryption weaknesses force cloud and platform leaders to accelerate NIST post-quantum migrations and restrict cryptanalysis uses, adding near-term compliance work while reinforcing enterprise security demand.",
-                      "why_th":  "ความก้าวหน้าของ AI ที่เผยช่องโหว่การเข้ารหัสปัจจุบันบีบให้ผู้ให้บริการคลาวด์และแพลตฟอร์มต้องเร่งอัปเกรดสู่มาตรฐาน NIST Post-Quantum และจำกัดการใช้งานด้านถอดรหัส เพิ่มภาระด้านการปรับระบบแต่ช่วยหนุนความต้องการด้านความปลอดภัยองค์กร"
+                      "title_en":  "U.S. House passes Export Controls Modernization Act (S. 6088) 331–0",
+                      "title_th":  "สภาผู้แทนราษฎรสหรัฐฯ ผ่านกฎหมายคุมเข้มส่งออก AI (S. 6088) ด้วยคะแนน 331–0",
+                      "url":  "https://clerk.house.gov/Votes/2026382",
+                      "why_en":  "Codifies strict AI-chip export bans, a 150-day MATCH Act ultimatum to allies, remote cloud-access limits, and anti-model-distillation rules that raise compliance risk across cloud, model, and chip firms.",
+                      "why_th":  "กฎหมายนี้บัญญัติข้อห้ามส่งออกชิป AI ขั้นสูง เส้นตาย 150 วันให้ชาติพันธมิตรทำตาม (MATCH Act) ข้อจำกัดการเช่าคลาวด์จากระยะไกล และมาตรการกันการคัดลอกโมเดล ซึ่งเพิ่มความเสี่ยงด้านกฎระเบียบทั่วทั้งห่วงโซ่คลาวด์ โมเดล และชิป"
                   },
                   {
-                      "date":  "2026-12-02",
-                      "impact":  "positive",
-                      "publisher":  "Amazon",
-                      "tickers":  [
-                                      "AMZN",
-                                      "ANT"
-                                  ],
-                      "title_en":  "AWS and Anthropic bring Claude on-premises via AI Factories and launch Managed Agents",
-                      "title_th":  "AWS และ Anthropic นำ Claude ลงดาต้าเซ็นเตอร์ลูกค้าผ่าน AI Factories พร้อมเปิดตัว Managed Agents",
-                      "url":  "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
-                      "why_en":  "Deploying Claude directly inside customer data centers via AWS AI Factories unlocks regulated enterprise budgets with strict data-sovereignty rules while deepening Bedrock and Trainium utilization.",
-                      "why_th":  "การเปิดให้รัน Claude ในดาต้าเซ็นเตอร์ขององค์กรเองผ่าน AWS AI Factories ช่วยปลดล็อกงบประมาณกลุ่มธุรกิจที่มีข้อกำหนดด้านข้อมูลเข้มงวด พร้อมหนุนการใช้งาน Bedrock และชิป Trainium มากขึ้น"
-                  },
-                  {
-                      "date":  "2026-12-03",
+                      "date":  "2026-12-14",
                       "impact":  "positive",
                       "publisher":  "Cloudflare",
                       "tickers":  [
                                       "NET"
                                   ],
-                      "title_en":  "Cloudflare pulls forward full post-quantum cryptography rollout from 2029 to 2027",
-                      "title_th":  "Cloudflare เร่งเป้าหมายระบบ Post-Quantum Cryptography เต็มรูปแบบจากปี 2029 เป็นปี 2027",
-                      "url":  "https://blog.cloudflare.com/project-quantum-leap-cloudflare-will-be-fully-post-quantum-in-2027/",
-                      "why_en":  "Accelerating its Project Quantum Leap timeline by two years positions Cloudflare\u0027s global edge network ahead of peers as enterprises scramble to upgrade encryption against AI-accelerated threats.",
-                      "why_th":  "การเร่งแผน Project Quantum Leap ให้เร็วขึ้น 2 ปี ช่วยให้เครือข่าย Edge ของ Cloudflare ชิงความได้เปรียบก่อนคู่แข่งในช่วงที่องค์กรเร่งอัปเกรดระบบเข้ารหัสเพื่อรับมือภัยคุกคามจาก AI"
+                      "title_en":  "Cloudflare signs seven-year AI infrastructure agreement worth over $8.6 billion",
+                      "title_th":  "Cloudflare คว้าสัญญาโครงสร้างพื้นฐาน AI ระยะ 7 ปี มูลค่ากว่า $8.6B",
+                      "url":  "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
+                      "why_en":  "Includes $7.9B for dedicated CPU compute and over $750M in cloud services—averaging $1.2B+ per year—requiring ~$2.3B in incremental capex through 2027 and expanding Cloudflare’s role beyond edge networking.",
+                      "why_th":  "สัญญาครอบคลุมระบบประมวลผล CPU เฉพาะทาง $7.9B และบริการคลาวด์กว่า $750M (เฉลี่ยกว่า $1.2B ต่อปี) โดยต้องลงทุน capex เพิ่มราว $2.3B จนถึงปี 2027 ช่วยขยายบทบาทของ Cloudflare จากเครือข่าย edge สู่โครงสร้างพื้นฐาน AI ขนาดใหญ่"
                   },
                   {
-                      "date":  "2026-12-12",
-                      "impact":  "positive",
-                      "publisher":  "Barchart",
-                      "tickers":  [
-                                      "NET",
-                                      "PANW",
-                                      "FTNT"
-                                  ],
-                      "title_en":  "Analysts highlight multi-year post-quantum upgrade cycle for Palo Alto, Cloudflare, and Fortinet",
-                      "title_th":  "นักวิเคราะห์ชี้รอบอัปเกรด Post-Quantum หนุนดีมานด์ระยะยาวให้ Palo Alto, Cloudflare และ Fortinet",
-                      "url":  "https://www.barchart.com/story/news/32464730/3-cybersecurity-stocks-to-buy-now-for-an-era-of-post-quantum-cryptography",
-                      "why_en":  "Following urgent NSA warnings, Wall Street analysts expect a multi-year enterprise refresh across firewalls, PKI, and Zero Trust security starting in 2027, expanding addressable spending for leading network security vendors.",
-                      "why_th":  "หลังคำเตือนเร่งด่วนจาก NSA นักวิเคราะห์คาดว่าจะเกิดรอบการอัปเกรดระบบไฟร์วอลล์ PKI และ Zero Trust ครั้งใหญ่ตั้งแต่ปี 2027 เป็นต้นไป ซึ่งช่วยขยายเม็ดเงินลงทุนด้านความปลอดภัยไซเบอร์ให้ผู้เล่นรายใหญ่"
-                  },
-                  {
-                      "date":  "2026-12-02",
-                      "impact":  "positive",
-                      "publisher":  "Salesforce",
-                      "tickers":  [
-                                      "CRM"
-                                  ],
-                      "title_en":  "Salesforce posts record $11.6B Q3 FY27 revenue as Agentforce usage surges",
-                      "title_th":  "Salesforce ทำรายได้ Q3 FY27 สูงสุดเป็นประวัติการณ์ที่ $11.6B รับยอดใช้ Agentforce พุ่งแรง",
-                      "url":  "https://www.salesforce.com/news/stories/fy27-q3-highlights/",
-                      "why_en":  "Revenue rose 13% YoY with 7.2 billion Agentic Work Units delivered in the quarter and full-year FY27 guidance raised to $46.25B–$46.40B, validating Salesforce\u0027s shift toward hybrid consumption pricing.",
-                      "why_th":  "รายได้โต 13% YoY พร้อมยอดใช้งาน Agentic Work Units แตะ 7.2 พันล้านหน่วยในไตรมาสเดียว และปรับเพิ่มคาดการณ์รายได้ทั้งปี FY27 เป็น $46.25B–$46.40B ตอกย้ำทิศทางการคิดค่าบริการแบบผสมผสานตามการใช้งานจริง"
-                  },
-                  {
-                      "date":  "2026-12-02",
-                      "impact":  "positive",
-                      "publisher":  "U.S. SEC / Snowflake",
-                      "tickers":  [
-                                      "SNOW"
-                                  ],
-                      "title_en":  "Snowflake Q3 FY27 product revenue accelerates 45% YoY to $1.68B on AI adoption",
-                      "title_th":  "Snowflake รายได้ผลิตภัณฑ์ Q3 FY27 เร่งตัวโต 45% YoY แตะ $1.68B หนุนโดยการใช้งาน AI",
-                      "url":  "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000094/snwo-20261031.htm",
-                      "why_en":  "Product revenue accelerated for a fourth straight quarter with 129% net retention and raised 39% FY27 growth guidance as CoWork reached over 8,500 accounts, though AI compute slightly pressured gross margins.",
-                      "why_th":  "รายได้ผลิตภัณฑ์เร่งตัวต่อเนื่องเป็นไตรมาสที่ 4 โดยมี Net Retention ที่ 129% และปรับเป้าโตทั้งปี FY27 ขึ้นเป็น 39% จากการที่ CoWork ขยายฐานเกิน 8,500 บัญชี แม้ต้นทุนประมวลผล AI จะกดดันอัตรากำไรขั้นต้นเล็กน้อย"
-                  },
-                  {
-                      "date":  "2026-12-09",
+                      "date":  "2026-12-14",
                       "impact":  "mixed",
-                      "publisher":  "Business Wire",
+                      "publisher":  "Oracle",
                       "tickers":  [
-                                      "ADBE"
+                                      "ORCL",
+                                      "GOOGL"
                                   ],
-                      "title_en":  "Adobe beats Q4 FY26 estimates but guides flat FY27 Creativity growth under new CEO",
-                      "title_th":  "Adobe กำไรและรายได้ Q4 FY26 ดีกว่าคาด แต่คาดการณ์กลุ่ม Creativity ปี FY27 ทรงตัวภายใต้ CEO ใหม่",
-                      "url":  "https://www.businesswire.com/news/home/20261209515451/en/Adobe-Closes-FY26-With-Record-Revenue-and-Operating-Cash-Flow",
-                      "why_en":  "Q4 revenue grew 11% YoY to $6.87B and AI-first revenue tripled past $450M, but missing its ARR target and forecasting flat FY27 Creativity subscriptions underscore slower monetization of Firefly traffic.",
-                      "why_th":  "รายได้ Q4 โต 11% YoY แตะ $6.87B และรายได้กลุ่ม AI-first พุ่งกว่า 3 เท่าทะลุ $450M แต่ยอด ARR พลาดเป้าพร้อมคาดการณ์รายได้กลุ่ม Creativity ปี FY27 ที่ทรงตัว สะท้อนการเปลี่ยนผู้ใช้ Firefly เป็นลูกค้าจ่ายเงินที่ยังช้ากว่าคาด"
+                      "title_en":  "Oracle Q2 FY27 revenue jumps 38% to $22.1B; backlog hits $638B",
+                      "title_th":  "รายได้ Oracle ไตรมาส 2/FY27 โต 38% แตะ $22.1B พร้อม backlog สูงถึง $638B",
+                      "url":  "https://www.oracle.com/news/announcement/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-121426/",
+                      "why_en":  "Cloud IaaS surged 146% to $10.0B with $42B in new contracts including Google and Meta and an early Abilene, Texas gigawatt campus completion, though massive capex weighed on free cash flow.",
+                      "why_th":  "รายได้ Cloud IaaS พุ่ง 146% แตะ $10.0B จากสัญญาใหม่ $42B ซึ่งรวมถึง Google และ Meta พร้อมเปิดศูนย์ข้อมูลระดับกิกะวัตต์ที่เมือง Abilene รัฐเท็กซัสเร็วกว่ากำหนด แต่ capex มหาศาลยังกดดันกระแสเงินสดอิสระ"
                   },
                   {
-                      "date":  "2026-12-01",
+                      "date":  "2026-12-18",
                       "impact":  "mixed",
-                      "publisher":  "MongoDB",
+                      "publisher":  "Anthropic",
                       "tickers":  [
-                                      "MDB"
+                                      "ANT"
                                   ],
-                      "title_en":  "MongoDB Q3 FY27 revenue grows 24% to $781.7M, but customer growth sparks AI-shift debate",
-                      "title_th":  "MongoDB รายได้ Q3 FY27 โต 24% แตะ $781.7M แต่ยอดลูกค้าใหม่ชะลอจุดประเด็นคู่แข่ง AI Coding",
-                      "url":  "https://investors.mongodb.com/news-releases/news-release-details/mongodb-inc-announces-third-quarter-fiscal-2027-financial-results",
-                      "why_en":  "Atlas grew 29% YoY and MongoDB delivered $61M in GAAP net income while raising FY27 guidance, yet softer net customer additions raised investor concern that AI coding tools favor lower-cost Postgres alternatives.",
-                      "why_th":  "Atlas โต 29% YoY พร้อมทำกำไรสุทธิ GAAP ที่ $61M และปรับเพิ่มคาดการณ์ทั้งปี FY27 แต่การเพิ่มลูกค้าใหม่ที่ชะลอตัวสร้างความกังวลว่าเครื่องมือ AI Coding อาจผลักให้นักพัฒนาเลือกใช้ฐานข้อมูล Postgres ที่ต้นทุนต่ำกว่า"
+                      "title_en":  "Anthropic expands AI research safeguards, blocks pretraining on next Opus model",
+                      "title_th":  "Anthropic เพิ่มมาตรการความปลอดภัย ระงับการ pretraining โมเดล Opus รุ่นถัดไป",
+                      "url":  "https://www.anthropic.com/news/expanding-our-safeguards-on-ai-research",
+                      "why_en":  "Intentionally slowing automated LLM research reduces catastrophic-risk exposure for regulators and enterprise buyers, but could temper frontier-model iteration speed versus rivals.",
+                      "why_th":  "การชะลอการวิจัย LLM แบบอัตโนมัติช่วยลดความเสี่ยงด้านความปลอดภัยในสายตาหน่วยงานกำกับดูแลและลูกค้าองค์กร แต่อาจทำให้ความเร็วในการพัฒนาโมเดลรุ่นใหม่ช้ากว่าคู่แข่ง"
                   },
                   {
-                      "date":  "2026-12-08",
-                      "impact":  "mixed",
-                      "publisher":  "Microsoft",
-                      "tickers":  [
-                                      "MSFT"
-                                  ],
-                      "title_en":  "Microsoft urges Congress to pass federal AI safety legislation by mid-2027",
-                      "title_th":  "Microsoft เรียกร้องสภาคองเกรสออกกฎหมายความปลอดภัย AI ระดับประเทศภายในกลางปี 2027",
-                      "url":  "https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-cant-wait/",
-                      "why_en":  "President Brad Smith\u0027s 65-page white paper calls for mandatory government safety evaluations and cloud verification rules, which could raise compliance costs while entrenching scale advantages for top hyperscalers.",
-                      "why_th":  "รายงานความยาว 65 หน้าของ Brad Smith เสนอให้มีการตรวจสอบความปลอดภัยโดยรัฐและยืนยันตัวตนผ่านคลาวด์ ซึ่งอาจเพิ่มต้นทุนด้านกฎระเบียบแต่ช่วยเสริมความได้เปรียบด้านขนาดให้ผู้ให้บริการคลาวด์รายใหญ่"
-                  },
-                  {
-                      "date":  "2026-12-09",
+                      "date":  "2026-12-18",
                       "impact":  "positive",
-                      "publisher":  "Google Cloud",
+                      "publisher":  "Google",
                       "tickers":  [
                                       "GOOGL"
                                   ],
-                      "title_en":  "Google Cloud launches 50%-discounted deferred Gemini tier and deeper Microsoft 365 agent actions",
-                      "title_th":  "Google Cloud เปิดตัวแพ็กเกจ Gemini แบบ Deferred ลดราคา 50% พร้อมเชื่อม Agent เข้ากับ Microsoft 365",
-                      "url":  "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month",
-                      "why_en":  "Routing background agent workloads to spare global TPU capacity at half price improves data-center utilization and strengthens Gemini Enterprise\u0027s appeal across mixed Microsoft 365 corporate environments.",
-                      "why_th":  "การส่งงาน AI Agent เบื้องหลังไปใช้กำลังประมวลผล TPU ส่วนเกินทั่วโลกในราคาถูกลงครึ่งหนึ่งช่วยเพิ่มอัตราการใช้งานดาต้าเซ็นเตอร์ และดึงดูดลูกค้าองค์กรที่ใช้ Microsoft 365 ให้หันมาใช้ Gemini Enterprise มากขึ้น"
+                      "title_en":  "Google introduces Gemini Helium model for efficient parallel agent execution",
+                      "title_th":  "Google เปิดตัวโมเดล Gemini Helium เน้นรัน AI agent แบบขนานอย่างคุ้มค่า",
+                      "url":  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+                      "why_en":  "Designed for high-volume, lower-token-usage sub-agent workflows across the Gemini API, AI Studio, and business tiers, strengthening Google Cloud’s cost-performance edge in enterprise agents.",
+                      "why_th":  "โมเดลนี้ออกแบบมาสำหรับงาน sub-agent ปริมาณมากที่ใช้ token น้อยลงบน Gemini API, AI Studio และแผนองค์กร ช่วยเสริมความได้เปรียบด้านต้นทุนและประสิทธิภาพของ Google Cloud"
                   },
                   {
-                      "date":  "2026-12-01",
+                      "date":  "2026-12-23",
                       "impact":  "positive",
-                      "publisher":  "ServiceNow",
+                      "publisher":  "Palo Alto Networks",
                       "tickers":  [
-                                      "NOW",
-                                      "AMZN"
+                                      "PANW"
                                   ],
-                      "title_en":  "ServiceNow integrates AI Control Tower with Amazon Bedrock AgentCore for agent governance",
-                      "title_th":  "ServiceNow เชื่อม AI Control Tower เข้ากับ Amazon Bedrock AgentCore ยกระดับการกำกับดูแล AI Agent",
-                      "url":  "https://www.servicenow.com/company/media/press-room/servicenow-brings-real-time-governance-and-management-to-ai-agents-built-on-aws.html",
-                      "why_en":  "Adding real-time permission checks, token budgets, and instant kill switches for AWS-built agents strengthens ServiceNow\u0027s role as an enterprise governance layer while easing production deployment on Bedrock.",
-                      "why_th":  "การเพิ่มระบบตรวจสอบสิทธิ์แบบเรียลไทม์ ควบคุมงบประมาณ Token และปุ่มหยุดการทำงานทันทีสำหรับ Agent บน AWS ช่วยตอกย้ำบทบาทของ ServiceNow ในฐานะศูนย์กลางกำกับดูแล AI องค์กร และช่วยให้ลูกค้ากล้านำ Bedrock ไปใช้งานจริงมากขึ้น"
+                      "title_en":  "Palo Alto Networks to acquire agentic security firm Terra Security",
+                      "title_th":  "Palo Alto Networks ประกาศซื้อกิจการ Terra Security เสริมความปลอดภัย AI agent",
+                      "url":  "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders",
+                      "why_en":  "Adds autonomous AI penetration testing and attack-path validation into Cortex and Unit 42—reportedly valued around $500M–$550M—to counter machine-speed cyber threats.",
+                      "why_th":  "ดีลนี้ซึ่งมีรายงานมูลค่าราว $500M–$550M จะนำระบบทดสอบเจาะระบบอัตโนมัติด้วย AI เข้ามาเสริมแพลตฟอร์ม Cortex และบริการ Unit 42 เพื่อรับมือภัยไซเบอร์ความเร็วสูง"
                   },
                   {
-                      "date":  "2026-12-09",
+                      "date":  "2026-12-17",
                       "impact":  "positive",
-                      "publisher":  "IBM",
+                      "publisher":  "Palo Alto Networks",
                       "tickers":  [
-                                      "IBM",
-                                      "AMZN"
+                                      "PANW"
                                   ],
-                      "title_en":  "IBM and AWS launch Transformation Group for enterprise AI agents and quantum readiness",
-                      "title_th":  "IBM และ AWS เปิดตัว Transformation Group ช่วยองค์กรขยาย AI Agent และเตรียมพร้อมรับความเสี่ยงควอนตัม",
-                      "url":  "https://newsroom.ibm.com/2026-12-09-IBM-and-AWS-Launch-New-Transformation-Group-to-Help-Enterprises-Scale-Certified-AI-Agents-and-Prepare-for-Quantum-Risks",
-                      "why_en":  "Combining IBM Consulting with AWS cloud infrastructure targets regulated enterprises scaling certified agentic workflows and post-quantum security, expanding high-margin consulting and cloud migration pipelines.",
-                      "why_th":  "การผสานทีมที่ปรึกษาของ IBM เข้ากับโครงสร้างพื้นฐาน AWS เพื่อเจาะองค์กรขนาดใหญ่ที่ต้องการขยายระบบ AI Agent และอัปเกรดความปลอดภัยรองรับยุคควอนตัม ช่วยหนุนงานที่ปรึกษาและยอดย้ายระบบขึ้นคลาวด์ในระยะยาว"
+                      "title_en":  "Palo Alto Networks agrees to acquire AI-identity startup Clutch Security",
+                      "title_th":  "Palo Alto Networks ตกลงซื้อกิจการ Clutch Security จัดการตัวตน AI agent",
+                      "url":  "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise",
+                      "why_en":  "Integrates non-human and AI-agent identity mapping into Prisma AIRS to close shadow-AI governance gaps as enterprises scale autonomous workflows.",
+                      "why_th":  "ช่วยนำระบบติดตามตัวตนของ AI agent และเครื่องมือที่ไม่ใช่มนุษย์เข้ามาผสานกับ Prisma AIRS เพื่อลดช่องโหว่จาก shadow AI เมื่อองค์กรขยายการใช้งานระบบอัตโนมัติ"
                   },
                   {
-                      "date":  "2026-12-10",
-                      "impact":  "positive",
-                      "publisher":  "Business Wire",
+                      "date":  "2026-12-16",
+                      "impact":  "mixed",
+                      "publisher":  "Apple",
                       "tickers":  [
-                                      "PLTR"
+                                      "AAPL",
+                                      "QCOM"
                                   ],
-                      "title_en":  "Palantir partners with Thinking Machines Lab for enterprise-owned custom AI model training",
-                      "title_th":  "Palantir จับมือ Thinking Machines Lab เปิดทางองค์กรเทรนและเป็นเจ้าของโมเดล AI เฉพาะทาง",
-                      "url":  "https://www.businesswire.com/news/home/20261210005470/en/Palantir-and-Thinking-Machines-Lab-Partner-to-Enable-Commercial-Customers-to-Train-and-Own-Their-AI-Models",
-                      "why_en":  "Letting commercial clients securely train and retain ownership of bespoke AI models on Palantir\u0027s platform deepens customer lock-in and expands its addressable enterprise AI software market.",
-                      "why_th":  "การเปิดให้ลูกค้าภาคเอกชนเทรนและเป็นเจ้าของโมเดล AI ที่ปรับแต่งเองอย่างปลอดภัยบนแพลตฟอร์มของ Palantir ช่วยเพิ่มความเหนียวแน่นของฐานลูกค้าและขยายตลาดซอฟต์แวร์ AI ภาคองค์กร"
+                      "title_en":  "Apple and Micron strike $8.5B U.S.-made memory deal for modems",
+                      "title_th":  "Apple จับมือ Micron ทำสัญญาหน่วยความจำผลิตในสหรัฐฯ มูลค่า $8.5B สำหรับโมเด็ม",
+                      "url":  "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+                      "why_en":  "Locks in Virginia-made LPDDR5X memory starting in 2028 for Apple’s in-house 5G cellular modems, strengthening AAPL’s supply chain while reinforcing long-term modem-share risk for QCOM.",
+                      "why_th":  "ดีลนี้ล็อกการจัดหาหน่วยความจำ LPDDR5X ที่ผลิตในรัฐเวอร์จิเนียตั้งแต่ปี 2028 สำหรับโมเด็ม 5G ที่ Apple พัฒนาเอง ช่วยเสริมความแข็งแกร่งให้ซัพพลายเชนของ AAPL แต่เพิ่มความเสี่ยงด้านส่วนแบ่งตลาดโมเด็มระยะยาวของ QCOM"
                   },
                   {
-                      "date":  "2026-12-08",
+                      "date":  "2026-12-17",
                       "impact":  "positive",
-                      "publisher":  "Nasdaq / GlobeNewswire",
+                      "publisher":  "Fortinet",
+                      "tickers":  [
+                                      "FTNT"
+                                  ],
+                      "title_en":  "Fortinet launches FortiAgent workspace to unify network and security operations",
+                      "title_th":  "Fortinet เปิดตัว FortiAgent รวมศูนย์งานเครือข่ายและความปลอดภัยด้วย AI agent",
+                      "url":  "https://www.fortinet.com/corporate/about-us/newsroom/press-releases/2026/fortinet-introduces-fortiagent-to-unify-network-and-security-operations-across-the-security-fabric",
+                      "why_en":  "Brings natural-language telemetry correlation and human-approved remediation across FortiGate, FortiSwitch, FortiAP, and FortiAnalyzer to drive higher-margin AI operations subscription adoption.",
+                      "why_th":  "ช่วยเชื่อมข้อมูลและแนะนำการแก้ไขปัญหาผ่านภาษาธรรมชาติครอบคลุมทั้ง FortiGate, FortiSwitch, FortiAP และ FortiAnalyzer โดยให้มนุษย์อนุมัติก่อนลงมือ เพื่อหนุนรายได้บริการสมาชิก AI ที่มีมาร์จิ้นสูง"
+                  },
+                  {
+                      "date":  "2026-12-18",
+                      "impact":  "negative",
+                      "publisher":  "Reuters (via TradingView)",
                       "tickers":  [
                                       "QCOM"
                                   ],
-                      "title_en":  "Cerence AI and Qualcomm deploy production-ready CaLLM Edge models on Snapdragon Digital Chassis",
-                      "title_th":  "Cerence AI และ Qualcomm นำโมเดล CaLLM Edge ใช้งานจริงบนแพลตฟอร์มยานยนต์ Snapdragon Digital Chassis",
-                      "url":  "https://www.nasdaq.com/press-release/cerence-ai-advances-production-grade-generative-ai-edge-qualcomm-2026-12-08",
-                      "why_en":  "Running conversational small language models locally on the Hexagon NPU without constant cloud links strengthens Qualcomm\u0027s automotive edge-AI differentiation as smartphone chip demand faces cyclical headwinds.",
-                      "why_th":  "การรันโมเดลภาษาขนาดเล็กแบบสนทนาได้โดยตรงบนชิป Hexagon NPU ในรถยนต์โดยไม่ต้องพึ่งพาคลาวด์ตลอดเวลา ช่วยเสริมความแข็งแกร่งให้ธุรกิจยานยนต์และ Edge AI ของ Qualcomm ท่ามกลางภาวะตลาดชิปสมาร์ตโฟนที่ชะลอตัว"
+                      "title_en":  "Qualcomm confirms global job cuts, including 5% at Alphawave unit",
+                      "title_th":  "Qualcomm ยืนยันลดพนักงานทั่วโลก รวมถึงตัดลด 5% ในหน่วยธุรกิจ Alphawave",
+                      "url":  "https://www.tradingview.com/news/reuters.com,2026-12-18:qualcomm-confirms-global-job-cuts-expects-5-layoff-at-alphawave-unit/",
+                      "why_en":  "Disclosed in a London Stock Exchange filing amid softer smartphone chip demand, showing cost discipline pressure even within Qualcomm’s newly acquired data-center unit.",
+                      "why_th":  "การเปิดเผยข้อมูลต่อตลาดหลักทรัพย์ลอนดอนท่ามกลางตลาดชิปสมาร์ตโฟนที่ชะลอตัว สะท้อนแรงกดดันด้านการคุมต้นทุนแม้ในหน่วยธุรกิจดาต้าเซ็นเตอร์ที่เพิ่งเข้าซื้อกิจการมา"
+                  },
+                  {
+                      "date":  "2026-12-16",
+                      "impact":  "positive",
+                      "publisher":  "Adobe",
+                      "tickers":  [
+                                      "ADBE"
+                                  ],
+                      "title_en":  "Adobe unveils CX Enterprise tools for consumer personal AI agents",
+                      "title_th":  "Adobe เปิดตัวเครื่องมือ CX Enterprise รองรับ AI agent ของผู้บริโภค",
+                      "url":  "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools-to-help-brands-win-customers-as-personal-ai-agents-rapidly-reshape-shopping",
+                      "why_en":  "Equips brands to detect, optimize for, and convert traffic from third-party personal AI agents shopping on consumers’ behalf, defending Adobe’s enterprise marketing platform moat.",
+                      "why_th":  "ช่วยให้แบรนด์มองเห็นและปรับแต่งเว็บไซต์เพื่อรองรับการซื้อสินค้าผ่าน AI agent ส่วนตัวของผู้บริโภค ซึ่งช่วยปกป้องความได้เปรียบของแพลตฟอร์มการตลาดองค์กรของ Adobe"
+                  },
+                  {
+                      "date":  "2026-12-14",
+                      "impact":  "positive",
+                      "publisher":  "Intuit",
+                      "tickers":  [
+                                      "INTU"
+                                  ],
+                      "title_en":  "Intuit integrates free TurboTax filing directly into Chime app",
+                      "title_th":  "Intuit เชื่อมต่อบริการยื่นภาษี TurboTax ฟรีโดยตรงในแอป Chime",
+                      "url":  "https://investors.intuit.com/news/news-details/2026/Intuit-TurboTax-and-Chime-Bring-Trusted-Free-Tax-Filing-Directly-Into-the-Chime-App/default.aspx",
+                      "why_en":  "Expands TurboTax’s distribution funnel inside a large consumer fintech app ahead of the 2026 tax season, lowering customer acquisition friction.",
+                      "why_th":  "ช่วยขยายช่องทางเข้าถึงลูกค้าของ TurboTax ผ่านแอปฟินเทคขนาดใหญ่ก่อนเข้าสู่ฤดูกาลยื่นภาษีปี 2026 ทำให้ลดต้นทุนและแรงเสียดทานในการหาลูกค้าใหม่"
                   }
               ]
 },
 "L7":{
     "layer":  7,
     "name":  "AI Applications \u0026 Adjacent Technologies",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
-    "generatedAt":  "2026-12-14T07:33:51Z",
+    "generatedAt":  "2026-12-25T19:33:17Z",
     "period":  [
-                   "2026-11-30",
-                   "2026-12-14"
+                   "2026-12-12",
+                   "2026-12-26"
                ],
     "costUsd":  null,
-    "durationSec":  256,
+    "durationSec":  89,
     "tokens":  null,
     "brief":  {
-                  "en":  "Enterprise AI software diverged sharply in early December earnings, with UiPath delivering 12% revenue growth and steady GAAP profitability while C3.ai withdrew full-year guidance amid a 29% revenue drop and pivot to C3 Code. At the frontier, Google launched autonomous Gemini agents across Workspace while Anthropic, Microsoft, Alphabet, and Meta urged faster migration to post-quantum cryptography after frontier models surfaced encryption risks. Outside core software, Tesla and SpaceX ended merger talks, IonQ landed a multi-year 100-qubit Utah deal, and Tempus AI rolled out its Arc oncology data platform.",
-                  "th":  "ผลประกอบการซอฟต์แวร์ AI องค์กรต้นเดือนธันวาคมแยกทางกันชัดเจน โดย UiPath รายได้โต 12% และทำกำไรแบบ GAAP ต่อเนื่อง ขณะที่ C3.ai ยกเลิกคาดการณ์ทั้งปีหลังรายได้ร่วง 29% และปรับโมเดลธุรกิจสู่ C3 Code ด้านเทคโนโลยีขั้นสูง Google เปิดตัว Gemini agent ใน Workspace ส่วน Anthropic, Microsoft, Alphabet และ Meta ร่วมออกแถลงการณ์เร่งเปลี่ยนผ่านสู่การเข้ารหัสยุคหลังควอนตัมหลังโมเดล AI พบช่องโหว่การเข้ารหัสเดิม นอกจากนี้ Tesla กับ SpaceX ยุติการเจรจาควบรวมกิจการ IonQ คว้าดีลเครื่องควอนตัม 100-qubit ในรัฐยูทาห์ และ Tempus AI เปิดตัวแพลตฟอร์มข้อมูลมะเร็ง Arc"
+                  "en":  "Frontier AI labs accelerated model efficiency and agentic releases in mid-to-late December, led by Anthropic\u0027s Claude Opus 5.6 and Sonnet 5.6, Google\u0027s cost-cutting Gemini Helium, and Meta\u0027s local open-weight Muse Glimmer 1.5. Outside software, physical AI and defense applications posted major commercial milestones, with Tesla delivering its first private steering-wheel-free Cybercab, Ondas winning defense contracts worth up to $560M combined, and AppLovin tabling a $1.5B cash offer for Criteo.",
+                  "th":  "ช่วงกลางถึงปลายเดือนธันวาคม ผู้พัฒนา AI ชั้นนำเร่งปล่อยโมเดลที่เน้นประสิทธิภาพและงานแบบ agentic นำโดย Claude Opus 5.6 และ Sonnet 5.6 ของ Anthropic, Gemini Helium ที่ช่วยลดต้นทุนของ Google และโมเดล open-weight สำหรับรันบนเครื่องอย่าง Muse Glimmer 1.5 ของ Meta ด้านกลุ่มเทคโนโลยีประยุกต์และกลาโหมมีหมุดหมายเชิงพาณิชย์สำคัญ ทั้ง Tesla ที่ส่งมอบ Cybercab แบบไร้พวงมาลัยให้ลูกค้ารายแรก Ondas ที่คว้าสัญญากลาโหมรวมมูลค่าสูงสุด $560M และ AppLovin ที่ยื่นข้อเสนอซื้อ Criteo ด้วยเงินสดราว $1.5B"
               },
     "themes":  {
                    "en":  [
-                              "Agentic Enterprise Software Divergence",
-                              "Frontier AI \u0026 Cryptography Risks",
-                              "Quantum \u0026 Healthcare AI Deals",
-                              "M\u0026A \u0026 Major-Holder Overhangs"
+                              "Efficient Agentic Models",
+                              "Defense \u0026 Drone Contracts",
+                              "Commercial Autonomy Milestone",
+                              "Ad-Tech M\u0026A Consolidation"
                           ],
                    "th":  [
-                              "ซอฟต์แวร์ AI องค์กรแยกทางชัดเจน",
-                              "ความเสี่ยง AI ขั้นสูงและการเข้ารหัส",
-                              "ดีลควอนตัมและ AI การแพทย์เดินหน้า",
-                              "ดีลควบรวมสะดุดและแรงขายผู้ถือหุ้นใหญ่"
+                              "โมเดล Agentic ประสิทธิภาพสูง",
+                              "สัญญากลาโหมและโดรน",
+                              "หมุดหมายยานยนต์ไร้คนขับ",
+                              "ดีลควบรวมธุรกิจโฆษณา AI"
                           ]
                },
     "items":  [
                   {
-                      "date":  "2026-12-07",
-                      "impact":  "mixed",
-                      "publisher":  "Forbes",
-                      "tickers":  [
-                                      "TSLA"
-                                  ],
-                      "title_en":  "Tesla and SpaceX terminate merger talks over valuation disagreement",
-                      "title_th":  "Tesla และ SpaceX ยุติการเจรจาควบรวมกิจการหลังตกลงมูลค่าไม่ได้",
-                      "url":  "https://www.forbes.com/sites/siladityaray/2026/12/07/elon-musks-tesla-and-spacex-terminate-merger-talks-after-failing-to-agree-on-valuation/",
-                      "why_en":  "Ending the talks removes deal-structure and dilution uncertainty for Tesla shareholders, though it shelves potential AI compute and autonomy synergies with SpaceX.",
-                      "why_th":  "การยุติเจรจาช่วยลดความไม่แน่นอนด้านโครงสร้างดีลและสัดส่วนการถือหุ้นของ Tesla แต่ก็ปิดโอกาสการผสานพลังด้านโครงสร้างพื้นฐาน AI และระบบขับขี่อัตโนมัติร่วมกับ SpaceX ในระยะใกล้"
-                  },
-                  {
-                      "date":  "2026-12-02",
-                      "impact":  "mixed",
+                      "date":  "2026-12-21",
+                      "impact":  "positive",
                       "publisher":  "Anthropic",
                       "tickers":  [
                                       "ANT",
                                       "MSFT",
-                                      "GOOGL",
-                                      "META",
-                                      "IONQ"
+                                      "GOOGL"
                                   ],
-                      "title_en":  "Major AI labs and tech giants urge rapid post-quantum cryptography shift",
-                      "title_th":  "ยักษ์ใหญ่เทคและแล็บ AI ร่วมเรียกร้องเร่งเปลี่ยนผ่านสู่การเข้ารหัสหลังควอนตัม",
-                      "url":  "https://www.anthropic.com/news/joint-statement-on-transition-to-post-quantum-cryptography",
-                      "why_en":  "A rare coalition including Anthropic, Microsoft, Google, and Meta backed NIST post-quantum standards after frontier AI models revealed cryptography risks, raising security compliance work for platforms while spotlighting quantum-era security demand.",
-                      "why_th":  "แนวร่วมอย่าง Anthropic, Microsoft, Google และ Meta สนับสนุนมาตรฐานการเข้ารหัสหลังควอนตัมของ NIST หลังโมเดล AI รุ่นใหม่เผยความเสี่ยงด้านการเข้ารหัส ซึ่งเพิ่มภาระด้านความปลอดภัยไซเบอร์ให้แพลตฟอร์มแต่หนุนความสนใจในเทคโนโลยีความปลอดภัยยุคควอนตัม"
+                      "title_en":  "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 models",
+                      "title_th":  "Anthropic เปิดตัวโมเดล Claude Opus 5.6 และ Sonnet 5.6",
+                      "url":  "https://www.anthropic.com/news/introducing-claude-opus-5-6-and-claude-sonnet-5-6",
+                      "why_en":  "Both models keep 5.5-tier pricing ($4/$20 and $2/$10 per million tokens) with a 1M-token context window and roll out across AWS Bedrock, Google Cloud, and Microsoft Foundry, expanding enterprise coding and agentic demand.",
+                      "why_th":  "ทั้งสองโมเดลคงราคาเดิมระดับ 5.5 ($4/$20 และ $2/$10 ต่อล้าน token) พร้อม context window ขนาด 1M token และเปิดใช้งานบน AWS Bedrock, Google Cloud และ Microsoft Foundry ช่วยขยายการใช้งานด้านโค้ดดิ้งและ AI agent ในองค์กร"
                   },
                   {
-                      "date":  "2026-12-10",
+                      "date":  "2026-12-18",
+                      "impact":  "positive",
+                      "publisher":  "Google Blog",
+                      "tickers":  [
+                                      "GOOGL"
+                                  ],
+                      "title_en":  "Google DeepMind introduces Gemini Helium for efficient agentic workflows",
+                      "title_th":  "Google DeepMind เปิดตัว Gemini Helium สำหรับงาน agentic ที่คุ้มค่า",
+                      "url":  "https://blog.google/technology/google-deepmind/introducing-gemini-helium/",
+                      "why_en":  "Gemini Helium matches prior top-tier intelligence while using over 40% fewer output tokens and cutting live coding costs by 20%–30%, improving unit economics for Google Search AI Mode, Cloud APIs, and developer tools.",
+                      "why_th":  "Gemini Helium ให้ความฉลาดเทียบเท่ารุ่นก่อนหน้าแต่ใช้ output token ลดลงกว่า 40% และลดต้นทุนงานโค้ดดิ้งจริงได้ 20%–30% ช่วยเสริมความคุ้มค่าให้กับ AI Mode บน Google Search, Cloud API และเครื่องมือนักพัฒนา"
+                  },
+                  {
+                      "date":  "2026-12-18",
+                      "impact":  "positive",
+                      "publisher":  "Meta AI",
+                      "tickers":  [
+                                      "META"
+                                  ],
+                      "title_en":  "Meta releases open-weight Muse Glimmer 1.5 for local coding",
+                      "title_th":  "Meta ปล่อยโมเดล open-weight Muse Glimmer 1.5 สำหรับรันโค้ดดิ้งบนเครื่อง",
+                      "url":  "https://research.meta.ai/articles/muse-glimmer-1-5",
+                      "why_en":  "The 30B-parameter Apache 2.0 multimodal model expands context 8x to 1M+ tokens and runs on single consumer GPUs, strengthening Meta\u0027s developer ecosystem and reducing cloud inference dependency for agentic tasks.",
+                      "why_th":  "โมเดล multimodal ขนาด 30B พารามิเตอร์ภายใต้ไลเซนส์ Apache 2.0 นี้ขยาย context ขึ้น 8 เท่าเป็นกว่า 1M token และรันบน GPU ผู้บริโภคใบเดียวได้ ช่วยเสริมระบบนิเวศนักพัฒนาของ Meta และลดการพึ่งพาคลาวด์สำหรับงาน agentic"
+                  },
+                  {
+                      "date":  "2026-12-24",
+                      "impact":  "positive",
+                      "publisher":  "Ondas Investor Relations",
+                      "tickers":  [
+                                      "ONDS"
+                                  ],
+                      "title_en":  "Ondas unit wins up to $500M U.S. Army counter-drone contract",
+                      "title_th":  "บริษัทลูกของ Ondas คว้าสัญญาต่อต้านโดรนกองทัพบกสหรัฐฯ สูงสุด $500M",
+                      "url":  "https://ir.ondas.com/press-releases/detail/595/ondas-dzyne-technologies-awarded-u-s-army-counter-uas-idiq-contract-valued-at-up-to-500-million",
+                      "why_en":  "The 3-year IDIQ award ceiling for commercial counter-UAS systems under the Domestic Shield program significantly expands Ondas\u0027s defense revenue visibility through December 2029.",
+                      "why_th":  "สัญญาแบบ IDIQ ระยะเวลา 3 ปีสำหรับระบบต่อต้านโดรนเชิงพาณิชย์ภายใต้โครงการ Domestic Shield ช่วยเพิ่มความชัดเจนของรายได้กลุ่มกลาโหมของ Ondas ไปจนถึงเดือนธันวาคม 2029 อย่างมีนัยสำคัญ"
+                  },
+                  {
+                      "date":  "2026-12-23",
                       "impact":  "mixed",
+                      "publisher":  "The Straits Times",
+                      "tickers":  [
+                                      "TSLA"
+                                  ],
+                      "title_en":  "Tesla delivers first private Cybercab autonomously in Austin",
+                      "title_th":  "Tesla ส่งมอบ Cybercab ไร้คนขับให้ลูกค้ารายแรกใน Austin",
+                      "url":  "https://www.straitstimes.com/business/tesla-delivers-first-cybercab-to-private-customer-amid-us-scrutiny",
+                      "why_en":  "Delivering a steering-wheel-free Cybercab ($29,990 plus $299/month autonomy subscription) directly from Giga Texas marks a commercial autonomy milestone, though operations remain under active U.S. regulatory scrutiny.",
+                      "why_th":  "การส่งมอบ Cybercab แบบไร้พวงมาลัย ($29,990 บวกค่าสมาชิกซอฟต์แวร์ $299/เดือน) ออกจากโรงงาน Giga Texas ถึงบ้านลูกค้าถือเป็นหมุดหมายเชิงพาณิชย์สำคัญ แต่บริษัทยังคงเผชิญการตรวจสอบจากหน่วยงานกำกับดูแลของสหรัฐฯ"
+                  },
+                  {
+                      "date":  "2026-12-16",
+                      "impact":  "positive",
+                      "publisher":  "Business Wire",
+                      "tickers":  [
+                                      "APP"
+                                  ],
+                      "title_en":  "AppLovin makes binding $1.5B cash offer to acquire Criteo",
+                      "title_th":  "AppLovin ยื่นข้อเสนอเงินสดผูกพัน $1.5B เพื่อเข้าซื้อกิจการ Criteo",
+                      "url":  "https://www.businesswire.com/news/home/20261216900641/en/",
+                      "why_en":  "The $27.50-per-share all-cash bid, funded from cash on hand, would add roughly 17,000 performance advertisers and expand AppLovin\u0027s AI ad engine into retail media and Europe if completed in mid-2027.",
+                      "why_th":  "ข้อเสนอซื้อหุ้นละ $27.50 ด้วยเงินสดในมือทั้งหมดจะช่วยเพิ่มฐานผู้ลงโฆษณาราว 17,000 ราย และขยายระบบโฆษณา AI ของ AppLovin สู่ตลาด retail media และยุโรปหากปิดดีลได้ช่วงกลางปี 2027"
+                  },
+                  {
+                      "date":  "2026-12-23",
+                      "impact":  "positive",
+                      "publisher":  "Ondas Investor Relations",
+                      "tickers":  [
+                                      "ONDS"
+                                  ],
+                      "title_en":  "Ondas subsidiary BIRD Aerosystems wins $60M NATO defense contract",
+                      "title_th":  "BIRD Aerosystems บริษัทลูกของ Ondas คว้าสัญญากลาโหม NATO ราว $60M",
+                      "url":  "https://ir.ondas.com/press-releases/detail/346/ondas-secures-approximately-60-million-contract-from",
+                      "why_en":  "The approximately €55M (~$60M) European NATO award for special-mission ISR and airborne missile protection aircraft broadens Ondas\u0027s international defense backlog alongside its U.S. Army win.",
+                      "why_th":  "สัญญามูลค่าราว €55M ($60M) จากชาติสมาชิก NATO ในยุโรปสำหรับเครื่องบินภารกิจพิเศษ ISR และระบบป้องกันขีปนาวุธทางอากาศ ช่วยขยายแบ็กล็อกกลาโหมต่างประเทศของ Ondas เสริมจากสัญญากองทัพบกสหรัฐฯ"
+                  },
+                  {
+                      "date":  "2026-12-17",
+                      "impact":  "positive",
                       "publisher":  "Anthropic",
                       "tickers":  [
                                       "ANT"
                                   ],
-                      "title_en":  "Anthropic says unreleased Model 7 crossed automated AI R\u0026D threshold",
-                      "title_th":  "Anthropic เผย Model 7 ที่ยังไม่เปิดตัวข้ามเกณฑ์การวิจัยและพัฒนา AI อัตโนมัติ",
-                      "url":  "https://www.anthropic.com/news/updating-the-alignment-and-ai-r-d-risk-assessments-from-our-august-risk-report",
-                      "why_en":  "Crossing its Responsible Scaling Policy automated R\u0026D threshold highlights Anthropic\u0027s frontier capability lead, but moves catastrophic R\u0026D risk to uncertain and tightens governance before any public release.",
-                      "why_th":  "การที่ Model 7 ข้ามเกณฑ์ด้านการทำ R\u0026D อัตโนมัติสะท้อนความล้ำหน้าทางเทคโนโลยีของ Anthropic แต่ทำให้การประเมินความเสี่ยงขยับเป็นระดับไม่แน่นอนและต้องเพิ่มมาตรการกำกับดูแลเข้มงวดก่อนเปิดใช้งานจริง"
+                      "title_en":  "Anthropic launches Claude Conjectures with $100M in biology grants",
+                      "title_th":  "Anthropic เปิดตัว Claude Conjectures พร้อมทุนวิจัยชีววิทยา $100M",
+                      "url":  "https://www.anthropic.com/news/introducing-claude-conjectures",
+                      "why_en":  "Anthropic published 270 AI-generated biological hypotheses filtered from 2.3 million leads and committed up to $100M in grants, pushing Claude deeper into life sciences research and pharma workflows.",
+                      "why_th":  "Anthropic เผยแพร่สมมติฐานทางชีววิทยาที่ AI ค้นพบ 270 รายการจากการคัดกรองกว่า 2.3 ล้านเบาะแส พร้อมจัดสรรทุนสูงสุด $100M เพื่อผลักดัน Claude เข้าสู่งานวิจัยชีววิทยาศาสตร์และบริษัทยา"
                   },
                   {
-                      "date":  "2026-12-09",
+                      "date":  "2026-12-17",
                       "impact":  "positive",
-                      "publisher":  "Google Cloud Blog",
+                      "publisher":  "PR Newswire",
+                      "tickers":  [
+                                      "AXON"
+                                  ],
+                      "title_en":  "Axon Air drone responder programs cut response times up to 65%",
+                      "title_th":  "โปรแกรมโดรนตอบสนองเหตุฉุกเฉิน Axon Air ลดเวลารอได้สูงสุด 65%",
+                      "url":  "https://www.prnewswire.com/news-releases/first-on-scene-axon-air-drone-as-first-responder-programs-cutting-response-times-up-to-65-302969900.html",
+                      "why_en":  "Demonstrating up to 65% faster priority emergency response across hundreds of public safety agencies supports cross-selling of Axon\u0027s recurring cloud, AI, and counter-drone ecosystem.",
+                      "why_th":  "ผลการลดเวลาตอบสนองเหตุฉุกเฉินลงสูงสุด 65% ในหน่วยงานความปลอดภัยสาธารณะหลายร้อยแห่ง ช่วยสนับสนุนการขายพ่วงระบบคลาวด์ AI และโซลูชันต่อต้านโดรนแบบรายได้ประจำของ Axon"
+                  },
+                  {
+                      "date":  "2026-12-23",
+                      "impact":  "positive",
+                      "publisher":  "Google Cloud Press Corner",
                       "tickers":  [
                                       "GOOGL"
                                   ],
-                      "title_en":  "Google Workspace launches Gemini agent and specialized coworker minis globally",
-                      "title_th":  "Google Workspace เปิดตัว Gemini agent และ minis ผู้ช่วยเฉพาะทางทั่วโลก",
-                      "url":  "https://cloud.google.com/blog/products/workspace/welcome-to-the-agentic-workspace-introducing-the-gemini-agent-and-minis-in-google-workspace",
-                      "why_en":  "Powered by Gemini 4 Neon, the rollout shifts Workspace from simple sidebar assistants to autonomous multi-step agents across Gmail, Drive, Docs, and third-party enterprise apps via MCP.",
-                      "why_th":  "การเปิดตัวบนโมเดล Gemini 4 Neon ช่วยยกระดับ Workspace จากผู้ช่วยพื้นฐานสู่เอเจนต์ที่ทำงานหลายขั้นตอนอัตโนมัติข้าม Gmail, Drive, Docs และแอปองค์กรภายนอกผ่านมาตรฐาน MCP ช่วยเสริมความสามารถแข่งขันในตลาดองค์กร"
+                      "title_en":  "Google Cloud partners with Kuwait University on Gemini Enterprise",
+                      "title_th":  "Google Cloud จับมือ Kuwait University นำ Gemini Enterprise มาใช้ทั้งสถาบัน",
+                      "url":  "https://www.googlecloudpresscorner.com/2026-12-23-Kuwait-University-Modernizes-Academic-and-Research-Infrastructure-with-Google-Cloud-and-Gemini-Enterprise",
+                      "why_en":  "The university-wide rollout of Gemini Enterprise and cloud research infrastructure underscores growing international institutional adoption of Google\u0027s agentic AI platform.",
+                      "why_th":  "การนำ Gemini Enterprise และโครงสร้างพื้นฐานวิจัยบนคลาวด์ไปใช้ทั้งมหาวิทยาลัย สะท้อนการขยายตัวของแพลตฟอร์ม agentic AI ของ Google ในกลุ่มลูกค้าสถาบันต่างประเทศ"
                   },
                   {
-                      "date":  "2026-12-02",
-                      "impact":  "negative",
-                      "publisher":  "Business Wire",
-                      "tickers":  [
-                                      "AI"
-                                  ],
-                      "title_en":  "C3.ai Q2 revenue falls 29% to $53.2M as company pulls FY27 guidance",
-                      "title_th":  "C3.ai รายได้ไตรมาส 2 ร่วง 29% เหลือ 53.2 ล้านดอลลาร์ พร้อมยกเลิกเป้าปีงบ 2027",
-                      "url":  "https://www.businesswire.com/news/home/20261202861215/en/C3-AI-Announces-Fiscal-Second-Quarter-2027-Results",
-                      "why_en":  "Withdrawing full-year guidance while collapsing its catalog into the $1,000-per-month C3 Code builder signals steep near-term revenue disruption during its business-model overhaul.",
-                      "why_th":  "การยกเลิกคาดการณ์รายได้ทั้งปีควบคู่กับการยุบผลิตภัณฑ์เดิมทั้งหมดมารวมใน C3 Code ที่เริ่มต้นเดือนละ 1,000 ดอลลาร์ สะท้อนความผันผวนของรายได้ระยะสั้นอย่างรุนแรงระหว่างช่วงปรับโมเดลธุรกิจ"
-                  },
-                  {
-                      "date":  "2026-12-03",
-                      "impact":  "positive",
-                      "publisher":  "Nasdaq / Business Wire",
-                      "tickers":  [
-                                      "PATH"
-                                  ],
-                      "title_en":  "UiPath Q3 FY27 revenue rises 12% to $461M with ARR near $2B",
-                      "title_th":  "UiPath รายได้ไตรมาส 3 ปีงบ 2027 โต 12% แตะ 461 ล้านดอลลาร์ ARR ใกล้ 2 พันล้าน",
-                      "url":  "https://www.nasdaq.com/press-release/uipath-reports-third-quarter-fiscal-2027-financial-results-2026-12-03",
-                      "why_en":  "Reaching $1.998 billion in ARR with $133 million in non-GAAP operating income and a fifth consecutive GAAP-profitable quarter shows resilient enterprise demand for agentic automation.",
-                      "why_th":  "การที่ ARR แตะ 1.998 พันล้านดอลลาร์ มีกำไรจากการดำเนินงาน non-GAAP 133 ล้านดอลลาร์ และทำกำไรแบบ GAAP ต่อเนื่องเป็นไตรมาสที่ 5 ยืนยันความต้องการระบบอัตโนมัติด้วย AI ในองค์กรที่ยังแข็งแกร่ง"
-                  },
-                  {
-                      "date":  "2026-12-11",
-                      "impact":  "positive",
-                      "publisher":  "Investing.com",
-                      "tickers":  [
-                                      "APP"
-                                  ],
-                      "title_en":  "JPMorgan upgrades AppLovin to Overweight on AXON AI model rollout",
-                      "title_th":  "JPMorgan ปรับคำแนะนำ AppLovin ขึ้นเป็น Overweight รับการขยายโมเดล AXON AI",
-                      "url":  "https://www.investing.com/news/stock-market-news/applovin-stock-rating-upgraded-by-jpmorgan-on-axon-model-rollout-4325981",
-                      "why_en":  "The upgrade reinforces institutional confidence in AppLovin\u0027s next-generation AXON ad engine and non-gaming e-commerce monetization, helping the company look past a December 8 short-seller report.",
-                      "why_th":  "การปรับมุมมองของ JPMorgan สะท้อนความเชื่อมั่นต่อการขยายระบบโฆษณา AXON รุ่นใหม่และรายได้ฝั่งอีคอมเมิร์ซนอกกลุ่มเกม ช่วยพยุงภาพลักษณ์ธุรกิจหลังเผชิญรายงานจากฝั่งชอร์ตเซลเมื่อวันที่ 8 ธันวาคม"
-                  },
-                  {
-                      "date":  "2026-12-08",
-                      "impact":  "positive",
-                      "publisher":  "Business Wire",
-                      "tickers":  [
-                                      "TEM"
-                                  ],
-                      "title_en":  "Tempus AI launches Arc oncology data platform with AI survival predictions",
-                      "title_th":  "Tempus AI เปิดตัวแพลตฟอร์มข้อมูลมะเร็ง Arc พร้อมโมเดล AI ทำนายผลการรักษา",
-                      "url":  "https://www.businesswire.com/news/home/20261208229499/en/Tempus-Launches-Comprehensive-Oncology-Data-Offering-with-AI-Predictions-to-Enhance-Drug-Development-Decisions",
-                      "why_en":  "Pairing longitudinal clinical records with its Oncology Foundation Model expands Tempus\u0027s addressable pharma data market beyond sequenced patients, starting in breast and lung cancer with 8+ cancers planned for 2027.",
-                      "why_th":  "การผสานประวัติการรักษาระยะยาวเข้ากับ Oncology Foundation Model ช่วยขยายฐานข้อมูลขายให้บริษัทยาได้กว้างกว่ากลุ่มผู้ป่วยที่ตรวจจีโนม โดยเริ่มจากมะเร็งเต้านมและปอดก่อนขยายเพิ่มอีกกว่า 8 ชนิดในปี 2027"
-                  },
-                  {
-                      "date":  "2026-12-07",
+                      "date":  "2026-12-16",
                       "impact":  "positive",
                       "publisher":  "IonQ",
                       "tickers":  [
                                       "IONQ"
                                   ],
-                      "title_en":  "IonQ signs multi-year Utah deal with Notch Compute for 100-qubit Tempo system",
-                      "title_th":  "IonQ เซ็นสัญญาหลายปีกับ Notch Compute นำเครื่องควอนตัม 100-qubit Tempo สู่รัฐยูทาห์",
-                      "url":  "https://ionq.com/news/ionq-and-notch-compute-sign-a-multi-year-multi-product-agreement-to-bring-quantum-computing-networking-and-sensing-to-utah",
-                      "why_en":  "The multi-product agreement covering an on-premise 100-qubit quantum computer, networking, and sensing—followed days later by an expanded Honeywell Aerospace navigation MoU—shows growing commercial and defense traction.",
-                      "why_th":  "ข้อตกลงแบบหลายผลิตภัณฑ์ที่ครอบคลุมทั้งเครื่องควอนตัม 100-qubit ระบบเครือข่าย และเซนเซอร์ในพื้นที่ ตามด้วยความร่วมมือด้านระบบนำร่องควอนตัมกับ Honeywell Aerospace แสดงถึงแรงส่งเชิงพาณิชย์และกลาโหมที่เพิ่มขึ้น"
+                      "title_en":  "IonQ partners with Indian Institute of Science on quantum center",
+                      "title_th":  "IonQ ร่วมมือกับ Indian Institute of Science จัดตั้งศูนย์ควอนตัมในอินเดีย",
+                      "url":  "https://www.ionq.com/news/ionq-and-indian-institute-of-science-sign-memorandum-of-understanding-to-establish-quantum-center-of-excellence-in-india",
+                      "why_en":  "The MoU establishes a joint Quantum Centre of Excellence with cloud access via Amazon Braket, expanding IonQ\u0027s footprint inside India\u0027s National Quantum Mission hub.",
+                      "why_th":  "บันทึกความเข้าใจนี้จะจัดตั้งศูนย์ความเป็นเลิศด้านควอนตัมร่วมกันพร้อมสิทธิ์เข้าถึงคลาวด์ผ่าน Amazon Braket ช่วยขยายบทบาทของ IonQ ในศูนย์กลางโครงการ National Quantum Mission ของอินเดีย"
                   },
                   {
-                      "date":  "2026-12-11",
-                      "impact":  "negative",
-                      "publisher":  "SEC EDGAR",
-                      "tickers":  [
-                                      "SYM"
-                                  ],
-                      "title_en":  "SoftBank affiliates monetize Symbotic stake via $274.7M prepaid forward and block sale",
-                      "title_th":  "บริษัทในเครือ SoftBank แปลงหุ้น Symbotic เป็นเงินสดผ่านสัญญาฟอร์เวิร์ด 274.7 ล้านดอลลาร์และบิ๊กล็อต",
-                      "url":  "https://www.sec.gov/Archives/edgar/data/1837240/000149315226056398/primary_doc.html",
-                      "why_en":  "A SoftBank affiliate entered a $274.7 million variable prepaid forward covering up to 9.88 million SYM shares alongside an 8.5 million-share block sale at $33.45, creating substantial major-holder supply overhang.",
-                      "why_th":  "บริษัทในเครือ SoftBank ทำสัญญาฟอร์เวิร์ดรับเงินล่วงหน้า 274.7 ล้านดอลลาร์บนหุ้น SYM สูงสุด 9.88 ล้านหุ้น ควบคู่กับการขายบิ๊กล็อตอีก 8.5 ล้านหุ้นที่ราคา 33.45 ดอลลาร์ สร้างแรงกดดันด้านอุปทานหุ้นจากผู้ถือหุ้นใหญ่"
-                  },
-                  {
-                      "date":  "2026-12-01",
-                      "impact":  "positive",
-                      "publisher":  "Business Wire",
-                      "tickers":  [
-                                      "PLTR"
-                                  ],
-                      "title_en":  "Palantir signs five-year Foundry and AIP partnership with Italian pharma maker F.I.S.",
-                      "title_th":  "Palantir เซ็นสัญญา 5 ปีนำ Foundry และ AIP ใช้ในโรงงานผลิตยา F.I.S. ของอิตาลี",
-                      "url":  "https://www.businesswire.com/news/home/20261201012531/en/",
-                      "why_en":  "Converting an AIP bootcamp into a five-year manufacturing and supply-chain contract with Bain Capital-backed F.I.S. extends Palantir\u0027s European commercial momentum in regulated pharma production.",
-                      "why_th":  "การต่อยอดจาก AIP bootcamp สู่สัญญาระยะ 5 ปีด้านการผลิตและซัพพลายเชนกับ F.I.S. ที่มี Bain Capital หนุนหลัง ช่วยขยายฐานลูกค้าเอกชนยุโรปของ Palantir ในอุตสาหกรรมยาที่มีข้อกำหนดเข้มงวด"
-                  },
-                  {
-                      "date":  "2026-12-13",
-                      "impact":  "negative",
-                      "publisher":  "The Guardian",
-                      "tickers":  [
-                                      "ONDS"
-                                  ],
-                      "title_en":  "Aston Martin F1 terminates Ondas partnership weeks after launch over drone backlash",
-                      "title_th":  "ทีม Aston Martin F1 ยกเลิกสัญญาพาร์ตเนอร์กับ Ondas หลังเปิดตัวเพียงไม่กี่สัปดาห์",
-                      "url":  "https://www.theguardian.com/sport/2026/dec/13/aston-martin-terminate-deal-with-israeli-drone-maker-ondas-after-backlash",
-                      "why_en":  "The abrupt cancellation of the multi-year commercial and engineering deal highlights reputational and partner-retention risks tied to Ondas\u0027s defense drone contracts.",
-                      "why_th":  "การยกเลิกข้อตกลงเชิงพาณิชย์และวิศวกรรมระยะยาวอย่างกะทันหันสะท้อนความเสี่ยงด้านภาพลักษณ์และการรักษาพันธมิตรเอกชนของ Ondas จากประเด็นสัญญาโดรนทางทหาร"
-                  },
-                  {
-                      "date":  "2026-12-11",
-                      "impact":  "positive",
-                      "publisher":  "Investing.com",
-                      "tickers":  [
-                                      "DUOL"
-                                  ],
-                      "title_en":  "JPMorgan upgrades Duolingo to Overweight as chess course reaches 11M daily learners",
-                      "title_th":  "JPMorgan ปรับคำแนะนำ Duolingo ขึ้นเป็น Overweight หลังคอร์สหมากรุกแตะ 11 ล้านผู้ใช้ต่อวัน",
-                      "url":  "https://www.investing.com/news/stock-market-news/duolingo-stock-rating-upgraded-by-jpmorgan-on-dau-growth-price-target-raised-to-200-4325515",
-                      "why_en":  "JPMorgan cited resilient daily active user growth and platform fundamentals following Duolingo\u0027s December 9 review showing its new chess course grew to 11 million daily active learners.",
-                      "why_th":  "JPMorgan มองเห็นการเติบโตของผู้ใช้งานรายวันและพื้นฐานแพลตฟอร์มที่แข็งแกร่ง สอดคล้องกับรายงานประจำปีของ Duolingo เมื่อวันที่ 9 ธันวาคมที่เผยว่าคอร์สหมากรุกใหม่มีผู้เรียนมากถึง 11 ล้านคนต่อวัน"
-                  },
-                  {
-                      "date":  "2026-12-07",
+                      "date":  "2026-12-18",
                       "impact":  "mixed",
-                      "publisher":  "Reddit",
+                      "publisher":  "U.S. SEC (Form 8-K)",
                       "tickers":  [
-                                      "RDDT"
+                                      "APP"
                                   ],
-                      "title_en":  "Reddit expands global teen safety defaults limiting mature content and chat",
-                      "title_th":  "Reddit ขยายมาตรการป้องกันวัยรุ่นทั่วโลก จำกัดเนื้อหาผู้ใหญ่และการแชทเป็นค่าเริ่มต้น",
-                      "url":  "https://redditinc.com/news/expanding-safeguards-for-teens-on-reddit",
-                      "why_en":  "Default protective settings for accounts predicted to belong to ages 13–17 help mitigate global youth-safety regulatory risks, though stricter limits on profiles and chats could modestly trim teen engagement.",
-                      "why_th":  "การตั้งค่าความปลอดภัยเริ่มต้นสำหรับบัญชีที่คาดว่าเป็นวัยรุ่นอายุ 13–17 ปีช่วยลดความเสี่ยงด้านกฎระเบียบคุ้มครองเยาวชนทั่วโลก แม้ข้อจำกัดด้านโปรไฟล์และแชทอาจลดการมีส่วนร่วมของกลุ่มวัยรุ่นลงบ้าง"
+                      "title_en":  "AppLovin completes corporate reincorporation from Delaware to Nevada",
+                      "title_th":  "AppLovin ย้ายการจดทะเบียนบริษัทจากรัฐ Delaware ไปยังรัฐ Nevada เสร็จสิ้น",
+                      "url":  "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000082/app-20261218.htm",
+                      "why_en":  "The governance shift to Nevada law takes effect with no operational changes or share dilution, though corporate-governance investors closely track such moves for shareholder-litigation impacts.",
+                      "why_th":  "การเปลี่ยนกรอบกฎหมายกำกับดูแลไปอยู่ภายใต้รัฐ Nevada มีผลบังคับใช้โดยไม่กระทบการดำเนินงานหรือสัดส่วนหุ้น แต่นักลงทุนด้านบรรษัทภิบาลยังจับตาผลต่อสิทธิการฟ้องร้องของผู้ถือหุ้น"
                   },
                   {
-                      "date":  "2026-12-08",
+                      "date":  "2026-12-14",
                       "impact":  "mixed",
-                      "publisher":  "Microsoft On the Issues",
+                      "publisher":  "Microsoft Learn",
                       "tickers":  [
                                       "MSFT"
                                   ],
-                      "title_en":  "Microsoft President Brad Smith urges bold public AI safety regulation now",
-                      "title_th":  "ประธาน Microsoft เรียกร้องเร่งออกกรอบกำกับดูแลความปลอดภัย AI ทันที",
-                      "url":  "https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-cant-wait-we-need-bold-action-now-to-protect-the-public/",
-                      "why_en":  "Microsoft\u0027s call for stronger public safety guardrails signals rising compliance and oversight expectations across frontier AI providers, even as larger incumbents are best positioned to absorb regulatory costs.",
-                      "why_th":  "ข้อเรียกร้องของ Microsoft ให้เร่งวางกรอบความปลอดภัย AI สะท้อนแรงกดดันด้านกฎระเบียบและการตรวจสอบที่เพิ่มขึ้นสำหรับผู้พัฒนาโมเดลขั้นสูง แม้บริษัทยักษ์ใหญ่จะมีความพร้อมรับต้นทุนการปฏิบัติตามกฎได้ดีกว่าคู่แข่งรายเล็ก"
+                      "title_en":  "Microsoft issues Azure AI fraud guidance for cloud partners",
+                      "title_th":  "Microsoft ออกแนวทางป้องกันการฉ้อโกง Azure AI สำหรับพาร์ทเนอร์คลาวด์",
+                      "url":  "https://learn.microsoft.com/en-us/partner-center/announcements/december-2026-announcements",
+                      "why_en":  "New partner requirements to verify tenants and monitor anomalous consumption on Azure OpenAI and Microsoft Foundry aim to curb abuse risks as metered AI usage scales.",
+                      "why_th":  "ข้อกำหนดใหม่ให้พาร์ทเนอร์ตรวจสอบผู้เช่าระบบและเฝ้าระวังการใช้งานผิดปกติบน Azure OpenAI และ Microsoft Foundry ช่วยลดความเสี่ยงด้านความปลอดภัยขณะที่การใช้งาน AI แบบคิดตามปริมาณขยายตัว"
+                  },
+                  {
+                      "date":  "2026-12-15",
+                      "impact":  "mixed",
+                      "publisher":  "Recursion Investor Relations",
+                      "tickers":  [
+                                      "RXRX"
+                                  ],
+                      "title_en":  "Recursion grants 2.35M inducement RSUs to 30 new hires",
+                      "title_th":  "Recursion อนุมัติหุ้น RSU จูงใจ 2.35M หุ้นให้พนักงานใหม่ 30 ราย",
+                      "url":  "https://ir.recursion.com/news-releases/news-release-details/recursion-reports-grant-inducement-awards-permitted-nasdaq-0",
+                      "why_en":  "The routine Nasdaq-rule inducement grant of 2,350,948 Class A RSUs signals continued hiring ahead of late-stage trials while modestly adding to share-based dilution.",
+                      "why_th":  "การให้สิทธิ์หุ้น RSU จำนวน 2,350,948 หุ้นตามเกณฑ์ Nasdaq สะท้อนการขยายทีมต่อเนื่องก่อนการทดลองทางคลินิกระยะปลาย แม้จะเพิ่มผลกระทบด้านการลดสัดส่วนผู้ถือหุ้นเล็กน้อย"
                   }
               ]
 }};

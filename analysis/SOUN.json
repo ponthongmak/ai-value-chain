@@ -2,85 +2,47 @@
     "ticker":  "SOUN",
     "name":  "SoundHound AI",
     "symbol":  "NASDAQ:SOUN",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:19:30Z",
+    "generatedAt":  "2026-12-25T14:26:07Z",
     "costUsd":  null,
+    "durationSec":  90,
+    "tokens":  null,
     "stance":  "bearish",
     "thesis":  "watch",
     "indicators":  {
                        "symbol":  "NASDAQ:SOUN",
                        "yahoo":  "SOUN",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:17:02Z",
-                       "price":  2.64,
-                       "open":  2.81,
-                       "high":  2.88,
-                       "low":  2.64,
-                       "volume":  11219300,
-                       "avgVolume20":  17410320,
-                       "changePct":  -7.37,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T14:24:45Z",
+                       "price":  2.65,
+                       "open":  2.56,
+                       "high":  2.72,
+                       "low":  2.55,
+                       "volume":  11635700,
+                       "avgVolume20":  16628210,
+                       "changePct":  4.33,
                        "historyDays":  501,
-                       "ema50":  3.92,
-                       "ema100":  4.95,
-                       "ema200":  6.42,
+                       "ema50":  3.48,
+                       "ema100":  4.52,
+                       "ema200":  6.03,
                        "bb":  {
-                                  "upper":  3.51,
-                                  "middle":  2.97,
-                                  "lower":  2.43
+                                  "upper":  3.23,
+                                  "middle":  2.75,
+                                  "lower":  2.26
                               },
                        "macd":  {
-                                    "macd":  -0.34,
-                                    "signal":  -0.4,
-                                    "hist":  0.05
+                                    "macd":  -0.24,
+                                    "signal":  -0.3,
+                                    "hist":  0.06
                                 },
-                       "rsi14":  31.95,
-                       "high52w":  12.64,
-                       "low52w":  2.38,
+                       "rsi14":  41.88,
+                       "high52w":  12.31,
+                       "low52w":  2.24,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         6.44
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         6.34
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         6.21
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         6.41
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         6.4
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         6.47
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         6.68
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         6.55
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         6.96
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         6.64
-                                     ],
                                      [
                                          "2026-07-08",
                                          6.8
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          2.64
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         2.59
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         2.46
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         2.36
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         2.34
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         2.61
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         2.72
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         2.83
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         2.6
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         2.54
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         2.65
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          7.8,
-                                          7.74,
-                                          7.68,
-                                          7.63,
-                                          7.59,
-                                          7.54,
-                                          7.51,
-                                          7.47,
-                                          7.45,
-                                          7.42,
                                           7.39,
                                           7.37,
                                           7.34,
@@ -642,105 +634,125 @@
                                           4.07,
                                           4.02,
                                           3.98,
-                                          3.92
+                                          3.92,
+                                          3.87,
+                                          3.82,
+                                          3.76,
+                                          3.7,
+                                          3.66,
+                                          3.62,
+                                          3.59,
+                                          3.55,
+                                          3.51,
+                                          3.48
                                       ]
                    },
     "en":  {
-               "caution":  "Near-term execution risk is elevated. Integrating LivePerson while cutting 27% of the global workforce could disrupt customer retention or slow cross-selling. Non-GAAP gross margin fell nine percentage points year-over-year to 50.3% in Q3 2026, and Adjusted EBITDA loss widened to $20.7 million. Until SoundHound proves it can trim cash burn without stalling organic growth, the stock\u0027s downtrend near $2.38 support may persist.",
+               "caution":  "The stock\u0027s bounce on December 24, 2026 happened on below-average volume, so a retest of the $2.24 low remains a live risk if sentiment sours. More fundamentally, integrating LivePerson while cutting 27% of staff creates execution risk: customer churn or slower sales could push back the H2 2027 adjusted EBITDA profitability target and force fresh equity dilution if cash burn stays elevated.",
                "cons":  [
-                            "Organic revenue growth slowed to roughly 16% YoY in Q3 2026 after stripping out $13.6 million from LivePerson.",
-                            "GAAP gross margin fell to 34.1% and Adjusted EBITDA loss widened to $20.7 million in Q3 2026.",
-                            "A 27% global workforce cut announced in November 2026 adds execution risk during LivePerson integration.",
-                            "Shares sit 79% below their $12.64 52-week high in a steep bearish trend with no volume-backed reversal."
+                            "GAAP gross margin compressed sharply to 34.1% in Q3 2026 from 42.6% a year earlier on heavier cloud costs.",
+                            "Losses remain steep, with Q3 2026 GAAP net loss at $46.4M and adjusted EBITDA loss at $20.7M.",
+                            "Most of Q3\u0027s headline growth came from acquiring LivePerson rather than organic expansion.",
+                            "Stock trades well below all key moving averages near its 52-week low, reflecting persistent investor skepticism.",
+                            "Heavy competition from OpenAI, Google, and other hyperscalers limits pricing power in conversational AI."
                         ],
-               "fundamental":  "SoundHound AI sits in the application layer of the AI value chain, selling conversational and agentic voice AI to enterprises, restaurants, automakers, and smart-device makers rather than core compute infrastructure. Its November 5, 2026 Q3 report showed revenue jumping 48.5% YoY to $62.4 million, aided by the September 4 LivePerson acquisition, which accelerates a shift toward recurring hosted subscriptions (already 79% of FY2025 revenue). Management raised FY2026 revenue guidance to $250–$260 million and reaffirmed $350–$400 million for FY2027. However, heavy M\u0026A integration compressed GAAP gross margin to 34.1% (non-GAAP 50.3%) and widened Adjusted EBITDA loss to $20.7 million, prompting a 27% workforce reduction targeting $120 million in annualized cost savings to reach positive Adjusted EBITDA in 2H 2027.",
-               "headline":  "Bearish slide near 52-week lows as LivePerson integration pressures margins",
+               "fundamental":  "SoundHound AI sits in the application layer of the AI value chain, supplying voice and agentic AI software across cars, restaurants, TVs, and enterprise customer service. In FY2025, revenue nearly doubled to $168.9M, led by Service Subscriptions ($133.5M, 79.1%) and Product Royalties ($34.9M, 20.7%). On November 5, 2026, Q3 2026 revenue hit a record $62.4M (+48.5% YoY), lifted by roughly $14M from the LivePerson acquisition (closed September 4, 2026). However, GAAP gross margin fell to 34.1% (non-GAAP 50.3%) and adjusted EBITDA loss reached $20.7M, leaving cash at $207.6M. Management reaffirmed FY2026 revenue guidance of $250M–$260M and FY2027 of $350M–$400M, targeting adjusted EBITDA profitability in H2 2027.",
+               "headline":  "Record Q3 revenue and cost cuts clash with deep downtrend near lows",
                "news":  [
-                            "Nov 5, 2026: Q3 2026 revenue hit a record $62.4 million (+48.5% YoY) with non-GAAP EPS of -$0.05, beating estimates, while FY2026 revenue guidance narrowed higher to $250–$260 million and management guided to positive Adjusted EBITDA in 2H 2027.",
-                            "Nov 5, 2026: In an SEC Form 8-K, SoundHound disclosed a restructuring plan initiated November 4 to cut roughly 27% of its global workforce as part of $120 million in targeted annualized cost synergies after acquiring LivePerson.",
-                            "Nov 6 \u0026 Nov 17, 2026: Cantor Fitzgerald ($15 to $10), Northland ($12 to $8), and D.A. Davidson ($10 to $5) cut price targets while keeping Buy ratings; H.C. Wainwright assumed coverage at Buy with a $7 target on November 17.",
-                            "Nov 19, 2026: Bogotá\u0027s city services line (Línea 195) launched a 24/7 SoundHound-powered AI voice agent serving nearly 8 million residents; no material company press releases followed in early December."
+                            "On November 5, 2026, SoundHound reported record Q3 2026 revenue of $62.4M (+48.5% YoY) with FY2026 guidance narrowed to $250M–$260M, while GAAP gross margin dropped to 34.1% and adjusted EBITDA loss reached $20.7M.",
+                            "Following the LivePerson closing on September 4, 2026, management launched a restructuring plan in November that includes an approximately 27% global workforce reduction and a target of at least $120M in annualized cost savings, with over $80M actioned before January 1, 2027.",
+                            "On November 3, 2026, SoundHound announced a strategic partnership with LG Electronics to bring restaurant and merchant commerce to roughly 20 million LG Smart TVs in the United States.",
+                            "In November 2026, the company expanded its Ultraviolette Automotive partnership for an OASYS-powered in-helmet voice co-pilot and deployed its AI voice agent \"Alex\" for Bogotá\u0027s Línea 195 citizen hotline, cutting average wait times from over two minutes to about two seconds.",
+                            "Through December 2026, no major new earnings or product releases emerged, while Wall Street analysts kept a broadly constructive consensus view in sharp contrast to market skepticism over cash burn and equity dilution."
                         ],
-               "opportunity":  "If management delivers the promised $120 million in annualized cost synergies—with over $80 million actioned before January 2027—and cross-sells voice AI into LivePerson\u0027s top enterprise accounts, SoundHound\u0027s path to $350–$400 million in FY2027 revenue and positive Adjusted EBITDA in 2H 2027 could stabilize sentiment. Its $207.6 million cash cushion provides runway to execute the reset, while technical support sits just below at $2.38–$2.43.",
-               "opportunityCheck":  "The AI-opportunity profile mostly fits: virtually all revenue is voice AI, and compressing gross margins plus exiting money-losing contracts confirm weak pricing power and high competition. However, optionality looks slightly overstated and warrants a modest trim. Rather than funding expansion organically from high-margin core software, SoundHound relies on serial acquisitions (Amelia, SYNQ3, LivePerson) and a 27% workforce restructuring just to reach breakeven by 2H 2027, which limits near-term strategic flexibility.",
+               "opportunity":  "If management delivers the planned $120M in annualized cost cuts and completes its migration from costly third-party AI models to proprietary in-house models on Google Cloud, gross margins could recover meaningfully. Combined with $207.6M in cash and distribution wins across LG Smart TVs and enterprise contact centers via LivePerson, reaching sustained adjusted EBITDA profitability in H2 2027 would materially ease dilution fears and support a re-rating from depressed levels.",
+               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores mostly reflect SoundHound\u0027s real profile: very high AI revenue purity, an expanding conversational-AI market, and weak pricing power against tech giants. However, I would nudge market position slightly higher after the LivePerson acquisition and new deployments with LG Smart TVs and Bogotá\u0027s city hotline broadened its enterprise footprint. At the same time, I would trim optionality slightly because ongoing cost cuts, 27% workforce reductions, and cash-burn constraints limit the company\u0027s near-term ability to fund speculative new bets.",
                "pros":  [
-                            "Record Q3 2026 revenue rose 48.5% YoY to $62.4 million, lifting FY2026 guidance to $250–$260 million.",
-                            "Cash of $207.6 million against $3.8 million in short-term debt provides runway through the 2027 turnaround.",
-                            "Targeting $120 million in annualized cost savings supports guidance for positive Adjusted EBITDA in 2H 2027.",
-                            "Enterprise adoption continues expanding, including Bogotá\u0027s Línea 195 rollout for nearly 8 million residents on Nov 19, 2026."
+                            "Q3 2026 revenue hit a record $62.4M (+48.5% YoY), with FY2027 guidance maintained at $350M–$400M.",
+                            "Management targeted at least $120M in annualized cost cuts, with over $80M actioned before January 1, 2027.",
+                            "New November 2026 deals with LG Smart TVs (~20M U.S. devices) and Bogotá\u0027s city hotline expand distribution.",
+                            "Cash and cash equivalents stood at $207.6M on September 30, 2026, providing runway toward its H2 2027 EBITDA goal."
                         ],
                "risks":  [
-                             "Integration and customer-churn risk from cutting 27% of staff while absorbing LivePerson.",
-                             "Continued gross margin erosion from cloud-compute costs and low-margin legacy contracts.",
-                             "Intense competition from hyperscalers and foundation-model providers offering native voice agents.",
-                             "Potential shareholder dilution if profitability slips past the second half of 2027."
+                             "Execution and customer-retention risk while integrating LivePerson and cutting ~27% of the global workforce.",
+                             "Further gross-margin pressure if cloud inference expenses stay high or in-house model migration lags.",
+                             "Potential share dilution if adjusted EBITDA profitability slips beyond the second half of 2027.",
+                             "Intense competition from frontier-model providers such as OpenAI and Google in voice and agentic AI."
                          ],
-               "summary":  "SoundHound AI (SOUN) closed at $2.64 on December 10, 2026, down 7.37% and hovering just above its $2.38 52-week low. Although Q3 2026 revenue reached a record $62.4 million (+48.5% YoY) on November 5, investors reacted negatively to slowing organic growth (~16%), compressing gross margins (non-GAAP 50.3%), a wider $20.7 million Adjusted EBITDA loss, and a 27% workforce cut tied to LivePerson integration. With $207.6 million in cash and positive Adjusted EBITDA targeted for 2H 2027, the long-term voice-AI thesis is on watch.",
-               "technical":  "SOUN\u0027s technical posture is firmly bearish across its 501 trading days of history. At $2.64 on December 10, 2026 (-7.37%), shares trade far below all three exponential moving averages—EMA 50 ($3.92), EMA 100 ($4.95), and EMA 200 ($6.42), which track medium- to long-term trend—stacked in bearish order. Momentum shows early signs of slowing downside without reversing: RSI 14 (a 0–100 momentum gauge; under 30 is oversold) sits at 31.95, just above oversold territory, while MACD (12/26/9, a trend-momentum indicator) stands at -0.34 versus its -0.40 signal line, leaving a modest +0.05 histogram deep below zero. Within Bollinger Bands (20/2, a volatility envelope around the 20-day average), price sits in the lower half between the $2.97 middle band and $2.43 lower band, just above the $2.38 52-week low ($12.64 high). Volume of 11.22 million trailed the 17.41 million 20-day average by 36%, indicating steady selling rather than capitulation. Key support is $2.38–$2.43; initial resistance sits at $2.97 and $3.51."
+               "summary":  "SoundHound AI (SOUN) closed at $2.65 on December 24, 2026, hovering just above its 52-week low of $2.24 despite posting record Q3 2026 revenue of $62.4M (+48.5% YoY) on November 5. The gap reflects investor concern over compressed 34.1% GAAP gross margins, a $46.4M quarterly GAAP net loss, and reliance on the LivePerson acquisition for top-line growth. Management responded with a restructuring targeting $120M in annualized cost cuts and a 27% workforce reduction, aiming for adjusted EBITDA profitability in H2 2027.",
+               "technical":  "As of December 24, 2026, SOUN sits in a clear long-term downtrend. At $2.65 (+4.33% on the day), the stock trades far below all three exponential moving averages (EMAs, which track average price weighted toward recent days): EMA 50 at $3.48, EMA 100 at $4.52, and EMA 200 at $6.03. Because the shorter EMAs stack below the longer ones, upward bounces face layered overhead resistance. Momentum shows early stabilization rather than reversal. RSI 14—a 0–100 momentum gauge where under 30 signals oversold conditions—reads 41.88, still weak but off extreme lows. MACD (a trend-momentum gauge comparing 12- and 26-day moving averages) sits negative at -0.24, yet above its -0.30 signal line, producing a modestly positive +0.06 histogram. Within Bollinger Bands (20-day volatility envelope), $2.65 sits just below the $2.75 middle band, with support near the $2.26 lower band and the $2.24 52-week low, and resistance at the $3.23 upper band. The 52-week range spans $2.24 to $12.31, leaving SOUN near the bottom. Volume was 11.64M shares, roughly 30% below the 20-day average of 16.63M, showing limited conviction behind the bounce."
            },
     "th":  {
-               "caution":  "ความเสี่ยงด้านการดำเนินงานระยะสั้นยังสูง การควบรวม LivePerson ควบคู่กับการลดพนักงานทั่วโลก 27% อาจกระทบการรักษาลูกค้าเดิมหรือชะลอการขายพ่วง (cross-sell) ขณะที่อัตรากำไรขั้นต้น non-GAAP ใน Q3 2026 ลดลง 9% YoY เหลือ 50.3% และขาดทุน Adjusted EBITDA ขยายเป็น $20.7 ล้าน ตราบใดที่บริษัทยังไม่พิสูจน์ว่าลดการเผาเงินสดได้โดยไม่กระทบการเติบโต แนวโน้มขาลงใกล้แนวรับ $2.38 อาจยืดเยื้อ",
+               "caution":  "การรีบาวด์เมื่อวันที่ 24 ธ.ค. 2026 เกิดขึ้นบนปริมาณซื้อขายต่ำกว่าค่าเฉลี่ย ทำให้ยังมีโอกาสย่อตัวกลับไปทดสอบแนวรับแถว $2.24 หากความเชื่อมั่นตลาดแย่ลง ในเชิงพื้นฐาน การควบรวม LivePerson ควบคู่กับการลดพนักงาน 27% มีความเสี่ยงด้านการบริหารจัดการ หากลูกค้าเดิมยกเลิกบริการหรือยอดขายชะลอตัว อาจทำให้เป้าหมายกำไร adjusted EBITDA ใน H2 2027 ล่าช้าออกไปและเพิ่มความเสี่ยงการเพิ่มทุนในอนาคต",
                "cons":  [
-                            "รายได้เติบโตเชิงอินทรีย์ (organic) ชะลอเหลือราว 16% YoY ใน Q3 2026 เมื่อหักรายได้ $13.6 ล้านจาก LivePerson",
-                            "อัตรากำไรขั้นต้น GAAP ลดลงเหลือ 34.1% และขาดทุน Adjusted EBITDA ขยายตัวเป็น $20.7 ล้านใน Q3 2026",
-                            "แผนลดพนักงานทั่วโลก 27% ที่ประกาศในเดือนพฤศจิกายน 2026 เพิ่มความเสี่ยงระหว่างควบรวม LivePerson",
-                            "ราคาหุ้นต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($12.64) ถึง 79% ในแนวโน้มขาลงชัดเจนโดยยังไม่มีวอลุ่มกลับตัว"
+                            "อัตรากำไรขั้นต้น GAAP ลดลงแรงเหลือ 34.1% ใน Q3 2026 จาก 42.6% ปีก่อนหน้า จากต้นทุนคลาวด์ที่สูงขึ้น",
+                            "บริษัทยังขาดทุนหนัก โดย Q3 2026 ขาดทุนสุทธิ GAAP $46.4M และขาดทุน adjusted EBITDA $20.7M",
+                            "การเติบโตของรายได้หลักใน Q3 มาจากการเข้าซื้อ LivePerson มากกว่าการเติบโตจากธุรกิจเดิม (organic)",
+                            "ราคาหุ้นซื้อขายต่ำกว่าเส้นค่าเฉลี่ยสำคัญทั้งหมดและใกล้จุดต่ำสุดรอบ 52 สัปดาห์ สะท้อนความกังวลต่อเนื่องของตลาด",
+                            "การแข่งขันรุนแรงจากยักษ์ใหญ่อย่าง OpenAI และ Google กดดันอำนาจการตั้งราคาในตลาด AI สนทนา"
                         ],
-               "fundamental":  "SoundHound AI อยู่ในชั้นแอปพลิเคชันของห่วงโซ่มูลค่า AI โดยจำหน่ายระบบสนทนาและสั่งงานด้วยเสียง (conversational/agentic voice AI) ให้องค์กร ร้านอาหาร ค่ายรถยนต์ และผู้ผลิตอุปกรณ์อัจฉริยะ ไม่ใช่ผู้ผลิตโครงสร้างพื้นฐานประมวลผลโดยตรง งบ Q3 2026 เมื่อวันที่ 5 พ.ย. 2026 ทำรายได้ $62.4 ล้าน (+48.5% YoY) ได้แรงหนุนจากการปิดดีลซื้อ LivePerson เมื่อ 4 ก.ย. 2026 ซึ่งเร่งสัดส่วนรายได้แบบสมาชิก (เดิมอยู่ที่ 79% ใน FY2025) ผู้บริหารปรับกรอบเป้ารายได้ FY2026 เป็น $250–$260 ล้าน และคงเป้า FY2027 ที่ $350–$400 ล้าน ทว่าการควบรวมกดอัตรากำไรขั้นต้น GAAP เหลือ 34.1% (non-GAAP 50.3%) และขาดทุน Adjusted EBITDA เพิ่มเป็น $20.7 ล้าน จนต้องลดพนักงาน 27% เพื่อประหยัดต้นทุน $120 ล้านต่อปีและหวังทำ Adjusted EBITDA เป็นบวกในครึ่งหลังปี 2027",
-               "headline":  "หุ้นอ่อนตัวใกล้จุดต่ำสุดรอบปี หลังควบรวม LivePerson กดมาร์จิ้นและต้องลดคน 27%",
+               "fundamental":  "SoundHound AI อยู่ในชั้นแอปพลิเคชันของห่วงโซ่มูลค่า AI โดยให้บริการซอฟต์แวร์เสียงและ AI agent สำหรับรถยนต์ ร้านอาหาร สมาร์ตทีวี และงานบริการลูกค้าองค์กร ในปี FY2025 รายได้เติบโตเกือบเท่าตัวสู่ $168.9M นำโดย Service Subscriptions ($133.5M หรือ 79.1%) และ Product Royalties ($34.9M หรือ 20.7%) ล่าสุดเมื่อ 5 พ.ย. 2026 บริษัทประกาศรายได้ Q3 2026 สูงสุดเป็นประวัติการณ์ที่ $62.4M (+48.5% YoY) โดยได้แรงหนุนราว $14M จากการปิดดีล LivePerson (4 ก.ย. 2026) อย่างไรก็ตาม อัตรากำไรขั้นต้น GAAP ลดลงเหลือ 34.1% (non-GAAP 50.3%) และขาดทุน adjusted EBITDA ที่ $20.7M ขณะที่เงินสดอยู่ที่ $207.6M ผู้บริหารคงเป้ารายได้ FY2026 ที่ $250M–$260M และ FY2027 ที่ $350M–$400M พร้อมตั้งเป้ามีกำไร adjusted EBITDA ใน H2 2027",
+               "headline":  "รายได้ Q3 ทำสถิติสูงสุดและการลดต้นทุนสวนทางกับขาลงใกล้จุดต่ำสุด",
                "news":  [
-                            "5 พ.ย. 2026: รายงานงบ Q3 2026 ทำรายได้สูงสุดเป็นประวัติการณ์ $62.4 ล้าน (+48.5% YoY) และขาดทุน non-GAAP EPS -$0.05 ดีกว่าคาด พร้อมปรับเป้ารายได้ FY2026 เป็น $250–$260 ล้าน และตั้งเป้า Adjusted EBITDA เป็นบวกอย่างยั่งยืนในครึ่งหลังปี 2027",
-                            "5 พ.ย. 2026: แจ้งต่อ SEC (Form 8-K) เรื่องแผนปรับโครงสร้างตั้งแต่วันที่ 4 พ.ย. เพื่อลดพนักงานทั่วโลกราว 27% เป็นส่วนหนึ่งของแผนลดต้นทุน $120 ล้านต่อปีหลังควบรวม LivePerson",
-                            "6 และ 17 พ.ย. 2026: โบรกเกอร์หลายแห่งคงคำแนะนำ Buy แต่หั่นราคาเป้าหมายลง เช่น Cantor Fitzgerald ($15 เหลือ $10), Northland ($12 เหลือ $8) และ D.A. Davidson ($10 เหลือ $5) ขณะที่ H.C. Wainwright เริ่มวิเคราะห์ด้วยคำแนะนำ Buy เป้าหมาย $7 เมื่อ 17 พ.ย.",
-                            "19 พ.ย. 2026: สายด่วนเมืองโบโกตา (Línea 195) เปิดใช้ระบบ AI เสียงของ SoundHound ตลอด 24 ชั่วโมงรองรับประชากรเกือบ 8 ล้านคน และไม่มีข่าวทางการสำคัญเพิ่มเติมในช่วงต้นเดือนธันวาคม"
+                            "วันที่ 5 พ.ย. 2026 SoundHound รายงานรายได้ Q3 2026 สูงสุดเป็นประวัติการณ์ที่ $62.4M (+48.5% YoY) และปรับกรอบเป้ารายได้ FY2026 เป็น $250M–$260M แต่อัตรากำไรขั้นต้น GAAP ลดเหลือ 34.1% และขาดทุน adjusted EBITDA $20.7M",
+                            "หลังปิดดีลซื้อ LivePerson เมื่อ 4 ก.ย. 2026 ผู้บริหารประกาศแผนปรับโครงสร้างในเดือน พ.ย. ลดพนักงานทั่วโลกราว 27% และตั้งเป้าลดต้นทุนประจำปีอย่างน้อย $120M โดยดำเนินการไปแล้วกว่า $80M ก่อนวันที่ 1 ม.ค. 2027",
+                            "วันที่ 3 พ.ย. 2026 SoundHound ประกาศความร่วมมือเชิงกลยุทธ์กับ LG Electronics เพื่อนำระบบสั่งซื้อและบริการร้านอาหารสู่ LG Smart TV ราว 20 ล้านเครื่องในสหรัฐฯ",
+                            "ในเดือน พ.ย. 2026 บริษัทขยายความร่วมมือกับ Ultraviolette Automotive สำหรับผู้ช่วยเสียงในหมวกกันน็อกที่ขับเคลื่อนด้วยแพลตฟอร์ม OASYS และเปิดใช้งาน AI agent ชื่อ \"Alex\" ให้สายด่วนประชาชน Línea 195 ของกรุงโบโกตา ลดเวลารอสายเฉลี่ยจากกว่า 2 นาทีเหลือราว 2 วินาที",
+                            "ตลอดเดือน ธ.ค. 2026 ยังไม่มีประกาศงบหรือเปิดตัวผลิตภัณฑ์ใหญ่เพิ่มเติม ขณะที่นักวิเคราะห์วอลล์สตรีทยังคงมุมมองเชิงบวกโดยรวม สวนทางกับความกังวลของตลาดเรื่องการเผาเงินสดและการเพิ่มทุน (dilution)"
                         ],
-               "opportunity":  "หากผู้บริหารลดต้นทุนได้ตามเป้า $120 ล้านต่อปี—ซึ่งมากกว่า $80 ล้านเริ่มดำเนินการก่อน ม.ค. 2027—และขายพ่วง voice AI ให้ลูกค้าองค์กรหลักของ LivePerson ได้สำเร็จ เส้นทางสู่รายได้ FY2027 ที่ $350–$400 ล้านและ Adjusted EBITDA เป็นบวกในครึ่งหลังปี 2027 จะช่วยฟื้นความเชื่อมั่น เงินสด $207.6 ล้านช่วยให้มีเวลาปรับโครงสร้าง ขณะที่แนวรับทางเทคนิคอยู่ใกล้บริเวณ $2.38–$2.43",
-               "opportunityCheck":  "โครงสร้างคะแนนโอกาส AI ของหน้าเว็บค่อนข้างสอดคล้องความจริง เพราะรายได้เกือบทั้งหมดมาจาก voice AI ขณะที่มาร์จิ้นที่หดตัวและการตัดสัญญาขาดทุนสะท้อนอำนาจต่อรองราคาที่ต่ำและการแข่งขันสูง อย่างไรก็ตาม คะแนนด้าน optionality ดูสูงไปเล็กน้อยและควรปรับลดลงบ้าง เนื่องจากบริษัทยังพึ่งพาการซื้อกิจการต่อเนื่อง (Amelia, SYNQ3, LivePerson) และต้องลดพนักงาน 27% เพื่อประคองสู่จุดคุ้มทุนในครึ่งหลังปี 2027 ทำให้ความยืดหยุ่นในการขยายธุรกิจระยะสั้นยังจำกัด",
+               "opportunity":  "หากผู้บริหารลดต้นทุนประจำปี $120M ได้ตามแผน และย้ายระบบจากโมเดล AI บุคคลที่สามที่มีค่าใช้จ่ายสูงมาใช้โมเดลที่พัฒนาเองบน Google Cloud ได้สำเร็จ อัตรากำไรขั้นต้นมีโอกาสฟื้นตัวอย่างมีนัยสำคัญ เมื่อรวมกับเงินสดในมือ $207.6M และช่องทางจำหน่ายใหม่ผ่าน LG Smart TV รวมถึงฐานลูกค้าองค์กรจาก LivePerson การทำกำไร adjusted EBITDA อย่างยั่งยืนใน H2 2027 จะช่วยคลายความกังวลเรื่องการเพิ่มทุนและหนุนให้ตลาดกลับมาประเมินมูลค่าหุ้นใหม่ได้",
+               "opportunityCheck":  "คะแนนย่อยโอกาสทาง AI บนหน้าเว็บสะท้อนภาพรวมของ SoundHound ได้ดีเป็นส่วนใหญ่ ทั้งสัดส่วนรายได้ที่เชื่อมโยงกับ AI สูงมาก ตลาด AI สนทนาที่เติบโต และอำนาจต่อรองด้านราคาที่ยังอ่อนแอเมื่อเทียบกับบริษัทเทคยักษ์ใหญ่ อย่างไรก็ตาม ผมมองว่าตำแหน่งในตลาดแข็งแกร่งขึ้นเล็กน้อยหลังปิดดีล LivePerson และได้ลูกค้าใหม่อย่าง LG Smart TV กับสายด่วนกรุงโบโกตา ในทางกลับกัน โอกาสต่อยอดระยะสั้นควรถูกลดลงบ้าง เพราะการรัดเข็มขัด ลดพนักงาน 27% และแรงกดดันด้านกระแสเงินสด ทำให้บริษัทมีพื้นที่ลงทุนในธุรกิจใหม่เชิงทดลองจำกัดลง",
                "pros":  [
-                            "รายได้ Q3 2026 ทำสถิติสูงสุด $62.4 ล้าน (+48.5% YoY) พร้อมปรับกรอบเป้ารายได้ FY2026 ขึ้นเป็น $250–$260 ล้าน",
-                            "เงินสดในมือ $207.6 ล้าน เทียบหนี้ระยะสั้นเพียง $3.8 ล้าน ช่วยรองรับแผนปรับโครงสร้างสู่ปี 2027",
-                            "เป้าลดต้นทุน $120 ล้านต่อปีช่วยหนุนแผนทำ Adjusted EBITDA เป็นบวกในครึ่งหลังปี 2027",
-                            "การนำไปใช้ในองค์กรยังขยายตัว เช่น สายด่วน Línea 195 เมืองโบโกตารองรับประชากรเกือบ 8 ล้านคนเมื่อ 19 พ.ย. 2026"
+                            "รายได้ Q3 2026 ทำสถิติใหม่ $62.4M (+48.5% YoY) และคงเป้ารายได้ FY2027 ที่ $350M–$400M",
+                            "ผู้บริหารตั้งเป้าลดต้นทุนประจำปีอย่างน้อย $120M โดยดำเนินการไปแล้วกว่า $80M ก่อนวันที่ 1 ม.ค. 2027",
+                            "ดีลใหม่เดือน พ.ย. 2026 กับ LG Smart TV (ราว 20 ล้านเครื่องในสหรัฐฯ) และสายด่วนกรุงโบโกตาช่วยขยายฐานผู้ใช้",
+                            "เงินสดและรายการเทียบเท่าเงินสดอยู่ที่ $207.6M ณ 30 ก.ย. 2026 ช่วยรองรับแผนสู่จุดคุ้มทุน EBITDA ใน H2 2027"
                         ],
                "risks":  [
-                             "ความเสี่ยงด้านการควบรวมและการสูญเสียลูกค้าจากการลดพนักงาน 27% ระหว่างรวมกิจการ LivePerson",
-                             "อัตรากำไรขั้นต้นอาจถูกกดดันต่อเนื่องจากต้นทุนคลาวด์และสัญญาเก่าที่มาร์จิ้นต่ำ",
-                             "การแข่งขันรุนแรงจากบริษัทยักษ์ใหญ่ด้านคลาวด์และผู้พัฒนาโมเดล AI ที่มีระบบเสียงในตัว",
-                             "ความเสี่ยงการเพิ่มทุน (dilution) หากไม่สามารถทำกำไรได้ตามเป้าในครึ่งหลังปี 2027"
+                             "ความเสี่ยงด้านการดำเนินงานและการรักษาลูกค้าขณะควบรวม LivePerson พร้อมลดพนักงานทั่วโลกราว 27%",
+                             "แรงกดดันต่ออัตรากำไรขั้นต้นหากต้นทุนคลาวด์ยังสูงหรือการย้ายมาใช้โมเดลของตัวเองล่าช้า",
+                             "ความเสี่ยงการเพิ่มทุน (dilution) หากเป้าหมายกำไร adjusted EBITDA เลื่อนออกไปเกินครึ่งหลังของปี 2027",
+                             "การแข่งขันรุนแรงจากผู้พัฒนาโมเดลชั้นนำอย่าง OpenAI และ Google ในตลาด AI เสียงและ agentic AI"
                          ],
-               "summary":  "SoundHound AI (SOUN) ปิดที่ $2.64 เมื่อ 10 ธ.ค. 2026 (-7.37%) ใกล้จุดต่ำสุดรอบ 52 สัปดาห์ที่ $2.38 แม้รายได้ Q3 2026 (ประกาศ 5 พ.ย.) ทำสถิติสูงสุด $62.4 ล้าน (+48.5% YoY) แต่ตลาดกังวลการเติบโตเชิงอินทรีย์ที่ชะลอเหลือราว 16% มาร์จิ้นหดตัว (non-GAAP 50.3%) ขาดทุน Adjusted EBITDA ขยายเป็น $20.7 ล้าน และแผนปลดพนักงาน 27% หลังซื้อ LivePerson ด้วยเงินสด $207.6 ล้านและเป้ากำไรครึ่งหลังปี 2027 วิทยานิพนธ์ระยะยาวจึงอยู่ในสถานะต้องเฝ้าระวัง",
-               "technical":  "ภาพทางเทคนิคของ SOUN จากข้อมูลย้อนหลัง 501 วันทำการอยู่ในขาลงชัดเจน ราคาปิด $2.64 เมื่อ 10 ธ.ค. 2026 (-7.37%) อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียลทั้ง 3 เส้น (EMA 50 ที่ $3.92, EMA 100 ที่ $4.95 และ EMA 200 ที่ $6.42 ซึ่งใช้วัดแนวโน้มระยะกลางถึงยาว) โดยเรียงตัวแบบขาลงเต็มรูปแบบ ด้านโมเมนตัมเริ่มชะลอแรงลงแต่ยังไม่กลับตัว RSI 14 (ดัชนีวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 31.95 ใกล้เขตขายมากเกินไป ขณะที่ MACD 12/26/9 (เครื่องมือวัดทิศทางและแรงส่ง) อยู่ที่ -0.34 เหนือเส้น signal ที่ -0.40 ทำให้ histogram เป็นบวกอ่อนๆ +0.05 แต่ยังอยู่แดนลบลึก ในกรอบ Bollinger Bands 20/2 (แถบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่ครึ่งล่างระหว่างเส้นกลาง $2.97 กับขอบล่าง $2.43 และอยู่เหนือจุดต่ำสุดรอบ 52 สัปดาห์ ($2.38) เพียงเล็กน้อย (สูงสุด $12.64) วอลุ่ม 11.22 ล้านหุ้น ต่ำกว่าค่าเฉลี่ย 20 วัน (17.41 ล้านหุ้น) ราว 36% สะท้อนแรงขายต่อเนื่องแต่ยังไม่เกิดจุดยอมแพ้ แนวรับสำคัญคือ $2.38–$2.43 และแนวต้านแรกที่ $2.97 และ $3.51"
+               "summary":  "หุ้น SoundHound AI (SOUN) ปิดที่ $2.65 เมื่อวันที่ 24 ธ.ค. 2026 ใกล้จุดต่ำสุดรอบ 52 สัปดาห์ที่ $2.24 แม้ว่ารายได้ Q3 2026 จะทำสถิติสูงสุดที่ $62.4M (+48.5% YoY) เมื่อวันที่ 5 พ.ย. ก็ตาม ช่องว่างดังกล่าวสะท้อนความกังวลของตลาดต่ออัตรากำไรขั้นต้น GAAP ที่หดตัวเหลือ 34.1% ผลขาดทุนสุทธิ GAAP $46.4M และการพึ่งพาดีลซื้อ LivePerson เพื่อหนุนยอดขาย ผู้บริหารจึงประกาศแผนปรับโครงสร้างลดต้นทุนประจำปี $120M และลดพนักงาน 27% โดยตั้งเป้าทำกำไร adjusted EBITDA ใน H2 2027",
+               "technical":  "ณ วันที่ 24 ธ.ค. 2026 หุ้น SOUN ยังอยู่ในแนวโน้มขาลงระยะยาวอย่างชัดเจน ราคาปิด $2.65 (+4.33% ในวันดังกล่าว) อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอกซ์โพเนนเชียล (EMA ซึ่งให้น้ำหนักราคาล่าสุดมากกว่า) ทั้งสามเส้น ได้แก่ EMA 50 ที่ $3.48, EMA 100 ที่ $4.52 และ EMA 200 ที่ $6.03 โดยเส้นสั้นเรียงตัวต่ำกว่าเส้นยาว ทำให้การดีดตัวขึ้นมีแนวต้านซ้อนกันหลายชั้น ด้านโมเมนตัมเริ่มเห็นการทรงตัวระยะสั้นแต่ยังไม่กลับตัว โดย RSI 14 (ดัชนีวัดโมเมนตัม 0–100 ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 41.88 ยังอยู่ในโซนอ่อนแอ ส่วน MACD (ตัวชี้วัดโมเมนตัมจากเส้นค่าเฉลี่ย 12 และ 26 วัน) ยังติดลบที่ -0.24 แต่ตัดเหนือเส้นสัญญาณ -0.30 ทำให้ histogram เป็นบวกอ่อนๆ ที่ +0.06 เมื่อเทียบกับ Bollinger Bands (กรอบความผันผวน 20 วัน) ราคา $2.65 อยู่ใต้เส้นกลาง $2.75 เล็กน้อย โดยมีแนวรับแถวขอบล่าง $2.26 และจุดต่ำสุดรอบ 52 สัปดาห์ $2.24 ส่วนแนวต้านแรกอยู่ที่ขอบบน $3.23 ทั้งนี้กรอบ 52 สัปดาห์กว้างตั้งแต่ $2.24 ถึง $12.31 และปริมาณการซื้อขายวันล่าสุดอยู่ที่ 11.64 ล้านหุ้น ต่ำกว่าค่าเฉลี่ย 20 วัน (16.63 ล้านหุ้น) ราว 30% สะท้อนแรงซื้อที่ยังไม่มั่นใจนัก"
            },
     "sources":  [
                     {
                         "date":  "2026-11-05",
-                        "publisher":  "GlobeNewswire",
-                        "title":  "SoundHound AI Reports Record Q3 Revenue and Guides to Sustained Adjusted EBITDA Profitability within 2H 2027",
-                        "url":  "https://www.globenewswire.com/news-release/2026/11/05/3188583/0/en/SoundHound-AI-Reports-Record-Q3-Revenue-and-Guides-to-Sustained-Adjusted-EBITDA-Profitability-within-2H-2027.html"
+                        "publisher":  "SoundHound AI Investor Relations",
+                        "title":  "SoundHound AI Reports Record Q3 2026 Financial Results",
+                        "url":  "https://investors.soundhound.com"
                     },
                     {
-                        "date":  "2026-11-05",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "SoundHound AI, Inc. Form 8-K (Restructuring Plan and Workforce Reduction)",
-                        "url":  "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001840856/000184085626000045/soun-20261105.htm"
+                        "date":  "2026-03-01",
+                        "publisher":  "U.S. SEC EDGAR",
+                        "title":  "SoundHound AI, Inc. Form 10-K (FY2025)",
+                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0001840856"
                     },
                     {
-                        "date":  "",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "SoundHound AI, Inc. Form 10-K for the Fiscal Year Ended December 31, 2025",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/0001840856/000184085626000006/soun-20251231.htm"
+                        "date":  "2026-11-03",
+                        "publisher":  "SoundHound AI Newsroom",
+                        "title":  "LG Smart TV Partnership, Ultraviolette \u0026 Bogotá Línea 195 Announcements",
+                        "url":  "https://www.soundhound.com"
                     },
                     {
-                        "date":  "2026-11-19",
-                        "publisher":  "GlobeNewswire",
-                        "title":  "Bogotá\u0027s Línea 195 Now Serves Nearly 8 Million Residents With an AI Voice Agent Powered By SoundHound AI",
-                        "url":  "https://www.globenewswire.com/news-release/2026/11/19/3391033/0/en/Bogot%C3%A1-s-L%C3%ADnea-195-Now-Serves-Nearly-8-Million-Residents-With-an-AI-Voice-Agent-Powered-By-SoundHound-AI.html"
+                        "date":  "2026-11-10",
+                        "publisher":  "Nasdaq",
+                        "title":  "SoundHound AI Cost Reductions \u0026 LivePerson Integration Coverage",
+                        "url":  "https://www.nasdaq.com"
                     },
                     {
-                        "date":  "2026-11-17",
-                        "publisher":  "Reuters via TradingView",
-                        "title":  "H.C. Wainwright \u0026 Co Assumes Coverage of SoundHound AI at Buy, Sets Price Target at $7",
-                        "url":  "https://www.tradingview.com/news/reuters.com,2026:newsml_Go2ZLG7Z8:0-hc-wainwright-co-assumes-coverage-of-soundhound-ai-at-buy-sets-price-target-at-7/"
+                        "date":  "2026-12-15",
+                        "publisher":  "TipRanks",
+                        "title":  "SoundHound AI (SOUN) Analyst Ratings \u0026 Restructuring Updates",
+                        "url":  "https://www.tipranks.com"
+                    },
+                    {
+                        "date":  "2026-12-20",
+                        "publisher":  "TradingView",
+                        "title":  "SoundHound AI In-House Model Migration \u0026 Profitability Roadmap",
+                        "url":  "https://www.tradingview.com"
                     }
                 ],
     "revenueMix":  {
@@ -749,22 +761,22 @@
                                         {
                                             "ai":  "ai",
                                             "name":  "Service Subscriptions",
-                                            "name_th":  "บริการสมัครสมาชิก Voice AI",
-                                            "pct":  79
+                                            "name_th":  "บริการสมัครสมาชิก (Service Subscriptions)",
+                                            "pct":  79.1
                                         },
                                         {
                                             "ai":  "ai",
                                             "name":  "Product Royalties",
-                                            "name_th":  "ค่าลิขสิทธิ์ซอฟต์แวร์บนอุปกรณ์",
+                                            "name_th":  "ค่าสิทธิผลิตภัณฑ์ (Product Royalties)",
                                             "pct":  20.7
                                         },
                                         {
-                                            "ai":  "partly",
-                                            "name":  "Other (Monetization)",
-                                            "name_th":  "รายได้อื่น (Monetization)",
-                                            "pct":  0.3
+                                            "ai":  "none",
+                                            "name":  "Monetization (Legacy Ads)",
+                                            "name_th":  "รายได้โฆษณาแอปเดิม (Monetization)",
+                                            "pct":  0.2
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/0001840856/000184085626000006/soun-20251231.htm"
+                       "source":  "https://www.sec.gov/edgar/browse/?CIK=0001840856"
                    }
 }

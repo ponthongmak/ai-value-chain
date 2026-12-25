@@ -1,17 +1,17 @@
 {
     "sector":  "equip",
-    "generatedAt":  "2026-12-11T18:51:46Z",
-    "durationSec":  1398,
-    "secPerStock":  155,
-    "tokens":  608933,
+    "generatedAt":  "2026-12-25T15:52:39Z",
+    "durationSec":  1163,
+    "secPerStock":  129,
+    "tokens":  572304,
     "complete":  true,
     "steps":  [
                   {
                       "role":  "draft",
                       "account":  "codex",
                       "model":  "gpt-6.2-astra",
-                      "sec":  225,
-                      "tokens":  327548,
+                      "sec":  237,
+                      "tokens":  346006,
                       "calls":  2,
                       "errors":  [
 
@@ -21,8 +21,8 @@
                       "role":  "revise",
                       "account":  "claude",
                       "model":  "claude-opus-5-5",
-                      "sec":  261,
-                      "tokens":  281385,
+                      "sec":  224,
+                      "tokens":  226298,
                       "calls":  2,
                       "errors":  [
 
@@ -32,7 +32,7 @@
                       "role":  "check",
                       "account":  "antigravity",
                       "model":  "gemini-4-neon-high",
-                      "sec":  907,
+                      "sec":  697,
                       "tokens":  null,
                       "calls":  4,
                       "errors":  [
@@ -44,27 +44,27 @@
                    "AEHR":  {
                                 "aiLevel":  "large",
                                 "en":  {
-                                           "oneLine":  "Makes machines that heat and power up chips to find the ones likely to fail early.",
-                                           "sells":  "FOX systems test chips while they are still on a wafer, the thin disc that chips are made on. Sonoma systems test high-power chips, such as AI processors, after they are sealed in their protective case. Aehr also sells the contact parts that connect chips to both kinds of tester.",
-                                           "buyers":  "Chipmakers, companies that test chips for others, and a large cloud operator that designs its own AI processors.",
-                                           "money":  "Customers buy machines, then reorder contact parts when they wear out or when chip designs change. Aehr is small, so a few large orders can swing sales a lot from one quarter to the next. [Quarterly results](https://www.aehr.com/2026/11/aehr-test-systems-reports-record-first-quarter-fiscal-2027-revenue-of-33-0-million-raises-full-year-revenue-outlook-to-150-million-triple-fiscal-2026-revenue/)",
-                                           "ai":  "Aehr supplies test machines to companies that make AI chips. AI processor testing now drives most of its growth, while its machines still test power chips for electric vehicles. For example, a large cloud customer uses Sonoma to test its first AI processor and has ordered more machines for its second design.",
+                                           "oneLine":  "Makes machines that heat and power up chips to catch the weak ones before they ship.",
+                                           "sells":  "FOX machines test many chips at once while they are still on the wafer, the thin silicon disc chips are made on. WaferPak parts make the electrical contact with the wafer during the test. Sonoma machines test chips after they have been cut out and packaged.",
+                                           "buyers":  "Chipmakers, companies that test chips for other firms, and large cloud companies that design their own AI chips.",
+                                           "money":  "Customers buy the test machines once, then keep buying WaferPaks and other parts when they add capacity or switch to a new chip. A few large orders make up much of its sales, so sales can jump or fall sharply from one quarter to the next.",
+                                           "ai":  "Aehr supplies chip-testing machines used before AI chips go into servers. Testing AI chips is now the biggest and fastest-growing part of its business, overtaking its older business testing power chips for electric cars. In October 2026, a large cloud company placed about $6 million in follow-on orders for Sonoma machines to test its next AI chip.",
                                            "layers":  [
 
                                                       ]
                                        },
                                 "th":  {
-                                           "oneLine":  "ผลิตเครื่องที่ใช้ความร้อนและจ่ายไฟให้ชิป เพื่อคัดหาชิปที่มีแนวโน้มเสียเร็ว",
-                                           "sells":  "เครื่อง FOX ทดสอบชิปขณะที่ยังอยู่บนเวเฟอร์ ซึ่งเป็นแผ่นบางที่ใช้ผลิตชิป ส่วนเครื่อง Sonoma ทดสอบชิปที่ใช้ไฟสูง เช่น ชิป AI หลังบรรจุลงตัวถังที่ห่อหุ้มชิปแล้ว นอกจากนี้ Aehr ยังขายชิ้นส่วนหน้าสัมผัสที่เชื่อมชิปเข้ากับเครื่องทดสอบทั้งสองแบบ",
-                                           "buyers":  "ผู้ผลิตชิป บริษัทรับจ้างทดสอบชิป และผู้ให้บริการคลาวด์รายใหญ่รายหนึ่งที่ออกแบบชิป AI ของตัวเอง",
-                                           "money":  "ลูกค้าซื้อเครื่องทดสอบ แล้วสั่งชิ้นส่วนหน้าสัมผัสเพิ่มเมื่อของเดิมสึกหรอหรือเมื่อเปลี่ยนแบบชิป Aehr เป็นบริษัทขนาดเล็ก คำสั่งซื้อใหญ่เพียงไม่กี่รายการจึงทำให้ยอดขายแต่ละไตรมาสขึ้นลงได้มาก [ผลประกอบการรายไตรมาส](https://www.aehr.com/2026/11/aehr-test-systems-reports-record-first-quarter-fiscal-2027-revenue-of-33-0-million-raises-full-year-revenue-outlook-to-150-million-triple-fiscal-2026-revenue/)",
-                                           "ai":  "Aehr ขายเครื่องทดสอบให้บริษัทที่ผลิตชิป AI ปัจจุบันงานทดสอบชิป AI เป็นแรงขับหลักของการเติบโต ขณะที่เครื่องของบริษัทยังคงใช้ทดสอบชิปจัดการพลังงานสำหรับรถยนต์ไฟฟ้าด้วย ตัวอย่างเช่น ลูกค้าคลาวด์รายใหญ่รายหนึ่งใช้ Sonoma ทดสอบชิป AI รุ่นแรกของตน และสั่งเครื่องเพิ่มสำหรับชิปรุ่นที่สองแล้ว",
+                                           "oneLine":  "ผลิตเครื่องที่ใช้ความร้อนและไฟฟ้าทดสอบชิป เพื่อคัดชิปที่อ่อนแอออกก่อนส่งให้ลูกค้า",
+                                           "sells":  "เครื่อง FOX ทดสอบชิปได้ทีละมาก ๆ ขณะที่ชิปยังอยู่บนเวเฟอร์ ซึ่งเป็นแผ่นซิลิคอนบาง ๆ ที่ใช้ผลิตชิป ชิ้นส่วน WaferPak ทำหน้าที่เชื่อมสัญญาณไฟฟ้ากับเวเฟอร์ระหว่างทดสอบ ส่วนเครื่อง Sonoma ใช้ทดสอบชิปหลังตัดแยกและบรรจุเป็นตัวชิปแล้ว",
+                                           "buyers":  "ผู้ผลิตชิป บริษัทรับจ้างทดสอบชิป และบริษัทคลาวด์รายใหญ่ที่ออกแบบชิป AI ของตัวเอง",
+                                           "money":  "ลูกค้าซื้อเครื่องทดสอบครั้งเดียว แล้วซื้อ WaferPak และชิ้นส่วนอื่นเพิ่มเมื่อขยายกำลังทดสอบหรือเปลี่ยนรุ่นชิป ยอดขายส่วนใหญ่มาจากคำสั่งซื้อใหญ่ไม่กี่รายการ ยอดขายแต่ละไตรมาสจึงขึ้นลงแรงได้",
+                                           "ai":  "Aehr ขายเครื่องทดสอบชิปที่ใช้ตรวจชิป AI ก่อนนำไปใส่ในเซิร์ฟเวอร์ ปัจจุบันงานทดสอบชิป AI เป็นส่วนที่ใหญ่ที่สุดและเติบโตเร็วที่สุดของธุรกิจ แซงหน้าธุรกิจเดิมอย่างการทดสอบชิปควบคุมไฟฟ้าสำหรับรถยนต์ไฟฟ้า ในเดือนตุลาคม 2026 บริษัทคลาวด์รายใหญ่รายหนึ่งสั่งเครื่อง Sonoma เพิ่มมูลค่าราว 6 ล้านดอลลาร์ เพื่อใช้ทดสอบชิป AI รุ่นถัดไปของตน",
                                            "layers":  [
 
                                                       ]
                                        },
                                 "issues":  [
-                                               "Clarified in ai (EN and TH) that Aehr\u0027s machines, rather than Aehr as a testing service, test EV power chips."
+                                               "Updated the AI section in English and Thai to reflect that AI chip testing has overtaken EV power chips as Aehr\u0027s biggest business and to align the Thai translation with the English."
                                            ],
                                 "checked":  true,
                                 "by":  {
@@ -72,32 +72,32 @@
                                            "revise":  "claude-opus-5-5",
                                            "check":  "gemini-4-neon-high"
                                        },
-                                "at":  "2026-12-11T18:38:48Z"
+                                "at":  "2026-12-25T15:43:28Z"
                             },
                    "AMAT":  {
                                 "aiLevel":  "part",
                                 "en":  {
-                                           "oneLine":  "Makes machines that build computer chips one thin layer at a time.",
-                                           "sells":  "Chipmaking machines coat silicon with thin films, carve patterns into them and check the results. Applied Global Services sells spare parts, repairs and upgrades for machines already in factories, and a smaller unit sells equipment for making screens.",
-                                           "buyers":  "Chip factories such as TSMC, which makes chips for other companies, memory makers such as Samsung Electronics, and screen manufacturers.",
-                                           "money":  "In fiscal 2026, about three-quarters of its $34.4 billion revenue came from selling chipmaking machines, and about a fifth from services. Machine sales rise and fall with factory building, while parts and multi-year service contracts bring steadier repeat income. [FY2026 results](https://www.appliedmaterials.com/us/en/newsroom/press-releases/111226-applied-materials-announces-fourth-qtr-fiscal-year-end-2026-results.html)",
-                                           "ai":  "Applied sells the machines that chip factories use to make AI processors and memory. AI is a major reason customers are buying more machines, but the same tools also make chips for phones, cars and other electronics. For example, its machines fill tiny holes with copper to connect stacked memory chips, so data reaches an AI processor quickly.",
+                                           "oneLine":  "Makes the machines chip factories use to add, shape and remove ultra-thin layers on chips.",
+                                           "sells":  "Semiconductor Systems (about three-quarters of sales): machines that coat silicon wafers, the thin silicon discs chips are made on, with thin films, carve patterns into them and check the results. Applied Global Services: spare parts, repairs and upgrades for machines already in factories. A small Display unit sells machines for making screens.",
+                                           "buyers":  "Chipmakers such as TSMC, which builds chips for other companies, plus memory chipmakers and screen makers. [TSMC supplier awards](https://pr.tsmc.com/english/news/3355)",
+                                           "money":  "Most money comes from one-off machine sales when factories expand or move to a newer way of making chips. Parts and service contracts bring repeat income over the many years a machine runs.",
+                                           "ai":  "Applied Materials supplies the machines that chip factories use to build AI chips and the fast memory beside them. AI is now the main driver of new orders, though it also sells to makers of all kinds of chips. In fiscal 2026, revenue grew 21% to $34.45 billion, and the company pointed to demand for advanced AI chips. [FY2026 results](https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026)",
                                            "layers":  [
 
                                                       ]
                                        },
                                 "th":  {
-                                           "oneLine":  "ผลิตเครื่องจักรที่ใช้สร้างชิปคอมพิวเตอร์ทีละชั้นบาง ๆ",
-                                           "sells":  "เครื่องผลิตชิปใช้เคลือบฟิล์มบางบนแผ่นซิลิคอน กัดลวดลายลงบนฟิล์ม และตรวจสอบผล ส่วน Applied Global Services ขายอะไหล่ รับซ่อม และอัปเกรดเครื่องที่ติดตั้งในโรงงานแล้ว และมีหน่วยธุรกิจขนาดเล็กที่ขายเครื่องผลิตจอภาพ",
-                                           "buyers":  "โรงงานผลิตชิปอย่าง TSMC ซึ่งรับจ้างผลิตชิปให้บริษัทอื่น ผู้ผลิตหน่วยความจำอย่าง Samsung Electronics และผู้ผลิตจอภาพ",
-                                           "money":  "ในปีงบประมาณ 2026 รายได้ราวสามในสี่จากทั้งหมด 34,400 ล้านดอลลาร์มาจากการขายเครื่องผลิตชิป และราวหนึ่งในห้ามาจากงานบริการ ยอดขายเครื่องจักรขึ้นลงตามการสร้างโรงงาน ส่วนอะไหล่และสัญญาบริการหลายปีสร้างรายได้ซ้ำที่สม่ำเสมอกว่า [ผลประกอบการปีงบประมาณ 2026](https://www.appliedmaterials.com/us/en/newsroom/press-releases/111226-applied-materials-announces-fourth-qtr-fiscal-year-end-2026-results.html)",
-                                           "ai":  "Applied ขายเครื่องจักรที่โรงงานใช้ผลิตชิป AI และหน่วยความจำ AI เป็นเหตุผลสำคัญที่ลูกค้าซื้อเครื่องเพิ่ม แต่เครื่องชุดเดียวกันก็ใช้ผลิตชิปสำหรับโทรศัพท์ รถยนต์ และอุปกรณ์อิเล็กทรอนิกส์อื่นด้วย ตัวอย่างเช่น เครื่องของบริษัทเติมทองแดงลงในรูเล็ก ๆ เพื่อเชื่อมชิปหน่วยความจำที่ซ้อนกัน ทำให้ส่งข้อมูลถึงชิป AI ได้รวดเร็ว",
+                                           "oneLine":  "ผลิตเครื่องจักรที่โรงงานชิปใช้เคลือบ ขึ้นรูป และกัดชั้นวัสดุบางเฉียบบนชิป",
+                                           "sells":  "Semiconductor Systems (ราวสามในสี่ของยอดขาย) คือเครื่องจักรที่เคลือบฟิล์มบางบนเวเฟอร์ซิลิคอน ซึ่งเป็นแผ่นซิลิคอนบาง ๆ ที่ใช้ผลิตชิป กัดให้เป็นลวดลาย และตรวจผลงาน ส่วน Applied Global Services ขายอะไหล่ รับซ่อม และอัปเกรดเครื่องที่โรงงานใช้อยู่ และมีหน่วย Display ขนาดเล็กที่ขายเครื่องจักรผลิตหน้าจอ",
+                                           "buyers":  "ผู้ผลิตชิปอย่าง TSMC ซึ่งรับจ้างผลิตชิปให้บริษัทอื่น รวมถึงผู้ผลิตชิปหน่วยความจำและผู้ผลิตหน้าจอ [TSMC supplier awards](https://pr.tsmc.com/english/news/3355)",
+                                           "money":  "รายได้ส่วนใหญ่มาจากการขายเครื่องจักรเป็นครั้ง ๆ เมื่อโรงงานขยายกำลังผลิตหรือเปลี่ยนไปใช้วิธีผลิตที่ใหม่กว่า ส่วนอะไหล่และสัญญาบริการสร้างรายได้ต่อเนื่องตลอดหลายปีที่เครื่องยังใช้งาน",
+                                           "ai":  "Applied Materials ขายเครื่องจักรที่โรงงานใช้ผลิตชิป AI และหน่วยความจำความเร็วสูงที่วางคู่กัน ตอนนี้ AI เป็นแรงขับหลักของคำสั่งซื้อใหม่ แม้บริษัทยังขายให้ผู้ผลิตชิปทุกประเภท ในปีงบประมาณ 2026 รายได้โต 21% เป็น 34.45 พันล้านดอลลาร์ โดยบริษัทระบุว่ามาจากความต้องการชิป AI ขั้นสูง [FY2026 results](https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026)",
                                            "layers":  [
 
                                                       ]
                                        },
                                 "issues":  [
-
+                                               "Added a brief plain-language explanation of silicon wafers on first mention in the sells section in both English and Thai."
                                            ],
                                 "checked":  true,
                                 "by":  {
@@ -105,32 +105,32 @@
                                            "revise":  "claude-opus-5-5",
                                            "check":  "gemini-4-neon-high"
                                        },
-                                "at":  "2026-12-11T18:38:48Z"
+                                "at":  "2026-12-25T15:43:28Z"
                             },
                    "ASML":  {
                                 "aiLevel":  "large",
                                 "en":  {
-                                           "oneLine":  "Makes machines that use light to print tiny circuit patterns on silicon.",
-                                           "sells":  "EUV machines use extreme ultraviolet light to print the smallest details on a chip. DUV machines use a longer wavelength of light for less detailed patterns, including other layers of the same chip. ASML also sells service, spare parts and upgrades for machines already installed.",
-                                           "buyers":  "Chipmakers such as TSMC, Samsung Electronics and Intel buy ASML machines for their factories.",
-                                           "money":  "Most revenue comes from selling machines, some of which cost hundreds of millions of dollars. Once installed, a machine brings in service fees, spare parts and upgrades for many years, which gives steadier income.",
-                                           "ai":  "ASML sells machines to the factories that make AI chips. It is the only company that sells EUV machines, which are needed to print the smallest circuits in advanced AI processors. AI is a major source of growth as customers expand production of these processors and fast memory. [Investor call](https://ourbrand.asml.com/asset/1fd3908a-0381-47b5-9b69-a3094f656651/2026_07_15-ASML-Transcript-investor-call-Q2-2026.pdf)",
+                                           "oneLine":  "Makes the machines that use light to print tiny circuit patterns onto computer chips.",
+                                           "sells":  "EUV machines use extreme ultraviolet light to print the finest patterns on the most advanced chips. DUV machines use older light technology for simpler layers. ASML also sells service, parts and upgrades for machines already in factories.",
+                                           "buyers":  "Chipmakers such as TSMC, Samsung and Intel, plus memory chipmakers. A small number of large chipmakers make up most of its sales.",
+                                           "money":  "Each machine is a large one-off sale. After that, customers pay for service and upgrades for many years. In the third quarter of 2026, service and upgrades brought in €3.3 billion of €11.7 billion in sales. [Q3 2026 results](https://investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026)",
+                                           "ai":  "ASML supplies the printing machines every advanced chip factory needs, including those making AI chips and AI memory. AI is now a major reason chipmakers are ordering more machines. ASML is the only maker of EUV machines, which print the smallest parts of advanced AI chips; the same machines also make phone and PC chips. [EUV systems](https://www.asml.com/en/products/euv-lithography-systems)",
                                            "layers":  [
 
                                                       ]
                                        },
                                 "th":  {
-                                           "oneLine":  "ผลิตเครื่องที่ใช้แสงพิมพ์ลายวงจรขนาดจิ๋วลงบนแผ่นซิลิคอน",
-                                           "sells":  "เครื่อง EUV ใช้แสงอัลตราไวโอเลตความยาวคลื่นสั้นมากเพื่อพิมพ์รายละเอียดที่เล็กที่สุดบนชิป ส่วนเครื่อง DUV ใช้แสงความยาวคลื่นยาวกว่าเพื่อพิมพ์ลายที่ละเอียดน้อยกว่า รวมถึงชั้นอื่นของชิปตัวเดียวกัน ASML ยังขายบริการ อะไหล่ และการอัปเกรดสำหรับเครื่องที่ติดตั้งไปแล้ว",
-                                           "buyers":  "ผู้ผลิตชิปอย่าง TSMC, Samsung Electronics และ Intel ซื้อเครื่องของ ASML ไปใช้ในโรงงาน",
-                                           "money":  "รายได้ส่วนใหญ่มาจากการขายเครื่องจักร ซึ่งบางเครื่องมีราคาหลายร้อยล้านดอลลาร์ หลังติดตั้งแล้ว เครื่องแต่ละเครื่องยังสร้างรายได้จากค่าบริการ อะไหล่ และการอัปเกรดไปอีกหลายปี ทำให้มีรายได้ที่สม่ำเสมอกว่า",
-                                           "ai":  "ASML ขายเครื่องจักรให้โรงงานที่ผลิตชิป AI บริษัทเป็นผู้ขายเครื่อง EUV เพียงรายเดียว ซึ่งจำเป็นต่อการพิมพ์วงจรที่เล็กที่สุดในชิป AI ขั้นสูง AI จึงเป็นแรงขับสำคัญของการเติบโต เพราะลูกค้ากำลังขยายการผลิตชิปประมวลผลขั้นสูงและหน่วยความจำความเร็วสูง [การประชุมชี้แจงนักลงทุน](https://ourbrand.asml.com/asset/1fd3908a-0381-47b5-9b69-a3094f656651/2026_07_15-ASML-Transcript-investor-call-Q2-2026.pdf)",
+                                           "oneLine":  "ผลิตเครื่องที่ใช้แสงพิมพ์ลายวงจรขนาดจิ๋วลงบนชิปคอมพิวเตอร์",
+                                           "sells":  "เครื่อง EUV ใช้แสงอัลตราไวโอเลตแบบสุดขั้วพิมพ์ลายที่ละเอียดที่สุดบนชิปรุ่นล้ำหน้าที่สุด ส่วนเครื่อง DUV ใช้เทคโนโลยีแสงรุ่นเก่ากว่าสำหรับชั้นที่ไม่ซับซ้อน ASML ยังขายบริการ อะไหล่ และการอัปเกรดให้เครื่องที่อยู่ในโรงงานแล้ว",
+                                           "buyers":  "ผู้ผลิตชิปอย่าง TSMC, Samsung และ Intel รวมถึงผู้ผลิตชิปหน่วยความจำ โดยยอดขายส่วนใหญ่มาจากผู้ผลิตชิปรายใหญ่เพียงไม่กี่ราย",
+                                           "money":  "เครื่องแต่ละเครื่องเป็นการขายก้อนใหญ่ครั้งเดียว จากนั้นลูกค้าจ่ายค่าบริการและอัปเกรดต่อไปอีกหลายปี ในไตรมาสสามของปี 2026 บริการและการอัปเกรดทำรายได้ 3.3 พันล้านยูโร จากยอดขายรวม 11.7 พันล้านยูโร [Q3 2026 results](https://investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026)",
+                                           "ai":  "ASML ขายเครื่องพิมพ์ลายวงจรที่โรงงานชิปขั้นสูงทุกแห่งต้องใช้ รวมถึงโรงงานที่ผลิตชิป AI และหน่วยความจำสำหรับ AI ปัจจุบัน AI เป็นเหตุผลสำคัญที่ผู้ผลิตชิปสั่งเครื่องเพิ่ม ASML เป็นผู้ผลิตเครื่อง EUV เพียงรายเดียวในโลก ซึ่งใช้พิมพ์ส่วนที่เล็กที่สุดของชิป AI ขั้นสูง และเครื่องชนิดเดียวกันนี้ก็ใช้ผลิตชิปสำหรับมือถือและคอมพิวเตอร์ด้วย [EUV systems](https://www.asml.com/en/products/euv-lithography-systems)",
                                            "layers":  [
 
                                                       ]
                                        },
                                 "issues":  [
-                                               "Changed \u0027each of which can cost\u0027 to \u0027some of which cost\u0027 in en.money because only EUV machines cost hundreds of millions of dollars, matching the Thai text."
+
                                            ],
                                 "checked":  true,
                                 "by":  {
@@ -138,32 +138,33 @@
                                            "revise":  "claude-opus-5-5",
                                            "check":  "gemini-4-neon-high"
                                        },
-                                "at":  "2026-12-11T18:38:48Z"
+                                "at":  "2026-12-25T15:43:28Z"
                             },
                    "ENTG":  {
                                 "aiLevel":  "part",
                                 "en":  {
-                                           "oneLine":  "Supplies the chemicals, filters and sealed boxes that chip factories use to make chips and keep them clean.",
-                                           "sells":  "Materials Solutions sells chemicals that form thin layers on chips and polishing liquids that make each surface flat for the next step. Advanced Purity Solutions sells filters that remove dirt from liquids and gases, and sealed boxes that protect wafers, the thin discs chips are made on, as they move around the factory.",
-                                           "buyers":  "Chipmakers such as TSMC, which made up 16% of 2025 sales, plus chip equipment makers and chemical suppliers. [Annual report](https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm)",
-                                           "money":  "Factories use up chemicals and replace filters as they make chips, so much of the income comes from repeat orders. Sales also rise when customers build or expand factories. Its 10 biggest customers made up about half of 2025 sales.",
-                                           "ai":  "Entegris supplies materials to the factories that make AI chips, but it sells the same materials across the whole chip industry. AI is a growing part of demand, not the main business. For example, its polishing liquids help make memory chips flat enough to stack next to an AI processor, where they feed it data quickly.",
+                                           "oneLine":  "Makes filters, chemicals and sealed boxes that keep dirt and dust from ruining chips during production.",
+                                           "sells":  "Filters and purifiers clean the liquids and gases used in chip factories. Sealed carriers protect wafers, the silicon discs chips are made on. Entegris also sells special chemicals for building chip layers and polishing slurries, gritty liquids that smooth each layer.",
+                                           "buyers":  "Chipmakers, chip-equipment makers and chemical suppliers. TSMC alone made up 16% of 2025 sales, and the top ten customers about half. [Annual report](https://s205.q4cdn.com/144974603/files/doc_financials/2025/ar/Entegris-2025-Annual-Report.pdf#page=14)",
+                                           "money":  "Much of its revenue repeats: factories reorder chemicals and slurries as they use them up and replace filters regularly. So sales depend a lot on how many chips factories are making, not only on new factories being built.",
+                                           "ai":  "Entegris supplies materials used inside chip factories, including those making AI chips and memory. AI is a growing source of demand, but it sells to all kinds of chip factories. AI chips have more complex designs with more layers, which need more materials and stricter cleanliness. [Capital Markets Day](https://investor.entegris.com/news/news-details/2026/Entegris-Details-Growth-Strategy-and-Long-Term-Financial-Model-at-2026-Capital-Markets-Day/default.aspx)",
                                            "layers":  [
 
                                                       ]
                                        },
                                 "th":  {
-                                           "oneLine":  "ขายสารเคมี ตัวกรอง และกล่องปิดผนึกที่โรงงานใช้ผลิตชิปและรักษาความสะอาด",
-                                           "sells":  "กลุ่ม Materials Solutions ขายสารเคมีที่ใช้สร้างชั้นบาง ๆ บนชิป และน้ำยาขัดที่ทำให้ผิวเรียบก่อนผลิตชั้นถัดไป ส่วนกลุ่ม Advanced Purity Solutions ขายตัวกรองที่ขจัดสิ่งสกปรกออกจากของเหลวและก๊าซ และกล่องปิดผนึกที่ปกป้องเวเฟอร์ ซึ่งเป็นแผ่นบางที่ใช้ผลิตชิป ระหว่างเคลื่อนย้ายภายในโรงงาน",
-                                           "buyers":  "ผู้ผลิตชิปอย่าง TSMC ซึ่งคิดเป็น 16% ของยอดขายปี 2025 รวมถึงผู้ผลิตเครื่องจักรผลิตชิปและผู้จำหน่ายสารเคมี [รายงานประจำปี](https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm)",
-                                           "money":  "โรงงานใช้สารเคมีหมดไปและต้องเปลี่ยนตัวกรองระหว่างการผลิตชิป รายได้ส่วนใหญ่จึงมาจากการสั่งซื้อซ้ำ ยอดขายยังเพิ่มขึ้นเมื่อลูกค้าสร้างหรือขยายโรงงาน ลูกค้า 10 อันดับแรกคิดเป็นราวครึ่งหนึ่งของยอดขายปี 2025",
-                                           "ai":  "Entegris ส่งวัสดุให้โรงงานที่ผลิตชิป AI แต่ก็ขายวัสดุเดียวกันให้ทั้งอุตสาหกรรมชิป AI จึงเป็นส่วนที่เติบโตของความต้องการ ไม่ใช่ธุรกิจหลัก ตัวอย่างเช่น น้ำยาขัดช่วยให้ชิปหน่วยความจำเรียบพอที่จะซ้อนกันวางข้างชิป AI เพื่อป้อนข้อมูลให้ชิปได้รวดเร็ว",
+                                           "oneLine":  "ผลิตตัวกรอง สารเคมี และกล่องปิดสนิท ที่กันฝุ่นและสิ่งสกปรกไม่ให้ทำชิปเสียระหว่างผลิต",
+                                           "sells":  "ตัวกรองและเครื่องทำบริสุทธิ์ช่วยทำความสะอาดของเหลวและก๊าซที่ใช้ในโรงงานชิป กล่องปิดสนิทใช้ปกป้องเวเฟอร์ ซึ่งเป็นแผ่นซิลิคอนที่ใช้ผลิตชิป Entegris ยังขายสารเคมีพิเศษสำหรับสร้างชั้นต่าง ๆ ของชิป และน้ำยาขัดซึ่งเป็นของเหลวผสมผงละเอียดที่ใช้ขัดผิวแต่ละชั้นให้เรียบ",
+                                           "buyers":  "ผู้ผลิตชิป ผู้ผลิตเครื่องจักรผลิตชิป และผู้จำหน่ายสารเคมี โดย TSMC รายเดียวคิดเป็น 16% ของยอดขายปี 2025 และลูกค้า 10 รายแรกรวมกันราวครึ่งหนึ่ง [Annual report](https://s205.q4cdn.com/144974603/files/doc_financials/2025/ar/Entegris-2025-Annual-Report.pdf#page=14)",
+                                           "money":  "รายได้ส่วนใหญ่เป็นแบบซื้อซ้ำ โรงงานสั่งสารเคมีและน้ำยาขัดใหม่เมื่อใช้หมด และเปลี่ยนตัวกรองเป็นประจำ ยอดขายจึงขึ้นกับปริมาณชิปที่โรงงานผลิตจริงเป็นหลัก ไม่ใช่แค่การสร้างโรงงานใหม่",
+                                           "ai":  "Entegris ขายวัสดุที่ใช้ในโรงงานชิป รวมถึงโรงงานที่ผลิตชิป AI และหน่วยความจำ โดย AI เป็นแหล่งความต้องการที่กำลังโต แต่บริษัทยังขายให้โรงงานชิปทุกประเภท ชิป AI มีโครงสร้างซับซ้อนและมีหลายชั้นขึ้น จึงต้องใช้วัสดุมากขึ้นและต้องสะอาดกว่าเดิม [Capital Markets Day](https://investor.entegris.com/news/news-details/2026/Entegris-Details-Growth-Strategy-and-Long-Term-Financial-Model-at-2026-Capital-Markets-Day/default.aspx)",
                                            "layers":  [
 
                                                       ]
                                        },
                                 "issues":  [
-
+                                               "Fixed Thai translation of \u0027purifiers clean\u0027 in sells, which previously read like \u0027cleaning machines filter\u0027.",
+                                               "Added a Thai transition word in ai so \u0027memory\u0027 and \u0027AI\u0027 do not run together as \u0027AI memory\u0027."
                                            ],
                                 "checked":  true,
                                 "by":  {
@@ -171,32 +172,33 @@
                                            "revise":  "claude-opus-5-5",
                                            "check":  "gemini-4-neon-high"
                                        },
-                                "at":  "2026-12-11T18:38:48Z"
+                                "at":  "2026-12-25T15:43:28Z"
                             },
                    "KLAC":  {
                                 "aiLevel":  "part",
                                 "en":  {
-                                           "oneLine":  "Makes machines that spot tiny defects and check whether the layers of a chip line up.",
-                                           "sells":  "Inspection machines scan wafers, the thin discs chips are made on, for flaws such as stray dust or broken circuit lines. Measurement tools check how thick each layer is and whether it lines up, and software helps engineers find which factory step caused a defect.",
-                                           "buyers":  "Chip factories such as TSMC, memory makers, and companies that package chips or make circuit boards. [Annual report](https://ir.kla.com/sec-filings/all-sec-filings/content/0000319201-26-000027/klac-20260630.htm)",
-                                           "money":  "Most revenue comes from selling machines. Services, which keep machines running and measuring accurately, made up about 23% of revenue in fiscal 2026 and bring in steady repeat income.",
-                                           "ai":  "KLA sells checking tools to the factories that make AI chips. AI is an important source of demand, because advanced processors and stacked memory need more checks during production, though KLA also serves every other kind of chip. For example, before memory chips are stacked, KLA tools check that the tiny connection points are the right height to touch.",
+                                           "oneLine":  "Makes machines that spot tiny flaws on chips while factories are still making them.",
+                                           "sells":  "Inspection machines find defects such as specks of dust or broken lines on wafers, the silicon discs chips are made on. Measurement machines check that circuit patterns are the right size and line up from layer to layer. KLA also services its machines in factories and sells equipment for circuit boards and other specialty chips.",
+                                           "buyers":  "Chipmakers, chip-packaging companies and circuit-board makers. TSMC alone made up more than 10% of fiscal 2026 revenue. [Annual report](https://ir.kla.com/sec-filings/annual-reports/content/0000319201-26-000027/0000319201-26-000027.pdf#page=45)",
+                                           "money":  "Most revenue comes from one-off machine sales. Service contracts on installed machines add steady repeat income, about a fifth of revenue.",
+                                           "ai":  "KLA supplies the quality-check machines used in factories that make AI chips and AI memory. AI is an important source of growth, but its tools serve chip factories of every kind. For example, its machines help find flaws in the tiny connections that link an AI chip to the memory placed right next to it.",
                                            "layers":  [
 
                                                       ]
                                        },
                                 "th":  {
-                                           "oneLine":  "ผลิตเครื่องที่ค้นหาตำหนิขนาดจิ๋วและตรวจว่าชิปแต่ละชั้นวางตรงกันหรือไม่",
-                                           "sells":  "เครื่องตรวจสอบสแกนเวเฟอร์ ซึ่งเป็นแผ่นบางที่ใช้ผลิตชิป เพื่อหาตำหนิ เช่น ฝุ่นที่ตกค้างหรือลายวงจรที่ขาด เครื่องมือวัดตรวจความหนาของแต่ละชั้นและดูว่าวางตรงกันหรือไม่ ส่วนซอฟต์แวร์ช่วยวิศวกรหาว่าตำหนิเกิดจากขั้นตอนใดในโรงงาน",
-                                           "buyers":  "โรงงานผลิตชิปอย่าง TSMC ผู้ผลิตหน่วยความจำ บริษัทรับบรรจุชิป และผู้ผลิตแผงวงจร [รายงานประจำปี](https://ir.kla.com/sec-filings/all-sec-filings/content/0000319201-26-000027/klac-20260630.htm)",
-                                           "money":  "รายได้ส่วนใหญ่มาจากการขายเครื่องจักร ส่วนงานบริการที่ดูแลให้เครื่องทำงานและวัดได้แม่นยำคิดเป็นราว 23% ของรายได้ในปีงบประมาณ 2026 และสร้างรายได้ซ้ำที่สม่ำเสมอ",
-                                           "ai":  "KLA ขายเครื่องตรวจสอบให้โรงงานที่ผลิตชิป AI AI เป็นแหล่งความต้องการสำคัญ เพราะชิปประมวลผลขั้นสูงและหน่วยความจำแบบซ้อนชั้นต้องตรวจหลายจุดขึ้นระหว่างการผลิต แต่ KLA ก็ขายให้ผู้ผลิตชิปทุกประเภทด้วย ตัวอย่างเช่น ก่อนนำชิปหน่วยความจำมาซ้อนกัน เครื่องของ KLA จะวัดว่าจุดเชื่อมต่อเล็ก ๆ สูงพอดีที่จะสัมผัสกันหรือไม่",
+                                           "oneLine":  "ผลิตเครื่องที่ตรวจหาตำหนิเล็กจิ๋วบนชิป ตั้งแต่ชิปยังอยู่ในสายการผลิต",
+                                           "sells":  "เครื่องตรวจสอบใช้หาตำหนิบนเวเฟอร์ ซึ่งเป็นแผ่นซิลิคอนที่ใช้ผลิตชิป เช่น ฝุ่นหรือเส้นวงจรที่ขาด ส่วนเครื่องวัดใช้ตรวจว่าลายวงจรมีขนาดถูกต้องและแต่ละชั้นวางตรงกัน KLA ยังให้บริการดูแลเครื่องที่อยู่ในโรงงาน และขายอุปกรณ์สำหรับแผงวงจรและชิปเฉพาะทางอื่น ๆ",
+                                           "buyers":  "ผู้ผลิตชิป บริษัทรับประกอบชิป และผู้ผลิตแผงวงจร โดย TSMC รายเดียวคิดเป็นกว่า 10% ของรายได้ปีงบประมาณ 2026 [Annual report](https://ir.kla.com/sec-filings/annual-reports/content/0000319201-26-000027/0000319201-26-000027.pdf#page=45)",
+                                           "money":  "รายได้ส่วนใหญ่มาจากการขายเครื่องเป็นครั้ง ๆ ส่วนสัญญาบริการดูแลเครื่องที่ติดตั้งแล้วสร้างรายได้ต่อเนื่อง คิดเป็นราวหนึ่งในห้าของรายได้",
+                                           "ai":  "KLA ขายเครื่องตรวจคุณภาพที่ใช้ในโรงงานผลิตชิป AI และหน่วยความจำสำหรับ AI โดย AI เป็นแหล่งการเติบโตสำคัญ แต่เครื่องของบริษัทก็ใช้ในโรงงานชิปทุกประเภท ตัวอย่างเช่น เครื่องของ KLA ช่วยหาตำหนิในจุดเชื่อมต่อขนาดจิ๋วที่เชื่อมชิป AI เข้ากับหน่วยความจำที่วางอยู่ติดกัน",
                                            "layers":  [
 
                                                       ]
                                        },
                                 "issues":  [
-                                               "Defined the technical term \u0027wafers\u0027 on first mention in sells for both English and Thai."
+                                               "Added a plain-language explanation of \u0027wafers\u0027 on first use in sells (both English and Thai).",
+                                               "Added a Thai transition word in ai to avoid two adjacent \u0027AI\u0027 tokens across sentences."
                                            ],
                                 "checked":  true,
                                 "by":  {
@@ -204,26 +206,26 @@
                                            "revise":  "claude-opus-5-5",
                                            "check":  "gemini-4-neon-high"
                                        },
-                                "at":  "2026-12-11T18:38:48Z"
+                                "at":  "2026-12-25T15:43:28Z"
                             },
                    "LRCX":  {
-                                "aiLevel":  "large",
+                                "aiLevel":  "part",
                                 "en":  {
-                                           "oneLine":  "Makes machines that lay down thin layers and carve tiny circuit patterns onto computer chips.",
-                                           "sells":  "Deposition machines coat silicon wafers (the thin discs that become chips) with ultra-thin layers of material, and etch machines carve material away to form circuits. About a third of sales comes from spare parts, servicing and upgrades for machines already running in factories.",
-                                           "buyers":  "Chipmakers buy the machines, including TSMC, Samsung Electronics, SK hynix and Micron. [Annual report](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm)",
-                                           "money":  "Lam makes most of its money selling machines, so sales rise and fall with how much chipmakers spend on new factories. Service and parts bring steadier, repeat income.",
-                                           "ai":  "Lam supplies the chipmakers that produce AI processors and the memory inside AI servers. AI is a big, fast-growing driver because HBM (high-bandwidth memory, made of chips stacked on top of each other) needs many extra etch and deposition steps. For example, its Syndion machines etch deep holes through silicon so stacked memory chips can be wired together from top to bottom. [Annual report](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm)",
+                                           "oneLine":  "Makes machines that build computer chips by adding very thin layers and carving tiny patterns into them.",
+                                           "sells":  "Etch machines carve tiny patterns and deep holes into the layers on a wafer (the thin silicon disc chips are built on). Deposition machines lay down those layers, and a large service business sells spare parts, upgrades and repairs for Lam machines already in factories.",
+                                           "buyers":  "Chipmakers such as Samsung, TSMC, SK hynix and Micron. About a third of sales went to customers in China in the quarter to September 2026. [Quarterly results](https://www.sec.gov/Archives/edgar/data/707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm)",
+                                           "money":  "About 70% of revenue comes from one-off sales of new machines, which rise and fall with chipmakers\u0027 spending plans. The other 30% is steadier income from parts, upgrades and service on machines already installed.",
+                                           "ai":  "Lam supplies machines to the factories that make AI chips and the memory chips that sit next to them. AI is a big driver of demand today, but Lam also sells for phones, PCs and older-style chips. For example, its Syndion machines drill deep holes through stacked memory chips (HBM, the fast memory that feeds AI chips) so wires can carry data up and down the stack. [Lam on stacked memory](https://newsroom.lamresearch.com/HBM3-memory-manufacturing-enabler-generative-AI)",
                                            "layers":  [
 
                                                       ]
                                        },
                                 "th":  {
-                                           "oneLine":  "ผลิตเครื่องจักรที่เคลือบวัสดุเป็นชั้นบาง ๆ และกัดลายวงจรขนาดจิ๋วลงบนชิปคอมพิวเตอร์",
-                                           "sells":  "เครื่อง deposition ใช้เคลือบวัสดุเป็นชั้นบางมากลงบนเวเฟอร์ (แผ่นซิลิคอนกลมที่จะถูกตัดเป็นชิป) ส่วนเครื่อง etch ใช้กัดเนื้อวัสดุออกเพื่อสร้างลายวงจร ยอดขายราวหนึ่งในสามมาจากอะไหล่ งานซ่อมบำรุง และการอัปเกรดเครื่องที่ติดตั้งอยู่ในโรงงานแล้ว",
-                                           "buyers":  "ลูกค้าคือผู้ผลิตชิป เช่น TSMC, Samsung Electronics, SK hynix และ Micron [Annual report](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm)",
-                                           "money":  "รายได้หลักมาจากการขายเครื่องจักร ยอดขายจึงขึ้นลงตามงบลงทุนสร้างโรงงานของผู้ผลิตชิป ส่วนงานบริการและอะไหล่เป็นรายได้ที่เกิดซ้ำและสม่ำเสมอกว่า",
-                                           "ai":  "Lam ขายเครื่องจักรให้ผู้ผลิตชิปที่ผลิตชิปประมวลผล AI และหน่วยความจำในเซิร์ฟเวอร์ AI ทำให้ AI เป็นแรงขับเคลื่อนยอดขายที่ใหญ่และโตเร็ว เพราะ HBM (หน่วยความจำแบนด์วิดท์สูงที่ทำจากชิปหลายชั้นวางซ้อนกัน) ต้องผ่านขั้นตอนกัดและเคลือบเพิ่มขึ้นอีกมาก ตัวอย่างเช่น เครื่อง Syndion ใช้กัดรูลึกทะลุแผ่นซิลิคอน เพื่อให้ชิปหน่วยความจำที่ซ้อนกันเชื่อมต่อกันจากบนลงล่างได้ [Annual report](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm)",
+                                           "oneLine":  "ผลิตเครื่องจักรที่ใช้สร้างชิป ด้วยการเคลือบวัสดุเป็นชั้นบางมาก แล้วกัดลายเล็กจิ๋วลงไป",
+                                           "sells":  "เครื่อง etch ใช้กัดลายวงจรเล็กจิ๋วและเจาะรูลึกลงในชั้นวัสดุบนเวเฟอร์ (แผ่นซิลิคอนบางที่ใช้สร้างชิป) ส่วนเครื่อง deposition ใช้เคลือบชั้นวัสดุเหล่านั้น นอกจากนี้บริษัทยังมีธุรกิจบริการขนาดใหญ่ ขายอะไหล่ ชุดอัปเกรด และงานซ่อมบำรุงให้เครื่อง Lam ที่ติดตั้งอยู่ในโรงงานแล้ว",
+                                           "buyers":  "ผู้ผลิตชิปอย่าง Samsung, TSMC, SK hynix และ Micron โดยในไตรมาสที่สิ้นสุดเดือนกันยายน 2026 ยอดขายราวหนึ่งในสามมาจากลูกค้าในจีน [ผลประกอบการรายไตรมาส](https://www.sec.gov/Archives/edgar/data/707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm)",
+                                           "money":  "รายได้ราว 70% มาจากการขายเครื่องจักรใหม่แบบครั้งเดียว ซึ่งขึ้นลงตามแผนลงทุนของผู้ผลิตชิป อีก 30% เป็นรายได้ที่สม่ำเสมอกว่า จากอะไหล่ การอัปเกรด และบริการดูแลเครื่องที่ติดตั้งไปแล้ว",
+                                           "ai":  "Lam ขายเครื่องจักรให้โรงงานที่ผลิตชิป AI และชิปหน่วยความจำที่ทำงานคู่กัน ปัจจุบัน AI เป็นแรงหนุนสำคัญของความต้องการ แต่บริษัทยังขายให้การผลิตชิปสำหรับมือถือ คอมพิวเตอร์ และชิปรุ่นเก่าด้วย ตัวอย่างเช่น เครื่อง Syndion ใช้เจาะรูลึกทะลุชิปหน่วยความจำที่ซ้อนกันหลายชั้น (HBM หน่วยความจำความเร็วสูงที่ป้อนข้อมูลให้ชิป AI) เพื่อให้สายไฟส่งข้อมูลขึ้นลงระหว่างชั้นได้ [Lam กับหน่วยความจำแบบซ้อนชั้น](https://newsroom.lamresearch.com/HBM3-memory-manufacturing-enabler-generative-AI)",
                                            "layers":  [
 
                                                       ]
@@ -237,32 +239,32 @@
                                            "revise":  "claude-opus-5-5",
                                            "check":  "gemini-4-neon-high"
                                        },
-                                "at":  "2026-12-11T18:51:46Z"
+                                "at":  "2026-12-25T15:52:39Z"
                             },
                    "MKSI":  {
                                 "aiLevel":  "part",
                                 "en":  {
                                            "oneLine":  "Makes key parts inside chipmaking machines, plus lasers and chemicals used to build circuit boards.",
-                                           "sells":  "Its biggest business (about 45% of sales) makes power supplies, gas-flow controls and vacuum gauges that keep conditions exact inside chipmaking machines. It also sells lasers that drill tiny holes in circuit boards and chemicals that coat them with metal, plus lasers, optics and sensors for other industries. [Q3 2026 results](https://www.sec.gov/Archives/edgar/data/1049502/000119312526447410/mksi-ex99_1.htm)",
-                                           "buyers":  "Chip-equipment makers such as Applied Materials and Lam Research, circuit-board and chip-packaging factories, and industrial, medical and research customers.",
-                                           "money":  "Machines and parts are sold order by order, so sales swing with chip-industry spending. Chemicals bring steady repeat sales because factories use them up in production.",
-                                           "ai":  "MKS sits one step back in the chain: it supplies parts to the companies that build chipmaking machines, and tools and chemicals to circuit-board makers. Management expects AI to be about a quarter of its electronics and packaging sales in 2026, which is still a small slice of total sales, though AI also lifts demand for its chip-machine parts. For example, its lasers drill the holes that link the many layers of circuit boards used in AI servers. [Q3 2026 call](https://www.fool.com/earnings/call-transcripts/2026/11/05/mks-mksi-q3-2026-earnings-call-transcript/)",
+                                           "sells":  "Semiconductor parts (about 45% of sales) control power, gas flow and vacuum inside chipmaking machines. Electronics and packaging (about 30%) means lasers that drill tiny holes in circuit boards plus chemicals that coat them with metal; the rest goes to factories, labs and other industries. [Q3 2026 results](https://www.sec.gov/Archives/edgar/data/0001049502/000119312526447410/mksi-ex99_1.htm)",
+                                           "buyers":  "Makers of chipmaking machines such as Applied Materials and Lam Research, circuit board and chip packaging factories, and other industrial companies.",
+                                           "money":  "Machines and parts are mostly one-off sales that follow the ups and downs of chip spending. Chemicals that factories use up, plus repairs and service, bring repeat sales.",
+                                           "ai":  "MKS is a supplier to the suppliers: its parts go into the machines that make AI chips, and its chemicals help build the circuit boards in AI servers. AI is a growing share of orders, but MKS also serves phones, cars and general industry. For example, sales of its semiconductor parts rose 54% from a year earlier in the third quarter of 2026, as AI drove chip factory spending. [Q3 2026 results](https://www.sec.gov/Archives/edgar/data/0001049502/000119312526447410/mksi-ex99_1.htm)",
                                            "layers":  [
 
                                                       ]
                                        },
                                 "th":  {
                                            "oneLine":  "ผลิตชิ้นส่วนสำคัญภายในเครื่องจักรผลิตชิป รวมถึงเลเซอร์และสารเคมีที่ใช้ทำแผงวงจร",
-                                           "sells":  "ธุรกิจที่ใหญ่ที่สุด (ราว 45% ของยอดขาย) ผลิตชุดจ่ายไฟ อุปกรณ์ควบคุมการไหลของก๊าซ และเครื่องวัดสุญญากาศ ที่ช่วยคุมสภาวะภายในเครื่องผลิตชิปให้แม่นยำ บริษัทยังขายเลเซอร์สำหรับเจาะรูเล็ก ๆ บนแผงวงจร และสารเคมีสำหรับชุบโลหะลงบนแผงวงจร รวมถึงเลเซอร์ อุปกรณ์ด้านแสง และเซนเซอร์ให้อุตสาหกรรมอื่น [Q3 2026 results](https://www.sec.gov/Archives/edgar/data/1049502/000119312526447410/mksi-ex99_1.htm)",
-                                           "buyers":  "ลูกค้าได้แก่ผู้ผลิตเครื่องจักรสำหรับโรงงานชิป เช่น Applied Materials และ Lam Research โรงงานผลิตแผงวงจรและโรงงานประกอบชิป รวมถึงลูกค้าด้านอุตสาหกรรม การแพทย์ และงานวิจัย",
-                                           "money":  "เครื่องจักรและชิ้นส่วนขายตามคำสั่งซื้อแต่ละครั้ง ยอดขายจึงแกว่งตามการลงทุนของอุตสาหกรรมชิป ส่วนสารเคมีสร้างยอดขายซ้ำที่สม่ำเสมอ เพราะโรงงานใช้หมดไประหว่างการผลิต",
-                                           "ai":  "MKS อยู่ถัดออกมาหนึ่งขั้นในห่วงโซ่ คือขายชิ้นส่วนให้บริษัทที่สร้างเครื่องจักรผลิตชิป และขายเครื่องมือกับสารเคมีให้ผู้ผลิตแผงวงจร ผู้บริหารคาดว่า AI จะคิดเป็นราวหนึ่งในสี่ของยอดขายกลุ่มอิเล็กทรอนิกส์และแพ็กเกจจิงในปี 2026 ซึ่งยังเป็นสัดส่วนเล็กเมื่อเทียบกับยอดขายทั้งหมด แต่ AI ก็ช่วยดันความต้องการชิ้นส่วนเครื่องผลิตชิปด้วย ตัวอย่างเช่น เลเซอร์ของบริษัทใช้เจาะรูเชื่อมชั้นต่าง ๆ ของแผงวงจรในเซิร์ฟเวอร์ AI [Q3 2026 call](https://www.fool.com/earnings/call-transcripts/2026/11/05/mks-mksi-q3-2026-earnings-call-transcript/)",
+                                           "sells":  "กลุ่มชิ้นส่วนเซมิคอนดักเตอร์ (ราว 45% ของยอดขาย) ใช้ควบคุมกำลังไฟ การไหลของก๊าซ และสุญญากาศภายในเครื่องผลิตชิป กลุ่มอิเล็กทรอนิกส์และบรรจุภัณฑ์ชิป (ราว 30%) คือเลเซอร์เจาะรูเล็กจิ๋วบนแผงวงจรและสารเคมีชุบโลหะ ที่เหลือขายให้โรงงาน ห้องแล็บ และอุตสาหกรรมอื่น [ผลประกอบการไตรมาส 3 ปี 2026](https://www.sec.gov/Archives/edgar/data/0001049502/000119312526447410/mksi-ex99_1.htm)",
+                                           "buyers":  "ผู้ผลิตเครื่องจักรผลิตชิปอย่าง Applied Materials และ Lam Research โรงงานผลิตแผงวงจรและประกอบชิป รวมถึงบริษัทอุตสาหกรรมอื่น ๆ",
+                                           "money":  "เครื่องจักรและชิ้นส่วนส่วนใหญ่เป็นการขายครั้งเดียว ยอดขายจึงขึ้นลงตามวัฏจักรการลงทุนในอุตสาหกรรมชิป ส่วนสารเคมีที่โรงงานใช้แล้วหมดไป รวมถึงงานซ่อมและบริการ สร้างรายได้ซ้ำจากลูกค้าเดิม",
+                                           "ai":  "MKS เป็นผู้ป้อนชิ้นส่วนให้ผู้ผลิตเครื่องจักรอีกทอดหนึ่ง ชิ้นส่วนของบริษัทอยู่ในเครื่องที่ผลิตชิป AI และสารเคมีช่วยผลิตแผงวงจรในเซิร์ฟเวอร์ AI สัดส่วนคำสั่งซื้อจาก AI กำลังเพิ่มขึ้น แต่บริษัทยังขายให้ธุรกิจมือถือ รถยนต์ และอุตสาหกรรมทั่วไปด้วย ตัวอย่างเช่น ในไตรมาส 3 ปี 2026 ยอดขายชิ้นส่วนเซมิคอนดักเตอร์เพิ่มขึ้น 54% จากปีก่อน ตามการลงทุนของโรงงานชิปที่มี AI เป็นแรงขับ [ผลประกอบการไตรมาส 3 ปี 2026](https://www.sec.gov/Archives/edgar/data/0001049502/000119312526447410/mksi-ex99_1.htm)",
                                            "layers":  [
 
                                                       ]
                                        },
                                 "issues":  [
-                                               "Removed leading zeros from the SEC EDGAR CIK in the Q3 2026 results URL so the link resolves instead of returning a 404."
+
                                            ],
                                 "checked":  true,
                                 "by":  {
@@ -270,26 +272,26 @@
                                            "revise":  "claude-opus-5-5",
                                            "check":  "gemini-4-neon-high"
                                        },
-                                "at":  "2026-12-11T18:51:46Z"
+                                "at":  "2026-12-25T15:52:39Z"
                             },
                    "ONTO":  {
                                 "aiLevel":  "large",
                                 "en":  {
-                                           "oneLine":  "Makes machines that find flaws and measure tiny features on chips while factories make and package them.",
-                                           "sells":  "Inspection machines scan wafers for defects, and metrology (precision measuring) tools check that chip features have the right size and shape. It also sells lithography machines that print wiring patterns onto chip packages, the bases that hold and connect chips.",
-                                           "buyers":  "Chipmakers such as TSMC and Samsung Electronics, plus companies that package and assemble chips for others. [Annual report](https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm)",
-                                           "money":  "Most revenue comes from one-off machine sales, so results depend on when factories place big orders. Spare parts and service contracts bring repeat income.",
-                                           "ai":  "Onto sells to the factories that make and package AI chips. AI is a big driver because advanced packaging, which places processors and stacked memory side by side in one package, creates many more tiny connections to check. For example, its Dragonfly G5 measures the height of microbumps, tiny metal dots that join stacked chips, so factories can catch bad contacts. [Dragonfly G5 launch](https://www.businesswire.com/news/home/20260316960698/en/)",
+                                           "oneLine":  "Makes machines that spot flaws and measure tiny details while chips are made and joined together.",
+                                           "sells":  "Inspection machines look for flaws on chips, and measuring machines check that tiny features are the right size and shape. It also sells machines that print wiring patterns for joining chips together, and software that helps factories find which step caused a flaw.",
+                                           "buyers":  "Chipmakers such as TSMC and Samsung Electronics, plus companies that assemble chips into finished packages. [Annual report](https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm)",
+                                           "money":  "About 84% of 2025 sales came from one-off sales of machines and software, and the rest from parts and service. Three customers made up nearly half of 2025 sales, so a few big buyers matter a lot.",
+                                           "ai":  "Onto checks chips at the stage where an AI processor is joined to HBM (stacks of fast memory chips) in one package, a step that needs many more checks. AI is a big and growing source of its sales. For example, a large HBM maker agreed in 2026 to buy Dragonfly machines, worth an estimated $240 million or more, to inspect chips and measure the tiny metal bumps that join memory layers. [Purchase agreement](https://www.sec.gov/Archives/edgar/data/704532/000119312526059380/onto-ex99_1.htm)",
                                            "layers":  [
 
                                                       ]
                                        },
                                 "th":  {
-                                           "oneLine":  "ผลิตเครื่องตรวจหาตำหนิและวัดส่วนประกอบขนาดจิ๋วบนชิป ระหว่างที่โรงงานผลิตและประกอบชิป",
-                                           "sells":  "เครื่องตรวจสอบใช้สแกนหาตำหนิบนเวเฟอร์ ส่วนเครื่องมือ metrology (การวัดความละเอียดสูง) ใช้ตรวจว่าลวดลายบนชิปมีขนาดและรูปร่างตรงตามแบบ บริษัทยังขายเครื่อง lithography ที่พิมพ์ลายสายไฟลงบนแพ็กเกจชิป ซึ่งเป็นฐานที่รองรับและเชื่อมต่อชิป",
-                                           "buyers":  "ลูกค้าคือผู้ผลิตชิป เช่น TSMC และ Samsung Electronics รวมถึงบริษัทที่รับจ้างประกอบและบรรจุชิป [Annual report](https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm)",
-                                           "money":  "รายได้ส่วนใหญ่มาจากการขายเครื่องจักรเป็นครั้ง ๆ ผลประกอบการจึงขึ้นอยู่กับจังหวะที่โรงงานสั่งซื้อล็อตใหญ่ ส่วนอะไหล่และสัญญาบริการเป็นรายได้ที่เกิดซ้ำ",
-                                           "ai":  "Onto ขายเครื่องให้โรงงานที่ผลิตและประกอบชิป AI ทำให้ AI เป็นแรงขับเคลื่อนสำคัญ เพราะ advanced packaging หรือการวางชิปประมวลผลกับหน่วยความจำแบบซ้อนชั้นไว้ข้างกันในแพ็กเกจเดียว ทำให้มีจุดเชื่อมต่อจิ๋วที่ต้องตรวจมากขึ้นมาก ตัวอย่างเช่น เครื่อง Dragonfly G5 วัดความสูงของ microbump หรือปุ่มโลหะจิ๋วที่เชื่อมชิปแต่ละชั้น โรงงานจึงจับจุดเชื่อมที่เสียได้ [Dragonfly G5 launch](https://www.businesswire.com/news/home/20260316960698/en/)",
+                                           "oneLine":  "ผลิตเครื่องที่ตรวจหาตำหนิและวัดรายละเอียดเล็กจิ๋ว ระหว่างการผลิตชิปและการประกอบชิปเข้าด้วยกัน",
+                                           "sells":  "เครื่องตรวจสอบใช้หาตำหนิบนชิป ส่วนเครื่องวัดใช้ตรวจว่าโครงสร้างเล็กจิ๋วบนชิปมีขนาดและรูปร่างตรงตามแบบ บริษัทยังขายเครื่องพิมพ์ลายวงจรสำหรับเชื่อมชิปเข้าด้วยกัน และซอฟต์แวร์ที่ช่วยโรงงานสืบหาว่าตำหนิเกิดจากขั้นตอนไหน",
+                                           "buyers":  "ผู้ผลิตชิปอย่าง TSMC และ Samsung Electronics รวมถึงบริษัทที่รับประกอบชิปให้เป็นชิ้นงานสำเร็จ [รายงานประจำปี](https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm)",
+                                           "money":  "ยอดขายปี 2025 ราว 84% มาจากการขายเครื่องจักรและซอฟต์แวร์แบบครั้งเดียว ที่เหลือมาจากอะไหล่และบริการ ลูกค้าเพียงสามรายคิดเป็นเกือบครึ่งของยอดขายปี 2025 ลูกค้ารายใหญ่ไม่กี่รายจึงมีผลต่อบริษัทมาก",
+                                           "ai":  "Onto ตรวจชิปในขั้นตอนที่นำชิปประมวลผล AI มาประกอบรวมกับ HBM (ชิปหน่วยความจำความเร็วสูงที่ซ้อนกันหลายชั้น) ในชิ้นงานเดียว ซึ่งต้องตรวจสอบมากขึ้นหลายเท่า AI จึงเป็นแหล่งรายได้ขนาดใหญ่ที่กำลังเติบโต ตัวอย่างเช่น ในปี 2026 ผู้ผลิต HBM รายใหญ่รายหนึ่งตกลงซื้อเครื่อง Dragonfly มูลค่าประเมินกว่า 240 ล้านดอลลาร์ เพื่อตรวจชิปและวัดปุ่มโลหะเล็กจิ๋วที่เชื่อมหน่วยความจำแต่ละชั้น [ข้อตกลงจัดซื้อ](https://www.sec.gov/Archives/edgar/data/704532/000119312526059380/onto-ex99_1.htm)",
                                            "layers":  [
 
                                                       ]
@@ -303,32 +305,34 @@
                                            "revise":  "claude-opus-5-5",
                                            "check":  "gemini-4-neon-high"
                                        },
-                                "at":  "2026-12-11T18:51:46Z"
+                                "at":  "2026-12-25T15:52:39Z"
                             },
                    "TER":  {
                                "aiLevel":  "large",
                                "en":  {
-                                          "oneLine":  "Makes machines that check chips work before they ship, plus robots for factories.",
-                                          "sells":  "Chip testers send electrical signals through processors and memory chips to check that they work; this made up about four-fifths of sales in Q3 2026. It also sells testers for products such as wireless devices, circuit boards and military electronics, plus Universal Robots arms that work beside people and MiR mobile robots that move goods. [Q3 2026 results](https://investors.teradyne.com/news-events/press-releases/detail/455/teradyne-reports-third-quarter-2026-results)",
-                                          "buyers":  "Chip designers, chipmakers and contract firms that test chips for them buy the testers; factories and warehouses buy the robots.",
-                                          "money":  "Most money comes from one-off equipment sales, plus service and parts. Sales are concentrated: its five largest direct customers made up 44% of 2025 revenue, and one of them alone 19%. [Annual report](https://www.sec.gov/Archives/edgar/data/97210/000119312526059002/ter-20251231.htm)",
-                                          "ai":  "Teradyne sits near the end of chipmaking, testing AI processors and HBM (high-bandwidth memory, made of stacked chips) before they go into AI servers. AI is now its main growth driver: in Q3 2026 it reported record memory-test revenue and said demand came from across the AI chain. It also tests the high-speed links that connect AI servers. [Q3 2026 results](https://investors.teradyne.com/news-events/press-releases/detail/455/teradyne-reports-third-quarter-2026-results)",
+                                          "oneLine":  "Makes machines that test chips before they ship, plus robots that work alongside people.",
+                                          "sells":  "Chip and storage testers (about 82% of Q3 2026 sales) check that processors, memory chips and hard drives work before they ship. Product testers check electronics such as circuit boards, wireless devices and optical links, and its Universal Robots and MiR brands make robot arms and robots that move goods in factories. [Q3 2026 results](https://investors.teradyne.com/news-events/press-releases/detail/455/teradyne-reports-third-quarter-2026-results)",
+                                          "buyers":  "Chipmakers, chip designers and companies that test chips under contract buy its chip testers; electronics factories and warehouses buy its other machines. [Annual report](https://investors.teradyne.com/sec-filings/all-sec-filings/content/0001193125-26-059002/ter-20251231.htm)",
+                                          "money":  "Most revenue comes from one-off machine sales, plus parts and service. Sales swing with chipmakers\u0027 spending: third-quarter 2026 revenue was about $1.3 billion, up from about $0.77 billion a year earlier.",
+                                          "ai":  "Teradyne\u0027s testers check AI processors, the fast memory (HBM) that feeds them, and the high-speed links between them before they go into AI servers. AI is now the main driver of its growth. In the third quarter of 2026, the company said record memory-test sales were driven by AI demand.",
                                           "layers":  [
 
                                                      ]
                                       },
                                "th":  {
-                                          "oneLine":  "ผลิตเครื่องตรวจว่าชิปทำงานได้ก่อนส่งมอบ และผลิตหุ่นยนต์สำหรับโรงงาน",
-                                          "sells":  "เครื่องทดสอบชิปจะส่งสัญญาณไฟฟ้าผ่านชิปประมวลผลและชิปหน่วยความจำเพื่อตรวจว่าทำงานได้ ธุรกิจนี้คิดเป็นราวสี่ในห้าของยอดขายในไตรมาส 3 ปี 2026 บริษัทยังขายเครื่องทดสอบผลิตภัณฑ์ต่าง ๆ เช่น อุปกรณ์ไร้สาย แผงวงจร และอุปกรณ์อิเล็กทรอนิกส์ทางทหาร รวมถึงแขนกล Universal Robots ที่ทำงานข้างคน และหุ่นยนต์เคลื่อนที่ MiR สำหรับขนย้ายสินค้า [Q3 2026 results](https://investors.teradyne.com/news-events/press-releases/detail/455/teradyne-reports-third-quarter-2026-results)",
-                                          "buyers":  "ผู้ออกแบบชิป ผู้ผลิตชิป และบริษัทรับจ้างทดสอบชิปเป็นผู้ซื้อเครื่องทดสอบ ส่วนโรงงานและคลังสินค้าเป็นผู้ซื้อหุ่นยนต์",
-                                          "money":  "รายได้หลักมาจากการขายอุปกรณ์เป็นครั้ง ๆ เสริมด้วยงานบริการและอะไหล่ ยอดขายกระจุกตัวสูง โดยลูกค้าที่ซื้อตรงรายใหญ่ห้ารายคิดเป็น 44% ของรายได้ปี 2025 และรายใหญ่สุดรายเดียวคิดเป็น 19% [Annual report](https://www.sec.gov/Archives/edgar/data/97210/000119312526059002/ter-20251231.htm)",
-                                          "ai":  "Teradyne อยู่ช่วงท้ายของการผลิตชิป ทำหน้าที่ทดสอบชิปประมวลผล AI และ HBM (หน่วยความจำแบนด์วิดท์สูงที่ทำจากชิปซ้อนกันหลายชั้น) ก่อนนำไปใส่ในเซิร์ฟเวอร์ AI ปัจจุบัน AI เป็นแรงขับเคลื่อนการเติบโตหลัก โดยไตรมาส 3 ปี 2026 บริษัทมีรายได้จากการทดสอบหน่วยความจำสูงเป็นประวัติการณ์ และระบุว่าความต้องการมาจากทั่วทั้งห่วงโซ่ AI บริษัทยังทดสอบระบบเชื่อมต่อความเร็วสูงที่ใช้ต่อเซิร์ฟเวอร์ AI เข้าด้วยกันด้วย [Q3 2026 results](https://investors.teradyne.com/news-events/press-releases/detail/455/teradyne-reports-third-quarter-2026-results)",
+                                          "oneLine":  "ผลิตเครื่องทดสอบชิปก่อนส่งมอบ และหุ่นยนต์ที่ทำงานร่วมกับคน",
+                                          "sells":  "เครื่องทดสอบชิปและอุปกรณ์จัดเก็บข้อมูล (ราว 82% ของยอดขายไตรมาส 3 ปี 2026) ใช้ตรวจว่าชิปประมวลผล ชิปหน่วยความจำ และฮาร์ดดิสก์ทำงานได้ก่อนส่งมอบ เครื่องทดสอบผลิตภัณฑ์ใช้ตรวจอุปกรณ์อิเล็กทรอนิกส์อย่างแผงวงจร อุปกรณ์ไร้สาย และอุปกรณ์เชื่อมต่อด้วยแสง ส่วนแบรนด์ Universal Robots และ MiR ผลิตแขนกลและหุ่นยนต์ขนของในโรงงาน [ผลประกอบการไตรมาส 3 ปี 2026](https://investors.teradyne.com/news-events/press-releases/detail/455/teradyne-reports-third-quarter-2026-results)",
+                                          "buyers":  "ผู้ผลิตชิป บริษัทออกแบบชิป และบริษัทรับจ้างทดสอบชิปเป็นผู้ซื้อเครื่องทดสอบชิป ส่วนโรงงานอิเล็กทรอนิกส์และคลังสินค้าซื้อเครื่องกลุ่มอื่น [รายงานประจำปี](https://investors.teradyne.com/sec-filings/all-sec-filings/content/0001193125-26-059002/ter-20251231.htm)",
+                                          "money":  "รายได้ส่วนใหญ่มาจากการขายเครื่องแบบครั้งเดียว บวกกับอะไหล่และบริการ ยอดขายจึงขึ้นลงตามการลงทุนของผู้ผลิตชิป โดยรายได้ไตรมาส 3 ปี 2026 อยู่ที่ราว 1,300 ล้านดอลลาร์ เพิ่มจากราว 770 ล้านดอลลาร์ในช่วงเดียวกันของปีก่อน",
+                                          "ai":  "เครื่องของ Teradyne ใช้ทดสอบชิปประมวลผล AI หน่วยความจำความเร็วสูง (HBM) ที่ป้อนข้อมูลให้ชิป และอุปกรณ์เชื่อมต่อความเร็วสูงระหว่างกัน ก่อนนำไปใส่ในเซิร์ฟเวอร์ AI ปัจจุบัน AI เป็นแรงขับหลักของการเติบโต ในไตรมาส 3 ปี 2026 บริษัทระบุว่ายอดขายเครื่องทดสอบหน่วยความจำที่ทำสถิติสูงสุดมาจากความต้องการด้าน AI",
                                           "layers":  [
 
                                                      ]
                                       },
                                "issues":  [
-                                              "Updated Product Test examples in sells to wireless devices, circuit boards and military electronics because hard-drive testers are reported inside Semiconductor Test."
+                                              "Moved hard-drive testing from Product Test to Semiconductor Test (chip and storage testers) and clarified that the 82% share is from Q3 2026.",
+                                              "Updated Product Test examples to circuit boards, wireless devices, and optical links to match Teradyne\u0027s current segment structure.",
+                                              "Adjusted the Thai translation of \u0027high-speed links\u0027 in the AI field so it does not restrict them to chips."
                                           ],
                                "checked":  true,
                                "by":  {
@@ -336,7 +340,7 @@
                                           "revise":  "claude-opus-5-5",
                                           "check":  "gemini-4-neon-high"
                                       },
-                               "at":  "2026-12-11T18:51:46Z"
+                               "at":  "2026-12-25T15:52:39Z"
                            }
                }
 }

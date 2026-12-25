@@ -2,85 +2,47 @@
     "ticker":  "PATH",
     "name":  "UiPath",
     "symbol":  "NYSE:PATH",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:17:59Z",
+    "generatedAt":  "2026-12-25T14:24:36Z",
     "costUsd":  null,
+    "durationSec":  64,
+    "tokens":  null,
     "stance":  "bearish",
     "thesis":  "watch",
     "indicators":  {
                        "symbol":  "NYSE:PATH",
                        "yahoo":  "PATH",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:16:13Z",
-                       "price":  9.31,
-                       "open":  9.66,
-                       "high":  9.87,
-                       "low":  9.28,
-                       "volume":  34521800,
-                       "avgVolume20":  34646495,
-                       "changePct":  -4.9,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T14:23:35Z",
+                       "price":  9.28,
+                       "open":  9.03,
+                       "high":  9.31,
+                       "low":  9,
+                       "volume":  7691500,
+                       "avgVolume20":  32474445,
+                       "changePct":  3.23,
                        "historyDays":  501,
-                       "ema50":  12.38,
-                       "ema100":  12.77,
-                       "ema200":  12.83,
+                       "ema50":  11.3,
+                       "ema100":  12.1,
+                       "ema200":  12.46,
                        "bb":  {
-                                  "upper":  13.84,
-                                  "middle":  11.63,
-                                  "lower":  9.42
+                                  "upper":  12.58,
+                                  "middle":  10.07,
+                                  "lower":  7.56
                               },
                        "macd":  {
-                                    "macd":  -0.82,
-                                    "signal":  -0.58,
-                                    "hist":  -0.23
+                                    "macd":  -0.87,
+                                    "signal":  -0.9,
+                                    "hist":  0.04
                                 },
-                       "rsi14":  25,
-                       "high52w":  18.95,
-                       "low52w":  9.2,
+                       "rsi14":  32.57,
+                       "high52w":  18.83,
+                       "low52w":  8.83,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         10.16
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         10.31
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         9.93
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         10.53
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         10.68
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         10.87
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         11.55
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         11.71
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         11.83
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         11.65
-                                     ],
                                      [
                                          "2026-07-08",
                                          11.42
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          9.31
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         9.1
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         9.2
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         9.04
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         8.97
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         8.99
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         9.12
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         9.11
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         9.05
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         8.99
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         9.28
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          10.91,
-                                          10.88,
-                                          10.85,
-                                          10.83,
-                                          10.83,
-                                          10.83,
-                                          10.86,
-                                          10.89,
-                                          10.93,
-                                          10.96,
                                           10.97,
                                           11.01,
                                           11.03,
@@ -642,103 +634,127 @@
                                           12.71,
                                           12.62,
                                           12.51,
-                                          12.38
+                                          12.38,
+                                          12.25,
+                                          12.13,
+                                          12.01,
+                                          11.89,
+                                          11.78,
+                                          11.68,
+                                          11.57,
+                                          11.48,
+                                          11.38,
+                                          11.3
                                       ]
                    },
     "en":  {
-               "caution":  "Near-term visibility is cloudy as enterprise deals stretch from 3–6 months to up to 12 months, which could keep ARR growth sluggish through early FY2028. At $9.31, the stock is in a steep downtrend with no sign of bottoming yet, and oversold RSI readings can stay depressed for weeks. Investors should watch whether Q4 FY2027 ARR actually lands near the $2.045B–$2.050B target before assuming growth has stabilized.",
+               "caution":  "Q4 FY2027 guidance of $502M–$507M implies roughly 4%–5% YoY revenue growth, well below Q3’s 12% pace and consensus near $520.6M. Management cited 6–12 month enterprise sales cycles, FX headwinds, and cautious IT budgets. With the stock just 5.1% above its $8.83 52-week low and analysts cutting targets to $9–$10, sentiment remains fragile. Late-December shareholder-law-firm investigations and CEO Daniel Dines’s 2.5M-share Rule 10b5-1 trading plan add overhang until bookings prove agentic AI can reaccelerate growth.",
                "cons":  [
-                            "Q4 FY2027 revenue guidance of $502M–$507M missed consensus of ~$520.6M, triggering a post-earnings sell-off.",
-                            "Enterprise sales cycles stretched from 3–6 months to up to 12 months as customers evaluate larger AI overhauls.",
-                            "Dollar-based net retention sits at a modest 108%, showing limited expansion within existing accounts so far.",
-                            "At least six Wall Street firms cut price targets in December 2026, including TD Cowen moving from $15 to $12."
+                            "Q4 FY2027 revenue guidance of $502M–$507M missed consensus near $520.6M, implying growth slowing to 4%–5% YoY.",
+                            "Enterprise transformation and agentic AI deals face elongated 6–12 month sales cycles and partner pricing pushback.",
+                            "Wells Fargo ($10), Mizuho ($9), and DA Davidson ($9) cut price targets in mid-December 2026.",
+                            "Shareholder-law-firm investigations and CEO Daniel Dines’s 2.5M-share 10b5-1 plan weigh on near-term sentiment."
                         ],
-               "fundamental":  "UiPath is pivoting from legacy robotic process automation (RPA) into an orchestration layer for enterprise AI agents through products like Maestro and Cartographer. In Q3 FY2027 (reported December 3, 2026), revenue rose 12% year-over-year to $461.45M (15% in constant currency) and ARR reached $1.998B, while GAAP operating income hit $79.9M—its fifth consecutive profitable quarter. Subscription services ($954.5M, 59.3%) and term licenses ($606.4M, 37.6%) made up nearly all of FY2026\u0027s $1.61B revenue. While AI appeared in 17 of Q3\u0027s top 20 deals, management\u0027s cautious Q4 outlook ($502M–$507M revenue) reflects $13M+ in incremental FX headwinds and slower closing of complex, multi-stakeholder agentic deployments.",
-               "headline":  "UiPath drops near 52-week lows as soft Q4 guidance overshadows earnings beat",
+               "fundamental":  "UiPath sells automation software spanning traditional robotic process automation (RPA) and newer AI agents that orchestrate enterprise workflows. In FY2026 (ended Jan 31, 2026), revenue rose 13% to $1.611B, led by subscription services ($954.5M, 59%), licenses ($606.4M, 38%), and professional services ($49.7M, 3%). In Q3 FY2027 (ended Oct 31, 2026), revenue grew 12% YoY to $461.4M, ARR reached $1.998B (+12% YoY), and non-GAAP operating margin expanded to 29%, delivering $80M in GAAP operating income—its fifth straight GAAP-profitable quarter. Customers spending $1M+ in ARR rose 18% to 394, with net retention at 108% and AI included in 17 of the top 20 Q3 deals. However, slower Q4 guidance ($502M–$507M) raises questions on how fast agentic AI offsets maturing legacy RPA demand against competition from foundation-model providers and hyperscalers.",
+               "headline":  "Profitable Q3 beat overshadowed by weak Q4 outlook near lows",
                "news":  [
-                            "On December 3, 2026, UiPath reported Q3 FY2027 revenue of $461.45M (+12% YoY) and non-GAAP EPS of $0.21, beating consensus estimates, but shares fell roughly 9% after Q4 revenue guidance ($502M–$507M) missed Wall Street\u0027s ~$520.6M view.",
-                            "On December 2, 2026, UiPath launched Automation Suite 2.2610, bringing its full agentic AI stack—including Maestro Orchestrate, Context Grounding, and AI Trust Layer—to self-hosted and air-gapped enterprise environments.",
-                            "Following the December 3 earnings release, roughly six Wall Street firms lowered their price targets on PATH, including TD Cowen cutting to $12 from $15 while keeping a Hold rating on near-term growth concerns."
+                            "On Dec 3, 2026, UiPath beat Q3 FY2027 estimates with $461.4M revenue (+12% YoY) and $0.21 non-GAAP EPS, but Q4 revenue guidance of $502M–$507M missed consensus near $520.6M; shares fell about 8.5% on Dec 4.",
+                            "On Dec 2, 2026, UiPath released Automation Suite 2.2610, extending self-hosted agentic AI orchestration across GKE, Rancher, and Linux deployments.",
+                            "On Dec 8, 2026, UiPath announced a partnership with S3NS (a Thales and Google Cloud joint venture) to run governed AI agents on France’s SecNumCloud-qualified sovereign cloud.",
+                            "In mid-December 2026, Wells Fargo cut its price target to $10, while Mizuho and DA Davidson trimmed theirs to $9 amid slow reacceleration and AI pricing friction.",
+                            "On Dec 3, 2026, an SEC Form 8-K disclosed CEO Daniel Dines’s Rule 10b5-1 plan for up to 2.5M shares, followed by a Dec 18 transfer of 2.5M converted Class B shares into a trading vehicle.",
+                            "In late December 2026, shareholder rights law firms including Pomerantz LLP announced investigations into UiPath’s enterprise pipeline disclosures following the guidance drop."
                         ],
-               "opportunity":  "UiPath\u0027s cash-rich balance sheet ($1.406B) and consistent GAAP profitability give it ample runway to fund its shift from RPA to agentic orchestration. If Maestro, Cartographer, and the December 2026 self-hosted Automation Suite 2.2610 convert today\u0027s longer 12-month enterprise pilots into recurring multi-year contracts, ARR growth could re-accelerate from the current 12% pace. Its entrenched footprint in regulated industries offers a credible bridge into enterprise AI workflows.",
-               "opportunityCheck":  "The page\u0027s overall AI-opportunity profile is mostly fair—especially its cautious view on bottleneck and pricing power, given customer pushback on AI token costs and fierce competition from hyperscalers. However, I would nudge AI revenue exposure slightly lower, since most revenue still comes from core RPA licenses and subscriptions while agentic AI deals face 12-month sales cycles. I would also trim market position modestly until Maestro and Cartographer lift net retention above 108% against Microsoft and foundation-model agents.",
+               "opportunity":  "UiPath enters FY2028 with a debt-free balance sheet holding $1.406B in cash and marketable securities, an 83% GAAP gross margin, and five consecutive GAAP-profitable quarters. Its installed base of 394 customers at $1M+ ARR (+18% YoY) gives it a direct path to upsell agentic orchestration—already present in 17 of its top 20 Q3 deals. New sovereign-cloud offerings with S3NS and self-hosted Automation Suite 2.2610 open regulated European and enterprise markets that public AI labs struggle to serve directly.",
+               "opportunityCheck":  "The page’s AI-opportunity sub-scores are broadly sensible for a legacy automation vendor pivoting into agentic AI, but I would nudge exposure slightly lower. Although AI appeared in 17 of UiPath’s top 20 Q3 FY2027 deals, revenue is still dominated by core RPA subscriptions and licenses, and Q4 guidance implies deceleration to 4%–5% YoY growth. Keeping position and bottleneck modest fits the reality of stiff competition from foundation-model providers, partner pushback on AI pricing, and 6–12 month sales cycles. Optionality remains reasonable thanks to sovereign-cloud and self-hosted enterprise deployments.",
                "pros":  [
-                            "Q3 FY2027 revenue ($461.45M) and non-GAAP EPS ($0.21) beat Wall Street estimates on December 3, 2026.",
-                            "Posted its fifth straight quarter of GAAP profitability ($79.9M operating income) with $1.406B in cash and securities.",
-                            "AI capabilities were included in 17 of the top 20 Q3 deals, led by Maestro orchestration and Cartographer.",
-                            "Automation Suite 2.2610 (launched December 2, 2026) opens self-hosted agentic AI to regulated enterprises."
+                            "Q3 FY2027 revenue rose 12% YoY to $461.4M, beating estimates with $0.21 non-GAAP EPS.",
+                            "Fifth straight GAAP-profitable quarter with $80M GAAP operating income and 29% non-GAAP operating margin.",
+                            "Large $1M+ ARR customers grew 18% YoY to 394, with AI embedded in 17 of the top 20 deals.",
+                            "Debt-free balance sheet with $1.406B in cash and marketable securities plus $47M Q3 free cash flow."
                         ],
                "risks":  [
-                             "Native AI agents from Microsoft, ServiceNow, and foundation-model providers could erode UiPath\u0027s enterprise orchestration moat.",
-                             "Prolonged 12-month enterprise sales cycles may delay agentic AI revenue conversion and pressure FY2028 ARR growth.",
-                             "Foreign exchange headwinds ($13M+ incremental impact cited for Q4 FY2027) and tighter IT budgets could weigh on reported growth.",
-                             "A break below the $9.20 52-week low could trigger further technical selling with little nearby chart support."
+                             "Decelerating growth if Q4 FY2027 guidance of 4%–5% YoY extends into FY2028.",
+                             "Direct encroachment from foundation-model providers and hyperscaler agent platforms.",
+                             "Prolonged 6–12 month enterprise sales cycles and pushback on AI pricing models.",
+                             "Foreign exchange headwinds and tighter enterprise software budgets.",
+                             "Overhang from law-firm investigations and insider 10b5-1 share sales."
                          ],
-               "summary":  "UiPath (PATH) fell 4.9% on December 10, 2026 to $9.31, hovering just above its $9.20 52-week low after Q4 FY2027 revenue guidance ($502M–$507M) missed consensus on December 3. Although Q3 revenue ($461.45M) and EPS ($0.21) beat estimates and AI featured in 17 of its top 20 deals, management flagged 12-month enterprise sales cycles and $13M+ in FX headwinds. Technically bearish and deeply oversold, the long-term enterprise moat moves to \"watch\" until agentic AI re-accelerates ARR.",
-               "technical":  "PATH is in a clear bearish downtrend. At $9.31 on December 10, 2026, the stock trades well below its exponential moving averages (EMA 50 at $12.38, EMA 100 at $12.77, and EMA 200 at $12.83—trend lines that weight recent prices), with the averages stacked in bearish order. Momentum confirms the weakness: MACD (12/26/9, a trend-following momentum gauge) sits at -0.82 below its -0.58 signal line, leaving a negative -0.23 histogram. Meanwhile, RSI 14 (a 0–100 momentum gauge where under 30 is oversold) has dropped to 25, signaling stretched short-term selling. Price closed below its lower Bollinger Band ($9.42; middle $11.63, upper $13.84—a 20-day volatility envelope), underscoring heavy downside extension. Shares sit near the bottom of their $9.20–$18.95 52-week range on steady volume of 34.52M versus the 34.65M 20-day average. Immediate support is $9.20; resistance stands at $9.42, $11.63, and the $12.38–$12.83 EMA cluster."
+               "summary":  "UiPath (NYSE:PATH) closed at $9.28 on Dec 24, 2026, up 3.23% on light holiday-week volume, but remains in a clear downtrend just 5.1% above its $8.83 52-week low. Despite beating Q3 FY2027 estimates on Dec 3 with $461.4M revenue (+12% YoY) and $80M GAAP operating income, Q4 revenue guidance of $502M–$507M missed consensus near $520.6M due to 6–12 month enterprise sales cycles and FX headwinds. Strong margins and $1.406B cash keep the moat intact on watch, while Wall Street waits for agentic AI to reaccelerate growth.",
+               "technical":  "As of Dec 24, 2026, PATH’s technical posture is bearish across all major timeframes. At $9.28, the share price sits below a bearishly stacked set of exponential moving averages—EMA 50 ($11.30), EMA 100 ($12.10), and EMA 200 ($12.46)—roughly 18% to 26% under key trend lines, leaving $10.07–$11.30 as heavy overhead resistance. Momentum gauges show exhaustion rather than reversal: RSI 14 (a 0–100 momentum gauge; under 30 is oversold) sits at 32.57, just above oversold territory, while MACD 12/26/9 (a trend-momentum spread) remains deeply negative at -0.87 versus a -0.90 signal line, though the tiny +0.04 histogram signals slowing downward pace. Within the Bollinger Bands 20/2 (a volatility envelope around the 20-day mean), $9.28 trades below the $10.07 middle band and above the $7.56 lower band, about 34% up from the floor. In the 52-week range ($8.83–$18.83), the stock sits near the bottom 5%, making $8.83 critical near-term support. Crucially, the +3.23% bounce occurred on just 7.69M shares versus the 32.47M 20-day average—weak holiday-week volume that does not confirm institutional buying."
            },
     "th":  {
-               "caution":  "ภาพรวมระยะสั้นยังขาดความชัดเจนเนื่องจากวงจรการขายระดับองค์กรยืดจาก 3–6 เดือนเป็นสูงสุด 12 เดือน ซึ่งอาจกดดันการเติบโตของ ARR ต่อเนื่องถึงต้นปีงบประมาณ FY2028 ราคาที่ $9.31 ยังอยู่ในขาลงชัดเจนและยังไม่มีสัญญาณสร้างฐาน โดยค่า RSI ที่ oversold อาจค้างอยู่ในโซนต่ำได้หลายสัปดาห์ นักลงทุนควรติดตามว่า ARR ไตรมาส 4 FY2027 จะทำได้ตามเป้า $2.045B–$2.050B หรือไม่ก่อนประเมินว่าธุรกิจเริ่มทรงตัว",
+               "caution":  "กรอบคาดการณ์รายได้ Q4 FY2027 ที่ $502M–$507M สื่อถึงอัตราการเติบโตเพียง 4%–5% YoY ชะลอลงชัดเจนจาก 12% ในไตรมาส 3 และต่ำกว่าตลาดคาดราว $520.6M โดยผู้บริหารชี้ถึงรอบการขายระดับองค์กรที่ยาวนานขึ้นเป็น 6–12 เดือน แรงกดดันอัตราแลกเปลี่ยน และงบไอทีที่ระมัดระวัง ขณะที่ราคาหุ้นอยู่เหนือจุดต่ำสุดรอบ 52 สัปดาห์ ($8.83) เพียง 5.1% และนักวิเคราะห์หลายแห่งหั่นราคาเป้าหมายลงมาที่ $9–$10 นอกจากนี้ ข่าวการตรวจสอบจากสำนักงานกฎหมายผู้ถือหุ้นและแผนขายหุ้น Rule 10b5-1 ของซีอีโอ Daniel Dines จำนวน 2.5 ล้านหุ้น ยังกดดันบรรยากาศจนกว่ายอดจองจะพิสูจน์ได้ว่า Agentic AI ดันการเติบโตกลับมาเร่งตัวได้จริง",
                "cons":  [
-                            "คาดการณ์รายได้ Q4 FY2027 ที่ $502M–$507M ต่ำกว่าที่ตลาดคาดราว $520.6M จนกดดันแรงขายหลังงบออก",
-                            "วงจรการขายระดับองค์กรยืดจาก 3–6 เดือนเป็นสูงสุด 12 เดือน เพราะลูกค้าพิจารณาโครงการปรับระบบด้วย AI ที่มีขนาดใหญ่ขึ้น",
-                            "อัตราการรักษาลูกค้าเดิม (Dollar-based net retention) อยู่ที่ 108% ซึ่งยังสะท้อนการขยายยอดใช้จ่ายที่ไม่แรงนัก",
-                            "นักวิเคราะห์อย่างน้อย 6 แห่งปรับลดราคาเป้าหมายในเดือนธันวาคม 2026 รวมถึง TD Cowen ที่ลดจาก $15 เหลือ $12"
+                            "คาดการณ์รายได้ Q4 FY2027 ที่ $502M–$507M ต่ำกว่าคาดราว $520.6M สื่อถึงการเติบโตชะลอเหลือ 4%–5% YoY",
+                            "ดีล Agentic AI ระดับองค์กรมีรอบการขายยาวขึ้นเป็น 6–12 เดือน และพาร์ทเนอร์มีแรงต้านต่อโมเดลราคา AI",
+                            "กลางเดือน ธ.ค. 2026 ทั้ง Wells Fargo ($10), Mizuho ($9) และ DA Davidson ($9) ต่างปรับลดราคาเป้าหมาย",
+                            "การตรวจสอบโดยสำนักงานกฎหมายผู้ถือหุ้นและแผนขายหุ้น 10b5-1 จำนวน 2.5 ล้านหุ้นของซีอีโอกดดันความเชื่อมั่น"
                         ],
-               "fundamental":  "UiPath กำลังเปลี่ยนผ่านจากซอฟต์แวร์ RPA แบบดั้งเดิมไปสู่แพลตฟอร์มควบคุมและประสานงาน AI Agent ระดับองค์กรผ่านผลิตภัณฑ์อย่าง Maestro และ Cartographer ในงบ Q3 FY2027 (ประกาศ 3 ธันวาคม 2026) รายได้โต 12% YoY เป็น $461.45M (โต 15% เมื่อไม่รวมผลอัตราแลกเปลี่ยน) ขณะที่ ARR แตะ $1.998B และมีกำไรจากการดำเนินงานตามมาตรฐาน GAAP ที่ $79.9M เป็นไตรมาสที่ 5 ติดต่อกัน โครงสร้างรายได้ปี FY2026 ($1.61B) มาจากบริการสมัครสมาชิก 59.3% และลิขสิทธิ์ซอฟต์แวร์ 37.6% แม้ AI จะอยู่ใน 17 จาก 20 ดีลใหญ่สุดของไตรมาส แต่คาดการณ์ Q4 ที่ระมัดระวัง ($502M–$507M) สะท้อนแรงกดดันค่าเงินกว่า $13M และระยะเวลาปิดดีลโครงการ AI ขนาดใหญ่ที่นานขึ้น",
-               "headline":  "UiPath ร่วงใกล้จุดต่ำสุดรอบ 52 สัปดาห์ หลังคาดการณ์ Q4 ต่ำกว่าตลาดคาด",
+               "fundamental":  "UiPath พัฒนาซอฟต์แวร์ระบบอัตโนมัติที่เริ่มต้นจาก RPA และขยายสู่ AI Agent เพื่อประสานเวิร์กโฟลว์ข้ามระบบในองค์กร รายได้ปี FY2026 (สิ้นสุด 31 ม.ค. 2026) เติบโต 13% แตะ $1.611B แบ่งเป็นบริการแบบสมัครสมาชิก ($954.5M, 59%) ค่าสิทธิซอฟต์แวร์ ($606.4M, 38%) และบริการวิชาชีพ ($49.7M, 3%) ส่วนใน Q3 FY2027 (สิ้นสุด 31 ต.ค. 2026) รายได้โต 12% YoY เป็น $461.4M รายได้ประจำปี ARR อยู่ที่ $1.998B (+12% YoY) อัตรากำไรจากการดำเนินงาน non-GAAP ขยายตัวเป็น 29% และมีกำไรจากการดำเนินงาน GAAP $80M นับเป็นไตรมาสที่ 5 ติดต่อกันที่มีกำไรสุทธิระดับ GAAP ลูกค้า ARR ตั้งแต่ $1M ขึ้นไปเพิ่มขึ้น 18% เป็น 394 ราย อัตราการรักษารายได้สุทธิ (NRR) อยู่ที่ 108% และมี AI อยู่ใน 17 จาก 20 ดีลใหญ่สุดของไตรมาส อย่างไรก็ตาม แนวโน้ม Q4 ที่ชะลอลง ($502M–$507M) ทำให้ตลาดจับตาว่า Agentic AI จะชดเชยธุรกิจ RPA เดิมที่เติบโตช้าลงและต้านทานการแข่งขันจากผู้ให้บริการโมเดล AI และไฮเปอร์สเกลเลอร์ได้เร็วแค่ไหน",
+               "headline":  "งบไตรมาส 3 แข็งแกร่งแต่แนวโน้มอ่อน กดหุ้นใกล้จุดต่ำสุดรอบปี",
                "news":  [
-                            "วันที่ 3 ธันวาคม 2026 UiPath รายงานรายได้ Q3 FY2027 ที่ $461.45M (+12% YoY) และ Non-GAAP EPS $0.21 สูงกว่าคาด แต่หุ้นร่วงราว 9% หลังให้เป้า Q4 ที่ $502M–$507M ต่ำกว่าที่ตลาดคาดราว $520.6M",
-                            "วันที่ 2 ธันวาคม 2026 UiPath เปิดตัว Automation Suite 2.2610 นำชุดเครื่องมือ Agentic AI เต็มรูปแบบทั้ง Maestro Orchestrate, Context Grounding และ AI Trust Layer สู่ระบบ Self-hosted สำหรับองค์กรที่มีข้อกำหนดความปลอดภัยสูง",
-                            "หลังประกาศงบวันที่ 3 ธันวาคม 2026 นักวิเคราะห์ราว 6 แห่งปรับลดราคาเป้าหมายของ PATH รวมถึง TD Cowen ที่ลดเป้าจาก $15 เหลือ $12 พร้อมคงคำแนะนำ Hold จากความกังวลด้านการเติบโตระยะสั้น"
+                            "3 ธ.ค. 2026 UiPath รายงานงบ Q3 FY2027 ชนะคาดการณ์ด้วยรายได้ $461.4M (+12% YoY) และ non-GAAP EPS $0.21 แต่คาดการณ์รายได้ Q4 ที่ $502M–$507M ต่ำกว่าคาดราว $520.6M ส่งผลให้หุ้นร่วงราว 8.5% ในวันที่ 4 ธ.ค.",
+                            "2 ธ.ค. 2026 บริษัทเปิดตัว Automation Suite 2.2610 เพื่อขยายขีดความสามารถ Agentic AI แบบติดตั้งเอง (self-hosted) ให้รองรับ GKE, Rancher และ Linux เพิ่มเติม",
+                            "8 ธ.ค. 2026 UiPath ประกาศความร่วมมือกับ S3NS (บริษัทร่วมทุนของ Thales และ Google Cloud) เพื่อนำ AI Agent ไปรันบนคลาวด์อธิปไตยมาตรฐาน SecNumCloud ในฝรั่งเศส",
+                            "กลางเดือน ธ.ค. 2026 Wells Fargo ปรับลดราคาเป้าหมายลงเหลือ $10 ขณะที่ Mizuho และ DA Davidson ลดลงเหลือ $9 จากความกังวลด้านการเติบโตที่ชะลอตัวและแรงต้านต่อราคา AI",
+                            "3 ธ.ค. 2026 เอกสาร SEC Form 8-K เปิดเผยแผน Rule 10b5-1 ของซีอีโอ Daniel Dines สำหรับขายหุ้นสูงสุด 2.5 ล้านหุ้น ตามด้วยการแปลงหุ้น Class B เป็น Class A จำนวน 2.5 ล้านหุ้นเมื่อวันที่ 18 ธ.ค. เพื่อโอนเข้าบัญชีจัดการแผนซื้อขาย",
+                            "ปลายเดือน ธ.ค. 2026 สำนักงานกฎหมายสิทธิผู้ถือหุ้นหลายแห่ง รวมถึง Pomerantz LLP ประกาศเริ่มตรวจสอบการเปิดเผยข้อมูลไปป์ไลน์ระดับองค์กรของ UiPath หลังคาดการณ์ Q4 อ่อนกว่าตลาดคาด"
                         ],
-               "opportunity":  "งบดุลที่แข็งแกร่งด้วยเงินสดและหลักทรัพย์ $1.406B พร้อมกำไร GAAP ต่อเนื่อง ช่วยให้ UiPath มีสายป่านยาวพอในการเปลี่ยนผ่านจาก RPA สู่ Agentic AI หาก Maestro, Cartographer และ Automation Suite 2.2610 ที่เปิดตัวในเดือนธันวาคม 2026 สามารถเปลี่ยนโครงการนำร่องระยะ 12 เดือนให้เป็นสัญญาระยะยาวได้ การเติบโตของ ARR มีโอกาสกลับมาเร่งตัวจากระดับ 12% ในปัจจุบัน โดยมีฐานลูกค้าองค์กรในอุตสาหกรรมที่มีกฎระเบียบเข้มงวดเป็นจุดตั้งต้นสำคัญ",
-               "opportunityCheck":  "ภาพรวมคะแนนโอกาส AI บนหน้าเว็บถือว่าสมเหตุสมผล โดยเฉพาะคะแนนด้านอำนาจต่อรองและคอขวดที่อยู่ระดับต่ำ ซึ่งสอดคล้องกับแรงกดดันด้านต้นทุนโทเคน AI และการแข่งขันสูงจากค่ายคลาวด์ใหญ่ อย่างไรก็ดี ควรปรับลดคะแนนสัดส่วนรายได้ AI ลงเล็กน้อย เพราะรายได้ส่วนใหญ่ยังมาจาก RPA เดิมและดีล Agentic AI ใช้เวลาปิดการขายนานถึง 12 เดือน รวมถึงควรลดคะแนนสถานะการแข่งขันลงเล็กน้อยจนกว่า Maestro และ Cartographer จะช่วยดัน net retention ให้สูงกว่า 108% ท่ามกลางคู่แข่งอย่าง Microsoft และผู้พัฒนาโมเดล AI",
+               "opportunity":  "UiPath ก้าวเข้าสู่ปี FY2028 ด้วยงบดุลปลอดหนี้ที่มีเงินสดและหลักทรัพย์ในความต้องการของตลาด $1.406B อัตรากำไรขั้นต้น GAAP ระดับ 83% และทำกำไร GAAP ได้ 5 ไตรมาสติด ฐานลูกค้าองค์กรที่มี ARR ตั้งแต่ $1M ขึ้นไปจำนวน 394 ราย (+18% YoY) เป็นช่องทางสำคัญในการต่อยอดขายระบบประสานงาน Agentic AI ซึ่งถูกนำไปใช้แล้วใน 17 จาก 20 ดีลใหญ่สุดของไตรมาส 3 ขณะที่โซลูชันคลาวด์อธิปไตยร่วมกับ S3NS และ Automation Suite 2.2610 เปิดโอกาสเจาะตลาดองค์กรที่มีกฎระเบียบเข้มงวดในยุโรปและกลุ่ม self-hosted ที่ห้องแล็บ AI สาธารณะเข้าถึงได้ยาก",
+               "opportunityCheck":  "คะแนนโอกาส AI บนหน้าเว็บโดยรวมถือว่าสมเหตุสมผลสำหรับผู้เล่นระบบอัตโนมัติยุคเดิมที่กำลังขยับสู่ Agentic AI แต่ผมมองว่าควรลดคะแนนสัดส่วนรายได้จาก AI (exposure) ลงเล็กน้อย แม้จะมี AI อยู่ใน 17 จาก 20 ดีลใหญ่สุดของ Q3 FY2027 แต่รายได้หลักยังคงมาจากสัญญาสมัครสมาชิกและค่าสิทธิ RPA เดิม ขณะที่คาดการณ์ Q4 ชะลอเหลือ 4%–5% YoY ด้านคะแนนตำแหน่งทางการตลาดและอำนาจตั้งราคาที่อยู่ในระดับต่ำก็สะท้อนแรงกดดันจากผู้ให้บริการโมเดล AI แรงต้านจากพาร์ทเนอร์เรื่องราคา และรอบการขาย 6–12 เดือนได้ดี ส่วนคะแนนโอกาสต่อยอด (optionality) ยังเหมาะสมจากรุกตลาดคลาวด์อธิปไตยและองค์กร self-hosted",
                "pros":  [
-                            "รายได้ Q3 FY2027 ($461.45M) และ Non-GAAP EPS ($0.21) ออกมาสูงกว่าที่ตลาดคาดเมื่อวันที่ 3 ธันวาคม 2026",
-                            "ทำกำไรตามมาตรฐาน GAAP ต่อเนื่องเป็นไตรมาสที่ 5 ($79.9M) พร้อมเงินสดและหลักทรัพย์ในมือ $1.406B",
-                            "เทคโนโลยี AI ถูกผนวกอยู่ใน 17 จาก 20 ดีลใหญ่ที่สุดของไตรมาส นำโดย Maestro และ Cartographer",
-                            "การเปิดตัว Automation Suite 2.2610 เมื่อวันที่ 2 ธันวาคม 2026 เปิดทางให้องค์กรที่ต้องรันระบบในองค์กรใช้งาน Agentic AI ได้เต็มรูปแบบ"
+                            "รายได้ Q3 FY2027 โต 12% YoY เป็น $461.4M ชนะตลาดคาด พร้อม non-GAAP EPS $0.21",
+                            "ทำกำไร GAAP ได้เป็นไตรมาสที่ 5 ติดต่อกัน ด้วยกำไรจากการดำเนินงาน GAAP $80M และมาร์จิน non-GAAP 29%",
+                            "ลูกค้า ARR ตั้งแต่ $1M ขึ้นไปโต 18% YoY แตะ 394 ราย และมี AI อยู่ใน 17 จาก 20 ดีลใหญ่สุดของไตรมาส",
+                            "งบดุลปลอดหนี้ เงินสดและหลักทรัพย์ $1.406B และกระแสเงินสดอิสระ Q3 ที่ $47M"
                         ],
                "risks":  [
-                             "AI Agent จาก Microsoft, ServiceNow และผู้พัฒนาโมเดล AI รายใหญ่อาจเข้ามาลดบทบาทความได้เปรียบด้านฐานลูกค้าเดิมของ UiPath",
-                             "วงจรการขายที่ยืดยาวถึง 12 เดือนอาจทำให้การรับรู้รายได้จาก Agentic AI ล่าช้าและกดดัน ARR ในปีงบประมาณ FY2028",
-                             "ผลกระทบจากอัตราแลกเปลี่ยน (คาดกระทบเพิ่มกว่า $13M ใน Q4 FY2027) และงบไอทีองค์กรที่ระมัดระวังอาจกดดันรายได้รวม",
-                             "หากราคาหลุดแนวรับจุดต่ำสุดรอบ 52 สัปดาห์ที่ $9.20 อาจกระตุ้นแรงขายทางเทคนิคเพิ่มเติมเนื่องจากไม่มีแนวรับใกล้เคียงรองรับ"
+                             "การเติบโตอาจชะลอตัวต่อเนื่องหากกรอบคาดการณ์ Q4 ที่ 4%–5% YoY ลากยาวสู่ปี FY2028",
+                             "การแข่งขันโดยตรงจากผู้พัฒนาโมเดล AI พื้นฐานและแพลตฟอร์ม Agent ของไฮเปอร์สเกลเลอร์",
+                             "รอบการขายระดับองค์กรที่ยาวนาน 6–12 เดือนและแรงต้านต่อโครงสร้างราคา AI",
+                             "ผลกระทบจากอัตราแลกเปลี่ยนและการคุมงบซอฟต์แวร์ขององค์กรขนาดใหญ่",
+                             "แรงกดดันจากข่าวตรวจสอบทางกฎหมายและแผนขายหุ้น 10b5-1 ของผู้บริหาร"
                          ],
-               "summary":  "หุ้น UiPath (PATH) ปรับลง 4.9% เมื่อวันที่ 10 ธันวาคม 2026 มาปิดที่ $9.31 ใกล้จุดต่ำสุดรอบ 52 สัปดาห์ที่ $9.20 หลังให้คาดการณ์รายได้ Q4 FY2027 ($502M–$507M) ต่ำกว่าตลาดคาดเมื่อวันที่ 3 ธันวาคม แม้รายได้ Q3 ($461.45M) และ EPS ($0.21) จะดีกว่าคาด และ AI อยู่ใน 17 จาก 20 ดีลใหญ่ แต่ผู้บริหารระบุว่าวงจรการขายยืดเป็น 12 เดือนและเผชิญแรงกดดันค่าเงินกว่า $13M ภาพเทคนิคเป็นขาลงชัดเจนและเข้าเขตขายมากเกินไป จึงปรับสถานะความได้เปรียบระยะยาวเป็น \"เฝ้าระวัง\" (watch)",
-               "technical":  "PATH อยู่ในแนวโน้มขาลงชัดเจน โดยราคาปิดที่ $9.31 วันที่ 10 ธันวาคม 2026 อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบถ่วงน้ำหนักราคาล่าสุดทั้งสามเส้น (EMA 50 ที่ $12.38, EMA 100 ที่ $12.77 และ EMA 200 ที่ $12.83) และเส้นทั้งหมดเรียงตัวในทิศทางขาลง ด้านโมเมนตัม MACD (12/26/9 เครื่องมือวัดแรงส่งแนวโน้ม) อยู่ที่ -0.82 ต่ำกว่าเส้นสัญญาณ -0.58 โดยมีฮิสโตแกรมติดลบ -0.23 ยืนยันแรงกดดันฝั่งขาย ขณะที่ RSI 14 (ดัชนีวัดแรงซื้อขายระดับ 0–100 หากต่ำกว่า 30 คือขายมากเกินไป) ร่วงลงมาที่ 25 สะท้อนภาวะขายมากเกินไปในระยะสั้น ราคาปิดหลุดกรอบล่างของ Bollinger Bands ($9.42; เส้นกลาง $11.63 กรอบบน $13.84 กรอบความผันผวนรอบ 20 วัน) และอยู่ใกล้ก้นกรอบรอบ 52 สัปดาห์ ($9.20–$18.95) ด้วยปริมาณซื้อขาย 34.52M หุ้น ใกล้เคียงค่าเฉลี่ย 20 วันที่ 34.65M หุ้น แนวรับสำคัญอยู่ที่ $9.20 ส่วนแนวต้านอยู่ที่ $9.42, $11.63 และกลุ่มเส้น EMA บริเวณ $12.38–$12.83"
+               "summary":  "UiPath (NYSE:PATH) ปิดที่ $9.28 เมื่อ 24 ธ.ค. 2026 (+3.23%) บนปริมาณซื้อขายเบาบางช่วงวันหยุด แต่ยังอยู่ในขาลงชัดเจนเหนือจุดต่ำสุด 52 สัปดาห์ ($8.83) เพียง 5.1% แม้ Q3 FY2027 จะชนะคาดการณ์เมื่อ 3 ธ.ค. ด้วยรายได้ $461.4M (+12% YoY) และกำไรดำเนินงาน GAAP $80M แต่คาดการณ์รายได้ Q4 ที่ $502M–$507M ต่ำกว่าตลาดคาดราว $520.6M จากรอบการขายที่ยาวขึ้นเป็น 6–12 เดือนและแรงกดดันค่าเงิน อัตรากำไรที่แข็งแกร่งและเงินสด $1.406B ทำให้ยังเฝ้าจับตาความแข็งแกร่งของคูเมืองทางธุรกิจต่อไป ขณะที่ตลาดรอสัญญาณว่า Agentic AI จะดึงการเติบโตให้กลับมาเร่งตัวได้จริง",
+               "technical":  "ณ วันที่ 24 ธ.ค. 2026 ภาพรวมทางเทคนิคของ PATH ยังเป็นขาลงในทุกกรอบเวลา ราคา $9.28 อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่เอ็กซ์โปเนนเชียลที่เรียงตัวแบบขาลงครบทั้งสามเส้น ได้แก่ EMA 50 ($11.30), EMA 100 ($12.10) และ EMA 200 ($12.46) หรือต่ำกว่าเส้นแนวโน้มสำคัญราว 18%–26% ทำให้โซน $10.07–$11.30 เป็นแนวต้านหนาแน่น ด้านโมเมนตัมเริ่มชะลอแรงขายแต่ยังไม่กลับตัว โดย RSI 14 (ดัชนีวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือเขตขายมากเกินไป) อยู่ที่ 32.57 เหนือเขตขายมากเกินไปเล็กน้อย ส่วน MACD 12/26/9 (ตัววัดโมเมนตัมแนวโน้ม) ยังติดลบหนักที่ -0.87 เทียบกับเส้นสัญญาณ -0.90 แต่ฮิสโตแกรมพลิกเป็นบวกเล็กน้อยที่ +0.04 บ่งชี้แรงขายเริ่มแผ่วลง เมื่อเทียบกับกรอบความผันผวน Bollinger Bands 20/2 ($7.56–$12.58) ราคาอยู่ต่ำกว่าเส้นกลาง $10.07 และสูงกว่าขอบล่างราว 34% ของความกว้างกรอบ ในกรอบ 52 สัปดาห์ ($8.83–$18.83) หุ้นกองอยู่แถวล่างสุดราว 5% ทำให้ระดับ $8.83 เป็นแนวรับสำคัญระยะสั้น ที่น่าสังเกตคือการดีด +3.23% เกิดขึ้นบนปริมาณซื้อขายเพียง 7.69 ล้านหุ้น เทียบกับค่าเฉลี่ย 20 วัน 32.47 ล้านหุ้น สะท้อนแรงซื้อเบาบางช่วงวันหยุดที่ยังไม่ยืนยันการกลับตัวของนักลงทุนสถาบัน"
            },
     "sources":  [
                     {
                         "date":  "2026-12-03",
                         "publisher":  "UiPath Investor Relations",
                         "title":  "UiPath Reports Third Quarter Fiscal 2027 Financial Results",
-                        "url":  "https://ir.uipath.com/news/news-details/2026/UiPath-Reports-Third-Quarter-Fiscal-2027-Financial-Results/default.aspx"
-                    },
-                    {
-                        "date":  "2026-12-02",
-                        "publisher":  "UiPath",
-                        "title":  "UiPath Brings Enterprise Agentic AI Across All Self-Hosted Deployment Options with Automation Suite 2.2610",
-                        "url":  "https://www.uipath.com/news/uipath-brings-enterprise-agentic-ai-across-all-self-hosted-deployment-options-with-automation-suite-2.2610"
+                        "url":  "https://ir.uipath.com"
                     },
                     {
                         "date":  "",
-                        "publisher":  "Investing.com",
-                        "title":  "UiPath stock price target cut to $12 from $15 by TD Cowen on growth concerns",
-                        "url":  "https://www.investing.com/news/analyst-ratings/uipath-stock-price-target-cut-to-12-from-15-by-td-cowen-on-growth-concerns-93CH-3932822"
+                        "publisher":  "U.S. SEC EDGAR",
+                        "title":  "UiPath, Inc. Form 10-K (FY2026) and Form 10-Q (Q3 FY2027)",
+                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0001734722"
+                    },
+                    {
+                        "date":  "2026-12-08",
+                        "publisher":  "UiPath Newsroom",
+                        "title":  "UiPath Automation Suite 2.2610 and S3NS Sovereign Cloud Partnership",
+                        "url":  "https://www.uipath.com/newsroom"
+                    },
+                    {
+                        "date":  "2026-12-04",
+                        "publisher":  "Nasdaq",
+                        "title":  "UiPath (PATH) Q3 FY2027 Earnings and Q4 Guidance Reaction",
+                        "url":  "https://www.nasdaq.com/market-activity/stocks/path"
                     },
                     {
                         "date":  "2026-12-03",
-                        "publisher":  "Nasdaq",
-                        "title":  "UiPath Reports Third Quarter Fiscal 2027 Financial Results",
-                        "url":  "https://www.nasdaq.com/press-release/uipath-reports-third-quarter-fiscal-2027-financial-results-2026-12-03"
+                        "publisher":  "Investing.com",
+                        "title":  "UiPath Q3 Fiscal 2027 Earnings Coverage and Market Reaction",
+                        "url":  "https://www.investing.com/equities/uipath"
                     },
                     {
-                        "date":  "",
-                        "publisher":  "U.S. SEC (EDGAR)",
-                        "title":  "UiPath, Inc. Form 10-K for the Fiscal Year Ended January 31, 2026",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1734722/000173472226000012/path-20260131.htm"
+                        "date":  "2026-12-15",
+                        "publisher":  "CNN Markets",
+                        "title":  "UiPath (PATH) Analyst Ratings and Price Target Revisions",
+                        "url":  "https://www.cnn.com/markets/stocks/PATH"
                     }
                 ],
     "revenueMix":  {
@@ -746,23 +762,23 @@
                        "segments":  [
                                         {
                                             "ai":  "partly",
-                                            "name":  "Subscription services (maintenance, support \u0026 SaaS)",
-                                            "name_th":  "บริการสมัครสมาชิก (บำรุงรักษา สนับสนุน และ SaaS)",
-                                            "pct":  59.3
+                                            "name":  "Subscription services",
+                                            "name_th":  "บริการแบบสมัครสมาชิก (Subscription services)",
+                                            "pct":  59
                                         },
                                         {
                                             "ai":  "partly",
-                                            "name":  "Licenses (term-based automation software)",
-                                            "name_th":  "ลิขสิทธิ์ซอฟต์แวร์ (ซอฟต์แวร์ระบบอัตโนมัติแบบมีกำหนดระยะเวลา)",
-                                            "pct":  37.6
+                                            "name":  "Licenses",
+                                            "name_th":  "ค่าสิทธิซอฟต์แวร์ (Licenses)",
+                                            "pct":  38
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "Professional services and other",
-                                            "name_th":  "บริการให้คำปรึกษาและอื่นๆ",
-                                            "pct":  3.1
+                                            "name_th":  "บริการวิชาชีพและอื่นๆ",
+                                            "pct":  3
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/1734722/000173472226000012/path-20260131.htm"
+                       "source":  "https://www.sec.gov/edgar/browse/?CIK=0001734722"
                    }
 }

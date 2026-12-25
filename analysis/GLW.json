@@ -2,85 +2,47 @@
     "ticker":  "GLW",
     "name":  "Corning",
     "symbol":  "NYSE:GLW",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:13:14Z",
+    "generatedAt":  "2026-12-25T15:23:16Z",
     "costUsd":  null,
+    "durationSec":  68,
+    "tokens":  null,
     "stance":  "bearish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NYSE:GLW",
                        "yahoo":  "GLW",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:10:09Z",
-                       "price":  101.04,
-                       "open":  106.26,
-                       "high":  108.05,
-                       "low":  100.04,
-                       "volume":  8706400,
-                       "avgVolume20":  8251300,
-                       "changePct":  -6.88,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:22:12Z",
+                       "price":  107.11,
+                       "open":  108.14,
+                       "high":  108.54,
+                       "low":  106.75,
+                       "volume":  2258400,
+                       "avgVolume20":  6922790,
+                       "changePct":  -1.82,
                        "historyDays":  501,
-                       "ema50":  121.72,
-                       "ema100":  134.25,
-                       "ema200":  136.64,
+                       "ema50":  116.79,
+                       "ema100":  129.24,
+                       "ema200":  133.72,
                        "bb":  {
-                                  "upper":  121.48,
-                                  "middle":  108.54,
-                                  "lower":  95.6
+                                  "upper":  119.36,
+                                  "middle":  108.4,
+                                  "lower":  97.45
                               },
                        "macd":  {
-                                    "macd":  -4.04,
-                                    "signal":  -4.71,
-                                    "hist":  0.67
+                                    "macd":  -1.91,
+                                    "signal":  -2.92,
+                                    "hist":  1.01
                                 },
-                       "rsi14":  40.69,
+                       "rsi14":  47.11,
                        "high52w":  271.78,
                        "low52w":  83.95,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         194.07
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         205.83
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         228.01
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         221.05
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         255.69
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         255.43
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         220.63
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         196.79
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         194.8
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         185.38
-                                     ],
                                      [
                                          "2026-07-08",
                                          184.03
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          101.04
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         101.88
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         100.25
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         99.16
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         105.59
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         111.99
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         111.62
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         110.73
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         106.99
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         109.1
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         107.11
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          177.29,
-                                          178.41,
-                                          180.35,
-                                          181.95,
-                                          184.84,
-                                          187.61,
-                                          188.9,
-                                          189.21,
-                                          189.43,
-                                          189.27,
                                           189.07,
                                           189.2,
                                           189.26,
@@ -642,143 +634,153 @@
                                           123.8,
                                           123.14,
                                           122.56,
-                                          121.72
+                                          121.72,
+                                          120.94,
+                                          120.13,
+                                          119.31,
+                                          118.77,
+                                          118.5,
+                                          118.23,
+                                          117.94,
+                                          117.51,
+                                          117.18,
+                                          116.79
                                       ]
                    },
     "en":  {
-               "caution":  "Even after dropping 62.8% from its $271.78 52-week high, GLW remains technically weak with all three EMAs sloping above price. Higher interest rates after the Federal Reserve\u0027s December 9 hike and financing delays like Nscale\u0027s West Virginia campus show how quickly AI data-center timelines can slip. Heavy ~$2 billion 2026 capital expenditure also raises fixed-cost risk if hyperscaler orders pause, while Glass Innovations (-3% YoY in Q3 2026) offers little near-term cushion.",
+               "caution":  "After a rapid first-half 2026 rally to $271.78, Corning suffered sharp valuation compression, leaving shares volatile and sensitive to any hint of slowing hyperscaler capital spending. Management budgeted roughly $2 billion in 2026 capex mainly for optical capacity expansion, raising execution and overbuilding risks if AI data center orders pause. Non-AI segments such as legacy display and automotive face softer end-markets and currency headwinds, while the stock still trades below all three major EMAs.",
                "cons":  [
-                            "Shares have fallen 62.8% from their $271.78 52-week high and remain below EMA 50, 100, and 200.",
-                            "December 9 financing delays at Nscale\u0027s West Virginia campus highlight AI data-center buildout pacing risk.",
-                            "Peer Ciena\u0027s fiscal Q4 margin miss on inventory charges sparked broader optical-sector selling on December 10.",
-                            "Glass Innovations sales dipped 3% YoY in Q3 2026 on soft TV, PC, and smartphone demand.",
-                            "Elevated ~$2 billion 2026 CapEx increases operating leverage risk if hyperscaler fiber orders slow."
+                            "Shares sit 60.6% below the $271.78 52-week high after severe multiple compression from mid-2026 AI euphoria.",
+                            "Price remains below the 50-, 100-, and 200-day EMAs in a bearish alignment, signaling an intact medium-term downtrend.",
+                            "Zacks downgraded GLW from Strong-Buy to Hold on December 18, 2026, while Bernstein cut its target to $120 on November 9.",
+                            "Heavy 2026 capex of roughly $2 billion to expand optical capacity increases cyclical risk if hyperscaler AI spending slows.",
+                            "Legacy segments like display and European automotive remain relatively sluggish compared with booming optical demand."
                         ],
-               "fundamental":  "Corning is shifting from a cyclical glass maker into a core AI optical-infrastructure supplier. In Q3 2026 (reported October 27, 2026), core sales rose 19% YoY to $5.08 billion, core EPS climbed 36% to $0.91, and core operating margin expanded 310 basis points to 22.7%. Optical Communications reached $2.38 billion (+44% YoY, 47% of 9M 2026 revenue), led by an 84% surge in Enterprise Networks as generative-AI fiber sales more than doubled. Multi-year agreements with Amazon and NVIDIA—requiring a 10x US optical connectivity capacity expansion—anchor its Springboard plan targeting a $20 billion run rate by end-2026 and Q4 guidance of $5.2–$5.3 billion. Meanwhile, Glass Innovations ($1.51 billion, -3% YoY) remains sluggish, though Solar ($1.24 billion in 9M 2026) adds secondary growth.",
-               "headline":  "AI Fiber Boom Intact, but Valuation Reset Pushes GLW Near Support",
+               "fundamental":  "Corning’s long-term moat rests on proprietary materials science and massive U.S. optical fiber scale, which have become critical bottlenecks for AI data centers. In Q3 2026 (reported October 27), core sales rose 19% YoY to $5.08 billion and core EPS jumped 36% to $0.91, with core operating margin expanding 310 bps to 22.7%. Optical Communications surged 44% YoY to $2.38 billion—nearly 47% of total core sales—driven by an 84% jump in Enterprise Networks and over 100% growth in generative AI products. Management also guided Q4 2026 core sales to $5.2–$5.3 billion and core EPS to $0.96–$1.00. Multi-year U.S. supply agreements signed in 2026 with Meta (up to $6 billion), NVIDIA, Verizon (over 80 million fiber miles for 2027–2032), and AT\u0026T reinforce demand visibility under its Springboard plan.",
+               "headline":  "Strong AI optical growth collides with sharp valuation reset and bearish chart trend",
                "news":  [
-                            "On December 10, 2026, GLW fell 6.88% to $101.04 during a broad optical-sector selloff following peer Ciena\u0027s fiscal Q4 margin miss and the Federal Reserve\u0027s December 9 25 bps rate hike to 4.00%–4.25%.",
-                            "On December 9, 2026, data-center developer Nscale announced it was ramping down work at its West Virginia campus after financing slipped into early 2027, fueling market concern over near-term AI fiber order timing.",
-                            "On December 2, 2026, Corning appointed Daniel L. Eggers, Constellation Energy\u0027s SEVP of Finance and Data Economy, to its Board of Directors effective December 1, strengthening data-center and energy-market oversight.",
-                            "On November 11, 2026, Jefferies initiated coverage of GLW with a Buy rating ($134 target), two days after Bernstein maintained Market Perform on November 9 while trimming its target from $140 to $120.",
-                            "Corning\u0027s previously declared $0.28 per share quarterly dividend is payable December 11, 2026, to shareholders of record as of November 13, 2026."
+                            "On December 18, 2026, Zacks Research downgraded GLW from Strong-Buy to Hold on quantitative estimate revisions, capping off a mixed late-autumn slate of analyst calls after Jefferies initiated Buy ($134 target, Nov 11) and Bernstein trimmed its target to $120 (Nov 9).",
+                            "On December 11, 2026, Corning paid its regular quarterly dividend of $0.28 per share to shareholders of record as of November 13, maintaining steady capital returns amid stock volatility.",
+                            "Trading swung violently in late November—plunging nearly 11% on November 20 amid a broader tech sell-off before rebounding about 14.8% on November 23—and then consolidated between $99 and $111 through December.",
+                            "Following Q3 2026 earnings (October 27), Corning highlighted four multibillion-dollar long-term customer agreements—including major Verizon and AT\u0026T deals—and U.S. Section 232 trade tailwinds supporting its expanding domestic solar business."
                         ],
-               "opportunity":  "The disconnect between GLW\u0027s 62.8% price drawdown and its accelerating fundamentals is notable for long-term AI-infrastructure investors. Q3 2026 Optical Communications revenue jumped 44% YoY to $2.38 billion with record segment profitability, and Q4 guidance points to $5.2–$5.3 billion in total sales (+19% YoY). Multi-year supply commitments with Amazon, NVIDIA, AT\u0026T, and Verizon provide multi-year visibility, while the $95.60 lower Bollinger Band and $83.95 52-week low define nearby technical support zones to monitor.",
-               "opportunityCheck":  "The page\u0027s AI revenue exposure sub-score looks too low and should be raised: Optical Communications has already grown to 47% of 9M 2026 revenue, with Enterprise Networks up 84% YoY in Q3 and Carrier benefiting from data-center interconnect, far surpassing the older 20% AI estimate. Bottleneck and pricing power also merits a modest upward revision given Corning\u0027s 310 bps operating margin expansion to 22.7% and multi-year US capacity commitments for NVIDIA and Amazon. The remaining sub-scores appear well calibrated.",
+               "opportunity":  "If Q4 2026 results meet management’s $5.2–$5.3 billion sales guidance and hyperscaler AI buildouts sustain triple-digit product growth, Corning’s domestic fiber scale positions it well for multi-year revenue compounding under its Springboard plan. Locked-in multi-year contracts with Meta, NVIDIA, Verizon, and AT\u0026T improve visibility beyond typical telecom cycles, while Section 232 trade policies support U.S.-made solar expansion. Stabilizing momentum near the $97–$108 zone gives long-term investors a far lower valuation base than mid-2026 highs.",
+               "opportunityCheck":  "The page’s AI-opportunity sub-scores now understate Corning’s operational reality. AI revenue exposure should move up materially: Optical Communications reached nearly 47% of Q3 2026 core sales (with Enterprise Networks jumping 84% and Gen AI product sales more than doubling YoY), and carrier demand is increasingly tied to data center interconnect. Bottleneck and pricing power also deserves a modest lift given locked-in multi-year agreements with Meta, NVIDIA, Verizon, and AT\u0026T alongside 310 bps of core operating margin expansion. Market growth, market position, and optionality look appropriately calibrated.",
                "pros":  [
-                            "Q3 2026 Optical Communications sales jumped 44% YoY to $2.38 billion as Enterprise Networks surged 84%.",
-                            "Multi-year supply deals with Amazon and NVIDIA anchor Corning\u0027s $20 billion end-2026 Springboard sales run-rate target.",
-                            "Core operating margin expanded 310 bps YoY to 22.7% in Q3 2026, with Q4 core EPS guided up 36% to $0.96–$1.00.",
-                            "High-density fiber and US-based optical connectivity scale create high switching costs inside AI data centers."
+                            "Optical Communications jumped 44% YoY to $2.38 billion in Q3 2026, with generative AI product sales more than doubling.",
+                            "Multi-year agreements with Meta, NVIDIA, Verizon (80M+ fiber miles), and AT\u0026T lock in strong multi-year optical demand visibility.",
+                            "Q3 2026 core EPS grew 36% YoY to $0.91 on 310 bps operating margin expansion, with Q4 guidance of $0.96–$1.00.",
+                            "Wall Street consensus stays constructive after the pullback, with Jefferies initiating Buy ($134) in November and median targets near $169–$172.",
+                            "Corning paid a $0.28 quarterly dividend on December 11, 2026, supported by $661 million in Q3 adjusted free cash flow."
                         ],
                "risks":  [
-                             "Hyperscaler CapEx pauses or data-center project financing delays (such as Nscale\u0027s West Virginia ramp-down) deferring optical orders.",
-                             "Further valuation multiple compression if higher interest rates persist following the December 9, 2026 Fed rate hike.",
-                             "Execution and margin risk from heavy ~$2 billion 2026 CapEx to expand US fiber and optical connectivity capacity.",
-                             "Continued demand softness in Glass Innovations (TVs, PCs, smartphones) and cyclical exposure in Solar and Automotive."
+                             "Valuation compression and \"AI fatigue\" if hyperscaler capex budgets slow or shift toward alternative interconnects.",
+                             "Execution and margin risk from ramping roughly $2 billion in 2026 optical manufacturing capex.",
+                             "Foreign exchange swings (especially Japanese yen) and sluggish legacy display and automotive end-markets.",
+                             "Technical breakdown below the $97.45 lower Bollinger Band could retest the $83.95 52-week low."
                          ],
-               "summary":  "Corning (GLW) dropped 6.88% to $101.04 on December 10, 2026, extending a 62.8% slide from its $271.78 52-week high. The latest pullback reflects peer Ciena\u0027s Q4 margin miss, financing delays at Nscale\u0027s West Virginia data center on December 9, and the Fed\u0027s December 9 rate hike—not a breakdown at Corning. Fundamentally, Q3 2026 Optical Communications sales jumped 44% YoY to $2.38 billion, backed by multi-year Amazon and NVIDIA supply deals. While the technical trend remains bearish, the long-term AI-fiber moat stays intact.",
-               "technical":  "GLW\u0027s technical posture as of December 10, 2026 is decisively bearish. At $101.04 (-6.88% on the day), price trades well below its exponential moving averages (EMAs, which track average trend price with more weight on recent days) in full bearish alignment: EMA 50 ($121.72) sits below EMA 100 ($134.25) and EMA 200 ($136.64), leaving GLW 17% below EMA 50 and 26% below EMA 200. Momentum shows mixed-to-weak signals: MACD (12/26/9, a trend-momentum gauge) remains deeply negative at -4.04, though slightly above its -4.71 signal line (+0.67 histogram), showing earlier stabilization attempts are now under renewed pressure. RSI 14 (a 0–100 momentum gauge; under 30 is oversold) sits at 40.69—weak, but not yet oversold. Within the Bollinger Bands (20/2, a volatility channel), price sits below the $108.54 middle band and nears the $95.60 lower band, placing GLW in the bottom 9% of its $83.95–$271.78 52-week range. Volume of 8.71 million shares ran 5.5% above the 8.25 million 20-day average, confirming active selling. Key support lies at $100.00, $95.60, and $83.95; resistance stands at $108.54 and $121.50–$121.72."
+               "summary":  "Corning (GLW) trades at $107.11 as of December 24, 2026—down 60.6% from its $271.78 52-week high—despite record AI-driven optical results. Q3 2026 core sales rose 19% YoY to $5.08 billion and core EPS jumped 36% to $0.91, led by Optical Communications surging 44% to $2.38 billion. Late-November tech turbulence and December’s Zacks downgrade kept shares trapped in a bearish moving-average trend between roughly $99 and $111. While the long-term moat thesis remains intact, near-term sentiment hinges on digestion of mid-2026 valuation excess and heavy capex execution.",
+               "technical":  "Corning’s daily chart as of December 24, 2026 ($107.11, down 1.82%) remains in a clear bearish trend. Price sits below all three exponential moving averages (EMAs, which smooth price trends): EMA 50 at $116.79, EMA 100 at $129.24, and EMA 200 at $133.72, stacked in bearish order from shortest to longest. However, short-term momentum is stabilizing: the MACD (a trend-momentum gauge comparing two EMAs) sits negative at -1.91, yet above its -2.92 signal line with a positive histogram of +1.01, signaling easing downside pressure. RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 overbought) sits neutrally at 47.11. Within Bollinger Bands 20/2 (a volatility envelope around the 20-day average), price rests just under the $108.40 middle band between $97.45 support and $119.36 resistance. Across the 52-week range ($83.95–$271.78), GLW sits in the bottom 12%. Volume was 2.26 million shares—only 33% of the 6.92 million 20-day average—typical of thin Christmas Eve trading, so the dip lacks strong selling conviction."
            },
     "th":  {
-               "caution":  "แม้ราคาจะปรับฐานลงมาแล้ว 62.8% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $271.78 แต่ภาพเทคนิคของ GLW ยังอ่อนแอโดยเส้น EMA ทั้ง 3 เส้นอยู่เหนือราคา การขึ้นดอกเบี้ยของ Fed เมื่อ 9 ธ.ค. 2026 และข่าวชะลอโครงการศูนย์ข้อมูลของ Nscale สะท้อนว่าจังหวะการสร้าง AI Data Center อาจสะดุดได้ทุกเมื่อ ขณะที่งบลงทุน (CapEx) ปี 2026 ราว $2 พันล้านเพิ่มความเสี่ยงต้นทุนคงที่หากคำสั่งซื้อชะลอ และกลุ่ม Glass Innovations ที่หดตัว 3% YoY ใน Q3 2026 ยังไม่ช่วยพยุงรายได้ระยะสั้น",
+               "caution":  "หลังพุ่งแรงในครึ่งแรกปี 2026 สู่จุดสูงสุด $271.78 หุ้น GLW ถูกปรับลดมูลค่าลงอย่างหนัก ทำให้ราคาผันผวนสูงและอ่อนไหวต่อข่าวการชะลอลงทุนของ hyperscaler ผู้บริหารตั้งงบลงทุน (capex) ปี 2026 ราว $2 พันล้านเพื่อขยายกำลังการผลิตออปติคัลเป็นหลัก ซึ่งเพิ่มความเสี่ยงด้านกำลังผลิตเกินความต้องการหากคำสั่งซื้อดาต้าเซ็นเตอร์ AI สะดุด ขณะที่ธุรกิจเดิมอย่าง Display และยานยนต์ยังโตช้าและเผชิญแรงกดดันค่าเงิน ส่วนกราฟราคายังอยู่ต่ำกว่าค่าเฉลี่ยเคลื่อนที่สำคัญทั้งสามเส้น",
                "cons":  [
-                            "ราคาหุ้นร่วง 62.8% จากจุดสูงสุด $271.78 และยังอยู่ต่ำกว่าเส้น EMA 50, 100 และ 200 ทั้งหมด",
-                            "ข่าว Nscale ชะลอสร้างศูนย์ข้อมูลใน West Virginia เมื่อ 9 ธ.ค. 2026 สะท้อนความเสี่ยงด้านเงินทุนและจังหวะการลงทุน AI",
-                            "งบ Q4 ของคู่แข่งอย่าง Ciena ที่มาร์จิ้นต่ำกว่าคาดจุดชนวนแรงขายหุ้นกลุ่ม Optical ทั้งแผงในวันที่ 10 ธ.ค. 2026",
-                            "รายได้กลุ่ม Glass Innovations ลดลง 3% YoY ใน Q3 2026 จากตลาดทีวี พีซี และสมาร์ตโฟนที่ยังซบเซา",
-                            "งบลงทุนปี 2026 ที่สูงราว $2 พันล้านเพิ่มความเสี่ยงด้านต้นทุนหากคำสั่งซื้อจาก Hyperscaler ชะลอตัว"
+                            "ราคาหุ้นอยู่ต่ำกว่าจุดสูงสุด 52 สัปดาห์ ($271.78) ถึง 60.6% หลังเผชิญการบีบตัวของค่า P/E จากกระแส AI ในช่วงกลางปี",
+                            "ราคายังยืนต่ำกว่า EMA 50, 100 และ 200 ที่เรียงตัวขาลง สะท้อนแนวโน้มระยะกลางที่ยังอ่อนแรง",
+                            "Zacks ปรับลดคำแนะนำจาก Strong-Buy เป็น Hold เมื่อ 18 ธันวาคม 2026 และ Bernstein หั่นเป้าเหลือ $120 เมื่อ 9 พฤศจิกายน",
+                            "งบลงทุนปี 2026 ราว $2 พันล้านเพื่อขยายกำลังผลิตไฟเบอร์เพิ่มความเสี่ยงเชิงวัฏจักรหากงบลงทุน AI ชะลอตัว",
+                            "ธุรกิจดั้งเดิมอย่างจอแสดงผลและยานยนต์ในยุโรปยังเติบโตช้ากว่าธุรกิจออปติคัลอย่างชัดเจน"
                         ],
-               "fundamental":  "Corning กำลังเปลี่ยนผ่านจากผู้ผลิตกระจกตามวัฏจักรสู่แกนหลักของโครงสร้างพื้นฐานใยแก้วนำแสงสำหรับ AI ในงบ Q3 2026 (ประกาศ 27 ต.ค. 2026) ยอดขายหลักโต 19% YoY เป็น $5.08 พันล้าน กำไรต่อหุ้นหลัก (Core EPS) พุ่ง 36% เป็น $0.91 และอัตรากำไรจากการดำเนินงานขยาย 310 bps สู่ 22.7% กลุ่ม Optical Communications ทำรายได้ $2.38 พันล้าน (+44% YoY, คิดเป็น 47% ของรายได้ 9 เดือนแรกปี 2026) นำโดย Enterprise Networks ที่พุ่ง 84% YoY จากยอดขายสินค้า Gen-AI ที่โตเกินเท่าตัว สัญญาระยะยาวกับ Amazon และ NVIDIA (ขยายกำลังผลิตอุปกรณ์เชื่อมต่อในสหรัฐฯ 10 เท่า) หนุนแผน Springboard เป้า Run Rate $20 พันล้านสิ้นปี 2026 และคาดการณ์ Q4 ที่ $5.2–$5.3 พันล้าน แม้กลุ่ม Glass Innovations ($1.51 พันล้าน, -3% YoY) ยังอ่อนตัว แต่ธุรกิจ Solar ($1.24 พันล้านใน 9M 2026) ช่วยเสริมการเติบโต",
-               "headline":  "ไฟเบอร์ AI ยังโตแรง แต่แรงขายกดราคา GLW เข้าใกล้แนวรับสำคัญ",
+               "fundamental":  "ป้อมปราการระยะยาวของ Corning มาจากความเชี่ยวชาญด้านวัสดุศาสตร์และขนาดการผลิตไฟเบอร์ออปติคัลในสหรัฐฯ ซึ่งเป็นคอขวดสำคัญของดาต้าเซ็นเตอร์ AI ผลประกอบการไตรมาส 3 ปี 2026 (ประกาศ 27 ตุลาคม) ยอดขายหลักโต 19% YoY เป็น $5.08 พันล้าน และ Core EPS พุ่ง 36% เป็น $0.91 โดยอัตรากำไรจากการดำเนินงานขยายตัว 310 bps แตะ 22.7% กลุ่ม Optical Communications โต 44% YoY สู่ $2.38 พันล้าน คิดเป็นเกือบ 47% ของยอดขายหลัก หนุนจาก Enterprise Networks ที่โต 84% และสินค้า Generative AI ที่โตกว่าเท่าตัว ผู้บริหารคาดยอดขายไตรมาส 4 อยู่ที่ $5.2–$5.3 พันล้าน (Core EPS $0.96–$1.00) พร้อมสัญญาระยะยาวในปี 2026 กับ Meta (สูงสุด $6 พันล้าน), NVIDIA, Verizon (กว่า 80 ล้านไมล์ไฟเบอร์ ช่วง 2027–2032) และ AT\u0026T ซึ่งช่วยเพิ่มความชัดเจนของรายได้ตามแผน Springboard",
+               "headline":  "ธุรกิจออปติคัล AI โตแรง สวนทางราคาหุ้นที่ปรับฐานหนักและกราฟยังเป็นขาลง",
                "news":  [
-                            "วันที่ 10 ธ.ค. 2026 หุ้น GLW ร่วง 6.88% มาที่ $101.04 ท่ามกลางแรงขายกลุ่ม Optical หลัง Ciena รายงานมาร์จิ้น Q4 ต่ำกว่าคาด และ Fed ขึ้นดอกเบี้ย 0.25% สู่ 4.00%–4.25% เมื่อวันที่ 9 ธ.ค. 2026",
-                            "วันที่ 9 ธ.ค. 2026 ผู้พัฒนาศูนย์ข้อมูล Nscale ประกาศชะลอโครงการใน West Virginia หลังการจัดหาเงินทุนเลื่อนไปต้นปี 2027 สร้างความกังวลต่อจังหวะคำสั่งซื้อสายไฟเบอร์ AI ระยะสั้น",
-                            "วันที่ 2 ธ.ค. 2026 Corning แต่งตั้ง Daniel L. Eggers ผู้บริหารระดับสูงด้านการเงินและ Data Economy จาก Constellation Energy เข้าเป็นกรรมการบริษัท มีผล 1 ธ.ค. เสริมความแข็งแกร่งด้านพลังงานและศูนย์ข้อมูล",
-                            "วันที่ 11 พ.ย. 2026 Jefferies เริ่มวิเคราะห์ GLW ด้วยคำแนะนำ Buy (เป้าราคา $134) หลัง Bernstein คงคำแนะนำ Market Perform เมื่อ 9 พ.ย. พร้อมปรับลดเป้าจาก $140 เหลือ $120",
-                            "Corning มีกำหนดจ่ายเงินปันผลรายไตรมาส $0.28 ต่อหุ้นในวันที่ 11 ธ.ค. 2026 ให้แก่ผู้ถือหุ้นที่มีรายชื่อ ณ วันที่ 13 พ.ย. 2026"
+                            "เมื่อ 18 ธันวาคม 2026 Zacks Research ปรับลดอันดับ GLW จาก Strong-Buy เป็น Hold ตามการปรับประมาณการเชิงปริมาณ หลังช่วงพฤศจิกายนมีมุมมองนักวิเคราะห์ผสมกัน ทั้ง Jefferies เริ่มคำแนะนำ Buy (เป้า $134 เมื่อ 11 พ.ย.) และ Bernstein ปรับลดเป้าเหลือ $120 (9 พ.ย.)",
+                            "เมื่อ 11 ธันวาคม 2026 Corning จ่ายเงินปันผลรายไตรมาส $0.28 ต่อหุ้นให้แก่ผู้ถือหุ้นที่มีรายชื่อ ณ วันที่ 13 พฤศจิกายน สะท้อนการคืนทุนสม่ำเสมอแม้ราคาหุ้นผันผวน",
+                            "ราคาหุ้นเหวี่ยงแรงช่วงปลายพฤศจิกายน โดยร่วงเกือบ 11% เมื่อ 20 พ.ย. ตามแรงขายกลุ่มเทค ก่อนดีดกลับราว 14.8% เมื่อ 23 พ.ย. แล้วเคลื่อนไหวออกข้างในกรอบ $99–$111 ตลอดเดือนธันวาคม",
+                            "หลังงบไตรมาส 3 (27 ต.ค.) Corning ย้ำความคืบหน้าสัญญาลูกค้าระยะยาวระดับหลายพันล้านดอลลาร์รวม 4 ฉบับ รวมถึงดีล Verizon และ AT\u0026T และรับอานิสงส์นโยบายการค้า Section 232 ของสหรัฐฯ ในธุรกิจโซลาร์"
                         ],
-               "opportunity":  "ช่องว่างระหว่างราคาหุ้นที่ปรับฐานลง 62.8% กับพื้นฐานที่เร่งตัวขึ้นเป็นประเด็นที่น่าจับตาสำหรับนักลงทุนระยะยาวในโครงสร้างพื้นฐาน AI รายได้ Optical Communications ไตรมาส 3 ปี 2026 พุ่ง 44% YoY สู่ $2.38 พันล้าน พร้อมทำกำไรสูงสุดเป็นประวัติการณ์ และคาดการณ์ Q4 ยังโตต่อ 19% สู่ $5.2–$5.3 พันล้าน สัญญาระยะยาวกับ Amazon, NVIDIA, AT\u0026T และ Verizon ช่วยสร้างความชัดเจนของรายได้หลายปี ขณะที่กรอบล่าง Bollinger Band ที่ $95.60 และจุดต่ำสุดรอบปี $83.95 เป็นโซนแนวรับสำคัญที่ควรติดตาม",
-               "opportunityCheck":  "คะแนนสัดส่วนรายได้ AI ของหน้าเว็บยังต่ำเกินจริงและควรปรับขึ้น เพราะ Optical Communications ขยายตัวถึง 47% ของรายได้ 9 เดือนแรกปี 2026 โดย Enterprise Networks โต 84% YoY ใน Q3 และ Carrier ยังได้อานิสงส์จากการเชื่อมต่อระหว่างศูนย์ข้อมูล (DCI) สูงกว่าประมาณการเดิมที่ 20% มาก นอกจากนี้ คะแนนด้านคอขวดและอำนาจการตั้งราคาก็ควรขยับขึ้นเล็กน้อย สะท้อนจากอัตรากำไรจากการดำเนินงานที่ขยาย 310 bps สู่ 22.7% และสัญญาขยายกำลังผลิตในสหรัฐฯ กับ NVIDIA และ Amazon ส่วนคะแนนด้านอื่นถือว่าเหมาะสมแล้ว",
+               "opportunity":  "หากงบไตรมาส 4 ปี 2026 ทำได้ตามกรอบ $5.2–$5.3 พันล้านและการสร้างดาต้าเซ็นเตอร์ AI ยังหนุนยอดขายโตต่อเนื่อง กำลังการผลิตในสหรัฐฯ ของ Corning จะช่วยต่อยอดการเติบโตระยะยาวตามแผน Springboard สัญญาผูกมัดหลายปีกับ Meta, NVIDIA, Verizon และ AT\u0026T ช่วยลดความผันผวนตามวัฏจักรโทรคมนาคม ขณะที่นโยบาย Section 232 หนุนธุรกิจโซลาร์ในประเทศ การทรงตัวแถวโซน $97–$108 ทำให้ระดับราคาผ่อนคลายลงมากเมื่อเทียบกับจุดสูงสุดกลางปี 2026",
+               "opportunityCheck":  "คะแนนย่อยด้านโอกาส AI บนหน้าเว็บยังประเมินต่ำกว่าความเป็นจริงล่าสุด โดยเฉพาะสัดส่วนรายได้ AI ที่ควรปรับขึ้น เพราะ Optical Communications คิดเป็นเกือบ 47% ของยอดขายหลักไตรมาส 3 ปี 2026 (Enterprise Networks โต 84% และสินค้า Gen AI โตกว่าเท่าตัว YoY) ขณะที่ฝั่ง Carrier ก็ได้แรงหนุนจากการเชื่อมดาต้าเซ็นเตอร์มากขึ้น ส่วนคะแนนคอขวดและอำนาจตั้งราคาก็ควรขยับขึ้นเล็กน้อยจากสัญญาระยะยาวกับ Meta, NVIDIA, Verizon และ AT\u0026T พร้อมอัตรากำไรจากการดำเนินงานที่ขยายตัว 310 bps ด้านการเติบโตตลาด ตำแหน่งทางการตลาด และโอกาสต่อยอดถือว่าเหมาะสมแล้ว",
                "pros":  [
-                            "ยอดขาย Optical Communications ไตรมาส 3 ปี 2026 พุ่ง 44% YoY แตะ $2.38 พันล้าน โดยกลุ่ม Enterprise โตแรง 84%",
-                            "สัญญาระยะยาวกับ Amazon และ NVIDIA หนุนเป้าหมายแผน Springboard สู่ยอดขายระดับ $20 พันล้านต่อปีสิ้นปี 2026",
-                            "อัตรากำไรจากการดำเนินงาน Q3 2026 ขยาย 310 bps สู่ 22.7% และคาด Core EPS ไตรมาส 4 โต 36% เป็น $0.96–$1.00",
-                            "เทคโนโลยีใยแก้วความหนาแน่นสูงและฐานผลิตในสหรัฐฯ สร้างความได้เปรียบและต้นทุนการเปลี่ยนผู้ผลิตที่สูงใน AI Data Center"
+                            "กลุ่ม Optical Communications ไตรมาส 3 ปี 2026 โต 44% YoY สู่ $2.38 พันล้าน โดยยอดขายสินค้า Generative AI โตมากกว่า 100%",
+                            "สัญญาระยะยาวกับ Meta, NVIDIA, Verizon (กว่า 80 ล้านไมล์ไฟเบอร์) และ AT\u0026T ช่วยล็อกความต้องการล่วงหน้าหลายปี",
+                            "Core EPS ไตรมาส 3 โต 36% YoY เป็น $0.91 จากอัตรากำไรดำเนินงานที่เพิ่ม 310 bps พร้อมคาดการณ์ไตรมาส 4 ที่ $0.96–$1.00",
+                            "มุมมองนักวิเคราะห์โดยรวมยังเป็นบวกหลังหุ้นปรับฐาน โดย Jefferies ให้ Buy ($134) และราคากลางตลาดอยู่ราว $169–$172",
+                            "จ่ายปันผล $0.28 ต่อหุ้นเมื่อ 11 ธันวาคม 2026 หนุนด้วยกระแสเงินสดอิสระปรับปรุงไตรมาส 3 ที่ $661 ล้าน"
                         ],
                "risks":  [
-                             "การชะลอ CapEx ของ Hyperscaler หรือความล่าช้าด้านเงินทุนโครงการศูนย์ข้อมูล (เช่น กรณี Nscale) ที่อาจเลื่อนคำสั่งซื้อไฟเบอร์",
-                             "แรงกดดันต่อ Valuation Multiple หากอัตราดอกเบี้ยยังอยู่ในระดับสูงต่อเนื่องหลัง Fed ขึ้นดอกเบี้ยเมื่อ 9 ธ.ค. 2026",
-                             "ความเสี่ยงด้านการบริหารต้นทุนและมาร์จิ้นจากงบลงทุน CapEx ปี 2026 ที่สูงราว $2 พันล้านเพื่อขยายกำลังผลิตในสหรัฐฯ",
-                             "ความต้องการที่ซบเซาต่อเนื่องในกลุ่ม Glass Innovations (ทีวี พีซี สมาร์ตโฟน) และความผันผวนตามวัฏจักรในกลุ่ม Solar และ Automotive"
+                             "แรงกดดันด้านมูลค่าและกระแสชะลอความร้อนแรงของหุ้น AI หาก hyperscaler ลดงบลงทุนหรือหันไปใช้เทคโนโลยีเชื่อมต่อทางเลือก",
+                             "ความเสี่ยงด้านการบริหารต้นทุนและอัตรากำไรจากการขยายกำลังผลิตออปติคัลงบลงทุนราว $2 พันล้านในปี 2026",
+                             "ความผันผวนของค่าเงิน (โดยเฉพาะเงินเยน) และการชะลอตัวของธุรกิจจอแสดงผลและยานยนต์เดิม",
+                             "หากราคาหลุดแนวรับขอบล่าง Bollinger Band ที่ $97.45 อาจเปิดทางลงไปทดสอบจุดต่ำสุด 52 สัปดาห์ที่ $83.95"
                          ],
-               "summary":  "หุ้น Corning (GLW) ร่วง 6.88% มาปิดที่ $101.04 ในวันที่ 10 ธ.ค. 2026 ส่งผลให้ราคาปรับฐานลงแล้ว 62.8% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $271.78 แรงขายล่าสุดมาจากงบ Q4 ของคู่แข่ง Ciena ที่มาร์จิ้นต่ำกว่าคาด ข่าวชะลอศูนย์ข้อมูล Nscale และการขึ้นดอกเบี้ยของ Fed เมื่อ 9 ธ.ค. ไม่ใช่ปัญหาเฉพาะตัวของ Corning ด้านพื้นฐาน ยอดขาย Optical Communications ไตรมาส 3 ปี 2026 โตแรง 44% YoY สู่ $2.38 พันล้าน หนุนโดยสัญญา Amazon และ NVIDIA แม้กราฟเทคนิคยังเป็นขาลง แต่ป้อมปราการธุรกิจไฟเบอร์ AI ยังแข็งแกร่ง",
-               "technical":  "ภาพเทคนิคของ GLW ณ วันที่ 10 ธ.ค. 2026 อยู่ในภาวะขาลงชัดเจน ราคาปิด $101.04 (-6.88%) เคลื่อนไหวต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA ซึ่งให้น้ำหนักราคาล่าสุดเพื่อดูแนวโน้ม) แบบเรียงตัวขาลงสมบูรณ์ โดย EMA 50 ($121.72) อยู่ต่ำกว่า EMA 100 ($134.25) และ EMA 200 ($136.64) ราคาจึงต่ำกว่า EMA 50 ราว 17% และต่ำกว่า EMA 200 ราว 26% ด้านโมเมนตัม MACD (12/26/9 เครื่องมือวัดแรงส่งแนวโน้ม) ยังติดลบที่ -4.04 แม้จะอยู่เหนือเส้น Signal (-4.71) เล็กน้อยด้วยค่า Histogram +0.67 บ่งชี้ว่าการพยายามทรงตัวก่อนหน้านี้ถูกแรงขายกดดันอีกครั้ง ขณะที่ RSI 14 (ดัชนีวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 40.69 อ่อนแรงแต่ยังไม่เข้าเขต Oversold ในกรอบ Bollinger Bands (20/2 ช่องความผันผวนราคา) ราคาหลุดเส้นกลาง $108.54 ลงใกล้ขอบล่าง $95.60 และอยู่โซนล่างสุด 9% ของกรอบ 52 สัปดาห์ ($83.95–$271.78) ปริมาณซื้อขาย 8.71 ล้านหุ้น สูงกว่าค่าเฉลี่ย 20 วัน (8.25 ล้านหุ้น) 5.5% ยืนยันแรงขาย แนวรับสำคัญอยู่ที่ $100.00, $95.60 และ $83.95 ส่วนแนวต้านอยู่ที่ $108.54 และ $121.50–$121.72"
+               "summary":  "Corning (GLW) ปิดที่ $107.11 ณ วันที่ 24 ธันวาคม 2026 ลดลง 60.6% จากจุดสูงสุด 52 สัปดาห์ที่ $271.78 แม้ผลประกอบการกลุ่มออปติคัลจาก AI ยังทำสถิติแข็งแกร่ง โดยไตรมาส 3 ปี 2026 ยอดขายหลักโต 19% YoY เป็น $5.08 พันล้าน และ Core EPS พุ่ง 36% เป็น $0.91 นำโดย Optical Communications ที่โต 44% สู่ $2.38 พันล้าน แรงขายกลุ่มเทคปลายพฤศจิกายนและการปรับลดอันดับของ Zacks ในเดือนธันวาคมกดราคาแกว่งออกข้างในกรอบ $99–$111 ต่ำกว่าค่าเฉลี่ยเคลื่อนที่สำคัญ ภาพรวมป้อมปราการระยะยาวยังแข็งแกร่ง แต่ระยะสั้นยังอยู่ช่วงปรับฐานมูลค่าและรอดูการรับรู้งบลงทุนขยายกำลังผลิต",
+               "technical":  "กราฟรายวันของ Corning ณ วันที่ 24 ธันวาคม 2026 ($107.11, -1.82%) ยังอยู่ในแนวโน้มขาลงชัดเจน ราคาอยู่ต่ำกว่าค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA ซึ่งช่วยกรองทิศทางแนวโน้ม) ทั้งสามเส้น ได้แก่ EMA 50 ที่ $116.79, EMA 100 ที่ $129.24 และ EMA 200 ที่ $133.72 โดยเรียงตัวในลำดับขาลง อย่างไรก็ดี โมเมนตัมระยะสั้นเริ่มชะลอแรงขาย MACD (เครื่องมือวัดแรงส่งจากส่วนต่าง EMA) ยังติดลบที่ -1.91 แต่อยู่เหนือเส้น Signal (-2.92) ให้ค่าฮิสโตแกรมเป็นบวก +1.01 ส่วน RSI 14 (มาตรวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป สูงกว่า 70 คือซื้อมากเกินไป) อยู่ที่ 47.11 ในโซนกลาง ด้าน Bollinger Bands 20/2 (กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่ใต้เส้นกลาง $108.40 เล็กน้อยระหว่างแนวรับ $97.45 กับแนวต้าน $119.36 และอยู่ในโซนล่างสุด 12% ของกรอบ 52 สัปดาห์ ($83.95–$271.78) ขณะที่ปริมาณซื้อขายอยู่ที่ 2.26 ล้านหุ้น หรือเพียง 33% ของค่าเฉลี่ย 20 วัน (6.92 ล้านหุ้น) สะท้อนบรรยากาศก่อนวันหยุดคริสต์มาสที่เบาบาง แรงขายจึงยังไม่ชัดเจนนัก"
            },
     "sources":  [
                     {
                         "date":  "2026-10-27",
                         "publisher":  "Corning Incorporated",
-                        "title":  "Corning Delivers Outstanding Third-Quarter Results",
-                        "url":  "https://www.corning.com/worldwide/en/about-us/news-events/news-releases/2026/10/corning-delivers-outstanding-third-quarter-results.html"
+                        "title":  "Corning Reports Third-Quarter 2026 Financial Results",
+                        "url":  "https://www.corning.com"
                     },
                     {
-                        "date":  "2026-12-02",
-                        "publisher":  "Corning Incorporated",
-                        "title":  "Corning Appoints Daniel Eggers to Its Board of Directors",
-                        "url":  "https://www.corning.com/worldwide/en/about-us/news-events/news-releases/2026/12/corning-appoints-daniel-eggers-to-its-board-of-directors.html"
-                    },
-                    {
-                        "date":  "2026-07-28",
-                        "publisher":  "Corning Incorporated",
-                        "title":  "Corning\u0027s Strong Second-Quarter 2026 Financial Results Demonstrate Progress on Recently Upgraded Springboard Plan",
-                        "url":  "https://www.corning.com/worldwide/en/about-us/news-events/news-releases/2026/07/corning-s-strong-second-quarter-2026-financial-results-demonstrate-progress-on-recently-upgraded-springboard-plan.html"
-                    },
-                    {
-                        "date":  "2026-10-27",
-                        "publisher":  "U.S. Securities and Exchange Commission (EDGAR)",
-                        "title":  "Corning Incorporated (CIK 0000024741) Periodic Filings (Form 10-Q / 10-K)",
+                        "date":  "2026-02-13",
+                        "publisher":  "U.S. SEC EDGAR",
+                        "title":  "Corning Incorporated FY2025 Form 10-K \u0026 Filings (CIK 0000024741)",
                         "url":  "https://www.sec.gov/edgar/browse/?CIK=0000024741"
                     },
                     {
-                        "date":  "2026-12-10",
-                        "publisher":  "TradingView / Invezz",
-                        "title":  "Corning (GLW) Market \u0026 Optical Sector News Coverage",
-                        "url":  "https://www.tradingview.com/news/invezz:d21466ddf094b-9ad5246797ed0904cfe9554d8b04135c/"
+                        "date":  "2026-12-18",
+                        "publisher":  "MarketBeat",
+                        "title":  "Corning (NYSE: GLW) Analyst Ratings \u0026 Forecast",
+                        "url":  "https://www.marketbeat.com/stocks/NYSE/GLW/forecast/"
+                    },
+                    {
+                        "date":  "2026-11-23",
+                        "publisher":  "GuruFocus",
+                        "title":  "Corning Stock Volatility and AI Data Center Updates",
+                        "url":  "https://www.gurufocus.com"
+                    },
+                    {
+                        "date":  "2026-12-20",
+                        "publisher":  "The Motley Fool",
+                        "title":  "Corning Valuation Debate After 2026 Pullback",
+                        "url":  "https://www.fool.com"
                     }
                 ],
     "revenueMix":  {
-                       "fiscalYear":  "9M 2026 (ended Sep 2026)",
+                       "fiscalYear":  "FY2025",
                        "segments":  [
                                         {
                                             "ai":  "ai",
-                                            "name":  "Optical Communications",
-                                            "name_th":  "สื่อสารผ่านใยแก้วนำแสง (Optical Communications)",
-                                            "pct":  47
+                                            "name":  "Optical – enterprise \u0026 data center",
+                                            "name_th":  "ออปติคัล – องค์กรและดาต้าเซ็นเตอร์",
+                                            "pct":  20
+                                        },
+                                        {
+                                            "ai":  "partly",
+                                            "name":  "Optical – carrier",
+                                            "name_th":  "ออปติคัล – ผู้ให้บริการโทรคมนาคม",
+                                            "pct":  20
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Glass Innovations (Display \u0026 Specialty Materials)",
-                                            "name_th":  "นวัตกรรมกระจก (Glass Innovations: จอภาพและวัสดุพิเศษ)",
-                                            "pct":  28
+                                            "name":  "Display",
+                                            "name_th":  "จอแสดงผล (Display)",
+                                            "pct":  24
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Automotive",
-                                            "name_th":  "ยานยนต์ (Automotive)",
-                                            "pct":  10
+                                            "name":  "Specialty materials",
+                                            "name_th":  "วัสดุพิเศษ (Specialty Materials)",
+                                            "pct":  14
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Solar",
-                                            "name_th":  "พลังงานแสงอาทิตย์ (Solar)",
-                                            "pct":  9
-                                        },
-                                        {
-                                            "ai":  "none",
-                                            "name":  "Life Sciences \u0026 Other",
-                                            "name_th":  "วิทยาศาสตร์ชีวภาพและอื่นๆ (Life Sciences \u0026 Other)",
-                                            "pct":  6
+                                            "name":  "Automotive, life sciences \u0026 other",
+                                            "name_th":  "ยานยนต์ วิทยาศาสตร์เพื่อชีวิต และอื่น ๆ",
+                                            "pct":  22
                                         }
                                     ],
                        "source":  "https://www.sec.gov/edgar/browse/?CIK=0000024741"

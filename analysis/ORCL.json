@@ -2,85 +2,47 @@
     "ticker":  "ORCL",
     "name":  "Oracle",
     "symbol":  "NYSE:ORCL",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:48:34Z",
+    "generatedAt":  "2026-12-25T15:15:28Z",
     "costUsd":  null,
-    "stance":  "bearish",
+    "durationSec":  71,
+    "tokens":  null,
+    "stance":  "neutral",
     "thesis":  "watch",
     "indicators":  {
                        "symbol":  "NYSE:ORCL",
                        "yahoo":  "ORCL",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:45:59Z",
-                       "price":  96.76,
-                       "open":  99.07,
-                       "high":  103.85,
-                       "low":  96.42,
-                       "volume":  35128900,
-                       "avgVolume20":  30194225,
-                       "changePct":  -2.61,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:14:20Z",
+                       "price":  120.04,
+                       "open":  119.51,
+                       "high":  120.81,
+                       "low":  118.9,
+                       "volume":  9224700,
+                       "avgVolume20":  37183730,
+                       "changePct":  1.88,
                        "historyDays":  501,
-                       "ema50":  119.09,
-                       "ema100":  131.35,
-                       "ema200":  147.29,
+                       "ema50":  117.48,
+                       "ema100":  128.17,
+                       "ema200":  143.91,
                        "bb":  {
-                                  "upper":  126.14,
-                                  "middle":  108.33,
-                                  "lower":  90.51
+                                  "upper":  126.21,
+                                  "middle":  108.06,
+                                  "lower":  89.91
                               },
                        "macd":  {
-                                    "macd":  -7.22,
-                                    "signal":  -6.7,
-                                    "hist":  -0.52
+                                    "macd":  1.09,
+                                    "signal":  -1.72,
+                                    "hist":  2.8
                                 },
-                       "rsi14":  36.88,
+                       "rsi14":  58.15,
                        "high52w":  250.25,
                        "low52w":  92.27,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         165.16
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         157.53
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         152.46
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         148.53
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         147.76
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         146.55
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         142.5
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         140.27
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         143.76
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         141.6
-                                     ],
                                      [
                                          "2026-07-08",
                                          140.49
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          96.76
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         97.18
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         98.6
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         108.32
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         112.42
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         120.01
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         120.46
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         120.98
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         118.06
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         117.82
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         120.04
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          188.51,
-                                          187.29,
-                                          185.93,
-                                          184.46,
-                                          183.02,
-                                          181.59,
-                                          180.06,
-                                          178.5,
-                                          177.14,
-                                          175.74,
                                           174.36,
                                           173.18,
                                           171.9,
@@ -642,114 +634,134 @@
                                           121.81,
                                           120.84,
                                           120,
-                                          119.09
+                                          119.09,
+                                          118.23,
+                                          117.46,
+                                          117.1,
+                                          116.92,
+                                          117.04,
+                                          117.17,
+                                          117.32,
+                                          117.35,
+                                          117.37,
+                                          117.48
                                       ]
                    },
     "en":  {
-               "caution":  "The main risk is that credit markets are pricing Oracle like junk debt despite its BBB- rating: 5-year CDS hit 384.87 bps on December 4, 2026. If OpenAI slows spending or data-center power delays push back revenue recognition, high interest costs on ~$125B in debt could trigger a downgrade to speculative grade and force further equity dilution. Watch free cash flow and funding commentary closely on December 14.",
+               "caution":  "Investors should watch Oracle\u0027s cash burn and balance sheet closely. A $24.4 billion quarterly free cash flow deficit, $90–$95 billion FY2027 CapEx guidance, and roughly $135 billion in debt leave little margin for execution delays. S\u0026P\u0027s BBB- rating sits one notch above junk, and Moody\u0027s carries a negative outlook. Heavy backlog concentration in OpenAI adds counterparty risk if AI spending slows, while thin rally volume warns against chasing short-term bounces without clearer cash-flow stabilization.",
                "cons":  [
-                            "Five-year credit default swaps hit a record 384.87 bps and 2031 bond yields reached 8.47% on December 4, 2026 after reports OpenAI missed Q4 revenue targets by ~20%.",
-                            "Roughly 45%–50% of Oracle\u0027s $664B backlog is tied to OpenAI, creating severe single-customer counterparty risk.",
-                            "Heavy AI data-center spending pushed free cash flow deeply negative and forced a $20B raise in early November 2026, including 7.00%–8.65% bonds and stock issued at $116.",
-                            "S\u0026P rates Oracle at BBB- (one notch above junk) and Moody\u0027s holds a negative outlook amid ~$125B in total debt."
+                            "Q2 FY2027 free cash flow hit negative $24.4 billion as CapEx surged to $30.8 billion on accelerated data center builds.",
+                            "Total debt stands near $135 billion, with S\u0026P at BBB- (one notch above junk) and Moody\u0027s on a negative outlook.",
+                            "November\u0027s $20 billion raise diluted equity with 86.2 million shares at $116.00 and added notes yielding up to 8.65%.",
+                            "Backlog relies heavily on OpenAI\u0027s Stargate build-out, creating single-customer concentration and execution risk.",
+                            "Price remains below EMA 100 ($128.17) and EMA 200 ($143.91), and Dec 24 volume was only 25% of the 20-day average."
                         ],
-               "fundamental":  "Oracle combines a sticky, high-margin enterprise database franchise with one of the fastest-scaling AI cloud platforms. In FY2026 (ended May 31, 2026), total revenue grew 17% to $67.4B, with Oracle Cloud Infrastructure (OCI) jumping 77% to $18.1B (27% of revenue). Momentum accelerated in Q1 FY2027 (reported September 10, 2026): revenue rose 30% YoY to $19.3B, OCI surged 121% to $7.4B (38% of sales), and remaining performance obligations reached $664B alongside full-year FY2027 revenue guidance of at least $90B. However, turning Oracle into a capital-intensive AI data-center landlord has strained the balance sheet, leading to a $20B debt-and-equity raise in early November 2026. Investors now await Q2 FY2027 earnings on December 14, 2026 for proof that capacity ramps convert cleanly into cash.",
-               "headline":  "Credit Fears Over OpenAI Sink Oracle Near 52-Week Low Ahead of Earnings",
+               "fundamental":  "Oracle is rapidly shifting from a legacy database vendor to a hyperscale AI cloud provider. In FY2026 (ended May 31, 2026), total revenue rose 17% to $67.4 billion, with OCI jumping 77% to $18.1 billion (27% of revenue). By Q2 FY2027, OCI surged 146% year-over-year to $10.0 billion—about 45% of total $22.1 billion revenue—while SaaS grew 10% to $4.3 billion and non-GAAP EPS reached $2.04. That proves Oracle\u0027s AI-cloud moat is scaling far faster than the page\u0027s old FY2025 revenue mix implies. However, database switching costs now fund an extraordinarily capital-intensive GPU build-out: management expects negative free cash flow through 1H FY2028 before turning positive in 2H FY2028, relying on $110 billion in customer prepayments and vendor financing to bridge the gap.",
+               "headline":  "OCI surges 146% on $638B backlog, but massive cash burn caps rebound",
                "news":  [
-                            "On December 4, 2026, Oracle\u0027s 5-year credit default swaps (CDS) widened to a record 384.87 bps and its 2031 bond yield hit 8.47% following reports that key customer OpenAI missed internal Q4 revenue targets by roughly 20%.",
-                            "On November 4, 2026, Oracle closed a $20B capital raise—$10B in senior notes carrying 7.00%–8.65% coupons and $10B in common stock at $116 per share—which management said completes planned funding needs through FY2030.",
-                            "In December 2026, Wall Street split on the sell-off: Truist initiated coverage at Buy ($150 target) calling shares \"too cheap to ignore,\" while Morgan Stanley trimmed its target from $210 to $180 with an Equal-weight rating.",
-                            "Oracle is scheduled to report Q2 FY2027 results after the market close on December 14, 2026, with consensus expecting ~$21.3B in revenue (+30%–33% YoY) and OCI growth above 120% YoY."
+                            "Dec 14, 2026 — Q2 FY2027 earnings beat: revenue jumped 38% year-over-year to $22.1 billion, OCI surged 146% to $10.0 billion, and non-GAAP EPS hit $2.04 (GAAP $1.58). Oracle reaffirmed $90–$95 billion FY2027 CapEx and guided Q3 revenue growth of 36%–40% in USD.",
+                            "Dec 14, 2026 — Major AI contracts and build-out: Oracle signed $42 billion in new OCI contracts with customers including Google and Meta, bringing RPO backlog to $638 billion, and completed its gigawatt-scale Abilene, Texas AI data center ahead of schedule.",
+                            "Dec 14, 2026 — Cash burn vs. funding: Q2 free cash flow fell to negative $24.4 billion on $30.8 billion CapEx, though management projected 2H FY2027 FCF to narrow to roughly negative $5 billion and confirmed FY2027–FY2030 funding is complete after deferring $110 billion in upfront outlays.",
+                            "Nov 2–4, 2026 — Capital raise: Oracle closed a $20 billion public offering split between 86.2 million shares at $116.00 (~$9.9 billion net) and $10 billion in senior notes maturing 2029–2046 at coupons of 7.00%–8.65%.",
+                            "Mid-December 2026 — Analyst stance: Consensus remains Buy, with average targets above $200, though firms recalibrated estimates (Citi at $270, Goldman Sachs at $184) to balance booming AI demand against heavy debt and CapEx."
                         ],
-               "opportunity":  "If Oracle\u0027s December 14, 2026 Q2 FY2027 report confirms that OCI revenue is scaling past $9B per quarter and data-center capacity ramps remain on schedule, credit spreads could tighten and relieve the valuation overhang. The $664B backlog and sticky database base offer substantial multi-year earnings power once peak capex passes, especially if Oracle diversifies AI compute bookings beyond OpenAI toward Meta, NVIDIA, xAI, and enterprise customers.",
-               "opportunityCheck":  "Two sub-scores warrant adjustment based on recent developments. First, AI revenue exposure looks understated: OCI expanded from 18% of sales in FY2025 to 27% in FY2026 ($18.1B) and 38% in Q1 FY2027 ($7.4B), so moving exposure higher better reflects current reality. Second, bottleneck and pricing power should move lower: rather than enjoying effortless scarcity pricing, Oracle faces heavy capex burn, power-permitting hurdles at mega-sites like Project Jupiter, 7.00%–8.65% borrowing costs, and high customer concentration in OpenAI.",
+               "opportunity":  "If Oracle executes its build-out on time, converting a $638 billion backlog into recurring cloud revenue could structurally transform its earnings power. Early delivery of the Abilene gigawatt-scale campus and $42 billion in new contracts from Google and Meta show demand extends beyond OpenAI. Management projects FY2027–FY2030 funding is fully covered and expects free cash flow to turn positive in 2H FY2028, which could eventually ease credit overhang if margins hold up as utilization rises.",
+               "opportunityCheck":  "The AI-opportunity profile needs an upward revision to AI revenue exposure because the page still relies on FY2025 data where cloud infrastructure was under a fifth of sales; OCI reached 27% of FY2026 revenue and jumped to roughly 45% of Q2 FY2027 revenue. Conversely, bottleneck and pricing power should remain capped or slightly restrained, since heavy CapEx, reliance on external Nvidia GPUs and power infrastructure, debt-funded expansion, and high customer concentration limit Oracle\u0027s near-term pricing leverage despite soaring demand.",
                "pros":  [
-                            "OCI revenue surged 121% YoY to $7.4B in Q1 FY2027 (38% of total sales), backed by a $664B remaining performance obligation (RPO) backlog.",
-                            "Management guided FY2027 revenue to at least $90B and deployed 850 MW of new data-center capacity plus 300,000+ GPUs in Q1 FY2027.",
-                            "The November 4, 2026 $20B debt-and-equity raise is intended to cover planned capital-market funding needs through FY2030.",
-                            "Core database and cloud ERP applications (Cloud Apps up 10% YoY to $4.2B in Q1 FY2027) still provide recurring enterprise cash flows."
+                            "Q2 FY2027 OCI revenue jumped 146% year-over-year to $10.0 billion, driving total revenue up 38% to $22.1 billion.",
+                            "Remaining Performance Obligations (RPO) reached $638 billion after $42 billion in new contracts with Google, Meta, and others.",
+                            "Completed the gigawatt-scale AI data center campus in Abilene, Texas ahead of schedule, proving execution capability.",
+                            "Management confirmed FY2027–FY2030 funding is complete after the $20 billion raise and $110 billion in deferred cash structures."
                         ],
                "risks":  [
-                             "Credit downgrade to junk (\"fallen angel\") if S\u0026P cuts from BBB- or Moody\u0027s acts on its negative outlook.",
-                             "OpenAI counterparty concentration (~45%–50% of RPO) if AI lab revenue growth slows further.",
-                             "Data-center power and permitting delays (such as Project Jupiter\u0027s natural-gas microgrid) deferring revenue conversion.",
-                             "Elevated interest expense from 7.00%–8.65% notes and potential further shareholder dilution."
+                             "Execution delays or power bottlenecks at gigawatt-scale sites like New Mexico (Project Jupiter) or Michigan could delay revenue while CapEx runs hot.",
+                             "Credit downgrade to junk by S\u0026P (currently BBB-) would raise borrowing costs across Oracle\u0027s roughly $135 billion debt load.",
+                             "OpenAI concentration risk: slower AI lab spending or contract restructuring would hit the $638 billion RPO thesis directly.",
+                             "High depreciation on rapidly aging GPU clusters could pressure OCI gross margins and push positive free cash flow beyond 2H FY2028."
                          ],
-               "summary":  "Oracle (ORCL) closed at $96.76 on December 10, 2026—down 61.3% from its $250.25 52-week high—as credit anxiety eclipsed explosive AI cloud growth. While OCI revenue jumped 121% YoY to $7.4B in Q1 FY2027 and backlog reached $664B, reports on December 4 that OpenAI missed Q4 revenue targets by ~20% sent Oracle\u0027s 5-year CDS to a record 384.87 bps. Following a $20B stock-and-bond raise in early November, the long-term moat thesis is on watch ahead of Q2 FY2027 earnings on December 14, 2026.",
-               "technical":  "ORCL is in a clear bearish downtrend. At $96.76 on December 10, 2026, price sits well below its three exponential moving averages (EMAs, which track average trend direction) in bearish alignment: EMA 50 at $119.09, EMA 100 at $131.35, and EMA 200 at $147.29. Momentum remains weak. The MACD (12/26/9, a trend-momentum gauge) is negative at -7.22 and below its -6.70 signal line, leaving a -0.52 histogram that shows downward pressure still intact. RSI 14 (a 0–100 momentum gauge; under 30 is oversold) stands at 36.88—weak, though not yet oversold. Volatility bands confirm the pressure: within the Bollinger Bands (20/2, a volatility range around the 20-day average), price trades near the $90.51 lower band and well under the $108.33 midline, sitting just 4.9% above its $92.27 52-week low versus its $250.25 high. Daily volume of 35.13M shares exceeded the 30.19M 20-day average by 16.3% on a -2.61% drop, confirming active selling. Key support lies at $92.27 and $90.51; resistance sits at $100, $108.33, and $119.09."
+               "summary":  "Oracle (ORCL) ended Dec 24, 2026 at $120.04, rebounding off its lows after Q2 FY2027 earnings on Dec 14 showed total revenue up 38% year-over-year to $22.1 billion and Cloud Infrastructure (OCI) surging 146% to $10.0 billion on a $638 billion backlog. Yet massive AI data center spending drove Q2 free cash flow to negative $24.4 billion, while November\u0027s $20 billion debt-and-equity raise and ~$135 billion debt load keep credit scrutiny high. Short-term technicals are recovering, but the long-term trend remains bearish on weak volume.",
+               "technical":  "As of Dec 24, 2026 (501 trading days of history), ORCL sits in a technical tug-of-war at $120.04 (+1.88%). The broader trend remains bearish: the three exponential moving averages (EMA — smoothed average prices) sit in downward order, with EMA 50 ($117.48) below EMA 100 ($128.17) and EMA 200 ($143.91). Price has reclaimed EMA 50 as near-term support, while EMA 100 and EMA 200 act as overhead resistance. Short-term momentum has turned constructive: MACD (12/26/9 — a trend-momentum indicator) stands at 1.09 above its -1.72 signal line with a positive 2.8 histogram, and RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 overbought) sits neutrally at 58.15. In volatility and range terms, ORCL trades in the upper half of its Bollinger Bands (20/2 — volatility range: lower $89.91, middle $108.06, upper $126.21), approaching $126.21 resistance, yet remains well down in its 52-week range ($92.27–$250.25). Crucially, Dec 24 volume was 9.22 million shares—about 25% of the 20-day average (37.18 million)—providing weak confirmation for a sustained breakout."
            },
     "th":  {
-               "caution":  "ความเสี่ยงหลักคือตลาดตราสารหนี้กำลังตีราคาความเสี่ยงของ Oracle ใกล้เคียงหุ้นกู้ระดับเก็งกำไร แม้เรตติ้งยังอยู่ที่ BBB- โดย CDS อายุ 5 ปีพุ่งแตะ 384.87 bps เมื่อ 4 ธ.ค. 2026 หาก OpenAI ชะลอการใช้จ่ายหรือปัญหาใบอนุญาตไฟฟ้าทำให้รับรู้รายได้ล่าช้า ภาระดอกเบี้ยจากหนี้ราว $125B อาจกดดันให้ถูกหั่นอันดับเครดิตลงสู่ระดับ Junk และอาจต้องเพิ่มทุนอีก ควรจับตาตัวเลขกระแสเงินสดอิสระและแผนการเงินในงบวันที่ 14 ธ.ค. อย่างใกล้ชิด",
+               "caution":  "นักลงทุนควรติดตามการเผาเงินสดและงบดุลของ Oracle อย่างใกล้ชิด กระแสเงินสดอิสระติดลบ $24.4 พันล้านในไตรมาสเดียว งบลงทุน FY2027 ที่ $90–$95 พันล้าน และหนี้สินราว $135 พันล้านทำให้มีพื้นที่สำหรับความผิดพลาดน้อยมาก อันดับเครดิต S\u0026P ที่ BBB- อยู่เหนือระดับขยะเพียงขั้นเดียว ส่วน Moody\u0027s ยังคงแนวโน้มเชิงลบ นอกจากนี้ Backlog ยังกระจุกตัวสูงที่ OpenAI หากการลงทุน AI ชะลอตัวจะกระทบความเชื่อมั่นทันที และวอลุ่มรีบาวด์ที่บางมากยังไม่ยืนยันการกลับตัวที่มั่นคง",
                "cons":  [
-                            "ค่าประกันความเสี่ยงผิดนัดชำระหนี้ (CDS) อายุ 5 ปีพุ่งทำสถิติสูงสุดที่ 384.87 bps และบอนด์ยีลด์รุ่นปี 2031 แตะ 8.47% เมื่อ 4 ธ.ค. 2026 หลังมีรายงานว่า OpenAI ทำรายได้ Q4 ต่ำกว่าเป้าภายในราว 20%",
-                            "ราว 45%–50% ของยอด Backlog มูลค่า $664B กระจุกตัวอยู่ที่ลูกค้ารายเดียวคือ OpenAI ทำให้มีความเสี่ยงด้านคู่สัญญาสูงมาก",
-                            "การทุ่มงบลงทุนสร้างดาต้าเซ็นเตอร์ AI ทำให้กระแสเงินสดอิสระติดลบหนัก จนต้องระดมทุน $20B เมื่อต้น พ.ย. 2026 ทั้งออกหุ้นกู้ดอกเบี้ยสูง 7.00%–8.65% และขายหุ้นเพิ่มทุนที่ $116",
-                            "S\u0026P จัดอันดับเครดิตไว้ที่ BBB- (เหนือระดับ Junk เพียงขั้นเดียว) ส่วน Moody\u0027s คงแนวโน้มเชิงลบ ท่ามกลางภาระหนี้รวมราว $125B"
+                            "กระแสเงินสดอิสระ Q2 FY2027 ติดลบ $24.4 พันล้าน จากงบลงทุน CapEx ที่พุ่งถึง $30.8 พันล้านเพื่อเร่งสร้างดาต้าเซ็นเตอร์",
+                            "หนี้สินรวมอยู่ใกล้ $135 พันล้าน โดย S\u0026P จัดอันดับที่ BBB- (เหนือระดับขยะขั้นเดียว) และ Moody\u0027s คงแนวโน้มเชิงลบ",
+                            "การระดมทุน $20 พันล้านในเดือนพฤศจิกายนทำให้เกิด Dilution จากหุ้นใหม่ 86.2 ล้านหุ้นที่ $116.00 และมีดอกเบี้ยหุ้นกู้สูงถึง 8.65%",
+                            "Backlog พึ่งพาโครงการ Stargate ของ OpenAI อย่างหนัก ก่อให้เกิดความเสี่ยงด้านการกระจุกตัวของลูกค้าและความล่าช้าในการส่งมอบ",
+                            "ราคายังอยู่ต่ำกว่า EMA 100 ($128.17) และ EMA 200 ($143.91) ขณะที่วอลุ่มวันที่ 24 ธ.ค. มีเพียง 25% ของค่าเฉลี่ย 20 วัน"
                         ],
-               "fundamental":  "Oracle ผสานธุรกิจฐานข้อมูลองค์กรที่ลูกค้าย้ายออกยากเข้ากับคลาวด์ AI ที่โตเร็วที่สุดแห่งหนึ่ง ในปีงบ FY2026 (สิ้นสุด 31 พ.ค. 2026) รายได้รวมโต 17% แตะ $67.4B โดย Oracle Cloud Infrastructure (OCI) พุ่ง 77% เป็น $18.1B (คิดเป็น 27% ของรายได้รวม) และยิ่งเร่งตัวใน Q1 FY2027 (ประกาศ 10 ก.ย. 2026) ที่รายได้รวมโต 30% YoY เป็น $19.3B โดย OCI โตถึง 121% แตะ $7.4B (38% ของยอดขาย) พร้อม Backlog สูงถึง $664B และเป้าทั้งปี FY2027 ไม่ต่ำกว่า $90B ทว่าการผันตัวเป็นเจ้าของดาต้าเซ็นเตอร์ที่ใช้เงินลงทุนมหาศาลได้กดดันงบดุลจนต้องระดมทุน $20B เมื่อต้น พ.ย. 2026 ตลาดจึงจับตางบ Q2 FY2027 วันที่ 14 ธ.ค. 2026 เพื่อดูว่าการแปลง Backlog เป็นเงินสดจริงทำได้ดีเพียงใด",
-               "headline":  "กังวลเครดิตและ OpenAI ฉุดหุ้น Oracle ใกล้จุดต่ำสุดรอบปี ก่อนประกาศงบ 14 ธ.ค.",
+               "fundamental":  "Oracle กำลังเปลี่ยนผ่านอย่างรวดเร็วจากผู้ขายฐานข้อมูลดั้งเดิมสู่ผู้ให้บริการคลาวด์ AI ระดับไฮเปอร์สเกล ในปี FY2026 (สิ้นสุด 31 พ.ค. 2026) รายได้รวมโต 17% เป็น $67.4 พันล้าน โดย OCI พุ่ง 77% เป็น $18.1 พันล้าน (27% ของรายได้) และพอถึง Q2 FY2027 รายได้ OCI ทะยาน 146% เป็น $10.0 พันล้าน หรือราว 45% ของรายได้รวม $22.1 พันล้าน ส่วน SaaS โต 10% เป็น $4.3 พันล้าน และ Non-GAAP EPS อยู่ที่ $2.04 สะท้อนว่าคูเมืองคลาวด์ AI โตเร็วกว่าสัดส่วน FY2025 เดิมบนหน้าเว็บมาก อย่างไรก็ตาม ต้นทุนการเปลี่ยนระบบฐานข้อมูลกำลังถูกใช้เป็นฐานรองรับการลงทุน GPU มหาศาล โดยผู้บริหารคาดว่ากระแสเงินสดอิสระจะยังติดลบจนถึงครึ่งแรกของ FY2028 ก่อนพลิกเป็นบวกในครึ่งหลัง FY2028 ผ่านโครงสร้างเงินล่วงหน้าลูกค้าและสินเชื่อคู่ค้าราว $110 พันล้าน",
+               "headline":  "OCI พุ่ง 146% หนุน Backlog $638B แต่กระแสเงินสดติดลบกดดันการฟื้นตัว",
                "news":  [
-                            "วันที่ 4 ธ.ค. 2026 ค่า CDS อายุ 5 ปีของ Oracle พุ่งทำสถิติสูงสุดที่ 384.87 bps และยีลด์หุ้นกู้รุ่นปี 2031 แตะ 8.47% หลังมีรายงานว่า OpenAI ซึ่งเป็นลูกค้ารายใหญ่ทำรายได้ Q4 ต่ำกว่าเป้าหมายภายในราว 20%",
-                            "วันที่ 4 พ.ย. 2026 Oracle ปิดดีลระดมทุน $20B แบ่งเป็นหุ้นกู้ไม่ด้อยสิทธิ $10B ดอกเบี้ย 7.00%–8.65% และขายหุ้นสามัญ $10B ที่ราคา $116 ต่อหุ้น โดยผู้บริหารระบุว่าเพียงพอต่อแผนการระดมทุนในตลาดทุนไปจนถึงปีงบ FY2030",
-                            "เดือน ธ.ค. 2026 มุมมองนักวิเคราะห์แตกออกเป็นสองฝั่ง โดย Truist เริ่มให้คำแนะนำ Buy (เป้า $150) มองว่าราคาหุ้นถูกเกินกว่าจะมองข้าม ขณะที่ Morgan Stanley ปรับลดราคาเป้าหมายจาก $210 เหลือ $180 (คงคำแนะนำ Equal-weight) ก่อนประกาศงบ",
-                            "Oracle มีกำหนดประกาศงบ Q2 FY2027 หลังตลาดปิดวันที่ 14 ธ.ค. 2026 โดยตลาดคาดรายได้ราว $21.3B (+30%–33% YoY) และคาดว่ารายได้ OCI จะยังโตเกิน 120% YoY"
+                            "14 ธ.ค. 2026 — งบ Q2 FY2027 ดีกว่าคาด: รายได้รวมโต 38% เทียบปีก่อนเป็น $22.1 พันล้าน OCI พุ่ง 146% เป็น $10.0 พันล้าน และ Non-GAAP EPS อยู่ที่ $2.04 (GAAP $1.58) พร้อมคงงบลงทุน FY2027 ที่ $90–$95 พันล้าน และคาดรายได้ Q3 โต 36%–40% ในสกุล USD",
+                            "14 ธ.ค. 2026 — สัญญา AI และดาต้าเซ็นเตอร์ขนาดใหญ่: Oracle เซ็นสัญญา OCI ใหม่มูลค่า $42 พันล้านกับลูกค้ารายใหญ่อย่าง Google และ Meta ดัน RPO แตะ $638 พันล้าน และสร้างดาต้าเซ็นเตอร์ AI ระดับกิกะวัตต์ที่เมือง Abilene รัฐเท็กซัสเสร็จก่อนกำหนด",
+                            "14 ธ.ค. 2026 — การเผาเงินสดเทียบกับแผนเงินทุน: กระแสเงินสดอิสระ Q2 ติดลบ $24.4 พันล้านจาก CapEx $30.8 พันล้าน แต่ผู้บริหารคาดว่าครึ่งหลัง FY2027 จะขาดดุลลดลงเหลือราว $5 พันล้าน และยืนยันว่าเงินทุนรอบ FY2027–FY2030 ครบถ้วนแล้วหลังเลื่อนเงินสดจ่ายล่วงหน้าได้ $110 พันล้าน",
+                            "2–4 พ.ย. 2026 — ปิดดีลระดมทุน $20 พันล้าน: Oracle ออกหุ้นสามัญใหม่ 86.2 ล้านหุ้นที่ราคา $116.00 (รับสุทธิราว $9.9 พันล้าน) ควบคู่กับหุ้นกู้ไม่ด้อยสิทธิ $10 พันล้าน อายุครบกำหนดปี 2029–2046 อัตราดอกเบี้ย 7.00%–8.65%",
+                            "กลาง ธ.ค. 2026 — มุมมองนักวิเคราะห์: ฉันทามติยังเป็น Buy และราคาเป้าหมายเฉลี่ยสูงกว่า $200 แม้บางแห่งปรับประมาณการ (Citi ที่ $270, Goldman Sachs ที่ $184) เพื่อชั่งน้ำหนักระหว่างดีมานด์ AI กับภาระหนี้และ CapEx ที่สูง"
                         ],
-               "opportunity":  "หากงบ Q2 FY2027 วันที่ 14 ธ.ค. 2026 ยืนยันว่ารายได้ OCI แตะระดับ $9B ต่อไตรมาสและการเปิดใช้กำลังไฟดาต้าเซ็นเตอร์ยังเป็นไปตามแผน ส่วนต่างความเสี่ยงเครดิต (Credit Spread) อาจแคบลงและช่วยคลายแรงกดดันต่อมูลค่าหุ้นได้ ยอด Backlog $664B และฐานธุรกิจฐานข้อมูลที่แข็งแกร่งยังเปิดโอกาสสร้างกำไรระยะยาวเมื่อผ่านช่วงลงทุนสูงสุด โดยเฉพาะหาก Oracle กระจายฐานลูกค้า AI ไปยัง Meta, NVIDIA, xAI และลูกค้าองค์กรได้มากขึ้น",
-               "opportunityCheck":  "มีสองคะแนนย่อยที่น่าปรับตามข้อมูลล่าสุด อย่างแรกคือสัดส่วนรายได้จาก AI (exposure) ที่ดูต่ำไปเล็กน้อย เพราะ OCI เพิ่มสัดส่วนจาก 18% ใน FY2025 เป็น 27% ใน FY2026 ($18.1B) และพุ่งถึง 38% ใน Q1 FY2027 ($7.4B) จึงควรปรับขึ้น ส่วนคะแนนด้านคอขวดและอำนาจตั้งราคา (bottleneck) ควรถูกลดลง เนื่องจาก Oracle ไม่ได้เก็บเกี่ยวกำไรจากความขาดแคลนได้อย่างสบาย แต่กลับต้องเผชิญภาระลงทุนหนัก อุปสรรคใบอนุญาตไฟฟ้าอย่างโครงการ Project Jupiter ต้นทุนกู้ยืม 7.00%–8.65% และการพึ่งพา OpenAI สูงเกินไป",
+               "opportunity":  "หาก Oracle ส่งมอบโครงสร้างพื้นฐานได้ตามแผน การทยอยรับรู้รายได้จาก Backlog มูลค่า $638 พันล้านจะเปลี่ยนโครงสร้างกำไรของบริษัทไปอีกขั้น ความสำเร็จในการสร้างแคมปัสระดับกิกะวัตต์ที่ Abilene เสร็จก่อนกำหนด รวมถึงสัญญาใหม่ $42 พันล้านจาก Google และ Meta แสดงให้เห็นว่าดีมานด์ไม่ได้พึ่งพาแค่ OpenAI รายเดียว ผู้บริหารระบุว่าเงินทุนรอบ FY2027–FY2030 เพียงพอแล้วและคาดว่าจะกลับมามีกระแสเงินสดอิสระเป็นบวกในครึ่งหลัง FY2028 ซึ่งอาจช่วยผ่อนคลายความกังวลด้านเครดิตได้เมื่ออัตราการใช้งานสูงขึ้น",
+               "opportunityCheck":  "คะแนนโอกาส AI ควรปรับเพิ่มในด้านสัดส่วนรายได้จาก AI เพราะหน้าเว็บยังอ้างอิงข้อมูล FY2025 ที่คลาวด์โครงสร้างพื้นฐานมีสัดส่วนไม่ถึงหนึ่งในห้า ขณะที่จริง ๆ OCI ขึ้นมาอยู่ที่ 27% ใน FY2026 และพุ่งแตะราว 45% ของรายได้ไตรมาส Q2 FY2027 ในทางกลับกัน ด้านคอขวดและอำนาจการตั้งราคาควรประเมินอย่างระมัดระวัง เนื่องจากงบลงทุนที่สูง การพึ่งพา GPU จาก Nvidia และระบบไฟฟ้าภายนอก การก่อหนี้ และลูกค้ากระจุกตัว ยังจำกัดอำนาจต่อรองด้านราคาในระยะสั้นแม้ดีมานด์จะร้อนแรง",
                "pros":  [
-                            "รายได้ OCI พุ่ง 121% YoY แตะ $7.4B ใน Q1 FY2027 (คิดเป็น 38% ของรายได้รวม) หนุนด้วยยอด Backlog (RPO) มหาศาลถึง $664B",
-                            "ผู้บริหารตั้งเป้ารายได้ทั้งปี FY2027 อย่างน้อย $90B และเพิ่งส่งมอบกำลังไฟดาต้าเซ็นเตอร์เพิ่ม 850 MW พร้อมติดตั้ง GPU กว่า 300,000 ตัวใน Q1 FY2027",
-                            "การระดมทุน $20B เมื่อ 4 พ.ย. 2026 ทั้งหุ้นกู้และหุ้นสามัญ ถูกวางแผนให้ครอบคลุมความต้องการเงินทุนจากตลาดทุนไปจนถึงปีงบ FY2030",
-                            "ธุรกิจฐานข้อมูลและคลาวด์ ERP (Cloud Apps โต 10% YoY เป็น $4.2B ใน Q1 FY2027) ยังสร้างกระแสเงินสดประจำจากลูกค้าองค์กรได้อย่างสม่ำเสมอ"
+                            "รายได้ OCI ใน Q2 FY2027 พุ่ง 146% เทียบปีก่อนเป็น $10.0 พันล้าน หนุนรายได้รวมโต 38% แตะ $22.1 พันล้าน",
+                            "ภาระผูกพันตามสัญญา (RPO) แตะ $638 พันล้าน หลังเซ็นสัญญาใหม่มูลค่า $42 พันล้านกับ Google, Meta และลูกค้ารายอื่น",
+                            "สร้างดาต้าเซ็นเตอร์ AI ระดับกิกะวัตต์ที่เมือง Abilene รัฐเท็กซัสเสร็จก่อนกำหนด พิสูจน์ความสามารถในการส่งมอบ",
+                            "ผู้บริหารยืนยันเงินทุนรอบ FY2027–FY2030 ครบถ้วนแล้วหลังระดมทุน $20 พันล้านและจัดโครงสร้างเลื่อนจ่าย $110 พันล้าน"
                         ],
                "risks":  [
-                             "ความเสี่ยงถูกลดอันดับเครดิตเป็นระดับ Junk (\"fallen angel\") หาก S\u0026P ปรับลดจาก BBB- หรือ Moody\u0027s ลดอันดับตามแนวโน้มเชิงลบ",
-                             "การพึ่งพา OpenAI สูงมาก (ราว 45%–50% ของ RPO) หากรายได้ของบริษัท AI ชะลอตัวลงอีก",
-                             "ความล่าช้าด้านพลังงานและใบอนุญาตดาต้าเซ็นเตอร์ (เช่น ระบบไฟฟ้านอกกริดของ Project Jupiter) ที่อาจเลื่อนการรับรู้รายได้",
-                             "ภาระดอกเบี้ยจ่ายที่พุ่งสูงจากหุ้นกู้ดอกเบี้ย 7.00%–8.65% และความเสี่ยงการเพิ่มทุนที่อาจลดสัดส่วนผู้ถือหุ้นเดิม"
+                             "ความล่าช้าในการก่อสร้างหรือข้อจำกัดด้านพลังงานที่แคมปัสขนาดใหญ่อย่างนิวเม็กซิโก (Project Jupiter) หรือมิชิแกน อาจเลื่อนการรับรู้รายได้ขณะที่ CapEx ยังไหลออกต่อเนื่อง",
+                             "หาก S\u0026P ลดอันดับเครดิตลงสู่ระดับขยะ (ปัจจุบัน BBB-) ต้นทุนการกู้ยืมจะพุ่งขึ้นบนฐานหนี้ราว $135 พันล้าน",
+                             "ความเสี่ยงจากการพึ่งพา OpenAI สูง หากงบลงทุน AI ชะลอตัวหรือมีการปรับสัญญาจะกระทบ Backlog $638 พันล้านโดยตรง",
+                             "ค่าเสื่อมราคาที่สูงของคลัสเตอร์ GPU ที่ตกรุ่นเร็วอาจกดดันอัตรากำไรขั้นต้นของ OCI และเลื่อนจุดกระแสเงินสดเป็นบวกออกไปเกินครึ่งหลัง FY2028"
                          ],
-               "summary":  "หุ้น Oracle (ORCL) ปิดที่ $96.76 เมื่อ 10 ธ.ค. 2026 ร่วงลง 61.3% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $250.25 หลังความกังวลด้านเครดิตบดบังการเติบโตของคลาวด์ AI แม้ OCI จะโต 121% YoY แตะ $7.4B ใน Q1 FY2027 และ Backlog พุ่งถึง $664B แต่ข่าววันที่ 4 ธ.ค. ว่า OpenAI ทำรายได้ Q4 ต่ำกว่าเป้าราว 20% ฉุดให้ค่า CDS อายุ 5 ปีพุ่งทำสถิติ 384.87 bps หลังเพิ่งระดมทุน $20B เมื่อต้น พ.ย. จึงต้องจับตาสมมติฐานระยะยาวอย่างใกล้ชิดก่อนงบ Q2 FY2027 วันที่ 14 ธ.ค. 2026",
-               "technical":  "ภาพเทคนิคของ ORCL อยู่ในแนวโน้มขาลงชัดเจน ราคาปิด $96.76 เมื่อ 10 ธ.ค. 2026 อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่ EMA (เส้นค่าเฉลี่ยราคาที่ใช้วัดทิศทางแนวโน้ม) ทั้งสามเส้นแบบเรียงตัวขาลง ได้แก่ EMA 50 ที่ $119.09, EMA 100 ที่ $131.35 และ EMA 200 ที่ $147.29 ด้านโมเมนตัมยังอ่อนแรง โดย MACD 12/26/9 (ตัวชี้วัดแรงส่งแนวโน้ม) ติดลบที่ -7.22 และอยู่ต่ำกว่าเส้น Signal ที่ -6.70 ทำให้ค่า Histogram ติดลบ -0.52 สะท้อนแรงขายที่ยังไม่คลาย ส่วน RSI 14 (ดัชนีวัดโมเมนตัม 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 36.88 ถือว่าอ่อนแรงแต่ยังไม่เข้าเขต Oversold ขณะที่ Bollinger Bands 20/2 (กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) แสดงราคาชิดกรอบล่าง $90.51 และห่างจากเส้นกลาง $108.33 โดยอยู่สูงกว่าจุดต่ำสุดรอบ 52 สัปดาห์ที่ $92.27 เพียง 4.9% เทียบจุดสูงสุด $250.25 ปริมาณซื้อขาย 35.13 ล้านหุ้น สูงกว่าค่าเฉลี่ย 20 วันที่ 30.19 ล้านหุ้นราว 16.3% ในวันที่ราคาลบ 2.61% ยืนยันแรงขายจริง แนวรับสำคัญอยู่ที่ $92.27 และ $90.51 แนวต้านอยู่ที่ $100, $108.33 และ $119.09"
+               "summary":  "หุ้น Oracle (ORCL) ปิดวันที่ 24 ธ.ค. 2026 ที่ $120.04 ฟื้นตัวจากจุดต่ำสุดหลังงบ Q2 FY2027 เมื่อ 14 ธ.ค. โชว์รายได้รวมโต 38% เทียบปีก่อนเป็น $22.1 พันล้าน และ Cloud Infrastructure (OCI) พุ่ง 146% แตะ $10.0 พันล้านบน Backlog $638 พันล้าน อย่างไรก็ตาม การทุ่มสร้างดาต้าเซ็นเตอร์ AI ทำให้กระแสเงินสดอิสระ Q2 ติดลบ $24.4 พันล้าน ขณะที่การระดมทุน $20 พันล้านในเดือนพฤศจิกายนและหนี้ราว $135 พันล้านยังกดดันมุมมองเครดิต สัญญาณเทคนิคระยะสั้นเริ่มฟื้นตัวแต่แนวโน้มหลักยังเป็นขาลงและวอลุ่มบาง",
+               "technical":  "ณ วันที่ 24 ธ.ค. 2026 (มีประวัติการซื้อขาย 501 วัน) ORCL อยู่ในช่วงชักเย่อทางเทคนิคที่ราคา $120.04 (+1.88%) แนวโน้มหลักยังคงเป็นขาลง โดยเส้นค่าเฉลี่ยเคลื่อนที่เอ็กซ์โปเนนเชียล (EMA — ค่าเฉลี่ยราคาที่ถ่วงน้ำหนักล่าสุด) เรียงตัวลงครบทั้งสามเส้น ได้แก่ EMA 50 ($117.48) ต่ำกว่า EMA 100 ($128.17) และ EMA 200 ($143.91) แม้ว่าราคาจะดีดกลับมายืนเหนือ EMA 50 ซึ่งเป็นแนวรับระยะสั้นได้แล้ว แต่ EMA 100 และ EMA 200 ยังเป็นแนวต้านสำคัญด้านบน ด้านโมเมนตัมระยะสั้นดูดีขึ้น MACD (12/26/9 — ตัวชี้วัดแนวโน้มและแรงส่ง) อยู่ที่ 1.09 เหนือเส้น Signal ที่ -1.72 โดยมีฮิสโทแกรมบวก 2.8 และ RSI 14 (มาตรวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป สูงกว่า 70 คือซื้อมากเกินไป) อยู่ที่ระดับกลาง 58.15 ในแง่ความผันผวน ราคาอยู่ครึ่งบนของ Bollinger Bands (20/2 — กรอบความผันผวน: ขอบล่าง $89.91, กึ่งกลาง $108.06, ขอบบน $126.21) ใกล้แนวต้าน $126.21 แต่ยังอยู่ในโซนล่างของกรอบ 52 สัปดาห์ ($92.27–$250.25) จุดที่ต้องระวังคือวอลุ่มวันที่ 24 ธ.ค. มีเพียง 9.22 ล้านหุ้น หรือราว 25% ของค่าเฉลี่ย 20 วัน (37.18 ล้านหุ้น) ทำให้แรงดีดตัวยังขาดการยืนยันที่แข็งแรง"
            },
     "sources":  [
                     {
-                        "date":  "2026-06-22",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "Oracle Corporation FY2026 Form 10-K and Q1 FY2027 Form 10-Q Filings (CIK 0001341439)",
-                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0001341439"
-                    },
-                    {
-                        "date":  "2026-11-04",
+                        "date":  "2026-12-14",
                         "publisher":  "Oracle Investor Relations",
-                        "title":  "Oracle Investor News Releases: Q1 FY2027 Results, $20B Offering, and Q2 FY2027 Earnings Date",
-                        "url":  "https://investor.oracle.com/investor-news/default.aspx"
+                        "title":  "Oracle Announces Fiscal 2027 Second Quarter Financial Results",
+                        "url":  "https://investor.oracle.com"
                     },
                     {
-                        "date":  "2026-12-04",
-                        "publisher":  "Reuters",
-                        "title":  "Oracle\u0027s five-year CDS widens to record 384.87 bps, 2031 bond yield hits 8.47% on OpenAI concerns",
-                        "url":  "https://www.reuters.com/markets/companies/ORCL.N/"
+                        "date":  "2026-11-02",
+                        "publisher":  "Oracle Newsroom",
+                        "title":  "Oracle Announces Pricing of $20 Billion Concurrent Common Stock and Senior Notes Offerings",
+                        "url":  "https://www.oracle.com/news/"
                     },
                     {
-                        "date":  "2026-12-09",
-                        "publisher":  "Investing.com",
-                        "title":  "Truist Securities initiates Oracle stock coverage with Buy rating ($150 target)",
-                        "url":  "https://www.investing.com/equities/oracle-corp"
+                        "date":  "2026-06-10",
+                        "publisher":  "Oracle Investor Relations",
+                        "title":  "Oracle Announces Fiscal 2026 Fourth Quarter and Full Year Financial Results",
+                        "url":  "https://investor.oracle.com"
                     },
                     {
-                        "date":  "2026-12-10",
-                        "publisher":  "Seeking Alpha",
-                        "title":  "Oracle Q2 FY2027 Earnings Preview and Analyst Updates",
-                        "url":  "https://seekingalpha.com/symbol/ORCL"
+                        "date":  "2026-07-09",
+                        "publisher":  "S\u0026P Global Ratings",
+                        "title":  "Oracle Corp. Downgraded to BBB- on AI CapEx and Cash Flow Deficits",
+                        "url":  "https://www.spglobal.com/ratings/"
+                    },
+                    {
+                        "date":  "2026-12-20",
+                        "publisher":  "Moody\u0027s Ratings",
+                        "title":  "Oracle Corporation Credit Opinion (Baa2 Negative)",
+                        "url":  "https://www.moodys.com/"
                     }
                 ],
     "revenueMix":  {
                        "fiscalYear":  "FY2026",
                        "segments":  [
                                         {
+                                            "ai":  "none",
+                                            "name":  "Software (License \u0026 Support)",
+                                            "name_th":  "ซอฟต์แวร์ (ไลเซนส์และค่าบำรุงรักษา)",
+                                            "pct":  36
+                                        },
+                                        {
                                             "ai":  "ai",
-                                            "name":  "Cloud Infrastructure (OCI)",
-                                            "name_th":  "โครงสร้างพื้นฐานคลาวด์ (OCI)",
+                                            "name":  "Cloud Infrastructure (OCI / IaaS)",
+                                            "name_th":  "โครงสร้างพื้นฐานคลาวด์ (OCI / IaaS)",
                                             "pct":  27
                                         },
                                         {
@@ -760,23 +772,17 @@
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Software Licenses \u0026 Support",
-                                            "name_th":  "ไลเซนส์ซอฟต์แวร์และค่าบำรุงรักษา",
-                                            "pct":  36
-                                        },
-                                        {
-                                            "ai":  "none",
                                             "name":  "Services",
-                                            "name_th":  "บริการให้คำปรึกษาและติดตั้ง",
+                                            "name_th":  "บริการ (Services)",
                                             "pct":  8
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "Hardware",
-                                            "name_th":  "ฮาร์ดแวร์",
+                                            "name_th":  "ฮาร์ดแวร์ (Hardware)",
                                             "pct":  5
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/edgar/browse/?CIK=0001341439"
+                       "source":  "https://investor.oracle.com"
                    }
 }

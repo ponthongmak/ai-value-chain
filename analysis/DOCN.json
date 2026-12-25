@@ -2,85 +2,47 @@
     "ticker":  "DOCN",
     "name":  "DigitalOcean",
     "symbol":  "NYSE:DOCN",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:24:19Z",
+    "generatedAt":  "2026-12-25T15:00:27Z",
     "costUsd":  null,
+    "durationSec":  154,
+    "tokens":  null,
     "stance":  "bearish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NYSE:DOCN",
                        "yahoo":  "DOCN",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:21:35Z",
-                       "price":  75.82,
-                       "open":  79.55,
-                       "high":  81.36,
-                       "low":  75.12,
-                       "volume":  1666400,
-                       "avgVolume20":  2458810,
-                       "changePct":  -6.04,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T14:58:42Z",
+                       "price":  82.82,
+                       "open":  81.83,
+                       "high":  83.82,
+                       "low":  81.39,
+                       "volume":  446100,
+                       "avgVolume20":  2038165,
+                       "changePct":  0.99,
                        "historyDays":  501,
-                       "ema50":  91.72,
-                       "ema100":  102.55,
-                       "ema200":  101.76,
+                       "ema50":  88.06,
+                       "ema100":  98.54,
+                       "ema200":  99.7,
                        "bb":  {
-                                  "upper":  89.09,
-                                  "middle":  78.83,
-                                  "lower":  68.56
+                                  "upper":  87.56,
+                                  "middle":  79.76,
+                                  "lower":  71.96
                               },
                        "macd":  {
-                                    "macd":  -3.75,
-                                    "signal":  -5.02,
-                                    "hist":  1.27
+                                    "macd":  -0.68,
+                                    "signal":  -1.99,
+                                    "hist":  1.31
                                 },
-                       "rsi14":  43.11,
+                       "rsi14":  51.13,
                        "high52w":  187.5,
-                       "low52w":  43.81,
+                       "low52w":  47.2,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         157.18
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         148.59
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         145.34
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         139.28
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         149.86
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         157.03
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         144.58
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         130.13
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         131.37
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         137.04
-                                     ],
                                      [
                                          "2026-07-08",
                                          140.47
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          75.82
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         74.01
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         75.55
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         74.13
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         78.06
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         83.75
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         86.9
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         83.59
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         81.76
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         82.01
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         82.82
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          144.54,
-                                          144.7,
-                                          144.72,
-                                          144.51,
-                                          144.72,
-                                          145.2,
-                                          145.18,
-                                          144.59,
-                                          144.07,
-                                          143.79,
                                           143.66,
                                           143.55,
                                           143.04,
@@ -642,129 +634,135 @@
                                           93.42,
                                           92.85,
                                           92.37,
-                                          91.72
+                                          91.72,
+                                          91.03,
+                                          90.42,
+                                          89.78,
+                                          89.32,
+                                          89.11,
+                                          89.02,
+                                          88.81,
+                                          88.53,
+                                          88.27,
+                                          88.06
                                       ]
                    },
     "en":  {
-               "caution":  "Rapid AI scaling carries real financial trade-offs. DigitalOcean filed a $1.0 billion at-the-market equity program on November 3, 2026, following a July 2026 share offering, creating ongoing shareholder dilution risk. Nine-month 2026 property and equipment CapEx jumped to $186.7 million, and management acknowledged at the December 10 Barclays conference that bringing 75 MW of new 2027 capacity online pressures near-term gross margins. Investors should also watch for any slowdown in AI inference demand or hyperscaler price cuts.",
+               "caution":  "Near-term caution centers on price action and balance-sheet execution. DOCN trades below all three key moving averages, and thin holiday volume on December 24, 2026 shows weak conviction behind the bounce. Even with 45% adjusted EBITDA margins, the Q3 2026 GAAP net loss of $42.6 million (from a $57 million convertible note conversion charge), the $725 million equipment financing facility, and CFO Matt Steinfort\u0027s $5.85 million share sale on November 19, 2026 highlight dilution, leverage, and sentiment overhangs. Multiple compression from the $187.50 peak could linger if 2027 capex weighs on free cash flow.",
                "cons":  [
-                            "A $1.0 billion ATM equity offering filed November 3, 2026 adds ongoing dilution overhang after July 2026 share issuance.",
-                            "Expanding data-center capacity (75 MW committed for 2027) is driving higher CapEx ($186.7 million in 9M 2026) and near-term gross-margin pressure.",
-                            "DOCN remains in a steep technical downtrend, down 59.6% from its $187.50 52-week high and trading below all key EMAs.",
-                            "Wall Street firms cut price targets amid sector re-rating, including Morgan Stanley ($150 to $115 on December 9) and Goldman Sachs ($178 to $156)."
+                            "Shares remain ~56% below the $187.50 52-week high and below the 50-, 100-, and 200-day EMAs.",
+                            "Q3 2026 posted a $42.6 million GAAP net loss due to a $57 million convertible note conversion charge.",
+                            "KeyBanc cut its target from $180 to $130 and Barclays trimmed from $161 to $140 amid software multiple compression.",
+                            "CFO Matt Steinfort sold 71,943 shares ($5.85 million) on November 19, 2026, adding to heavy trailing insider selling.",
+                            "Heavy GPU infrastructure scaling via a $725 million equipment facility raises capital intensity and depreciation risks."
                         ],
-               "fundamental":  "DigitalOcean is evolving from a simple SMB cloud into an AI-native platform for inference and autonomous agents, rather than a bare-metal GPU training \u0027neocloud.\u0027 On November 3, 2026, Q3 revenue rose 40% year-over-year to $321.2 million (fifth straight quarter of acceleration), with $1,285 million total ARR and $376 million AI Customer ARR (+288%). Crucially, roughly 90% of AI customer revenue comes from full-stack users of core cloud primitives, and $1 million+ customer ARR grew 273% to $386 million—reinforcing its developer-experience moat. Adjusted EBITDA margin reached 45% ($144.2 million) with ~$220 million trailing adjusted free cash flow, though GAAP net loss was $42.6 million due to a one-time $57.1 million convertible-note charge. To fund 75 MW of 2027 capacity, management secured a $785 million equipment facility and filed a $1.0 billion ATM equity offering.",
-               "headline":  "DigitalOcean slides to $75.82 despite 40% Q3 growth and 60%+ 2027 outlook",
+               "fundamental":  "DigitalOcean has shifted from a simple developer and SMB cloud host into an AI-native cloud centered on inference and agentic workloads. In Q3 2026 (reported November 3, 2026), total revenue reached $321.2 million (+40% YoY), its fifth consecutive quarter of accelerating growth, while adjusted EBITDA hit $144.2 million (44.9% margin) and non-GAAP diluted EPS was $0.45. Annual run-rate revenue (ARR) climbed to roughly $1.285 billion after adding a record $160 million. AI Customer ARR jumped 288% YoY to $376 million, while customers spending over $1 million annually grew 273% YoY to $386 million ARR. Note that DigitalOcean\u0027s AI Customer ARR counts all revenue from customers using at least one AI/ML service, including their core cloud spend. Management raised Q4 2026 exit growth guidance to 44–45% and projected 60%+ revenue growth for 2027, updating the FY2025 $901.4 million baseline where AI represented roughly 15%.",
+               "headline":  "Strong AI-native growth contrasts with a steep post-peak technical slump",
                "news":  [
-                            "On December 10, 2026, CFO Matt Steinfort spoke at the Barclays 24th Annual Global Technology Conference, distancing DigitalOcean from capital-heavy GPU training \u0027neoclouds\u0027 and highlighting 75 MW of committed 2027 capacity alongside near-term margin pressure from new infrastructure.",
-                            "On December 9, 2026, Morgan Stanley maintained an Overweight rating on DOCN while lowering its price target from $150 to $115, calling the three-month selloff an attractive entry point relative to riskier neocloud peers.",
-                            "In mid-November 2026, DigitalOcean expanded its agentic and SMB AI suite, launching the Cuttlefish iPhone app on November 5 with Box to supervise Managed Agents and bringing the Cloudways AI Website Builder to general availability.",
-                            "On November 3, 2026, DigitalOcean reported Q3 2026 revenue of $321.2 million (+40% YoY), AI Customer ARR of $376 million (+288% YoY), and raised its FY2027 revenue growth outlook to 60%+, while simultaneously filing a $1.0 billion ATM equity distribution agreement."
+                            "Dec 10, 2026 — At the Barclays 24th Annual Global Technology Conference, CFO Matt Steinfort detailed ~$900 million in core cloud ARR alongside ~$376 million in AI ARR (~300% YoY growth), emphasizing lower leverage and healthier margins than GPU-rental \"neoclouds.\"",
+                            "Nov 19, 2026 — SEC filings showed CFO Matt Steinfort sold 71,943 shares at an average of $81.34 (~$5.85 million), following notable executive and director selling earlier in 2026.",
+                            "Nov 2026 — KeyBanc lowered its price target from $180 to $130 (Overweight) and Barclays trimmed its target from $161 to $140 (Overweight), citing broader software valuation compression despite strong Q3 guidance.",
+                            "Nov 5, 2026 — DigitalOcean launched Cuttlefish, an iPhone app for supervising Managed Agents with Face ID approvals, alongside Box as launch partner; subsidiary Cloudways also introduced an AI website builder in mid-November.",
+                            "Nov 3, 2026 — Q3 2026 revenue hit $321.2 million (+40% YoY) with AI Customer ARR up 288% to $376 million and record $160 million incremental ARR; Q4 exit growth was raised to 44–45% and FY2027 outlook to 60%+."
                         ],
-               "opportunity":  "If DigitalOcean executes on its 60%+ 2027 revenue growth outlook while sustaining 40%+ adjusted EBITDA margins, the disconnect between its 59.6% stock pullback and accelerating fundamentals could narrow. Focusing on high-margin inference and agentic tools like Managed Agents and Cuttlefish—where 90% of AI customers also adopt core cloud products—differentiates DOCN from single-contract GPU rental peers. Long-term holders watching for technical stabilization around $68.56 support or a reclaim of the $78.83–$91.72 resistance zone have clear operational milestones to track.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores look outdated after Q3 2026 results. AI revenue exposure should be raised meaningfully: AI Customer ARR reached $376 million (29% of total $1,285 million ARR, up 288% year-over-year), nearly double the page\u0027s prior estimate, with 60%+ 2027 revenue growth guided. Market position in developer-focused AI inference and agentic workloads also merits a modest bump given 90% full-stack cross-adoption. However, keeping bottleneck and pricing power low remains appropriate, as DigitalOcean still depends on third-party NVIDIA/AMD GPUs and faces hyperscaler competition.",
+               "opportunity":  "Long-term opportunity hinges on DigitalOcean capturing production AI inference and agentic workloads for developers, SMBs, and digital-native firms that want simplicity without hyperscaler complexity. Inference token volume surged roughly 10x quarter-over-quarter in Q3 2026, and new offerings like Managed Agents, Cuttlefish, and the Box integration deepen platform stickiness. If management executes toward its 60%+ 2027 revenue growth target while defending ~45% adjusted EBITDA margins and separating itself from leveraged single-tenant neoclouds, the current ~$82.82 reset reflects a much larger AI revenue base than in FY2025.",
+               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores look too conservative on AI revenue exposure and, to a lesser degree, market growth. The page still reflects a FY2025 AI mix near 15%, whereas Q3 2026 AI Customer ARR reached $376 million (+288% YoY), roughly 29% of total ARR. I would move AI revenue exposure upward noticeably, and nudge market growth slightly higher given the 60%+ FY2027 growth outlook. Position, bottleneck/pricing power, and optionality look roughly appropriate because DigitalOcean still relies on third-party NVIDIA and AMD GPUs and faces intense hyperscaler and neocloud competition.",
                "pros":  [
-                            "Q3 2026 revenue accelerated for a fifth straight quarter to $321.2 million (+40% YoY), with FY2027 growth guided to 60%+.",
-                            "AI Customer ARR jumped 288% YoY to $376 million (~29% of total ARR), with inference revenue surging nearly 600%.",
-                            "Roughly 90% of AI customer revenue comes from full-stack core-cloud users, while $1M+ customer ARR rose 273% to $386 million.",
-                            "Profitability remains resilient with a 45% Q3 Adjusted EBITDA margin ($144.2 million) and ~$220 million trailing adjusted free cash flow."
+                            "Q3 2026 revenue jumped 40% YoY to $321.2 million, marking five straight quarters of accelerating growth.",
+                            "AI Customer ARR surged 288% YoY to $376 million, driven by ~10x QoQ inference token volume growth.",
+                            "Management raised Q4 2026 exit revenue growth to 44–45% and full-year 2027 guidance to 60%+.",
+                            "Core cloud remains profitable with $144.2 million in Q3 adjusted EBITDA (44.9% margin) and $130 million adjusted free cash flow.",
+                            "New Cuttlefish mobile app (with Box) and Cloudways AI builder extend DigitalOcean\u0027s developer-friendly moat into agentic AI."
                         ],
                "risks":  [
-                             "Shareholder dilution from the $1.0 billion ATM equity program filed November 3, 2026 and prior equity issuance.",
-                             "Near-term gross margin compression and execution risk while scaling 75 MW of committed 2027 data-center capacity.",
-                             "Dependence on third-party NVIDIA and AMD GPU supply and intense competition from hyperscalers and specialized neoclouds.",
-                             "High stock volatility tied to broader AI infrastructure sentiment and valuation resets."
+                             "Intensifying competition from hyperscalers (AWS, Azure, GCP) and specialized GPU neoclouds in AI inference pricing.",
+                             "Customer concentration risk among large $1M+ ARR cohorts (now $386 million ARR) whose AI workloads can shift quickly.",
+                             "Execution and depreciation risk from deploying $725 million in equipment financing for GPU capacity.",
+                             "Continued valuation multiple compression or GAAP losses from convertible debt refinancing and stock-based compensation.",
+                             "Ongoing insider selling weakening investor sentiment during technical downtrends."
                          ],
-               "summary":  "DigitalOcean (DOCN) closed at $75.82 on December 10, 2026, down 6.04% on the day and 59.6% below its $187.50 52-week high. The selloff contrasts sharply with surging fundamentals: Q3 2026 revenue (reported November 3) jumped 40% year-over-year to $321.2 million, AI Customer ARR surged 288% to $376 million, and management guided 60%+ revenue growth for 2027. However, a $1.0 billion at-the-market equity program, heavier data-center spending, and sector-wide AI infrastructure multiple compression have weighed on the stock. The long-term developer-cloud moat remains intact, though technicals stay bearish.",
-               "technical":  "DOCN\u0027s chart remains decisively bearish as of December 10, 2026. At $75.82 (down 6.04%), the stock trades well below its 50-day, 100-day, and 200-day exponential moving averages (EMAs, trend-tracking averages) at $91.72, $102.55, and $101.76, with the EMA 50 below the EMA 200 confirming a medium-term downtrend. Momentum shows tentative stabilization rather than reversal: MACD (a trend-momentum gauge) sits deep in negative territory at -3.75, though above its -5.02 signal line for a +1.27 histogram, while RSI 14 (a 0–100 momentum gauge; under 30 is oversold) sits at a weak 43.11. Price sits in the lower half of its 20-day Bollinger Bands (a volatility channel between $68.56 and $89.09, middle at $78.83) and at the 22nd percentile of its $43.81–$187.50 52-week range. Volume on December 10 was 1.67 million shares, 32% below the 20-day average of 2.46 million, indicating a lack of buyers rather than panic capitulation. Key technical support sits near the lower Bollinger Band ($68.56), with overhead resistance at $78.83 and $89.09–$91.72."
+               "summary":  "DigitalOcean (DOCN) closed at $82.82 on December 24, 2026, down about 56% from its June 2026 52-week high of $187.50 despite rapidly accelerating AI fundamentals. Q3 2026 revenue grew 40% YoY to $321.2 million as AI Customer ARR surged 288% to $376 million, prompting management to raise 2027 revenue growth guidance to 60%+. However, valuation multiple compression, analyst target trims, insider selling by the CFO, and a GAAP net loss from debt conversion charges have weighed on the stock. Technically, the trend stays bearish below all key EMAs, though momentum is starting to stabilize.",
+               "technical":  "As of December 24, 2026, DOCN trades at $82.82 (+0.99% on the day) in a bearish primary trend. Price sits below all three exponential moving averages (EMA — smoothed average price trends): EMA 50 ($88.06), EMA 100 ($98.54), and EMA 200 ($99.70), aligned in bearish order (50 \u003c 100 \u003c 200). In its 52-week range ($47.20 to $187.50), the stock sits roughly 25% above the low and 56% below the peak. Short-term momentum is stabilizing: MACD (12/26/9 — a trend-momentum gauge) shows the line (-0.68) above its signal (-1.99) with a positive histogram (+1.31), though both lines remain below zero. RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 is overbought) stands neutral at 51.13. Inside Bollinger Bands (20/2 — volatility boundaries around the 20-day mean), price sits slightly above the middle band ($79.76) toward the upper band ($87.56), which pairs with EMA 50 ($88.06) as near-term resistance; support sits near $79.76 and the lower band ($71.96). Volume was just 446,100 shares versus a 20-day average of 2,038,165 (~0.22x), reflecting thin Christmas Eve trading and weak bounce conviction."
            },
     "th":  {
-               "caution":  "การขยายโครงสร้างพื้นฐาน AI อย่างรวดเร็วมีต้นทุนทางการเงินที่ต้องจับตา DigitalOcean ยื่นแผนขายหุ้นเพิ่มทุนแบบ ATM วงเงิน $1.0 พันล้านเมื่อวันที่ 3 พ.ย. 2026 ต่อจากรอบขายหุ้นในเดือน ก.ค. ทำให้มีความเสี่ยงด้าน Dilution ต่อเนื่อง ขณะที่งบลงทุน CapEx งวด 9 เดือนปี 2026 เพิ่มขึ้นเป็น $186.7 ล้าน และผู้บริหารยอมรับในงาน Barclays วันที่ 10 ธ.ค. ว่าการเปิดศูนย์ข้อมูลใหม่ 75 MW ในปี 2027 จะกดดันอัตรากำไรขั้นต้นระยะสั้น นอกจากนี้ยังต้องระวังความเสี่ยงหากดีมานด์ inference ชะลอตัวหรือคลาวด์ยักษ์ใหญ่ลดราคาแข่งขัน",
+               "caution":  "ข้อควรระวังระยะสั้นอยู่ที่ภาพทางเทคนิคและการบริหารงบดุล ราคาหุ้น DOCN ยังต่ำกว่าเส้นค่าเฉลี่ยสำคัญทั้งสามเส้น และปริมาณการซื้อขายที่เบาบางมากในวันที่ 24 ธันวาคม 2026 สะท้อนว่าการดีดตัวขาดแรงหนุนที่ชัดเจน แม้ Adjusted EBITDA margin จะสูงถึง 45% แต่ผลขาดทุนสุทธิตามมาตรฐาน GAAP ที่ 42.6 ล้านดอลลาร์ใน Q3 2026 (จากค่าใช้จ่ายการแปลงสภาพหุ้นกู้ 57 ล้านดอลลาร์) วงเงินสินเชื่ออุปกรณ์ 725 ล้านดอลลาร์ และการขายหุ้นของ CFO Matt Steinfort มูลค่า 5.85 ล้านดอลลาร์เมื่อ 19 พฤศจิกายน 2026 ยังกดดันความเชื่อมั่นและอาจจำกัด Valuation หากงบลงทุนปี 2027 กระทบกระแสเงินสดอิสระ",
                "cons":  [
-                            "แผนขายหุ้นเพิ่มทุนแบบ ATM วงเงิน $1.0 พันล้าน (3 พ.ย. 2026) สร้างแรงกดดันเรื่อง Dilution ต่อเนื่องหลังเพิ่งออกหุ้นในเดือน ก.ค.",
-                            "การขยายศูนย์ข้อมูล 75 MW สำหรับปี 2027 ดันงบลงทุน CapEx (9M 2026 อยู่ที่ $186.7 ล้าน) และกดดันอัตรากำไรขั้นต้นระยะสั้น",
-                            "กราฟเทคนิคยังอยู่ในขาลงชัดเจน ราคาต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($187.50) ถึง 59.6% และอยู่ใต้เส้น EMA สำคัญทุกเส้น",
-                            "นักวิเคราะห์หลายแห่งปรับลดราคาเป้าหมายตามแรงเทขายกลุ่ม AI เช่น Morgan Stanley ($150 เหลือ $115 วันที่ 9 ธ.ค.) และ Goldman Sachs ($178 เหลือ $156)"
+                            "ราคาหุ้นยังต่ำกว่าจุดสูงสุด 52 สัปดาห์ ($187.50) ราว 56% และต่ำกว่าเส้น EMA 50, 100 และ 200 วัน",
+                            "Q3 2026 ขาดทุนสุทธิ GAAP 42.6 ล้านดอลลาร์ จากค่าใช้จ่ายการแปลงสภาพหุ้นกู้ 57 ล้านดอลลาร์",
+                            "KeyBanc ลดเป้าจาก $180 เหลือ $130 และ Barclays ปรับลดจาก $161 เหลือ $140 ตามแรงกดดัน Multiple ของหุ้นซอฟต์แวร์",
+                            "CFO Matt Steinfort ขายหุ้น 71,943 หุ้น (5.85 ล้านดอลลาร์) เมื่อ 19 พฤศจิกายน 2026 เพิ่มแรงกดดันด้าน Insider selling",
+                            "การขยาย GPU ด้วยวงเงินสินเชื่ออุปกรณ์ 725 ล้านดอลลาร์เพิ่มภาระการลงทุนและความเสี่ยงค่าเสื่อมราคา"
                         ],
-               "fundamental":  "DigitalOcean กำลังเปลี่ยนผ่านจากคลาวด์สำหรับนักพัฒนาและ SMB สู่แพลตฟอร์ม AI-Native ที่เน้นงาน inference และ AI agent แทนการแข่งปล่อยเช่า GPU เทรนนิ่งแบบ neocloud งบ Q3 2026 (ประกาศ 3 พ.ย. 2026) รายได้โต 40% YoY แตะ $321.2 ล้าน (เร่งตัว 5 ไตรมาสติด) ARR รวม $1,285 ล้าน โดย AI Customer ARR พุ่ง 288% เป็น $376 ล้าน จุดแข็งคือราว 90% ของรายได้ลูกค้า AI ใช้บริการคลาวด์พื้นฐานร่วมด้วย และ ARR จากลูกค้ารายใหญ่ ($1 ล้านขึ้นไป) โต 273% เป็น $386 ล้าน ตอกย้ำคูเมืองด้านประสบการณ์นักพัฒนา กำไรยังแกร่งด้วย Adjusted EBITDA margin 45% ($144.2 ล้าน) และ adjusted FCF ย้อนหลัง 12 เดือนราว $220 ล้าน แม้ขาดทุนสุทธิ GAAP $42.6 ล้านจากค่าใช้จ่ายแปลงหุ้นกู้ครั้งเดียว $57.1 ล้าน เพื่อรองรับกำลังไฟ 75 MW ในปี 2027 บริษัทจัดหาสินเชื่ออุปกรณ์ $785 ล้านและยื่นแผนเพิ่มทุน ATM $1.0 พันล้าน",
-               "headline":  "DOCN ร่วงแตะ $75.82 สวนทางงบ Q3 โต 40% และเป้ารายได้ปี 2027 โต 60%+",
+               "fundamental":  "DigitalOcean กำลังเปลี่ยนผ่านจากผู้ให้บริการคลาวด์ที่ใช้งานง่ายสำหรับนักพัฒนาและ SME ไปสู่ AI-native cloud ที่เน้นงาน Inference และ AI Agent ใน Q3 2026 (ประกาศ 3 พฤศจิกายน 2026) รายได้รวมอยู่ที่ 321.2 ล้านดอลลาร์ (+40% YoY) เร่งตัวต่อเนื่องเป็นไตรมาสที่ 5 ขณะที่ Adjusted EBITDA อยู่ที่ 144.2 ล้านดอลลาร์ (margin 44.9%) และ Non-GAAP diluted EPS อยู่ที่ $0.45 รายได้ต่อปีแบบ Run-rate (ARR) ขยับขึ้นเป็นราว 1.285 พันล้านดอลลาร์ หลังทำสถิติเพิ่ม ARR ได้ 160 ล้านดอลลาร์ในไตรมาสเดียว โดย ARR ลูกค้า AI พุ่ง 288% YoY เป็น 376 ล้านดอลลาร์ และลูกค้ากลุ่ม 1 ล้านดอลลาร์ขึ้นไปโต 273% YoY เป็น 386 ล้านดอลลาร์ (ทั้งนี้ AI Customer ARR นับรายได้ทั้งหมดของลูกค้าที่ใช้บริการ AI/ML อย่างน้อยหนึ่งตัว) ผู้บริหารปรับขึ้นคาดการณ์อัตราเติบโต Q4 2026 exit เป็น 44–45% และคาดปี 2027 โต 60%+ เพิ่มขึ้นมากจากฐาน FY2025 ที่รายได้รวม 901.4 ล้านดอลลาร์และสัดส่วน AI ราว 15%",
+               "headline":  "การเติบโตสาย AI เร่งตัวแรง สวนทางภาพทางเทคนิคที่ยังอยู่ในขาลง",
                "news":  [
-                            "วันที่ 10 ธ.ค. 2026 CFO Matt Steinfort ร่วมงาน Barclays 24th Annual Global Technology Conference ย้ำว่า DigitalOcean แตกต่างจาก neocloud ที่เน้นเช่า GPU เทรนนิ่ง พร้อมเผยกำลังไฟที่จองไว้ 75 MW สำหรับปี 2027 แต่ยอมรับว่าต้นทุนขยายศูนย์ข้อมูลจะกดดันมาร์จิ้นระยะสั้น",
-                            "วันที่ 9 ธ.ค. 2026 Morgan Stanley คงคำแนะนำ Overweight แต่ปรับลดราคาเป้าหมายจาก $150 เหลือ $115 โดยมองว่าการปรับฐานกว่า 40% ในรอบ 3 เดือนสร้างจังหวะที่น่าสนใจเมื่อเทียบกับกลุ่ม neocloud ที่เสี่ยงกว่า",
-                            "กลางเดือน พ.ย. 2026 DigitalOcean เปิดตัวผลิตภัณฑ์ AI ต่อเนื่อง ได้แก่ แอป Cuttlefish บน iPhone (5 พ.ย.) ร่วมกับ Box เพื่อควบคุม Managed Agents และเปิดใช้งานจริง Cloudways AI Website Builder สำหรับลูกค้า SMB",
-                            "วันที่ 3 พ.ย. 2026 DigitalOcean รายงานรายได้ Q3 2026 ที่ $321.2 ล้าน (+40% YoY) AI Customer ARR แตะ $376 ล้าน (+288% YoY) พร้อมปรับเพิ่มเป้าการเติบโตปี 2027 เป็น 60%+ และยื่นแผนขายหุ้นเพิ่มทุนแบบ ATM วงเงิน $1.0 พันล้าน"
+                            "10 ธ.ค. 2026 — ในงาน Barclays 24th Annual Global Technology Conference CFO Matt Steinfort เปิดเผย ARR คลาวด์หลักราว 900 ล้านดอลลาร์ ควบคู่ ARR สาย AI ราว 376 ล้านดอลลาร์ (โตเกือบ 300% YoY) พร้อมย้ำโครงสร้างหนี้ต่ำและมาร์จิ้นที่ดีกว่า \"neocloud\" ที่เน้นปล่อยเช่า GPU",
+                            "19 พ.ย. 2026 — แบบฟอร์ม SEC ระบุว่า CFO Matt Steinfort ขายหุ้น 71,943 หุ้นที่ราคาเฉลี่ย $81.34 (ราว 5.85 ล้านดอลลาร์) ต่อเนื่องจากการขายหุ้นของผู้บริหารและกรรมการก่อนหน้านี้ในปี 2026",
+                            "พ.ย. 2026 — KeyBanc ลดราคาเป้าหมายจาก $180 เป็น $130 (Overweight) และ Barclays ปรับลดจาก $161 เป็น $140 (Overweight) จากการหดตัวของ Multiple หุ้นซอฟต์แวร์แม้ Guidance ไตรมาส 3 จะแข็งแกร่ง",
+                            "5 พ.ย. 2026 — เปิดตัว Cuttlefish แอป iPhone สำหรับดูแล AI Agent จากระยะไกลพร้อมระบบยืนยันตัวตน Face ID โดยมี Box เป็นพันธมิตรเปิดตัว ขณะที่ Cloudways บริษัทลูกเปิดตัว AI website builder ในช่วงกลางเดือนพฤศจิกายน",
+                            "3 พ.ย. 2026 — รายงานรายได้ Q3 2026 ที่ 321.2 ล้านดอลลาร์ (+40% YoY) AI Customer ARR พุ่ง 288% เป็น 376 ล้านดอลลาร์ เพิ่ม ARR สูงสุดเป็นประวัติการณ์ 160 ล้านดอลลาร์ พร้อมปรับเป้าโต Q4 exit เป็น 44–45% และปี 2027 เป็น 60%+"
                         ],
-               "opportunity":  "หาก DigitalOcean ทำได้ตามเป้ารายได้ปี 2027 ที่โต 60%+ พร้อมรักษา Adjusted EBITDA margin เหนือ 40% ช่องว่างระหว่างราคาหุ้นที่ร่วงลง 59.6% กับพื้นฐานที่เร่งตัวมีโอกาสแคบลง การโฟกัสตลาด inference และเครื่องมือ agent อย่าง Managed Agents และ Cuttlefish ซึ่งลูกค้า AI กว่า 90% ใช้คลาวด์พื้นฐานร่วมด้วย ช่วยสร้างความต่างจากผู้ให้เช่า GPU รายอื่น นักลงทุนระยะยาวที่รอสัญญาณตั้งฐานทางเทคนิคแถวแนวรับ $68.56 หรือการกลับมายืนเหนือแนวต้าน $78.83–$91.72 มีตัวเลขการดำเนินงานที่ติดตามได้ชัดเจน",
-               "opportunityCheck":  "คะแนนโอกาสด้าน AI บนหน้าเพจดูล้าสมัยหลังงบ Q3 2026 โดยควรปรับเพิ่มคะแนนสัดส่วนรายได้ AI อย่างมีนัยสำคัญ เพราะ AI Customer ARR พุ่ง 288% YoY แตะ $376 ล้าน คิดเป็น 29% ของ ARR รวม ($1,285 ล้าน) สูงกว่าที่หน้าเพจประเมินไว้เกือบเท่าตัว พร้อมเป้ารายได้ปี 2027 โต 60%+ ส่วนคะแนนตำแหน่งทางการตลาดด้าน inference และ agentic cloud ก็ควรขยับขึ้นเล็กน้อยจากอัตราการใช้ผลิตภัณฑ์ครบวงจรถึง 90% อย่างไรก็ตาม คะแนนอำนาจการตั้งราคาและคอขวดที่ต่ำยังคงเหมาะสม เพราะบริษัทยังพึ่งพาชิป NVIDIA/AMD และต้องแข่งกับคลาวด์ยักษ์ใหญ่",
+               "opportunity":  "โอกาสระยะยาวอยู่ที่การดึงงาน AI Inference และ Agentic workloads ของนักพัฒนา SME และบริษัทดิจิทัลที่ต้องการความเรียบง่ายไม่ต้องเผชิญความซับซ้อนของ Hyperscaler ปริมาณโทเคน Inference พุ่งราว 10 เท่าจากไตรมาสก่อนใน Q3 2026 และผลิตภัณฑ์ใหม่อย่าง Managed Agents, Cuttlefish และความร่วมมือกับ Box ช่วยเพิ่มความเหนียวแน่นของแพลตฟอร์ม หากผู้บริหารผลักดันการเติบโตปี 2027 ให้ได้ระดับ 60%+ พร้อมรักษา Adjusted EBITDA margin ราว 45% และสร้างความแตกต่างจาก neocloud ที่มีหนี้สูงได้จริง ฐานราคา $82.82 ปัจจุบันจะยืนอยู่บนฐานรายได้ AI ที่ใหญ่กว่าปี FY2025 อย่างมีนัยสำคัญ",
+               "opportunityCheck":  "คะแนนโอกาส AI ของหน้าเว็บดูต่ำเกินไปในด้านสัดส่วนรายได้ AI และค่อนข้างอนุรักษนิยมในด้านการเติบโตของตลาด เพราะหน้าเว็บยังอิงสัดส่วน AI ปี FY2025 ที่ราว 15% แต่ข้อมูล Q3 2026 ชี้ว่า AI Customer ARR พุ่งเป็น 376 ล้านดอลลาร์ (+288% YoY) หรือราว 29% ของ ARR รวม จึงควรปรับคะแนนสัดส่วนรายได้ AI ขึ้นอย่างชัดเจน และขยับคะแนนการเติบโตของตลาดขึ้นเล็กน้อยตามเป้าโต 60%+ ในปี 2027 ส่วนตำแหน่งทางการตลาด อำนาจตั้งราคา/คอขวด และ Optionality ถือว่าเหมาะสมแล้ว เพราะยังต้องพึ่ง GPU จาก NVIDIA และ AMD และเผชิญการแข่งขันสูงจาก Hyperscaler และ neocloud",
                "pros":  [
-                            "รายได้ Q3 2026 เร่งตัว 5 ไตรมาสติดแตะ $321.2 ล้าน (+40% YoY) พร้อมปรับเพิ่มเป้ารายได้ปี 2027 โต 60%+",
-                            "AI Customer ARR พุ่ง 288% YoY แตะ $376 ล้าน (~29% ของ ARR รวม) โดยรายได้บริการ inference โตเกือบ 600%",
-                            "ราว 90% ของรายได้ลูกค้า AI ใช้บริการคลาวด์พื้นฐานร่วมด้วย ขณะที่ ARR ลูกค้ารายใหญ่ ($1 ล้านขึ้นไป) โต 273% เป็น $386 ล้าน",
-                            "ความสามารถทำกำไรยังแกร่งด้วย Adjusted EBITDA margin 45% ($144.2 ล้าน) และ adjusted FCF ย้อนหลัง 12 เดือนราว $220 ล้าน"
+                            "รายได้ Q3 2026 โต 40% YoY แตะ 321.2 ล้านดอลลาร์ เร่งตัวติดต่อกันเป็นไตรมาสที่ 5",
+                            "AI Customer ARR พุ่ง 288% YoY เป็น 376 ล้านดอลลาร์ หนุนจากปริมาณโทเคน Inference ที่โตเกือบ 10 เท่า QoQ",
+                            "ผู้บริหารปรับเป้าการเติบโต Q4 2026 exit เป็น 44–45% และคาดปี 2027 โต 60%+",
+                            "ธุรกิจหลักยังทำกำไรสูง โดยมี Adjusted EBITDA 144.2 ล้านดอลลาร์ (margin 44.9%) และกระแสเงินสดอิสระปรับปรุง 130 ล้านดอลลาร์",
+                            "การเปิดตัว Cuttlefish (ร่วมมือกับ Box) และ Cloudways AI builder ขยายจุดแข็งด้านประสบการณ์นักพัฒนาไปสู่ยุค AI Agent"
                         ],
                "risks":  [
-                             "ความเสี่ยงจาก Dilution ของแผนขายหุ้นเพิ่มทุนแบบ ATM วงเงิน $1.0 พันล้านที่ยื่นเมื่อ 3 พ.ย. 2026 และการออกหุ้นก่อนหน้า",
-                             "แรงกดดันต่ออัตรากำไรขั้นต้นระยะสั้นและความเสี่ยงในการขยายศูนย์ข้อมูล 75 MW ให้ทันปี 2027",
-                             "การพึ่งพาซัพพลาย GPU จาก NVIDIA/AMD และการแข่งขันรุนแรงจากคลาวด์ยักษ์ใหญ่และกลุ่ม neocloud",
-                             "ความผันผวนสูงของราคาหุ้นตามบรรยากาศการลงทุนและแรงปรับลดมูลค่ากลุ่มโครงสร้างพื้นฐาน AI"
+                             "การแข่งขันรุนแรงด้านราคา AI Inference จากทั้ง Hyperscaler (AWS, Azure, GCP) และผู้ให้บริการ GPU neocloud",
+                             "ความเสี่ยงการกระจุกตัวในลูกค้ารายใหญ่กลุ่ม ARR 1 ล้านดอลลาร์ขึ้นไป (ปัจจุบัน 386 ล้านดอลลาร์) ที่อาจย้าย Workload ได้เร็ว",
+                             "ความเสี่ยงด้านการบริหารจัดการและค่าเสื่อมราคาจากการใช้วงเงินสินเชื่ออุปกรณ์ 725 ล้านดอลลาร์เพื่อขยายกำลัง GPU",
+                             "แรงกดดันจากการหดตัวของ Valuation multiple หรือผลขาดทุน GAAP จากการรีไฟแนนซ์หุ้นกู้แปลงสภาพและ SBC",
+                             "แรงขายของผู้บริหาร (Insider selling) อย่างต่อเนื่องที่อาจบั่นทอนจิตวิทยาการลงทุนระหว่างที่กราฟยังเป็นขาลง"
                          ],
-               "summary":  "DigitalOcean (DOCN) ปิดที่ $75.82 เมื่อวันที่ 10 ธ.ค. 2026 ลดลง 6.04% ในวันเดียว และร่วงลง 59.6% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $187.50 ราคาหุ้นสวนทางกับพื้นฐานที่เร่งตัวแรง หลังงบ Q3 2026 (3 พ.ย.) รายได้โต 40% YoY แตะ $321.2 ล้าน AI Customer ARR พุ่ง 288% เป็น $376 ล้าน และผู้บริหารคาดรายได้ปี 2027 โต 60%+ ทว่าแผนเพิ่มทุน ATM $1.0 พันล้าน งบลงทุนศูนย์ข้อมูลที่สูงขึ้น และแรงปรับลดมูลค่ากลุ่มโครงสร้างพื้นฐาน AI ยังกดดันราคา คูเมืองด้านคลาวด์นักพัฒนายังแข็งแรง แต่กราฟเทคนิคยังเป็นขาลง",
-               "technical":  "ภาพเทคนิคของ DOCN ณ วันที่ 10 ธ.ค. 2026 ยังเป็นขาลงชัดเจน ราคาปิดที่ $75.82 (-6.04%) อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA ใช้ดูแนวโน้ม) ทั้ง 50, 100 และ 200 วันที่ $91.72, $102.55 และ $101.76 โดย EMA 50 ตัดต่ำกว่า EMA 200 ยืนยันแนวโน้มขาลงระยะกลาง ด้านโมเมนตัมเริ่มเห็นแรงขายชะลอตัวแต่ยังไม่กลับตัว โดย MACD (ตัววัดโมเมนตัมแนวโน้ม) ยังติดลบหนักที่ -3.75 แม้จะอยู่เหนือเส้น signal ที่ -5.02 ทำให้ histogram เป็นบวกที่ +1.27 ส่วน RSI 14 (มาตรวัดโมเมนตัม 0–100 ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 43.11 ซึ่งยังอ่อนแรง ราคาเคลื่อนไหวในกรอบล่างของ Bollinger Bands 20 วัน (กรอบความผันผวนระหว่าง $68.56–$89.09 เส้นกลาง $78.83) และอยู่แถวเปอร์เซ็นไทล์ที่ 22 ของกรอบ 52 สัปดาห์ ($43.81–$187.50) วอลุ่มวันที่ 10 ธ.ค. อยู่ที่ 1.67 ล้านหุ้น ต่ำกว่าค่าเฉลี่ย 20 วัน (2.46 ล้านหุ้น) ราว 32% สะท้อนว่าแรงซื้อยังบางตามากกว่าแรงเทขายตื่นตระหนก แนวรับสำคัญอยู่แถวขอบล่าง Bollinger Band ที่ $68.56 และแนวต้านที่ $78.83 กับ $89.09–$91.72"
+               "summary":  "DigitalOcean (DOCN) ปิดที่ $82.82 เมื่อวันที่ 24 ธันวาคม 2026 ปรับลงราว 56% จากจุดสูงสุด 52 สัปดาห์ที่ $187.50 ในเดือนมิถุนายน 2026 แม้พื้นฐาน AI จะเร่งตัวแรง รายได้ Q3 2026 โต 40% YoY แตะ 321.2 ล้านดอลลาร์ และ AI Customer ARR พุ่ง 288% เป็น 376 ล้านดอลลาร์ ทำให้ผู้บริหารปรับเป้าเติบโตปี 2027 เป็น 60%+ อย่างไรก็ดี การหดตัวของ Multiple หุ้นซอฟต์แวร์ การปรับลดเป้านักวิเคราะห์ การขายหุ้นของ CFO และขาดทุน GAAP จากค่าแปลงสภาพหุ้นกู้กดดันราคาหุ้น ด้านเทคนิคแนวโน้มหลักยังเป็นขาลงใต้เส้น EMA สำคัญ แต่โมเมนตัมระยะสั้นเริ่มทรงตัว",
+               "technical":  "ณ วันที่ 24 ธันวาคม 2026 DOCN ปิดที่ $82.82 (+0.99%) โดยแนวโน้มหลักยังเป็นขาลง ราคาอยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอกซ์โพเนนเชียล (EMA — เส้นค่าเฉลี่ยราคาที่ให้น้ำหนักวันล่าสุดมากกว่า) ทั้งสามเส้น ได้แก่ EMA 50 ($88.06), EMA 100 ($98.54) และ EMA 200 ($99.70) ซึ่งเรียงตัวแบบขาลง (50 \u003c 100 \u003c 200) เมื่อเทียบกรอบ 52 สัปดาห์ ($47.20–$187.50) ราคาอยู่สูงกว่าจุดต่ำสุดราว 25% และต่ำกว่าจุดสูงสุด 56% ด้านโมเมนตัมเริ่มทรงตัว โดย MACD (12/26/9 — ตัวชี้วัดโมเมนตัมแนวโน้ม) มีเส้น MACD (-0.68) อยู่เหนือ Signal (-1.99) ทำให้ Histogram เป็นบวกที่ +1.31 แม้ทั้งสองเส้นยังต่ำกว่าศูนย์ ส่วน RSI 14 (มาตรวัดโมเมนตัม 0–100; ต่ำกว่า 30 คือขายมากเกินไป เกิน 70 คือซื้อมากเกินไป) อยู่ที่ 51.13 ในโซนเป็นกลาง ภายในกรอบ Bollinger Bands (20/2 — กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่เหนือเส้นกลาง ($79.76) มุ่งเข้าใกล้ขอบบน ($87.56) ซึ่งซ้อนกับแนวต้าน EMA 50 ($88.06) ส่วนแนวรับอยู่ที่ราว $79.76 และขอบล่าง ($71.96) ปริมาณซื้อขายอยู่ที่ 446,100 หุ้น เทียบค่าเฉลี่ย 20 วันที่ 2,038,165 หุ้น (ราว 0.22 เท่า) สะท้อนการซื้อขายเบาบางช่วงคริสต์มาสอีฟและแรงหนุนที่ยังไม่แข็งแรง"
            },
     "sources":  [
                     {
                         "date":  "2026-11-03",
                         "publisher":  "DigitalOcean Investor Relations",
-                        "title":  "DigitalOcean Announces Third Quarter 2026 Financial Results",
-                        "url":  "https://investors.digitalocean.com/news/news-details/2026/DigitalOcean-Announces-Third-Quarter-2026-Financial-Results/default.aspx"
-                    },
-                    {
-                        "date":  "2026-11-03",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "DigitalOcean Holdings, Inc. SEC Filings (Form 10-Q Q3 2026, Form 8-K, Form 10-K FY2025)",
-                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0001582961"
-                    },
-                    {
-                        "date":  "2026-12-09",
-                        "publisher":  "Seeking Alpha",
-                        "title":  "DigitalOcean\u0027s selloff creates \u0027attractive entry point,\u0027 Morgan Stanley says",
-                        "url":  "https://seekingalpha.com/news/7533833-digitaloceans-selloff-creates-attractive-entry-point-morgan-stanley-says"
+                        "title":  "DigitalOcean Investor Relations News (Q3 2026 Financial Results, Cuttlefish Launch, 2026 Financing Announcements)",
+                        "url":  "https://investors.digitalocean.com/news/"
                     },
                     {
                         "date":  "2026-12-10",
                         "publisher":  "DigitalOcean Investor Relations",
-                        "title":  "Events \u0026 Presentations: Barclays 24th Annual Global Technology Conference",
-                        "url":  "https://investors.digitalocean.com/events-and-presentations/default.aspx"
+                        "title":  "DigitalOcean Events \u0026 Presentations (Barclays 24th Annual Global Technology Conference)",
+                        "url":  "https://investors.digitalocean.com/events"
                     },
                     {
-                        "date":  "2026-11-05",
-                        "publisher":  "DigitalOcean Blog",
-                        "title":  "Introducing Cuttlefish: Supervise AI Agents from Your iPhone",
-                        "url":  "https://www.digitalocean.com/blog/introducing-cuttlefish"
+                        "date":  "2026-11-03",
+                        "publisher":  "U.S. SEC EDGAR",
+                        "title":  "DigitalOcean Holdings, Inc. Filings (CIK 0001582961 — FY2025 Form 10-K, Q3 2026 Form 10-Q, Form 8-K, Form 144)",
+                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0001582961"
                     },
                     {
-                        "date":  "2026-11-18",
-                        "publisher":  "Cloudways Blog",
-                        "title":  "Cloudways AI Website Builder General Availability",
-                        "url":  "https://www.cloudways.com/blog/ai-website-builder-general-availability/"
+                        "date":  "2026-12-10",
+                        "publisher":  "DigitalOcean Investor Relations",
+                        "title":  "DigitalOcean Investor Relations Portal",
+                        "url":  "https://investors.digitalocean.com"
                     }
                 ],
     "revenueMix":  {
-                       "fiscalYear":  "Q3 2026 ARR (Sep 2026)",
+                       "fiscalYear":  "Q3 2026 (ARR)",
                        "segments":  [
                                         {
                                             "ai":  "none",
                                             "name":  "Core Cloud Platform",
-                                            "name_th":  "คลาวด์พื้นฐาน (Core Cloud)",
+                                            "name_th":  "แพลตฟอร์มคลาวด์หลัก",
                                             "pct":  71
                                         },
                                         {
                                             "ai":  "ai",
-                                            "name":  "AI-Native Cloud \u0026 GPU Customers",
-                                            "name_th":  "ลูกค้า AI คลาวด์และ GPU",
+                                            "name":  "AI/ML \u0026 Inference Services (AI Customer ARR)",
+                                            "name_th":  "บริการ AI/ML และ Inference (ARR ลูกค้า AI)",
                                             "pct":  29
                                         }
                                     ],
-                       "source":  "https://investors.digitalocean.com/news/news-details/2026/DigitalOcean-Announces-Third-Quarter-2026-Financial-Results/default.aspx"
+                       "source":  "https://investors.digitalocean.com/news/"
                    }
 }

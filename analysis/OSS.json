@@ -2,85 +2,47 @@
     "ticker":  "OSS",
     "name":  "One Stop Systems",
     "symbol":  "NASDAQ:OSS",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:32:10Z",
+    "generatedAt":  "2026-12-25T14:51:10Z",
     "costUsd":  null,
-    "stance":  "bearish",
+    "durationSec":  84,
+    "tokens":  null,
+    "stance":  "neutral",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NASDAQ:OSS",
                        "yahoo":  "OSS",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:30:06Z",
-                       "price":  4.97,
-                       "open":  4.9,
-                       "high":  5.18,
-                       "low":  4.88,
-                       "volume":  897100,
-                       "avgVolume20":  923345,
-                       "changePct":  -1.39,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T14:49:50Z",
+                       "price":  6.03,
+                       "open":  6.05,
+                       "high":  6.15,
+                       "low":  5.91,
+                       "volume":  298900,
+                       "avgVolume20":  1062205,
+                       "changePct":  -0.33,
                        "historyDays":  501,
-                       "ema50":  5.91,
-                       "ema100":  7.65,
-                       "ema200":  8.74,
+                       "ema50":  5.92,
+                       "ema100":  7.33,
+                       "ema200":  8.47,
                        "bb":  {
-                                  "upper":  5.57,
-                                  "middle":  4.68,
-                                  "lower":  3.78
+                                  "upper":  6.6,
+                                  "middle":  5.46,
+                                  "lower":  4.33
                               },
                        "macd":  {
-                                    "macd":  -0.14,
-                                    "signal":  -0.27,
+                                    "macd":  0.27,
+                                    "signal":  0.14,
                                     "hist":  0.13
                                 },
-                       "rsi14":  48.43,
+                       "rsi14":  59.36,
                        "high52w":  20.88,
                        "low52w":  3.8,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         17.02
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         16.11
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         16.2
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         16.24
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         16.58
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         18.18
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         17.94
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         15.69
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         15.56
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         13.91
-                                     ],
                                      [
                                          "2026-07-08",
                                          14.34
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          4.97
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         4.92
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         5.21
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         5.98
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         5.92
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         6.1
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         6.23
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         6.19
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         6.25
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         6.05
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         6.03
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          15.08,
-                                          15.12,
-                                          15.16,
-                                          15.2,
-                                          15.26,
-                                          15.37,
-                                          15.47,
-                                          15.48,
-                                          15.48,
-                                          15.42,
                                           15.38,
                                           15.35,
                                           15.28,
@@ -642,103 +634,123 @@
                                           6.03,
                                           5.99,
                                           5.95,
-                                          5.91
+                                          5.91,
+                                          5.87,
+                                          5.85,
+                                          5.85,
+                                          5.85,
+                                          5.86,
+                                          5.88,
+                                          5.89,
+                                          5.9,
+                                          5.91,
+                                          5.92
                                       ]
                    },
     "en":  {
-               "caution":  "At $4.97, OSS remains in a steep technical downtrend well below its EMA 50 ($5.91) and EMA 200 ($8.74). The primary overhang is the October 28, 2026 $50 million at-the-market equity offering agreement with Piper Sandler, which represents heavy potential share dilution relative to the company\u0027s small market capitalization. Meanwhile, nine-month 2026 operating cash outflow reached $12.4 million due to a $6.25 million legal settlement and a $7.8 million inventory build, while Q3 gross margin narrowed to 42.6% from 45.6% a year earlier.",
+               "caution":  "After spending $19 million in cash plus $13 million in stock for Novi Space against $18.9 million in cash and short-term investments as of September 30, 2026, near-term liquidity and equity dilution warrant close attention. The active $50 million ATM offering announced on October 28, 2026 could weigh on rallies, while roughly 15%–17% short interest adds two-way volatility. Execution risk around integrating Novi Space and lumpy defense budgets also remain key hurdles.",
                "cons":  [
-                            "A $50 million at-the-market equity agreement signed October 28, 2026 creates significant share-dilution overhang.",
-                            "Stock sits 76% below its $20.88 52-week high and remains in a bearish EMA 50/100/200 alignment.",
-                            "Q3 2026 gross margin dipped to 42.6% from 45.6% YoY, while 9M operating cash outflow hit $12.4 million.",
-                            "Small ~$45 million annual revenue base and high customer concentration leave quarterly results sensitive to defense timing."
+                            "The $19M cash and $13M stock Novi Space deal nearly matches the $18.9M cash pile reported on September 30, 2026.",
+                            "A $50M at-the-market (ATM) equity program launched on October 28, 2026 creates ongoing shareholder dilution overhang.",
+                            "Long-term technicals stay bearish with price 71.1% off its June 2, 2026 high of $20.88 and below EMA 100/200.",
+                            "Q3 2026 gross margin dipped to 42.6% from 45.6% a year earlier, with GAAP profitability still thin.",
+                            "High short interest near 15%–17% of shares and reliance on lumpy government contracts keep volatility elevated."
                         ],
-               "fundamental":  "After selling its lower-margin German distributor Bressner Technology GmbH for $22.4 million on December 30, 2025, One Stop Systems operates as a debt-free, pure-play provider of rugged high-performance compute and GPU expansion systems for defense and commercial edge AI. Continuing-operations momentum accelerated in Q3 2026 (reported October 28, 2026), with revenue rising 35.9% YoY to $12.6 million, gross margin at 42.6%, and adjusted EBITDA of $0.3 million. Year-to-date bookings reached $43.6 million (1.46x book-to-bill), prompting management to raise full-year 2026 revenue growth guidance to roughly 40% (~$45 million) with 40–42% gross margins and $0.5–$1.0 million adjusted EBITDA. As of September 30, 2026, OSS held $18.9 million in cash and short-term investments with zero debt.",
-               "headline":  "Pure-Play Defense AI Growth Collides With Dilution Overhang",
+               "fundamental":  "OSS builds rugged, high-performance computers, GPU expansion systems, and flash arrays engineered for harsh defense, aerospace, healthcare, and autonomous edge environments. On December 30, 2025, it sold lower-margin German distributor Bressner Technology for $22.4 million, reclassifying it as discontinued operations and becoming a pure-play rugged compute company. Continuing FY2025 revenue rose 31.2% to $32.2 million (49.6% gross margin). Momentum carried into Q3 2026 (ended September 30), with revenue up 35.9% year-over-year to $12.6 million, gross margin of 42.6%, Adjusted EBITDA of $0.3 million, and year-to-date book-to-bill at 1.46x. Management raised full-year 2026 revenue growth guidance to roughly 40% (~$45 million) and, following the Novi Space acquisition, guided 2027 consolidated revenue growth to at least 50% with $4.5 million–$5.0 million Adjusted EBITDA.",
+               "headline":  "Short-term rebound meets heavy dilution overhang after Novi Space deal",
                "news":  [
-                            "December 9, 2026: OSS announced a joint development partnership with Panmnesia to co-develop a PCIe 6.4–CXL 3.2 switch tray, extending its PCIe expansion expertise toward rack-scale AI data center memory pooling.",
-                            "November 9, 2026: The U.S. Army awarded OSS a $2.75 million contract to develop a SOSA-aligned compute appliance for tactical ground vehicles, adding to its multiyear defense edge-AI pipeline.",
-                            "October 28, 2026 (key 30-day backdrop): Alongside Q3 revenue of $12.6 million (+35.9% YoY) and raised FY2026 growth guidance of ~40%, OSS filed a $50 million at-the-market equity offering with Piper Sandler, sparking dilution concerns that weighed on shares despite Buy ratings from Lake Street and Roth MKM."
+                            "December 14, 2026 — Acquired Novi Space, Inc. for $32 million base ($19 million cash, $13 million stock) plus up to $18 million in earnouts through 2029, expanding rugged edge AI into orbital computing and issuing 2027 guidance of at least 50% revenue growth and $4.5 million–$5.0 million Adjusted EBITDA.",
+                            "December 9, 2026 — Announced a strategic partnership with Panmnesia to co-develop a PCIe 6.4-CXL 3.2 switch tray for next-generation rack-scale AI data centers.",
+                            "Mid-December 2026 — Wall Street analysts reiterated Buy ratings following the Novi Space deal: Clear Street ($20 target), Lake Street ($15), Roth MKM ($15), and Alliance Global Partners ($14, trimmed from $16).",
+                            "November 9–12, 2026 — Secured a $2.75 million U.S. Army contract for SOSA-aligned tactical ground vehicle compute systems, alongside a $1 million follow-on defense order for GNSS testing servers.",
+                            "October 28, 2026 — Reported Q3 2026 revenue up 35.9% year-over-year to $12.6 million, raised FY2026 revenue growth guidance to ~40%, and launched a $50 million at-the-market (ATM) equity offering with Piper Sandler."
                         ],
-               "opportunity":  "The December 30, 2025 Bressner divestiture transformed OSS into a debt-free pure play on rugged edge AI with $18.9 million in cash and a 1.46x year-to-date book-to-bill ratio. Multiyear defense programs—including the November 9, 2026 U.S. Army SOSA ground-vehicle award—provide growing revenue visibility, while the December 9, 2026 Panmnesia CXL 3.2 switch-tray collaboration opens a new avenue into rack-scale AI data centers. If shares hold support near $4.68 and $3.80 while margins stabilize at 40–42%, operational execution could gradually rebuild investor confidence.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores are outdated following the December 30, 2025 divestiture of non-AI distributor Bressner Technology GmbH. AI revenue exposure should move higher because continuing operations are now 100% focused on rugged edge-AI compute, storage, and custom development. Optionality also merits an upward adjustment after the December 9, 2026 Panmnesia CXL 3.2 collaboration opened a potential rack-scale AI data center vertical beyond defense edge. However, market position and bottleneck pricing power should remain low given OSS\u0027s small revenue scale, 40–42% margin profile, and dependence on third-party GPU and switch silicon.",
+               "opportunity":  "Divesting Bressner leaves a cleaner, higher-margin platform positioned across land, sea, air, and now space. If the $44 million four-year defense intelligence program, U.S. Army tactical vehicle prototyping, and Novi Space orbital computers transition into recurring production, revenue could scale meaningfully above 2026\u0027s roughly $45 million pace. Meanwhile, the Panmnesia CXL 3.2 switch-tray partnership creates an asymmetric call option in rack-scale AI data centers without abandoning OSS\u0027s core rugged niche.",
+               "opportunityCheck":  "Two sub-scores look understated after OSS\u0027s late-2025 and late-2026 pivots. Selling Bressner removed low-margin distribution and turned OSS into a pure-play rugged edge-compute firm, so AI revenue exposure should move up modestly. Optionality also merits an upward nudge given the December 2026 Novi Space orbital-compute deal and the Panmnesia CXL 3.2 data center switch-tray collaboration. However, bottleneck and pricing power should remain low because OSS still integrates third-party silicon rather than owning core chips and depends on competitive defense bids.",
                "pros":  [
-                            "Raised FY2026 revenue growth guidance to ~40% (~$45M) on October 28, 2026 after Q3 sales grew 35.9% YoY to $12.6M.",
-                            "Strong 1.46x YTD book-to-bill ($43.6M bookings) bolstered by a $2.75M U.S. Army contract on November 9, 2026.",
-                            "December 9, 2026 Panmnesia CXL 3.2 switch-tray collaboration expands optionality into rack-scale AI data centers.",
-                            "Divested Bressner for $22.4M on December 30, 2025, leaving $18.9M in cash and zero debt as of September 30, 2026."
+                            "Novi Space acquisition on December 14, 2026 adds orbital edge computing and guides 2027 revenue growth to at least 50%.",
+                            "Q3 2026 revenue jumped 35.9% year-over-year to $12.6M with a strong 1.46x year-to-date book-to-bill ratio.",
+                            "Divesting Bressner on December 30, 2025 for $22.4M transformed OSS into a higher-margin, pure-play rugged compute provider.",
+                            "New U.S. Army ($2.75M) and GNSS ($1M) awards plus the Panmnesia CXL 3.2 partnership broaden AI end-markets.",
+                            "Management raised FY2026 revenue growth guidance to roughly 40% (~$45M) with zero debt reported in Q3 2026."
                         ],
                "risks":  [
-                             "Execution of the $50M Piper Sandler ATM equity facility could heavily dilute existing shareholders at depressed prices.",
-                             "Lumpy U.S. defense procurement cycles and customer concentration can cause sharp quarterly revenue swings.",
-                             "Gross margin pressure from early-stage development contracts and working-capital inventory builds could delay free cash flow.",
-                             "Commercialization of the Panmnesia CXL 3.2 switch tray faces fierce competition from much larger data center server OEMs."
+                             "Equity dilution from the $50 million ATM offering and ~2.6 million shares issued to acquire Novi Space.",
+                             "Post-acquisition cash buffer depletion after deploying $19 million cash against $18.9 million in cash and short-term investments.",
+                             "Lumpy government procurement cycles and execution risk in scaling prototype wins into full-rate production.",
+                             "Margin compression as hardware mix shifts and integration expenses from Novi Space ramp up.",
+                             "Intense competition from larger defense primes and custom interconnect vendors with deeper balance sheets."
                          ],
-               "summary":  "One Stop Systems (NASDAQ: OSS) trades at $4.97, down 76% from its $20.88 52-week high, caught between accelerating fundamentals and equity-dilution fears. Following its December 30, 2025 sale of Bressner, OSS is now a debt-free rugged edge-AI pure play with Q3 2026 revenue up 35.9% YoY to $12.6 million, raised FY2026 growth guidance (~40%), a $2.75 million U.S. Army win on November 9, and a Panmnesia CXL 3.2 data center partnership on December 9. Yet an October 28 $50 million at-the-market stock offering continues to cap the shares.",
-               "technical":  "OSS (501 trading days of history) remains in a clear primary downtrend at $4.97, down 1.39% on December 10, 2026 and 76.2% below its 52-week high of $20.88. Price sits below all three exponential moving averages (EMA — trendlines weighting recent prices), stacked in bearish order: EMA 50 at $5.91, EMA 100 at $7.65, and EMA 200 at $8.74. Still, short-term indicators suggest early stabilization near the $3.80 52-week low. Within Bollinger Bands (20-day volatility envelopes), price holds above the $4.68 middle band and below the $5.57 upper band. MACD (12/26/9, a trend-momentum gauge) stays negative at -0.14 but sits above its -0.27 signal line with a positive +0.13 histogram. RSI 14 (a 0–100 momentum gauge; under 30 is oversold) reads a neutral 48.43. Volume of 897,100 was slightly below the 923,345 20-day average, showing no strong accumulation yet. Key support lies at $4.68 and $3.78–$3.80; resistance stands at $5.57 and $5.91."
+               "summary":  "One Stop Systems (OSS) closed at $6.03 on December 24, 2026—down 71.1% from its June 2 peak of $20.88—as post-Q3 dilution concerns offset brisk operational momentum. On December 14, OSS acquired Novi Space for $32 million ($19 million cash, $13 million stock) to expand into space-based edge AI, following a December 9 CXL switch-tray partnership with Panmnesia and a November $2.75 million U.S. Army contract. Fundamentals show rapid growth after selling Bressner in December 2025, yet the active $50 million ATM offering keeps the short-term technical rebound fragile.",
+               "technical":  "With 501 trading days of history, OSS shows a fragile short-term bounce inside a longer-term downtrend. At $6.03 on December 24, 2026 (-0.33%), the stock sits just above its EMA 50 (50-day exponential moving average) at $5.92, acting as immediate support, but remains well below the EMA 100 ($7.33) and EMA 200 ($8.47). That bearish stack (EMA 50 \u003c 100 \u003c 200) confirms the primary trend is still down. Short-term momentum has improved: MACD 12/26/9 (a trend-following momentum indicator) sits at 0.27 above its 0.14 signal line with a positive +0.13 histogram, while RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 is overbought) reads 59.36 in upper-neutral territory. Within Bollinger Bands 20/2 (a volatility envelope around the 20-day average), price occupies the upper half between the middle band ($5.46) and upper-band resistance ($6.60), well above the lower band ($4.33). Still, OSS sits in the bottom 13% of its $3.80–$20.88 52-week range. Volume of 298,900 shares—72% below the 1,062,205 20-day average—reflects thin holiday-eve trading with weak conviction."
            },
     "th":  {
-               "caution":  "ที่ราคา $4.97 หุ้น OSS ยังอยู่ในขาลงชัดเจนต่ำกว่าทั้ง EMA 50 ($5.91) และ EMA 200 ($8.74) ปัจจัยกดดันหลักคือสัญญาขายหุ้นเพิ่มทุนแบบทยอยขาย (ATM) มูลค่าสูงสุด $50 ล้านกับ Piper Sandler เมื่อวันที่ 28 ต.ค. 2026 ซึ่งอาจสร้างความเสี่ยงด้านการลดสัดส่วนผู้ถือหุ้น (Dilution) อย่างมีนัยสำคัญเมื่อเทียบกับมูลค่าตลาดขนาดเล็ก ขณะที่กระแสเงินสดดำเนินงาน 9 เดือนปี 2026 ติดลบ $12.4 ล้าน จากค่ายอมความคดี $6.25 ล้านและการสต็อกสินค้า $7.8 ล้าน อีกทั้งอัตรากำไรขั้นต้น Q3 ลดลงเหลือ 42.6% จาก 45.6% ปีก่อน",
+               "caution":  "หลังใช้เงินสด $19 ล้านและหุ้น $13 ล้านเข้าซื้อ Novi Space เทียบกับเงินสดและเงินลงทุนระยะสั้นที่มี $18.9 ล้าน ณ วันที่ 30 ก.ย. 2026 ทำให้สภาพคล่องระยะสั้นและความเสี่ยงเรื่อง Dilution ต้องจับตาอย่างใกล้ชิด โครงการขายหุ้น ATM มูลค่า $50 ล้านที่ประกาศเมื่อ 28 ต.ค. 2026 อาจกดดันแรงดีดตัว ขณะที่ Short Interest ราว 15%–17% เพิ่มความผันผวนทั้งขาขึ้นและขาลง รวมถึงความเสี่ยงในการรวมกิจการ Novi Space และความไม่แน่นอนของงบประมาณกลาโหม",
                "cons":  [
-                            "สัญญาขายหุ้นเพิ่มทุนแบบ ATM มูลค่าสูงสุด $50 ล้านเมื่อ 28 ต.ค. 2026 สร้างแรงกดดันเรื่อง Dilution ต่อราคาหุ้น",
-                            "ราคาหุ้นยังร่วงกว่า 76% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $20.88 และอยู่ใต้เส้น EMA 50/100/200 ในโครงสร้างขาลง",
-                            "อัตรากำไรขั้นต้น Q3 2026 ลดลงเหลือ 42.6% จาก 45.6% YoY และกระแสเงินสดดำเนินงาน 9 เดือนติดลบ $12.4 ล้าน",
-                            "ฐานรายได้รวมยังเล็ก (~$45 ล้านต่อปี) และพึ่งพิงลูกค้าหลักสูง ทำให้รายได้รายไตรมาสผันผวนตามรอบงบกลาโหม"
+                            "ดีล Novi Space ใช้เงินสด $19M และหุ้น $13M ซึ่งเกือบเท่าเงินสดและเงินลงทุนระยะสั้นที่มี $18.9M ณ วันที่ 30 ก.ย. 2026",
+                            "โครงการขายหุ้น ATM มูลค่า $50M ที่เปิดตัว 28 ต.ค. 2026 สร้างแรงกดดันด้าน Dilution ต่อผู้ถือหุ้นอย่างต่อเนื่อง",
+                            "ภาพเทคนิคระยะยาวยังเป็นขาลง ราคาห่างจุดสูงสุด 2 มิ.ย. 2026 ที่ $20.88 ถึง 71.1% และต่ำกว่า EMA 100/200",
+                            "อัตรากำไรขั้นต้น Q3 2026 ชะลอลงเหลือ 42.6% จาก 45.6% ในปีก่อน ขณะที่กำไรสุทธิตามบัญชี GAAP ยังบางมาก",
+                            "Short Interest สูงราว 15%–17% และรายได้พึ่งพาคำสั่งซื้อภาครัฐที่ทยอยรับรู้ไม่สม่ำเสมอ ทำให้หุ้นผันผวนสูง"
                         ],
-               "fundamental":  "หลังขายธุรกิจจัดจำหน่ายในเยอรมนีอย่าง Bressner Technology GmbH ออกไปเมื่อ 30 ธ.ค. 2025 มูลค่า $22.4 ล้าน OSS ได้เปลี่ยนผ่านสู่บริษัท Pure-Play ด้านคอมพิวเตอร์ประสิทธิภาพสูงและระบบขยาย GPU แบบทนทานสำหรับ Edge AI ในภาคกลาโหมและพาณิชย์แบบไร้หนี้สิน ผลประกอบการ Q3 2026 (ประกาศ 28 ต.ค. 2026) จากธุรกิจต่อเนื่องโตแรง 35.9% YoY แตะ $12.6 ล้าน อัตรากำไรขั้นต้น 42.6% และ Adjusted EBITDA $0.3 ล้าน ยอดคำสั่งซื้อสะสมตั้งแต่ต้นปีแตะ $43.6 ล้าน (Book-to-Bill 1.46x) ทำให้ผู้บริหารปรับเพิ่มเป้ารายได้ทั้งปี 2026 เป็นโตเกือบ 40% (~$45 ล้าน) คาดอัตรากำไรขั้นต้น 40–42% และ Adjusted EBITDA $0.5–$1.0 ล้าน ณ 30 ก.ย. 2026 บริษัทมีเงินสดและเงินลงทุนระยะสั้น $18.9 ล้าน และไม่มีหนี้สิน",
-               "headline":  "ธุรกิจ Edge AI กลาโหมโตแรง แต่หุ้นถูกกดดันจากความกังวลเพิ่มทุน",
+               "fundamental":  "OSS พัฒนาคอมพิวเตอร์ทนทานสูง ระบบขยาย GPU และแฟลชอาเรย์สำหรับงานป้องกันประเทศ อากาศยาน การแพทย์ และ AI ที่ขอบเครือข่าย (Edge AI) เมื่อวันที่ 30 ธ.ค. 2025 บริษัทขาย Bressner Technology ที่อัตรากำไรต่ำในเยอรมนีออกไป $22.4 ล้าน และจัดประเภทเป็นรายการที่ยกเลิก ทำให้ OSS กลายเป็นผู้เล่น pure-play ด้านระบบประมวลผลทนทานสูงเต็มตัว รายได้ปี 2025 จากการดำเนินงานต่อเนื่องโต 31.2% แตะ $32.2 ล้าน (อัตรากำไรขั้นต้น 49.6%) ล่าสุดใน Q3 2026 รายได้โต 35.9% YoY เป็น $12.6 ล้าน อัตรากำไรขั้นต้น 42.6% Adjusted EBITDA $0.3 ล้าน และ book-to-bill สะสม 9 เดือนที่ 1.46x บริษัทปรับเพิ่มเป้ารายได้ปี 2026 โตราว 40% (~$45 ล้าน) และหลังซื้อ Novi Space ได้ให้เป้ารายได้รวมปี 2027 โตอย่างน้อย 50% พร้อม Adjusted EBITDA $4.5–$5.0 ล้าน",
+               "headline":  "แรงรีบาวด์ระยะสั้นชนความกังวล Dilution หลังดีล Novi Space",
                "news":  [
-                            "9 ธ.ค. 2026: OSS ประกาศความร่วมมือกับ Panmnesia พัฒนา CXL switch tray บนชิป PCIe 6.4–CXL 3.2 เพื่อต่อยอดความเชี่ยวชาญด้าน PCIe สู่ตลาดศูนย์ข้อมูล AI ระดับ Rack-scale",
-                            "9 พ.ย. 2026: กองทัพบกสหรัฐฯ มอบสัญญามูลค่า $2.75 ล้านให้ OSS พัฒนาอุปกรณ์ประมวลผลมาตรฐาน SOSA สำหรับยานพาหนะยุทธวิธี ช่วยเสริมความแข็งแกร่งของพอร์ตงานกลาโหม",
-                            "28 ต.ค. 2026 (บริบทสำคัญรอบ 30 วัน): แม้รายได้ Q3 2026 โต 35.9% YoY แตะ $12.6 ล้านพร้อมปรับเพิ่มเป้ารายได้ปี 2026 เป็นโต ~40% แต่การเปิดวงเงินขายหุ้นเพิ่มทุนแบบ ATM สูงสุด $50 ล้านกับ Piper Sandler ในวันเดียวกันได้สร้างความกังวลเรื่อง Dilution และกดดันหุ้น แม้โบรกเกอร์อย่าง Lake Street และ Roth MKM ยังคงคำแนะนำ Buy"
+                            "14 ธ.ค. 2026 — เข้าซื้อ Novi Space, Inc. มูลค่าฐาน $32 ล้าน (เงินสด $19 ล้าน หุ้น $13 ล้าน) พร้อมเงื่อนไข earnout สูงสุด $18 ล้านถึงปี 2029 เพื่อรุกตลาด Edge AI บนอวกาศ และให้เป้าปี 2027 รายได้โตอย่างน้อย 50% กับ Adjusted EBITDA $4.5–$5.0 ล้าน",
+                            "9 ธ.ค. 2026 — จับมือ Panmnesia ร่วมพัฒนา CXL switch tray มาตรฐาน PCIe 6.4-CXL 3.2 สำหรับดาต้าเซ็นเตอร์ AI ยุคถัดไประดับ rack-scale",
+                            "กลาง ธ.ค. 2026 — นักวิเคราะห์วอลล์สตรีทยังคงคำแนะนำ Buy หลังดีล Novi Space ได้แก่ Clear Street (เป้า $20), Lake Street ($15), Roth MKM ($15) และ Alliance Global Partners ($14 ปรับลดจาก $16)",
+                            "9–12 พ.ย. 2026 — คว้าสัญญากองทัพบกสหรัฐฯ $2.75 ล้าน เพื่อพัฒนาระบบคอมพิวเตอร์ยานเกราะตามมาตรฐาน SOSA พร้อมคำสั่งซื้อต่อเนื่อง $1 ล้านสำหรับเซิร์ฟเวอร์ทดสอบ GNSS",
+                            "28 ต.ค. 2026 — รายงานรายได้ Q3 2026 โต 35.9% YoY แตะ $12.6 ล้าน ปรับเพิ่มเป้ารายได้ทั้งปี 2026 โตราว 40% และเปิดตัวโครงการขายหุ้น ATM มูลค่า $50 ล้านผ่าน Piper Sandler"
                         ],
-               "opportunity":  "การขาย Bressner เมื่อ 30 ธ.ค. 2025 ทำให้ OSS กลายเป็นผู้เล่น Edge AI แบบทนทานเต็มตัวที่ปลอดหนี้ มีเงินสด $18.9 ล้าน และมีอัตรา Book-to-Bill สูงถึง 1.46x สัญญากลาโหมระยะยาวรวมถึงงานยานพาหนะกองทัพบกสหรัฐฯ เมื่อ 9 พ.ย. 2026 ช่วยเพิ่มความชัดเจนของรายได้ ขณะที่ดีลพัฒนา CXL 3.2 ร่วมกับ Panmnesia เมื่อ 9 ธ.ค. 2026 เปิดโอกาสใหม่สู่ตลาดศูนย์ข้อมูล AI หากราคาหุ้นยืนเหนือแนวรับ $4.68 และ $3.80 ได้พร้อมรักษามาร์จิ้นที่ 40–42% ความเชื่อมั่นของตลาดอาจค่อยๆ ฟื้นตัว",
-               "opportunityCheck":  "คะแนนประเมินโอกาส AI บนหน้าเว็บเดิมล้าสมัยหลัง OSS ขายธุรกิจจัดจำหน่าย Bressner ที่ไม่เกี่ยวกับ AI ออกไปเมื่อ 30 ธ.ค. 2025 คะแนนสัดส่วนรายได้ AI ควรถูกปรับขึ้น เพราะธุรกิจต่อเนื่องทั้งหมดในปัจจุบันมุ่งเน้นระบบคอมพิวเตอร์ Edge AI และงานพัฒนาเฉพาะทาง นอกจากนี้คะแนนด้านโอกาสต่อยอด (Optionality) ควรขยับขึ้นเล็กน้อยหลังดีล CXL 3.2 กับ Panmnesia เมื่อ 9 ธ.ค. 2026 เปิดประตูสู่ตลาดศูนย์ข้อมูล AI อย่างไรก็ดี คะแนนด้านตำแหน่งทางการตลาดและอำนาจตั้งราคาควรคงไว้ระดับต่ำ เนื่องจากฐานรายได้ยังเล็ก มาร์จิ้นอยู่ราว 40–42% และต้องพึ่งพาชิปจากพันธมิตร",
+               "opportunity":  "การขาย Bressner ช่วยให้ OSS มีโครงสร้างธุรกิจที่คล่องตัวและอัตรากำไรสูงขึ้น ครอบคลุมทั้งบก ทะเล อากาศ และล่าสุดขยายสู่อวกาศ หากโครงการข่าวกรองกลาโหมระยะ 4 ปีมูลค่า $44 ล้าน ต้นแบบยานเกราะของกองทัพบกสหรัฐฯ และคอมพิวเตอร์อวกาศของ Novi Space เปลี่ยนผ่านสู่การผลิตจริงต่อเนื่องได้ รายได้อาจขยายตัวเหนือระดับ ~$45 ล้านในปี 2026 ได้อย่างมีนัยสำคัญ ขณะที่ดีล CXL 3.2 กับ Panmnesia ยังเปิดทางสู่ตลาดดาต้าเซ็นเตอร์ AI โดยไม่ทิ้งจุดแข็งเดิม",
+               "opportunityCheck":  "คะแนนย่อยสองด้านดูต่ำกว่าความเป็นจริงหลังการปรับโครงสร้างช่วงปลายปี 2025 และปลายปี 2026 การขาย Bressner ออกไปทำให้ OSS ไม่มีธุรกิจจัดจำหน่ายมาร์จิ้นต่ำถ่วงสัดส่วนแล้ว ดังนั้นคะแนนด้านสัดส่วนรายได้จาก AI ควรขยับขึ้นเล็กน้อย ส่วนคะแนนโอกาสต่อยอดธุรกิจ (optionality) ก็สมควรปรับขึ้นเช่นกันจากดีล Novi Space ที่เปิดตลาดคอมพิวเตอร์อวกาศ และความร่วมมือ CXL 3.2 กับ Panmnesia สำหรับดาต้าเซ็นเตอร์ อย่างไรก็ดี คะแนนด้านอำนาจกำหนดราคาและคอขวดควรคงไว้ในระดับต่ำ เพราะ OSS ยังพึ่งพาชิปจากซัพพลายเออร์ภายนอกและแข่งขันประมูลงานกลาโหม",
                "pros":  [
-                            "ปรับเพิ่มเป้ารายได้ทั้งปี 2026 เป็นโต ~40% (~$45 ล้าน) เมื่อ 28 ต.ค. 2026 หลังยอดขาย Q3 โต 35.9% YoY แตะ $12.6 ล้าน",
-                            "ยอดจองซื้อแข็งแกร่ง Book-to-Bill 1.46x ($43.6 ล้านตั้งแต่ต้นปี) เสริมด้วยสัญญากองทัพบกสหรัฐฯ $2.75 ล้านเมื่อ 9 พ.ย. 2026",
-                            "ดีลร่วมพัฒนา CXL 3.2 switch tray กับ Panmnesia เมื่อ 9 ธ.ค. 2026 เปิดโอกาสขยายสู่ตลาดศูนย์ข้อมูล AI ระดับ Rack-scale",
-                            "ขาย Bressner ได้เงิน $22.4 ล้านเมื่อ 30 ธ.ค. 2025 ส่งผลให้งบดุล ณ 30 ก.ย. 2026 มีเงินสด $18.9 ล้านและไร้หนี้สิน"
+                            "ดีลซื้อ Novi Space วันที่ 14 ธ.ค. 2026 ขยายสู่ตลาด Edge AI บนอวกาศ พร้อมเป้ารายได้ปี 2027 โตอย่างน้อย 50%",
+                            "รายได้ Q3 2026 โต 35.9% YoY แตะ $12.6M และมียอดจองต่อยอดขาย (book-to-bill) สะสม 9 เดือนแข็งแกร่งที่ 1.46x",
+                            "การขาย Bressner วันที่ 30 ธ.ค. 2025 มูลค่า $22.4M เปลี่ยน OSS สู่ผู้เล่นระบบประมวลผลทนทานสูงที่อัตรากำไรดีกว่า",
+                            "สัญญากองทัพบกสหรัฐฯ ($2.75M) งาน GNSS ($1M) และดีล CXL 3.2 กับ Panmnesia ช่วยขยายฐานตลาด AI",
+                            "ผู้บริหารปรับเพิ่มเป้ารายได้ทั้งปี 2026 โตราว 40% (~$45M) โดยรายงานไม่มีหนี้สิน ณ Q3 2026"
                         ],
                "risks":  [
-                             "การทยอยขายหุ้นเพิ่มทุนผ่านวงเงิน ATM $50 ล้านกับ Piper Sandler อาจทำให้เกิด Dilution รุนแรงในระดับราคาหุ้นที่ต่ำ",
-                             "รอบการจัดซื้อจัดจ้างกลาโหมสหรัฐฯ ที่ไม่สม่ำเสมอและการกระจุกตัวของลูกค้ารายใหญ่ทำให้รายได้รายไตรมาสผันผวนสูง",
-                             "แรงกดดันต่ออัตรากำไรขั้นต้นจากงานพัฒนาช่วงเริ่มต้นและการสต็อกสินค้าอาจทำให้กระแสเงินสดอิสระฟื้นตัวช้า",
-                             "การนำ CXL 3.2 switch tray ที่พัฒนาร่วมกับ Panmnesia ไปขายจริงต้องแข่งขันกับผู้ผลิตเซิร์ฟเวอร์ศูนย์ข้อมูลรายใหญ่ที่มีขนาดทุนเหนือกว่ามาก"
+                             "ความเสี่ยง Dilution จากโครงการขายหุ้น ATM $50 ล้าน และการออกหุ้นเพิ่มราว 2.6 ล้านหุ้นเพื่อซื้อ Novi Space",
+                             "เงินสดคงเหลือหลังปิดดีลลดลงมาก หลังจ่ายเงินสด $19 ล้านเทียบกับเงินสดและเงินลงทุนระยะสั้นที่มี $18.9 ล้าน",
+                             "ความล่าช้าของรอบจัดซื้อภาครัฐ และความเสี่ยงในการผลักดันงานต้นแบบสู่การผลิตเต็มรูปแบบ",
+                             "แรงกดดันต่ออัตรากำไรขั้นต้นจากสัดส่วนสินค้าและค่าใช้จ่ายรวมกิจการ Novi Space",
+                             "การแข่งขันจากผู้รับเหมากลาโหมรายใหญ่และผู้ผลิตระบบเชื่อมต่อข้อมูลที่มีฐานเงินทุนแข็งแกร่งกว่า"
                          ],
-               "summary":  "One Stop Systems (NASDAQ: OSS) ซื้อขายที่ $4.97 ร่วงลง 76% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $20.88 ท่ามกลางภาพขัดแย้งระหว่างพื้นฐานที่เร่งตัวกับความกังวลเรื่องเพิ่มทุน หลังขาย Bressner เมื่อ 30 ธ.ค. 2025 OSS กลายเป็นผู้เล่น Edge AI แบบทนทานเต็มตัวที่ไร้หนี้สิน โดยมีรายได้ Q3 2026 โต 35.9% YoY แตะ $12.6 ล้าน พร้อมปรับเพิ่มเป้ารายได้ปี 2026 เป็นโต ~40% คว้าสัญญากองทัพบกสหรัฐฯ $2.75 ล้าน (9 พ.ย.) และร่วมมือกับ Panmnesia พัฒนา CXL 3.2 (9 ธ.ค.) ทว่าวงเงินขายหุ้นเพิ่มทุน ATM $50 ล้านเมื่อ 28 ต.ค. ยังคงกดดันราคาหุ้น",
-               "technical":  "หุ้น OSS (มีข้อมูลซื้อขาย 501 วัน) ยังอยู่ในแนวโน้มขาลงหลักชัดเจนที่ราคา $4.97 ลดลง 1.39% ณ วันที่ 10 ธ.ค. 2026 และต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($20.88) ถึง 76.2% ราคาเคลื่อนไหวต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA — เส้นแนวโน้มที่ให้น้ำหนักราคาล่าสุดมากกว่า) ทั้งสามเส้นในลักษณะเรียงตัวขาลง ได้แก่ EMA 50 ที่ $5.91, EMA 100 ที่ $7.65 และ EMA 200 ที่ $8.74 อย่างไรก็ตาม สัญญาณระยะสั้นเริ่มชะลอการลงแถวจุดต่ำสุดรอบ 52 สัปดาห์ที่ $3.80 โดยในกรอบ Bollinger Bands (แถบความผันผวน 20 วัน) ราคายืนเหนือเส้นกลาง $4.68 และต่ำกว่าขอบบน $5.57 ด้าน MACD (12/26/9 — ตัวชี้วัดโมเมนตัมแนวโน้ม) ยังติดลบที่ -0.14 แต่ตัดเหนือเส้น Signal (-0.27) จน Histogram เป็นบวก +0.13 ขณะที่ RSI 14 (มาตรวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ระดับกลาง 48.43 ปริมาณซื้อขาย 897,100 หุ้นต่ำกว่าค่าเฉลี่ย 20 วัน (923,345 หุ้น) เล็กน้อย สะท้อนว่ายังไร้แรงซื้อสะสมชัดเจน แนวรับสำคัญอยู่ที่ $4.68 และ $3.78–$3.80 แนวต้านอยู่ที่ $5.57 และ $5.91"
+               "summary":  "One Stop Systems (OSS) ปิดตลาดวันที่ 24 ธ.ค. 2026 ที่ $6.03 ร่วงลง 71.1% จากจุดสูงสุดวันที่ 2 มิ.ย. ที่ $20.88 หลังความกังวลเรื่อง Dilution จากโครงการขายหุ้นหลังงบ Q3 กดดันโมเมนตัมธุรกิจที่ดี เมื่อ 14 ธ.ค. บริษัทเข้าซื้อ Novi Space มูลค่า $32 ล้าน (เงินสด $19 ล้าน หุ้น $13 ล้าน) เพื่อรุก Edge AI บนอวกาศ ต่อยอดจากดีล CXL กับ Panmnesia วันที่ 9 ธ.ค. และสัญญากองทัพบกสหรัฐฯ $2.75 ล้านในเดือน พ.ย. แม้พื้นฐานจะเติบโตเด่นหลังขาย Bressner แต่โปรแกรม ATM $50 ล้านยังทำให้แรงฟื้นตัวระยะสั้นเปราะบาง",
+               "technical":  "จากข้อมูล 501 วันทำการ OSS กำลังฟื้นตัวระยะสั้นอย่างเปราะบางท่ามกลางแนวโน้มหลักที่เป็นขาลง ราคาปิด $6.03 ณ วันที่ 24 ธ.ค. 2026 (-0.33%) ยืนเหนือ EMA 50 (เส้นค่าเฉลี่ยเคลื่อนที่แบบเอกซ์โพเนนเชียล 50 วัน) ที่ $5.92 ซึ่งทำหน้าที่เป็นแนวรับใกล้สุดได้เพียงเล็กน้อย แต่ยังต่ำกว่า EMA 100 ($7.33) และ EMA 200 ($8.47) อยู่มาก การเรียงตัวแบบ EMA 50 \u003c 100 \u003c 200 สะท้อนภาพรวมขาลงที่ยังไม่จบ ด้านโมเมนตัมระยะสั้นดีขึ้น โดย MACD 12/26/9 (เครื่องมือวัดแรงส่งแนวโน้ม) อยู่ที่ 0.27 เหนือเส้น Signal ที่ 0.14 และฮิสโตแกรมเป็นบวกที่ +0.13 ขณะที่ RSI 14 (มาตรวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป เกิน 70 คือซื้อมากเกินไป) อยู่ที่ 59.36 ในโซนกลางค่อนบน ในกรอบ Bollinger Bands 20/2 (แถบวัดความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่ครึ่งบนระหว่างเส้นกลาง $5.46 กับแนวต้านขอบบน $6.60 (ขอบล่าง $4.33) แต่ยังอยู่โซนล่างราว 13% ของกรอบ 52 สัปดาห์ ($3.80–$20.88) ปริมาณซื้อขาย 298,900 หุ้น ต่ำกว่าค่าเฉลี่ย 20 วัน (1,062,205 หุ้น) ถึง 72% สะท้อนแรงซื้อช่วงก่อนวันหยุดที่ยังไม่หนาแน่น"
            },
     "sources":  [
                     {
-                        "date":  "2026-12-09",
-                        "publisher":  "GlobeNewswire",
-                        "title":  "One Stop Systems Announces Collaboration with Panmnesia to Develop Advanced AI Data Center Solutions",
-                        "url":  "https://www.globenewswire.com/news-release/2026/12/09/3100659/0/en/One-Stop-Systems-Announces-Collaboration-with-Panmnesia-to-Develop-Advanced-AI-Data-Center-Solutions.html"
+                        "date":  "2026-03-18",
+                        "publisher":  "SEC EDGAR",
+                        "title":  "One Stop Systems FY2025 Form 10-K (CIK 0001394056)",
+                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0001394056"
                     },
                     {
-                        "date":  "2026-11-09",
+                        "date":  "2026-12-14",
                         "publisher":  "GlobeNewswire",
-                        "title":  "OSS Awarded $2.75 Million Contract by U.S. Army to Develop Next-Generation Compute Appliance for Tactical Ground Vehicles",
-                        "url":  "https://www.globenewswire.com/news-release/2026/11/09/3089454/0/en/OSS-Awarded-2-75-Million-Contract-by-U-S-Army-to-Develop-Next-Generation-Compute-Appliance-for-Tactical-Ground-Vehicles.html"
+                        "title":  "One Stop Systems Acquires Novi Space, Inc. and Issues Initial 2027 Guidance",
+                        "url":  "https://www.globenewswire.com"
+                    },
+                    {
+                        "date":  "2026-12-09",
+                        "publisher":  "GlobeNewswire",
+                        "title":  "One Stop Systems and Panmnesia Partner to Co-Develop CXL 3.2 Switch Tray",
+                        "url":  "https://www.globenewswire.com"
                     },
                     {
                         "date":  "2026-10-28",
                         "publisher":  "GlobeNewswire",
-                        "title":  "One Stop Systems Reports Q3 2026 Results",
-                        "url":  "https://www.globenewswire.com/news-release/2026/10/28/3379053/0/en/One-Stop-Systems-Reports-Q3-2026-Results.html"
+                        "title":  "One Stop Systems Reports Third Quarter 2026 Financial Results and Raises Guidance",
+                        "url":  "https://www.globenewswire.com"
                     },
                     {
-                        "date":  "2026-03-18",
-                        "publisher":  "GlobeNewswire",
-                        "title":  "One Stop Systems Reports Q4 2025 Results",
-                        "url":  "https://www.globenewswire.com/news-release/2026/03/18/3058866/0/en/One-Stop-Systems-Reports-Q4-2025-Results.html"
-                    },
-                    {
-                        "date":  "2026-03-18",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "One Stop Systems, Inc. (CIK 0001394056) SEC Filings — Form 10-K FY2025 \u0026 2026 Filings",
-                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0001394056"
+                        "date":  "2026-11-12",
+                        "publisher":  "One Stop Systems IR",
+                        "title":  "U.S. Army $2.75M Tactical Ground Vehicle Contract and Defense Orders",
+                        "url":  "https://ir.onestopsystems.com"
                     }
                 ],
     "revenueMix":  {
@@ -746,17 +758,17 @@
                        "segments":  [
                                         {
                                             "ai":  "partly",
-                                            "name":  "Rugged Edge-AI \u0026 HPC Products",
-                                            "name_th":  "ผลิตภัณฑ์คอมพิวเตอร์และระบบขยาย GPU แบบทนทานสำหรับ Edge AI",
+                                            "name":  "Rugged compute \u0026 flash arrays (product sales)",
+                                            "name_th":  "คอมพิวเตอร์ทนทานสูงและแฟลชอาเรย์ (ยอดขายสินค้า)",
                                             "pct":  94.7
                                         },
                                         {
                                             "ai":  "partly",
-                                            "name":  "Customer-Funded Development Services",
-                                            "name_th":  "บริการพัฒนาและออกแบบระบบตามสัญญา",
+                                            "name":  "Customer-funded development \u0026 warranty",
+                                            "name_th":  "งานพัฒนาตามสัญญาและบริการรับประกัน",
                                             "pct":  5.3
                                         }
                                     ],
-                       "source":  "https://www.globenewswire.com/news-release/2026/03/18/3058866/0/en/One-Stop-Systems-Reports-Q4-2025-Results.html"
+                       "source":  "https://www.sec.gov/edgar/browse/?CIK=0001394056"
                    }
 }

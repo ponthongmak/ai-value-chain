@@ -1,0 +1,149 @@
+{
+    "sector":  "equip",
+    "name":  "Semiconductor equipment",
+    "industries":  "Damodaran US (Jan 2026): Semiconductor Equip (31 firms)",
+    "provider":  "claude",
+    "model":  "claude-opus-5-5",
+    "account":  "Claude",
+    "generatedAt":  "2026-12-15T14:18:24Z",
+    "durationSec":  103,
+    "costUsd":  0.2585065,
+    "metrics":  {
+                    "g_rev":  {
+                                  "lo":  0.04,
+                                  "hi":  0.14,
+                                  "anchor":  "Semiconductor Equip CAGR in revenues, last 5 years 9.38% (Damodaran US, Jan 2026, 31 firms)",
+                                  "method":  "from-average",
+                                  "why_en":  "Average 5-year revenue CAGR of 9.4% minus/plus 5 points gives about 4% and 14%.",
+                                  "why_th":  "อัตราเติบโตรายได้เฉลี่ยทบต้น 5 ปี 9.4% ลบ/บวก 5 จุด ได้ประมาณ 4% และ 14%",
+                                  "sources":  [
+                                                  {
+                                                      "title":  "Historical Growth Rates by Industry (US)",
+                                                      "publisher":  "Aswath Damodaran, NYU Stern",
+                                                      "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histgr.html",
+                                                      "date":  "January 2026"
+                                                  }
+                                              ]
+                              },
+                    "g_gp":  {
+                                 "lo":  0.05,
+                                 "hi":  0.15,
+                                 "anchor":  "No gross-profit growth series; proxy: revenue 5-yr CAGR 9.38% and net income 5-yr CAGR 15.51% (Damodaran US Semiconductor Equip, Jan 2026)",
+                                 "method":  "from-average",
+                                 "why_en":  "No source gives gross-profit growth, so revenue CAGR (9.4%) is used, nudged up about 1 point because margins widened (net income grew 15.5%), then ±5 points.",
+                                 "why_th":  "ไม่มีแหล่งข้อมูลการเติบโตของกำไรขั้นต้นโดยตรง จึงใช้การเติบโตรายได้ 9.4% ปรับขึ้นราว 1 จุดเพราะมาร์จิ้นขยายตัว (กำไรสุทธิโต 15.5%) แล้วบวก/ลบ 5 จุด",
+                                 "sources":  [
+                                                 {
+                                                     "title":  "Historical Growth Rates by Industry (US)",
+                                                     "publisher":  "Aswath Damodaran, NYU Stern",
+                                                     "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histgr.html",
+                                                     "date":  "January 2026"
+                                                 }
+                                             ]
+                             },
+                    "q_gpa":  {
+                                  "lo":  0.17,
+                                  "hi":  0.5,
+                                  "anchor":  "Semiconductor Equip gross profit $42.7bn vs book equity $54.9bn + debt $33.6bn = 0.48 (Damodaran US, Jan 2026); total assets not in dataset",
+                                  "method":  "from-average",
+                                  "why_en":  "Gross profit over book capital is 0.48, which overstates GP/assets because total assets also include payables and other liabilities; at assets ≈1.45× capital that gives about 0.33, and ×0.5/×1.5 gives 0.17 and 0.50 (an estimate).",
+                                  "why_th":  "กำไรขั้นต้นต่อทุนตามบัญชีเท่ากับ 0.48 ซึ่งสูงกว่า GP/สินทรัพย์จริงเพราะสินทรัพย์รวมหนี้สินอื่นด้วย ประมาณสินทรัพย์ ≈1.45 เท่าของทุนจะได้ราว 0.33 และคูณ 0.5/1.5 ได้ 0.17 และ 0.50 (เป็นค่าประมาณ)",
+                                  "sources":  [
+                                                  {
+                                                      "title":  "Dollar Value Measures by Industry (US)",
+                                                      "publisher":  "Aswath Damodaran, NYU Stern",
+                                                      "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/DollarUS.html",
+                                                      "date":  "January 2026"
+                                                  }
+                                              ]
+                              },
+                    "q_om":  {
+                                 "lo":  0.13,
+                                 "hi":  0.39,
+                                 "anchor":  "Semiconductor Equip pre-tax operating margin (unadjusted) 26.17% (Damodaran US, Jan 2026, 31 firms)",
+                                 "method":  "from-average",
+                                 "why_en":  "Industry operating margin of 26.2% times 0.5 and 1.5 gives about 13% and 39%.",
+                                 "why_th":  "อัตรากำไรจากการดำเนินงานของอุตสาหกรรม 26.2% คูณ 0.5 และ 1.5 ได้ประมาณ 13% และ 39%",
+                                 "sources":  [
+                                                 {
+                                                     "title":  "Operating and Net Margins by Industry (US)",
+                                                     "publisher":  "Aswath Damodaran, NYU Stern",
+                                                     "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html",
+                                                     "date":  "January 2026"
+                                                 }
+                                             ]
+                             },
+                    "q_fcfm":  {
+                                   "lo":  0.09,
+                                   "hi":  0.27,
+                                   "anchor":  "Derived for Semiconductor Equip (Jan 2026): net margin 21.32% + D\u0026A/sales 3.15% ($2.90bn/$92.2bn) − capex/sales 6.32% ($5.82bn/$92.2bn) ≈ 18%",
+                                   "method":  "from-average",
+                                   "why_en":  "Net margin plus depreciation minus capex gives an FCF margin of about 18% (before working-capital changes), and ×0.5/×1.5 gives 9% and 27%.",
+                                   "why_th":  "อัตรากำไรสุทธิบวกค่าเสื่อมราคาลบรายจ่ายลงทุน ได้อัตรากระแสเงินสดอิสระราว 18% (ก่อนการเปลี่ยนแปลงเงินทุนหมุนเวียน) คูณ 0.5/1.5 ได้ 9% และ 27%",
+                                   "sources":  [
+                                                   {
+                                                       "title":  "Operating and Net Margins by Industry (US)",
+                                                       "publisher":  "Aswath Damodaran, NYU Stern",
+                                                       "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html",
+                                                       "date":  "January 2026"
+                                                   },
+                                                   {
+                                                       "title":  "Capital Expenditures by Industry (US)",
+                                                       "publisher":  "Aswath Damodaran, NYU Stern",
+                                                       "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/capex.html",
+                                                       "date":  "January 2026"
+                                                   },
+                                                   {
+                                                       "title":  "Dollar Value Measures by Industry (US)",
+                                                       "publisher":  "Aswath Damodaran, NYU Stern",
+                                                       "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/DollarUS.html",
+                                                       "date":  "January 2026"
+                                                   }
+                                               ]
+                               },
+                    "q_roa":  {
+                                  "lo":  0.08,
+                                  "hi":  0.22,
+                                  "anchor":  "Semiconductor Equip net income $19.65bn vs book equity $54.9bn + debt $33.6bn = 22.2%; ROE 35.78% (Damodaran US, Jan 2026); total assets not in dataset",
+                                  "method":  "from-average",
+                                  "why_en":  "Net income over book capital is 22%, which overstates ROA; at assets ≈1.45× capital that gives about 15%, and ×0.5/×1.5 gives roughly 8% and 22% (an estimate).",
+                                  "why_th":  "กำไรสุทธิต่อทุนตามบัญชีเท่ากับ 22% ซึ่งสูงกว่า ROA จริง ประมาณสินทรัพย์ ≈1.45 เท่าของทุนจะได้ราว 15% และคูณ 0.5/1.5 ได้ประมาณ 8% และ 22% (เป็นค่าประมาณ)",
+                                  "sources":  [
+                                                  {
+                                                      "title":  "Dollar Value Measures by Industry (US)",
+                                                      "publisher":  "Aswath Damodaran, NYU Stern",
+                                                      "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/DollarUS.html",
+                                                      "date":  "January 2026"
+                                                  },
+                                                  {
+                                                      "title":  "Return on Equity by Industry (US)",
+                                                      "publisher":  "Aswath Damodaran, NYU Stern",
+                                                      "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html",
+                                                      "date":  "January 2026"
+                                                  }
+                                              ]
+                              },
+                    "q_de":  {
+                                 "lo":  0.3,
+                                 "hi":  0.8,
+                                 "anchor":  "Semiconductor Equip book debt-to-capital 31.86% (→ D/E 0.47x), and total debt incl. leases $33.6bn / book equity $54.9bn = 0.61x (Damodaran US, Jan 2026)",
+                                 "method":  "from-average",
+                                 "why_en":  "Book D/E averages about 0.54x across the two Damodaran figures, and ×0.5/×1.5 gives about 0.3x and 0.8x.",
+                                 "why_th":  "หนี้สินต่อทุนตามบัญชีเฉลี่ยราว 0.54 เท่าจากตัวเลขสองชุดของ Damodaran คูณ 0.5/1.5 ได้ประมาณ 0.3 และ 0.8 เท่า",
+                                 "sources":  [
+                                                 {
+                                                     "title":  "Debt Fundamentals by Industry (US)",
+                                                     "publisher":  "Aswath Damodaran, NYU Stern",
+                                                     "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html",
+                                                     "date":  "January 2026"
+                                                 },
+                                                 {
+                                                     "title":  "Dollar Value Measures by Industry (US)",
+                                                     "publisher":  "Aswath Damodaran, NYU Stern",
+                                                     "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/DollarUS.html",
+                                                     "date":  "January 2026"
+                                                 }
+                                             ]
+                             }
+                }
+}

@@ -9,6 +9,7 @@
     -Scope sector -Target semi -Parts profile                                        one sector's company profiles (3 models)
     -Scope all -Parts analysis -Oldest 30                                            the 30 oldest analyses (~1.5 h)
     -Scope all -Parts analysis | judge | profile                                     everything: needs -Yes
+    -Scope all -Parts criteria   (or -Scope sector -Target semi -Parts criteria)    peer-table colour cut-offs from cited sources
   OTHER:
     -Scope all | layer -Target 2 | sector -Target semi | figures [-Target NVDA]
     -Parts figures,news,analysis,judge,profile   limit what runs (judge = AI panel scores moat/opportunity;
@@ -34,12 +35,22 @@ $ErrorActionPreference = 'Stop'
 $partList = @($Parts | ForEach-Object { $_ -split ',' } | Where-Object { $_ })
 $needJudges = $Scope -notin 'figures', 'quick' -and (-not $partList.Count -or $partList -contains 'judge')
 $judges = if ($needJudges) { @(Get-ActiveJudges) } else { @() }   # signed-in panel members only (checking runs each CLI)
+if ($needJudges) {
+  foreach ($j in @(Get-Judges)) { if (@($judges | Where-Object { $_.profile -eq $j.profile }).Count) { continue }
+    $why = if (-not (Test-PanelOn $j)) { "switched off" } elseif ($n = Get-LimitNote $j.profile) { $n } else { "not signed in" }
+    Write-Host "  judge left out: $($j.model) ($why)" -ForegroundColor Yellow }
+}
 $plan = Get-UpdatePlan -Scope $Scope -Target $Target -Parts $partList -Force:$Force -Judges $judges -Oldest $Oldest
 $aiArgs = @(); if ($Account) { $aiArgs += @('-Account', $Account) }; if ($Model) { $aiArgs += @('-Model', $Model) }
 $newsJobs = @($plan.news | ForEach-Object { @{ key = $_; script = 'news.ps1'; args = @('-Layer', $_.Substring(1)) + $aiArgs } })
 $anaJobs = @($plan.analysis | ForEach-Object { @{ key = $_; script = 'analyze.ps1'; args = @('-Ticker', $_) + $aiArgs } })
 $judgeJobs = @($plan.judge | ForEach-Object { @{ key = $_.key; script = 'judge.ps1'; args = $_.args } })
 $profJobs = @($plan.profile | ForEach-Object { @{ key = $_.key; script = 'profile.ps1'; args = $_.args } })
+# Colour criteria (sourced cut-offs for the peer table): only when asked for with -Parts criteria. all = every sector.
+$critSectors = @(if ($partList -contains 'criteria') { $lm = Get-LensMap; $ls = @($lm.GetEnumerator() | ForEach-Object { $_.Value } | Select-Object -Unique | Sort-Object)
+  if ($Scope -eq 'sector') { $ls | Where-Object { $Target -contains $_ -or (($Target -join ',') -split ',') -contains $_ } } else { $ls } })
+$critJobs = @($critSectors | ForEach-Object { @{ key = "C-$_"; script = 'criteria.ps1'; args = @('-Sector', $_) + $aiArgs } })
+if ($critJobs.Count) { Write-Host "  criteria  $($critSectors -join ', ') (one light AI research job per sector)" }
 
 $est = $plan.estimate
 Write-Host "Update: scope=$Scope target=$($Target -join ',') account=$(if ($Account) { $Account } else { '(task default)' }) model=$(if ($Model) { $Model } else { '(default)' })"
@@ -54,7 +65,7 @@ foreach ($part in 'figures', 'news', 'analysis', 'judge', 'profile') {
   $e = $est[$part]; $tk = if ($e.tokensPerJob) { ', ~{0:N0} tokens/job' -f $e.tokensPerJob } else { '' }
   Write-Host ("  {0,-9} {1,-34} {2,-9} {3}{4}" -f $part, $what[$part], (Format-Minutes $e.minutes), $weightText[$e.weight], $tk)
 }
-if (-not $est.Count) { Write-Host '  nothing to run' } else { Write-Host "  total $(Format-Minutes $plan.totalMinutes)" }
+if (-not $est.Count) { if (-not $critJobs.Count) { Write-Host '  nothing to run' } } else { Write-Host "  total $(Format-Minutes $plan.totalMinutes)" }
 if ($plan.skipped.Count) { Write-Host "  skipped, still fresh (-Force to rerun): $($plan.skipped.Count) ($(($plan.skipped | Select-Object -First 12) -join ', ')$(if ($plan.skipped.Count -gt 12) { ', ...' }))" }
 if ($plan.costly -and -not $Yes) {
   Write-Host "`nCOSTLY: $(Format-Minutes $plan.totalMinutes) and many tokens." -ForegroundColor Yellow
@@ -80,7 +91,7 @@ function Invoke-Jobs($jobs) {
     while ($q.Count -and $batch.Count -lt $Parallel) {
       $j = $q.Dequeue(); $prov = Get-JobProvider $j.key $Account $Model
       if ($j.key -match '^J-[a-z]+-(.+)$' -and ($note = Get-LimitNote $Matches[1])) {
-        Write-JobStatus $j.key 'error' "$note; the other judges carry on. Score this sector again after that."; $script:outSkipped += $j.key; continue
+        Write-JobStatus $j.key 'skipped' "$note; the other judges carry on. Score this sector again after that."; $script:outSkipped += $j.key; continue
       }
       if ($j.key -match '^J-' -and $prov -and $authDead.ContainsKey($prov)) {   # analyses / news switch account by themselves
         $m = "$($SignInHint[$prov]) sign-in expired: open AI accounts, $($SignInHint[$prov]), Sign in. Then update again."
@@ -95,6 +106,7 @@ function Invoke-Jobs($jobs) {
     foreach ($j in $batch) {
       $s = Get-Status $j.key
       if ($s -and $s.state -eq 'done') { $script:done += $j.key }
+      elseif ($s -and $s.state -eq 'skipped') { $script:outSkipped += $j.key; Write-Warning "$($j.key): $($s.message)" }   # a judge out of usage; the others carry on
       else { $msg = if ($s) { [string]$s.message } else { 'no status' }; $script:failed += $j.key; Write-Warning "$($j.key): $msg"
         if (Test-LimitError $msg) {
           if ($j.key -match '^J-') { Write-Warning "$($j.key): that judge is out of usage; the others carry on." }
@@ -119,6 +131,8 @@ if ($judgeJobs.Count -and -not $stopped) { Write-Host "`n--- judging panel ---";
 elseif ($judgeJobs.Count) { $left += $judgeJobs.key }
 if ($profJobs.Count -and -not $stopped) { Write-Host "`n--- company profiles (draft > revise > check) ---"; $left += Invoke-Jobs $profJobs }
 elseif ($profJobs.Count) { $left += $profJobs.key }
+if ($critJobs.Count -and -not $stopped) { Write-Host "`n--- colour criteria (sourced) ---"; $left += Invoke-Jobs $critJobs }
+elseif ($critJobs.Count) { $left += $critJobs.key }
 
 Write-Host "`n=== done: $($done.Count) | failed: $($failed.Count) | skipped (fresh): $($plan.skipped.Count) ==="
 if ($done) { Write-Host "Updated: $($done -join ', ')" }

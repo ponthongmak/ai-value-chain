@@ -2,85 +2,47 @@
     "ticker":  "ON",
     "name":  "onsemi",
     "symbol":  "NASDAQ:ON",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:24:40Z",
+    "generatedAt":  "2026-12-25T14:49:38Z",
     "costUsd":  null,
+    "durationSec":  117,
+    "tokens":  null,
     "stance":  "bearish",
-    "thesis":  "intact",
+    "thesis":  "watch",
     "indicators":  {
                        "symbol":  "NASDAQ:ON",
                        "yahoo":  "ON",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:21:35Z",
-                       "price":  61.67,
-                       "open":  63.19,
-                       "high":  64.4,
-                       "low":  61.42,
-                       "volume":  10317800,
-                       "avgVolume20":  9486845,
-                       "changePct":  -4.37,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T14:47:51Z",
+                       "price":  68.99,
+                       "open":  69.41,
+                       "high":  70.23,
+                       "low":  68.4,
+                       "volume":  3509200,
+                       "avgVolume20":  8767340,
+                       "changePct":  -0.48,
                        "historyDays":  501,
-                       "ema50":  70.18,
-                       "ema100":  74.57,
-                       "ema200":  75.74,
+                       "ema50":  69.24,
+                       "ema100":  73.23,
+                       "ema200":  74.87,
                        "bb":  {
-                                  "upper":  74.05,
-                                  "middle":  66.6,
-                                  "lower":  59.14
+                                  "upper":  74.39,
+                                  "middle":  66.85,
+                                  "lower":  59.31
                               },
                        "macd":  {
-                                    "macd":  -1.86,
-                                    "signal":  -1.62,
-                                    "hist":  -0.24
+                                    "macd":  0.16,
+                                    "signal":  -0.65,
+                                    "hist":  0.81
                                 },
-                       "rsi14":  41.79,
+                       "rsi14":  52.3,
                        "high52w":  134.92,
-                       "low52w":  53.1,
+                       "low52w":  53.5,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         117.06
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         115.74
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         118.74
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         90.65
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         88.57
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         94.54
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         94.63
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         91.22
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         94.69
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         91.1
-                                     ],
                                      [
                                          "2026-07-08",
                                          93.79
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          61.67
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         63.77
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         61
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         60.61
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         64.65
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         70.8
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         71.8
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         71.07
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         68.06
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         69.32
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         68.99
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          107.42,
-                                          107.75,
-                                          108.18,
-                                          107.49,
-                                          106.75,
-                                          106.27,
-                                          105.82,
-                                          105.24,
-                                          104.83,
-                                          104.29,
                                           103.88,
                                           103.64,
                                           103.34,
@@ -642,133 +634,153 @@
                                           71.12,
                                           70.77,
                                           70.53,
-                                          70.18
+                                          70.18,
+                                          69.93,
+                                          69.58,
+                                          69.23,
+                                          69.05,
+                                          69.12,
+                                          69.22,
+                                          69.29,
+                                          69.24,
+                                          69.25,
+                                          69.24
                                       ]
                    },
     "en":  {
-               "caution":  "onsemi is committing roughly $6.3 billion in cash across Ferric ($600 million closed Dec 7) and Synaptics ($5.7 billion pending mid-2027 close), which will meaningfully raise net debt and integration risk. Meanwhile, automotive still accounts for nearly half of revenue and dipped 1% YoY in Q3 2026 as capacity was redirected. With Goldman Sachs warning on input-cost pressure and technicals showing no bottom yet, near-term downside toward $59.14 or $53.10 remains a live risk.",
+               "caution":  "Investors should watch execution and balance-sheet risk around the $5.7 billion all-cash Synaptics acquisition (debt-financed, expected to close mid-2027) on top of the $600 million cash outlay for Ferric. Automotive demand still accounts for 45.1% of Q3 2026 sales and is guided down high single digits sequentially in Q4. A sustained break below the $66.85 Bollinger middle band or the $59.31 lower band would signal renewed downside pressure toward the $53.50 52-week low.",
                "cons":  [
-                            "Goldman Sachs cut ON to Sell on Dec 3, 2026, citing heavy auto exposure and rising input costs.",
-                            "Automotive revenue still dominates (45% in Q3 2026) and slipped 1% YoY amid supply constraints.",
-                            "All-cash acquisitions of Ferric ($600M) and Synaptics ($5.7B) add balance-sheet leverage and integration risk.",
-                            "Shares sit in a clear downtrend below all key moving averages, down 54% from the $134.92 52-week high."
+                            "Goldman Sachs downgraded ON from Neutral to Sell on Dec 3, 2026 (target cut from $85 to $70), citing automotive exposure and supply constraints.",
+                            "Automotive revenue (45.1% of Q3 2026 sales) is guided down high single digits sequentially in Q4 2026 on inventory corrections.",
+                            "Taking on debt for the $5.7 billion all-cash Synaptics deal plus $600 million cash for Ferric raises near-term leverage and integration risk.",
+                            "Shares remain below all three EMAs (50/100/200) and about 49% below their 52-week high of $134.92."
                         ],
-               "fundamental":  "onsemi supplies silicon carbide (SiC) power chips, analog power modules, and sensors across auto, industrial, and cloud infrastructure. In Q3 2026 (reported Nov 2), revenue rose 11% YoY to $1,722.3 million with non-GAAP gross margin expanding for a fifth straight quarter to 41.2% and free cash flow reaching $489 million (28% margin). Crucially, onsemi broke out AI Data Center separately for the first time at $180 million (+175% YoY, 10.5% of sales), far above FY2025\u0027s ~$250 million (~4%) base. Closing Ferric on Dec 7 adds integrated voltage regulators for AI processors, lifting its 2030 AI data center target above $3 billion, while EliteSiC M4 (Nov 10) and Toyota/Nidec wins (Nov 30) reinforce its SiC moat.",
-               "headline":  "AI power surges 175% YoY, but auto drag and Goldman Sell call weigh on shares",
+               "fundamental":  "onsemi supplies power and sensing semiconductors (silicon carbide, power modules, image sensors) across automotive, industrial, and AI data center markets. In Q3 2026 (ended Oct 2, 2026), revenue rose 11% YoY to $1,722.3 million, non-GAAP gross margin expanded 190 bps sequentially to 41.2%, and non-GAAP EPS jumped 43% YoY to $0.90, with free cash flow of $489 million (28% of revenue). AI data center sales surged 175% YoY to $180.2 million (10.5% of total revenue), up from roughly 4% (~$250 million) in FY2025. Management guided Q4 2026 revenue of $1.715–$1.815 billion, non-GAAP EPS of $0.95–$1.07, and full-year 2026 AI data center revenue near $620 million, expecting it to double again in 2027.",
+               "headline":  "AI power growth accelerates, but auto softness and M\u0026A weigh on shares",
                "news":  [
-                            "Dec 7, 2026: onsemi completed its acquisition of Ferric, Inc. for roughly $600 million in cash plus up to $175 million in milestones, adding integrated voltage regulator tech for AI processors.",
-                            "Dec 3, 2026: Goldman Sachs downgraded ON from Neutral to Sell and cut its target from $85 to $70—the Street\u0027s first Sell rating—citing automotive softness, input-cost pressures, and supply constraints.",
-                            "Nov 30, 2026: onsemi announced an electrified-vehicle compressor collaboration with Toyota Industries and an EliteSiC JFET hybrid-vehicle design win with Nidec Mobility.",
-                            "Nov 17–20, 2026: Synaptics stockholders approved (98.34% of votes cast) onsemi\u0027s revised $5.7 billion all-cash ($123/share) acquisition, which remains targeted to close in mid-2027.",
-                            "Nov 10, 2026: onsemi launched EliteSiC M4, its fourth-generation trench silicon carbide platform offering up to 30% higher power density and 35% lower losses, with 1200V AI data center variants due in 2027.",
-                            "Nov 2, 2026: Q3 2026 revenue grew 11% YoY to $1,722.3 million (non-GAAP EPS $0.90), led by a 175% YoY jump in AI data center sales to $180 million, with Q4 revenue guided to $1,715–$1,815 million."
+                            "Dec 3, 2026 — Goldman Sachs downgraded onsemi from Neutral to Sell and cut its price target from $85 to $70, pointing to heavy automotive exposure, supply constraints, and margin pressure.",
+                            "Dec 7, 2026 — onsemi closed its $600 million cash acquisition of Ferric, Inc. (plus up to $175 million in contingent milestones) to add integrated voltage regulator technology for AI processors and lift its 2030 AI data center target by $500 million to over $3 billion.",
+                            "Dec 14–17, 2026 — Bank of America maintained Buy but trimmed its target from $100 to $80 (Dec 14), while Wells Fargo kept Buy and lowered its target from $90 to $85 (Dec 17); UBS and Cantor Fitzgerald also cut targets in late November.",
+                            "Nov 17, 2026 — Synaptics shareholders approved (~98.3% of votes cast) onsemi\u0027s revised $5.7 billion all-cash merger ($123/share), backed by Morgan Stanley debt financing and expected to close in mid-2027.",
+                            "Nov 2, 2026 — Q3 2026 revenue reached $1,722.3 million (+11% YoY) with non-GAAP EPS of $0.90 (+43% YoY), highlighted by AI data center revenue jumping 175% YoY to $180.2 million (10.5% of sales)."
                         ],
-               "opportunity":  "For long-term AI infrastructure investors, onsemi is rapidly shifting from a cyclical auto chipmaker into a full-stack grid-to-processor AI power supplier. AI data center sales are on pace for a ~$620 million 2026 exit run rate, and combining EliteSiC M4 (for 800V data center racks) with Ferric\u0027s processor-level voltage regulators expands content per server. If margins hold above 41% while automotive stabilizes in 2027, the current technical pullback near the $53–$59 support zone creates a notable divergence from improving fundamentals.",
-               "opportunityCheck":  "The page\u0027s AI revenue exposure score looks too low now. While AI data centers were only ~4% of FY2025 revenue, Q3 2026\u0027s breakout at $180 million (10.5% of sales, up 175% YoY) and a ~$620 million 2026 exit run rate show rapid scaling. Optionality also merits a modest increase after closing Ferric for AI voltage regulation and advancing the Synaptics Edge AI deal. However, bottleneck and pricing power should stay conservative given intense SiC competition and rising input costs.",
+               "opportunity":  "The long-term bull case rests on rising power density in AI racks and onsemi\u0027s shift from automotive-centric SiC into full-stack AI data center power delivery. Management expects AI data center revenue to reach roughly $620 million in 2026, double in 2027, and exceed $3 billion by 2030 with Ferric\u0027s integrated voltage regulators. If automotive inventory clears and shares reclaim the $73.23–$74.87 resistance zone (EMA 100, Bollinger upper band, and EMA 200), sentiment could inflect meaningfully.",
+               "opportunityCheck":  "Two of the page\u0027s AI-opportunity sub-scores look too conservative given Q3 2026 results. AI revenue exposure should move higher: AI data centers jumped to 10.5% of total revenue ($180.2 million, up 175% YoY) in Q3 2026 and are guided near $620 million for full-year 2026, well ahead of last year\u0027s ~4% baseline. Optionality also warrants a modest upward adjustment after the Dec 7 closing of Ferric, which adds integrated voltage regulator technology and raised the 2030 AI target to over $3 billion. Market growth, position, and bottleneck look broadly reasonable given competitive markets and Goldman Sachs\u0027 supply-constraint warning.",
                "pros":  [
-                            "AI data center revenue jumped 175% YoY to $180M in Q3 2026 (10.5% of sales), targeting a ~$620M 2026 exit run rate.",
-                            "Closed the $600M Ferric acquisition on Dec 7, raising onsemi\u0027s 2030 AI data center revenue target to over $3B.",
-                            "Launched 4th-gen trench EliteSiC M4 on Nov 10 with 30% higher power density and 35% lower energy losses.",
-                            "Non-GAAP gross margin expanded for a fifth straight quarter to 41.2%, generating $489M in Q3 free cash flow."
+                            "AI data center revenue surged 175% YoY to $180.2 million (10.5% of sales) in Q3 2026, with management projecting it to double in 2027.",
+                            "Closing the $600 million Ferric acquisition on Dec 7, 2026 adds integrated voltage regulator technology and lifts the 2030 AI target above $3 billion.",
+                            "Non-GAAP gross margin expanded for the fifth consecutive quarter to 41.2% in Q3 2026, generating $489 million in free cash flow (28% of revenue).",
+                            "Q4 2026 guidance ($1.715–$1.815 billion revenue; $0.95–$1.07 non-GAAP EPS) points to steady sequential earnings growth despite auto weakness."
                         ],
                "risks":  [
-                             "Prolonged EV and automotive demand weakness delaying recovery in onsemi\u0027s largest end-market (45%–51% of sales).",
-                             "Higher leverage, interest costs, and execution risk from funding ~$6.3B in all-cash M\u0026A (Ferric and Synaptics).",
-                             "Price competition in silicon carbide from Infineon, STMicroelectronics, and Chinese SiC suppliers squeezing margins.",
-                             "Supply constraints limiting near-term upside across automotive and industrial customers while capacity shifts to AI."
+                             "Sustained automotive inventory corrections or slower EV adoption could drag on 45.1% of revenue into 2027.",
+                             "Integrating two acquisitions simultaneously — Ferric ($600 million cash) and Synaptics ($5.7 billion all-cash, debt-financed) — strains the balance sheet and management focus.",
+                             "Competitive pricing pressure in silicon carbide and analog power semiconductors limits margin upside if supply bottlenecks persist.",
+                             "Macroeconomic or hyperscaler capex slowdowns could delay the projected doubling of AI data center revenue in 2027."
                          ],
-               "summary":  "onsemi (ON) closed at $61.67 on Dec 10, 2026, sliding 4.37% in a sharp technical downtrend after Goldman Sachs\u0027s Dec 3 downgrade to Sell and broader chip weakness. Yet fundamentals are diverging positively: Q3 2026 revenue grew 11% YoY to $1,722.3 million, AI data center sales surged 175% YoY to $180 million, and the Dec 7 Ferric closing strengthens its AI processor power stack. The long-term SiC and power moat remains intact, though automotive softness and $6.3 billion in all-cash M\u0026A keep near-term sentiment bearish.",
-               "technical":  "ON is in a well-defined downtrend at $61.67 (as of Dec 10, 2026), trading well below its bearishly stacked exponential moving averages (EMA—trend averages giving more weight to recent prices): EMA 50 at $70.18, EMA 100 at $74.57, and EMA 200 at $75.74. Momentum confirms the slide: MACD (12/26/9—a trend-following momentum gauge) sits negative at -1.86 below its -1.62 signal line, with a -0.24 histogram showing sellers still in control. RSI 14 (a 0–100 momentum gauge; under 30 is oversold) reads 41.79—weak, yet not oversold enough to signal exhaustion. On volatility, price sits near the lower Bollinger Band (20/2—a volatility envelope) at $59.14, far below the $66.60 middle band, and in the bottom 11% of its $53.10–$134.92 52-week range. Daily volume of 10.32 million topped the 9.49 million 20-day average by 8.8% on a -4.37% drop, confirming active distribution. Near-term support sits at $59.14 and the $53.10 52-week low, while resistance starts at $66.60 and $70.18."
+               "summary":  "onsemi trades at $68.99 as of Dec 24, 2026, nearly 49% below its 52-week high ($134.92), caught between booming AI data center demand and soft automotive sales. December brought a Goldman Sachs downgrade to Sell ($70 target, Dec 3) and trims from BofA and Wells Fargo, offsetting the Dec 7 closing of Ferric ($600 million) to bolster AI power delivery. While Q3 2026 AI revenue jumped 175% YoY to $180.2 million (10.5% of sales), debt-funded M\u0026A (including the $5.7 billion Synaptics deal) keeps the thesis on watch.",
+               "technical":  "As of Dec 24, 2026, ON closed at $68.99 (-0.48%), sitting below all three exponential moving averages (EMAs — trend-following averages that weight recent prices more heavily): EMA 50 ($69.24), EMA 100 ($73.23), and EMA 200 ($74.87). Because the EMAs are aligned in bearish order (50 \u003c 100 \u003c 200), the primary trend remains bearish. Short-term momentum shows early stabilization, however: MACD 12/26/9 (a momentum gauge comparing two moving averages) sits at 0.16 above its signal line of -0.65, giving a positive histogram of +0.81, while RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 is overbought) reads a neutral 52.3. Within Bollinger Bands 20/2 (a volatility envelope around the 20-day average), price sits in the upper half between the middle band ($66.85, immediate support) and upper band ($74.39), with lower-band support at $59.31. ON is roughly 19% above its 52-week low ($53.50) and 48.9% below its high ($134.92). Resistance clusters at $69.24 (EMA 50) and $73.23–$74.87. Volume of 3.51 million shares was just 40% of the 20-day average (8.77 million), reflecting thin Christmas Eve trading with weak conviction."
            },
     "th":  {
-               "caution":  "onsemi กำลังใช้เงินสดรวมราว $6.3 พันล้านเพื่อซื้อกิจการ Ferric ($600 ล้าน ปิดดีล 7 ธ.ค.) และ Synaptics ($5.7 พันล้าน คาดปิดดีลกลางปี 2027) ซึ่งจะเพิ่มภาระหนี้สุทธิและความเสี่ยงด้านการควบรวม ขณะเดียวกัน กลุ่มยานยนต์ยังครองสัดส่วนเกือบครึ่งหนึ่งของรายได้และหดตัว 1% YoY ใน Q3 2026 จากการโยกกำลังการผลิต เมื่อรวมกับคำเตือนเรื่องต้นทุนวัตถุดิบจาก Goldman Sachs และกราฟที่ยังไม่เห็นฐานราคา ความเสี่ยงที่จะลงทดสอบแนวรับ $59.14 หรือ $53.10 ยังคงมีอยู่",
+               "caution":  "นักลงทุนควรติดตามความเสี่ยงด้านการควบรวมกิจการและงบดุลจากดีลซื้อ Synaptics ด้วยเงินสด 5.7 พันล้านดอลลาร์ (ใช้เงินกู้ คาดว่าปิดดีลกลางปี 2027) ซึ่งซ้อนทับกับเงินสด 600 ล้านดอลลาร์สำหรับ Ferric นอกจากนี้ ยอดขายยานยนต์ยังคิดเป็น 45.1% ของรายได้ Q3 2026 และบริษัทคาดว่าจะลดลงระดับเลขหลักเดียวสูงแบบ QoQ ใน Q4 หากราคาหลุดแนวรับเส้นกลาง Bollinger Band ที่ $66.85 หรือขอบล่างที่ $59.31 อย่างต่อเนื่อง อาจเปิดความเสี่ยงปรับลงหาจุดต่ำสุด 52 สัปดาห์ที่ $53.50",
                "cons":  [
-                            "Goldman Sachs ปรับลดคำแนะนำ ON เป็น Sell เมื่อ 3 ธ.ค. 2026 จากความเสี่ยงกลุ่มยานยนต์และต้นทุนวัตถุดิบที่สูงขึ้น",
-                            "รายได้ยานยนต์ยังเป็นสัดส่วนหลัก (45% ใน Q3 2026) และลดลง 1% YoY ท่ามกลางข้อจำกัดด้านกำลังการผลิต",
-                            "ดีลซื้อกิจการด้วยเงินสดทั้ง Ferric ($600 ล้าน) และ Synaptics ($5.7 พันล้าน) เพิ่มภาระหนี้และความเสี่ยงในการควบรวม",
-                            "ราคาหุ้นอยู่ในขาลงชัดเจนใต้เส้นค่าเฉลี่ยหลักทั้งหมด และร่วงลง 54% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $134.92"
+                            "Goldman Sachs ปรับลดคำแนะนำ ON จาก Neutral เป็น Sell เมื่อ 3 ธ.ค. 2026 (ลดราคาเป้าหมายจาก $85 เหลือ $70) โดยอ้างความเสี่ยงตลาดยานยนต์และข้อจำกัดด้านอุปทาน",
+                            "รายได้กลุ่มยานยนต์ (45.1% ของรายได้ Q3 2026) ถูกคาดว่าจะลดลงในระดับเลขหลักเดียวสูงแบบ QoQ ใน Q4 2026 จากการปรับลดสต็อกสินค้า",
+                            "การก่อหนี้เพื่อซื้อ Synaptics ด้วยเงินสด 5.7 พันล้านดอลลาร์ บวกกับเงินสด 600 ล้านดอลลาร์สำหรับ Ferric เพิ่มความเสี่ยงด้านภาระหนี้และการบูรณาการธุรกิจ",
+                            "ราคายังคงอยู่ต่ำกว่าเส้น EMA ทั้งสามเส้น (50/100/200) และต่ำกว่าจุดสูงสุดในรอบ 52 สัปดาห์ที่ $134.92 เกือบ 49%"
                         ],
-               "fundamental":  "onsemi เป็นผู้ผลิตชิปจัดการพลังงานซิลิคอนคาร์ไบด์ (SiC) โมดูลพลังงาน และเซนเซอร์สำหรับยานยนต์ อุตสาหกรรม และศูนย์ข้อมูล งบ Q3 2026 (ประกาศ 2 พ.ย.) รายได้โต 11% YoY แตะ $1,722.3 ล้าน อัตรากำไรขั้นต้น Non-GAAP ขยายตัว 5 ไตรมาสติดสู่ 41.2% และสร้างกระแสเงินสดอิสระ $489 ล้าน (28% ของรายได้) จุดเปลี่ยนสำคัญคือการแยกเปิดเผยรายได้ AI Data Center เป็นครั้งแรกที่ $180 ล้าน (+175% YoY คิดเป็น 10.5% ของรายได้) พุ่งขึ้นมากจากฐานราว $250 ล้าน (~4%) ใน FY2025 การปิดดีล Ferric เมื่อ 7 ธ.ค. ช่วยเติมเทคโนโลยีตัวควบคุมแรงดันไฟสำหรับชิป AI ดันเป้า AI ปี 2030 ทะลุ $3 พันล้าน ส่วน EliteSiC M4 (10 พ.ย.) และดีล Toyota/Nidec (30 พ.ย.) ยิ่งตอกย้ำคูเมืองด้าน SiC",
-               "headline":  "รายได้ศูนย์ข้อมูล AI พุ่ง 175% YoY แต่แรงกดดันยานยนต์และ Goldman ปรับลดคำแนะนำฉุดหุ้น",
+               "fundamental":  "onsemi ผลิตชิปกำลังไฟฟ้าและเซ็นเซอร์ (ซิลิคอนคาร์ไบด์, พาวเวอร์โมดูล, อิมเมจเซ็นเซอร์) สำหรับตลาดยานยนต์ อุตสาหกรรม และศูนย์ข้อมูล AI ใน Q3 2026 (สิ้นสุด 2 ต.ค. 2026) รายได้โต 11% YoY แตะ 1,722.3 ล้านดอลลาร์ อัตรากำไรขั้นต้น non-GAAP ขยายตัว 190 bps จากไตรมาสก่อนเป็น 41.2% และกำไรต่อหุ้น non-GAAP พุ่ง 43% YoY เป็น $0.90 พร้อมกระแสเงินสดอิสระ 489 ล้านดอลลาร์ (28% ของรายได้) รายได้ศูนย์ข้อมูล AI ทะยาน 175% YoY เป็น 180.2 ล้านดอลลาร์ (10.5% ของรายได้รวม) เพิ่มขึ้นจากราว 4% (~250 ล้านดอลลาร์) ใน FY2025 โดยผู้บริหารคาด Q4 2026 รายได้อยู่ที่ 1.715–1.815 พันล้านดอลลาร์ กำไรต่อหุ้น non-GAAP $0.95–$1.07 และรายได้ AI ทั้งปี 2026 ราว 620 ล้านดอลลาร์ ก่อนจะเพิ่มเป็นสองเท่าในปี 2027",
+               "headline":  "ชิป AI โตแรง แต่ตลาดยานยนต์ชะลอและดีลซื้อกิจการกดดันหุ้น",
                "news":  [
-                            "7 ธ.ค. 2026: onsemi ปิดดีลซื้อกิจการ Ferric, Inc. มูลค่าเงินสดราว $600 ล้าน (บวกเงินตามเป้าหมายอีกสูงสุด $175 ล้าน) เสริมเทคโนโลยีตัวควบคุมแรงดันไฟฟ้าแบบรวม (IVR) สำหรับชิปประมวลผล AI",
-                            "3 ธ.ค. 2026: Goldman Sachs ปรับลดคำแนะนำ ON จาก Neutral เป็น Sell และหั่นราคาเป้าหมายจาก $85 เหลือ $70 นับเป็นคำแนะนำ Sell รายแรกของตลาด โดยอ้างภาวะซบเซาในยานยนต์ ต้นทุนที่สูงขึ้น และข้อจำกัดด้านอุปทาน",
-                            "30 พ.ย. 2026: onsemi ประกาศความร่วมมือด้านคอมเพรสเซอร์ไฟฟ้าสำหรับรถ xEV กับ Toyota Industries และคว้าดีลออกแบบชิป EliteSiC JFET สำหรับรถไฮบริดกับ Nidec Mobility",
-                            "17–20 พ.ย. 2026: ผู้ถือหุ้น Synaptics ลงมติอนุมัติด้วยเสียง 98.34% ให้ onsemi เข้าซื้อกิจการด้วยเงินสด $123 ต่อหุ้น มูลค่ารวมราว $5.7 พันล้าน โดยยังตั้งเป้าปิดดีลช่วงกลางปี 2027",
-                            "10 พ.ย. 2026: onsemi เปิดตัว EliteSiC M4 แพลตฟอร์ม SiC รุ่นที่ 4 แบบ trench ที่เพิ่มความหนาแน่นพลังงานสูงสุด 30% และลดการสูญเสียพลังงาน 35% โดยรุ่น 1200V สำหรับศูนย์ข้อมูล AI จะทยอยออกในปี 2027",
-                            "2 พ.ย. 2026: งบ Q3 2026 รายได้โต 11% YoY ที่ $1,722.3 ล้าน (Non-GAAP EPS $0.90) นำโดยรายได้ AI Data Center ที่พุ่ง 175% YoY สู่ $180 ล้าน พร้อมคาดการณ์รายได้ Q4 ที่ $1,715–$1,815 ล้าน"
+                            "3 ธ.ค. 2026 — Goldman Sachs ปรับลดคำแนะนำ onsemi จาก Neutral เป็น Sell และหั่นราคาเป้าหมายจาก $85 เหลือ $70 โดยชี้ถึงการพึ่งพาตลาดยานยนต์ ข้อจำกัดด้านกำลังการผลิต และแรงกดดันต่ออัตรากำไร",
+                            "7 ธ.ค. 2026 — onsemi ปิดดีลซื้อกิจการ Ferric, Inc. ด้วยเงินสด 600 ล้านดอลลาร์ (บวกเงินเพิ่มตามเป้าหมายสูงสุด 175 ล้านดอลลาร์) เสริมเทคโนโลยีตัวควบคุมแรงดันไฟฟ้าในตัว (IVR) สำหรับชิป AI และปรับเพิ่มเป้ารายได้ศูนย์ข้อมูล AI ปี 2030 อีก 500 ล้านดอลลาร์เป็นมากกว่า 3 พันล้านดอลลาร์",
+                            "14–17 ธ.ค. 2026 — Bank of America คงคำแนะนำ Buy แต่ปรับลดเป้าจาก $100 เหลือ $80 (14 ธ.ค.) ขณะที่ Wells Fargo คง Buy และลดเป้าจาก $90 เหลือ $85 (17 ธ.ค.) ต่อเนื่องจาก UBS และ Cantor Fitzgerald ที่ปรับลดเป้าช่วงปลายพฤศจิกายน",
+                            "17 พ.ย. 2026 — ผู้ถือหุ้น Synaptics ลงมติอนุมัติ (~98.3% ของคะแนนเสียง) ข้อตกลงควบรวมกิจการฉบับปรับปรุงมูลค่า 5.7 พันล้านดอลลาร์แบบเงินสดทั้งหมด ($123/หุ้น) ซึ่งมีวงเงินกู้จาก Morgan Stanley รองรับและคาดว่าปิดดีลกลางปี 2027",
+                            "2 พ.ย. 2026 — ผลประกอบการ Q3 2026 รายได้อยู่ที่ 1,722.3 ล้านดอลลาร์ (+11% YoY) กำไรต่อหุ้น non-GAAP $0.90 (+43% YoY) โดยไฮไลต์คือรายได้ศูนย์ข้อมูล AI พุ่ง 175% YoY แตะ 180.2 ล้านดอลลาร์ (10.5% ของรายได้รวม)"
                         ],
-               "opportunity":  "สำหรับนักลงทุนระยะยาวในโครงสร้างพื้นฐาน AI บริษัท onsemi กำลังเปลี่ยนผ่านจากผู้ผลิตชิปยานยนต์ตามวัฏจักร สู่ผู้จัดหาระบบพลังงาน AI ครบวงจรตั้งแต่กริดไฟฟ้าจนถึงตัวชิป รายได้ AI Data Center กำลังไต่ระดับสู่ฐานราว $620 ล้านต่อปีในช่วงปลายปี 2026 และการผสาน EliteSiC M4 (สำหรับตู้แร็ค 800V) เข้ากับตัวควบคุมแรงดันไฟของ Ferric จะช่วยเพิ่มมูลค่าชิ้นส่วนต่อเซิร์ฟเวอร์ หากอัตรากำไรยืนเหนือ 41% ได้และยานยนต์ฟื้นตัวในปี 2027 การพักฐานใกล้แนวรับ $53–$59 อาจสะท้อนความขัดแย้งระหว่างราคากับพื้นฐานที่ดีขึ้น",
-               "opportunityCheck":  "คะแนนสัดส่วนรายได้ AI บนหน้าเพจดูต่ำเกินไปเมื่อเทียบกับพัฒนาการล่าสุด แม้ปี FY2025 รายได้ศูนย์ข้อมูล AI จะมีสัดส่วนเพียง ~4% แต่ใน Q3 2026 พุ่งขึ้นเป็น $180 ล้าน (10.5% ของรายได้ โต 175% YoY) และกำลังมุ่งสู่ฐาน ~$620 ล้านต่อปี ด้านคะแนนทางเลือกการเติบโต (Optionality) ควรขยับขึ้นเล็กน้อยจากการปิดดีล Ferric และความคืบหน้าดีล Synaptics ด้าน Edge AI แต่คะแนนอำนาจตั้งราคาและคอขวดควรคงไว้แบบระมัดระวังเพราะการแข่งขัน SiC ยังรุนแรงและต้นทุนวัตถุดิบกดดันอยู่",
+               "opportunity":  "จุดแข็งระยะยาวอยู่ที่ความหนาแน่นพลังงานที่เพิ่มขึ้นในแร็ค AI และการที่ onsemi ขยายตัวจากซิลิคอนคาร์ไบด์ในยานยนต์สู่โซลูชันจ่ายไฟศูนย์ข้อมูล AI แบบครบวงจร ผู้บริหารคาดรายได้ศูนย์ข้อมูล AI จะแตะราว 620 ล้านดอลลาร์ในปี 2026 เพิ่มเป็นสองเท่าในปี 2027 และทะลุ 3 พันล้านดอลลาร์ภายในปี 2030 ด้วยเทคโนโลยี IVR ของ Ferric หากสต็อกในกลุ่มยานยนต์เริ่มคลี่คลายและราคาหุ้นกลับไปยืนเหนือแนวต้าน $73.23–$74.87 (EMA 100, ขอบบน Bollinger และ EMA 200) ได้ ความเชื่อมั่นตลาดอาจฟื้นตัวอย่างมีนัยสำคัญ",
+               "opportunityCheck":  "คะแนนย่อยโอกาสด้าน AI บนหน้าเพจมีสองด้านที่ดูต่ำเกินไปเมื่อเทียบกับผลประกอบการ Q3 2026 ด้านแรกคือสัดส่วนรายได้จาก AI ควรปรับขึ้น เพราะรายได้ศูนย์ข้อมูล AI พุ่งเป็น 10.5% ของรายได้รวม (180.2 ล้านดอลลาร์ โต 175% YoY) ใน Q3 2026 และคาดทั้งปี 2026 ราว 620 ล้านดอลลาร์ สูงกว่าฐานราว 4% ของปีก่อนมาก ด้านที่สองคือโอกาสต่อยอดธุรกิจ (optionality) ควรปรับขึ้นเล็กน้อยหลังปิดดีล Ferric เมื่อ 7 ธ.ค. ซึ่งเสริมเทคโนโลยีตัวควบคุมแรงดันไฟฟ้าในตัวและดันเป้ารายได้ AI ปี 2030 เกิน 3 พันล้านดอลลาร์ ส่วนการเติบโตของตลาด ตำแหน่งการแข่งขัน และอำนาจกำหนดราคาดูเหมาะสมดีท่ามกลางการแข่งขันสูงและข้อจำกัดด้านอุปทาน",
                "pros":  [
-                            "รายได้ AI Data Center พุ่ง 175% YoY แตะ $180 ล้านใน Q3 2026 (10.5% ของยอดขาย) มุ่งสู่ฐาน ~$620 ล้านปลายปี 2026",
-                            "ปิดดีลซื้อ Ferric มูลค่า $600 ล้านเมื่อ 7 ธ.ค. หนุนเป้าธุรกิจศูนย์ข้อมูล AI ปี 2030 เพิ่มเป็นมากกว่า $3 พันล้าน",
-                            "เปิดตัวชิป EliteSiC M4 แบบ trench รุ่นที่ 4 เมื่อ 10 พ.ย. เพิ่มความหนาแน่นพลังงาน 30% และลดการสูญเสียพลังงาน 35%",
-                            "อัตรากำไรขั้นต้น Non-GAAP ขยายตัว 5 ไตรมาสติดแตะ 41.2% พร้อมกระแสเงินสดอิสระ Q3 สูงถึง $489 ล้าน"
+                            "รายได้ศูนย์ข้อมูล AI พุ่ง 175% YoY แตะ 180.2 ล้านดอลลาร์ (10.5% ของรายได้รวม) ใน Q3 2026 โดยผู้บริหารคาดว่าจะเพิ่มเป็นสองเท่าในปี 2027",
+                            "การปิดดีลซื้อ Ferric มูลค่า 600 ล้านดอลลาร์เมื่อ 7 ธ.ค. 2026 เสริมเทคโนโลยี IVR และดันเป้ารายได้ AI ปี 2030 ทะลุ 3 พันล้านดอลลาร์",
+                            "อัตรากำไรขั้นต้น non-GAAP ขยายตัวต่อเนื่องเป็นไตรมาสที่ 5 แตะ 41.2% ใน Q3 2026 พร้อมสร้างกระแสเงินสดอิสระ 489 ล้านดอลลาร์ (28% ของรายได้)",
+                            "คาดการณ์ Q4 2026 (รายได้ 1.715–1.815 พันล้านดอลลาร์, กำไรต่อหุ้น non-GAAP $0.95–$1.07) ชี้ว่ากำไรยังเติบโตต่อเนื่องแม้ตลาดยานยนต์อ่อนตัว"
                         ],
                "risks":  [
-                             "ความต้องการรถยนต์ EV และอุตสาหกรรมยานยนต์ซบเซายืดเยื้อ กระทบตลาดหลักของบริษัท (45%–51% ของรายได้)",
-                             "ภาระหนี้ ดอกเบี้ยจ่าย และความเสี่ยงในการควบรวมกิจการจากการใช้เงินสดราว $6.3 พันล้านซื้อ Ferric และ Synaptics",
-                             "การแข่งขันด้านราคาในตลาดซิลิคอนคาร์ไบด์จาก Infineon, STMicroelectronics และผู้ผลิตจากจีนที่กดดันอัตรากำไร",
-                             "ข้อจำกัดด้านกำลังการผลิตที่อาจจำกัดการเติบโตระยะสั้นในกลุ่มยานยนต์และอุตสาหกรรมระหว่างโยกกำลังผลิตไปรองรับ AI"
+                             "การปรับลดสต็อกสินค้าในกลุ่มยานยนต์ที่ยืดเยื้อหรือยอดขาย EV ที่ชะลออาจกดดันรายได้ 45.1% ของบริษัทต่อเนื่องไปในปี 2027",
+                             "การควบรวมกิจการสองแห่งพร้อมกันทั้ง Ferric (เงินสด 600 ล้านดอลลาร์) และ Synaptics (เงินสด 5.7 พันล้านดอลลาร์จากเงินกู้) กดดันงบดุลและสมาธิของฝ่ายบริหาร",
+                             "การแข่งขันด้านราคาในตลาดซิลิคอนคาร์ไบด์และชิปเพาเวอร์อนาล็อกอาจจำกัดการขยายตัวของอัตรากำไรหากข้อจำกัดด้านอุปทานยังอยู่",
+                             "การชะลอตัวของเศรษฐกิจมหภาคหรืองบลงทุนคลาวด์ขนาดใหญ่อาจทำให้เป้าหมายรายได้ศูนย์ข้อมูล AI ที่จะเพิ่มเป็นสองเท่าในปี 2027 ล่าช้ากว่าคาด"
                          ],
-               "summary":  "หุ้น onsemi (ON) ปิดที่ $61.67 เมื่อ 10 ธ.ค. 2026 ร่วงลง 4.37% ในแนวโน้มขาลงชัดเจน หลัง Goldman Sachs ปรับลดคำแนะนำเป็น Sell เมื่อ 3 ธ.ค. ท่ามกลางแรงขายกลุ่มเซมิคอนดักเตอร์ อย่างไรก็ตาม พื้นฐานธุรกิจเริ่มสวนทางในเชิงบวก โดยงบ Q3 2026 รายได้โต 11% YoY ที่ $1,722.3 ล้าน รายได้ AI Data Center พุ่ง 175% YoY แตะ $180 ล้าน และปิดดีลซื้อ Ferric เมื่อ 7 ธ.ค. เพื่อเสริมระบบจ่ายไฟชิป AI คูเมืองระยะยาวด้าน SiC ยังคงแข็งแกร่ง แต่ภาวะยานยนต์ซบเซาและดีลซื้อกิจการเงินสดรวม $6.3 พันล้านยังกดดันบรรยากาศระยะสั้น",
-               "technical":  "ON อยู่ในแนวโน้มขาลงชัดเจนที่ $61.67 (ณ 10 ธ.ค. 2026) โดยราคาอยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA—เส้นค่าเฉลี่ยแนวโน้มที่ให้น้ำหนักราคาล่าสุดมากกว่า) ทั้งสามเส้นซึ่งเรียงตัวในฝั่งลบ ได้แก่ EMA 50 ที่ $70.18, EMA 100 ที่ $74.57 และ EMA 200 ที่ $75.74 ด้านโมเมนตัม MACD (12/26/9—เครื่องมือวัดแรงส่งแนวโน้ม) ติดลบที่ -1.86 ต่ำกว่าเส้นสัญญาณ -1.62 พร้อมฮิสโตแกรม -0.24 ยืนยันแรงขายยังคุมตลาด ขณะที่ RSI 14 (ดัชนีวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 41.79 อ่อนแรงแต่ยังไม่เข้าเขตขายมากเกินไป ด้านความผันผวน ราคาลงมาใกล้กรอบล่างของ Bollinger Bands (20/2—กรอบวัดความผันผวน) ที่ $59.14 ห่างจากเส้นกลาง $66.60 และอยู่ในโซนล่างสุด 11% ของกรอบ 52 สัปดาห์ ($53.10–$134.92) ปริมาณซื้อขาย 10.32 ล้านหุ้นสูงกว่าค่าเฉลี่ย 20 วันที่ 9.49 ล้านหุ้นอยู่ 8.8% ในวันที่ราคาร่วง -4.37% สะท้อนแรงเทขายจริง แนวรับสำคัญอยู่ที่ $59.14 และจุดต่ำสุดรอบปี $53.10 ส่วนแนวต้านเริ่มที่ $66.60 และ $70.18"
+               "summary":  "onsemi ปิดที่ $68.99 ณ 24 ธ.ค. 2026 ต่ำกว่าจุดสูงสุด 52 สัปดาห์ ($134.92) เกือบ 49% ท่ามกลางแรงดึงระหว่างอุปสงค์ศูนย์ข้อมูล AI ที่เติบโตแรงกับยอดขายยานยนต์ที่ชะลอตัว เดือนธันวาคมมีแรงกดดันจาก Goldman Sachs ที่ปรับลดคำแนะนำเป็น Sell (เป้า $70 เมื่อ 3 ธ.ค.) รวมถึง BofA และ Wells Fargo ที่หั่นราคาเป้าหมาย ซึ่งหักล้างข่าวดีจากการปิดดีลซื้อ Ferric (600 ล้านดอลลาร์ เมื่อ 7 ธ.ค.) แม้งบ Q3 2026 รายได้ AI จะพุ่ง 175% YoY แตะ 180.2 ล้านดอลลาร์ (10.5% ของรายได้) แต่ดีลซื้อ Synaptics มูลค่า 5.7 พันล้านดอลลาร์ที่ใช้เงินกู้ทำให้สมมติฐานระยะยาวยังต้องเฝ้าติดตาม",
+               "technical":  "ณ 24 ธ.ค. 2026 ราคาหุ้น ON ปิดที่ $68.99 (-0.48%) อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่เอ็กซ์โพเนนเชียล (EMA — เส้นค่าเฉลี่ยตามแนวโน้มที่ให้น้ำหนักราคาล่าสุดมากกว่า) ทั้งสามเส้น ได้แก่ EMA 50 ($69.24), EMA 100 ($73.23) และ EMA 200 ($74.87) โดยเส้นเรียงตัวแบบขาลง (50 \u003c 100 \u003c 200) ยืนยันว่าแนวโน้มหลักยังเป็นขาลง อย่างไรก็ตาม โมเมนตัมระยะสั้นเริ่มทรงตัวขึ้น โดย MACD 12/26/9 (เครื่องมือวัดโมเมนตัมที่เทียบเส้นค่าเฉลี่ยสองเส้น) อยู่ที่ 0.16 เหนือเส้น signal ที่ -0.65 ให้ค่าฮิสโตแกรมเป็นบวก +0.81 ส่วน RSI 14 (ดัชนีวัดโมเมนตัม 0–100 ต่ำกว่า 30 คือขายมากเกินไป สูงกว่า 70 คือซื้อมากเกินไป) อยู่ที่ระดับกลาง 52.3 ในกรอบ Bollinger Bands 20/2 (แถบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่ครึ่งบนระหว่างเส้นกลาง ($66.85 เป็นแนวรับแรก) และขอบบน ($74.39) โดยมีแนวรับขอบล่างที่ $59.31 ราคาอยู่สูงกว่าจุดต่ำสุด 52 สัปดาห์ ($53.50) ราว 19% และต่ำกว่าจุดสูงสุด ($134.92) 48.9% แนวต้านสำคัญกระจุกตัวที่ $69.24 และช่วง $73.23–$74.87 ขณะที่ปริมาณซื้อขาย 3.51 ล้านหุ้น คิดเป็นเพียง 40% ของค่าเฉลี่ย 20 วัน (8.77 ล้านหุ้น) สะท้อนแรงซื้อขายเบาบางช่วงคริสต์มาสอีฟที่ยังไม่ยืนยันทิศทางชัดเจน"
            },
     "sources":  [
                     {
-                        "date":  "2026-12-07",
-                        "publisher":  "SEC EDGAR (ON Semiconductor Form 8-K)",
-                        "title":  "Completion of Acquisition of Ferric, Inc.",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1097864/000114036126047209/ef20087028_8k.htm"
-                    },
-                    {
                         "date":  "2026-11-02",
-                        "publisher":  "SEC EDGAR (ON Semiconductor Form 8-K)",
-                        "title":  "Third Quarter 2026 Financial Results and Agreement to Acquire Ferric, Inc.",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1097864/000119312526443681/0001193125-26-443681-index.htm"
-                    },
-                    {
-                        "date":  "2026-02-09",
-                        "publisher":  "SEC EDGAR (ON Semiconductor Form 10-K)",
-                        "title":  "ON Semiconductor Corporation FY2025 Annual Report (Form 10-K)",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1097864/000109786426000006/0001097864-26-000006-index.htm"
-                    },
-                    {
-                        "date":  "2026-11-30",
                         "publisher":  "onsemi Investor Relations",
-                        "title":  "onsemi Press Releases (EliteSiC M4 Launch, Toyota Industries \u0026 Nidec Mobility Collaborations)",
-                        "url":  "https://investor.onsemi.com/news-events/press-releases"
+                        "title":  "onsemi Reports Third Quarter 2026 Results and Announces Agreement to Acquire Ferric, Inc.",
+                        "url":  "https://investor.onsemi.com"
+                    },
+                    {
+                        "date":  "2026-02-10",
+                        "publisher":  "U.S. SEC EDGAR",
+                        "title":  "ON Semiconductor Corp Form 10-K (FY2025 Annual Report, CIK 0001097864)",
+                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0001097864"
+                    },
+                    {
+                        "date":  "2026-12-03",
+                        "publisher":  "TradingView",
+                        "title":  "Goldman Sachs Downgrades onsemi to Sell, Cuts Price Target to $70",
+                        "url":  "https://www.tradingview.com"
+                    },
+                    {
+                        "date":  "2026-12-07",
+                        "publisher":  "Nasdaq",
+                        "title":  "onsemi Completes $600 Million Acquisition of Ferric, Inc.",
+                        "url":  "https://www.nasdaq.com"
+                    },
+                    {
+                        "date":  "2026-12-17",
+                        "publisher":  "StockAnalysis",
+                        "title":  "ON Semiconductor (ON) Analyst Ratings \u0026 Price Target Revisions (Dec 2026)",
+                        "url":  "https://stockanalysis.com/stocks/on/ratings/"
+                    },
+                    {
+                        "date":  "2026-11-17",
+                        "publisher":  "Synaptics Investor Relations",
+                        "title":  "Synaptics Shareholders Approve Revised $5.7 Billion All-Cash Merger with onsemi",
+                        "url":  "https://www.synaptics.com"
                     }
                 ],
     "revenueMix":  {
-                       "fiscalYear":  "FY2025",
+                       "fiscalYear":  "Q3 2026",
                        "segments":  [
                                         {
                                             "ai":  "none",
                                             "name":  "Automotive",
                                             "name_th":  "ยานยนต์",
-                                            "pct":  51
+                                            "pct":  45.1
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "Industrial",
                                             "name_th":  "อุตสาหกรรม",
-                                            "pct":  28
+                                            "pct":  27.1
+                                        },
+                                        {
+                                            "ai":  "none",
+                                            "name":  "Other (computing, consumer, wireless)",
+                                            "name_th":  "อื่น ๆ (คอมพิวเตอร์, ผู้บริโภค, ไร้สาย)",
+                                            "pct":  17.3
                                         },
                                         {
                                             "ai":  "ai",
                                             "name":  "AI Data Center",
                                             "name_th":  "ศูนย์ข้อมูล AI",
-                                            "pct":  4
-                                        },
-                                        {
-                                            "ai":  "none",
-                                            "name":  "Other (Computing, Consumer \u0026 Communications)",
-                                            "name_th":  "อื่นๆ (คอมพิวติ้ง ผู้บริโภค และการสื่อสาร)",
-                                            "pct":  17
+                                            "pct":  10.5
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/1097864/000109786426000006/0001097864-26-000006-index.htm"
+                       "source":  "https://investor.onsemi.com"
                    }
 }

@@ -2,85 +2,47 @@
     "ticker":  "SMCI",
     "name":  "Super Micro Computer",
     "symbol":  "NASDAQ:SMCI",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:42:22Z",
+    "generatedAt":  "2026-12-25T15:24:42Z",
     "costUsd":  null,
-    "stance":  "bearish",
+    "durationSec":  75,
+    "tokens":  null,
+    "stance":  "neutral",
     "thesis":  "watch",
     "indicators":  {
                        "symbol":  "NASDAQ:SMCI",
                        "yahoo":  "SMCI",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:39:11Z",
-                       "price":  22.37,
-                       "open":  23.34,
-                       "high":  24.09,
-                       "low":  22.04,
-                       "volume":  37174700,
-                       "avgVolume20":  41589250,
-                       "changePct":  -6.28,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:23:29Z",
+                       "price":  27.68,
+                       "open":  27.3,
+                       "high":  28.3,
+                       "low":  27.26,
+                       "volume":  14677700,
+                       "avgVolume20":  30414830,
+                       "changePct":  1.02,
                        "historyDays":  501,
-                       "ema50":  28.82,
-                       "ema100":  31.22,
-                       "ema200":  32.67,
+                       "ema50":  27.51,
+                       "ema100":  30.04,
+                       "ema200":  31.89,
                        "bb":  {
-                                  "upper":  27.08,
-                                  "middle":  24.21,
-                                  "lower":  21.34
+                                  "upper":  28.28,
+                                  "middle":  24.34,
+                                  "lower":  20.4
                               },
                        "macd":  {
-                                    "macd":  -1.94,
-                                    "signal":  -2.19,
-                                    "hist":  0.26
+                                    "macd":  -0.16,
+                                    "signal":  -1.02,
+                                    "hist":  0.87
                                 },
-                       "rsi14":  38.42,
+                       "rsi14":  57.87,
                        "high52w":  51.4,
                        "low52w":  19.48,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         33.32
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         32.45
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         31.68
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         30.63
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         28.15
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         29.33
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         27.65
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         27.22
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         27.19
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         26.25
-                                     ],
                                      [
                                          "2026-07-08",
                                          28.17
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          22.37
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         21.58
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         21.2
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         21.09
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         23.04
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         25.44
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         26.06
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         26.45
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         25.98
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         27.4
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         27.68
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          33.72,
-                                          33.67,
-                                          33.59,
-                                          33.47,
-                                          33.26,
-                                          33.11,
-                                          32.9,
-                                          32.67,
-                                          32.46,
-                                          32.21,
                                           32.06,
                                           31.91,
                                           31.77,
@@ -642,133 +634,137 @@
                                           29.58,
                                           29.3,
                                           29.09,
-                                          28.82
+                                          28.82,
+                                          28.54,
+                                          28.25,
+                                          27.97,
+                                          27.78,
+                                          27.68,
+                                          27.62,
+                                          27.58,
+                                          27.51,
+                                          27.51,
+                                          27.51
                                       ]
                    },
     "en":  {
-               "caution":  "Even with explosive top-line growth, investors face a triple overhang: shrinking margins, heavy working-capital cash burn, and headline legal risk. Guiding FY2027 gross margin down to 11.8%–12.2% highlights fierce server-OEM competition and weak pricing power. Meanwhile, relying on one customer for 44% of Q1 FY2027 sales amplifies order-timing risk, and the December 8, 2026 DOJ superseding indictment keeps institutional investors cautious until export-compliance concerns fully fade.",
+               "caution":  "Three near-term risks could keep the stock volatile even after massive revenue growth. First, customer concentration hit 44% of Q1 FY2027 revenue and 49% of accounts receivable, meaning any shipment pause by that top buyer would hurt results sharply. Second, the proxy vote on February 4, 2027 seeks to raise authorized shares to 1.75 billion, raising future dilution overhang. Third, ongoing headlines around the DOJ export-control case involving former insiders could trigger headline-driven selloffs.",
                "cons":  [
-                            "GAAP gross margin fell to 12.7% in Q1 FY2027 from 17.5% in Q4 FY2026, with FY2027 guided to 11.8%–12.2%.",
-                            "DOJ unsealed a superseding indictment on December 8, 2026 targeting former executives over a $2.5B China export-diversion ring.",
-                            "Extreme customer concentration, with a single client generating 44% of Q1 FY2027 revenue.",
-                            "Negative free cash flow of $481M in Q1 FY2027 due to heavy inventory and receivables build.",
-                            "Bearish chart structure with price ($22.37) well below EMA 50, 100, and 200 near 52-week lows."
+                            "One customer accounted for 44% of Q1 FY2027 net sales, up from roughly 28% in FY2026.",
+                            "GAAP gross margin compressed to 12.7% in Q1 FY2027 from 17.5% in Q4 FY2026.",
+                            "Operating cash flow turned negative at -$434 million in Q1 FY2027 due to inventory buildout.",
+                            "The December 2026 proxy proposes raising authorized common stock from 1.0 billion to 1.75 billion shares.",
+                            "The December 8, 2026 DOJ superseding indictment keeps export-control headline risk alive despite no charges against SMCI."
                         ],
-               "fundamental":  "Super Micro Computer’s core business is scaling at an extraordinary pace. After posting $39.06B in FY2026 revenue (+77.8% YoY), SMCI delivered $19.9B in Q1 FY2027 (ended September 30, 2026) and raised FY2027 guidance to $72B–$82B, reaffirmed on December 10 at the Barclays Global Technology Conference. AI solutions rose to roughly 71% of Q1 sales, anchored by liquid-cooled rack-scale systems and Data Center Building Block Solutions (DCBBS). However, this growth confirms the \"thin margins\" side of its moat thesis: GAAP gross margin slipped from 17.5% in Q4 FY2026 to 12.7% in Q1 FY2027, with FY2027 guided to 11.8%–12.2%, while scaling consumed $481M in free cash flow. Services and software ($538.3M in FY2026) are growing via new 99.9% uptime offerings, but remain too small to offset hardware margin compression.",
-               "headline":  "Record AI server growth collides with thin margins and DOJ overhang",
+               "fundamental":  "Super Micro builds modular, liquid-cooled AI servers and rack-scale systems around NVIDIA and AMD chips, competing primarily on speed to market rather than proprietary silicon. Revenue jumped 77.8% in FY2026 to $39.06 billion and accelerated to $19.9 billion in Q1 FY2027 (ended September 30, 2026), with non-GAAP EPS of $1.81. Management guided Q2 FY2027 revenue to $19.5–$21.5 billion and raised full-year FY2027 guidance to $72–$82 billion. However, the business stays capital-intensive and thin-margin: Q1 FY2027 GAAP gross margin was 12.7%, operating cash flow was -$434 million, and one buyer drove 44% of sales. In its FY2026 10-K, SMCI reports Server and storage systems plus Subsystems and accessories rather than breaking out AI GPU systems separately, with services and software at $538.3 million (~1.4% of revenue).",
+               "headline":  "Explosive AI growth clashes with concentration risk and mixed technicals",
                "news":  [
-                            "On December 10, 2026, at the Barclays 24th Annual Global Technology Conference, management reaffirmed FY2027 revenue guidance of $72B–$82B and said multiyear customer plans extend AI infrastructure demand beyond 2027.",
-                            "On December 8, 2026, the U.S. DOJ unsealed a superseding indictment adding a new defendant to its $2.5B Nvidia-server China export-diversion case involving former Supermicro executives; Supermicro stated it is not charged or a target and blocked the implicated firm (Megaspeed) in February 2025.",
-                            "On December 1, 2026, Supermicro expanded its VAST Data partnership with a co-designed 1U all-flash DBox (~3PB capacity) running VAST AI OS, integrated into its DCBBS rack portfolio.",
-                            "In early December 2026, Supermicro unified its DCBBS Mission Critical Managed Services with its SuperCloud Software Suite to offer a 99.9% guaranteed AI infrastructure uptime program.",
-                            "On November 3, 2026, SMCI reported Q1 FY2027 revenue of $19.9B (+298% YoY) and non-GAAP EPS of $1.81, but GAAP gross margin compressed to 12.7% and free cash flow was -$481M."
+                            "On December 8, 2026, the U.S. DOJ unsealed a superseding indictment adding Shuwei Shao in the $2.5 billion Megaspeed server-diversion case alongside two former SMCI-linked individuals; Supermicro said it is not charged or a target and noted its compliance team placed Megaspeed on hold in February 2025.",
+                            "On December 17, 2026, Supermicro launched a 4U Petascale All-Flash Storage Server offering up to 20PB capacity (up to 160 U.2 NVMe SSDs) powered by an AMD EPYC 9005 CPU, targeting dense AI data lakes with up to 90% space and power savings versus HDD racks.",
+                            "In December 2026, SMCI filed its DEF 14A proxy setting its virtual annual meeting for February 4, 2027, asking shareholders to increase authorized common stock from 1.0 billion to 1.75 billion shares to support convertible notes, preferred stock reserves, and equity compensation.",
+                            "On November 3, 2026, Supermicro reported Q1 FY2027 revenue of $19.9 billion (+298% YoY), GAAP gross margin of 12.7%, and raised FY2027 revenue guidance to $72–$82 billion; the Q1 10-Q later highlighted 44% revenue concentration in a single customer."
                         ],
-               "opportunity":  "If Supermicro executes on its $72B–$82B FY2027 revenue outlook while stabilizing gross margins near 12% and converting inventory into positive free cash flow, the disconnect between rapid earnings scale and a depressed share price near $22.37 could narrow. Expanding DCBBS 99.9% uptime managed services and VAST AI OS storage integrations also offers a gradual path toward stickier enterprise relationships as liquid-cooled AI clusters proliferate through 2027 and beyond.",
-               "opportunityCheck":  "The page’s AI-opportunity profile is broadly well-calibrated. High scores for AI revenue exposure and market growth match SMCI’s surge to $19.9B in Q1 FY2027 revenue (71% AI solutions) and its $72B–$82B FY2027 outlook. Low bottleneck and pricing-power scoring is also spot-on given gross margins sliding toward 11.8%–12.2%. Market position could be nudged up slightly to reflect strong rack-scale share gains, while optionality remains appropriately modest because software and managed services are still a tiny fraction of total revenue.",
+               "opportunity":  "If Supermicro converts its $72–$82 billion FY2027 revenue outlook into durable, positive free cash flow while diversifying beyond its top customer, the valuation disconnect could draw renewed institutional interest. Its Direct Liquid Cooling stack, fast rack-scale ramps for NVIDIA Vera Rubin NVL72 and AMD platforms, and higher-density offerings like the 20PB Petascale storage server broaden its footprint across AI factories and support gradual margin stabilization above recent troughs.",
+               "opportunityCheck":  "The page\u0027s sub-scores broadly fit a high-growth, low-margin AI server assembler: AI exposure and market growth rightly sit near the top, while bottleneck and pricing power rightly sit low after Q1 FY2027 gross margin fell to 12.7% from 17.5% sequentially. One adjustment worth considering is nudging optionality slightly higher, because the December 17, 2026 launch of the 20PB Petascale All-Flash Storage Server and broader Data Center Building Block Solutions expand SMCI beyond pure GPU compute racks. Position should stay restrained until customer concentration eases from 44% of quarterly revenue.",
                "pros":  [
-                            "Q1 FY2027 revenue jumped 298% YoY to $19.9B, with FY2027 guidance raised and reaffirmed at $72B–$82B on December 10, 2026.",
-                            "AI solutions climbed to roughly 71% of Q1 FY2027 sales, backed by strong demand for liquid-cooled rack-scale systems.",
-                            "Supermicro stated on December 8, 2026 that it is not charged or a target in the DOJ export-diversion indictment.",
-                            "New December 2026 launches—99.9% uptime DCBBS managed services and VAST AI OS 1U storage—aim to deepen customer stickiness."
+                            "Q1 FY2027 revenue surged 298% YoY to $19.9 billion, lifting FY2027 guidance to $72–$82 billion.",
+                            "Early rack-scale shipments of liquid-cooled NVIDIA GB200/GB300 and Vera Rubin NVL72 systems reinforce speed-to-market strength.",
+                            "SMCI launched a 20PB Petascale All-Flash Storage Server on December 17, 2026, broadening its AI data center footprint.",
+                            "The DOJ unsealed its December 8, 2026 Megaspeed indictment without charging or targeting Supermicro itself."
                         ],
                "risks":  [
-                             "Sustained gross margin compression below the 11.8%–12.2% FY2027 guidance range due to hyperscaler bargaining power and OEM competition.",
-                             "Reputational, compliance, or customer-onboarding fallout from ongoing DOJ proceedings against former executives.",
-                             "Sharp revenue volatility if the top customer (44% of Q1 FY2027 sales) pauses or shifts AI rack deployments.",
-                             "Continued negative free cash flow and working-capital strain while funding massive GPU inventory builds."
+                             "Customer concentration risk: one buyer represents 44% of Q1 FY2027 revenue and two buyers represent 66% of accounts receivable.",
+                             "Margin pressure from aggressive competition by Dell, HPE, and ODMs such as Foxconn and Quanta in liquid-cooled AI racks.",
+                             "Potential equity dilution if shareholders approve expanding authorized shares to 1.75 billion on February 4, 2027.",
+                             "Export-control and reputational overhang from ongoing federal prosecutions involving former company-linked individuals.",
+                             "Working-capital strain as rapid rack ramps drove -$434 million in Q1 FY2027 operating cash flow."
                          ],
-               "summary":  "Super Micro Computer (SMCI) closed at $22.37 on December 10, 2026, down 6.28% and sitting near its 52-week low ($19.48), despite posting record Q1 FY2027 revenue of $19.9B (+298% YoY) and reaffirming $72B–$82B FY2027 guidance at the Barclays conference on December 10. The stock remains trapped in a bearish downtrend as investors weigh shrinking gross margins (12.7% in Q1, guided to 11.8%–12.2% for FY2027), -$481M free cash flow, 44% single-customer concentration, and a December 8 DOJ superseding indictment targeting former executives over China export diversions—even though SMCI itself is not charged.",
-               "technical":  "SMCI remains in a clear bearish trend. At $22.37 on December 10, 2026 (down 6.28%), price sits well below all three exponential moving averages—EMA 50 ($28.82), EMA 100 ($31.22), and EMA 200 ($32.67), which track medium- to long-term trend direction—stacked in bearish order. Momentum is weak: RSI 14 (a 0–100 momentum gauge; under 30 is oversold) stands at 38.42, indicating bearish pressure without yet reaching oversold levels. MACD 12/26/9 (a trend-momentum indicator) sits deep in negative territory at -1.94 versus its -2.19 signal line; while the +0.26 histogram showed tentative stabilization earlier, the December 10 drop renewed downside pressure. Volatility positioning is fragile: price sits near the bottom of its 52-week range ($19.48–$51.40) and close to the lower Bollinger Band (a 20-day volatility envelope) at $21.34, with the middle band at $24.21 acting as immediate resistance. Volume of 37.17M shares was roughly 11% below the 20-day average (41.59M), suggesting steady selling rather than capitulation. Key support lies at $21.34 and $19.48; resistance sits at $24.21 and $27.08–$28.82."
+               "summary":  "Super Micro Computer closed December 24, 2026 at $27.68, balancing extraordinary AI server demand against concentration, margin, and governance concerns. In November, SMCI reported Q1 FY2027 revenue of $19.9 billion (+298% YoY) and raised full-year guidance to $72–$82 billion, while December brought a new 20PB AI storage server launch, a proxy request to lift authorized shares to 1.75 billion, and a DOJ indictment update naming former insiders rather than the company. Technically, momentum is recovering above EMA 50 ($27.51), but the broader trend stays weak below EMA 100 and EMA 200 on light holiday volume.",
+               "technical":  "As of December 24, 2026 (501 trading days of history), SMCI traded at $27.68 (+1.02%), showing a short-term rebound inside a broader downtrend. Price sits slightly above the 50-day EMA (exponential moving average, $27.51), which now acts as near-term support, but remains well below EMA 100 ($30.04) and EMA 200 ($31.89) resistance. The bearish moving-average alignment (EMA 50 \u003c EMA 100 \u003c EMA 200) confirms the medium- and long-term trend has not reversed. Momentum indicators lean constructive: MACD 12/26/9 (a trend-following momentum gauge) shows the MACD line at -0.16 above the signal line at -1.02, producing a positive histogram of 0.87—a recovery crossover still below zero. RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 is overbought) stands at 57.87, reflecting neutral-to-firm buying pressure. Volatility and range position are mixed: price sits near the upper Bollinger Band ($28.28 vs middle $24.34 and lower $20.40) after testing $28.30 intraday, yet remains roughly 46% below the 52-week high ($51.40) and in the lower third of its $19.48–$51.40 range. Volume of 14.68 million shares was less than half the 20-day average (30.41 million), signaling weak breakout conviction."
            },
     "th":  {
-               "caution":  "แม้รายได้จะเติบโตก้าวกระโดด แต่นักลงทุนยังต้องเผชิญแรงกดดันสามด้านพร้อมกัน ทั้งอัตรากำไรที่หดตัว เงินสดที่ไหลออกเพื่อหมุนเวียนสินค้าคงคลัง และความเสี่ยงด้านข่าวคดีความ การที่บริษัทคาดการณ์อัตรากำไรขั้นต้นปี FY2027 ลดลงเหลือ 11.8%–12.2% สะท้อนการแข่งขันที่รุนแรงและอำนาจต่อรองราคาที่ต่ำ ขณะเดียวกันการพึ่งพาลูกค้ารายเดียวถึง 44% ของยอดขาย Q1 FY2027 เพิ่มความเสี่ยงหากลูกค้าชะลอคำสั่งซื้อ และคำฟ้องเพิ่มเติมของ DOJ เมื่อ 8 ธ.ค. 2026 ยังทำให้นักลงทุนสถาบันระมัดระวังจนกว่าประเด็นกำกับดูแลจะคลี่คลาย",
+               "caution":  "ความเสี่ยงระยะสั้น 3 ด้านอาจทำให้หุ้นผันผวนสูงแม้รายได้โตก้าวกระโดด ประการแรก การพึ่งพาลูกค้ารายใหญ่ที่สุดถึง 44% ของรายได้และ 49% ของลูกหนี้การค้าใน Q1 FY2027 ทำให้หากลูกค้าชะลอคำสั่งซื้อจะกระทบงบการเงินทันที ประการที่สอง การโหวตผู้ถือหุ้นวันที่ 4 กุมภาพันธ์ 2027 เพื่อเพิ่มจำนวนหุ้นจดทะเบียนเป็น 1.75 พันล้านหุ้น อาจสร้างแรงกดดันด้าน dilution ในอนาคต และประการที่สาม ข่าวสารจากคดีควบคุมการส่งออกของ DOJ ที่เกี่ยวกับอดีตผู้บริหารอาจกดดัน sentiment เป็นระยะ",
                "cons":  [
-                            "อัตรากำไรขั้นต้น GAAP ลดลงเหลือ 12.7% ใน Q1 FY2027 จาก 17.5% ใน Q4 FY2026 และคาดทั้งปี FY2027 เหลือเพียง 11.8%–12.2%",
-                            "DOJ เปิดเผยคำฟ้องเพิ่มเติมเมื่อ 8 ธ.ค. 2026 กรณีอดีตผู้บริหารพัวพันเครือข่ายลักลอบส่งเซิร์ฟเวอร์ AI ไปจีนมูลค่า $2.5B",
-                            "ความเสี่ยงการกระจุกตัวของลูกค้าสูงมาก โดยมีลูกค้ารายเดียวคิดเป็น 44% ของรายได้ Q1 FY2027",
-                            "กระแสเงินสดอิสระติดลบ $481M ใน Q1 FY2027 จากการเร่งสต็อกสินค้าคงคลังและลูกหนี้การค้า",
-                            "โครงสร้างกราฟเป็นขาลงชัดเจน โดยราคา $22.37 อยู่ต่ำกว่า EMA 50, 100 และ 200 ใกล้จุดต่ำสุดรอบ 52 สัปดาห์"
+                            "ลูกค้ารายเดียวคิดเป็น 44% ของรายได้สุทธิ Q1 FY2027 เพิ่มขึ้นจากราว 28% ในปี FY2026",
+                            "อัตรากำไรขั้นต้น GAAP ลดลงเหลือ 12.7% ใน Q1 FY2027 จาก 17.5% ใน Q4 FY2026",
+                            "กระแสเงินสดจากการดำเนินงานติดลบ -434 ล้านดอลลาร์ใน Q1 FY2027 จากการสำรองสินค้าคงคลังจำนวนมาก",
+                            "เอกสาร proxy เดือนธันวาคม 2026 เสนอเพิ่มเพดานหุ้นสามัญจดทะเบียนจาก 1.0 พันล้านเป็น 1.75 พันล้านหุ้น",
+                            "คำฟ้องเพิ่มเติมของ DOJ วันที่ 8 ธันวาคม 2026 ยังคงสร้างความเสี่ยงด้านข่าวสารควบคุมการส่งออกแม้ SMCI ไม่ได้ถูกตั้งข้อหา"
                         ],
-               "fundamental":  "ธุรกิจหลักของ Super Micro Computer กำลังขยายตัวอย่างก้าวกระโดด หลังจากทำรายได้ทั้งปี FY2026 ที่ $39.06B (+77.8% YoY) บริษัททำรายได้ไตรมาส Q1 FY2027 (สิ้นสุด 30 ก.ย. 2026) สูงถึง $19.9B และปรับเพิ่มเป้ารายได้ FY2027 เป็น $72B–$82B ซึ่งผู้บริหารยืนยันอีกครั้งเมื่อ 10 ธ.ค. ในงาน Barclays Global Technology Conference สัดส่วนโซลูชัน AI เพิ่มขึ้นเป็นราว 71% ของยอดขายไตรมาสแรก หนุนโดยระบบแร็คระบายความร้อนด้วยของเหลวและ DCBBS อย่างไรก็ตาม ตัวเลขนี้ตอกย้ำจุดอ่อนเรื่อง \"อัตรากำไรบาง\" เพราะอัตรากำไรขั้นต้น GAAP ลดลงจาก 17.5% ใน Q4 FY2026 เหลือ 12.7% ใน Q1 FY2027 และคาดทั้งปีอยู่ที่ 11.8%–12.2% ขณะที่กระแสเงินสดอิสระติดลบ $481M ส่วนรายได้บริการและซอฟต์แวร์ ($538.3M ใน FY2026) แม้จะเติบโตจากบริการรับประกัน uptime 99.9% แต่ยังมีสัดส่วนเล็กเกินกว่าจะชดเชยแรงกดดันด้านมาร์จินของฮาร์ดแวร์ได้",
-               "headline":  "รายได้เซิร์ฟเวอร์ AI ทำสถิติสูงสุด แต่ถูกกดดันจากมาร์จินบางและข่าว DOJ",
+               "fundamental":  "Super Micro ผลิตเซิร์ฟเวอร์ AI และระบบแร็กระบายความร้อนด้วยของเหลวแบบโมดูลาร์โดยใช้ชิป NVIDIA และ AMD จุดแข็งหลักอยู่ที่ความเร็วในการส่งมอบมากกว่าการถือครองชิปของตนเอง รายได้ปี FY2026 พุ่ง 77.8% แตะ 39.06 พันล้านดอลลาร์ และเร่งตัวเป็น 19.9 พันล้านดอลลาร์ใน Q1 FY2027 (สิ้นสุด 30 กันยายน 2026) โดยมี Non-GAAP EPS ที่ $1.81 ผู้บริหารคาดการณ์รายได้ Q2 FY2027 ที่ 19.5–21.5 พันล้านดอลลาร์ และปรับเพิ่มเป้าทั้งปี FY2027 เป็น 72–82 พันล้านดอลลาร์ อย่างไรก็ตาม ธุรกิจยังคงใช้เงินทุนหมุนเวียนสูงและมาร์จิ้นบาง โดยอัตรากำไรขั้นต้น GAAP ใน Q1 FY2027 อยู่ที่ 12.7% กระแสเงินสดจากการดำเนินงานติดลบ -434 ล้านดอลลาร์ และพึ่งพาลูกค้ารายเดียวถึง 44% ทั้งนี้ในรายงาน 10-K ปี FY2026 บริษัทรายงานกลุ่มระบบเซิร์ฟเวอร์และสตอเรจรวมกันโดยไม่แยกรายได้ระบบ AI GPU ออกมาต่างหาก ขณะที่บริการและซอฟต์แวร์อยู่ที่ 538.3 ล้านดอลลาร์ (~1.4% ของรายได้)",
+               "headline":  "รายได้ AI โตระเบิด แต่ติดเงาพึ่งพาลูกค้ารายเดียวและเทคนิคยังไม่กลับตัว",
                "news":  [
-                            "เมื่อ 10 ธ.ค. 2026 ในงาน Barclays 24th Annual Global Technology Conference ผู้บริหารยืนยันเป้ารายได้ FY2027 ที่ $72B–$82B และระบุว่าแผนลงทุนหลายปีของลูกค้าจะหนุนดีมานด์โครงสร้างพื้นฐาน AI ต่อเนื่องไปหลังปี 2027",
-                            "เมื่อ 8 ธ.ค. 2026 กระทรวงยุติธรรมสหรัฐฯ (DOJ) เปิดเผยคำฟ้องเพิ่มเติมโดยเพิ่มจำเลยรายใหม่ในคดีลักลอบส่งเซิร์ฟเวอร์ Nvidia ไปจีนมูลค่า $2.5B ที่เกี่ยวข้องกับอดีตผู้บริหาร Supermicro โดยบริษัทย้ำว่าไม่ได้ถูกตั้งข้อหาหรือเป็นเป้าหมายการสอบสวน และได้บล็อกบริษัท Megaspeed ตั้งแต่ ก.พ. 2025",
-                            "เมื่อ 1 ธ.ค. 2026 Supermicro ขยายความร่วมมือกับ VAST Data เปิดตัวสตอเรจ 1U all-flash DBox (ความจุเกือบ 3PB) ที่รัน VAST AI OS เพื่อผสานเข้ากับระบบแร็ค DCBBS",
-                            "ต้นเดือน ธ.ค. 2026 Supermicro ผสานบริการจัดการ DCBBS Mission Critical เข้ากับ SuperCloud Software Suite เพื่อเปิดตัวโปรแกรมรับประกัน uptime โครงสร้างพื้นฐาน AI ที่ระดับ 99.9%",
-                            "เมื่อ 3 พ.ย. 2026 SMCI รายงานงบ Q1 FY2027 รายได้ $19.9B (+298% YoY) และ Non-GAAP EPS $1.81 แต่อัตรากำไรขั้นต้น GAAP หดตัวเหลือ 12.7% และกระแสเงินสดอิสระติดลบ $481M"
+                            "เมื่อวันที่ 8 ธันวาคม 2026 กระทรวงยุติธรรมสหรัฐฯ (DOJ) เปิดเผยคำฟ้องเพิ่มเติมโดยเพิ่มชื่อ Shuwei Shao ในคดีลักลอบส่งออกเซิร์ฟเวอร์มูลค่า 2.5 พันล้านดอลลาร์ที่เกี่ยวข้องกับ Megaspeed ร่วมกับอดีตบุคคลที่เชื่อมโยงกับ SMCI ทั้งนี้ Supermicro ยืนยันว่าบริษัทไม่ได้ถูกตั้งข้อหาหรือไม่ใช่เป้าหมายการสอบสวน และฝ่ายกำกับดูแลได้สั่งระงับบัญชี Megaspeed ตั้งแต่เดือนกุมภาพันธ์ 2025",
+                            "เมื่อวันที่ 17 ธันวาคม 2026 Supermicro เปิดตัวเซิร์ฟเวอร์สตอเรจ Petascale All-Flash ขนาด 4U ความจุสูงสุด 20PB (รองรับ U.2 NVMe SSD สูงสุด 160 ตัว) ใช้ซีพียู AMD EPYC 9005 สำหรับ AI data lake โดยช่วยลดพื้นที่และพลังงานได้สูงสุด 90% เทียบกับแร็กฮาร์ดดิสก์เดิม",
+                            "ในเดือนธันวาคม 2026 SMCI ยื่นเอกสาร DEF 14A กำหนดประชุมสามัญผู้ถือหุ้นแบบออนไลน์วันที่ 4 กุมภาพันธ์ 2027 เพื่อขออนุมัติเพิ่มจำนวนหุ้นสามัญจดทะเบียนจาก 1.0 พันล้านเป็น 1.75 พันล้านหุ้น รองรับหุ้นกู้แปลงสภาพ หุ้นบุริมสิทธิ และแผนผลตอบแทนหุ้นพนักงาน",
+                            "เมื่อวันที่ 3 พฤศจิกายน 2026 Supermicro รายงานรายได้ Q1 FY2027 ที่ 19.9 พันล้านดอลลาร์ (+298% YoY) อัตรากำไรขั้นต้น GAAP 12.7% และปรับเพิ่มคาดการณ์รายได้ FY2027 เป็น 72–82 พันล้านดอลลาร์ โดยรายงาน 10-Q ภายหลังเปิดเผยว่าลูกค้ารายเดียวคิดเป็น 44% ของรายได้"
                         ],
-               "opportunity":  "หาก Supermicro ส่งมอบรายได้ตามเป้า FY2027 ที่ $72B–$82B ได้จริง พร้อมรักษาอัตรากำไรขั้นต้นให้นิ่งใกล้ระดับ 12% และเปลี่ยนสินค้าคงคลังกลับมาเป็นกระแสเงินสดอิสระบวกได้ ช่องว่างระหว่างการเติบโตของกำไรกับราคาหุ้นที่ซบเซาแถว $22.37 อาจแคบลง นอกจากนี้ การขยายบริการ DCBBS uptime 99.9% และสตอเรจ VAST AI OS ยังช่วยสร้างความสัมพันธ์กับลูกค้าองค์กรที่เหนียวแน่นขึ้นตามการเติบโตของคลัสเตอร์ AI ระบายความร้อนด้วยของเหลวหลังปี 2027",
-               "opportunityCheck":  "ภาพรวมคะแนนโอกาสด้าน AI ของหน้าเว็บถือว่าสมเหตุสมผล คะแนนที่สูงในด้านสัดส่วนรายได้ AI และการเติบโตของตลาดสอดคล้องกับยอดขาย Q1 FY2027 ที่พุ่งแตะ $19.9B (สัดส่วน AI 71%) และเป้า FY2027 ที่ $72B–$82B ขณะที่คะแนนด้านคอขวดและอำนาจตั้งราคาที่ต่ำก็สะท้อนความจริงจากอัตรากำไรขั้นต้นที่ไหลลงสู่ 11.8%–12.2% ส่วนตำแหน่งทางการตลาดอาจขยับขึ้นได้เล็กน้อยตามส่วนแบ่งระบบแร็คที่ขยายตัว แต่ด้านทางเลือกการเติบโตใหม่ยังไม่ควรปรับเพิ่ม เพราะซอฟต์แวร์และบริการยังมีสัดส่วนรายได้น้อยมาก",
+               "opportunity":  "หาก Supermicro สามารถเปลี่ยนเป้าหมายรายได้ FY2027 ที่ 72–82 พันล้านดอลลาร์ให้กลายเป็นกระแสเงินสดอิสระที่เป็นบวกและกระจายฐานลูกค้าออกจากรายใหญ่ที่สุดได้สำเร็จ ความเชื่อมั่นของนักลงทุนสถาบันอาจฟื้นตัวเด่นขึ้น ข้อได้เปรียบด้านระบบระบายความร้อน Direct Liquid Cooling การส่งมอบแร็ก NVIDIA Vera Rubin NVL72 และ AMD อย่างรวดเร็ว รวมถึงผลิตภัณฑ์ใหม่อย่างเซิร์ฟเวอร์สตอเรจ 20PB ช่วยขยายบทบาทของบริษัทในโรงงาน AI และสนับสนุนการประคองมาร์จิ้นในระยะยาว",
+               "opportunityCheck":  "คะแนนย่อย AI ของหน้าเว็บโดยรวมสอดคล้องกับลักษณะธุรกิจผู้ประกอบเซิร์ฟเวอร์ AI ที่โตแรงแต่มาร์จิ้นบาง โดยด้านการรับรู้รายได้ AI และการเติบโตของตลาดอยู่ในระดับสูงเหมาะสมแล้ว ส่วนด้านคอขวดและอำนาจตั้งราคาอยู่ในระดับต่ำอย่างถูกต้องหลังอัตรากำไรขั้นต้น Q1 FY2027 ลดลงจาก 17.5% เหลือ 12.7% จุดที่อาจปรับเพิ่มเล็กน้อยคือด้าน optionality เพราะการเปิดตัวเซิร์ฟเวอร์สตอเรจ Petascale 20PB เมื่อวันที่ 17 ธันวาคม 2026 และแนวทาง Data Center Building Block Solutions ช่วยขยายตลาดนอกเหนือจากแร็ก GPU เพียงอย่างเดียว ขณะที่ด้านตำแหน่งทางการตลาดควรจำกัดไว้ก่อนจนกว่าสัดส่วนลูกค้ารายเดียวจะลดลงจาก 44%",
                "pros":  [
-                            "รายได้ Q1 FY2027 พุ่ง 298% YoY แตะ $19.9B พร้อมปรับเพิ่มและยืนยันเป้า FY2027 ที่ $72B–$82B เมื่อ 10 ธ.ค. 2026",
-                            "โซลูชัน AI เพิ่มสัดส่วนเป็นราว 71% ของยอดขาย Q1 FY2027 หนุนโดยดีมานด์ระบบแร็คระบายความร้อนด้วยของเหลว",
-                            "Supermicro ยืนยันเมื่อ 8 ธ.ค. 2026 ว่าบริษัทไม่ได้ถูกตั้งข้อหาและไม่ได้เป็นเป้าหมายในคดีส่งออกของ DOJ",
-                            "เปิดตัวผลิตภัณฑ์ใหม่เดือน ธ.ค. 2026 ทั้งบริการ DCBBS uptime 99.9% และสตอเรจ 1U VAST AI OS เพื่อเพิ่มความเหนียวแน่นของลูกค้า"
+                            "รายได้ Q1 FY2027 พุ่ง 298% YoY แตะ 19.9 พันล้านดอลลาร์ พร้อมปรับเพิ่มคาดการณ์ทั้งปี FY2027 เป็น 72–82 พันล้านดอลลาร์",
+                            "การส่งมอบระบบแร็กระบายความร้อนด้วยของเหลว NVIDIA GB200/GB300 และ Vera Rubin NVL72 ได้เร็วตอกย้ำจุดแข็งด้านความไวในการเข้าตลาด",
+                            "เปิดตัวเซิร์ฟเวอร์สตอเรจ Petascale All-Flash ความจุ 20PB เมื่อวันที่ 17 ธันวาคม 2026 ช่วยขยายสินค้าในศูนย์ข้อมูล AI",
+                            "คำฟ้องเพิ่มเติมของ DOJ วันที่ 8 ธันวาคม 2026 ในคดี Megaspeed ไม่ได้ตั้งข้อหาหรือพุ่งเป้ามาที่บริษัท Supermicro โดยตรง"
                         ],
                "risks":  [
-                             "อัตรากำไรขั้นต้นหดตัวต่ำกว่ากรอบคาดการณ์ FY2027 ที่ 11.8%–12.2% จากอำนาจต่อรองของไฮเปอร์สเกลเลอร์และการแข่งขันของผู้ผลิตเซิร์ฟเวอร์",
-                             "ผลกระทบด้านชื่อเสียง การตรวจสอบ compliance หรือความล่าช้าในการรับงานลูกค้าใหม่จากคดี DOJ ของอดีตผู้บริหาร",
-                             "ความผันผวนของรายได้รุนแรงหากลูกค้ารายใหญ่ที่สุด (44% ของยอดขาย Q1 FY2027) ชะลอหรือเปลี่ยนแผนติดตั้งแร็ค AI",
-                             "กระแสเงินสดอิสระติดลบต่อเนื่องและแรงตึงตัวด้านเงินทุนหมุนเวียนจากการสต็อก GPU ขนาดใหญ่"
+                             "ความเสี่ยงกระจุกตัวของลูกค้า: ลูกค้ารายเดียวคิดเป็น 44% ของรายได้ Q1 FY2027 และสองรายรวมกันคิดเป็น 66% ของลูกหนี้การค้า",
+                             "แรงกดดันด้านมาร์จิ้นจากการแข่งขันรุนแรงกับ Dell, HPE และผู้ผลิต ODM เช่น Foxconn และ Quanta",
+                             "ความเสี่ยงจาก dilution หากผู้ถือหุ้นอนุมัติเพิ่มเพดานหุ้นจดทะเบียนเป็น 1.75 พันล้านหุ้นในการประชุมวันที่ 4 กุมภาพันธ์ 2027",
+                             "ความเสี่ยงด้านข่าวสารควบคุมการส่งออกและชื่อเสียงจากคดีของอดีตบุคคลที่เคยเกี่ยวข้องกับบริษัท",
+                             "แรงกดดันด้านเงินทุนหมุนเวียน โดยกระแสเงินสดจากการดำเนินงาน Q1 FY2027 ติดลบ -434 ล้านดอลลาร์"
                          ],
-               "summary":  "หุ้น Super Micro Computer (SMCI) ปิดที่ $22.37 เมื่อวันที่ 10 ธ.ค. 2026 ร่วงลง 6.28% และเคลื่อนไหวใกล้จุดต่ำสุดรอบ 52 สัปดาห์ ($19.48) แม้บริษัทจะเพิ่งทำรายได้ Q1 FY2027 สูงเป็นประวัติการณ์ที่ $19.9B (+298% YoY) และยืนยันเป้ารายได้ FY2027 ที่ $72B–$82B ในงาน Barclays เมื่อ 10 ธ.ค. ราคาหุ้นยังคงอยู่ในแนวโน้มขาลงเพราะตลาดกังวลอัตรากำไรขั้นต้นที่หดตัว (12.7% ใน Q1 และคาด 11.8%–12.2% ทั้งปี), กระแสเงินสดอิสระติดลบ $481M, การพึ่งพาลูกค้ารายเดียว 44% และข่าว DOJ ออกคำฟ้องเพิ่มเติมเมื่อ 8 ธ.ค. ต่ออดีตผู้บริหารเรื่องลักลอบส่งออก แม้ SMCI จะไม่ได้ถูกตั้งข้อหาก็ตาม",
-               "technical":  "ภาพทางเทคนิคของ SMCI ยังเป็นขาลงชัดเจน ราคาปิดวันที่ 10 ธ.ค. 2026 ที่ $22.37 (-6.28%) อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA — เส้นวัดแนวโน้มระยะกลางถึงยาว) ทั้งสามเส้น ได้แก่ EMA 50 ($28.82), EMA 100 ($31.22) และ EMA 200 ($32.67) โดยเรียงตัวในรูปแบบขาลงสมบูรณ์ ด้านโมเมนตัมยังอ่อนแรง โดย RSI 14 (ดัชนีวัดแรงซื้อขายช่วง 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 38.42 สะท้อนแรงกดดันฝั่งขายแต่ยังไม่ถึงเขต oversold ส่วน MACD 12/26/9 (ตัวชี้วัดทิศทางและแรงส่งของแนวโน้ม) ยังติดลบค่อนข้างลึกที่ -1.94 เทียบกับเส้น signal ที่ -2.19 แม้ histogram ที่ +0.26 จะเคยส่งสัญญาณชะลอการลง แต่แท่งแดงวันที่ 10 ธ.ค. ดึงแรงขายกลับมาอีกครั้ง ด้านความผันผวน ราคาอยู่ใกล้ขอบล่างของกรอบ 52 สัปดาห์ ($19.48–$51.40) และใกล้ขอบล่างของ Bollinger Bands (กรอบความผันผวน 20 วัน) ที่ $21.34 โดยมีเส้นกลาง $24.21 เป็นแนวต้านแรก ปริมาณซื้อขาย 37.17M หุ้น ต่ำกว่าค่าเฉลี่ย 20 วัน (41.59M) ราว 11% บ่งชี้แรงขายรินต่อเนื่องมากกว่าการเทขายล้างพอร์ต แนวรับสำคัญอยู่ที่ $21.34 และ $19.48 ส่วนแนวต้านอยู่ที่ $24.21 และ $27.08–$28.82"
+               "summary":  "Super Micro Computer ปิดตลาดวันที่ 24 ธันวาคม 2026 ที่ $27.68 ท่ามกลางภาพความต้องการเซิร์ฟเวอร์ AI ที่พุ่งแรงสวนทางความกังวลด้านลูกค้า มาร์จิ้น และธรรมาภิบาล โดยเมื่อเดือนพฤศจิกายน SMCI รายงานรายได้ Q1 FY2027 ที่ 19.9 พันล้านดอลลาร์ (+298% YoY) พร้อมปรับเพิ่มเป้าทั้งปีเป็น 72–82 พันล้านดอลลาร์ ส่วนเดือนธันวาคมมีการเปิดตัวสตอเรจ AI 20PB การขอเพิ่มเพดานหุ้นเป็น 1.75 พันล้านหุ้น และคำฟ้อง DOJ ที่พาดพิงอดีตผู้บริหารแต่ไม่ได้ตั้งข้อหาบริษัท ด้านเทคนิคโมเมนตัมเริ่มฟื้นเหนือ EMA 50 ($27.51) แต่แนวโน้มหลักยังอยู่ใต้ EMA 100 และ EMA 200 ด้วยวอลุ่มเบาบาง",
+               "technical":  "ณ วันที่ 24 ธันวาคม 2026 (มีข้อมูลซื้อขาย 501 วัน) SMCI ปิดที่ $27.68 (+1.02%) สะท้อนการฟื้นตัวระยะสั้นภายใต้แนวโน้มหลักที่เป็นขาลง ราคาขยับยืนเหนือ EMA 50 (เส้นค่าเฉลี่ยเคลื่อนที่แบบถ่วงน้ำหนัก 50 วัน ที่ $27.51) ซึ่งเป็นแนวรับระยะสั้นได้เล็กน้อย แต่ยังต่ำกว่าแนวต้าน EMA 100 ($30.04) และ EMA 200 ($31.89) โดยการจัดเรียงเส้นแบบ EMA 50 \u003c EMA 100 \u003c EMA 200 ยืนยันว่าแนวโน้มระยะกลางและระยะยาวยังไม่กลับตัว ด้านโมเมนตัมดูดีขึ้น MACD 12/26/9 (ดัชนีวัดโมเมนตัมและทิศทาง) อยู่ที่ -0.16 สูงกว่าเส้น signal ที่ -1.02 ทำให้ฮิสโตแกรมเป็นบวกที่ 0.87 บ่งชี้สัญญาณฟื้นตัวแม้ยังอยู่ใต้ระดับศูนย์ ส่วน RSI 14 (มาตรวัดโมเมนตัม 0–100 ต่ำกว่า 30 คือขายมากเกินไป สูงกว่า 70 คือซื้อมากเกินไป) อยู่ที่ 57.87 อยู่ในโซนกลางค่อนข้างแข็งแกร่ง ราคาแกว่งใกล้ขอบบนของ Bollinger Bands ($28.28 เทียบกับเส้นกลาง $24.34 และขอบล่าง $20.40) หลังทดสอบจุดสูงสุดระหว่างวันที่ $28.30 แต่ยังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($51.40) ราว 46% และอยู่ในโซนล่างของกรอบ $19.48–$51.40 ขณะที่วอลุ่ม 14.68 ล้านหุ้นน้อยกว่าครึ่งหนึ่งของค่าเฉลี่ย 20 วัน (30.41 ล้านหุ้น) สะท้อนแรงยืนยันการทะลุแนวต้านที่ยังอ่อนแรง"
            },
     "sources":  [
                     {
-                        "date":  "2026-12-08",
-                        "publisher":  "Supermicro Investor Relations",
-                        "title":  "Supermicro Statement on U.S. Department of Justice Superseding Indictment",
-                        "url":  "https://ir.supermicro.com/news/default.aspx"
+                        "date":  "2026-11-03",
+                        "publisher":  "Super Micro Computer Investor Relations",
+                        "title":  "Supermicro Announces First Quarter Fiscal Year 2027 Financial Results",
+                        "url":  "https://ir.supermicro.com"
+                    },
+                    {
+                        "date":  "2026-08-19",
+                        "publisher":  "U.S. SEC EDGAR",
+                        "title":  "Super Micro Computer, Inc. Form 10-K (FY2026) and Form 10-Q (Q1 FY2027)",
+                        "url":  "https://www.sec.gov/Archives/edgar/data/1375365"
                     },
                     {
                         "date":  "2026-12-08",
                         "publisher":  "U.S. Department of Justice (SDNY)",
-                        "title":  "Superseding Indictment in Multi-Billion-Dollar AI Server Export-Diversion Conspiracy",
-                        "url":  "https://www.justice.gov/usao-sdny/pr"
+                        "title":  "Superseding Indictment Unsealed in United States v. Liaw, et al. (Megaspeed Export Case)",
+                        "url":  "https://www.justice.gov/usao-sdny"
                     },
                     {
-                        "date":  "2026-12-10",
-                        "publisher":  "MarketBeat",
-                        "title":  "Super Micro Computer Reaffirms FY2027 Outlook at Barclays Global Technology Conference",
-                        "url":  "https://www.marketbeat.com/stocks/NASDAQ/SMCI/"
-                    },
-                    {
-                        "date":  "2026-12-01",
-                        "publisher":  "Supermicro Press Releases",
-                        "title":  "Supermicro Expands VAST Data Partnership with 1U All-Flash DBox and Rolls Out DCBBS 99.9% Uptime Services",
-                        "url":  "https://www.supermicro.com/en/pressreleases"
-                    },
-                    {
-                        "date":  "2026-08-31",
-                        "publisher":  "U.S. Securities and Exchange Commission (EDGAR)",
-                        "title":  "Super Micro Computer, Inc. Form 10-K for Fiscal Year Ended June 30, 2026",
-                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0001375365"
+                        "date":  "2026-12-17",
+                        "publisher":  "Super Micro Computer",
+                        "title":  "Supermicro Introduces Ultra Capacity 20PB Petascale All-Flash Storage Server",
+                        "url":  "https://www.supermicro.com"
                     }
                 ],
     "revenueMix":  {
-                       "fiscalYear":  "Q1 FY2027",
+                       "fiscalYear":  "FY2026",
                        "segments":  [
                                         {
                                             "ai":  "ai",
-                                            "name":  "AI GPU \u0026 rack-scale solutions",
-                                            "name_th":  "ระบบเซิร์ฟเวอร์ AI GPU และแร็คครบชุด",
-                                            "pct":  71
+                                            "name":  "Server \u0026 storage systems",
+                                            "name_th":  "ระบบเซิร์ฟเวอร์และสตอเรจ",
+                                            "pct":  96
                                         },
                                         {
                                             "ai":  "partly",
-                                            "name":  "Enterprise \u0026 general-purpose servers and storage",
-                                            "name_th":  "เซิร์ฟเวอร์และสตอเรจสำหรับองค์กรทั่วไป",
-                                            "pct":  25
+                                            "name":  "Subsystems \u0026 accessories",
+                                            "name_th":  "ชิ้นส่วนย่อยและอุปกรณ์เสริม",
+                                            "pct":  3
                                         },
                                         {
-                                            "ai":  "none",
-                                            "name":  "Subsystems, accessories \u0026 services",
-                                            "name_th":  "ชิ้นส่วนย่อย อุปกรณ์เสริม และบริการ",
-                                            "pct":  4
+                                            "ai":  "partly",
+                                            "name":  "Services \u0026 software",
+                                            "name_th":  "บริการและซอฟต์แวร์",
+                                            "pct":  1
                                         }
                                     ],
-                       "source":  "https://ir.supermicro.com/news/default.aspx"
+                       "source":  "https://www.sec.gov/Archives/edgar/data/1375365"
                    }
 }

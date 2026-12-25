@@ -2,85 +2,47 @@
     "ticker":  "MTSI",
     "name":  "MACOM Technology",
     "symbol":  "NASDAQ:MTSI",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:09:21Z",
+    "generatedAt":  "2026-12-25T15:33:03Z",
     "costUsd":  null,
-    "stance":  "bearish",
+    "durationSec":  81,
+    "tokens":  null,
+    "stance":  "neutral",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NASDAQ:MTSI",
                        "yahoo":  "MTSI",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:07:00Z",
-                       "price":  217.4,
-                       "open":  227.12,
-                       "high":  229.19,
-                       "low":  214.42,
-                       "volume":  1248300,
-                       "avgVolume20":  1430510,
-                       "changePct":  -5.2,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:31:45Z",
+                       "price":  245.41,
+                       "open":  243.02,
+                       "high":  251.1,
+                       "low":  243.02,
+                       "volume":  387800,
+                       "avgVolume20":  1295175,
+                       "changePct":  -2,
                        "historyDays":  501,
-                       "ema50":  241.29,
-                       "ema100":  257.71,
-                       "ema200":  257.73,
+                       "ema50":  244.42,
+                       "ema100":  256.38,
+                       "ema200":  256.97,
                        "bb":  {
-                                  "upper":  250.56,
-                                  "middle":  222.93,
-                                  "lower":  195.3
+                                  "upper":  273.54,
+                                  "middle":  238.31,
+                                  "lower":  203.09
                               },
                        "macd":  {
-                                    "macd":  -4.73,
-                                    "signal":  -6.6,
-                                    "hist":  1.87
+                                    "macd":  6.18,
+                                    "signal":  3.48,
+                                    "hist":  2.7
                                 },
-                       "rsi14":  46.19,
+                       "rsi14":  51.72,
                        "high52w":  418.9,
-                       "low52w":  162.94,
+                       "low52w":  163.89,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         372.15
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         373.08
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         390.19
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         369.18
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         372.59
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         380.37
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         350.63
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         322.26
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         327.64
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         304.82
-                                     ],
                                      [
                                          "2026-07-08",
                                          305.23
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          217.4
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         228.48
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         231.4
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         231.37
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         247.8
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         271.1
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         271.81
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         265.71
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         255.82
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         250.41
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         245.41
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          341.41,
-                                          342.65,
-                                          344.52,
-                                          345.49,
-                                          346.55,
-                                          347.88,
-                                          347.98,
-                                          346.97,
-                                          346.22,
-                                          344.59,
                                           343.05,
                                           342.04,
                                           340.73,
@@ -642,107 +634,119 @@
                                           243.72,
                                           242.8,
                                           242.27,
-                                          241.29
+                                          241.29,
+                                          240.79,
+                                          240.42,
+                                          240.07,
+                                          240.37,
+                                          241.58,
+                                          242.76,
+                                          243.66,
+                                          244.14,
+                                          244.38,
+                                          244.42
                                       ]
                    },
     "en":  {
-               "caution":  "Despite surging fundamentals, MTSI trades in a technical downtrend roughly 48% below its $418.90 52-week high, with overhead resistance stacked at $222.93 and $241.29. Multiple brokers trimmed price targets on Nov 6, 2026, reflecting semiconductor multiple compression after a huge run-up. Hyperscaler capex pauses, customer concentration in 800G/1.6T optical builds, or any delay ramping continuous-wave (CW) lasers into high-volume production could trigger further valuation resets. The Nov 11 CEO 10b5-1 sale of $14.69M, though pre-scheduled, may also weigh on near-term sentiment.",
+               "caution":  "Even after falling roughly 41% from its USD 418.90 52-week high, MTSI still carries a rich valuation relative to analog semiconductor peers, leaving limited cushion if hyperscaler AI capital spending slows. Heavy customer concentration in data centers, November insider selling by CEO Steve Daly, and sharp late-November sector swings highlight how sensitive the shares remain to sentiment resets. Watch whether Q1 FY2027 results confirm the guided margin jump.",
                "cons":  [
-                            "Shares sit 48.1% below the $418.90 52-week high and below the 50-, 100-, and 200-day EMAs, signaling a bearish trend.",
-                            "Several brokers cut price targets on Nov 6, 2026 (e.g., Truist to $310, J.P. Morgan to $280) on semiconductor valuation compression.",
-                            "Heavy reliance on hyperscaler AI capex creates cyclical exposure if 800G/1.6T optical module orders pause.",
-                            "CEO Stephen Daly sold 59,939 shares ($14.69M) on Nov 11, 2026 under a 10b5-1 plan, adding modest sentiment overhang."
+                            "Price sits below both the EMA 100 (USD 256.38) and EMA 200 (USD 256.97), roughly 41% below the USD 418.90 52-week high.",
+                            "Heavy reliance on concentrated hyperscaler AI capex exposes revenue to sudden spending pauses or order digestion.",
+                            "Multiple banks including BofA (USD 275), Truist (USD 310), and JPMorgan (USD 280) trimmed price targets during the November–December valuation reset.",
+                            "CEO Steve Daly sold 59,939 shares (~USD 14.69 million) on 11 November 2026, adding to investor caution after the peak.",
+                            "Traditional telecom grew just 10.6% in FY2026 and ~1% sequentially in Q4, lagging the company\u0027s faster engines."
                         ],
-               "fundamental":  "MACOM supplies high-performance analog, RF, and optical components—including 200G-per-lane photodetectors, drivers, and emerging CW lasers—that sit inside 800G and 1.6T AI data-center optical links. Its FY2026 Form 10-K (filed Nov 12, 2026) showed total revenue rising 37.3% YoY to $1,327.6M: Industrial \u0026 Defense grew 27.8% to $536.4M (40.4%), Data Center surged 74.0% to $509.7M (38.4%), and Telecom rose 10.6% to $281.6M (21.2%). Q4 FY2026 adjusted gross margin hit 61.3% and adjusted operating margin reached 38.2%, with a 1.5:1 full-year book-to-bill ratio. Combined with defense radar and satellite demand, MACOM\u0027s analog-optical know-how remains well insulated.",
-               "headline":  "Strong 1.6T AI optical growth clashes with a bearish technical reset",
+               "fundamental":  "MACOM supplies high-performance analog, RF, and optical chips—drivers, amplifiers, photodetectors, and lasers—sitting inside high-speed data-center optical links, telecom networks, and defense radar. Its moat rests on compound-semiconductor and high-frequency analog engineering that lowers power in 800G and 1.6T interconnects, including DSP-free Linear Pluggable Optics (LPO). In FY2026 (ended 2 October 2026), revenue jumped 37.3% YoY to USD 1,327.6 million, with Data Center surging 74.0% to USD 509.7 million, Industrial \u0026 Defense up 27.8% to USD 536.4 million, and Telecom up 10.6% to USD 281.6 million. Q4 FY2026 revenue hit USD 424.8 million (+62.7% YoY) with adjusted gross margin at 61.3%, adjusted EPS of USD 2.09, and a 1.4:1 book-to-bill ratio. Management guided Q1 FY2027 revenue to USD 450–460 million, adjusted gross margin to 62–63%, and adjusted EPS to USD 2.21–2.29.",
+               "headline":  "Strong FY2026 AI optical growth offsets mixed, range-bound technical posture",
                "news":  [
-                            "Nov 5, 2026: MACOM reported Q4 FY2026 revenue of $424.8M (+62.7% YoY) and adjusted EPS of $2.09, beating consensus, with Data Center surging 37% QoQ to $188.1M and Q1 FY2027 revenue guided to $450M–$460M.",
-                            "Nov 6–9, 2026: Following earnings, Truist ($375 to $310), Craig-Hallum ($400 to $250), and J.P. Morgan ($345 to $280) cut price targets on sector multiple compression while mostly keeping Buy/Outperform ratings; BMO raised its target to $335.",
-                            "Nov 11, 2026: CEO Stephen Daly sold 59,939 shares at an average price of ~$245.12 (~$14.69M total) under a pre-arranged Rule 10b5-1 trading plan.",
-                            "Nov 12, 2026: MACOM filed its FY2026 Form 10-K confirming $1,327.6M in annual revenue (+37.3% YoY), with Data Center rising to 38.4% of total sales.",
-                            "Late Nov – Dec 10, 2026: No negative company-specific announcements occurred (only a routine Nov 16 Massachusetts Manufacturer of the Year award); MTSI\u0027s slide to $217.40 tracked broader AI semiconductor valuation pullbacks."
+                            "On 24 December 2026, Zacks upgraded MTSI to Rank #1 (Strong Buy) after upward revisions to sell-side earnings-per-share estimates.",
+                            "On 18 December 2026, BMO Capital reiterated a Buy rating (USD 335 target), following Bank of America maintaining Buy on 14 December 2026 while lowering its target from USD 300 to USD 275.",
+                            "On 15 December 2026, Piper Sandler initiated coverage on MTSI with an Overweight rating and USD 275 target, citing its 1.6T optical-interconnect positioning and emerging data-center laser business.",
+                            "Between 20 and 24 November 2026, MTSI swung wildly during a broader AI chip sell-off—dropping 10.8% on 20 November, jumping 18.7% on 23 November, and falling 13.5% on 24 November to near USD 200—despite no company-specific bad news.",
+                            "On 12 November 2026, MACOM filed its FY2026 Form 10-K confirming USD 1,327.6 million in annual revenue (+37.3% YoY) and net income turning positive at USD 335.3 million, following its 5 November Q4 release and 11 November Form 4 showing CEO Steve Daly sold ~USD 14.69 million in shares."
                         ],
-               "opportunity":  "The wide disconnect between accelerating fundamentals and a 48% share-price pullback is notable for long-term AI infrastructure watchers. Data Center revenue already hit 44% of Q4 sales, and management\u0027s base case calls for roughly 80% Data Center growth in FY2027 alongside 62%–63% Q1 gross margins, powered by 1.6T optical modules, 200G-per-lane photodetectors, and CW laser facet-quality breakthroughs. A 1.4:1 Q4 book-to-bill and record backlog give unusually strong multi-quarter visibility toward management\u0027s $2B revenue ambition, while Industrial \u0026 Defense (40.4% of FY2026 sales) provides a steady non-AI profit cushion.",
-               "opportunityCheck":  "The page\u0027s AI revenue exposure score looks too low now that Data Center surged 74% in FY2026 to 38.4% of annual revenue—and 44% in Q4—with management targeting roughly 80% Data Center growth in FY2027. Bottleneck and pricing power also looks slightly conservative given adjusted gross margins expanded to 61.3% and are guided to 62%–63% as 200G-per-lane photodetectors scale into 1.6T links. Market growth, competitive position, and optionality look appropriately calibrated, since MACOM still competes with larger optical and DSP suppliers and must prove high-volume CW laser ramp.",
+               "opportunity":  "If hyperscalers accelerate 1.6T optical deployments and Linear Pluggable Optics (LPO) adoption in 2027, MACOM\u0027s data-center revenue could outgrow its FY2026 pace while pushing adjusted gross margins toward the guided 62–63% band. Expanding continuous-wave (CW) laser capacity for silicon photonics and sustained Industrial \u0026 Defense demand (+27.8% YoY in FY2026) add durable secondary growth engines. A sustained move above the USD 256–257 moving-average cluster would signal technical repair.",
+               "opportunityCheck":  "The page\u0027s AI-opportunity profile needs upward revision on AI revenue exposure and a modest nudge higher on bottleneck \u0026 pricing power. Data Center climbed from roughly 30% of FY2025 revenue to 38.4% of FY2026 (USD 509.7 million) and about 44.3% in Q4 alone (USD 188.1 million), making AI links far more central than before. Meanwhile, Q4 adjusted gross margin reached 61.3% (guided to 62–63% in Q1 FY2027), showing solid pricing power in 200G-per-lane optics, though larger chip rivals cap dominant moat status. The other sub-scores still look reasonable.",
                "pros":  [
-                            "Q4 FY2026 revenue surged 62.7% YoY to $424.8M with adjusted EPS of $2.09, and Q1 FY2027 guidance rose to $450M–$460M.",
-                            "Data Center revenue jumped 37% QoQ to $188.1M (44% of Q4 sales), with management projecting ~80% Data Center growth in FY2027 on 1.6T optical demand.",
-                            "Adjusted gross margin reached 61.3% (guided 62%–63% for Q1) alongside a 1.4:1 Q4 book-to-bill ratio and record backlog.",
-                            "Industrial \u0026 Defense ($536.4M, +27.8% YoY) adds a durable, non-AI growth pillar funded by U.S. and European defense budgets."
+                            "Q4 FY2026 revenue surged 62.7% YoY to USD 424.8 million, with Data Center reaching a record USD 188.1 million (+37% sequentially).",
+                            "Q1 FY2027 guidance forecasts USD 450–460 million in revenue, 62–63% adjusted gross margin, and USD 2.21–2.29 adjusted EPS.",
+                            "MACOM closed FY2026 with a 1.4:1 quarterly book-to-bill ratio, record backlog, and USD 792.4 million in cash and short-term investments.",
+                            "Piper Sandler initiated Overweight on 15 December 2026 and Zacks upgraded MTSI to Strong Buy on 24 December 2026 on rising earnings estimates."
                         ],
                "risks":  [
-                             "Hyperscaler AI infrastructure spending slowdown or inventory digestion in 800G/1.6T optical transceivers.",
-                             "Execution and yield risks scaling continuous-wave (CW) lasers and 200G-per-lane components into high-volume production.",
-                             "Intense competition from larger optical, analog, and DSP rivals across pluggable and linear-drive (LPO/NPO) architectures.",
-                             "Continued semiconductor valuation multiple compression even if quarterly revenue and earnings beat estimates."
+                             "Hyperscaler AI capex digestion or order pushouts affecting 800G/1.6T optical demand.",
+                             "Valuation multiple compression in high-beta analog and optical semiconductor stocks.",
+                             "Execution and yield risks ramping Indium Phosphide (InP) CW lasers and 200G-per-lane parts.",
+                             "Competitive pressure from larger analog, DSP, and optical-component suppliers."
                          ],
-               "summary":  "MACOM Technology (MTSI) closed at $217.40 on Dec 10, 2026, down 5.2% on the day and 48.1% off its $418.90 52-week high. The sell-off reflects broader AI-semiconductor valuation compression rather than business weakness: on Nov 5, 2026, MACOM beat Q4 FY2026 estimates with $424.8M in revenue (+62.7% YoY), guided Q1 FY2027 to $450M–$460M, and posted a 1.4:1 book-to-bill ratio led by 1.6T Data Center optical demand. Technicals remain bearish below all major EMAs, but the long-term analog and optical moat thesis is intact.",
-               "technical":  "MTSI trades in a bearish technical posture at $217.40 as of Dec 10, 2026, sitting well below its three exponential moving averages (EMAs—smoothed trend lines): EMA 50 at $241.29, EMA 100 at $257.71, and EMA 200 at $257.73, with the shorter averages stacked below the 200-day line. In Bollinger Bands (20/2—a volatility channel around the 20-day average), price slipped back beneath the $222.93 middle band into the lower half, leaving $195.30 (lower band) as nearby support and $222.93 and $241.29 as overhead resistance. At 48.1% below its $418.90 52-week high (low $162.94), MTSI sits in the lower quarter of its yearly range. Momentum is mixed: RSI 14 (a 0–100 momentum gauge; under 30 is oversold) is weak-neutral at 46.19, while MACD (12/26/9—a trend-momentum gauge) stays negative at -4.73 yet above its -6.60 signal line (histogram +1.87), hinting at early stabilization before Dec 10\u0027s -5.2% drop. Notably, volume of 1.25M trailed the 1.43M 20-day average by 12.7%, showing the sell-off lacked heavy distribution confirmation."
+               "summary":  "MACOM (MTSI) closed at USD 245.41 on 24 December 2026 (-2.0%), trading sideways around short-term averages after November\u0027s sharp AI-sector sell-off. Fundamentals remain strong: Q4 FY2026 revenue jumped 62.7% YoY to USD 424.8 million, Data Center hit USD 188.1 million (+37% QoQ), and Q1 FY2027 guidance calls for USD 450–460 million with 62–63% adjusted gross margin. New Piper Sandler coverage (15 December) and a Zacks upgrade (24 December) contrast with trimmed bank price targets. Technicals are mixed: improving momentum meets overhead resistance at USD 256–257.",
+               "technical":  "As of 24 December 2026, MTSI closed at USD 245.41 (-2.0%) on thin holiday-eve volume of 387,800 shares, roughly 30% of its 20-day average (1,295,175), so the drop lacks strong selling conviction. With 501 trading days of history, all trend lines are valid. The broader structure remains cautious: the EMA 50—a 50-day smoothed average price—sits at USD 244.42, below both the EMA 100 (USD 256.38) and EMA 200 (USD 256.97). Price is holding just above EMA 50 support while capped beneath the USD 256–257 resistance zone. Short-term momentum is improving: MACD (12/26/9, a trend-momentum gauge) stands at 6.18 above its 3.48 signal line, giving a positive +2.70 histogram. RSI 14—a 0–100 momentum gauge where under 30 is oversold and over 70 is overbought—sits at a neutral 51.72. Inside the Bollinger Bands (20-day, 2 standard deviations; USD 203.09 to USD 273.54), MTSI sits slightly above the USD 238.31 middle band, about 41% below its USD 418.90 52-week high and 50% above its USD 163.89 low."
            },
     "th":  {
-               "caution":  "แม้พื้นฐานจะเร่งตัวแรง แต่ MTSI ยังอยู่ในแนวโน้มขาลงทางเทคนิค โดยอยู่ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($418.90) ถึง 48.1% และมีแนวต้านซ้อนอยู่ที่ $222.93 และ $241.29 นักวิเคราะห์หลายแห่งปรับลดราคาเป้าหมายเมื่อ 6 พ.ย. 2026 จากการปรับลดระดับมูลค่าหุ้นกลุ่มเซมิคอนดักเตอร์ หาก hyperscalers ชะลอการลงทุน 800G/1.6T หรือการขยายกำลังผลิต CW laser ล่าช้า อาจกดดันมูลค่าหุ้นต่อได้ นอกจากนี้ การขายหุ้นตามแผน 10b5-1 มูลค่า $14.69M ของซีอีโอเมื่อ 11 พ.ย. 2026 ยังอาจถ่วงบรรยากาศระยะสั้น",
+               "caution":  "แม้ราคาจะปรับตัวลงราว 41% จากจุดสูงสุด 52 สัปดาห์ที่ USD 418.90 แต่ Valuation ของ MTSI ยังสูงกว่าค่าเฉลี่ยหุ้นชิปแอนะล็อก ทำให้มีกันชนจำกัดหากงบลงทุน AI ของไฮเปอร์สเกลเลอร์ชะลอตัว ความเสี่ยงจากการพึ่งพิงลูกค้ารายใหญ่ในดาต้าเซ็นเตอร์ การขายหุ้นของผู้บริหารระดับสูงในเดือนพฤศจิกายน และความผันผวนแรงของกลุ่มเซมิคอนดักเตอร์ ล้วนสะท้อนว่าหุ้นอ่อนไหวต่อแรงกดดันด้านบรรยากาศตลาด ควรติดตามว่างบ Q1 FY2027 จะส่งมอบอัตรากำไรได้ตามเป้าหรือไม่",
                "cons":  [
-                            "ราคาหุ้นต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($418.90) ถึง 48.1% และอยู่ใต้เส้น EMA 50, 100 และ 200 สะท้อนแนวโน้มขาลง",
-                            "โบรกเกอร์หลายรายปรับลดราคาเป้าหมายเมื่อ 6 พ.ย. 2026 (เช่น Truist เหลือ $310, J.P. Morgan เหลือ $280) จากการปรับลดมูลค่ากลุ่มชิป",
-                            "พึ่งพาเม็ดเงินลงทุน AI ของ hyperscalers สูง ทำให้เสี่ยงต่อความผันผวนหากคำสั่งซื้ออุปกรณ์ออปติคัล 800G/1.6T ชะลอตัว",
-                            "ซีอีโอ Stephen Daly ขายหุ้น 59,939 หุ้น ($14.69M) เมื่อ 11 พ.ย. 2026 ตามแผน 10b5-1 ซึ่งอาจกดดันจิตวิทยาตลาดระยะสั้น"
+                            "ราคายังอยู่ต่ำกว่า EMA 100 (USD 256.38) และ EMA 200 (USD 256.97) และต่ำกว่าจุดสูงสุด 52 สัปดาห์ (USD 418.90) ราว 41%",
+                            "รายได้ดาต้าเซ็นเตอร์พึ่งพิงงบลงทุน AI ของไฮเปอร์สเกลเลอร์ไม่กี่ราย หากชะลอตัวอาจกระทบคำสั่งซื้ออย่างรวดเร็ว",
+                            "หลายโบรกเกอร์ เช่น BofA (USD 275), Truist (USD 310) และ JPMorgan (USD 280) ปรับลดราคาเป้าหมายลงช่วง พ.ย.–ธ.ค. จากการรีเซ็ต Valuation",
+                            "ซีอีโอ Steve Daly ขายหุ้น 59,939 หุ้น (ราว USD 14.69 ล้าน) เมื่อ 11 พ.ย. 2026 สร้างความระมัดระวังให้นักลงทุน",
+                            "กลุ่มโทรคมนาคมเติบโตช้ากว่า โดยเพิ่มเพียง 10.6% ใน FY2026 และราว 1% จากไตรมาสก่อนใน Q4"
                         ],
-               "fundamental":  "MACOM ผลิตชิปแอนะล็อก, RF และออปติคัลประสิทธิภาพสูง เช่น 200G-per-lane photodetectors, ไดรเวอร์ และ CW lasers สำหรับการเชื่อมต่อออปติคัล 800G และ 1.6T ในดาต้าเซ็นเตอร์ AI ตามแบบ Form 10-K ปี FY2026 (ยื่น 12 พ.ย. 2026) รายได้รวมโต 37.3% YoY แตะ $1,327.6M แบ่งเป็น Industrial \u0026 Defense $536.4M (+27.8%, สัดส่วน 40.4%), Data Center $509.7M (+74.0%, สัดส่วน 38.4%) และ Telecom $281.6M (+10.6%, สัดส่วน 21.2%) ไตรมาส Q4 FY2026 มีอัตรากำไรขั้นต้นปรับปรุง 61.3%, อัตรากำไรจากการดำเนินงานปรับปรุง 38.2% และ book-to-bill ทั้งปีที่ 1.5:1 ตอกย้ำความแข็งแกร่งของคูเมืองทางเทคโนโลยีทั้งฝั่ง AI และกลาโหม",
-               "headline":  "ออปติคัล AI 1.6T โตแรงสวนทางกราฟขาลงจากการปรับลดมูลค่าหุ้นชิป",
+               "fundamental":  "MACOM ผลิตชิปแอนะล็อก, RF และออปติคอล เช่น ไดรเวอร์ แอมพลิฟายเออร์ โฟโตดีเทกเตอร์ และเลเซอร์ สำหรับลิงก์ออปติคอลความเร็วสูงในดาต้าเซ็นเตอร์ โครงข่ายโทรคมนาคม และระบบกลาโหม จุดแข็ง (moat) อยู่ที่ความเชี่ยวชาญด้านสารกึ่งตัวนำประกอบและวิศวกรรมแอนะล็อกความถี่สูงที่ช่วยลดการใช้พลังงานในระบบ 800G และ 1.6T รวมถึงเทคโนโลยี Linear Pluggable Optics (LPO) แบบไม่ใช้ DSP ใน FY2026 (สิ้นสุด 2 ต.ค. 2026) รายได้รวมโต 37.3% YoY สู่ USD 1,327.6 ล้าน โดย Data Center พุ่ง 74.0% สู่ USD 509.7 ล้าน, Industrial \u0026 Defense โต 27.8% สู่ USD 536.4 ล้าน และ Telecom โต 10.6% สู่ USD 281.6 ล้าน ส่วน Q4 FY2026 ทำรายได้ USD 424.8 ล้าน (+62.7% YoY), อัตรากำไรขั้นต้นปรับปรุง 61.3%, EPS ปรับปรุง USD 2.09 และ Book-to-Bill ที่ 1.4:1 ผู้บริหารคาด Q1 FY2027 รายได้ USD 450–460 ล้าน, อัตรากำไรขั้นต้น 62–63% และ EPS ปรับปรุง USD 2.21–2.29",
+               "headline":  "ธุรกิจ AI ออปติคอลโตแรงใน FY2026 สวนทางสัญญาณเทคนิคที่ยังแกว่งตัวกลางกรอบ",
                "news":  [
-                            "5 พ.ย. 2026: MACOM รายงานงบ Q4 FY2026 รายได้ $424.8M (+62.7% YoY) และ EPS ปรับปรุง $2.09 สูงกว่าคาด โดยรายได้ Data Center โต 37% QoQ แตะ $188.1M พร้อมคาดการณ์รายได้ Q1 FY2027 ที่ $450M–$460M",
-                            "6–9 พ.ย. 2026: หลังประกาศงบ โบรกเกอร์หลายรายปรับลดราคาเป้าหมายตามการปรับมูลค่ากลุ่มชิป เช่น Truist ($375 เหลือ $310), Craig-Hallum ($400 เหลือ $250) และ J.P. Morgan ($345 เหลือ $280) แต่ส่วนใหญ่ยังคงคำแนะนำ Buy/Outperform ขณะที่ BMO ปรับเป้าขึ้นเป็น $335",
-                            "11 พ.ย. 2026: ซีอีโอ Stephen Daly ขายหุ้น 59,939 หุ้น ที่ราคาเฉลี่ยราว $245.12 (มูลค่ารวม ~$14.69M) ภายใต้แผนซื้อขายล่วงหน้า Rule 10b5-1",
-                            "12 พ.ย. 2026: MACOM ยื่นรายงานประจำปี Form 10-K ปี FY2026 ยืนยันรายได้ทั้งปี $1,327.6M (+37.3% YoY) โดยสัดส่วน Data Center ขยับขึ้นเป็น 38.4% ของรายได้รวม",
-                            "ปลาย พ.ย. – 10 ธ.ค. 2026: ไม่มีข่าวลบเฉพาะบริษัท (มีเพียงรางวัล Manufacturer of the Year ของรัฐแมสซาชูเซตส์เมื่อ 16 พ.ย.) การปรับตัวลงมาที่ $217.40 เป็นไปตามแรงขายปรับฐานในกลุ่มหุ้นชิป AI โดยรวม"
+                            "วันที่ 24 ธ.ค. 2026 Zacks ปรับอันดับ MTSI ขึ้นเป็น Rank #1 (Strong Buy) จากแนวโน้มการปรับประมาณการกำไรต่อหุ้น (EPS) ขึ้นของนักวิเคราะห์",
+                            "วันที่ 18 ธ.ค. 2026 BMO Capital คงคำแนะนำ Buy (ราคาเป้าหมาย USD 335) ต่อจาก Bank of America ที่คง Buy เมื่อ 14 ธ.ค. แต่ปรับเป้าลงจาก USD 300 เป็น USD 275",
+                            "วันที่ 15 ธ.ค. 2026 Piper Sandler เริ่มบทวิเคราะห์ MTSI ด้วยคำแนะนำ Overweight (เป้าหมาย USD 275) โดยชูจุดแข็งด้านออปติคอล 1.6T และตลาดเลเซอร์ในดาต้าเซ็นเตอร์",
+                            "ช่วง 20–24 พ.ย. 2026 หุ้น MTSI เหวี่ยงแรงตามแรงขายกลุ่มชิป AI โดยร่วง 10.8% วันที่ 20 พ.ย., ดีด 18.7% วันที่ 23 พ.ย. และร่วง 13.5% วันที่ 24 พ.ย. ลงใกล้ USD 200 แม้ไม่มีข่าวร้ายเฉพาะบริษัท",
+                            "วันที่ 12 พ.ย. 2026 บริษัทยื่นแบบ 10-K ประจำปี FY2026 ยืนยันรายได้ USD 1,327.6 ล้าน (+37.3% YoY) และพลิกมีกำไรสุทธิ USD 335.3 ล้าน ต่อจากงบ Q4 เมื่อ 5 พ.ย. และเอกสาร Form 4 วันที่ 11 พ.ย. ที่ซีอีโอ Steve Daly ขายหุ้นราว USD 14.69 ล้าน"
                         ],
-               "opportunity":  "ช่องว่างระหว่างพื้นฐานที่เร่งตัวกับราคาหุ้นที่ปรับฐานลงมาถึง 48% น่าจับตาสำหรับนักลงทุนระยะยาวในโครงสร้างพื้นฐาน AI รายได้ Data Center ขึ้นมาคิดเป็น 44% ของยอดขายไตรมาส Q4 แล้ว และผู้บริหารตั้งสมมติฐานการเติบโตของ Data Center ราว 80% ในปี FY2027 พร้อมอัตรากำไรขั้นต้น Q1 ที่ 62%–63% จากการเร่งส่งมอบโมดูล 1.6T, 200G-per-lane photodetectors และความคืบหน้าด้านคุณภาพ CW laser ขณะที่ book-to-bill ไตรมาส Q4 ที่ 1.4:1 และ backlog สูงสุดเป็นประวัติการณ์ช่วยหนุนเป้าหมายรายได้ $2B โดยมีธุรกิจกลาโหม (40.4%) เป็นฐานกำไรที่มั่นคง",
-               "opportunityCheck":  "คะแนนด้านสัดส่วนรายได้ AI ของหน้าเพจดูต่ำเกินไป หลังรายได้ Data Center โต 74% ในปี FY2026 จนมีสัดส่วน 38.4% ของรายได้ทั้งปี และพุ่งถึง 44% ในไตรมาส Q4 พร้อมเป้ารายได้ Data Center โตอีกราว 80% ในปี FY2027 ส่วนคะแนนด้านคอขวดและอำนาจกำหนดราคาก็ดูอนุรักษนิยมไปเล็กน้อยเมื่อเทียบกับอัตรากำไรขั้นต้นปรับปรุงที่ขยายตัวเป็น 61.3% และคาดการณ์ 62%–63% ใน Q1 ขณะที่คะแนนการเติบโตของตลาด ตำแหน่งการแข่งขัน และโอกาสเสริมดูเหมาะสมแล้ว เนื่องจากยังต้องแข่งขันกับผู้ผลิตชิปออปติคัลและ DSP รายใหญ่ รวมถึงพิสูจน์การขยายกำลังผลิต CW laser",
+               "opportunity":  "หากไฮเปอร์สเกลเลอร์เร่งติดตั้งระบบออปติคอล 1.6T และใช้งาน Linear Pluggable Optics (LPO) มากขึ้นในปี 2027 รายได้ดาต้าเซ็นเตอร์ของ MACOM มีโอกาสเติบโตต่อและหนุนอัตรากำไรขั้นต้นปรับปรุงสู่กรอบเป้าหมาย 62–63% นอกจากนี้ การขยายกำลังผลิตเลเซอร์คลื่นต่อเนื่อง (CW laser) สำหรับซิลิคอนโฟโตนิกส์ และดีมานด์ด้านกลาโหมที่โตต่อเนื่อง (+27.8% YoY ใน FY2026) ช่วยกระจายฐานรายได้ ในเชิงเทคนิค หากราคาทะลุโซน USD 256–257 ได้อย่างมั่นคง จะเป็นสัญญาณฟื้นตัวของแนวโน้ม",
+               "opportunityCheck":  "คะแนนโอกาส AI บนหน้าเว็บควรถูกปรับขึ้นในด้านสัดส่วนรายได้ AI และขยับขึ้นเล็กน้อยในด้านคอขวดและอำนาจตั้งราคา เพราะ Data Center ขยับจากราว 30% ใน FY2025 มาเป็น 38.4% ของรายได้ FY2026 (USD 509.7 ล้าน) และแตะราว 44.3% ในไตรมาส 4 เพียงไตรมาสเดียว (USD 188.1 ล้าน) ส่วนอัตรากำไรขั้นต้นปรับปรุง Q4 แตะ 61.3% (คาด 62–63% ใน Q1 FY2027) สะท้อนอำนาจตั้งราคาที่ดีในชิปความเร็ว 200G ต่อเลน แม้ยังมีคู่แข่งรายใหญ่จำกัดความโดดเด่น ด้านหัวข้ออื่นถือว่าเหมาะสมแล้ว",
                "pros":  [
-                            "รายได้ Q4 FY2026 โตแรง 62.7% YoY แตะ $424.8M และ EPS ปรับปรุง $2.09 พร้อมปรับคาดการณ์รายได้ Q1 FY2027 ขึ้นเป็น $450M–$460M",
-                            "รายได้ Data Center พุ่ง 37% QoQ แตะ $188.1M (44% ของรายได้ Q4) และผู้บริหารคาดว่าจะโตอีกราว 80% ในปี FY2027 จากดีมานด์ออปติคัล 1.6T",
-                            "อัตรากำไรขั้นต้นปรับปรุงแตะ 61.3% (คาดการณ์ Q1 ที่ 62%–63%) พร้อมอัตราส่วน book-to-bill ไตรมาส Q4 ที่ 1.4:1 และ backlog สูงสุดเป็นประวัติการณ์",
-                            "กลุ่ม Industrial \u0026 Defense ($536.4M, +27.8% YoY) ช่วยสร้างฐานรายได้ที่มั่นคงนอกเหนือจาก AI จากงบกลาโหมสหรัฐฯ และยุโรป"
+                            "รายได้ Q4 FY2026 พุ่ง 62.7% YoY สู่ USD 424.8 ล้าน โดยกลุ่ม Data Center ทำสถิติสูงสุด USD 188.1 ล้าน (+37% QoQ)",
+                            "เป้าหมาย Q1 FY2027 แข็งแกร่ง คาดรายได้ USD 450–460 ล้าน, อัตรากำไรขั้นต้นปรับปรุง 62–63% และ EPS ปรับปรุง USD 2.21–2.29",
+                            "ปิดปี FY2026 ด้วย Book-to-Bill รายไตรมาส 1.4:1, แบ็กล็อกสูงสุดเป็นประวัติการณ์ และเงินสดพร้อมเงินลงทุนระยะสั้น USD 792.4 ล้าน",
+                            "Piper Sandler เริ่มคำแนะนำ Overweight (15 ธ.ค. 2026) และ Zacks ปรับเป็น Strong Buy (24 ธ.ค. 2026) ตามประมาณการกำไรที่ขยับขึ้น"
                         ],
                "risks":  [
-                             "การชะลอตัวของงบลงทุนโครงสร้างพื้นฐาน AI จาก hyperscalers หรือการปรับลดสต็อกโมดูลออปติคัล 800G/1.6T",
-                             "ความเสี่ยงด้านการผลิตและอัตราของเสีย (yield) ในการขยายกำลังผลิต CW lasers และชิ้นส่วน 200G-per-lane สู่ระดับอุตสาหกรรม",
-                             "การแข่งขันรุนแรงจากผู้ผลิตชิปออปติคัล แอนะล็อก และ DSP รายใหญ่ในสถาปัตยกรรม pluggable และ LPO/NPO",
-                             "แรงกดดันจากการปรับลดค่า P/E ของหุ้นกลุ่มเซมิคอนดักเตอร์ต่อเนื่อง แม้งบรายไตรมาสจะออกมาดีกว่าคาด"
+                             "ความเสี่ยงที่ไฮเปอร์สเกลเลอร์ชะลอหรือเลื่อนงบลงทุน AI กระทบคำสั่งซื้อชิปออปติคอล 800G/1.6T",
+                             "แรงกดดันด้าน Valuation ในหุ้นเซมิคอนดักเตอร์แอนะล็อกและออปติคอลที่มีความผันผวนสูง",
+                             "ความท้าทายด้านกำลังผลิตและผลผลิต (yield) ในการขยายเลเซอร์ InP CW และชิ้นส่วน 200G ต่อเลน",
+                             "การแข่งขันจากผู้ผลิตชิปแอนะล็อก, DSP และชิ้นส่วนออปติคอลขนาดใหญ่กว่า"
                          ],
-               "summary":  "MACOM Technology (MTSI) ปิดที่ $217.40 เมื่อวันที่ 10 ธ.ค. 2026 ลดลง 5.2% ในวันเดียว และต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($418.90) ถึง 48.1% แรงขายเกิดจากการปรับลดมูลค่าหุ้นกลุ่มชิป AI โดยรวมมากกว่าปัญหาพื้นฐาน เพราะเมื่อ 5 พ.ย. 2026 บริษัทเพิ่งประกาศงบ Q4 FY2026 ดีกว่าคาดด้วยรายได้ $424.8M (+62.7% YoY), คาดการณ์รายได้ Q1 FY2027 ที่ $450M–$460M และมี book-to-bill 1.4:1 จากดีมานด์ออปติคัล AI 1.6T แม้กราฟเทคนิคยังเป็นขาลงใต้เส้น EMA หลักทั้งหมด แต่คูเมืองด้านชิปแอนะล็อกและออปติคัลระยะยาวยังคงแข็งแกร่ง",
-               "technical":  "MTSI อยู่ในภาพทางเทคนิคขาลงที่ $217.40 ณ วันที่ 10 ธ.ค. 2026 โดยราคาอยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โพเนนเชียล (EMA — เส้นชี้วัดแนวโน้มราคา) ทั้งสามเส้น ได้แก่ EMA 50 ที่ $241.29, EMA 100 ที่ $257.71 และ EMA 200 ที่ $257.73 โดยเส้นระยะสั้นเรียงตัวอยู่ใต้เส้น 200 วัน สำหรับ Bollinger Bands (20/2 — กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาหลุดต่ำกว่าเส้นกลาง $222.93 กลับลงมาในกรอบล่าง ทำให้มีแนวรับใกล้เคียงที่กรอบล่าง $195.30 และแนวต้านที่ $222.93 กับ $241.29 เมื่อเทียบกับกรอบ 52 สัปดาห์ ($162.94–$418.90) หุ้นปรับฐานลงมา 48.1% จากจุดสูงสุด ด้านโมเมนตัมยังผสมผสาน: RSI 14 (มาตรวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 46.19 โซนกลางค่อนข้างอ่อน ส่วน MACD (12/26/9 — ตัวชี้วัดโมเมนตัมแนวโน้ม) ยังติดลบที่ -4.73 แต่ยืนเหนือเส้น signal ที่ -6.60 (histogram +1.87) บ่งชี้แรงขายเริ่มชะลอก่อนร่วง -5.2% ในวันที่ 10 ธ.ค. ขณะที่ปริมาณซื้อขาย 1.25M หุ้นต่ำกว่าค่าเฉลี่ย 20 วัน (1.43M) ราว 12.7% สะท้อนว่ายังไม่ใช่แรงเทขายตื่นตระหนก"
+               "summary":  "MACOM (MTSI) ปิดที่ USD 245.41 เมื่อ 24 ธ.ค. 2026 (-2.0%) แกว่งออกข้างใกล้ค่าเฉลี่ยระยะสั้นหลังแรงเทขายกลุ่ม AI ช่วงปลาย พ.ย. ด้านพื้นฐานยังแข็งแกร่งมาก โดยรายได้ Q4 FY2026 พุ่ง 62.7% YoY สู่ USD 424.8 ล้าน, Data Center แตะ USD 188.1 ล้าน (+37% QoQ) และคาด Q1 FY2027 ที่ USD 450–460 ล้าน อัตรากำไรขั้นต้น 62–63% ข่าวบวกจาก Piper Sandler และ Zacks สวนทางกับหลายโบรกเกอร์ที่หั่นราคาเป้าหมาย ด้านเทคนิคยังผสมผสาน โมเมนตัมดีขึ้นแต่ติดแนวต้าน USD 256–257",
+               "technical":  "ณ วันที่ 24 ธ.ค. 2026 หุ้น MTSI ปิดที่ USD 245.41 (-2.0%) ด้วยปริมาณซื้อขายบางก่อนวันหยุดเพียง 387,800 หุ้น หรือราว 30% ของค่าเฉลี่ย 20 วัน (1,295,175 หุ้น) จึงยังไม่ใช่แรงขายที่ชัดเจน ข้อมูลราคามี 501 วันทำการ ทำให้เส้นอินดิเคเตอร์ทุกตัวคำนวณได้ครบ โครงสร้างหลักยังต้องระวัง โดยเส้น EMA 50 (ค่าเฉลี่ยราคา 50 วัน) อยู่ที่ USD 244.42 ต่ำกว่า EMA 100 (USD 256.38) และ EMA 200 (USD 256.97) ราคาทรงตัวเหนือแนวรับ EMA 50 เพียงเล็กน้อยและถูกกดใต้แนวต้าน USD 256–257 ด้านโมเมนตัมระยะสั้นเริ่มฟื้นตัว ค่า MACD (12/26/9, เครื่องมือวัดแรงส่งและแนวโน้ม) อยู่ที่ 6.18 เหนือเส้นสัญญาณ 3.48 ทำให้ฮิสโทแกรมเป็นบวก +2.70 ส่วน RSI 14 (มาตรวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป เกิน 70 คือซื้อมากเกินไป) อยู่ที่ระดับกลาง 51.72 ภายในกรอบ Bollinger Bands (20 วัน, ±2SD; USD 203.09–273.54) ราคาอยู่เหนือเส้นกลาง USD 238.31 เล็กน้อย ต่ำกว่าจุดสูงสุด 52 สัปดาห์ (USD 418.90) ราว 41% และสูงกว่าจุดต่ำสุด (USD 163.89) ราว 50%"
            },
     "sources":  [
                     {
-                        "date":  "2026-11-05",
-                        "publisher":  "GlobeNewswire",
-                        "title":  "MACOM Reports Fiscal Fourth Quarter and Fiscal Year 2026 Financial Results",
-                        "url":  "https://www.globenewswire.com/news-release/2026/11/05/3188825/0/en/MACOM-Reports-Fiscal-Fourth-Quarter-and-Fiscal-Year-2026-Financial-Results.html"
-                    },
-                    {
-                        "date":  "2026-11-05",
-                        "publisher":  "The Motley Fool",
-                        "title":  "MACOM (MTSI) Q4 2026 Earnings Call Transcript",
-                        "url":  "https://www.fool.com/earnings/call-transcripts/2026/11/05/macom-mtsi-q4-2026-earnings-call-transcript/"
-                    },
-                    {
                         "date":  "2026-11-12",
-                        "publisher":  "U.S. SEC EDGAR",
-                        "title":  "MACOM Technology Solutions Holdings, Inc. FY2026 Form 10-K \u0026 Filings",
-                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0001493594"
+                        "publisher":  "SEC EDGAR",
+                        "title":  "MACOM Technology Solutions Holdings, Inc. FY2026 Form 10-K (CIK 0001493594)",
+                        "url":  "https://www.sec.gov/edgar/browse/clp?CIK=0001493594"
                     },
                     {
-                        "date":  "2026-11-09",
-                        "publisher":  "Stock Analysis",
-                        "title":  "MACOM Technology Solutions (MTSI) Analyst Ratings \u0026 Price Targets",
+                        "date":  "2026-11-05",
+                        "publisher":  "MACOM Investor Relations",
+                        "title":  "MACOM Reports Fiscal Fourth Quarter and Full Year 2026 Financial Results",
+                        "url":  "https://ir.macom.com/"
+                    },
+                    {
+                        "date":  "2026-12-18",
+                        "publisher":  "StockAnalysis",
+                        "title":  "MACOM Technology Solutions (MTSI) Stock Forecast \u0026 Analyst Ratings",
                         "url":  "https://stockanalysis.com/stocks/mtsi/forecast/"
                     },
                     {
-                        "date":  "2026-11-16",
-                        "publisher":  "GlobeNewswire",
-                        "title":  "MACOM Honored by Massachusetts Legislators as Manufacturer of the Year 2026",
-                        "url":  "https://www.globenewswire.com/news-release/2026/11/16/3390196/0/en/MACOM-Honored-by-Massachusetts-Legislators.html"
+                        "date":  "2026-12-24",
+                        "publisher":  "Zacks Investment Research",
+                        "title":  "MACOM Technology Solutions (MTSI) Quote \u0026 Rank #1 Strong Buy Update",
+                        "url":  "https://www.zacks.com/stock/quote/MTSI"
+                    },
+                    {
+                        "date":  "2026-12-24",
+                        "publisher":  "Nasdaq",
+                        "title":  "MACOM Technology Solutions Holdings, Inc. (MTSI) Market Activity",
+                        "url":  "https://www.nasdaq.com/market-activity/stocks/mtsi"
                     }
                 ],
     "revenueMix":  {
@@ -751,13 +755,13 @@
                                         {
                                             "ai":  "none",
                                             "name":  "Industrial \u0026 Defense",
-                                            "name_th":  "อุตสาหกรรมและการป้องกันประเทศ",
+                                            "name_th":  "อุตสาหกรรมและกลาโหม",
                                             "pct":  40.4
                                         },
                                         {
                                             "ai":  "ai",
                                             "name":  "Data Center",
-                                            "name_th":  "ดาต้าเซ็นเตอร์",
+                                            "name_th":  "ดาต้าเซ็นเตอร์ (AI และออปติคอล)",
                                             "pct":  38.4
                                         },
                                         {
@@ -767,6 +771,6 @@
                                             "pct":  21.2
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/edgar/browse/?CIK=0001493594"
+                       "source":  "https://www.sec.gov/edgar/browse/clp?CIK=0001493594"
                    }
 }

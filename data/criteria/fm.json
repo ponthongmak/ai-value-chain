@@ -1,0 +1,116 @@
+{
+    "sector":  "fm",
+    "name":  "Foundation models",
+    "industries":  "Damodaran US (Jan 2026): Software (System \u0026 Application), 309 firms, and Software (Internet), 29 firms, blended at equal weight to cover both the profitable platform/cloud side and the loss-making, capex-heavy model builders",
+    "provider":  "claude",
+    "model":  "claude-opus-5-5",
+    "account":  "Claude",
+    "generatedAt":  "2026-12-15T14:18:12Z",
+    "durationSec":  91,
+    "costUsd":  0.2685389,
+    "metrics":  {
+                    "g_rev":  {
+                                  "lo":  0.19,
+                                  "hi":  0.29,
+                                  "anchor":  "5-yr revenue CAGR: Software (Internet) 29.18%, Software (System \u0026 Application) 19.56%; equal blend ≈ 24.4% (Damodaran, Jan 2026)",
+                                  "method":  "from-average",
+                                  "why_en":  "The equal blend of the two software groups\u0027 5-year revenue CAGR is about 24%, so the cut-offs are that average ±5 points.",
+                                  "why_th":  "ค่าเฉลี่ยแบบถ่วงน้ำหนักเท่ากันของอัตราเติบโตรายได้ทบต้น 5 ปีของสองกลุ่มซอฟต์แวร์อยู่ราว 24% จึงตั้งเกณฑ์ที่ค่าเฉลี่ยนั้น ±5 จุด",
+                                  "sources":  [
+                                                  {
+                                                      "title":  "Historical Growth Rates in Earnings and Revenues by Industry (US)",
+                                                      "publisher":  "Aswath Damodaran, NYU Stern",
+                                                      "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histgr.html",
+                                                      "date":  "January 2026"
+                                                  }
+                                              ]
+                              },
+                    "g_gp":  {
+                                 "lo":  0.19,
+                                 "hi":  0.29,
+                                 "anchor":  "No published gross-profit growth by industry; used revenue CAGR blend ≈ 24.4% (Damodaran histgr, Jan 2026) as a proxy, since gross margins are fairly stable (62.6%/71.7%)",
+                                 "method":  "none",
+                                 "why_en":  "No trustworthy source publishes industry gross-profit growth, so these cut-offs copy the revenue-growth band and assume stable gross margins.",
+                                 "why_th":  "ไม่มีแหล่งข้อมูลที่เชื่อถือได้ซึ่งเผยแพร่อัตราเติบโตของกำไรขั้นต้นรายอุตสาหกรรม เกณฑ์นี้จึงใช้ช่วงเดียวกับการเติบโตของรายได้ โดยสมมติว่าอัตรากำไรขั้นต้นคงที่",
+                                 "sources":  [
+
+                                             ]
+                             },
+                    "q_gpa":  {
+                                  "lo":  0.15,
+                                  "hi":  0.35,
+                                  "anchor":  "Novy-Marx (2013, JFE) defines GP/A, but its quintile values could not be read from an accessible copy; Damodaran gives no assets-based ratio",
+                                  "method":  "none",
+                                  "why_en":  "Neither source gave a verified gross-profit-to-assets figure for this sector, so the cut-offs are a reasoned judgement for capital-heavy AI platforms whose large compute assets weigh on the ratio.",
+                                  "why_th":  "ไม่พบตัวเลขกำไรขั้นต้นต่อสินทรัพย์ที่ตรวจสอบได้สำหรับกลุ่มนี้ เกณฑ์จึงใช้วิจารณญาณ โดยคำนึงว่าแพลตฟอร์ม AI ใช้เงินทุนสูงและสินทรัพย์ด้านการประมวลผลจำนวนมากกดอัตราส่วนนี้ลง",
+                                  "sources":  [
+
+                                              ]
+                              },
+                    "q_om":  {
+                                 "lo":  0.09,
+                                 "hi":  0.27,
+                                 "anchor":  "Pre-tax unadjusted operating margin: Software (Internet) 3.69%, Software (System \u0026 Application) 32.98%; equal blend ≈ 18.3% (Damodaran, Jan 2026)",
+                                 "method":  "from-average",
+                                 "why_en":  "The blended operating margin is about 18%, so lo is 0.5× and hi is 1.5× that average.",
+                                 "why_th":  "อัตรากำไรจากการดำเนินงานแบบผสมอยู่ราว 18% จึงตั้ง lo ที่ 0.5 เท่าและ hi ที่ 1.5 เท่าของค่าเฉลี่ยนั้น",
+                                 "sources":  [
+                                                 {
+                                                     "title":  "Operating and Net Margins by Industry (US)",
+                                                     "publisher":  "Aswath Damodaran, NYU Stern",
+                                                     "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html",
+                                                     "date":  "January 2026"
+                                                 }
+                                             ]
+                             },
+                    "q_fcfm":  {
+                                   "lo":  0,
+                                   "hi":  0.15,
+                                   "anchor":  "After-tax operating margin minus net capex/sales: Internet 3.57% − 26.01% ≈ −22%; System \u0026 Application 31.17% − 17.82% ≈ +13%; blend ≈ −4% (Damodaran, Jan 2026)",
+                                   "method":  "from-average",
+                                   "why_en":  "The approximate blended free-cash-flow margin is slightly negative, so lo separates cash-burning firms (below 0%) and hi marks the System \u0026 Application level of about 13–15%.",
+                                   "why_th":  "อัตรากระแสเงินสดอิสระแบบผสมโดยประมาณติดลบเล็กน้อย จึงตั้ง lo ที่ 0% เพื่อแยกบริษัทที่เผาเงินสด และตั้ง hi ที่ราว 13–15% ตามระดับของกลุ่ม System \u0026 Application",
+                                   "sources":  [
+                                                   {
+                                                       "title":  "Operating and Net Margins by Industry (US)",
+                                                       "publisher":  "Aswath Damodaran, NYU Stern",
+                                                       "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html",
+                                                       "date":  "January 2026"
+                                                   },
+                                                   {
+                                                       "title":  "Capital Expenditures by Industry (US)",
+                                                       "publisher":  "Aswath Damodaran, NYU Stern",
+                                                       "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/capex.html",
+                                                       "date":  "January 2026"
+                                                   }
+                                               ]
+                               },
+                    "q_roa":  {
+                                  "lo":  0.03,
+                                  "hi":  0.09,
+                                  "anchor":  "Damodaran publishes no ROA by industry; for context, net margin is Internet −0.93% and System \u0026 Application 25.49%, and ROE is −1.47% and 29.62% (Jan 2026)",
+                                  "method":  "none",
+                                  "why_en":  "No trustworthy industry ROA was found, so the cut-offs assume a blended net margin of about 12% times an asset turnover of about 0.5 (ROA ≈ 6%), at 0.5× and 1.5×.",
+                                  "why_th":  "ไม่พบ ROA รายอุตสาหกรรมจากแหล่งที่เชื่อถือได้ เกณฑ์จึงสมมติอัตรากำไรสุทธิแบบผสมราว 12% คูณอัตราการหมุนของสินทรัพย์ราว 0.5 (ROA ≈ 6%) แล้วตั้งที่ 0.5 และ 1.5 เท่า",
+                                  "sources":  [
+
+                                              ]
+                              },
+                    "q_de":  {
+                                 "lo":  0.5,
+                                 "hi":  1.5,
+                                 "anchor":  "Book debt to capital: Software (System \u0026 Application) 34.14% (D/E ≈ 0.52×), Software (Internet) 59.87% (D/E ≈ 1.49×); blend ≈ 1.0× (Damodaran, Jan 2026)",
+                                 "method":  "from-average",
+                                 "why_en":  "Book debt-to-capital converts to D/E of about 0.5× and 1.5× for the two groups, which average about 1.0×, so the cut-offs are 0.5× that blend and 1.5× it.",
+                                 "why_th":  "อัตราส่วนหนี้สินต่อเงินทุนตามบัญชีเมื่อแปลงเป็น D/E ได้ราว 0.5 และ 1.5 เท่าสำหรับสองกลุ่ม ค่าเฉลี่ยจึงราว 1.0 เท่า เกณฑ์ตั้งที่ 0.5 และ 1.5 เท่าของค่าผสมนั้น",
+                                 "sources":  [
+                                                 {
+                                                     "title":  "Debt Fundamentals by Industry (US)",
+                                                     "publisher":  "Aswath Damodaran, NYU Stern",
+                                                     "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html",
+                                                     "date":  "January 2026"
+                                                 }
+                                             ]
+                             }
+                }
+}

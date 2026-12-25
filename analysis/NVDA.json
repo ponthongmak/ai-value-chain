@@ -2,85 +2,47 @@
     "ticker":  "NVDA",
     "name":  "NVIDIA",
     "symbol":  "NASDAQ:NVDA",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T07:08:18Z",
+    "generatedAt":  "2026-12-25T15:18:23Z",
     "costUsd":  null,
+    "durationSec":  80,
+    "tokens":  null,
     "stance":  "bearish",
     "thesis":  "watch",
     "indicators":  {
                        "symbol":  "NASDAQ:NVDA",
                        "yahoo":  "NVDA",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T07:05:22Z",
-                       "price":  125.57,
-                       "open":  130.74,
-                       "high":  132.89,
-                       "low":  125.08,
-                       "volume":  265929300,
-                       "avgVolume20":  365896040,
-                       "changePct":  -5.46,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:17:06Z",
+                       "price":  141.83,
+                       "open":  140.02,
+                       "high":  143.57,
+                       "low":  139.88,
+                       "volume":  116821500,
+                       "avgVolume20":  263208845,
+                       "changePct":  0.72,
                        "historyDays":  501,
-                       "ema50":  174.73,
-                       "ema100":  189.96,
-                       "ema200":  193.54,
+                       "ema50":  161.28,
+                       "ema100":  179.73,
+                       "ema200":  187.73,
                        "bb":  {
-                                  "upper":  172.53,
-                                  "middle":  147.64,
-                                  "lower":  122.75
+                                  "upper":  159.02,
+                                  "middle":  137.58,
+                                  "lower":  116.14
                               },
                        "macd":  {
-                                    "macd":  -15.19,
-                                    "signal":  -14.77,
-                                    "hist":  -0.41
+                                    "macd":  -7.65,
+                                    "signal":  -11.14,
+                                    "hist":  3.48
                                 },
-                       "rsi14":  31.03,
+                       "rsi14":  47.39,
                        "high52w":  243.37,
-                       "low52w":  124.5,
+                       "low52w":  118.25,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         200.04
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         199
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         195.74
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         192.53
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         194.97
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         200.09
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         197.58
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         194.83
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         195.55
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         196.93
-                                     ],
                                      [
                                          "2026-07-08",
                                          204.12
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          125.57
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         127.53
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         123.62
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         119.22
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         123.28
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         137.77
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         141.22
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         141.44
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         134.93
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         140.81
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         141.83
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          206.71,
-                                          206.41,
-                                          205.99,
-                                          205.46,
-                                          205.05,
-                                          204.86,
-                                          204.57,
-                                          204.19,
-                                          203.85,
-                                          203.58,
                                           203.6,
                                           203.57,
                                           203.86,
@@ -642,113 +634,139 @@
                                           180.52,
                                           178.53,
                                           176.74,
-                                          174.73
+                                          174.73,
+                                          172.88,
+                                          170.95,
+                                          168.92,
+                                          167.13,
+                                          165.98,
+                                          165.01,
+                                          164.09,
+                                          162.94,
+                                          162.07,
+                                          161.28
                                       ]
                    },
     "en":  {
-               "caution":  "Governance and regulatory overhangs are no longer theoretical. Withdrawing reliance on PwC\u0027s prior internal-control opinion, facing active SEC, DOJ, and Commerce investigations, and confronting potential Congressional export restrictions introduce open-ended legal, financial, and reputational risks. Separately, Q4 gross margin guidance slipped to 71.0%–72.0%, and financing pauses at debt-funded neocloud partners like Nscale show that parts of the AI infrastructure buildout remain sensitive to credit conditions. Until remediation milestones and regulatory outcomes clarify, volatility is likely to stay elevated.",
+               "caution":  "Governance and regulatory risks are no longer abstract tail scenarios. S\u0026P\u0027s December 22 downgrade to AA- (negative outlook) explicitly flagged internal-control weaknesses, while the Export Controls Modernization Act mandates location tracking and permanently restricts top-tier China sales. Combined with reported discounts for SpaceX and Securities class-action filings, valuation multiples could stay compressed until compliance probes resolve and the new CCO demonstrates independent oversight.",
                "cons":  [
-                            "The December 9 Form 10-Q disclosed material weaknesses in internal financial controls and withdrew reliance on PwC\u0027s prior control audit opinion.",
-                            "SEC, DOJ, and Commerce Department probes into China chip diversion carry a warning of potentially material fines.",
-                            "S\u0026P placed NVIDIA\u0027s AA credit rating on CreditWatch Negative, while Baird downgraded shares to Neutral and major banks cut targets.",
-                            "Q4 gross margin guidance fell to 71.0%–72.0% from 74.8% in Q3 amid compliance costs and softer neocloud financing."
+                            "S\u0026P downgraded NVIDIA\u0027s credit rating from AA to AA- with a negative outlook on December 22, 2026, citing internal-control and governance weaknesses.",
+                            "Congress passed the Export Controls Modernization Act (331-0 in the House on December 21), mandating chip location tracking and strict China export bans.",
+                            "Bank of America cut its target on December 14, flagging governance scrutiny, custom-ASIC competition, and tighter neocloud financing.",
+                            "Heavy SpaceX reliance—reportedly ~$250 billion for 2027 with steep rebates and priority access—highlights rising buyer concentration and pricing pressure.",
+                            "Price remains 24.5% below the EMA 200 ($187.73) with securities class-action filings adding headline risk."
                         ],
-               "fundamental":  "Operationally, NVIDIA\u0027s AI infrastructure moat remains dominant. In FY2026 (ended January 25, 2026), total revenue reached $215.94 billion (+65% YoY), with Data Center accounting for 89.7% ($193.74 billion). Momentum accelerated in Q3 FY2027 (reported November 17, 2026), as revenue climbed 103% YoY to $115.8 billion and Data Center reached $107.6 billion (92.9% of sales) on Blackwell demand and initial Vera Rubin NVL72 shipments. GAAP net income was $65.3 billion, and NVIDIA returned $28.1 billion via buybacks and dividends. Even excluding China Data Center compute revenue, Q4 guidance stands at $130.0 billion. The disconnect with the share price stems from governance failures, internal-control material weaknesses, and export-control enforcement rather than weakening AI chip demand.",
-               "headline":  "Record AI growth collides with governance turmoil and export-control probes",
+               "fundamental":  "Operationally, NVIDIA\u0027s core AI compute engine remains unmatched. On November 17, 2026, it posted Q3 FY2027 revenue of $115.84 billion (+103% YoY) and GAAP EPS of $2.70, with Data Center surging 110% YoY to $107.6 billion (~93% of revenue, up from 89.7% in FY2026\u0027s $215.94 billion total). Blackwell demand and the initial Vera Rubin NVL72 ramp drove 74.8% GAAP gross margin, alongside $130.0 billion Q4 guidance (plus or minus 3%) and $28.1 billion in quarterly shareholder returns. However, FY2026\u0027s China-and-compliance scrutiny culminated in Jensen Huang\u0027s brief November resignation and November 23 reinstatement, a new Chief Compliance Officer role reporting jointly to Huang and the board, and S\u0026P\u0027s December 22 credit-rating cut. The CUDA + NVLink + networking moat remains intact technologically, but governance execution and statutory export controls now weigh heavily on the stock\u0027s multiple.",
+               "headline":  "Strong AI demand collides with governance scrutiny and strict export law",
                "news":  [
-                            "On November 11, 2026, CEO Jensen Huang abruptly resigned over code-of-conduct and conflict-of-interest violations before the board unanimously reinstated him on November 23 under a $1 salary through FY2028 and a $189 million equity forfeiture.",
-                            "On November 17, 2026, NVIDIA reported Q3 FY2027 revenue of $115.8 billion (+103% YoY) and GAAP EPS of $2.70, guiding Q4 revenue to $130.0 billion and announcing initial shipments of its Vera Rubin NVL72 rack platform.",
-                            "On November 30, 2026, NVIDIA unveiled expanded national security and export-compliance programs, including mandatory Fleet Intelligence tracking for non-U.S. neocloud providers to curb illicit chip diversion.",
-                            "On December 3, 2026, Huang testified before the U.S. Senate Banking Committee on China chip smuggling and Megaspeed ties, fueling bipartisan momentum behind stricter export legislation such as the AI Overwatch Act.",
-                            "On December 9, 2026, NVIDIA filed its delayed Q3 Form 10-Q disclosing material weaknesses in internal financial controls, multi-agency SEC/DOJ/Commerce probes, and warning that potential export-control fines could be material; S\u0026P placed its AA rating on CreditWatch Negative."
+                            "On December 22, 2026, S\u0026P Global Ratings downgraded NVIDIA\u0027s long-term credit rating from AA to AA- with a negative outlook, citing material weaknesses in internal controls and executive oversight rather than weak hardware demand.",
+                            "On December 20–21, 2026, Congress passed the bipartisan Export Controls Modernization Act of 2026 (unanimous in the Senate, 331–0 in the House), codifying advanced AI chip bans to China, mandating hardware location-verification, and doubling violation penalties.",
+                            "On December 23, 2026, Forbes and the New York Times reported SpaceX plans to buy roughly $250 billion of NVIDIA AI chips in 2027—receiving major rebates, priority queues, and embedded engineers—sparking a relief rally but raising concentration questions.",
+                            "On December 14, 2026, Bank of America lowered its price target from $280 to $180 while keeping a Buy rating, citing management scrutiny, custom AI chip competition, and tighter neocloud funding; Wells Fargo and Citi also trimmed targets in December.",
+                            "On November 30, 2026, following CEO Jensen Huang\u0027s brief exit and November 23 reinstatement, NVIDIA announced expanded compliance programs including a Chief Compliance Officer role reporting jointly to Huang and the board—a structure that drew governance criticism.",
+                            "On November 17, 2026, NVIDIA reported Q3 FY2027 revenue of $115.84 billion (+103% YoY), Data Center revenue of $107.6 billion (+110% YoY), and guided Q4 FY2027 revenue to $130.0 billion (plus or minus 3%)."
                         ],
-               "opportunity":  "The nearly 50% drawdown to $125.57 has compressed NVIDIA\u0027s valuation while core hyperscaler demand continues to accelerate, evidenced by $130.0 billion Q4 revenue guidance and the Vera Rubin NVL72 rollout. NVIDIA confirmed no historical financial statements were misstated, and its $227.3 billion remaining buyback authorization provides substantial capital-return capacity. For long-term AI infrastructure holders, the key catalyst to watch is whether internal-control remediation and export-compliance upgrades restore institutional confidence without impairing CUDA and rack-scale adoption.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores largely reflect NVIDIA\u0027s unmatched demand, with Data Center revenue reaching $107.6 billion (+110% YoY) in Q3 FY2027 and Vera Rubin NVL72 shipping at scale. However, the bottleneck and pricing power sub-score should move slightly lower: Q4 gross margin guidance eased to 71.0%–72.0%, and mandatory Fleet Intelligence tracking plus stricter U.S. export legislation limit non-U.S. neocloud pricing and reach. Optionality also warrants a modest reduction while governance remediation and federal probes absorb management focus.",
+               "opportunity":  "For long-term AI-infrastructure holders, the disconnect between record fundamentals and depressed sentiment stands out. Q3 FY2027 Data Center sales doubled year over year to $107.6 billion while Q4 guidance of $130.0 billion confirms hyperscaler and sovereign demand remains robust as Vera Rubin NVL72 ramps. Add $227.3 billion remaining in buyback authorization and reported multi-hundred-billion-dollar customer commitments, and the core growth runway persists if NVIDIA remediates internal controls and navigates the new statutory export regime without major disruption.",
+               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores mostly reflect NVIDIA\u0027s operational reality: Data Center now generates nearly 90% of FY2026 revenue (and ~93% in Q3 FY2027), keeping AI exposure, market growth, and market position well supported. However, I would trim bottleneck \u0026 pricing power slightly. The new Export Controls Modernization Act permanently shuts off China growth and adds hardware-tracking compliance costs, while reported SpaceX rebates and discounts—alongside rising custom-ASIC competition cited by Bank of America—show top buyers can negotiate concessions. Optionality also merits modest caution until governance probes and China-access restrictions clear.",
                "pros":  [
-                            "Q3 FY2027 revenue doubled year-over-year to $115.8 billion with $107.6 billion from Data Center (+110% YoY).",
-                            "Q4 FY2027 revenue guidance of $130.0 billion confirms surging demand as Vera Rubin NVL72 racks begin shipping.",
-                            "GAAP net income hit $65.3 billion in Q3 with a 74.8% gross margin and $227.3 billion in remaining buyback authorization.",
-                            "CEO Jensen Huang\u0027s November 23 reinstatement preserves technical continuity while he forfeited $189 million in equity and cut his salary to $1."
+                            "Q3 FY2027 revenue doubled to $115.84 billion (+103% YoY), led by $107.6 billion Data Center sales (+110% YoY) and Vera Rubin NVL72 shipments.",
+                            "Q4 FY2027 revenue guidance of $130.0 billion (±3%) shows AI compute demand remains resilient despite macro and regulatory turbulence.",
+                            "GAAP gross margin held at 74.8% in Q3 FY2027, supporting $28.1 billion in quarterly shareholder returns and $227.3 billion in remaining buyback authorization.",
+                            "Reported SpaceX plans for ~$250 billion in 2027 AI chip orders underscore deep multi-year hyperscale and AI-cloud demand visibility."
                         ],
                "risks":  [
-                             "Material fines, export-license restrictions, or enforcement actions from ongoing SEC, DOJ, and Commerce Department probes.",
-                             "Stricter U.S. export legislation (AI Overwatch Act / Chip Security Act) curbing overseas neocloud and sovereign AI sales.",
-                             "Prolonged internal-control remediation or a credit rating downgrade following S\u0026P\u0027s CreditWatch Negative placement.",
-                             "Gross margin compression below 71% or delayed orders from debt-financed AI data center operators."
+                             "Further credit downgrades or SEC/congressional enforcement actions if ongoing export-control investigations uncover material violations.",
+                             "Revenue disruption or margin drag from implementing mandatory chip location-verification hardware under the Export Controls Modernization Act.",
+                             "Customer concentration and pricing pressure if hyperscalers and major buyers demand rebates similar to those reported for SpaceX.",
+                             "Growing custom-ASIC adoption by cloud titans eroding NVIDIA\u0027s incremental compute share in 2027–2028."
                          ],
-               "summary":  "NVIDIA\u0027s shares have fallen nearly 48% from their $243.37 52-week high to $125.57 as of December 10, 2026, despite explosive business fundamentals. On November 17, 2026, NVIDIA reported Q3 FY2027 revenue of $115.8 billion (+103% YoY) and guided Q4 to $130.0 billion as Vera Rubin NVL72 systems ramp. Yet the stock has been hammered by CEO Jensen Huang\u0027s November 11 resignation and November 23 reinstatement, a December 3 Senate export-control hearing, and a delayed December 9 Form 10-Q disclosing material weaknesses in internal controls and multi-agency federal probes.",
-               "technical":  "As of December 10, 2026, NVIDIA sits in a steep bearish trend at $125.57, down 5.46% on the session and 48.4% below its $243.37 52-week high. Price trades far beneath all three exponential moving averages (EMAs, which track average trend direction), with the EMA 50 ($174.73) below the EMA 100 ($189.96) and EMA 200 ($193.54)—a classic bearish alignment. Momentum remains negative: MACD (12/26/9, a trend-momentum gauge) stands at -15.19 versus its -14.77 signal line, leaving a -0.41 histogram. Meanwhile, RSI 14 (a 0–100 momentum gauge where under 30 is oversold) sits at 31.03, nearing oversold territory. Within the Bollinger Bands (20/2, a volatility channel around the 20-day average), price hugs the lower band ($122.75) just above the $124.50 52-week low, marking immediate support. Resistance lies at the middle band ($147.64), then the upper band ($172.53) and EMA 50 ($174.73). Volume of 265.9 million shares was 27% below the 20-day average of 365.9 million, showing selling persisted without capitulation volume."
+               "summary":  "NVIDIA (NVDA) closed at $141.83 on December 24, 2026—down 41.7% from its $243.37 52-week high—despite doubling Q3 FY2027 revenue to $115.84 billion (+103% YoY). November–December turmoil centered on CEO Jensen Huang\u0027s brief exit and reinstatement, Congress passing the Export Controls Modernization Act (331–0 in the House on December 21), and S\u0026P downgrading NVIDIA to AA- (negative outlook) on December 22 over internal-control weaknesses. Technically, the trend remains bearish below all three EMAs, though momentum is stabilizing above the $137.58 Bollinger middle band. The long-term moat thesis moves to watch.",
+               "technical":  "At $141.83 on December 24, 2026 (up 0.72%), NVDA sits in a clear bearish trend: price trades well below the EMA 50 ($161.28), EMA 100 ($179.73), and EMA 200 ($187.73)—exponential moving averages that track short-, medium-, and long-term trend direction—stacked in bearish order. Price sits 18.8% above its 52-week low ($118.25) and 41.7% below its 52-week high ($243.37). Volatility and short-term positioning show tentative stabilization inside the Bollinger Bands (20/2—a 20-day moving average with upper/lower volatility bands): price holds slightly above the middle band ($137.58), roughly 60% up from the lower band ($116.14), while the upper band ($159.02) and EMA 50 ($161.28) form a dense resistance zone. Momentum echoes base-building: MACD (12/26/9—a trend-momentum crossover gauge) remains deeply negative at -7.65 but sits above its -11.14 signal line, producing a positive +3.48 histogram. RSI 14 (a 0–100 momentum gauge; under 30 is oversold) reads a neutral 47.39. However, volume of 116.8M shares—56% below the 263.2M 20-day average on a holiday-shortened Christmas Eve session—offers weak conviction. Key support sits near $137.58 and $118.25."
            },
     "th":  {
-               "caution":  "ประเด็นธรรมาภิบาลและกฎระเบียบไม่ได้เป็นเพียงความเสี่ยงเชิงทฤษฎีอีกต่อไป การเพิกถอนความน่าเชื่อถือของความเห็นผู้สอบบัญชี PwC ต่อระบบควบคุมภายใน การถูกสอบสวนจาก SEC, DOJ และกระทรวงพาณิชย์ รวมถึงร่างกฎหมายคุมส่งออกชิปของสภาคองเกรส ล้วนสร้างความไม่แน่นอนทั้งด้านกฎหมาย ค่าปรับ และภาพลักษณ์ นอกจากนี้ คาดการณ์อัตรากำไรขั้นต้น Q4 ที่อ่อนลงเหลือ 71.0%–72.0% และการชะลอโครงการของพาร์ตเนอร์ Neocloud ที่พึ่งพาเงินกู้อย่าง Nscale สะท้อนความเปราะบางด้านแหล่งเงินทุน ทำให้ราคามีแนวโน้มผันผวนสูงจนกว่าความชัดเจนจะเกิดขึ้น",
+               "caution":  "ความเสี่ยงด้านธรรมาภิบาลและกฎหมายไม่ได้เป็นแค่ประเด็นสมมติอีกต่อไป การที่ S\u0026P หั่นอันดับเครดิตลงเหลือ AA- (แนวโน้มลบ) เมื่อ 22 ธ.ค. สะท้อนจุดอ่อนด้านการควบคุมภายใน ขณะที่กฎหมาย Export Controls Modernization Act บังคับติดระบบยืนยันตำแหน่งชิปและปิดประตูการขายชิประดับสูงให้จีนอย่างถาวร เมื่อรวมกับข่าวส่วนลดให้ SpaceX และคดีฟ้องร้องแบบกลุ่ม มูลค่าหุ้นจึงอาจถูกกดดันต่อเนื่องจนกว่าการสอบสวนจะคลี่คลาย และตำแหน่ง CCO ใหม่จะพิสูจน์ความเป็นอิสระในการกำกับดูแลได้จริง",
                "cons":  [
-                            "งบ Form 10-Q วันที่ 9 ธ.ค. เปิดเผยจุดอ่อนที่มีนัยสำคัญในระบบควบคุมภายใน และเพิกถอนความเห็นเดิมของ PwC ต่อการควบคุมภายใน",
-                            "การสอบสวนจาก SEC, DOJ และกระทรวงพาณิชย์เรื่องชิปรั่วไหลไปจีน มาพร้อมคำเตือนว่าอาจมีค่าปรับที่มีนัยสำคัญ",
-                            "S\u0026P จับตาอันดับเครดิต AA เชิงลบ (CreditWatch Negative) ขณะที่ Baird ลดคำแนะนำเป็น Neutral และหลายโบรกเกอร์หั่นเป้าราคา",
-                            "คาดการณ์อัตรากำไรขั้นต้น Q4 ลดลงเหลือ 71.0%–72.0% จาก 74.8% ใน Q3 ท่ามกลางต้นทุนด้านกำกับดูแลและแรงกดดันเงินทุนฝั่ง Neocloud"
+                            "S\u0026P Global Ratings ปรับลดอันดับเครดิต NVIDIA จาก AA เหลือ AA- แนวโน้มลบ เมื่อ 22 ธ.ค. 2026 จากจุดอ่อนด้านการควบคุมภายในและธรรมาภิบาล",
+                            "สภาคองเกรสผ่านกฎหมาย Export Controls Modernization Act (สภาผู้แทนฯ เห็นชอบ 331–0 เมื่อ 21 ธ.ค.) บังคับติดระบบระบุตำแหน่งชิปและคุมเข้มการส่งออกจีน",
+                            "Bank of America หั่นเป้าลงเมื่อ 14 ธ.ค. โดยชี้ความกังวลด้านธรรมาภิบาล การแข่งขันจากชิป custom ASIC และสภาพคล่องของ neocloud ที่ตึงตัวขึ้น",
+                            "ข่าวการพึ่งพิง SpaceX สูงถึงราว $250 พันล้านในปี 2027 พร้อมส่วนลดและสิทธิพิเศษ สะท้อนความเสี่ยงลูกค้ากระจุกตัวและแรงกดดันด้านราคา",
+                            "ราคาหุ้นยังอยู่ต่ำกว่า EMA 200 ($187.73) ถึง 24.5% และมีข่าวคดีฟ้องร้องผู้ถือหุ้นแบบกลุ่มคอยกดดันบรรยากาศลงทุน"
                         ],
-               "fundamental":  "ในเชิงธุรกิจ ป้อมปราการด้านโครงสร้างพื้นฐาน AI ของ NVIDIA ยังแข็งแกร่งมาก ปีบัญชี FY2026 (สิ้นสุด 25 ม.ค. 2026) รายได้รวมอยู่ที่ $215.94 พันล้าน (+65% YoY) โดย Data Center คิดเป็น 89.7% ($193.74 พันล้าน) และเร่งตัวต่อใน Q3 FY2027 (ประกาศ 17 พ.ย. 2026) ด้วยรายได้ $115.8 พันล้าน (+103% YoY) และ Data Center แตะ $107.6 พันล้าน (92.9% ของรายได้รวม) จากดีมานด์ Blackwell และการเริ่มส่งมอบ Vera Rubin NVL72 บริษัทมีกำไรสุทธิ GAAP $65.3 พันล้าน และคืนเงินผู้ถือหุ้น $28.1 พันล้าน แม้ไม่นับรายได้คอมพิวต์ Data Center จากจีน บริษัทยังคาดรายได้ Q4 สูงถึง $130.0 พันล้าน สะท้อนว่าราคาหุ้นที่ดิ่งลงเกิดจากปัญหาธรรมาภิบาล การควบคุมภายใน และกฎระเบียบส่งออก มากกว่าดีมานด์ชิป AI ที่อ่อนลง",
-               "headline":  "รายได้ AI โตทุบสถิติ แต่หุ้นร่วงหนักจากวิกฤตธรรมาภิบาลและสอบสวนส่งออก",
+               "fundamental":  "ในเชิงธุรกิจหลัก เครื่องยนต์ AI compute ของ NVIDIA ยังแข็งแกร่งเกินคาด โดยงบ Q3 FY2027 (ประกาศ 17 พ.ย. 2026) ทำรายได้ $115.84 พันล้าน (+103% YoY) และ GAAP EPS $2.70 ขับเคลื่อนด้วยกลุ่ม Data Center ที่โต 110% YoY แตะ $107.6 พันล้าน (คิดเป็นราว 93% ของรายได้ เพิ่มขึ้นจาก 89.7% ของรายได้ FY2026 ที่ $215.94 พันล้าน) แรงส่งจาก Blackwell และเริ่มส่งมอบ Vera Rubin NVL72 ช่วยพยุงอัตรากำไรขั้นต้น GAAP ไว้ที่ 74.8% พร้อมคาดการณ์รายได้ Q4 ที่ $130.0 พันล้าน (±3%) และคืนเงินให้ผู้ถือหุ้น $28.1 พันล้านในไตรมาสเดียว อย่างไรก็ตาม ปมกำกับดูแลและการส่งออกส่งผลให้ Jensen Huang ลาออกช่วงสั้น ๆ ก่อนกลับมาดำรงตำแหน่ง 23 พ.ย. ตั้งตำแหน่ง Chief Compliance Officer แบบรายงานร่วมต่อทั้ง CEO และบอร์ด และถูก S\u0026P ลดอันดับเครดิต 22 ธ.ค. แม้คูเมืองเทคโนโลยี CUDA + NVLink + networking ยังแข็งแกร่ง แต่ความเสี่ยงธรรมาภิบาลและกฎหมายส่งออกกำลังกดดันค่า P/E และความเชื่อมั่นของตลาด",
+               "headline":  "ดีมานด์ AI แกร่งสวนกระแสปมธรรมาภิบาลและกฎหมายส่งออกชิปสหรัฐฯ",
                "news":  [
-                            "วันที่ 11 พ.ย. 2026 ซีอีโอ Jensen Huang ลาออกกะทันหันจากประเด็นฝ่าฝืนจรรยาบรรณและความขัดแย้งทางผลประโยชน์ ก่อนที่บอร์ดจะมีมติเอกฉันท์ให้กลับมารับตำแหน่งในวันที่ 23 พ.ย. โดยรับเงินเดือน $1 ถึงปีบัญชี 2028 และสละสิทธิหุ้นมูลค่าราว $189 ล้าน",
-                            "วันที่ 17 พ.ย. 2026 NVIDIA รายงานงบ Q3 FY2027 รายได้ $115.8 พันล้าน (+103% YoY) กำไรต่อหุ้น GAAP $2.70 พร้อมคาดการณ์รายได้ Q4 ที่ $130.0 พันล้าน และยืนยันการเริ่มส่งมอบระบบแร็ค Vera Rubin NVL72",
-                            "วันที่ 30 พ.ย. 2026 บริษัทประกาศขยายมาตรการความมั่นคงและการคุมส่งออก รวมถึงระบบ Fleet Intelligence สำหรับผู้ให้บริการ Neocloud นอกสหรัฐฯ เพื่อตรวจสอบตำแหน่งและสกัดการลักลอบส่งชิป",
-                            "วันที่ 3 ธ.ค. 2026 Jensen Huang เข้าให้การต่อคณะกรรมาธิการการธนาคารวุฒิสภาสหรัฐฯ กรณีชิปรั่วไหลไปจีนและความเชื่อมโยงกับ Megaspeed ซึ่งยิ่งเร่งแรงหนุนร่างกฎหมายคุมส่งออกที่เข้มงวดขึ้นอย่าง AI Overwatch Act",
-                            "วันที่ 9 ธ.ค. 2026 บริษัทยื่นงบ Form 10-Q ที่ล่าช้า เปิดเผยจุดอ่อนที่มีนัยสำคัญในระบบควบคุมภายในและการสอบสวนจาก SEC/DOJ/กระทรวงพาณิชย์ พร้อมเตือนว่าอาจมีค่าปรับที่มีนัยสำคัญ ส่งผลให้ S\u0026P ขึ้นป้าย CreditWatch Negative ต่ออันดับเครดิต AA"
+                            "เมื่อ 22 ธ.ค. 2026 S\u0026P Global Ratings ปรับลดอันดับเครดิตระยะยาวของ NVIDIA จาก AA เหลือ AA- แนวโน้มลบ โดยอ้างอิงจุดอ่อนด้านการควบคุมภายในและการกำกับดูแลผู้บริหาร แม้พื้นฐานธุรกิจและการเงินยังแข็งแกร่งมาก",
+                            "เมื่อ 20–21 ธ.ค. 2026 สภาคองเกรสผ่านกฎหมาย Export Controls Modernization Act of 2026 (วุฒิสภาเอกฉันท์, สภาผู้แทนฯ 331–0) ยกระดับการห้ามส่งออกชิป AI ขั้นสูงไปจีนเป็นกฎหมายถาวร บังคับมีระบบยืนยันตำแหน่งชิป และเพิ่มโทษปรับเป็นสองเท่า",
+                            "เมื่อ 23 ธ.ค. 2026 Forbes และ New York Times รายงานว่า SpaceX มีแผนซื้อชิป AI จาก NVIDIA ราว $250 พันล้านในปี 2027 พร้อมรับส่วนลด สิทธิพิเศษในการส่งมอบ และทีมวิศวกรประจำศูนย์ข้อมูล หนุนแรงซื้อระยะสั้นแต่เพิ่มคำถามเรื่องการพึ่งพิงลูกค้ารายใหญ่",
+                            "เมื่อ 14 ธ.ค. 2026 Bank of America ปรับลดเป้าหมายราคาจาก $280 เหลือ $180 โดยคงคำแนะนำ Buy ท่ามกลางแรงกดดันด้านธรรมาภิบาล การแข่งขันจากชิป custom ASIC และภาวะเงินทุน neocloud ตึงตัว เช่นเดียวกับ Wells Fargo และ Citi ที่หั่นเป้าลงในเดือนเดียวกัน",
+                            "เมื่อ 30 พ.ย. 2026 หลัง Jensen Huang กลับมารับตำแหน่ง CEO เมื่อ 23 พ.ย. NVIDIA ประกาศขยายแผนกำกับดูแลและตั้งตำแหน่ง Chief Compliance Officer ที่รายงานร่วมต่อทั้ง Huang และบอร์ด ซึ่งจุดกระแสวิจารณ์เรื่องความเป็นอิสระ",
+                            "เมื่อ 17 พ.ย. 2026 NVIDIA รายงานงบ Q3 FY2027 รายได้ $115.84 พันล้าน (+103% YoY) จาก Data Center $107.6 พันล้าน (+110% YoY) พร้อมคาดการณ์รายได้ Q4 FY2027 ที่ $130.0 พันล้าน (±3%)"
                         ],
-               "opportunity":  "การปรับฐานเกือบ 50% ลงมาที่ $125.57 ทำให้มูลค่าหุ้นลดลงมาก สวนทางกับดีมานด์จากลูกค้ารายใหญ่ (Hyperscaler) ที่ยังเร่งตัว สะท้อนจากคาดการณ์รายได้ Q4 ที่ $130.0 พันล้านและการเริ่มส่งมอบ Vera Rubin NVL72 ทั้งนี้ บริษัทยืนยันว่าไม่มีการตกแต่งหรือแก้ไขตัวเลขงบการเงินย้อนหลัง และยังมีวงเงินซื้อหุ้นคืนคงเหลือถึง $227.3 พันล้าน สำหรับนักลงทุนระยะยาวในโครงสร้างพื้นฐาน AI จุดติดตามสำคัญคือความคืบหน้าในการแก้ระบบควบคุมภายในและมาตรการคุมส่งออกว่าจะฟื้นความเชื่อมั่นสถาบันได้โดยไม่กระทบระบบนิเวศ CUDA หรือไม่",
-               "opportunityCheck":  "คะแนนโอกาสด้าน AI บนหน้าเพจส่วนใหญ่ยังสะท้อนความเป็นผู้นำได้เหมาะสม เพราะรายได้ Data Center ไตรมาส Q3 FY2027 พุ่งถึง $107.6 พันล้าน (+110% YoY) และ Vera Rubin NVL72 เริ่มส่งมอบแล้ว อย่างไรก็ตาม คะแนนด้านคอขวดและอำนาจตั้งราคาควรถูกปรับลดลงเล็กน้อย จากคาดการณ์อัตรากำไรขั้นต้น Q4 ที่ลดลงเหลือ 71.0%–72.0% รวมถึงข้อจำกัดจากระบบติดตาม Fleet Intelligence และกฎหมายคุมส่งออกสหรัฐฯ ส่วนคะแนนด้านทางเลือกเติบโตใหม่ (Optionality) ควรปรับลดลงเล็กน้อยเช่นกัน ขณะที่ผู้บริหารต้องทุ่มเวลาแก้ไขระบบควบคุมภายในและรับมือการสอบสวนจากภาครัฐ",
+               "opportunity":  "สำหรับนักลงทุนระยะยาวในโครงสร้างพื้นฐาน AI ช่องว่างระหว่างผลประกอบการระดับสถิติกับราคาหุ้นที่ถูกกดดันถือว่าน่าจับตา รายได้ Data Center ไตรมาส Q3 FY2027 โตเท่าตัวเป็น $107.6 พันล้าน และเป้า Q4 ที่ $130.0 พันล้านยืนยันว่าความต้องการจาก hyperscaler และ AI cloud ยังแรงต่อเนื่องในช่วงที่ Vera Rubin NVL72 เริ่มส่งมอบ บวกกับวงเงินซื้อหุ้นคืนคงเหลือ $227.3 พันล้านและข่าวคำสั่งซื้อขนาดใหญ่ การเติบโตหลักจึงยังมีโอกาสไปต่อได้หากบริษัทแก้ไขจุดอ่อนด้านการควบคุมภายในและปรับตัวเข้ากับกฎหมายส่งออกใหม่ได้ราบรื่น",
+               "opportunityCheck":  "คะแนนโอกาส AI บนหน้าเว็บส่วนใหญ่สะท้อนความจริงเชิงธุรกิจได้ดี รายได้ Data Center แตะเกือบ 90% ใน FY2026 (และราว 93% ใน Q3 FY2027) ทำให้ด้านสัดส่วนรายได้ การเติบโตของตลาด และตำแหน่งทางการตลาดยังมีน้ำหนักรองรับ แต่ควรถอยคะแนนด้านคอขวดและอำนาจตั้งราคาลงเล็กน้อย เพราะกฎหมาย Export Controls Modernization Act ปิดทางตลาดจีนและเพิ่มต้นทุนระบบติดตามตำแหน่งชิป ขณะที่ข่าวส่วนลดให้ SpaceX รวมถึงการแข่งขันจากชิป custom ASIC สะท้อนว่าลูกค้ารายใหญ่มีอำนาจต่อรองสูงขึ้น ส่วนด้าน optionality ควรระมัดระวังขึ้นจนกว่าปมสอบสวนและข้อจำกัดส่งออกจะชัดเจน",
                "pros":  [
-                            "รายได้ Q3 FY2027 พุ่งเท่าตัวเป็น $115.8 พันล้าน โดยรายได้ Data Center แตะ $107.6 พันล้าน (+110% YoY)",
-                            "คาดการณ์รายได้ Q4 FY2027 ที่ $130.0 พันล้าน ยืนยันดีมานด์แกร่งขณะที่แร็ค Vera Rubin NVL72 เริ่มส่งมอบแล้ว",
-                            "กำไรสุทธิ GAAP ไตรมาส Q3 สูงถึง $65.3 พันล้าน อัตรากำไรขั้นต้น 74.8% และเหลือวงเงินซื้อหุ้นคืนถึง $227.3 พันล้าน",
-                            "การที่บอร์ดดึง Jensen Huang กลับมาเป็นซีอีโอเมื่อ 23 พ.ย. ช่วยรักษาความต่อเนื่องทางเทคนิค โดยเจ้าตัวยอมสละหุ้น $189 ล้านและลดเงินเดือนเหลือ $1"
+                            "รายได้ Q3 FY2027 โตเท่าตัวแตะ $115.84 พันล้าน (+103% YoY) นำโดย Data Center $107.6 พันล้าน (+110% YoY) และการเริ่มส่งมอบ Vera Rubin NVL72",
+                            "คาดการณ์รายได้ Q4 FY2027 ที่ $130.0 พันล้าน (±3%) สะท้อนความต้องการประมวลผล AI ที่ยังแข็งแกร่งแม้อยู่ท่ามกลางมรสุมกฎหมายและเศรษฐกิจ",
+                            "อัตรากำไรขั้นต้น GAAP Q3 FY2027 ยังสูงถึง 74.8% หนุนการคืนเงินให้ผู้ถือหุ้น $28.1 พันล้านในไตรมาสเดียว และมีวงเงินซื้อหุ้นคืนคงเหลือ $227.3 พันล้าน",
+                            "ข่าวแผนซื้อชิปมูลค่าราว $250 พันล้านในปี 2027 ของ SpaceX ตอกย้ำความต้องการระดับหลายแสนล้านดอลลาร์จากกลุ่ม AI cloud และ hyperscaler"
                         ],
                "risks":  [
-                             "ความเสี่ยงค่าปรับที่มีนัยสำคัญหรือมาตรการลงโทษจากการสอบสวนของ SEC, DOJ และกระทรวงพาณิชย์สหรัฐฯ",
-                             "ร่างกฎหมายคุมส่งออกชิปที่เข้มงวดขึ้น (AI Overwatch Act / Chip Security Act) ซึ่งอาจจำกัดยอดขายให้ Neocloud และ Sovereign AI นอกสหรัฐฯ",
-                             "การแก้ไขระบบควบคุมภายในที่ยืดเยื้อ หรือการถูกปรับลดอันดับเครดิตหลัง S\u0026P ขึ้นป้าย CreditWatch Negative",
-                             "อัตรากำไรขั้นต้นที่อาจหดตัวต่ำกว่า 71% หรือการชะลอคำสั่งซื้อจากผู้ให้บริการดาต้าเซ็นเตอร์ AI ที่พึ่งพาเงินกู้"
+                             "ความเสี่ยงถูกปรับลดอันดับเครดิตเพิ่มหรือถูก SEC/คองเกรสลงโทษ หากผลสอบสวนการส่งออกพบการละเมิดที่มีนัยสำคัญ",
+                             "ต้นทุนและผลกระทบต่อรายได้จากการต้องติดตั้งระบบยืนยันตำแหน่งชิปตามกฎหมาย Export Controls Modernization Act",
+                             "การกระจุกตัวของลูกค้าและแรงกดดันต่อมาร์จิน หากลูกค้ารายใหญ่อื่นเรียกร้องส่วนลดและสิทธิพิเศษเช่นเดียวกับ SpaceX",
+                             "การเติบโตของชิป custom ASIC จากผู้ให้บริการคลาวด์ยักษ์ใหญ่ที่อาจแย่งส่วนแบ่งการประมวลผล AI ในปี 2027–2028"
                          ],
-               "summary":  "หุ้น NVIDIA ร่วงลงเกือบ 48% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $243.37 มาปิดที่ $125.57 ณ วันที่ 10 ธ.ค. 2026 แม้พื้นฐานธุรกิจยังเติบโตแรง โดยเมื่อ 17 พ.ย. 2026 บริษัทรายงานรายได้ Q3 FY2027 ที่ $115.8 พันล้าน (+103% YoY) และคาดรายได้ Q4 แตะ $130.0 พันล้านตามการเริ่มส่งมอบ Vera Rubin NVL72 ทว่าหุ้นถูกกดดันหนักจากการลาออกเมื่อ 11 พ.ย. และกลับมาดำรงตำแหน่งในวันที่ 23 พ.ย. ของซีอีโอ Jensen Huang การให้การต่อวุฒิสภาวันที่ 3 ธ.ค. และงบ 10-Q วันที่ 9 ธ.ค. ที่เผยจุดอ่อนการควบคุมภายในและการสอบสวนจากหลายหน่วยงานสหรัฐฯ",
-               "technical":  "ณ วันที่ 10 ธ.ค. 2026 หุ้น NVDA อยู่ในแนวโน้มขาลงชัดเจนที่ $125.57 (-5.46% ในวันเดียว) และต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($243.37) ถึง 48.4% ราคาอยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA ซึ่งเป็นเส้นวัดทิศทางแนวโน้ม) ทั้ง 3 เส้น โดย EMA 50 ($174.73) อยู่ต่ำกว่า EMA 100 ($189.96) และ EMA 200 ($193.54) สะท้อนโครงสร้างขาลงเต็มตัว ด้านโมเมนตัมยังเป็นลบ โดย MACD (12/26/9 ตัวชี้วัดแรงส่งของแนวโน้ม) อยู่ที่ -15.19 ต่ำกว่าเส้น Signal (-14.77) และมี Histogram -0.41 ขณะที่ RSI 14 (มาตรวัดโมเมนตัม 0–100 ต่ำกว่า 30 คือเขตขายมากเกินไป) อยู่ที่ 31.03 จ่อเข้าเขต Oversold ส่วนกรอบความผันผวน Bollinger Bands (20/2) ราคาเกาะขอบล่าง ($122.75) เหนือจุดต่ำสุด 52 สัปดาห์ ($124.50) เล็กน้อย จึงเป็นโซนแนวรับสำคัญ โดยมีแนวต้านแรกที่เส้นกลาง ($147.64) ถัดไปคือขอบบน ($172.53) และ EMA 50 ($174.73) ปริมาณซื้อขาย 265.9 ล้านหุ้น ต่ำกว่าค่าเฉลี่ย 20 วัน (365.9 ล้านหุ้น) ราว 27% บ่งชี้ว่าแรงขายยังกดดันต่อเนื่องแต่ไม่ใช่ระดับตื่นตระหนกสูงสุด"
+               "summary":  "NVIDIA (NVDA) ปิดที่ $141.83 เมื่อ 24 ธ.ค. 2026 ปรับลง 41.7% จากจุดสูงสุด 52 สัปดาห์ที่ $243.37 แม้งบ Q3 FY2027 จะโตเท่าตัวแตะ $115.84 พันล้าน (+103% YoY) แรงกดดันหลักมาจากปม Jensen Huang ลาออกช่วงสั้น ๆ ก่อนกลับมา 23 พ.ย., กฎหมาย Export Controls Modernization Act ที่ผ่านสภาผู้แทนฯ 331–0 เมื่อ 21 ธ.ค. และ S\u0026P ลดอันดับเครดิตเหลือ AA- (แนวโน้มลบ) เมื่อ 22 ธ.ค. จากจุดอ่อนการควบคุมภายใน ทางเทคนิคยังเป็นขาลงใต้เส้น EMA ทั้งสามเส้น แม้โมเมนตัมระยะสั้นเริ่มทรงตัวเหนือเส้นกลาง Bollinger Band ที่ $137.58 มุมมองคูเมืองระยะยาวจึงปรับเป็น watch",
+               "technical":  "ราคาปิด $141.83 เมื่อ 24 ธ.ค. 2026 (+0.72%) ยังอยู่ในแนวโน้มขาลงชัดเจน โดยอยู่ต่ำกว่าเส้น EMA 50 ($161.28), EMA 100 ($179.73) และ EMA 200 ($187.73) — ค่าเฉลี่ยเคลื่อนที่ระยะสั้น กลาง และยาว — ซึ่งเรียงตัวแบบขาลงครบทั้งสามเส้น ราคาอยู่เหนือจุดต่ำสุด 52 สัปดาห์ ($118.25) ราว 18.8% ของกรอบ และต่ำกว่าจุดสูงสุด ($243.37) ถึง 41.7% ด้านความผันผวนใน Bollinger Bands (20/2 — กรอบค่าเฉลี่ย 20 วันและส่วนเบี่ยงเบนมาตรฐาน) ราคาทรงตัวเหนือเส้นกลาง ($137.58) เล็กน้อยหรือราว 60% จากขอบล่าง ($116.14) ขณะที่ขอบบน ($159.02) และ EMA 50 ($161.28) รวมตัวเป็นโซนแนวต้านสำคัญ ด้านโมเมนตัม MACD (12/26/9 — ตัวชี้วัดการตัดกันของแนวโน้มและแรงส่ง) ยังติดลบหนักที่ -7.65 แต่อยู่เหนือเส้น signal (-11.14) ทำให้ histogram เป็นบวก +3.48 สะท้อนแรงขายที่เริ่มแผ่ว ส่วน RSI 14 (ดัชนีแรงแกว่ง 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 47.39 ในโซนกลาง อย่างไรก็ดี ปริมาณซื้อขายที่ 116.8 ล้านหุ้น ต่ำกว่าค่าเฉลี่ย 20 วัน (263.2 ล้านหุ้น) ถึง 56% ในวันทำการสั้นก่อนคริสต์มาส ทำให้การดีดตัวขาดแรงยืนยัน แนวรับสำคัญอยู่ที่ $137.58 และ $118.25"
            },
     "sources":  [
                     {
                         "date":  "2026-11-17",
-                        "publisher":  "NVIDIA Newsroom",
+                        "publisher":  "NVIDIA Investor Relations",
                         "title":  "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
-                        "url":  "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"
+                        "url":  "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
                     },
                     {
                         "date":  "2026-11-23",
-                        "publisher":  "NVIDIA Newsroom",
+                        "publisher":  "NVIDIA Investor Relations",
                         "title":  "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
-                        "url":  "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+                        "url":  "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/default.aspx"
                     },
                     {
                         "date":  "2026-11-30",
-                        "publisher":  "NVIDIA Newsroom",
+                        "publisher":  "NVIDIA Investor Relations",
                         "title":  "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
-                        "url":  "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+                        "url":  "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Expanded-National-Security-and-Export-Controls-Compliance-Programs/default.aspx"
                     },
                     {
-                        "date":  "2026-12-03",
-                        "publisher":  "U.S. Senate Committee on Banking, Housing, and Urban Affairs",
-                        "title":  "Protecting America\u0027s AI Advantage: Oversight of U.S. Export Controls",
-                        "url":  "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+                        "date":  "2026-12-22",
+                        "publisher":  "S\u0026P Global Ratings",
+                        "title":  "NVIDIA Corp. Downgraded To \u0027AA-\u0027 On Governance And Internal Control Risks; Outlook Negative",
+                        "url":  "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3472778"
                     },
                     {
-                        "date":  "2026-12-09",
-                        "publisher":  "Morningstar",
-                        "title":  "Nvidia 10-Q Filing Overcomes One of Many Steps Needed to Resolve Company\u0027s Turmoil",
-                        "url":  "https://www.morningstar.com/stocks/nvidia-10-q-filing-overcomes-one-many-steps-needed-resolve-companys-turmoil"
+                        "date":  "2026-12-21",
+                        "publisher":  "PBS News",
+                        "title":  "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+                        "url":  "https://www.pbs.org/newshour/politics/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations"
+                    },
+                    {
+                        "date":  "2026-12-21",
+                        "publisher":  "Baker McKenzie",
+                        "title":  "The Export Controls Modernization Act Passes Congress: Tighter AI Chip Controls, Chip Security Requirements, and More",
+                        "url":  "https://sanctionsnews.bakermckenzie.com/the-export-controls-modernization-act-passes-congress-tighter-ai-chip-controls-chip-security-requirements-and-more/"
+                    },
+                    {
+                        "date":  "2026-12-23",
+                        "publisher":  "Forbes",
+                        "title":  "SpaceX\u0027s Reported $250 Billion Nvidia Chip-Buying Plan Includes Discounts And Priority Access",
+                        "url":  "https://www.forbes.com/sites/maryroeloffs/2026/12/23/spacexs-reported-250-billion-nvidia-chip-buying-plan-includes-discounts-and-priority-access/"
                     },
                     {
                         "date":  "2026-02-25",
-                        "publisher":  "U.S. SEC EDGAR",
-                        "title":  "NVIDIA Corporation Form 10-K (FY2026) and Form 10-Q Filings (CIK 0001045810)",
-                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0001045810"
+                        "publisher":  "NVIDIA Investor Relations",
+                        "title":  "NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2026",
+                        "url":  "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Fourth-Quarter-and-Fiscal-2026/default.aspx"
                     }
                 ],
     "revenueMix":  {
@@ -763,22 +781,28 @@
                                         {
                                             "ai":  "none",
                                             "name":  "Gaming",
-                                            "name_th":  "เกมมิ่ง (Gaming)",
+                                            "name_th":  "เกมมิง (Gaming)",
                                             "pct":  7.4
                                         },
                                         {
-                                            "ai":  "partly",
+                                            "ai":  "none",
                                             "name":  "Professional Visualization",
-                                            "name_th":  "เวิร์กสเตชันและภาพระดับมืออาชีพ",
+                                            "name_th":  "กราฟิกและเวิร์กสเตชันระดับมืออาชีพ",
                                             "pct":  1.5
                                         },
                                         {
                                             "ai":  "partly",
-                                            "name":  "Automotive \u0026 Other",
-                                            "name_th":  "ยานยนต์และอื่นๆ",
-                                            "pct":  1.4
+                                            "name":  "Automotive",
+                                            "name_th":  "ยานยนต์และ AI เชิงกายภาพ",
+                                            "pct":  1.1
+                                        },
+                                        {
+                                            "ai":  "none",
+                                            "name":  "OEM and Other",
+                                            "name_th":  "OEM และอื่น ๆ",
+                                            "pct":  0.3
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/edgar/browse/?CIK=0001045810"
+                       "source":  "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Fourth-Quarter-and-Fiscal-2026/default.aspx"
                    }
 }

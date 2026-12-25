@@ -2,85 +2,47 @@
     "ticker":  "HPE",
     "name":  "Hewlett Packard Enterprise",
     "symbol":  "NYSE:HPE",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:05:06Z",
+    "generatedAt":  "2026-12-25T15:30:17Z",
     "costUsd":  null,
-    "stance":  "bearish",
-    "thesis":  "watch",
+    "durationSec":  74,
+    "tokens":  null,
+    "stance":  "neutral",
+    "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NYSE:HPE",
                        "yahoo":  "HPE",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:02:23Z",
-                       "price":  43.76,
-                       "open":  46.27,
-                       "high":  47.65,
-                       "low":  43.63,
-                       "volume":  14666500,
-                       "avgVolume20":  20333800,
-                       "changePct":  -7.19,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:29:07Z",
+                       "price":  50.92,
+                       "open":  50.17,
+                       "high":  51.34,
+                       "low":  49.85,
+                       "volume":  9055100,
+                       "avgVolume20":  18347985,
+                       "changePct":  1.94,
                        "historyDays":  501,
-                       "ema50":  50.21,
-                       "ema100":  50.51,
-                       "ema200":  45.41,
+                       "ema50":  49.07,
+                       "ema100":  49.8,
+                       "ema200":  45.49,
                        "bb":  {
-                                  "upper":  50.66,
-                                  "middle":  45.44,
-                                  "lower":  40.22
+                                  "upper":  51.26,
+                                  "middle":  46.02,
+                                  "lower":  40.78
                               },
                        "macd":  {
-                                    "macd":  -1.75,
-                                    "signal":  -2.36,
-                                    "hist":  0.61
+                                    "macd":  0.17,
+                                    "signal":  -0.89,
+                                    "hist":  1.06
                                 },
-                       "rsi14":  43.44,
+                       "rsi14":  58.43,
                        "high52w":  73.56,
                        "low52w":  19.84,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         48.92
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         48.75
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         46.72
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         43.71
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         44.41
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         45.11
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         43.95
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         41.23
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         43.15
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         43.47
-                                     ],
                                      [
                                          "2026-07-08",
                                          44.67
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          43.76
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         42.14
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         41.45
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         42.64
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         44.36
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         47.15
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         48.32
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         48.46
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         48.53
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         49.95
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         50.92
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          39.03,
-                                          39.41,
-                                          39.7,
-                                          39.86,
-                                          40.03,
-                                          40.23,
-                                          40.38,
-                                          40.41,
-                                          40.52,
-                                          40.64,
                                           40.79,
                                           41.12,
                                           41.41,
@@ -642,105 +634,117 @@
                                           50.75,
                                           50.61,
                                           50.47,
-                                          50.21
+                                          50.21,
+                                          49.89,
+                                          49.56,
+                                          49.29,
+                                          49.1,
+                                          49.02,
+                                          48.99,
+                                          48.97,
+                                          48.95,
+                                          48.99,
+                                          49.07
                                       ]
                    },
     "en":  {
-               "caution":  "The main watchpoint is profitability versus growth. Management flagged on November 23 that gross margins will moderate in the second half of FY2027 as lower-margin AI servers expand in the mix and memory and NAND shortages keep component costs elevated. Until HPE proves that high-margin Networking and AIOps software can offset hardware cost inflation, rebounds toward $45.41–$50.21 resistance may face steady selling pressure.",
+               "caution":  "HPE is rebounding into a crowded resistance zone near the upper Bollinger Band ($51.26) and EMA 100 ($49.80) on thin pre-holiday volume (9.06M vs 18.35M average). Fundamental risks also deserve patience: sequential gross margin slipped 210 bps in Q4 FY2026 as AI server shipments ramped, and management warned memory and NAND supply will stay tight through at least late calendar 2028. Investors watching for conviction should look for a high-volume hold above $51.26 and proof that margin mix holds up in Q1 FY2027.",
                "cons":  [
-                            "CFO Marie Myers warned on November 23 that gross margins will moderate in 2H FY2027 as AI server mix rises and input costs outpace pricing.",
-                            "Q4 FY2026 non-GAAP gross margin fell 220 basis points sequentially to 38.2% amid ongoing memory and NAND supply constraints.",
-                            "Morgan Stanley trimmed its price target from $64 to $56 on December 7 (keeping Overweight), reflecting caution on near-term hardware margins.",
-                            "Technicals broke down on December 10 as a 7.19% drop pushed HPE below its 200-day EMA ($45.41) and 40.5% off its $73.56 52-week high."
+                            "Q4 FY2026 GAAP gross margin dipped 210 bps sequentially to 38.0% due to a heavier mix of lower-margin AI servers.",
+                            "Management warned that memory, NAND, and key component shortages could persist through at least late calendar 2028.",
+                            "The stock remains 30.8% below its 52-week high ($73.56), with EMA 50 ($49.07) still below EMA 100 ($49.80).",
+                            "Morgan Stanley cut its price target from $64 to $56 on Dec 2, 2026, while keeping an Overweight rating alongside target trims at Barclays and Piper Sandler."
                         ],
-               "fundamental":  "HPE’s FY2026 results (ended October 31, 2026) show a business scaling rapidly across the AI infrastructure stack. Full-year revenue rose 36.3% to $46.74 billion, led by Server revenue of $25.24 billion (+40.5%) and Networking revenue of $11.35 billion (+73.6% with a full year of Juniper Networks). In Q4, revenue jumped 50% year-over-year to $14.5 billion, non-GAAP EPS beat at $1.43, and Networking delivered a healthy 22.1% operating margin. Management raised FY2027 guidance to 27%–35% revenue growth ($59.4–$63.1 billion), $5.05–$5.35 non-GAAP EPS, and at least $5.5 billion in free cash flow, alongside a $5 billion buyback expansion and 19% dividend hike to $0.17. Still, Q4 non-GAAP gross margin dipped 220 basis points sequentially to 38.2%, highlighting AI server margin dilution.",
-               "headline":  "HPE’s AI Growth Surges, Yet Margin Fears Break Technical Support",
+               "fundamental":  "HPE\u0027s long-term moat rests on deep enterprise relationships and combined server-plus-networking scale, both strengthened in FY2026. Effective Q1 FY2026, HPE merged Server, Hybrid Cloud, and Financial Services into a single Cloud \u0026 AI segment ($34.3B full-year revenue) alongside Networking ($11.3B, boosted 73.6% by Juniper Networks). Total FY2026 revenue jumped 36.3% YoY to $46.74B, while full-year free cash flow expanded sharply to $4.50B from $986M in FY2025. Crucially, the company is executing beyond pure GPU box-building: Juniper\u0027s QFX5252 switch anchors the AMD Helios rack design, and the $1.2B Vultr order validates HPE as a multi-vendor AI rack integrator. With Q4 AI orders of $5.7B and FY2027 non-GAAP EPS guided to $5.05–$5.35, the moat thesis remains intact, though hardware component inflation and server mix continue to test margins.",
+               "headline":  "Record AI orders lift HPE, but resistance and margin mix temper breakout",
                "news":  [
-                            "On November 23, 2026, HPE reported Q4 FY2026 revenue of $14.5 billion (+50% YoY) and non-GAAP EPS of $1.43, raised FY2027 revenue growth guidance to 27%–35%, increased its dividend 19% to $0.17, and added $5 billion to its share buyback authorization.",
-                            "On November 24, 2026, HPE shares plunged about 16.3% after CFO Marie Myers warned that second-half FY2027 gross margins will moderate due to a higher mix of lower-margin AI servers and rising component costs.",
-                            "On December 2–3, 2026, at HPE Discover Barcelona, HPE unveiled the Marvis Agentic Harness, the CX7300 agentic access switch, and integrated Juniper SRX security features to expand higher-margin autonomous networking.",
-                            "On December 7, 2026, Morgan Stanley lowered its price target on HPE from $64 to $56 while maintaining an Overweight rating, and shares fell another 7.19% on December 10 alongside routine executive Form 4 RSU vesting and tax-withholding filings."
+                            "Nov 23, 2026 (Q4 \u0026 FY2026 earnings): HPE reported record Q4 revenue of $14.5B (+50% YoY) and FY2026 revenue of $46.74B (+36.3% YoY), with non-GAAP EPS of $1.43 in Q4 and $3.97 for the full year. It booked $5.7B in Q4 AI orders, ended FY2026 with $10.5B in combined AI Systems and Networks for AI backlog, and guided FY2027 revenue to $59.4B–$63.1B with free cash flow of at least $5.5B.",
+                            "Nov 23, 2026 (Capital return): Alongside earnings, HPE\u0027s board declared a $0.17 quarterly dividend (payable Jan 8, 2027) and added $5B to its share buyback authorization, bringing total capacity to roughly $7.3B with a target to return at least 75% of FY2027 free cash flow.",
+                            "Dec 2, 2026 (HPE Discover Barcelona \u0026 AMD partnership): HPE and AMD expanded their rack-scale partnership, positioning HPE to ship AMD Helios AI racks alongside the new AMD Helion Agentic AI Rack and ProLiant Gen13 servers with 6th Gen EPYC CPUs. HPE also unveiled Project Andiamo (rolling out Q1 2027) to orchestrate mixed AMD and Nvidia GPU fleets, plus validated HPE Juniper QFX5252 networking for Helios.",
+                            "Dec 2, 2026 (Analyst updates): Morgan Stanley lowered its price target from $64 to $56 while maintaining an Overweight rating; earlier in late November, Truist held Buy at $66 while Barclays ($51) and Piper Sandler ($54) trimmed targets amid valuation digestion and tight component supply."
                         ],
-               "opportunity":  "For long-term AI infrastructure investors, HPE offers tangible scale at a steep drawdown—down 40.5% from its $73.56 52-week high—backed by a $10.5 billion AI backlog and at least $5.5 billion in projected FY2027 free cash flow. If Juniper-powered Networking and new Marvis agentic AI products launched on December 2–3 sustain 20%-plus operating margins, HPE could steadily improve earnings quality and return at least 75% of free cash flow to shareholders.",
-               "opportunityCheck":  "The page’s AI-opportunity profile looks slightly outdated after FY2026 results. I would raise AI revenue exposure, as full-year revenue grew 36.3% to $46.74 billion, AI orders reached $12.4 billion, and the AI systems and networking backlog hit $10.5 billion. Market position also warrants a modest increase following smooth Juniper integration into an $11.35 billion networking business. Conversely, bottleneck and pricing power should remain low, since rising memory costs and AI server mix are still squeezing gross margins.",
+               "opportunity":  "With Juniper Networks integrating ahead of schedule, HPE is better positioned than pure-play server assemblers to capture AI networking and software pull-through. Scaling AMD Helios AI racks (backed by Vultr\u0027s $1.2B order), Project Andiamo multi-GPU orchestration in early 2027, and agentic AIOps switching could gradually lift gross margins over the cycle. Meanwhile, FY2027 guidance calls for 27%–35% revenue growth and at least $5.5B in free cash flow, supporting roughly $3B in planned buybacks.",
+               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores generally reflect HPE\u0027s hardware-heavy profile, but AI revenue exposure looks understated after FY2026. Record $5.7B Q4 AI orders, a $10.5B combined AI Systems and Networks for AI backlog, and raised FY2027 revenue guidance ($59.4B–$63.1B) show AI is now the primary growth engine rather than a side business. Market position and optionality also deserve modest upward bias from the expanded AMD Helios partnership and Project Andiamo. Bottleneck and pricing power rightly remains the weakest pillar given reliance on third-party GPUs, memory scarcity through 2028, and AI-server margin dilution.",
                "pros":  [
-                            "Q4 FY2026 revenue surged 50% YoY to $14.5 billion with non-GAAP EPS of $1.43 beating consensus, while AI systems and AI networking backlog reached $10.5 billion.",
-                            "Management raised FY2027 guidance to 27%–35% revenue growth ($59.4–$63.1 billion), $5.05–$5.35 non-GAAP EPS, and at least $5.5 billion in free cash flow.",
-                            "Juniper integration lifted FY2026 Networking revenue 73.6% to $11.35 billion, delivering a strong 22.1% Q4 operating margin to cushion hardware pressure.",
-                            "Capital returns expanded on November 23 with a new $5 billion share buyback authorization ($7.3 billion total capacity) and a 19% dividend hike to $0.17 per share."
+                            "Record Q4 FY2026 revenue of $14.5B (+50% YoY) and FY2027 revenue guidance raised to $59.4B–$63.1B (+27%–35%).",
+                            "Booked $5.7B in Q4 AI orders and exited FY2026 with a $10.5B combined AI Systems and Networks for AI backlog.",
+                            "Juniper Networks integration is ahead of schedule, powering Networking revenue up 73.6% in FY2026 to $11.3B at a 22.1% Q4 operating margin.",
+                            "Expanded AMD Helios partnership and Project Andiamo software broaden HPE beyond Nvidia-only AI racks.",
+                            "Free cash flow jumped to $4.50B in FY2026 (guided ≥$5.5B in FY2027), backing an expanded ~$7.3B buyback authorization."
                         ],
                "risks":  [
-                             "Sustained gross margin compression if AI server mix continues to outpace higher-margin Networking and software growth.",
-                             "Prolonged memory, NAND, and AI accelerator supply shortages delaying backlog conversion or inflating component costs.",
-                             "Intense AI server pricing competition from Dell, Super Micro, and hyperscaler direct ODM builds.",
-                             "Customer concentration and lumpy order timing among large hyperscaler and neo-cloud AI deployments."
+                             "Sustained gross margin dilution if AI server shipments outpace higher-margin Juniper networking and software growth.",
+                             "Memory, NAND, and accelerator supply tightness lasting through late calendar 2028, inflating working capital and delaying revenue timing.",
+                             "Intense competition in AI racks and enterprise networking from Dell, Supermicro, Cisco, and Arista.",
+                             "Back-loaded FY2027 execution risk if enterprise AI budgets pause or Helios rack ramps slip."
                          ],
-               "summary":  "Hewlett Packard Enterprise (HPE) closed at $43.76 on December 10, 2026, down 7.19% on the day and roughly 40% below its 52-week high of $73.56. Operationally, HPE delivered a blowout Q4 FY2026 on November 23 with revenue up 50% year-over-year to $14.5 billion and a $10.5 billion AI backlog. However, CFO Marie Myers’s warning of second-half FY2027 gross margin pressure triggered a steep post-earnings sell-off that has now pushed the stock below its 200-day moving average.",
-               "technical":  "HPE’s technical posture is bearish after the December 10 drop of 7.19% to $43.76 pushed price decisively below its 200-day exponential moving average (EMA 200 — a long-term trend line) at $45.41. The stock now trades beneath all three major trend lines, with EMA 50 ($50.21) already below EMA 100 ($50.51), confirming downward trend alignment. Volatility positioning also weakened: price slipped back below the middle Bollinger Band (a 20-day moving average channel) at $45.44 and sits in the lower half, pointing toward lower-band support at $40.22. Momentum remains soft. RSI 14 (a 0–100 momentum gauge; under 30 is oversold) stands at 43.44, showing bearish control without oversold exhaustion. MACD (a trend-momentum indicator) sits negative at -1.75 versus its -2.36 signal line, leaving a +0.61 histogram that reflects a fading rebound attempt. At 14.67 million shares versus a 20-day average of 20.33 million, volume did not show capitulation. Key resistance sits at $45.41–$45.44 and $50.21–$50.66, with support near $40.22."
+               "summary":  "HPE trades at $50.92 as of Dec 24, 2026, digesting a 30.8% pullback from its $73.56 52-week high even after blowout Q4 FY2026 earnings on Nov 23 ($14.5B revenue, +50% YoY; $5.7B AI orders) and FY2027 guidance of $59.4B–$63.1B. At Discover Barcelona on Dec 2, HPE expanded its AMD Helios rack partnership and unveiled Project Andiamo software. Technically, price has reclaimed its 50- and 100-day EMAs, but light pre-holiday volume and sequential margin pressure keep the near-term posture neutral. Long-term moat thesis remains intact.",
+               "technical":  "HPE closed at $50.92 (+1.94%) on Dec 24, 2026, with 501 trading days of history. Price now sits above all three exponential moving averages (EMAs, which smooth past prices to show trend): EMA 50 ($49.07), EMA 100 ($49.80), and EMA 200 ($45.49). However, EMA 50 still sits slightly below EMA 100, signaling a recovery still repairing prior damage rather than a full bullish stack. Momentum is improving: MACD (12/26/9, which compares fast and slow trend averages) is positive at 0.17 above its -0.89 signal line, creating a strong +1.06 histogram. RSI 14 (a 0–100 momentum gauge; over 70 is overbought, under 30 is oversold) stands at 58.43, showing healthy upward momentum with room before overbought territory. Volatility and position look stretched near term: price is hugging the upper Bollinger Band (20/2, a range measuring recent volatility) at $51.26 versus a $46.02 middle band and $40.78 lower band, after poking to $51.34 intraday. HPE sits 30.8% below its 52-week high ($73.56) and well above its $19.84 low. Crucially, volume was 9.06M—roughly half the 20-day average of 18.35M—typical of thin holiday trading, so conviction awaits stronger participation above $51.26 resistance; support lies around $49.07–$49.80 and $45.49."
            },
     "th":  {
-               "caution":  "ประเด็นที่ต้องระวังมากที่สุดคือสมดุลระหว่างการเติบโตกับอัตรากำไร หลังผู้บริหารเตือนเมื่อ 23 พ.ย. ว่าอัตรากำไรขั้นต้นจะอ่อนตัวลงในช่วงครึ่งหลังของปีงบ 2027 จากสัดส่วนเซิร์ฟเวอร์ AI ที่สูงขึ้นและภาวะขาดแคลนหน่วยความจำ/NAND ที่ดันต้นทุนชิ้นส่วนขึ้นเร็วกว่าการปรับราคา จนกว่า HPE จะพิสูจน์ได้ว่าธุรกิจ Networking และซอฟต์แวร์ AIOps มาร์จิ้นสูงจะชดเชยแรงกดดันด้านฮาร์ดแวร์ได้ การรีบาวด์ใกล้แนวต้าน $45.41–$50.21 อาจยังมีแรงขายกดดันต่อเนื่อง",
+               "caution":  "ราคาหุ้นกำลังฟื้นตัวชนแนวต้านสำคัญบริเวณขอบบนของ Bollinger Band ($51.26) และ EMA 100 ($49.80) ด้วยวอลุ่มช่วงก่อนวันหยุดที่บางเบา (9.06 ล้านหุ้น เทียบค่าเฉลี่ย 18.35 ล้านหุ้น) ด้านปัจจัยพื้นฐานก็ยังมีประเด็นให้ระวัง เพราะอัตรากำไรขั้นต้นใน Q4 FY2026 อ่อนตัวลง 210 bps จากไตรมาสก่อนตามสัดส่วนเซิร์ฟเวอร์ AI ที่สูงขึ้น และผู้บริหารเตือนว่าภาวะขาดแคลนหน่วยความจำ/NAND อาจลากยาวถึงปลายปีปฏิทิน 2028 นักลงทุนควรจับตาการยืนเหนือ $51.26 พร้อมวอลุ่มที่หนาแน่นขึ้นและทิศทางอัตรากำไรใน Q1 FY2027",
                "cons":  [
-                            "CFO Marie Myers เตือนเมื่อ 23 พ.ย. ว่าอัตรากำไรขั้นต้นจะชะลอตัวในครึ่งหลังปีงบ 2027 จากสัดส่วนเซิร์ฟเวอร์ AI ที่เพิ่มขึ้นและต้นทุนชิ้นส่วนที่สูงขึ้นเร็วกว่าการปรับราคา",
-                            "อัตรากำไรขั้นต้นแบบ non-GAAP ใน Q4 FY2026 ลดลง 220 bps จากไตรมาสก่อนมาอยู่ที่ 38.2% ท่ามกลางปัญหาขาดแคลนหน่วยความจำและ NAND",
-                            "Morgan Stanley ปรับลดราคาเป้าหมายเมื่อ 7 ธ.ค. จาก $64 เหลือ $56 (คงคำแนะนำ Overweight) สะท้อนความระมัดระวังต่ออัตรากำไรฮาร์ดแวร์ระยะสั้น",
-                            "ภาพเทคนิคเสียทรงเมื่อ 10 ธ.ค. หลังราคาร่วง 7.19% หลุด EMA 200 ($45.41) และอยู่ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($73.56) ถึง 40.5%"
+                            "อัตรากำไรขั้นต้น (GAAP) ใน Q4 FY2026 ลดลง 210 bps จากไตรมาสก่อนมาอยู่ที่ 38.0% จากสัดส่วนเซิร์ฟเวอร์ AI ที่มีมาร์จิ้นต่ำกว่า",
+                            "ผู้บริหารเตือนว่าปัญหาขาดแคลนหน่วยความจำ NAND และชิ้นส่วนสำคัญอาจยืดเยื้อไปจนถึงอย่างน้อยปลายปีปฏิทิน 2028",
+                            "ราคายังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($73.56) ถึง 30.8% โดย EMA 50 ($49.07) ยังอยู่ต่ำกว่า EMA 100 ($49.80)",
+                            "Morgan Stanley ปรับลดราคาเป้าหมายจาก $64 เหลือ $56 เมื่อ 2 ธ.ค. 2026 (คงคำแนะนำ Overweight) ขณะที่ Barclays และ Piper Sandler ก็ปรับลดเป้าช่วงปลาย พ.ย."
                         ],
-               "fundamental":  "ผลประกอบการปีงบ 2026 (สิ้นสุด 31 ต.ค. 2026) สะท้อนว่า HPE ขยายขนาดธุรกิจโครงสร้างพื้นฐาน AI ได้รวดเร็ว โดยรายได้ทั้งปีโต 36.3% แตะ $46.74 พันล้าน นำโดยกลุ่ม Server $25.24 พันล้าน (+40.5%) และ Networking $11.35 พันล้าน (+73.6% จากการรวม Juniper เต็มปี) เฉพาะ Q4 รายได้พุ่ง 50% YoY สู่ $14.5 พันล้าน กำไรต่อหุ้น non-GAAP อยู่ที่ $1.43 สูงกว่าคาด และกลุ่ม Networking ทำอัตรากำไรจากการดำเนินงานแข็งแกร่งถึง 22.1% ผู้บริหารจึงปรับเพิ่มคาดการณ์ปีงบ 2027 เป็นรายได้โต 27%–35% ($59.4–$63.1 พันล้าน) EPS non-GAAP $5.05–$5.35 และ FCF อย่างน้อย $5.5 พันล้าน พร้อมเพิ่มวงเงินซื้อหุ้นคืน $5 พันล้านและขึ้นปันผล 19% เป็น $0.17 แต่ gross margin แบบ non-GAAP ใน Q4 ที่ลดลง 220 bps QoQ เหลือ 38.2% ย้ำแรงกดดันด้านมาร์จิ้นจากเซิร์ฟเวอร์ AI",
-               "headline":  "ยอดขาย AI ของ HPE พุ่งแรง แต่ความกังวลเรื่องมาร์จิ้นกดราคาหลุดแนวรับสำคัญ",
+               "fundamental":  "ความได้เปรียบระยะยาวของ HPE ยังอยู่ที่ฐานลูกค้าองค์กรและขนาดธุรกิจเซิร์ฟเวอร์รวมกับเครือข่ายที่ใหญ่ขึ้น หลังปรับโครงสร้างรายงานงบเริ่ม Q1 FY2026 โดยรวม Server, Hybrid Cloud และ Financial Services ไว้ในกลุ่ม Cloud \u0026 AI (รายได้ทั้งปี $34.3B) คู่กับกลุ่ม Networking ($11.3B โต 73.6% จากการรวม Juniper Networks) ส่งผลให้รายได้รวม FY2026 พุ่ง 36.3% YoY เป็น $46.74B และกระแสเงินสดอิสระทั้งปีขยายตัวแรงเป็น $4.50B จาก $986M ใน FY2025 ที่สำคัญคือ HPE ไม่ได้ขายแค่กล่อง GPU แต่ใช้สวิตช์ Juniper QFX5252 เสริมสถาปัตยกรรม AMD Helios และมีคำสั่งซื้อ $1.2B จาก Vultr ช่วยตอกย้ำบทบาทผู้รวมระบบ AI rack หลายค่าย แม้ยังต้องเผชิญแรงกดดันด้านต้นทุนชิ้นส่วนและมาร์จิ้นก็ตาม",
+               "headline":  "ออเดอร์ AI ทำสถิติหนุน HPE แต่แนวต้านและมาร์จิ้นยังถ่วงการเบรกเอาต์",
                "news":  [
-                            "23 พ.ย. 2026: HPE รายงานรายได้ Q4 FY2026 ที่ $14.5 พันล้าน (+50% YoY) และ EPS non-GAAP $1.43 พร้อมปรับเพิ่มเป้ารายได้ปีงบ 2027 โต 27%–35% ขึ้นปันผล 19% เป็น $0.17 และอนุมัติวงเงินซื้อหุ้นคืนเพิ่ม $5 พันล้าน",
-                            "24 พ.ย. 2026: หุ้น HPE ดิ่งราว 16.3% หลัง CFO Marie Myers เตือนว่าอัตรากำไรขั้นต้นช่วงครึ่งหลังปีงบ 2027 จะลดลงจากสัดส่วนเซิร์ฟเวอร์ AI ที่มาร์จิ้นต่ำกว่าและต้นทุนชิ้นส่วนที่เพิ่มขึ้น",
-                            "2–3 ธ.ค. 2026: ในงาน HPE Discover Barcelona บริษัทเปิดตัว Marvis Agentic Harness, สวิตช์อัจฉริยะ CX7300 และผสานระบบความปลอดภัย Juniper SRX เพื่อผลักดันธุรกิจเครือข่ายอัตโนมัติที่มาร์จิ้นสูงขึ้น",
-                            "7–10 ธ.ค. 2026: Morgan Stanley ลดราคาเป้าหมายจาก $64 เหลือ $56 (คง Overweight) เมื่อ 7 ธ.ค. ก่อนที่หุ้นจะร่วงอีก 7.19% ในวันที่ 10 ธ.ค. ซึ่งเป็นวันเดียวกับที่มีรายงาน Form 4 การแปลงสิทธิ์และขายหุ้นหักภาษีตามรอบปกติของผู้บริหาร"
+                            "23 พ.ย. 2026 (งบ Q4 และ FY2026): HPE รายงานรายได้ Q4 สูงสุดเป็นประวัติการณ์ที่ $14.5B (+50% YoY) และทั้งปี FY2026 ที่ $46.74B (+36.3% YoY) โดยมี non-GAAP EPS Q4 ที่ $1.43 และทั้งปี $3.97 พร้อมออเดอร์ AI ไตรมาสเดียว $5.7B, backlog รวม AI Systems และ Networks for AI ที่ $10.5B และปรับเพิ่มคาดการณ์รายได้ FY2027 เป็น $59.4B–$63.1B กับ FCF อย่างน้อย $5.5B",
+                            "23 พ.ย. 2026 (การคืนทุนผู้ถือหุ้น): บอร์ดประกาศปันผล $0.17 ต่อหุ้น (จ่าย 8 ม.ค. 2027) และอนุมัติวงเงินซื้อหุ้นคืนเพิ่มอีก $5B ทำให้วงเงินรวมอยู่ที่ราว $7.3B โดยตั้งเป้าคืนเงินสดอิสระอย่างน้อย 75% ใน FY2027",
+                            "2 ธ.ค. 2026 (HPE Discover Barcelona \u0026 ความร่วมมือ AMD): HPE และ AMD ขยายความร่วมมือส่งมอบ AMD Helios AI Rack พร้อมเปิดตัว AMD Helion Agentic AI Rack และเซิร์ฟเวอร์ ProLiant Gen13 ที่ใช้ซีพียู AMD EPYC รุ่นที่ 6 รวมถึงเปิดตัวซอฟต์แวร์ Project Andiamo (เริ่มปล่อย Q1 2027) สำหรับบริหารจัดการคลัสเตอร์ GPU ผสมทั้ง AMD และ Nvidia และระบบเครือข่าย Juniper QFX5252 สำหรับ Helios",
+                            "2 ธ.ค. 2026 (ความเคลื่อนไหวนักวิเคราะห์): Morgan Stanley ปรับลดราคาเป้าหมายจาก $64 เหลือ $56 แต่ยังคงคำแนะนำ Overweight ส่วนปลายเดือน พ.ย. Truist คงคำแนะนำ Buy ($66) ขณะที่ Barclays ($51) และ Piper Sandler ($54) ปรับลดเป้าลงท่ามกลางการย่อยมูลค่าหุ้นและข้อจำกัดด้านชิ้นส่วน"
                         ],
-               "opportunity":  "สำหรับนักลงทุนระยะยาวในธีมโครงสร้างพื้นฐาน AI การที่หุ้น HPE ย่อตัวลงมา 40.5% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $73.56 เปิดโอกาสให้ติดตามบริษัทที่มีสเกลจริง โดยมี AI backlog สูงถึง $10.5 พันล้านและคาดการณ์กระแสเงินสดอิสระปีงบ 2027 อย่างน้อย $5.5 พันล้าน หากธุรกิจ Networking ที่รวม Juniper และผลิตภัณฑ์ Marvis agentic AI ที่เปิดตัวเมื่อ 2–3 ธ.ค. รักษาอัตรากำไรจากการดำเนินงานเหนือ 20% ได้ต่อเนื่อง HPE จะมีคุณภาพกำไรที่ดีขึ้นและคืนเงินสดให้ผู้ถือหุ้นได้อย่างน้อย 75% ของ FCF",
-               "opportunityCheck":  "คะแนนประเมินโอกาส AI บนหน้าเว็บดูล้าหลังไปเล็กน้อยหลังงบปีงบ 2026 ออกมา ควรปรับเพิ่มด้านสัดส่วนรายได้จาก AI เพราะรายได้ทั้งปีโต 36.3% สู่ $46.74 พันล้าน มียอดสั่งซื้อ AI ทั้งปี $12.4 พันล้าน และ backlog ระบบและเครือข่าย AI แตะ $10.5 พันล้าน รวมถึงควรขยับคะแนนตำแหน่งทางการตลาดขึ้นเล็กน้อยหลังรวม Juniper จนธุรกิจ Networking มีขนาด $11.35 พันล้าน ส่วนด้านคอขวดและอำนาจการตั้งราคาควรคงไว้ระดับต่ำต่อไป เพราะต้นทุนหน่วยความจำและสัดส่วนเซิร์ฟเวอร์ AI ยังคงกดดันอัตรากำไรขั้นต้นชัดเจน",
+               "opportunity":  "เมื่อการควบรวม Juniper Networks เดินหน้าเร็วกว่าแผน HPE จึงมีจุดแข็งเหนือผู้ประกอบเซิร์ฟเวอร์ทั่วไปในการดึงรายได้เครือข่ายและซอฟต์แวร์ AI พ่วงไปด้วย การขยายกำลังส่งมอบ AMD Helios AI Racks (มีดีล $1.2B จาก Vultr หนุน), ซอฟต์แวร์ Project Andiamo ในต้นปี 2027 และระบบเครือข่าย agentic AIOps อาจช่วยยกระดับอัตรากำไรขั้นต้นในระยะยาว ขณะที่คาดการณ์รายได้ FY2027 โต 27%–35% และกระแสเงินสดอิสระอย่างน้อย $5.5B ช่วยรองรับแผนซื้อหุ้นคืนราว $3B",
+               "opportunityCheck":  "คะแนนย่อยโอกาส AI โดยรวมสะท้อนภาพธุรกิจฮาร์ดแวร์ของ HPE ได้พอสมควร แต่ด้านการเปิดรับรายได้ AI (AI revenue exposure) ดูต่ำเกินไปหลังงบ FY2026 เพราะออเดอร์ AI ไตรมาส 4 พุ่งถึง $5.7B, backlog รวม AI Systems และ Networks for AI แตะ $10.5B และการปรับเพิ่มคาดการณ์รายได้ FY2027 เป็น $59.4B–$63.1B ชี้ว่า AI กลายเป็นแรงขับเคลื่อนหลักแล้ว ส่วนด้านตำแหน่งการตลาดและโอกาสต่อยอดก็ควรขยับขึ้นเล็กน้อยจากการขยายดีล AMD Helios และ Project Andiamo ขณะที่คะแนนคอขวดและอำนาจกำหนดราคายังควรต่ำที่สุด เพราะต้องพึ่งพา GPU จากภายนอก เผชิญภาวะหน่วยความจำตึงตัวถึงปี 2028 และมาร์จิ้นเซิร์ฟเวอร์ AI ที่ต่ำกว่า",
                "pros":  [
-                            "รายได้ Q4 FY2026 พุ่ง 50% YoY สู่ $14.5 พันล้าน กำไรต่อหุ้น non-GAAP $1.43 สูงกว่าคาด และมี AI backlog รวมระบบและเครือข่ายสูงถึง $10.5 พันล้าน",
-                            "ผู้บริหารปรับเพิ่มเป้าหมายปีงบ 2027 คาดรายได้โต 27%–35% ($59.4–$63.1 พันล้าน) EPS non-GAAP $5.05–$5.35 และกระแสเงินสดอิสระอย่างน้อย $5.5 พันล้าน",
-                            "การรวม Juniper ดันรายได้กลุ่ม Networking ปีงบ 2026 โต 73.6% แตะ $11.35 พันล้าน พร้อมอัตรากำไรจากการดำเนินงาน Q4 สูงถึง 22.1% ช่วยพยุงภาพรวมกำไร",
-                            "เพิ่มผลตอบแทนผู้ถือหุ้นเมื่อ 23 พ.ย. ด้วยวงเงินซื้อหุ้นคืนเพิ่ม $5 พันล้าน (รวมวงเงินคงเหลือราว $7.3 พันล้าน) และขึ้นเงินปันผล 19% เป็น $0.17 ต่อหุ้น"
+                            "รายได้ Q4 FY2026 ทำสถิติใหม่ $14.5B (+50% YoY) และปรับเพิ่มเป้า FY2027 เป็น $59.4B–$63.1B (+27%–35%)",
+                            "คว้าออเดอร์ AI ไตรมาส 4 สูงถึง $5.7B และปิดปีด้วย backlog รวม AI Systems และ Networks for AI ที่ $10.5B",
+                            "การรวม Juniper Networks เดินหน้าเร็วกว่าแผน ดันรายได้ Networking ทั้งปี FY2026 โต 73.6% เป็น $11.3B พร้อมอัตรากำไรดำเนินงาน Q4 ที่ 22.1%",
+                            "ขยายความร่วมมือ AMD Helios และเปิดตัวซอฟต์แวร์ Project Andiamo ลดการพึ่งพาเฉพาะระบบ Nvidia",
+                            "กระแสเงินสดอิสระ FY2026 พุ่งเป็น $4.50B (เป้า FY2027 ≥$5.5B) รองรับวงเงินซื้อหุ้นคืนรวมราว $7.3B"
                         ],
                "risks":  [
-                             "อัตรากำไรขั้นต้นถูกกดดันต่อเนื่องหากยอดขายเซิร์ฟเวอร์ AI โตเร็วกว่าธุรกิจ Networking และซอฟต์แวร์ที่มีมาร์จิ้นสูง",
-                             "ปัญหาขาดแคลนหน่วยความจำ NAND และชิปเร่งความเร็ว AI ยืดเยื้อ ทำให้การส่งมอบ backlog ล่าช้าหรือต้นทุนชิ้นส่วนพุ่งสูงขึ้น",
-                             "การแข่งขันด้านราคาเซิร์ฟเวอร์ AI ที่รุนแรงจาก Dell, Super Micro รวมถึงผู้ผลิต ODM ที่ขายตรงให้กลุ่ม hyperscaler",
-                             "ความกระจุกตัวของลูกค้ารายใหญ่และจังหวะการสั่งซื้อที่ไม่สม่ำเสมอจากกลุ่ม hyperscaler และ neo-cloud"
+                             "อัตรากำไรขั้นต้นอาจถูกกดดันต่อเนื่อง หากยอดส่งมอบเซิร์ฟเวอร์ AI โตเร็วกว่าธุรกิจเครือข่าย Juniper และซอฟต์แวร์",
+                             "ภาวะขาดแคลนหน่วยความจำ NAND และตัวเร่งประมวลผลอาจลากยาวถึงปลายปีปฏิทิน 2028 ทำให้ใช้เงินทุนหมุนเวียนสูงและรับรู้รายได้ช้าลง",
+                             "การแข่งขันรุนแรงในตลาด AI rack และเครือข่ายองค์กรจาก Dell, Supermicro, Cisco และ Arista",
+                             "ความเสี่ยงการดำเนินงานหากงบลงทุน AI องค์กรชะลอตัวหรือการส่งมอบ Helios rack กระจุกตัวช่วงปลาย FY2027"
                          ],
-               "summary":  "Hewlett Packard Enterprise (HPE) ปิดที่ $43.76 เมื่อวันที่ 10 ธ.ค. 2026 ร่วงลง 7.19% ในวันเดียว และต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ที่ $73.56 ราว 40% แม้ผลประกอบการ Q4 FY2026 เมื่อ 23 พ.ย. จะแข็งแกร่งมากด้วยรายได้โต 50% YoY สู่ $14.5 พันล้าน และมี AI backlog แตะ $10.5 พันล้าน แต่คำเตือนของ CFO Marie Myers เรื่องแรงกดดันต่ออัตรากำไรขั้นต้นในครึ่งหลังปีงบ 2027 จุดชนวนแรงขายต่อเนื่องจนราคาร่วงหลุดเส้นค่าเฉลี่ย 200 วัน",
-               "technical":  "ภาพรวมทางเทคนิคของ HPE อยู่ในฝั่งขาลง (bearish) หลังราคาร่วง 7.19% เมื่อวันที่ 10 ธ.ค. มาปิดที่ $43.76 หลุดเส้น EMA 200 (เส้นค่าเฉลี่ยเคลื่อนที่ระยะยาว 200 วัน) ที่ $45.41 ลงมาอย่างชัดเจน ทำให้ราคาอยู่ต่ำกว่าเส้นแนวโน้มหลักทั้ง 3 เส้น โดย EMA 50 ($50.21) ตัดลงต่ำกว่า EMA 100 ($50.51) แล้ว ยืนยันโครงสร้างขาลง ด้านความผันผวน ราคาถอยกลับลงต่ำกว่าเส้นกลางของ Bollinger Bands (กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ที่ $45.44 ลงมาอยู่ในครึ่งล่างและมุ่งหน้าสู่แนวรับกรอบล่างที่ $40.22 ส่วนโมเมนตัมยังอ่อนแรง RSI 14 (มาตรวัดแรงซื้อขาย 0–100 ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 43.44 สะท้อนแรงขายที่ยังคุมตลาดโดยยังไม่เข้าเขต oversold ขณะที่ MACD (เครื่องมือวัดทิศทางและแรงส่ง) ยังติดลบที่ -1.75 เทียบเส้นสัญญาณ -2.36 ทำให้ฮิสโตแกรม +0.61 เป็นเพียงการรีบาวด์สั้น ๆ ที่เริ่มแผ่ว ปริมาณซื้อขาย 14.67 ล้านหุ้นต่ำกว่าค่าเฉลี่ย 20 วันที่ 20.33 ล้านหุ้น ยังไม่เห็นสัญญาณเทขายล้างพอร์ต แนวต้านสำคัญอยู่ที่ $45.41–$45.44 และ $50.21–$50.66 แนวรับใกล้สุดอยู่ที่ $40.22"
+               "summary":  "HPE ปิดที่ $50.92 ณ วันที่ 24 ธ.ค. 2026 หลังย่อตัว 30.8% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $73.56 แม้งบ Q4 FY2026 เมื่อ 23 พ.ย. จะโดดเด่น (รายได้ $14.5B โต 50% YoY, ออเดอร์ AI $5.7B) และปรับเพิ่มเป้ารายได้ FY2027 เป็น $59.4B–$63.1B พร้อมขยายดีล AMD Helios และเปิดตัว Project Andiamo ในงาน Discover Barcelona เมื่อ 2 ธ.ค. ทางเทคนิคราคากลับมายืนเหนือ EMA 50/100 ได้ แต่ปริมาณซื้อขายช่วงวันหยุดที่บางเบาและแรงกดดันด้านมาร์จิ้นทำให้ภาพระยะสั้นยังเป็นกลาง (neutral) ขณะที่ปัจจัยพื้นฐานระยะยาวยังแข็งแกร่ง",
+               "technical":  "HPE ปิดที่ $50.92 (+1.94%) เมื่อ 24 ธ.ค. 2026 จากประวัติราคา 501 วันทำการ ราคาอยู่เหนือเส้นค่าเฉลี่ยเคลื่อนที่เอ็กซ์โพเนนเชียล (EMA ซึ่งช่วยกรองแนวโน้ม) ทั้งสามเส้น ได้แก่ EMA 50 ($49.07), EMA 100 ($49.80) และ EMA 200 ($45.49) อย่างไรก็ตาม EMA 50 ยังอยู่ต่ำกว่า EMA 100 เล็กน้อย สะท้อนการฟื้นตัวที่ยังไม่เรียงตัวเป็นขาขึ้นเต็มรูปแบบ ด้านโมเมนตัมดีขึ้นชัดเจน โดย MACD (12/26/9 ซึ่งเปรียบเทียบค่าเฉลี่ยเร็วกับช้า) กลับเป็นบวกที่ 0.17 อยู่เหนือเส้น signal ที่ -0.89 ทำให้ histogram แข็งแกร่งที่ +1.06 ส่วน RSI 14 (มาตรวัดโมเมนตัม 0–100 โดยเกิน 70 คือซื้อมากไป ต่ำกว่า 30 คือขายมากไป) อยู่ที่ 58.43 บ่งชี้แรงส่งขาขึ้นที่ยังมีพื้นที่ก่อนเข้าเขตซื้อมากเกินไป ด้านความผันผวน ราคาเบียดใกล้ขอบบนของ Bollinger Band (20/2 กรอบวัดความผันผวน) ที่ $51.26 เทียบเส้นกลาง $46.02 และขอบล่าง $40.78 หลังแตะจุดสูงสุดระหว่างวัน $51.34 ทั้งนี้ราคายังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($73.56) อยู่ 30.8% และห่างจากจุดต่ำสุด ($19.84) มาก ที่ต้องระวังคือวอลุ่มอยู่ที่ 9.06 ล้านหุ้น หรือเพียงราวครึ่งหนึ่งของค่าเฉลี่ย 20 วัน (18.35 ล้านหุ้น) จึงควรรอแรงซื้อยืนยันเหนือแนวต้าน $51.26 โดยมีแนวรับสำคัญบริเวณ $49.07–$49.80 และ $45.49"
            },
     "sources":  [
                     {
                         "date":  "2026-11-23",
                         "publisher":  "Hewlett Packard Enterprise",
-                        "title":  "HPE reports fiscal 2026 fourth quarter results",
-                        "url":  "https://www.hpe.com/us/en/newsroom/press-release/2026/11/hpe-reports-fiscal-2026-fourth-quarter-results.html"
-                    },
-                    {
-                        "date":  "2026-11-23",
-                        "publisher":  "U.S. Securities and Exchange Commission",
-                        "title":  "Hewlett Packard Enterprise Company Form 8-K (Q4 and FY2026 Results)",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/0001645590-26-000097-index.htm"
-                    },
-                    {
-                        "date":  "2026-11-24",
-                        "publisher":  "TheStreet",
-                        "title":  "HPE stock plunges after record quarter as a hidden catch emerges",
-                        "url":  "https://www.thestreet.com/investing/stocks/hpe-stock-plunges-after-record-quarter-as-a-hidden-catch-emerges"
+                        "title":  "HPE Reports Fiscal 2026 Fourth Quarter and Full-Year Results",
+                        "url":  "https://investors.hpe.com"
                     },
                     {
                         "date":  "2026-12-02",
                         "publisher":  "Hewlett Packard Enterprise",
-                        "title":  "HPE accelerates secure, self-driving networking with new agentic AI and security innovations",
-                        "url":  "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-accelerates-secure-self-driving-networking-with-new-agentic-ai-and-security-innovations.html"
+                        "title":  "HPE Discover Barcelona 2026 Newsroom Announcements",
+                        "url":  "https://www.hpe.com/us/en/newsroom.html"
                     },
                     {
-                        "date":  "2026-12-07",
-                        "publisher":  "GuruFocus",
-                        "title":  "HPE Cut to $56 by Morgan Stanley; Overweight Rating Maintained",
-                        "url":  "https://www.gurufocus.com/news/3116813/hpe-cut-to-56-by-morgan-stanley--overweight-rating-maintained"
+                        "date":  "2026-12-02",
+                        "publisher":  "AMD",
+                        "title":  "AMD and HPE Expand Rack-Scale AI and Agentic Infrastructure Collaboration",
+                        "url":  "https://www.amd.com/en/newsroom.html"
+                    },
+                    {
+                        "date":  "2026-12-02",
+                        "publisher":  "Data Center Knowledge",
+                        "title":  "HPE Unveils Project Andiamo and Validated Juniper Networking for AMD Helios Racks",
+                        "url":  "https://www.datacenterknowledge.com"
+                    },
+                    {
+                        "date":  "2026-12-02",
+                        "publisher":  "MarketBeat",
+                        "title":  "Analyst Price Target Updates on Hewlett Packard Enterprise (NYSE:HPE)",
+                        "url":  "https://www.marketbeat.com"
                     }
                 ],
     "revenueMix":  {
@@ -767,16 +771,16 @@
                                         {
                                             "ai":  "none",
                                             "name":  "Financial Services",
-                                            "name_th":  "บริการทางการเงิน (Financial Services)",
+                                            "name_th":  "บริการทางการเงิน",
                                             "pct":  8
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "Corporate Investments \u0026 Other",
-                                            "name_th":  "การลงทุนองค์กรและอื่น ๆ",
+                                            "name_th":  "การลงทุนองค์กรและอื่นๆ",
                                             "pct":  3
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/0001645590-26-000097-index.htm"
+                       "source":  "https://investors.hpe.com"
                    }
 }

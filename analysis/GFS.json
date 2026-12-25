@@ -2,85 +2,47 @@
     "ticker":  "GFS",
     "name":  "GlobalFoundries",
     "symbol":  "NASDAQ:GFS",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:55:40Z",
+    "generatedAt":  "2026-12-25T02:41:33Z",
     "costUsd":  null,
+    "durationSec":  73,
+    "tokens":  null,
     "stance":  "bearish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NASDAQ:GFS",
                        "yahoo":  "GFS",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:53:18Z",
-                       "price":  36.35,
-                       "open":  37.72,
-                       "high":  38.79,
-                       "low":  36.32,
-                       "volume":  2271800,
-                       "avgVolume20":  3591025,
-                       "changePct":  -5.93,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T02:40:21Z",
+                       "price":  37.66,
+                       "open":  37.85,
+                       "high":  38.12,
+                       "low":  37.44,
+                       "volume":  1242900,
+                       "avgVolume20":  3160750,
+                       "changePct":  -1,
                        "historyDays":  501,
-                       "ema50":  41.92,
-                       "ema100":  46.14,
-                       "ema200":  48.73,
+                       "ema50":  40.64,
+                       "ema100":  44.66,
+                       "ema200":  47.7,
                        "bb":  {
-                                  "upper":  42.46,
-                                  "middle":  38.68,
-                                  "lower":  34.89
+                                  "upper":  41.31,
+                                  "middle":  38.21,
+                                  "lower":  35.11
                               },
                        "macd":  {
-                                    "macd":  -1.3,
-                                    "signal":  -1.39,
-                                    "hist":  0.1
+                                    "macd":  -0.57,
+                                    "signal":  -0.82,
+                                    "hist":  0.25
                                 },
-                       "rsi14":  41.96,
+                       "rsi14":  46.41,
                        "high52w":  92.55,
                        "low52w":  34.05,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         83.39
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         83.7
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         86.12
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         79.78
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         81
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         82.41
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         77.23
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         69.84
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         68.91
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         65.84
-                                     ],
                                      [
                                          "2026-07-08",
                                          67.97
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          36.35
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         36.91
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         35.77
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         35.95
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         37.59
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         40.34
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         40.12
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         39.5
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         37.72
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         38.04
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         37.66
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          72.52,
-                                          72.96,
-                                          73.48,
-                                          73.72,
-                                          74.01,
-                                          74.34,
-                                          74.45,
-                                          74.27,
-                                          74.06,
-                                          73.74,
                                           73.51,
                                           73.36,
                                           73.19,
@@ -642,95 +634,115 @@
                                           42.49,
                                           42.29,
                                           42.15,
-                                          41.92
+                                          41.92,
+                                          41.72,
+                                          41.49,
+                                          41.27,
+                                          41.13,
+                                          41.1,
+                                          41.06,
+                                          41,
+                                          40.87,
+                                          40.76,
+                                          40.64
                                       ]
                    },
     "en":  {
-               "caution":  "Equity dilution is the immediate overhang. The December 8, 2026 agreement to issue 9.46 million shares at $31.6965 to the U.S. Department of Commerce—following a 9.9 million share issuance that caused a $441 million non-cash Q3 charge—weighs on per-share value and creates future resale supply once a shelf registration is filed within six months. Combined with heavy multi-year CapEx for the new Malta fab and a -19% YoY slide in Smart Mobile Devices, near-term stock recovery may stay choppy.",
+               "caution":  "Share dilution is the immediate overhang: issuing 9,464,767 ordinary shares to the U.S. government on Dec 8, 2026 (at $31.6965) follows a separate 9.9M-share issuance in September that drove a $441M non-cash IFRS charge. Mobile remains weak (-19% YoY in Q3 2026), and GFS sits just 10.6% above its $34.05 52-week low. Investors should also watch execution and 2029 timelines on Fab 8.2, plus potential resale registration within six months.",
                "cons":  [
-                            "December 8, 2026 U.S. Commerce deal issues 9.46 million new shares at $31.6965, adding dilution after Q3\u0027s $441 million non-cash government-equity charge.",
-                            "Smart Mobile Devices (32% of Q3 2026 sales) fell 19% YoY, keeping legacy mobile weakness a drag on total growth.",
-                            "Heavy multi-year CapEx for the new Malta, New York fab (online by 2029) pressures near-term free cash flow.",
-                            "Wall Street firms including J.P. Morgan, Morgan Stanley, UBS, and Jefferies cut 12-month price targets after Q3 earnings."
+                            "Stock trades at $37.66, below all three major EMAs ($40.64, $44.66, $47.70) and 59.3% off its $92.55 high.",
+                            "U.S. government share issuances dilute shareholders: 9.46M shares agreed Dec 8, 2026 after a $441M Q3 non-cash charge.",
+                            "Smart Mobile Devices revenue fell 19% YoY to $611M in Q3 2026 amid softer consumer demand.",
+                            "Select analysts cut targets or moved neutral on cyclical risks and heavy multi-year optical buildout timelines."
                         ],
-               "fundamental":  "Operationally, GlobalFoundries is executing well even as its share price struggles. Q3 2026 revenue (reported November 4, 2026) rose 13% YoY to $1.899 billion, with a record 31.4% non-IFRS gross margin and $0.53 non-IFRS EPS. Q4 2026 guidance points to $2.000 billion (±$25 million) in revenue and 31.5% non-IFRS gross margin. Crucially for AI investors, Communications Infrastructure \u0026 Data Center jumped 81% YoY to $316 million (17% of Q3 sales, up from 11% in FY2025), led by silicon photonics tracking toward ~$500 million in 2026 and a $1 billion run-rate by late 2027. However, IFRS net income swung to a $(270) million loss due to a $441 million non-cash charge from issuing shares to the U.S. government, highlighting how federal funding deals create near-term dilution alongside long-term strategic backing.",
-               "headline":  "Strong photonics and Q3 margins clash with U.S. equity dilution",
+               "fundamental":  "GlobalFoundries makes mature and specialty chips—RF, power, SiGe, and silicon photonics—across the US, Germany, and Singapore, avoiding expensive leading-edge logic races. In Q3 2026 (reported Nov 4), revenue reached $1.899B with a record 31.4% non-IFRS gross margin and $0.53 non-IFRS EPS, beating consensus; Q4 2026 guidance calls for $2.0B revenue (±$25M) and ~31.5% non-IFRS gross margin. For the first time, more than two-thirds of Q3 revenue came outside Smart Mobile Devices, led by Communications Infrastructure \u0026 Data Center surging +81% YoY to $316M (~17% share), Home \u0026 Industrial IoT (+49% YoY to $384M), and Automotive (+20% YoY to $368M). The Dec 2026 U.S. Photonics Technology Center award and capital-light Fab 8.2 operating deal reinforce its Western foundry moat.",
+               "headline":  "Federal photonics backing strengthens moat while dilution and downtrend weigh on price",
                "news":  [
-                            "On December 10, 2026, GlobalFoundries filed a Form 6-K disclosing a December 8 Securities Issuance Agreement to issue 9,464,767 ordinary shares at $31.6965 per share to the U.S. Department of Commerce, tied to federal CHIPS funding.",
-                            "On December 9, 2026, GlobalFoundries finalized a $300 million U.S. CHIPS R\u0026D award over five years to build the U.S. Photonics Technology Center for AI data center optical interconnects and co-packaged optics.",
-                            "On December 9, 2026, GlobalFoundries and PsiQuantum announced a three-year expansion of their Malta, New York silicon photonics partnership, targeting roughly $360 million in cumulative program investment by 2029.",
-                            "On November 13, 2026, GlobalFoundries broke ground on its newest 300mm fab in Malta, New York under a U.S.-Japan economic security initiative, with initial production expected by 2029.",
-                            "On November 4–5, 2026, following Q3 2026 earnings ($1.899 billion revenue, 31.4% non-IFRS gross margin, Q4 revenue guide of $2.0 billion), multiple brokers—including Jefferies, J.P. Morgan, Morgan Stanley, Citigroup, and UBS—lowered price targets while largely keeping Buy or Hold ratings."
+                            "On Dec 8, 2026, GlobalFoundries and the U.S. Department of Commerce finalized a $300M five-year CHIPS R\u0026D award to build the U.S. Photonics Technology Center in Malta, New York, focused on silicon photonics and 3D packaging for AI data centers.",
+                            "Alongside the award on Dec 8, GFS agreed to issue 9,464,767 ordinary shares to the U.S. Department of Commerce at $31.6965 per share (about $300M value), adding dilution and a six-month shelf-registration requirement.",
+                            "On Dec 10, 2026, GFS signed definitive 20-year management, construction, and operating agreements for Fab 8.2 in Malta, New York under the up-to-$21B U.S.–Japan initiative; ProjectCo funds construction (initial $304M Q1 2027 call covered) while GFS earns fees with no capital contribution obligation.",
+                            "In early Dec 2026, GFS and PsiQuantum announced a three-year extension of their silicon photonics partnership, targeting roughly $360M in cumulative PsiQuantum investment through 2029 for quantum photonic and electronic circuits at Malta.",
+                            "GFS shares went ex-dividend on Dec 22, 2026 for its $0.12 quarterly dividend, payable Jan 14, 2027, following Q3 2026 results on Nov 4 ($1.899B revenue, 31.4% non-IFRS gross margin)."
                         ],
-               "opportunity":  "GlobalFoundries is carving out a differentiated AI infrastructure niche without competing on leading-edge logic. As AI data centers hit copper-interconnect power limits, GF\u0027s SCALE silicon photonics platform and co-packaged optics (backed by $300 million in CHIPS R\u0026D funding) position it for optical networking growth targeting a $1 billion run-rate by late 2027. With record 31.4% non-IFRS gross margins, $3.2 billion in cash, and a Western fab footprint in the U.S., Germany, and Singapore, the long-term specialty moat remains intact.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores are broadly sensible for a specialty foundry still heavily tied to mobile, auto, and IoT, but two areas now look slightly conservative. First, AI revenue exposure deserves a modest upward revision: Communications Infrastructure \u0026 Data Center surged 81% YoY in Q3 2026 to 17% of sales, and silicon photonics is tracking toward ~$500 million in 2026 with a $1 billion late-2027 run-rate target. Second, bottleneck and pricing power merit a slight bump after the December 9, 2026 $300 million U.S. CHIPS Photonics Center award reinforced GF\u0027s domestic role in AI optical interconnects.",
+               "opportunity":  "Down near $34–$38 support, the market is pricing GFS like a cyclical mobile foundry even as AI data-center optics accelerate. Comms Infrastructure \u0026 Data Center jumped +81% YoY in Q3 2026 to $316M, and management targets scaling silicon photonics toward a $500M run-rate exiting 2026 and $1B by 2028. Paired with ProjectCo-funded Fab 8.2 fee income (no GFS capex burden) and a $3.2B cash buffer, patient holders gain leveraged exposure to Western AI connectivity.",
+               "opportunityCheck":  "The sub-scores are broadly sensible, with one adjustment worth making. Because FY2025 Communications Infrastructure \u0026 Data Center was actually 11% of revenue (not the page\u0027s 17% estimate), keeping AI revenue exposure modest fits today\u0027s mix—even though Q3 2026 jumped +81% YoY to ~17%. However, I would nudge optionality higher: December\u0027s $300M U.S. Photonics Technology Center, the capital-light Fab 8.2 U.S.–Japan operating structure, and the extended ~$360M PsiQuantum deal materially widen GFS\u0027s multi-year AI optics and quantum upside. Bottleneck power should stay modest since mature nodes remain competitive.",
                "pros":  [
-                            "Q3 2026 revenue grew 13% YoY to $1.899B with a record 31.4% non-IFRS gross margin and $2.0B Q4 midpoint guidance.",
-                            "Communications Infrastructure \u0026 Data Center surged 81% YoY in Q3 2026, with silicon photonics targeting a $1B run-rate by late 2027.",
-                            "December 9, 2026 $300M U.S. CHIPS R\u0026D award funds the U.S. Photonics Technology Center for AI co-packaged optics.",
-                            "Expanded PsiQuantum partnership (December 9, 2026) scales Malta, NY photonics investment toward ~$360M by 2029."
+                            "Q3 2026 delivered $1.899B revenue and a record 31.4% non-IFRS gross margin, with Q4 guided to $2.0B.",
+                            "Communications Infrastructure \u0026 Data Center revenue surged 81% YoY to $316M in Q3 2026 on AI optics demand.",
+                            "Dec 10 Fab 8.2 agreements under the up-to-$21B U.S.–Japan initiative require no GFS capital contribution.",
+                            "Dec 8 $300M CHIPS R\u0026D award and ~$360M PsiQuantum extension through 2029 anchor Malta silicon photonics leadership.",
+                            "Ended Q3 2026 with $3.2B in cash and marketable securities, supporting a $0.12 quarterly dividend."
                         ],
                "risks":  [
-                             "Ongoing equity dilution and potential stock overhang from U.S. government share issuances and future shelf registrations.",
-                             "Prolonged weakness in Smart Mobile Devices (down 19% YoY in Q3 2026), still GF\u0027s largest end market.",
-                             "Execution and depreciation pressure from multi-year fab expansion CapEx in Malta, New York before 2029 ramp.",
-                             "Competition in mature-node and specialty foundry capacity from Chinese and Taiwanese rivals."
+                             "Further equity dilution or share overhang from U.S. government stakes and resale registration rights.",
+                             "Prolonged smartphone or consumer electronics softness dragging on Smart Mobile Devices (~32% of Q3 2026 sales).",
+                             "Execution, cost, and timeline delays for Fab 8.2 (expected online in 2029) and silicon photonics scaling.",
+                             "Rising competition in mature and specialty nodes from Chinese and Asian foundries pressuring pricing.",
+                             "Broader AI infrastructure capex slowdowns affecting optical transceiver and SiGe demand."
                          ],
-               "summary":  "GlobalFoundries (GFS) dropped 5.93% on December 10, 2026 to $36.35—just 6.8% above its $34.05 52-week low and 61% below its $92.55 peak—after a Form 6-K revealed an agreement to issue 9.46 million shares at $31.6965 to the U.S. Department of Commerce. Yet business fundamentals are improving: Q3 2026 revenue rose 13% YoY to $1.899 billion with a record 31.4% non-IFRS gross margin, and data center sales jumped 81% YoY. The selloff reflects dilution and heavy CapEx, leaving the long-term specialty and photonics moat intact.",
-               "technical":  "GFS sits in a clear technical downtrend as of December 10, 2026. At $36.35, the stock trades well below its 50-, 100-, and 200-day exponential moving averages (EMA — trendlines weighting recent prices) at $41.92, $46.14, and $48.73, which are stacked in bearish order. Price sits near the bottom of its $34.05–$92.55 52-week range (down 60.7% from the high) and in the lower half of its 20-day Bollinger Bands (a volatility envelope spanning $34.89 to $42.46, middle $38.68). Momentum is weak but mixed: RSI 14 (a 0–100 momentum gauge; under 30 is oversold) reads 41.96, while MACD (a trend-momentum indicator comparing moving averages) remains negative at -1.30, though slightly above its -1.39 signal line (+0.10 histogram), hinting at a fragile stabilization attempt disrupted by the December 10 drop. Notably, December 10\u0027s -5.93% slide occurred on 2.27 million shares—37% below the 3.59 million 20-day average—signaling light-volume selling rather than panic capitulation. Key support stands at $34.89 and $34.05; resistance sits at $38.68 and $41.92."
+               "summary":  "GlobalFoundries (GFS) is trading at $37.66 as of Dec 24, 2026—down 59.3% from its $92.55 52-week high—despite strengthening its U.S. specialty-chip moat. In December, GFS finalized a $300M CHIPS R\u0026D silicon photonics award, signed capital-light Fab 8.2 operating agreements under the up-to-$21B U.S.–Japan initiative, and extended its PsiQuantum partnership (~$360M through 2029). However, equity dilution from issuing 9.46M shares to the U.S. government on Dec 8 and a weak smartphone segment (-19% YoY in Q3) keep technical momentum bearish while the long-term AI-optics thesis remains intact.",
+               "technical":  "GFS sits in a clear long-term downtrend as of Dec 24, 2026. At $37.66, the share price trades below all three Exponential Moving Averages (EMA — trend lines giving more weight to recent prices) in strict bearish order: EMA 50 at $40.64, EMA 100 at $44.66, and EMA 200 at $47.70. Price sits near the bottom of its 52-week range ($34.05–$92.55), down 59.3% from the high and just 10.6% above support at $34.05. Inside the Bollinger Bands (20-day volatility envelope: lower $35.11, middle $38.21, upper $41.31), GFS hovers slightly below the middle band—pointing to sideways consolidation rather than a breakout. Near-term momentum is stabilizing: MACD (12/26/9 — trend-momentum gauge) stays negative at -0.57, yet sits above its -0.82 signal line with a positive +0.25 histogram, showing fading selling pressure. RSI 14 (0–100 momentum gauge; under 30 is oversold) is neutral at 46.41. Volume on the 1% dip was just 1.24M shares versus the 3.16M 20-day average (0.39x), signaling light pre-holiday conviction. Key support rests at $35.11 and $34.05; resistance sits at $38.21 and $40.64."
            },
     "th":  {
-               "caution":  "แรงกดดันระยะสั้นที่สำคัญที่สุดคือการเพิ่มทุนที่ลดสัดส่วนผู้ถือหุ้นเดิม ข้อตกลงวันที่ 8 ธ.ค. 2026 ในการออกหุ้นใหม่ 9.46 ล้านหุ้นที่ราคา $31.6965 ให้กระทรวงพาณิชย์สหรัฐฯ (ต่อจากการออกหุ้น 9.9 ล้านหุ้นใน Q3 ที่ทำให้เกิดค่าใช้จ่ายไม่ใช่เงินสด $441 ล้าน) กดดันมูลค่าต่อหุ้นและอาจมีแรงขายในอนาคตหลังยื่นแบบ Shelf Registration ภายใน 6 เดือน เมื่อรวมกับงบลงทุนโรงงานใหม่ที่ Malta และรายได้มือถือที่หดตัว 19% YoY การฟื้นตัวระยะสั้นจึงอาจยังผันผวน",
+               "caution":  "แรงกดดันระยะสั้นที่สำคัญที่สุดคือการลดสัดส่วนผู้ถือหุ้น (Dilution) หลังบริษัทตกลงออกหุ้นสามัญใหม่ 9,464,767 หุ้นให้กระทรวงพาณิชย์สหรัฐฯ เมื่อ 8 ธ.ค. 2026 (ที่ราคา $31.6965) ต่อเนื่องจากการออกหุ้น 9.9 ล้านหุ้นในเดือน ก.ย. ที่ทำให้มีรายการขาดทุนที่ไม่ใช่เงินสด $441M ในงบ IFRS ไตรมาส 3 ขณะที่ธุรกิจมือถือยังหดตัว -19% YoY และราคายืนเหนือจุดต่ำสุดรอบ 52 สัปดาห์ ($34.05) เพียง 10.6% นอกจากนี้ควรติดตามความคืบหน้าโครงการ Fab 8.2 (กำหนดแล้วเสร็จปี 2029) และสิทธิในการขายหุ้นคืนภายใน 6 เดือนของภาครัฐ",
                "cons":  [
-                            "ข้อตกลงวันที่ 8 ธ.ค. 2026 ออกหุ้นใหม่ 9.46 ล้านหุ้นที่ $31.6965 ให้กระทรวงพาณิชย์สหรัฐฯ เพิ่มภาระ dilution ต่อจากค่าใช้จ่ายไม่ใช่เงินสด $441 ล้านใน Q3",
-                            "กลุ่ม Smart Mobile Devices (สัดส่วน 32% ใน Q3 2026) หดตัว 19% YoY ยังเป็นตัวฉุดรายได้รวม",
-                            "งบลงทุน CapEx สูงต่อเนื่องเพื่อสร้างโรงงานใหม่ที่ Malta รัฐนิวยอร์ก (เริ่มผลิตปี 2029) กดดันกระแสเงินสดอิสระระยะสั้น",
-                            "โบรกเกอร์ชั้นนำอย่าง J.P. Morgan, Morgan Stanley, UBS และ Jefferies ปรับลดราคาเป้าหมายหลังงบ Q3 2026"
+                            "ราคาหุ้น $37.66 อยู่ต่ำกว่า EMA ทั้ง 3 เส้น ($40.64, $44.66, $47.70) และต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ถึง 59.3%",
+                            "การออกหุ้นใหม่ให้รัฐบาลสหรัฐฯ ทำให้เกิด Dilution (ดีล 9.46 ล้านหุ้นเมื่อ 8 ธ.ค. 2026 ต่อจากรายการ $441M ใน Q3)",
+                            "รายได้กลุ่ม Smart Mobile Devices หดตัว -19% YoY เหลือ $611M ใน Q3 2026 จากอุปสงค์มือถือที่อ่อนแอ",
+                            "นักวิเคราะห์บางส่วนปรับลดราคาเป้าหมายหรือคงคำแนะนำเป็นกลาง จากความเสี่ยงวัฏจักรชิปและกรอบเวลาลงทุนระยะยาว"
                         ],
-               "fundamental":  "ในเชิงธุรกิจ GlobalFoundries ทำผลงานได้แข็งแกร่งสวนทางราคาหุ้น งบ Q3 2026 (ประกาศ 4 พ.ย. 2026) มีรายได้ $1.899 พันล้าน โต 13% YoY พร้อมอัตรากำไรขั้นต้น Non-IFRS สูงสุดเป็นประวัติการณ์ที่ 31.4% และ EPS Non-IFRS ที่ $0.53 ส่วนแนวโน้ม Q4 2026 คาดรายได้ $2.000 พันล้าน (±$25 ล้าน) และอัตรากำไรขั้นต้น Non-IFRS 31.5% จุดเด่นสำคัญสำหรับสาย AI คือกลุ่ม Communications Infrastructure \u0026 Data Center พุ่งขึ้น 81% YoY แตะ $316 ล้าน (17% ของรายได้ Q3 เพิ่มจาก 11% ในปี FY2025) หนุนโดยธุรกิจ silicon photonics ที่มุ่งสู่ ~$500 ล้านในปี 2026 และตั้งเป้าระดับ $1 พันล้านต่อปีภายในปลายปี 2027 อย่างไรก็ดี กำไรสุทธิ IFRS พลิกขาดทุน $(270) ล้านจากค่าใช้จ่ายทางบัญชีที่ไม่ใช่เงินสด $441 ล้านจากการออกหุ้นให้รัฐบาลสหรัฐฯ สะท้อนว่าเงินอุดหนุนภาครัฐมาพร้อมต้นทุน dilution ระยะสั้น",
-               "headline":  "ธุรกิจโฟโตนิกส์และมาร์จิ้น Q3 แกร่ง แต่หุ้นถูกกดดันจากดีลเพิ่มทุนภาครัฐ",
+               "fundamental":  "GlobalFoundries ผลิตชิปเฉพาะทาง (Specialty) และเทคโนโลยี Mature Node เช่น RF, Power, SiGe และ Silicon Photonics จากโรงงานในสหรัฐฯ เยอรมนี และสิงคโปร์ โดยไม่ต้องแข่งขันลงทุนในโหนดล้ำสมัยที่ต้นทุนสูง ในไตรมาส 3/2026 (ประกาศ 4 พ.ย.) บริษัทมีรายได้ $1.899B อัตรากำไรขั้นต้น Non-IFRS ทำสถิติสูงสุดใหม่ที่ 31.4% และ Non-IFRS EPS ที่ $0.53 สูงกว่าคาดการณ์ พร้อมให้คาดการณ์ Q4/2026 รายได้ $2.0B (±$25M) และมาร์จิ้นราว 31.5% จุดเปลี่ยนสำคัญคือรายได้กว่า 2 ใน 3 มาจากนอกกลุ่มมือถือเป็นครั้งแรก นำโดย Communications Infrastructure \u0026 Data Center ที่โตแรง +81% YoY แตะ $316M (~17%) IoT (+49% YoY แตะ $384M) และยานยนต์ (+20% YoY แตะ $368M) ส่วนดีล U.S. Photonics Technology Center และ Fab 8.2 ช่วยเสริมความแข็งแกร่งในฐานะโรงงานชิปฝั่งตะวันตก",
+               "headline":  "รัฐหนุน Photonics เสริมป้อมปราการ แต่ Dilution และขาลงกดดันราคาหุ้น",
                "news":  [
-                            "วันที่ 10 ธ.ค. 2026 GlobalFoundries ยื่นแบบ Form 6-K เปิดเผยข้อตกลงวันที่ 8 ธ.ค. ในการออกหุ้นสามัญ 9,464,767 หุ้นที่ราคา $31.6965 ให้กระทรวงพาณิชย์สหรัฐฯ เพื่อแลกกับเงื่อนไขทุนสนับสนุน CHIPS Act",
-                            "วันที่ 9 ธ.ค. 2026 GlobalFoundries ลงนามรับทุนวิจัย CHIPS R\u0026D มูลค่า $300 ล้านระยะเวลา 5 ปี เพื่อจัดตั้ง U.S. Photonics Technology Center พัฒนาการเชื่อมต่อด้วยแสงและ co-packaged optics สำหรับดาต้าเซ็นเตอร์ AI",
-                            "วันที่ 9 ธ.ค. 2026 GlobalFoundries และ PsiQuantum ขยายความร่วมมือด้าน silicon photonics ที่โรงงาน Malta รัฐนิวยอร์ก ออกไปอีก 3 ปี โดยคาดว่ามูลค่าการลงทุนสะสมจะแตะ ~$360 ล้านภายในปี 2029",
-                            "วันที่ 13 พ.ย. 2026 GlobalFoundries เริ่มก่อสร้างโรงงานผลิตเวเฟอร์ 300mm แห่งใหม่ในเมือง Malta รัฐนิวยอร์ก ภายใต้ความร่วมมือความมั่นคงทางเศรษฐกิจสหรัฐฯ-ญี่ปุ่น โดยคาดว่าจะเริ่มเดินเครื่องผลิตในปี 2029",
-                            "วันที่ 4–5 พ.ย. 2026 หลังประกาศงบ Q3 2026 (รายได้ $1.899 พันล้าน มาร์จิ้น Non-IFRS 31.4% และคาดการณ์ Q4 ที่ $2.0 พันล้าน) โบรกเกอร์หลายแห่งเช่น Jefferies, J.P. Morgan, Morgan Stanley, Citigroup และ UBS ต่างปรับลดราคาเป้าหมาย แต่ส่วนใหญ่ยังคงคำแนะนำ Buy หรือ Hold"
+                            "เมื่อ 8 ธ.ค. 2026 GlobalFoundries และกระทรวงพาณิชย์สหรัฐฯ ปิดดีลทุนวิจัย CHIPS R\u0026D มูลค่า $300M ระยะเวลา 5 ปี เพื่อจัดตั้ง U.S. Photonics Technology Center ที่โรงงาน Malta รัฐนิวยอร์ก มุ่งพัฒนา Silicon Photonics และ 3D Packaging สำหรับดาต้าเซ็นเตอร์ AI",
+                            "วันเดียวกัน (8 ธ.ค. 2026) GFS ตกลงออกหุ้นสามัญ 9,464,767 หุ้นให้กระทรวงพาณิชย์สหรัฐฯ ที่ราคา $31.6965 ต่อหุ้น (มูลค่าราว $300M) ซึ่งทำให้เกิด Dilution และมีเงื่อนไขการจดทะเบียนหุ้นเพื่อขายต่อภายใน 6 เดือน",
+                            "เมื่อ 10 ธ.ค. 2026 GFS ลงนามสัญญาบริหาร ก่อสร้าง และดำเนินงานระยะ 20 ปีสำหรับโรงงาน Fab 8.2 ที่ Malta ภายใต้กรอบความร่วมมือสหรัฐฯ-ญี่ปุ่นวงเงินสูงสุด $21B โดย ProjectCo เป็นผู้รับผิดชอบงบก่อสร้าง (จ่ายงวดแรก Q1 2027 แล้ว $304M) และ GFS รับค่าธรรมเนียมโดยไม่ต้องลงเงินทุนเอง",
+                            "ต้นเดือน ธ.ค. 2026 GFS และ PsiQuantum ขยายความร่วมมือ Silicon Photonics ออกไปอีก 3 ปี โดย PsiQuantum คาดว่าจะลงทุนสะสมราว $360M ภายในสิ้นปี 2029 เพื่อผลิตชิปแสงและชิปอิเล็กทรอนิกส์สำหรับคอมพิวเตอร์ควอนตัมที่โรงงาน Malta",
+                            "หุ้น GFS ขึ้นเครื่องหมาย XD เมื่อ 22 ธ.ค. 2026 สำหรับเงินปันผลรายไตรมาส $0.12 ต่อหุ้น (จ่าย 14 ม.ค. 2027) ต่อเนื่องจากงบ Q3/2026 เมื่อ 4 พ.ย. ที่มีรายได้ $1.899B และอัตรากำไรขั้นต้น Non-IFRS สูงสุดเป็นประวัติการณ์ที่ 31.4%"
                         ],
-               "opportunity":  "GlobalFoundries สร้างจุดยืนเฉพาะตัวในห่วงโซ่โครงสร้างพื้นฐาน AI โดยไม่ต้องลงไปแข่งผลิตชิปล้ำสมัย เมื่อดาต้าเซ็นเตอร์ AI เริ่มชนขีดจำกัดด้านพลังงานของสายทองแดง แพลตฟอร์ม SCALE silicon photonics และ co-packaged optics ที่ได้ทุนวิจัย CHIPS $300 ล้านหนุนหลัง ช่วยเปิดทางสู่ตลาดเชื่อมต่อความเร็วสูงด้วยแสงที่ตั้งเป้ารายได้ $1 พันล้านต่อปีปลายปี 2027 ด้วยมาร์จิ้น Non-IFRS สูงสุดเป็นประวัติการณ์ที่ 31.4% เงินสด $3.2 พันล้าน และฐานโรงงานในสหรัฐฯ เยอรมนี และสิงคโปร์ คูเมืองธุรกิจระยะยาวยังคงแข็งแกร่ง",
-               "opportunityCheck":  "คะแนนโอกาสด้าน AI บนหน้าเว็บโดยรวมถือว่าสมเหตุสมผลสำหรับโรงงานชิปเฉพาะทางที่รายได้ส่วนใหญ่ยังมาจากมือถือ ยานยนต์ และ IoT แต่มีสองด้านที่เริ่มดูอนุรักษนิยมเกินไป หนึ่งคือสัดส่วนรายได้จาก AI ที่ควรขยับขึ้นเล็กน้อยหลังกลุ่ม Communications Infrastructure \u0026 Data Center โต 81% YoY ใน Q3 2026 แตะ 17% ของรายได้ และ silicon photonics กำลังมุ่งสู่ ~$500 ล้านในปี 2026 และ $1 พันล้านปลายปี 2027 สองคืออำนาจคอขวดและการตั้งราคาที่แข็งแกร่งขึ้นจากทุน CHIPS Photonics Center มูลค่า $300 ล้านเมื่อ 9 ธ.ค. 2026",
+               "opportunity":  "ที่ระดับราคา $34–$38 ตลาดกำลังประเมินมูลค่า GFS เหมือนโรงงานรับจ้างผลิตชิปมือถือตามวัฏจักร ทั้งที่ธุรกิจออปติคอลสำหรับดาต้าเซ็นเตอร์ AI กำลังเร่งตัวชัดเจน โดยกลุ่ม Communications Infrastructure \u0026 Data Center โต +81% YoY ใน Q3 2026 แตะ $316M และบริษัทตั้งเป้าขยาย Silicon Photonics สู่ระดับ Run-rate $500M ในปลายปี 2026 และ $1B ในปี 2028 เมื่อรวมกับรายได้ค่าธรรมเนียมจาก Fab 8.2 ที่ไม่ต้องแบก Capex เอง และเงินสด $3.2B ทำให้หุ้นมีความน่าสนใจในเชิงความเสี่ยงต่อผลตอบแทนสำหรับนักลงทุนระยะยาว",
+               "opportunityCheck":  "คะแนนย่อยของหน้าเว็บโดยรวมสมเหตุสมผล แต่มีจุดที่ควรปรับเล็กน้อย เนื่องจากสัดส่วนรายได้จริงของกลุ่ม Communications Infrastructure \u0026 Data Center ในปี FY2025 อยู่ที่ 11% (ไม่ใช่ 17% ตามประมาณการเดิมของหน้าเว็บ) การให้คะแนนด้านสัดส่วนรายได้ AI อยู่ในระดับต่ำจึงยังเหมาะสมสำหรับตอนนี้ แม้ไตรมาส 3/2026 จะพุ่ง +81% YoY ขึ้นมาที่ราว 17% แล้วก็ตาม อย่างไรก็ตาม ควรขยับคะแนนด้านโอกาสต่อยอด (Optionality) ขึ้นจากข่าวเดือน ธ.ค. ทั้งศูนย์ U.S. Photonics Technology Center ($300M) โครงสร้าง Fab 8.2 ที่ไม่ต้องลงเงินทุนเอง และดีล PsiQuantum (~$360M) ส่วนอำนาจต่อรองราคาและคอขวดควรคงไว้ในระดับกลาง-ต่ำเพราะ Mature Node ยังมีการแข่งขันสูง",
                "pros":  [
-                            "รายได้ Q3 2026 โต 13% YoY แตะ $1.899 พันล้าน พร้อมมาร์จิ้น Non-IFRS สูงสุดเป็นประวัติการณ์ที่ 31.4% และคาดรายได้ Q4 ที่ $2.0 พันล้าน",
-                            "กลุ่ม Communications Infrastructure \u0026 Data Center พุ่ง 81% YoY ใน Q3 2026 โดย silicon photonics ตั้งเป้ารายได้ระดับ $1 พันล้านต่อปีปลายปี 2027",
-                            "ได้รับทุนวิจัย CHIPS R\u0026D มูลค่า $300 ล้านเมื่อ 9 ธ.ค. 2026 เพื่อสร้าง U.S. Photonics Technology Center รองรับ AI co-packaged optics",
-                            "ขยายความร่วมมือกับ PsiQuantum เมื่อ 9 ธ.ค. 2026 ดันมูลค่าโครงการโฟโตนิกส์ที่โรงงาน Malta นิวยอร์กสู่ ~$360 ล้านภายในปี 2029"
+                            "งบ Q3 2026 ทำรายได้ $1.899B และอัตรากำไรขั้นต้น Non-IFRS สูงสุดเป็นประวัติการณ์ที่ 31.4% พร้อมคาดการณ์ Q4 ที่ $2.0B",
+                            "รายได้กลุ่ม Communications Infrastructure \u0026 Data Center พุ่ง +81% YoY แตะ $316M ใน Q3 2026 จากดีมานด์ออปติคอล AI",
+                            "สัญญา Fab 8.2 เมื่อ 10 ธ.ค. ภายใต้โครงการสหรัฐฯ-ญี่ปุ่นมูลค่าสูงสุด $21B ไม่ต้องใช้เงินลงทุนก่อสร้างจาก GFS",
+                            "ทุน CHIPS R\u0026D $300M (8 ธ.ค.) และการขยายดีล PsiQuantum (~$360M ถึงปี 2029) ย้ำจุดยืนผู้นำ Silicon Photonics ในสหรัฐฯ",
+                            "มีเงินสดและหลักทรัพย์ในความต้องการตลาด $3.2B ณ สิ้น Q3 2026 รองรับเงินปันผลรายไตรมาส $0.12 ต่อหุ้น"
                         ],
                "risks":  [
-                             "ความเสี่ยงด้านการลดสัดส่วนผู้ถือหุ้น (dilution) และแรงขายแฝงจากการออกหุ้นให้รัฐบาลสหรัฐฯ และการจดทะเบียนขายหุ้นในอนาคต",
-                             "ภาวะซบเซาที่ยืดเยื้อในกลุ่ม Smart Mobile Devices (ลดลง 19% YoY ใน Q3 2026) ซึ่งยังเป็นตลาดหลักของบริษัท",
-                             "ความเสี่ยงด้านการบริหารโครงการและค่าเสื่อมราคาจากงบลงทุนสร้างโรงงานใหม่ใน Malta นิวยอร์กก่อนเริ่มผลิตปี 2029",
-                             "การแข่งขันด้านกำลังการผลิตชิปโหนดโตเต็มวัยและชิปเฉพาะทางจากคู่แข่งในจีนและไต้หวัน"
+                             "แรงกดดัน Dilution และปริมาณหุ้นที่อาจถูกขายออกมาในตลาดจากสัดส่วนการถือหุ้นของรัฐบาลสหรัฐฯ",
+                             "ภาวะซบเซาในตลาดสมาร์ทโฟนและสินค้าอิเล็กทรอนิกส์ที่ยังฉุดกลุ่ม Smart Mobile Devices (~32% ของยอดขาย Q3 2026)",
+                             "ความเสี่ยงด้านการก่อสร้าง ต้นทุน และกำหนดเวลาของโรงงาน Fab 8.2 (คาดเดินเครื่องปี 2029) และการขยายกำลังผลิต Photonics",
+                             "การแข่งขันที่รุนแรงขึ้นในกลุ่ม Mature และ Specialty Nodes จากโรงงานชิปในจีนและเอเชียที่อาจกดดันราคา",
+                             "การชะลอตัวของงบลงทุนโครงสร้างพื้นฐาน AI ซึ่งอาจกระทบความต้องการ Optical Transceiver และชิป SiGe"
                          ],
-               "summary":  "GlobalFoundries (GFS) ร่วง 5.93% เมื่อ 10 ธ.ค. 2026 ปิดที่ $36.35 อยู่เหนือจุดต่ำสุดรอบ 52 สัปดาห์ ($34.05) เพียง 6.8% และต่ำกว่าจุดสูงสุด $92.55 ถึง 61% หลังแบบ Form 6-K เปิดเผยการออกหุ้นใหม่ 9.46 ล้านหุ้นที่ราคา $31.6965 ให้กระทรวงพาณิชย์สหรัฐฯ ทว่าพื้นฐานธุรกิจกลับดีขึ้น โดยรายได้ Q3 2026 โต 13% YoY แตะ $1.899 พันล้าน มาร์จิ้น Non-IFRS ทำสถิติสูงสุด 31.4% และรายได้ดาต้าเซ็นเตอร์พุ่ง 81% YoY แรงขายสะท้อนความกังวลเรื่อง dilution และงบลงทุนสูง ขณะที่คูเมืองธุรกิจเฉพาะทางและโฟโตนิกส์ยังคงเดิม",
-               "technical":  "ภาพรวมเทคนิคของ GFS ณ วันที่ 10 ธ.ค. 2026 ยังอยู่ในขาลงชัดเจน ราคาปิด $36.35 อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอกซ์โพเนนเชียล (EMA — เส้นแนวโน้มที่ให้น้ำหนักราคาล่าสุด) ทั้ง 50, 100 และ 200 วันที่ $41.92, $46.14 และ $48.73 โดยเส้นทั้งหมดเรียงตัวในลักษณะขาลง ราคาอยู่ใกล้ก้นกรอบรอบ 52 สัปดาห์ ($34.05–$92.55) และอยู่ในครึ่งล่างของ Bollinger Bands 20 วัน (กรอบวัดความผันผวนระหว่าง $34.89–$42.46 ค่ากลาง $38.68) ด้านโมเมนตัมยังอ่อนแอแต่เริ่มมีสัญญาณประคองตัว โดย RSI 14 (ดัชนีวัดแรงซื้อขาย 0–100 ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 41.96 ส่วน MACD (เครื่องมือวัดแรงส่งแนวโน้ม) ยังติดลบที่ -1.30 แต่ตัดขึ้นเหนือเส้นสัญญาณ -1.39 เล็กน้อย (histogram +0.10) ก่อนถูกแรงขายวันที่ 10 ธ.ค. กดดัน ทั้งนี้ การร่วง 5.93% เกิดบนปริมาณซื้อขาย 2.27 ล้านหุ้น ต่ำกว่าค่าเฉลี่ย 20 วันที่ 3.59 ล้านหุ้นถึง 37% สะท้อนว่ายังไม่ใช่แรงเทขายตื่นตระหนก แนวรับสำคัญอยู่ที่ $34.89 และ $34.05 ส่วนแนวต้านอยู่ที่ $38.68 และ $41.92"
+               "summary":  "GlobalFoundries (GFS) ปิดวันที่ 24 ธ.ค. 2026 ที่ $37.66 ลดลง 59.3% จากจุดสูงสุดรอบ 52 สัปดาห์ ($92.55) แม้ป้อมปราการธุรกิจในสหรัฐฯ จะแข็งแกร่งขึ้นก็ตาม ในเดือน ธ.ค. บริษัทปิดดีลทุนวิจัย CHIPS R\u0026D $300M ด้าน Silicon Photonics ลงนามสัญญาบริหารโรงงาน Fab 8.2 ภายใต้กรอบสหรัฐฯ-ญี่ปุ่นสูงสุด $21B โดยไม่ต้องลงเงินทุนเอง และขยายดีล PsiQuantum (~$360M ถึงปี 2029) อย่างไรก็ดี การออกหุ้นใหม่ 9.46 ล้านหุ้นให้รัฐบาลสหรัฐฯ เมื่อ 8 ธ.ค. และยอดขายมือถือที่อ่อนแอ (-19% YoY ใน Q3) ยังกดดันกราฟเทคนิคให้อยู่ในขาลง ขณะที่เรื่องราวระยะยาวยังคงแข็งแรง",
+               "technical":  "ณ วันที่ 24 ธ.ค. 2026 กราฟเทคนิคของ GFS ยังอยู่ในแนวโน้มขาลงชัดเจน โดยราคา $37.66 อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่เอ็กซ์โพเนนเชียล (EMA — เส้นแนวโน้มที่ให้น้ำหนักราคาล่าสุดมากกว่า) ทั้ง 3 เส้นเรียงตัวแบบขาลงสมบูรณ์ ได้แก่ EMA 50 ที่ $40.64, EMA 100 ที่ $44.66 และ EMA 200 ที่ $47.70 และอยู่ใกล้ก้นกรอบ 52 สัปดาห์ ($34.05–$92.55) ห่างจากจุดต่ำสุดเพียง 10.6% ในกรอบ Bollinger Bands (แถบวัดความผันผวน 20 วัน: ล่าง $35.11 กลาง $38.21 บน $41.31) ราคาเกาะต่ำกว่าเส้นกลางเล็กน้อย สะท้อนการแกว่งตัวออกข้างมากกว่าการกลับตัว ฝั่งโมเมนตัมเริ่มทรงตัว: MACD (12/26/9 — ตัววัดแนวโน้มและโมเมนตัม) ยังติดลบที่ -0.57 แต่อยู่เหนือเส้น Signal (-0.82) ทำให้ Histogram เป็นบวก +0.25 บ่งชี้แรงขายที่ชะลอลง ขณะที่ RSI 14 (ดัชนีโมเมนตัม 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 46.41 ซึ่งเป็นโซนกลาง ปริมาณการซื้อขายวันที่ปรับลง 1% อยู่ที่เพียง 1.24 ล้านหุ้น เทียบค่าเฉลี่ย 20 วันที่ 3.16 ล้านหุ้น (0.39 เท่า) สะท้อนแรงขายที่เบาบางช่วงก่อนวันหยุด โดยมีแนวรับสำคัญที่ $35.11 และ $34.05 ส่วนแนวต้านอยู่ที่ $38.21 และ $40.64"
            },
     "sources":  [
                     {
-                        "date":  "2026-12-10",
-                        "publisher":  "U.S. Securities and Exchange Commission (EDGAR)",
-                        "title":  "GLOBALFOUNDRIES Inc. Form 6-K (Securities Issuance Agreement with U.S. Department of Commerce)",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000270/0001709048-26-000270-index.htm"
+                        "date":  "2026-12-08",
+                        "publisher":  "NIST / U.S. Department of Commerce",
+                        "title":  "Department of Commerce Announces Finalization of CHIPS R\u0026D Award with GlobalFoundries",
+                        "url":  "https://www.nist.gov/news-events/news/2026/12/department-commerce-announces-finalization-chips-rd-award-globalfoundries"
+                    },
+                    {
+                        "date":  "2026-12-08",
+                        "publisher":  "GlobalFoundries",
+                        "title":  "GlobalFoundries and U.S. Department of Commerce finalize $300 million R\u0026D award to advance American silicon photonics leadership",
+                        "url":  "https://news.globalfoundries.com/press-releases/press-release-details/2026/GlobalFoundries-and-U.S.-Department-of-Commerce-finalize-300-million-RD-award-to-advance-American-silicon-photonics-leadership/default.aspx"
                     },
                     {
                         "date":  "2026-11-04",
-                        "publisher":  "U.S. Securities and Exchange Commission (EDGAR)",
-                        "title":  "GLOBALFOUNDRIES Inc. Form 6-K (Third Quarter 2026 Financial Results)",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000261/0001709048-26-000261-index.htm"
+                        "publisher":  "GlobalFoundries Investor Relations",
+                        "title":  "GlobalFoundries Reports Third Quarter 2026 Financial Results",
+                        "url":  "https://investors.gf.com/news-releases/news-release-details/globalfoundries-reports-third-quarter-2026-financial-results"
                     },
                     {
-                        "date":  "2026-02-27",
-                        "publisher":  "U.S. Securities and Exchange Commission (EDGAR)",
-                        "title":  "GLOBALFOUNDRIES Inc. Form 20-F (FY2025 Annual Report)",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000022/0001709048-26-000022-index.htm"
+                        "date":  "2026-02-11",
+                        "publisher":  "GlobeNewswire / GlobalFoundries",
+                        "title":  "GlobalFoundries Reports Fourth Quarter 2025 and Fiscal Year 2025 Financial Results",
+                        "url":  "https://www.globenewswire.com/news-release/2026/02/11/3236712/0/en/GlobalFoundries-Reports-Fourth-Quarter-2025-and-Fiscal-Year-2025-Financial-Results.html"
                     }
                 ],
     "revenueMix":  {
@@ -738,7 +750,7 @@
                        "segments":  [
                                         {
                                             "ai":  "none",
-                                            "name":  "Smart Mobile Devices",
+                                            "name":  "Smart mobile devices",
                                             "name_th":  "อุปกรณ์มือถืออัจฉริยะ",
                                             "pct":  39
                                         },
@@ -750,23 +762,23 @@
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Home \u0026 Industrial IoT",
-                                            "name_th":  "IoT ภาคครัวเรือนและอุตสาหกรรม",
+                                            "name":  "Home \u0026 industrial IoT",
+                                            "name_th":  "IoT บ้านและอุตสาหกรรม",
                                             "pct":  18
                                         },
                                         {
                                             "ai":  "partly",
-                                            "name":  "Communications Infrastructure \u0026 Data Center",
+                                            "name":  "Communications infrastructure \u0026 data center",
                                             "name_th":  "โครงสร้างพื้นฐานการสื่อสารและดาต้าเซ็นเตอร์",
                                             "pct":  11
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Non-Wafer \u0026 Technology Services",
-                                            "name_th":  "บริการด้านเทคโนโลยีและรายได้อื่นที่ไม่ใช่เวเฟอร์",
+                                            "name":  "Non-wafer \u0026 technology services",
+                                            "name_th":  "บริการเทคโนโลยีและรายได้ที่ไม่ใช่เวเฟอร์",
                                             "pct":  11
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000022/0001709048-26-000022-index.htm"
+                       "source":  "https://www.globenewswire.com/news-release/2026/02/11/3236712/0/en/GlobalFoundries-Reports-Fourth-Quarter-2025-and-Fiscal-Year-2025-Financial-Results.html"
                    }
 }

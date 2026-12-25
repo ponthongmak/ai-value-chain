@@ -1,240 +1,199 @@
 {
     "layer":  6,
     "name":  "AI Platforms, Distribution \u0026 Edge",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
-    "generatedAt":  "2026-12-14T07:31:15Z",
+    "generatedAt":  "2026-12-25T19:32:03Z",
     "period":  [
-                   "2026-11-30",
-                   "2026-12-14"
+                   "2026-12-12",
+                   "2026-12-26"
                ],
     "costUsd":  null,
-    "durationSec":  253,
+    "durationSec":  90,
     "tokens":  null,
     "brief":  {
-                  "en":  "Early December was defined by two major shifts across AI platforms and edge security: enterprise software earnings proved that agentic AI usage is scaling fast at Salesforce and Snowflake even as Adobe and MongoDB highlighted monetization friction, while a U.S.-backed warning on AI-accelerated cryptographic risks triggered an urgent post-quantum security upgrade cycle. At AWS re:Invent, Amazon deepened ties with Anthropic, ServiceNow, and IBM to push governed and on-premises AI agents, and Anthropic secured fast-entry inclusion into the Nasdaq-100 following its November IPO.",
-                  "th":  "ช่วงต้นเดือนธันวาคมถูกขับเคลื่อนด้วย 2 ประเด็นใหญ่ในกลุ่มแพลตฟอร์ม AI และความปลอดภัยระดับ Edge ได้แก่ ผลประกอบการซอฟต์แวร์องค์กรที่สะท้อนว่าการใช้งาน AI Agent เติบโตแรงในฝั่ง Salesforce และ Snowflake ขณะที่ Adobe และ MongoDB ยังเผชิญแรงกดดันด้านการสร้างรายได้ และคำเตือนจากรัฐบาลสหรัฐฯ ร่วมกับยักษ์ใหญ่เทคโนโลยีเรื่องความเสี่ยงที่ AI เร่งการถอดรหัส ซึ่งจุดกระแสการอัปเกรดระบบสู่ Post-Quantum Cryptography เร็วกว่ากำหนด ด้านงาน AWS re:Invent Amazon เดินหน้าจับมือ Anthropic, ServiceNow และ IBM เพื่อผลักดัน AI Agent ระดับองค์กรและแบบ On-Premises ส่วน Anthropic ได้รับคัดเลือกเข้าดัชนี Nasdaq-100 แบบ Fast Entry หลังเพิ่งเข้าตลาดในเดือนพฤศจิกายน"
+                  "en":  "Enterprise AI infrastructure and agentic security dominated Layer 6 between Dec 12 and Dec 26, led by Cloudflare’s $8.6B+ AI compute contract, Oracle’s $42B in new cloud bookings, and back-to-back AI-security acquisitions at Palo Alto Networks. On the policy front, Congress passed the Export Controls Modernization Act (S. 6088), codifying tighter AI-chip, remote cloud-access, and model-distillation restrictions across the stack. Meanwhile, Apple’s $8.5B U.S.-made modem memory deal with Micron and Qualcomm’s job cuts underscored diverging trajectories in on-device silicon.",
+                  "th":  "ระหว่างวันที่ 12–26 ธันวาคม 2026 โครงสร้างพื้นฐาน AI ระดับองค์กรและความมั่นคงปลอดภัยสำหรับ AI agent เป็นประเด็นหลักของเลเยอร์ 6 นำโดยสัญญาประมวลผล AI มูลค่ากว่า $8.6B ของ Cloudflare คำสั่งซื้อคลาวด์ใหม่ $42B ของ Oracle และการเข้าซื้อสตาร์ทอัพด้านความปลอดภัย AI สองดีลติดของ Palo Alto Networks ด้านนโยบาย รัฐสภาสหรัฐฯ ผ่านกฎหมาย Export Controls Modernization Act (S. 6088) เพื่อคุมเข้มการส่งออกชิป AI การเข้าถึงคลาวด์จากระยะไกล และการขโมยโมเดล ขณะที่ข้อตกลงหน่วยความจำโมเด็มมูลค่า $8.5B ของ Apple กับ Micron และการลดพนักงานของ Qualcomm สะท้อนทิศทางที่แตกต่างกันในกลุ่มชิปบนอุปกรณ์ปลายทาง"
               },
     "themes":  {
                    "en":  [
-                              "Post-Quantum Security Urgency",
-                              "Agentic AI Monetization Divide",
-                              "AWS re:Invent Enterprise Push",
-                              "Anthropic Nasdaq-100 Entry"
+                              "Agentic AI security consolidation",
+                              "U.S. AI export controls",
+                              "Cloud backlog vs capex",
+                              "Custom edge silicon shifts"
                           ],
                    "th":  [
-                              "เร่งอัปเกรดความปลอดภัย Post-Quantum",
-                              "ความต่างในการสร้างรายได้ AI Agent",
-                              "AWS re:Invent รุกตลาดองค์กร",
-                              "Anthropic เข้าดัชนี Nasdaq-100"
+                              "การควบรวมความปลอดภัย AI agent",
+                              "มาตรการคุมส่งออก AI สหรัฐฯ",
+                              "Backlog คลาวด์กับภาระ capex",
+                              "การปรับเปลี่ยนชิป edge เฉพาะทาง"
                           ]
                },
     "items":  [
                   {
-                      "date":  "2026-12-03",
-                      "impact":  "positive",
-                      "publisher":  "Nasdaq / GlobeNewswire",
+                      "date":  "2026-12-21",
+                      "impact":  "negative",
+                      "publisher":  "U.S. House of Representatives",
                       "tickers":  [
-                                      "ANT"
-                                  ],
-                      "title_en":  "Anthropic selected for fast-entry inclusion in the Nasdaq-100 Index",
-                      "title_th":  "Anthropic ได้รับคัดเลือกเข้าดัชนี Nasdaq-100 แบบ Fast Entry",
-                      "url":  "https://www.globenewswire.com/news-release/2026/12/03/3000570/0/en/Anthropic-PBC-to-Join-the-Nasdaq-100-Index-Inclusion-to-Coincide-with-Annual-December-Reconstitution.html",
-                      "why_en":  "Joining the Nasdaq-100 alongside its December reconstitution brings major passive index inflows and institutional visibility to the newly listed AI lab following its $117.6B IPO and private placement.",
-                      "why_th":  "การเข้าคำนวณในดัชนี Nasdaq-100 รอบปรับพอร์ตเดือนธันวาคมจะดึงเม็ดเงินลงทุนจากกองทุน Passive และเพิ่มการยอมรับจากสถาบัน หลังเพิ่งระดมทุน IPO และ Private Placement รวม $117.6B"
-                  },
-                  {
-                      "date":  "2026-12-02",
-                      "impact":  "mixed",
-                      "publisher":  "Anthropic",
-                      "tickers":  [
-                                      "ANT",
-                                      "GOOGL",
                                       "MSFT",
                                       "AMZN",
-                                      "AAPL",
-                                      "ORCL"
+                                      "GOOGL",
+                                      "ORCL",
+                                      "ANT",
+                                      "QCOM",
+                                      "LSCC"
                                   ],
-                      "title_en":  "Major AI platforms and U.S. agencies urge rapid post-quantum cryptography transition",
-                      "title_th":  "ยักษ์ใหญ่ AI และหน่วยงานสหรัฐฯ เตือนเร่งเปลี่ยนผ่านสู่ Post-Quantum Cryptography",
-                      "url":  "https://www.anthropic.com/news/joint-statement-on-transition-to-post-quantum-cryptography",
-                      "why_en":  "AI breakthroughs exposing encryption weaknesses force cloud and platform leaders to accelerate NIST post-quantum migrations and restrict cryptanalysis uses, adding near-term compliance work while reinforcing enterprise security demand.",
-                      "why_th":  "ความก้าวหน้าของ AI ที่เผยช่องโหว่การเข้ารหัสปัจจุบันบีบให้ผู้ให้บริการคลาวด์และแพลตฟอร์มต้องเร่งอัปเกรดสู่มาตรฐาน NIST Post-Quantum และจำกัดการใช้งานด้านถอดรหัส เพิ่มภาระด้านการปรับระบบแต่ช่วยหนุนความต้องการด้านความปลอดภัยองค์กร"
+                      "title_en":  "U.S. House passes Export Controls Modernization Act (S. 6088) 331–0",
+                      "title_th":  "สภาผู้แทนราษฎรสหรัฐฯ ผ่านกฎหมายคุมเข้มส่งออก AI (S. 6088) ด้วยคะแนน 331–0",
+                      "url":  "https://clerk.house.gov/Votes/2026382",
+                      "why_en":  "Codifies strict AI-chip export bans, a 150-day MATCH Act ultimatum to allies, remote cloud-access limits, and anti-model-distillation rules that raise compliance risk across cloud, model, and chip firms.",
+                      "why_th":  "กฎหมายนี้บัญญัติข้อห้ามส่งออกชิป AI ขั้นสูง เส้นตาย 150 วันให้ชาติพันธมิตรทำตาม (MATCH Act) ข้อจำกัดการเช่าคลาวด์จากระยะไกล และมาตรการกันการคัดลอกโมเดล ซึ่งเพิ่มความเสี่ยงด้านกฎระเบียบทั่วทั้งห่วงโซ่คลาวด์ โมเดล และชิป"
                   },
                   {
-                      "date":  "2026-12-02",
-                      "impact":  "positive",
-                      "publisher":  "Amazon",
-                      "tickers":  [
-                                      "AMZN",
-                                      "ANT"
-                                  ],
-                      "title_en":  "AWS and Anthropic bring Claude on-premises via AI Factories and launch Managed Agents",
-                      "title_th":  "AWS และ Anthropic นำ Claude ลงดาต้าเซ็นเตอร์ลูกค้าผ่าน AI Factories พร้อมเปิดตัว Managed Agents",
-                      "url":  "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
-                      "why_en":  "Deploying Claude directly inside customer data centers via AWS AI Factories unlocks regulated enterprise budgets with strict data-sovereignty rules while deepening Bedrock and Trainium utilization.",
-                      "why_th":  "การเปิดให้รัน Claude ในดาต้าเซ็นเตอร์ขององค์กรเองผ่าน AWS AI Factories ช่วยปลดล็อกงบประมาณกลุ่มธุรกิจที่มีข้อกำหนดด้านข้อมูลเข้มงวด พร้อมหนุนการใช้งาน Bedrock และชิป Trainium มากขึ้น"
-                  },
-                  {
-                      "date":  "2026-12-03",
+                      "date":  "2026-12-14",
                       "impact":  "positive",
                       "publisher":  "Cloudflare",
                       "tickers":  [
                                       "NET"
                                   ],
-                      "title_en":  "Cloudflare pulls forward full post-quantum cryptography rollout from 2029 to 2027",
-                      "title_th":  "Cloudflare เร่งเป้าหมายระบบ Post-Quantum Cryptography เต็มรูปแบบจากปี 2029 เป็นปี 2027",
-                      "url":  "https://blog.cloudflare.com/project-quantum-leap-cloudflare-will-be-fully-post-quantum-in-2027/",
-                      "why_en":  "Accelerating its Project Quantum Leap timeline by two years positions Cloudflare\u0027s global edge network ahead of peers as enterprises scramble to upgrade encryption against AI-accelerated threats.",
-                      "why_th":  "การเร่งแผน Project Quantum Leap ให้เร็วขึ้น 2 ปี ช่วยให้เครือข่าย Edge ของ Cloudflare ชิงความได้เปรียบก่อนคู่แข่งในช่วงที่องค์กรเร่งอัปเกรดระบบเข้ารหัสเพื่อรับมือภัยคุกคามจาก AI"
+                      "title_en":  "Cloudflare signs seven-year AI infrastructure agreement worth over $8.6 billion",
+                      "title_th":  "Cloudflare คว้าสัญญาโครงสร้างพื้นฐาน AI ระยะ 7 ปี มูลค่ากว่า $8.6B",
+                      "url":  "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
+                      "why_en":  "Includes $7.9B for dedicated CPU compute and over $750M in cloud services—averaging $1.2B+ per year—requiring ~$2.3B in incremental capex through 2027 and expanding Cloudflare’s role beyond edge networking.",
+                      "why_th":  "สัญญาครอบคลุมระบบประมวลผล CPU เฉพาะทาง $7.9B และบริการคลาวด์กว่า $750M (เฉลี่ยกว่า $1.2B ต่อปี) โดยต้องลงทุน capex เพิ่มราว $2.3B จนถึงปี 2027 ช่วยขยายบทบาทของ Cloudflare จากเครือข่าย edge สู่โครงสร้างพื้นฐาน AI ขนาดใหญ่"
                   },
                   {
-                      "date":  "2026-12-12",
-                      "impact":  "positive",
-                      "publisher":  "Barchart",
-                      "tickers":  [
-                                      "NET",
-                                      "PANW",
-                                      "FTNT"
-                                  ],
-                      "title_en":  "Analysts highlight multi-year post-quantum upgrade cycle for Palo Alto, Cloudflare, and Fortinet",
-                      "title_th":  "นักวิเคราะห์ชี้รอบอัปเกรด Post-Quantum หนุนดีมานด์ระยะยาวให้ Palo Alto, Cloudflare และ Fortinet",
-                      "url":  "https://www.barchart.com/story/news/32464730/3-cybersecurity-stocks-to-buy-now-for-an-era-of-post-quantum-cryptography",
-                      "why_en":  "Following urgent NSA warnings, Wall Street analysts expect a multi-year enterprise refresh across firewalls, PKI, and Zero Trust security starting in 2027, expanding addressable spending for leading network security vendors.",
-                      "why_th":  "หลังคำเตือนเร่งด่วนจาก NSA นักวิเคราะห์คาดว่าจะเกิดรอบการอัปเกรดระบบไฟร์วอลล์ PKI และ Zero Trust ครั้งใหญ่ตั้งแต่ปี 2027 เป็นต้นไป ซึ่งช่วยขยายเม็ดเงินลงทุนด้านความปลอดภัยไซเบอร์ให้ผู้เล่นรายใหญ่"
-                  },
-                  {
-                      "date":  "2026-12-02",
-                      "impact":  "positive",
-                      "publisher":  "Salesforce",
-                      "tickers":  [
-                                      "CRM"
-                                  ],
-                      "title_en":  "Salesforce posts record $11.6B Q3 FY27 revenue as Agentforce usage surges",
-                      "title_th":  "Salesforce ทำรายได้ Q3 FY27 สูงสุดเป็นประวัติการณ์ที่ $11.6B รับยอดใช้ Agentforce พุ่งแรง",
-                      "url":  "https://www.salesforce.com/news/stories/fy27-q3-highlights/",
-                      "why_en":  "Revenue rose 13% YoY with 7.2 billion Agentic Work Units delivered in the quarter and full-year FY27 guidance raised to $46.25B–$46.40B, validating Salesforce\u0027s shift toward hybrid consumption pricing.",
-                      "why_th":  "รายได้โต 13% YoY พร้อมยอดใช้งาน Agentic Work Units แตะ 7.2 พันล้านหน่วยในไตรมาสเดียว และปรับเพิ่มคาดการณ์รายได้ทั้งปี FY27 เป็น $46.25B–$46.40B ตอกย้ำทิศทางการคิดค่าบริการแบบผสมผสานตามการใช้งานจริง"
-                  },
-                  {
-                      "date":  "2026-12-02",
-                      "impact":  "positive",
-                      "publisher":  "U.S. SEC / Snowflake",
-                      "tickers":  [
-                                      "SNOW"
-                                  ],
-                      "title_en":  "Snowflake Q3 FY27 product revenue accelerates 45% YoY to $1.68B on AI adoption",
-                      "title_th":  "Snowflake รายได้ผลิตภัณฑ์ Q3 FY27 เร่งตัวโต 45% YoY แตะ $1.68B หนุนโดยการใช้งาน AI",
-                      "url":  "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000094/snwo-20261031.htm",
-                      "why_en":  "Product revenue accelerated for a fourth straight quarter with 129% net retention and raised 39% FY27 growth guidance as CoWork reached over 8,500 accounts, though AI compute slightly pressured gross margins.",
-                      "why_th":  "รายได้ผลิตภัณฑ์เร่งตัวต่อเนื่องเป็นไตรมาสที่ 4 โดยมี Net Retention ที่ 129% และปรับเป้าโตทั้งปี FY27 ขึ้นเป็น 39% จากการที่ CoWork ขยายฐานเกิน 8,500 บัญชี แม้ต้นทุนประมวลผล AI จะกดดันอัตรากำไรขั้นต้นเล็กน้อย"
-                  },
-                  {
-                      "date":  "2026-12-09",
+                      "date":  "2026-12-14",
                       "impact":  "mixed",
-                      "publisher":  "Business Wire",
+                      "publisher":  "Oracle",
                       "tickers":  [
-                                      "ADBE"
+                                      "ORCL",
+                                      "GOOGL"
                                   ],
-                      "title_en":  "Adobe beats Q4 FY26 estimates but guides flat FY27 Creativity growth under new CEO",
-                      "title_th":  "Adobe กำไรและรายได้ Q4 FY26 ดีกว่าคาด แต่คาดการณ์กลุ่ม Creativity ปี FY27 ทรงตัวภายใต้ CEO ใหม่",
-                      "url":  "https://www.businesswire.com/news/home/20261209515451/en/Adobe-Closes-FY26-With-Record-Revenue-and-Operating-Cash-Flow",
-                      "why_en":  "Q4 revenue grew 11% YoY to $6.87B and AI-first revenue tripled past $450M, but missing its ARR target and forecasting flat FY27 Creativity subscriptions underscore slower monetization of Firefly traffic.",
-                      "why_th":  "รายได้ Q4 โต 11% YoY แตะ $6.87B และรายได้กลุ่ม AI-first พุ่งกว่า 3 เท่าทะลุ $450M แต่ยอด ARR พลาดเป้าพร้อมคาดการณ์รายได้กลุ่ม Creativity ปี FY27 ที่ทรงตัว สะท้อนการเปลี่ยนผู้ใช้ Firefly เป็นลูกค้าจ่ายเงินที่ยังช้ากว่าคาด"
+                      "title_en":  "Oracle Q2 FY27 revenue jumps 38% to $22.1B; backlog hits $638B",
+                      "title_th":  "รายได้ Oracle ไตรมาส 2/FY27 โต 38% แตะ $22.1B พร้อม backlog สูงถึง $638B",
+                      "url":  "https://www.oracle.com/news/announcement/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-121426/",
+                      "why_en":  "Cloud IaaS surged 146% to $10.0B with $42B in new contracts including Google and Meta and an early Abilene, Texas gigawatt campus completion, though massive capex weighed on free cash flow.",
+                      "why_th":  "รายได้ Cloud IaaS พุ่ง 146% แตะ $10.0B จากสัญญาใหม่ $42B ซึ่งรวมถึง Google และ Meta พร้อมเปิดศูนย์ข้อมูลระดับกิกะวัตต์ที่เมือง Abilene รัฐเท็กซัสเร็วกว่ากำหนด แต่ capex มหาศาลยังกดดันกระแสเงินสดอิสระ"
                   },
                   {
-                      "date":  "2026-12-01",
+                      "date":  "2026-12-18",
                       "impact":  "mixed",
-                      "publisher":  "MongoDB",
+                      "publisher":  "Anthropic",
                       "tickers":  [
-                                      "MDB"
+                                      "ANT"
                                   ],
-                      "title_en":  "MongoDB Q3 FY27 revenue grows 24% to $781.7M, but customer growth sparks AI-shift debate",
-                      "title_th":  "MongoDB รายได้ Q3 FY27 โต 24% แตะ $781.7M แต่ยอดลูกค้าใหม่ชะลอจุดประเด็นคู่แข่ง AI Coding",
-                      "url":  "https://investors.mongodb.com/news-releases/news-release-details/mongodb-inc-announces-third-quarter-fiscal-2027-financial-results",
-                      "why_en":  "Atlas grew 29% YoY and MongoDB delivered $61M in GAAP net income while raising FY27 guidance, yet softer net customer additions raised investor concern that AI coding tools favor lower-cost Postgres alternatives.",
-                      "why_th":  "Atlas โต 29% YoY พร้อมทำกำไรสุทธิ GAAP ที่ $61M และปรับเพิ่มคาดการณ์ทั้งปี FY27 แต่การเพิ่มลูกค้าใหม่ที่ชะลอตัวสร้างความกังวลว่าเครื่องมือ AI Coding อาจผลักให้นักพัฒนาเลือกใช้ฐานข้อมูล Postgres ที่ต้นทุนต่ำกว่า"
+                      "title_en":  "Anthropic expands AI research safeguards, blocks pretraining on next Opus model",
+                      "title_th":  "Anthropic เพิ่มมาตรการความปลอดภัย ระงับการ pretraining โมเดล Opus รุ่นถัดไป",
+                      "url":  "https://www.anthropic.com/news/expanding-our-safeguards-on-ai-research",
+                      "why_en":  "Intentionally slowing automated LLM research reduces catastrophic-risk exposure for regulators and enterprise buyers, but could temper frontier-model iteration speed versus rivals.",
+                      "why_th":  "การชะลอการวิจัย LLM แบบอัตโนมัติช่วยลดความเสี่ยงด้านความปลอดภัยในสายตาหน่วยงานกำกับดูแลและลูกค้าองค์กร แต่อาจทำให้ความเร็วในการพัฒนาโมเดลรุ่นใหม่ช้ากว่าคู่แข่ง"
                   },
                   {
-                      "date":  "2026-12-08",
-                      "impact":  "mixed",
-                      "publisher":  "Microsoft",
-                      "tickers":  [
-                                      "MSFT"
-                                  ],
-                      "title_en":  "Microsoft urges Congress to pass federal AI safety legislation by mid-2027",
-                      "title_th":  "Microsoft เรียกร้องสภาคองเกรสออกกฎหมายความปลอดภัย AI ระดับประเทศภายในกลางปี 2027",
-                      "url":  "https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-cant-wait/",
-                      "why_en":  "President Brad Smith\u0027s 65-page white paper calls for mandatory government safety evaluations and cloud verification rules, which could raise compliance costs while entrenching scale advantages for top hyperscalers.",
-                      "why_th":  "รายงานความยาว 65 หน้าของ Brad Smith เสนอให้มีการตรวจสอบความปลอดภัยโดยรัฐและยืนยันตัวตนผ่านคลาวด์ ซึ่งอาจเพิ่มต้นทุนด้านกฎระเบียบแต่ช่วยเสริมความได้เปรียบด้านขนาดให้ผู้ให้บริการคลาวด์รายใหญ่"
-                  },
-                  {
-                      "date":  "2026-12-09",
+                      "date":  "2026-12-18",
                       "impact":  "positive",
-                      "publisher":  "Google Cloud",
+                      "publisher":  "Google",
                       "tickers":  [
                                       "GOOGL"
                                   ],
-                      "title_en":  "Google Cloud launches 50%-discounted deferred Gemini tier and deeper Microsoft 365 agent actions",
-                      "title_th":  "Google Cloud เปิดตัวแพ็กเกจ Gemini แบบ Deferred ลดราคา 50% พร้อมเชื่อม Agent เข้ากับ Microsoft 365",
-                      "url":  "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month",
-                      "why_en":  "Routing background agent workloads to spare global TPU capacity at half price improves data-center utilization and strengthens Gemini Enterprise\u0027s appeal across mixed Microsoft 365 corporate environments.",
-                      "why_th":  "การส่งงาน AI Agent เบื้องหลังไปใช้กำลังประมวลผล TPU ส่วนเกินทั่วโลกในราคาถูกลงครึ่งหนึ่งช่วยเพิ่มอัตราการใช้งานดาต้าเซ็นเตอร์ และดึงดูดลูกค้าองค์กรที่ใช้ Microsoft 365 ให้หันมาใช้ Gemini Enterprise มากขึ้น"
+                      "title_en":  "Google introduces Gemini Helium model for efficient parallel agent execution",
+                      "title_th":  "Google เปิดตัวโมเดล Gemini Helium เน้นรัน AI agent แบบขนานอย่างคุ้มค่า",
+                      "url":  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+                      "why_en":  "Designed for high-volume, lower-token-usage sub-agent workflows across the Gemini API, AI Studio, and business tiers, strengthening Google Cloud’s cost-performance edge in enterprise agents.",
+                      "why_th":  "โมเดลนี้ออกแบบมาสำหรับงาน sub-agent ปริมาณมากที่ใช้ token น้อยลงบน Gemini API, AI Studio และแผนองค์กร ช่วยเสริมความได้เปรียบด้านต้นทุนและประสิทธิภาพของ Google Cloud"
                   },
                   {
-                      "date":  "2026-12-01",
+                      "date":  "2026-12-23",
                       "impact":  "positive",
-                      "publisher":  "ServiceNow",
+                      "publisher":  "Palo Alto Networks",
                       "tickers":  [
-                                      "NOW",
-                                      "AMZN"
+                                      "PANW"
                                   ],
-                      "title_en":  "ServiceNow integrates AI Control Tower with Amazon Bedrock AgentCore for agent governance",
-                      "title_th":  "ServiceNow เชื่อม AI Control Tower เข้ากับ Amazon Bedrock AgentCore ยกระดับการกำกับดูแล AI Agent",
-                      "url":  "https://www.servicenow.com/company/media/press-room/servicenow-brings-real-time-governance-and-management-to-ai-agents-built-on-aws.html",
-                      "why_en":  "Adding real-time permission checks, token budgets, and instant kill switches for AWS-built agents strengthens ServiceNow\u0027s role as an enterprise governance layer while easing production deployment on Bedrock.",
-                      "why_th":  "การเพิ่มระบบตรวจสอบสิทธิ์แบบเรียลไทม์ ควบคุมงบประมาณ Token และปุ่มหยุดการทำงานทันทีสำหรับ Agent บน AWS ช่วยตอกย้ำบทบาทของ ServiceNow ในฐานะศูนย์กลางกำกับดูแล AI องค์กร และช่วยให้ลูกค้ากล้านำ Bedrock ไปใช้งานจริงมากขึ้น"
+                      "title_en":  "Palo Alto Networks to acquire agentic security firm Terra Security",
+                      "title_th":  "Palo Alto Networks ประกาศซื้อกิจการ Terra Security เสริมความปลอดภัย AI agent",
+                      "url":  "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders",
+                      "why_en":  "Adds autonomous AI penetration testing and attack-path validation into Cortex and Unit 42—reportedly valued around $500M–$550M—to counter machine-speed cyber threats.",
+                      "why_th":  "ดีลนี้ซึ่งมีรายงานมูลค่าราว $500M–$550M จะนำระบบทดสอบเจาะระบบอัตโนมัติด้วย AI เข้ามาเสริมแพลตฟอร์ม Cortex และบริการ Unit 42 เพื่อรับมือภัยไซเบอร์ความเร็วสูง"
                   },
                   {
-                      "date":  "2026-12-09",
+                      "date":  "2026-12-17",
                       "impact":  "positive",
-                      "publisher":  "IBM",
+                      "publisher":  "Palo Alto Networks",
                       "tickers":  [
-                                      "IBM",
-                                      "AMZN"
+                                      "PANW"
                                   ],
-                      "title_en":  "IBM and AWS launch Transformation Group for enterprise AI agents and quantum readiness",
-                      "title_th":  "IBM และ AWS เปิดตัว Transformation Group ช่วยองค์กรขยาย AI Agent และเตรียมพร้อมรับความเสี่ยงควอนตัม",
-                      "url":  "https://newsroom.ibm.com/2026-12-09-IBM-and-AWS-Launch-New-Transformation-Group-to-Help-Enterprises-Scale-Certified-AI-Agents-and-Prepare-for-Quantum-Risks",
-                      "why_en":  "Combining IBM Consulting with AWS cloud infrastructure targets regulated enterprises scaling certified agentic workflows and post-quantum security, expanding high-margin consulting and cloud migration pipelines.",
-                      "why_th":  "การผสานทีมที่ปรึกษาของ IBM เข้ากับโครงสร้างพื้นฐาน AWS เพื่อเจาะองค์กรขนาดใหญ่ที่ต้องการขยายระบบ AI Agent และอัปเกรดความปลอดภัยรองรับยุคควอนตัม ช่วยหนุนงานที่ปรึกษาและยอดย้ายระบบขึ้นคลาวด์ในระยะยาว"
+                      "title_en":  "Palo Alto Networks agrees to acquire AI-identity startup Clutch Security",
+                      "title_th":  "Palo Alto Networks ตกลงซื้อกิจการ Clutch Security จัดการตัวตน AI agent",
+                      "url":  "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise",
+                      "why_en":  "Integrates non-human and AI-agent identity mapping into Prisma AIRS to close shadow-AI governance gaps as enterprises scale autonomous workflows.",
+                      "why_th":  "ช่วยนำระบบติดตามตัวตนของ AI agent และเครื่องมือที่ไม่ใช่มนุษย์เข้ามาผสานกับ Prisma AIRS เพื่อลดช่องโหว่จาก shadow AI เมื่อองค์กรขยายการใช้งานระบบอัตโนมัติ"
                   },
                   {
-                      "date":  "2026-12-10",
-                      "impact":  "positive",
-                      "publisher":  "Business Wire",
+                      "date":  "2026-12-16",
+                      "impact":  "mixed",
+                      "publisher":  "Apple",
                       "tickers":  [
-                                      "PLTR"
+                                      "AAPL",
+                                      "QCOM"
                                   ],
-                      "title_en":  "Palantir partners with Thinking Machines Lab for enterprise-owned custom AI model training",
-                      "title_th":  "Palantir จับมือ Thinking Machines Lab เปิดทางองค์กรเทรนและเป็นเจ้าของโมเดล AI เฉพาะทาง",
-                      "url":  "https://www.businesswire.com/news/home/20261210005470/en/Palantir-and-Thinking-Machines-Lab-Partner-to-Enable-Commercial-Customers-to-Train-and-Own-Their-AI-Models",
-                      "why_en":  "Letting commercial clients securely train and retain ownership of bespoke AI models on Palantir\u0027s platform deepens customer lock-in and expands its addressable enterprise AI software market.",
-                      "why_th":  "การเปิดให้ลูกค้าภาคเอกชนเทรนและเป็นเจ้าของโมเดล AI ที่ปรับแต่งเองอย่างปลอดภัยบนแพลตฟอร์มของ Palantir ช่วยเพิ่มความเหนียวแน่นของฐานลูกค้าและขยายตลาดซอฟต์แวร์ AI ภาคองค์กร"
+                      "title_en":  "Apple and Micron strike $8.5B U.S.-made memory deal for modems",
+                      "title_th":  "Apple จับมือ Micron ทำสัญญาหน่วยความจำผลิตในสหรัฐฯ มูลค่า $8.5B สำหรับโมเด็ม",
+                      "url":  "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+                      "why_en":  "Locks in Virginia-made LPDDR5X memory starting in 2028 for Apple’s in-house 5G cellular modems, strengthening AAPL’s supply chain while reinforcing long-term modem-share risk for QCOM.",
+                      "why_th":  "ดีลนี้ล็อกการจัดหาหน่วยความจำ LPDDR5X ที่ผลิตในรัฐเวอร์จิเนียตั้งแต่ปี 2028 สำหรับโมเด็ม 5G ที่ Apple พัฒนาเอง ช่วยเสริมความแข็งแกร่งให้ซัพพลายเชนของ AAPL แต่เพิ่มความเสี่ยงด้านส่วนแบ่งตลาดโมเด็มระยะยาวของ QCOM"
                   },
                   {
-                      "date":  "2026-12-08",
+                      "date":  "2026-12-17",
                       "impact":  "positive",
-                      "publisher":  "Nasdaq / GlobeNewswire",
+                      "publisher":  "Fortinet",
+                      "tickers":  [
+                                      "FTNT"
+                                  ],
+                      "title_en":  "Fortinet launches FortiAgent workspace to unify network and security operations",
+                      "title_th":  "Fortinet เปิดตัว FortiAgent รวมศูนย์งานเครือข่ายและความปลอดภัยด้วย AI agent",
+                      "url":  "https://www.fortinet.com/corporate/about-us/newsroom/press-releases/2026/fortinet-introduces-fortiagent-to-unify-network-and-security-operations-across-the-security-fabric",
+                      "why_en":  "Brings natural-language telemetry correlation and human-approved remediation across FortiGate, FortiSwitch, FortiAP, and FortiAnalyzer to drive higher-margin AI operations subscription adoption.",
+                      "why_th":  "ช่วยเชื่อมข้อมูลและแนะนำการแก้ไขปัญหาผ่านภาษาธรรมชาติครอบคลุมทั้ง FortiGate, FortiSwitch, FortiAP และ FortiAnalyzer โดยให้มนุษย์อนุมัติก่อนลงมือ เพื่อหนุนรายได้บริการสมาชิก AI ที่มีมาร์จิ้นสูง"
+                  },
+                  {
+                      "date":  "2026-12-18",
+                      "impact":  "negative",
+                      "publisher":  "Reuters (via TradingView)",
                       "tickers":  [
                                       "QCOM"
                                   ],
-                      "title_en":  "Cerence AI and Qualcomm deploy production-ready CaLLM Edge models on Snapdragon Digital Chassis",
-                      "title_th":  "Cerence AI และ Qualcomm นำโมเดล CaLLM Edge ใช้งานจริงบนแพลตฟอร์มยานยนต์ Snapdragon Digital Chassis",
-                      "url":  "https://www.nasdaq.com/press-release/cerence-ai-advances-production-grade-generative-ai-edge-qualcomm-2026-12-08",
-                      "why_en":  "Running conversational small language models locally on the Hexagon NPU without constant cloud links strengthens Qualcomm\u0027s automotive edge-AI differentiation as smartphone chip demand faces cyclical headwinds.",
-                      "why_th":  "การรันโมเดลภาษาขนาดเล็กแบบสนทนาได้โดยตรงบนชิป Hexagon NPU ในรถยนต์โดยไม่ต้องพึ่งพาคลาวด์ตลอดเวลา ช่วยเสริมความแข็งแกร่งให้ธุรกิจยานยนต์และ Edge AI ของ Qualcomm ท่ามกลางภาวะตลาดชิปสมาร์ตโฟนที่ชะลอตัว"
+                      "title_en":  "Qualcomm confirms global job cuts, including 5% at Alphawave unit",
+                      "title_th":  "Qualcomm ยืนยันลดพนักงานทั่วโลก รวมถึงตัดลด 5% ในหน่วยธุรกิจ Alphawave",
+                      "url":  "https://www.tradingview.com/news/reuters.com,2026-12-18:qualcomm-confirms-global-job-cuts-expects-5-layoff-at-alphawave-unit/",
+                      "why_en":  "Disclosed in a London Stock Exchange filing amid softer smartphone chip demand, showing cost discipline pressure even within Qualcomm’s newly acquired data-center unit.",
+                      "why_th":  "การเปิดเผยข้อมูลต่อตลาดหลักทรัพย์ลอนดอนท่ามกลางตลาดชิปสมาร์ตโฟนที่ชะลอตัว สะท้อนแรงกดดันด้านการคุมต้นทุนแม้ในหน่วยธุรกิจดาต้าเซ็นเตอร์ที่เพิ่งเข้าซื้อกิจการมา"
+                  },
+                  {
+                      "date":  "2026-12-16",
+                      "impact":  "positive",
+                      "publisher":  "Adobe",
+                      "tickers":  [
+                                      "ADBE"
+                                  ],
+                      "title_en":  "Adobe unveils CX Enterprise tools for consumer personal AI agents",
+                      "title_th":  "Adobe เปิดตัวเครื่องมือ CX Enterprise รองรับ AI agent ของผู้บริโภค",
+                      "url":  "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools-to-help-brands-win-customers-as-personal-ai-agents-rapidly-reshape-shopping",
+                      "why_en":  "Equips brands to detect, optimize for, and convert traffic from third-party personal AI agents shopping on consumers’ behalf, defending Adobe’s enterprise marketing platform moat.",
+                      "why_th":  "ช่วยให้แบรนด์มองเห็นและปรับแต่งเว็บไซต์เพื่อรองรับการซื้อสินค้าผ่าน AI agent ส่วนตัวของผู้บริโภค ซึ่งช่วยปกป้องความได้เปรียบของแพลตฟอร์มการตลาดองค์กรของ Adobe"
+                  },
+                  {
+                      "date":  "2026-12-14",
+                      "impact":  "positive",
+                      "publisher":  "Intuit",
+                      "tickers":  [
+                                      "INTU"
+                                  ],
+                      "title_en":  "Intuit integrates free TurboTax filing directly into Chime app",
+                      "title_th":  "Intuit เชื่อมต่อบริการยื่นภาษี TurboTax ฟรีโดยตรงในแอป Chime",
+                      "url":  "https://investors.intuit.com/news/news-details/2026/Intuit-TurboTax-and-Chime-Bring-Trusted-Free-Tax-Filing-Directly-Into-the-Chime-App/default.aspx",
+                      "why_en":  "Expands TurboTax’s distribution funnel inside a large consumer fintech app ahead of the 2026 tax season, lowering customer acquisition friction.",
+                      "why_th":  "ช่วยขยายช่องทางเข้าถึงลูกค้าของ TurboTax ผ่านแอปฟินเทคขนาดใหญ่ก่อนเข้าสู่ฤดูกาลยื่นภาษีปี 2026 ทำให้ลดต้นทุนและแรงเสียดทานในการหาลูกค้าใหม่"
                   }
               ]
 }

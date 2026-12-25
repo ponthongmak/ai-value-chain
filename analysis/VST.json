@@ -2,85 +2,47 @@
     "ticker":  "VST",
     "name":  "Vistra",
     "symbol":  "NYSE:VST",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:47:36Z",
+    "generatedAt":  "2026-12-25T15:27:17Z",
     "costUsd":  null,
-    "stance":  "bearish",
+    "durationSec":  84,
+    "tokens":  null,
+    "stance":  "neutral",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NYSE:VST",
                        "yahoo":  "VST",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:44:28Z",
-                       "price":  131.62,
-                       "open":  135.3,
-                       "high":  138.29,
-                       "low":  131.05,
-                       "volume":  5499300,
-                       "avgVolume20":  4465865,
-                       "changePct":  -3.96,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:25:55Z",
+                       "price":  148.74,
+                       "open":  148.03,
+                       "high":  149.69,
+                       "low":  147.02,
+                       "volume":  1223300,
+                       "avgVolume20":  4558775,
+                       "changePct":  0.55,
                        "historyDays":  501,
-                       "ema50":  134.59,
-                       "ema100":  140.17,
-                       "ema200":  147.18,
+                       "ema50":  136.11,
+                       "ema100":  139.9,
+                       "ema200":  146.31,
                        "bb":  {
-                                  "upper":  138.94,
-                                  "middle":  128.1,
-                                  "lower":  117.27
+                                  "upper":  150.39,
+                                  "middle":  134.41,
+                                  "lower":  118.43
                               },
                        "macd":  {
-                                    "macd":  -0.64,
-                                    "signal":  -2.18,
-                                    "hist":  1.54
+                                    "macd":  4.03,
+                                    "signal":  1.53,
+                                    "hist":  2.5
                                 },
-                       "rsi14":  50.42,
+                       "rsi14":  64.72,
                        "high52w":  182.56,
                        "low52w":  110.89,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         162.39
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         162.87
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         167.77
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         163.49
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         162.38
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         158.63
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         153.16
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         151.05
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         157.22
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         155.73
-                                     ],
                                      [
                                          "2026-07-08",
                                          154.82
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          131.62
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         125.45
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         127.6
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         129.42
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         130.27
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         135.5
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         139.86
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         148.9
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         148.22
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         147.92
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         148.74
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          154.85,
-                                          155.16,
-                                          155.66,
-                                          155.96,
-                                          156.21,
-                                          156.31,
-                                          156.19,
-                                          155.98,
-                                          156.03,
-                                          156.02,
                                           155.97,
                                           156.05,
                                           156.16,
@@ -642,131 +634,139 @@
                                           134.76,
                                           134.61,
                                           134.71,
-                                          134.59
+                                          134.59,
+                                          134.23,
+                                          133.97,
+                                          133.79,
+                                          133.65,
+                                          133.72,
+                                          133.96,
+                                          134.55,
+                                          135.09,
+                                          135.59,
+                                          136.11
                                       ]
                    },
     "en":  {
-               "caution":  "Near-term headwinds remain real despite strong earnings. Softer ERCOT forward power curves and heightened Texas and PJM political scrutiny over data-center grid connections and household electricity bills could delay permitting or cap wholesale margins. Most headline AI contracts—including AWS Comanche Peak and the December 2 West Texas campus—do not reach full commercial delivery until late 2027 or later, leaving near-term cash flows exposed to weather and commodity swings. Meanwhile, debt assumed from the $4.0 billion Cogentrix acquisition raises execution risk if power prices weaken.",
+               "caution":  "Near-term price action sits just below upper Bollinger Band resistance ($150.39) on thin holiday volume, while the inverted EMA stack (50 below 100 below 200) leaves room for a pullback toward $146.31 or $136.11. Fundamentally, Texas grid-queue purging (11.2 GW removed on Dec 10) and stricter PUCT transmission rules could slow speculative data-center buildouts, and both the Amazon Beaver Valley PPA and X-energy SMR project carry ramp-up and permitting timelines.",
                "cons":  [
-                            "Shares sit 28% below their $182.56 52-week high and remain below the 50-, 100-, and 200-day EMAs.",
-                            "Softer ERCOT forward power prices and Texas regulatory scrutiny over data-center grid connections weigh on sentiment.",
-                            "Retail electricity still makes up 73% of FY2025 revenue, and most major AI power deals only ramp from late 2027.",
-                            "The $4.0 billion Cogentrix acquisition adds debt and integration risk alongside cyclical merchant power exposure."
+                            "Long-term EMA order remains inverted (EMA 50 below EMA 100 below EMA 200), keeping the broader trend cautious.",
+                            "ERCOT removed 11.2 GW of speculative projects from its large-load queue on Dec 10, 2026, adding Texas regulatory friction.",
+                            "Major nuclear PPAs (Amazon Beaver Valley, Comanche Peak) ramp mostly between 2027 and 2032 rather than boosting current revenue immediately.",
+                            "The Dec 24 advance happened on light holiday volume (1.22M vs 4.56M average), leaving the breakout unconfirmed."
                         ],
-               "fundamental":  "Vistra operates roughly 50,000 MW of dispatchable natural gas, nuclear, coal, and solar capacity after closing its $4.0 billion Cogentrix Energy acquisition (5,500 MW of gas plants) on October 30, 2026. That scale makes it a primary power supplier for AI data centers needing round-the-clock electricity. On November 6, 2026, Vistra reported Q3 revenue of $6.35 billion (+27.7% YoY) and record Ongoing Operations Adjusted EBITDA of $2.38 billion (+50.4% YoY), raising FY2026 EBITDA guidance to $7.1–$7.5 billion and initiating FY2027 guidance at $7.7–$8.5 billion alongside a $1.5 billion buyback expansion. Its AI backlog now includes Meta\u0027s 2,609 MW PJM nuclear deal, AWS\u0027s 1,200 MW Comanche Peak PPA, Microsoft\u0027s 405 MW solar plant, and the December 2 West Texas 486 MW gas-and-storage JV. Still, FY2025 revenue ($17.74 billion) remained 73% retail electricity, with AI contract earnings ramping mainly from late 2027.",
-               "headline":  "Vistra\u0027s AI power deals grow, but shares stall below key averages",
+               "fundamental":  "Vistra runs an integrated U.S. power generator and retail electricity platform across Texas, PJM, and western markets, operating nuclear, gas, coal, solar, and storage assets. In Q3 2026 (reported Nov 6), Ongoing Operations Adjusted EBITDA surged over 50% year-over-year to $2,378 million, GAAP net income reached $1,140 million (including $559 million in unrealized hedge gains), and management narrowed FY2026 Adjusted EBITDA guidance to $7.1–$7.5 billion while initiating FY2027 at $7.7–$8.5 billion. Closing the Cogentrix Energy deal in October added ~5,500 MW of gas generation, and a $1.5 billion buyback extension supports capital returns. In AI infrastructure, Vistra now anchors multi-gigawatt hyperscaler nuclear supply via Meta, AWS, and December\u0027s Amazon Beaver Valley agreement, though revenue ramps mainly from 2027 onward.",
+               "headline":  "Major Amazon nuclear deal lifts Vistra above its 200-day average",
                "news":  [
-                            "On December 2, 2026, Vistra, Diamondback Energy, and KKR-backed Helix Digital Infrastructure announced a $2.3 billion West Texas AI data-center power joint venture featuring a 486 MW gas-and-storage facility under a 15-year PPA targeting late 2027 operations.",
-                            "On November 6, 2026, Vistra posted record Q3 2026 Adjusted EBITDA of $2.38 billion (+50.4% YoY) on $6.35 billion revenue, raised FY2026 EBITDA guidance to $7.1–$7.5 billion, introduced FY2027 guidance of $7.7–$8.5 billion, and added $1.5 billion to share buybacks.",
-                            "On October 30, 2026, Vistra closed its $4.0 billion acquisition of Cogentrix Energy, adding 5,500 MW of modern natural gas plants across PJM, ISO New England, and ERCOT to lift total capacity to roughly 50,000 MW.",
-                            "Analyst targets diverged in early December 2026: Jefferies raised its target to $166 from $164 (Buy) on December 8 citing free cash flow yield, while BMO trimmed its target to $190 from $196 (Outperform) on December 4 amid Texas regulatory noise."
+                            "Dec 21, 2026: Vistra signed a 20-year PPA with Amazon for 1,872 MW from the Beaver Valley nuclear plant (ramping 2027–2029) and partnered with Amazon and X-energy to evaluate a 960 MW, 12-unit Xe-100 SMR facility at the site.",
+                            "Dec 22, 2026: Vistra disclosed in a Form 8-K that it cleared 12,528.9 MW in the PJM 2029/2030 capacity auction at a weighted-average ceiling price of $337.83/MW-day, roughly $1.54 billion in gross annual capacity revenue.",
+                            "Dec 10–17, 2026: ERCOT removed 18 projects totaling 11.2 GW from its Texas large-load queue, and the PUCT approved a compromise requiring large users to pay transmission charges on 85% of peak demand for 15 years.",
+                            "Nov 6, 2026: Q3 2026 Ongoing Operations Adjusted EBITDA jumped to $2,378 million; Vistra narrowed FY2026 EBITDA guidance to $7.1–$7.5 billion, introduced FY2027 guidance of $7.7–$8.5 billion, and added a $1.5 billion buyback authorization.",
+                            "Late Dec 2026: BMO Capital raised its target to $201 (Outperform), Bank of America reiterated $215 (Buy), and Morgan Stanley maintained $211 (Buy), citing contracted nuclear cash flows."
                         ],
-               "opportunity":  "Vistra is steadily converting merchant power plants into long-term contracted cash flows backed by hyperscalers. With over 4 GW of 20-year nuclear PPAs signed with Meta and AWS, a new 15-year West Texas gas-and-storage JV, and 5,500 MW of freshly acquired Cogentrix gas capacity in tight grids like PJM and ERCOT, Vistra is positioned to capture rising AI electricity demand through 2030. Guided FY2027 Adjusted Free Cash Flow before Growth of $4.3–$5.1 billion also supports roughly $2.5 billion in remaining share repurchases.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores look broadly reasonable, though Vistra\u0027s market-position rating appears slightly conservative after recent execution. Closing Cogentrix to reach ~50 GW of dispatchable capacity while locking in over 4 GW of hyperscaler nuclear deals (Meta and AWS) plus the December 2 West Texas 486 MW AI JV strengthens its competitive standing in AI power supply. Conversely, keeping AI revenue exposure modest remains appropriate: 73% of FY2025 revenue came from traditional retail electricity, and most AI contracts will not contribute meaningfully until late 2027 through 2029.",
+               "opportunity":  "Contracted carbon-free baseload power is scarce in PJM and ERCOT, giving Vistra strong pricing leverage as hyperscalers compete for 24/7 capacity. Locking in 12,529 MW at the PJM 2029/2030 ceiling price ($337.83/MW-day) and signing a 20-year Amazon Beaver Valley deal improve multi-year cash-flow visibility alongside October\u0027s Cogentrix gas addition. If Vistra clears the $150.39 upper band on strong volume and progresses on its X-energy SMR feasibility study, long-term AI power optionality widens further.",
+               "opportunityCheck":  "The page\u0027s sub-scores look broadly reasonable but slightly understate Vistra\u0027s position and optionality after December\u0027s announcements. I would nudge position higher because securing a 20-year, 1,872 MW Amazon Beaver Valley nuclear PPA alongside earlier Meta and AWS agreements confirms Vistra as a premier hyperscaler baseload partner. I would also lift optionality modestly to reflect the Amazon-funded X-energy SMR study (up to 960 MW) and onsite gas-to-data-center JV work. AI revenue exposure looks fair today since these deals ramp mainly in 2027–2029 rather than current earnings.",
                "pros":  [
-                            "Record Q3 2026 Adjusted EBITDA jumped 50% YoY to $2.38 billion, with FY2027 guidance set at $7.7–$8.5 billion.",
-                            "December 2 West Texas $2.3 billion AI joint venture adds a 15-year, 486 MW gas-and-storage power agreement starting late 2027.",
-                            "Over 4 GW of long-term nuclear contracts with Meta (2,609 MW) and AWS (1,200 MW) anchor multi-decade cash-flow visibility.",
-                            "October 30 Cogentrix acquisition expanded Vistra\u0027s dispatchable fleet by 5,500 MW to ~50,000 MW across key U.S. grids.",
-                            "Board authorized an extra $1.5 billion in share buybacks on November 6, lifting remaining capacity to ~$2.5 billion through 2028."
+                            "Signed a 20-year, 1,872 MW nuclear PPA with Amazon at Beaver Valley on Dec 21, 2026, plus a 960 MW SMR study with X-energy.",
+                            "Cleared 12,529 MW in the PJM 2029/2030 capacity auction at the $337.83/MW-day cap (~$1.54B gross annual capacity revenue).",
+                            "Q3 2026 Ongoing Operations Adjusted EBITDA rose over 50% YoY to $2,378M, with FY2027 guidance initialized at $7.7–$8.5B.",
+                            "Price reclaimed all three key EMAs (50/100/200) with strong MACD momentum (+2.50 histogram)."
                         ],
                "risks":  [
-                             "Political or regulatory restrictions in Texas (ERCOT) and PJM on co-located or behind-the-meter data-center power deals and consumer electricity rate impacts.",
-                             "Sustained declines in ERCOT or PJM wholesale forward power prices compressing merchant generation margins on uncontracted capacity.",
-                             "Execution, construction, and permitting delays on the 486 MW West Texas AI campus, nuclear uprates, or Cogentrix plant integration.",
-                             "Higher financial leverage and interest costs following the $4.0 billion Cogentrix acquisition if free cash flow falls short of guidance."
+                             "Grid and permitting regulation: Texas PUCT\u0027s 15-year, 85% minimum transmission fee rule and ERCOT queue audits could slow non-hyperscaler data-center growth.",
+                             "Execution and timeline risk: Nuclear uprates, the Beaver Valley PPA ramp (2027–2029), and any Xe-100 SMR build face long regulatory, cost, and construction cycles.",
+                             "Power-price and hedge volatility: Merchant gas and retail margins remain exposed to weather swings, commodity prices, and mark-to-market hedge fluctuations."
                          ],
-               "summary":  "Vistra (VST) closed at $131.62 on December 10, 2026, falling 3.96% on above-average volume and sitting 28% below its $182.56 52-week high. Fundamentally, the moat thesis stays intact: on November 6, Vistra reported record Q3 Adjusted EBITDA of $2.38 billion (+50% YoY), guided FY2027 EBITDA to $7.7–$8.5 billion, and added $1.5 billion in buybacks, followed by a December 2 West Texas 486 MW AI power joint venture. However, softer ERCOT power prices, Texas regulatory scrutiny, and bearish technical resistance continue to cap the stock.",
-               "technical":  "VST\u0027s technical posture remains bearish despite a brief early-December bounce. At $131.62 on December 10, 2026, the stock trades below all three exponential moving averages (EMAs — trend lines tracking weighted average prices): EMA 50 ($134.59), EMA 100 ($140.17), and EMA 200 ($147.18), which are stacked in bearish order and form layered overhead resistance. Momentum is mixed rather than oversold. The MACD (12/26/9 — a trend-momentum gauge) sits at -0.64, still in negative territory, though above its -2.18 signal line with a +1.54 histogram reflecting a fragile rebound attempt. RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 is overbought) is neutral at 50.42. Within the Bollinger Bands (20/2 — a volatility channel), VST spiked to $138.29 intraday on December 10—just shy of the $138.94 upper band—before reversing sharply toward middle-band support at $128.10 (lower band $117.27). Trading in the lower third of its $110.89–$182.56 52-week range, the 3.96% drop on 5.50 million shares (+23% above the 4.47 million 20-day average) confirms active selling resistance near $135–$139."
+               "summary":  "Vistra (VST) closed at $148.74 on Dec 24, 2026, rebounding above its 200-day exponential moving average ($146.31) after signing a 20-year, 1,872 MW Beaver Valley nuclear deal with Amazon and clearing 12,529 MW at the PJM 2029/2030 auction ceiling ($337.83/MW-day). Q3 2026 Adjusted EBITDA jumped over 50% year-over-year to $2,378 million, reinforcing its long-term nuclear-and-gas moat. Still, Texas tightened data-center queue rules in December, the 50/100/200 EMA stack stays inverted, and holiday trading volume was thin, keeping the overall technical stance neutral.",
+               "technical":  "On Dec 24, 2026, VST closed at $148.74 (+0.55%) after trading between $147.02 and $149.69, placing it above EMA 50 ($136.11), EMA 100 ($139.90), and EMA 200 ($146.31)—exponential moving averages that track short-, medium-, and long-term trends. While reclaiming the 200-day line is constructive, the EMAs remain inverted (50 below 100 below 200), showing the broader trend has not fully flipped bullish yet. Momentum is firm: MACD 12/26/9 (a trend-momentum crossover gauge) sits at 4.03 versus its 1.53 signal line, with a +2.50 positive histogram, while RSI 14 (a 0–100 momentum gauge; over 70 is overbought) reads 64.72. Inside the 20-day Bollinger Bands (volatility envelope), price sits near the upper band at $150.39, well above the $134.41 middle and $118.43 lower bands—resistance sits near $150.39 and support near $146.31 and $136.11. In the 52-week range ($110.89–$182.56), VST is slightly above the midpoint. Volume of 1.22M shares was only 27% of the 4.56M 20-day average on Christmas Eve, so follow-through confirmation is lacking."
            },
     "th":  {
-               "caution":  "แรงกดดันระยะสั้นยังคงมีอยู่แม้กำไรแข็งแกร่ง ราคาสัญญาซื้อขายไฟฟ้าล่วงหน้าในตลาด ERCOT ที่อ่อนตัวลง รวมถึงแรงกดดันทางการเมืองและกฎระเบียบในเท็กซัสและ PJM ต่อการเชื่อมต่อโครงข่ายของดาต้าเซ็นเตอร์และค่าไฟภาคครัวเรือน อาจทำให้การขออนุญาตล่าช้าหรือกดดันอัตรากำไรค้าส่ง นอกจากนี้ สัญญาไฟ AI ขนาดใหญ่ส่วนใหญ่ ทั้ง AWS Comanche Peak และโครงการ West Texas เมื่อวันที่ 2 ธ.ค. จะเริ่มจ่ายไฟเต็มรูปแบบตั้งแต่ปลายปี 2027 เป็นต้นไป ขณะที่หนี้สินจากการซื้อกิจการ Cogentrix มูลค่า 4.0 พันล้านดอลลาร์เพิ่มความเสี่ยงด้านการบริหารหากราคาไฟอ่อนตัวลง",
+               "caution":  "ราคาระยะสั้นอยู่ใกล้แนวต้าน Bollinger Band บนที่ $150.39 ท่ามกลางปริมาณซื้อขายวันคริสต์มาสอีฟที่เบาบาง ขณะที่เส้น EMA ยังเรียงกลับหัว (50 \u003c 100 \u003c 200) จึงมีโอกาสย่อพักตัวกลับลงไปทดสอบแนวรับ $146.31 หรือ $136.11 ส่วนปัจจัยพื้นฐาน การตัดโครงการ 11.2 GW ออกจากคิว ERCOT และกฎค่าสายส่งใหม่ของ PUCT อาจชะลอโครงการดาต้าเซ็นเตอร์บางส่วน รวมถึงสัญญา Beaver Valley และโครงการ SMR ยังต้องใช้เวลาในการดำเนินการและขออนุญาต",
                "cons":  [
-                            "ราคาหุ้นยังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ที่ $182.56 อยู่ 28% และเคลื่อนไหวต่ำกว่าเส้น EMA 50, 100 และ 200 วัน",
-                            "ราคาไฟฟ้าล่วงหน้าใน ERCOT ที่ชะลอตัวและแรงกดดันด้านกฎระเบียบดาต้าเซ็นเตอร์ในเท็กซัสยังถ่วงความเชื่อมั่นตลาด",
-                            "ธุรกิจไฟฟ้าค้าปลีกยังคิดเป็น 73% ของรายได้ปี FY2025 ขณะที่สัญญาไฟ AI หลักส่วนใหญ่จะเริ่มรับรู้รายได้เต็มที่ตั้งแต่ปลายปี 2027",
-                            "การซื้อกิจการ Cogentrix มูลค่า 4.0 พันล้านดอลลาร์เพิ่มภาระหนี้และความเสี่ยงในการควบรวมควบคู่กับความผันผวนของราคาไฟค้าส่ง"
+                            "โครงสร้างเส้นค่าเฉลี่ย EMA ยังเรียงกลับหัว (EMA 50 ต่ำกว่า 100 และ 200) ทำให้แนวโน้มหลักยังไม่เป็นขาขึ้นเต็มตัว",
+                            "ERCOT ตัดโครงการโหลดขนาดใหญ่ 11.2 GW ออกจากคิวเมื่อ 10 ธ.ค. 2026 เพิ่มความเข้มงวดด้านกฎระเบียบในเท็กซัส",
+                            "สัญญาซื้อขายไฟนิวเคลียร์ขนาดใหญ่ (Amazon Beaver Valley, Comanche Peak) จะเริ่มทยอยรับรู้รายได้หลักช่วงปี 2027–2032 มากกว่าจะหนุนรายได้ปัจจุบันทันที",
+                            "การปรับขึ้นวันที่ 24 ธ.ค. เกิดบนปริมาณซื้อขายเบาบาง (1.22 ล้านหุ้น เทียบเฉลี่ย 4.56 ล้านหุ้น) จึงยังขาดแรงยืนยัน"
                         ],
-               "fundamental":  "Vistra มีกำลังการผลิตไฟฟ้าราว 50,000 MW จากก๊าซธรรมชาติ นิวเคลียร์ ถ่านหิน และโซลาร์ หลังปิดดีลซื้อกิจการ Cogentrix Energy มูลค่า 4.0 พันล้านดอลลาร์ (เพิ่มโรงไฟฟ้าก๊าซ 5,500 MW) เมื่อวันที่ 30 ต.ค. 2026 ทำให้บริษัทเป็นผู้ผลิตไฟฟ้าหลักที่ตอบโจทย์ดาต้าเซ็นเตอร์ AI ที่ต้องการไฟเสถียรตลอด 24 ชั่วโมง เมื่อวันที่ 6 พ.ย. 2026 Vistra รายงานรายได้ Q3 2026 ที่ 6.35 พันล้านดอลลาร์ (+27.7% YoY) และ Ongoing Operations Adjusted EBITDA สูงสุดเป็นประวัติการณ์ที่ 2.38 พันล้านดอลลาร์ (+50.4% YoY) พร้อมปรับเพิ่มเป้ารวมปี 2026 เป็น 7.1–7.5 พันล้านดอลลาร์ และเปิดเป้าปี 2027 ที่ 7.7–8.5 พันล้านดอลลาร์ รวมถึงเพิ่มวงเงินซื้อหุ้นคืนอีก 1.5 พันล้านดอลลาร์ ด้านดีล AI บริษัทมีสัญญาไฟนิวเคลียร์กับ Meta 2,609 MW, AWS 1,200 MW, โซลาร์กับ Microsoft 405 MW และร่วมทุนโรงไฟฟ้าก๊าซพร้อมกักเก็บพลังงาน 486 MW ใน West Texas เมื่อวันที่ 2 ธ.ค. อย่างไรก็ตาม รายได้ปี FY2025 (17.74 พันล้านดอลลาร์) ยังมาจากไฟฟ้าค้าปลีกถึง 73% โดยรายได้จากสัญญา AI จะเร่งตัวชัดตั้งแต่ปลายปี 2027",
-               "headline":  "Vistra เดินหน้าดีลไฟฟ้า AI ต่อเนื่อง แต่ราคาหุ้นยังติดแนวต้านขาลง",
+               "fundamental":  "Vistra ดำเนินธุรกิจผลิตไฟฟ้าควบคู่กับค้าปลีกไฟฟ้าแบบครบวงจรในสหรัฐฯ ครอบคลุมตลาดเท็กซัส, PJM และฝั่งตะวันตก โดยมีโรงไฟฟ้านิวเคลียร์ ก๊าซธรรมชาติ ถ่านหิน โซลาร์ และแบตเตอรี่กักเก็บพลังงาน ผลประกอบการ Q3 2026 (ประกาศ 6 พ.ย.) แสดง Ongoing Operations Adjusted EBITDA เติบโตกว่า 50% YoY แตะ $2,378 ล้าน และกำไรสุทธิ GAAP $1,140 ล้าน (รวมกำไรจากเฮดจ์ที่ยังไม่รับรู้ $559 ล้าน) พร้อมปรับกรอบคาดการณ์ Adjusted EBITDA ปี 2026 แคบลงเป็น $7.1–$7.5 พันล้าน และเปิดเป้าปี 2027 ที่ $7.7–$8.5 พันล้าน นอกจากนี้การปิดดีล Cogentrix Energy เมื่อเดือน ต.ค. ช่วยเพิ่มกำลังผลิตก๊าซราว 5,500 MW และอนุมัติงบซื้อหุ้นคืนเพิ่ม $1.5 พันล้าน ในห่วงโซ่อุปทาน AI บริษัทมีลูกค้าระดับไฮเปอร์สเกลเลอร์อย่าง Meta, AWS และดีล Amazon ล่าสุด แม้รายได้หลักจากสัญญาใหม่จะเริ่มเร่งตัวตั้งแต่ปี 2027 เป็นต้นไป",
+               "headline":  "ดีลนิวเคลียร์ Amazon หนุน Vistra ยืนเหนือเส้น 200 วัน แต่ยังรอกำลังซื้อยืนยัน",
                "news":  [
-                            "วันที่ 2 ธ.ค. 2026 Vistra ร่วมกับ Diamondback Energy และ Helix Digital Infrastructure ในเครือ KKR ประกาศร่วมทุน 2.3 พันล้านดอลลาร์ สร้างโรงไฟฟ้าก๊าซและระบบกักเก็บพลังงาน 486 MW ภายใต้สัญญา PPA 15 ปี เพื่อจ่ายไฟให้แคมปัสดาต้าเซ็นเตอร์ AI ใน West Texas เป้าเปิดดำเนินการปลายปี 2027",
-                            "วันที่ 6 พ.ย. 2026 Vistra รายงาน Adjusted EBITDA ไตรมาส 3 ปี 2026 สูงสุดเป็นประวัติการณ์ที่ 2.38 พันล้านดอลลาร์ (+50.4% YoY) จากรายได้ 6.35 พันล้านดอลลาร์ พร้อมปรับเพิ่มเป้า EBITDA ปี 2026 เป็น 7.1–7.5 พันล้านดอลลาร์ ตั้งเป้าปี 2027 ที่ 7.7–8.5 พันล้านดอลลาร์ และเพิ่มวงเงินซื้อหุ้นคืนอีก 1.5 พันล้านดอลลาร์",
-                            "วันที่ 30 ต.ค. 2026 Vistra ปิดดีลซื้อกิจการ Cogentrix Energy มูลค่า 4.0 พันล้านดอลลาร์ เพิ่มกำลังการผลิตก๊าซธรรมชาติรุ่นใหม่ 5,500 MW ในตลาด PJM, ISO New England และ ERCOT ดันกำลังผลิตรวมแตะราว 50,000 MW",
-                            "ต้นเดือน ธ.ค. 2026 มุมมองนักวิเคราะห์เริ่มแยกทาง โดย Jefferies ปรับเพิ่มราคาเป้าหมายเป็น $166 จาก $164 (Buy) เมื่อวันที่ 8 ธ.ค. ชี้กระแสเงินสดอิสระน่าสนใจ ขณะที่ BMO ปรับลดเป้าหมายเป็น $190 จาก $196 (Outperform) เมื่อวันที่ 4 ธ.ค. ท่ามกลางความกังวลด้านกฎระเบียบในเท็กซัส"
+                            "21 ธ.ค. 2026: Vistra เซ็นสัญญา PPA ระยะเวลา 20 ปีกับ Amazon เพื่อขายไฟ 1,872 MW จากโรงไฟฟ้านิวเคลียร์ Beaver Valley (ทยอยส่งมอบ 2027–2029) และร่วมมือกับ Amazon และ X-energy ศึกษาสร้างโรงไฟฟ้า SMR รุ่น Xe-100 ขนาด 960 MW (12 ยูนิต) ในพื้นที่เดียวกัน",
+                            "22 ธ.ค. 2026: Vistra แจ้งผ่านแบบฟอร์ม 8-K ว่าชนะการประมูลกำลังผลิต PJM ปี 2029/2030 รวม 12,528.9 MW ที่ราคาเฉลี่ยถ่วงน้ำหนักระดับเพดาน $337.83/MW-day คิดเป็นรายได้ค่ากำลังผลิตรวมราว $1.54 พันล้านต่อปี",
+                            "10–17 ธ.ค. 2026: ERCOT ตัดโครงการ 18 แห่งรวม 11.2 GW ออกจากคิวโหลดขนาดใหญ่ในเท็กซัส ขณะที่ PUCT อนุมัติกฎประนีประนอมให้ผู้ใช้ไฟรายใหญ่จ่ายค่าสายส่งขั้นต่ำ 85% ของกำลังไฟที่ทำสัญญาเป็นเวลา 15 ปี",
+                            "6 พ.ย. 2026: งบ Q3 2026 มี Ongoing Operations Adjusted EBITDA $2,378 ล้าน พร้อมปรับกรอบคาดการณ์ทั้งปี 2026 เป็น $7.1–$7.5 พันล้าน เปิดเป้าปี 2027 ที่ $7.7–$8.5 พันล้าน และเพิ่มวงเงินซื้อหุ้นคืน $1.5 พันล้าน",
+                            "ปลาย ธ.ค. 2026: BMO Capital ปรับเป้าราคาขึ้นเป็น $201 (Outperform) ขณะที่ Bank of America คงเป้า $215 (Buy) และ Morgan Stanley คงเป้า $211 (Buy) จากกระแสเงินสดสัญญาไฟฟ้านิวเคลียร์ระยะยาว"
                         ],
-               "opportunity":  "Vistra กำลังทยอยเปลี่ยนโรงไฟฟ้าค้าส่งให้กลายเป็นกระแสเงินสดระยะยาวที่มีสัญญารองรับจากกลุ่ม Hyperscaler ด้วยสัญญาไฟนิวเคลียร์ 20 ปีรวมกว่า 4 GW กับ Meta และ AWS ร่วมทุนโรงไฟฟ้าก๊าซ-แบตเตอรี่ 15 ปีใน West Texas และโรงไฟฟ้าก๊าซใหม่ 5,500 MW จาก Cogentrix ในตลาดไฟตึงตัวอย่าง PJM และ ERCOT บริษัทอยู่ในตำแหน่งที่ได้เปรียบจากความต้องการไฟ AI จนถึงปี 2030 ขณะที่กระแสเงินสดอิสระก่อนงบเติบโตปี 2027 ที่คาดไว้ 4.3–5.1 พันล้านดอลลาร์ ยังรองรับวงเงินซื้อหุ้นคืนคงเหลือราว 2.5 พันล้านดอลลาร์",
-               "opportunityCheck":  "คะแนนโอกาสจาก AI บนหน้าเว็บโดยรวมดูสมเหตุสมผล แต่คะแนนด้านตำแหน่งทางการแข่งขันในตลาดอาจยังอนุรักษนิยมไปเล็กน้อย หลังปิดดีล Cogentrix จนมีกำลังการผลิตราว 50 GW พร้อมคว้าสัญญาไฟนิวเคลียร์กับ Meta และ AWS รวมกว่า 4 GW รวมถึงดีล AI West Texas 486 MW เมื่อวันที่ 2 ธ.ค. ซึ่งยกระดับความได้เปรียบด้านไฟฟ้าเสถียรชัดเจน ขณะที่การให้คะแนนสัดส่วนรายได้จาก AI ไว้ระดับปานกลางยังเหมาะสม เพราะรายได้ปี FY2025 ถึง 73% ยังมาจากไฟฟ้าค้าปลีก และสัญญา AI ส่วนใหญ่จะเริ่มรับรู้รายได้จริงตั้งแต่ปลายปี 2027–2029",
+               "opportunity":  "กำลังผลิตไฟฟ้าคาร์บอนต่ำที่เดินเครื่องได้ตลอด 24 ชั่วโมงเป็นทรัพยากรที่หายากในตลาด PJM และ ERCOT ทำให้ Vistra มีอำนาจต่อรองราคาสูงเมื่อไฮเปอร์สเกลเลอร์แย่งชิงไฟฟ้า การล็อกกำลังผลิต 12,529 MW ที่ราคาเพดาน PJM ปี 2029/2030 ($337.83/MW-day) และดีล Amazon 20 ปีที่ Beaver Valley ช่วยเพิ่มความชัดเจนของกระแสเงินสดระยะยาว ควบคู่กับกำลังผลิตก๊าซจาก Cogentrix หากราคาผ่านแนวต้าน $150.39 พร้อมวอลุ่มหนาและศึกษาโครงการ SMR กับ X-energy คืบหน้า โอกาสเติบโตด้านพลังงาน AI จะยิ่งชัดเจนขึ้น",
+               "opportunityCheck":  "คะแนนย่อยโอกาสด้าน AI บนหน้าเพจโดยรวมสมเหตุสมผล แต่ยังประเมินต่ำกว่าความเป็นจริงเล็กน้อยในด้านตำแหน่งทางการตลาดและโอกาสต่อยอด หลังจากข่าวเดือน ธ.ค. ฉันจะขยับคะแนนด้านตำแหน่งทางการตลาดขึ้น เพราะดีล PPA นิวเคลียร์ 20 ปี ขนาด 1,872 MW กับ Amazon ที่ Beaver Valley ต่อยอดจากดีล Meta และ AWS พิสูจน์ว่า Vistra เป็นผู้ผลิตไฟฟ้าระดับแนวหน้าสำหรับไฮเปอร์สเกลเลอร์ รวมถึงขยับคะแนนโอกาสต่อยอดขึ้นเล็กน้อยจากโครงการศึกษา SMR ร่วมกับ X-energy (สูงสุด 960 MW) และการร่วมทุนจ่ายไฟให้ดาต้าเซ็นเตอร์ในเท็กซัส ส่วนสัดส่วนรายได้จาก AI ในปัจจุบันยังดูเหมาะสม เพราะสัญญาหลักจะเริ่มทยอยรับรู้ช่วงปี 2027–2029",
                "pros":  [
-                            "Adjusted EBITDA ไตรมาส 3 ปี 2026 ทำสถิติใหม่พุ่ง 50% YoY แตะ 2.38 พันล้านดอลลาร์ พร้อมเปิดเป้าปี 2027 ที่ 7.7–8.5 พันล้านดอลลาร์",
-                            "ดีลร่วมทุนดาต้าเซ็นเตอร์ AI ใน West Texas มูลค่า 2.3 พันล้านดอลลาร์เมื่อวันที่ 2 ธ.ค. เพิ่มสัญญา PPA 15 ปี ขนาด 486 MW เริ่มจ่ายไฟปลายปี 2027",
-                            "สัญญาไฟฟ้านิวเคลียร์ระยะยาวกว่า 4 GW กับ Meta (2,609 MW) และ AWS (1,200 MW) ช่วยเพิ่มความแน่นอนของกระแสเงินสดหลายสิบปี",
-                            "การปิดดีล Cogentrix เมื่อวันที่ 30 ต.ค. เพิ่มโรงไฟฟ้าก๊าซ 5,500 MW ดันกำลังการผลิตรวมเป็นราว 50,000 MW ในตลาดไฟฟ้าสำคัญของสหรัฐฯ",
-                            "บอร์ดอนุมัติวงเงินซื้อหุ้นคืนเพิ่มอีก 1.5 พันล้านดอลลาร์เมื่อวันที่ 6 พ.ย. ทำให้วงเงินคงเหลือรวมราว 2.5 พันล้านดอลลาร์ถึงสิ้นปี 2028"
+                            "เซ็นสัญญา PPA นิวเคลียร์ 20 ปี ขนาด 1,872 MW กับ Amazon ที่ Beaver Valley เมื่อ 21 ธ.ค. 2026 พร้อมศึกษาสร้าง SMR ขนาด 960 MW ร่วมกับ X-energy",
+                            "ชนะประมูลกำลังผลิต PJM ปี 2029/2030 รวม 12,529 MW ที่ราคาเพดาน $337.83/MW-day (ราว $1.54 พันล้าน/ปี)",
+                            "Q3 2026 Ongoing Operations Adjusted EBITDA โตเกิน 50% YoY แตะ $2,378 ล้าน พร้อมตั้งเป้าปี 2027 ที่ $7.7–$8.5 พันล้าน",
+                            "ราคากลับมายืนเหนือเส้น EMA 50/100/200 ได้พร้อมกัน โดยมีแรงส่ง MACD เป็นบวกชัดเจน (histogram +2.50)"
                         ],
                "risks":  [
-                             "ความเสี่ยงด้านนโยบายและกฎระเบียบในเท็กซัส (ERCOT) และ PJM ต่อการเชื่อมต่อไฟฟ้าดาต้าเซ็นเตอร์แบบ Co-located หรือ Behind-the-meter และแรงต้านเรื่องค่าไฟภาคประชาชน",
-                             "ราคาไฟฟ้าล่วงหน้าใน ERCOT หรือ PJM ที่อ่อนตัวต่อเนื่อง อาจกดดันอัตรากำไรของกำลังการผลิตส่วนที่ยังไม่มีสัญญาระยะยาวรองรับ",
-                             "ความเสี่ยงด้านการก่อสร้าง การขออนุญาต และการส่งมอบโครงการ West Texas 486 MW การเพิ่มกำลังผลิตนิวเคลียร์ (Uprates) หรือการควบรวมโรงไฟฟ้า Cogentrix",
-                             "ภาระหนี้และต้นทุนดอกเบี้ยที่สูงขึ้นหลังดีล Cogentrix มูลค่า 4.0 พันล้านดอลลาร์ หากกระแสเงินสดอิสระต่ำกว่ากรอบคาดการณ์"
+                             "กฎระเบียบสายส่งและคิวเชื่อมต่อไฟ: กฎค่าสายส่งขั้นต่ำ 85% นาน 15 ปีของ PUCT และการคัดกรองคิว ERCOT อาจทำให้โครงการดาต้าเซ็นเตอร์รายเล็กชะลอตัว",
+                             "ความเสี่ยงด้านระยะเวลาและต้นทุน: การเพิ่มกำลังผลิตนิวเคลียร์ การทยอยส่งมอบไฟดีล Beaver Valley (2027–2029) และการพัฒนา SMR เผชิญขั้นตอนอนุญาตและก่อสร้างระยะยาว",
+                             "ความผันผวนของราคาไฟฟ้าและการเฮดจ์: อัตรากำไรโรงไฟฟ้าก๊าซและธุรกิจค้าปลีกยังอ่อนไหวต่อสภาพอากาศ ราคาพลังงาน และกำไรขาดทุนทางบัญชีจากสัญญาเฮดจ์"
                          ],
-               "summary":  "หุ้น Vistra (VST) ปิดที่ $131.62 เมื่อวันที่ 10 ธ.ค. 2026 ร่วงลง 3.96% ด้วยวอลุ่มสูงกว่าค่าเฉลี่ย และยังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($182.56) ถึง 28% ในเชิงพื้นฐาน ป้อมปราการธุรกิจยังแข็งแกร่ง หลังรายงาน Adjusted EBITDA ไตรมาส 3 ทำสถิติใหม่ 2.38 พันล้านดอลลาร์ (+50% YoY) เมื่อวันที่ 6 พ.ย. ตั้งเป้า EBITDA ปี 2027 ที่ 7.7–8.5 พันล้านดอลลาร์ เพิ่มวงเงินซื้อหุ้นคืน 1.5 พันล้านดอลลาร์ และประกาศดีลไฟฟ้า AI 486 MW ใน West Texas เมื่อวันที่ 2 ธ.ค. แต่ราคาไฟ ERCOT ที่อ่อนตัว ข่าวกฎระเบียบในเท็กซัส และแนวต้านทางเทคนิคยังกดดันราคาหุ้นระยะสั้น",
-               "technical":  "ภาพรวมทางเทคนิคของ VST ยังอยู่ในโทนขาลง (bearish) แม้จะพยายามรีบาวด์ช่วงต้นเดือนธันวาคม ที่ราคาปิด $131.62 วันที่ 10 ธ.ค. 2026 หุ้นยังอยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA — เส้นบอกแนวโน้มราคาเฉลี่ย) ทั้ง 3 เส้น ได้แก่ EMA 50 ($134.59), EMA 100 ($140.17) และ EMA 200 ($147.18) ซึ่งเรียงตัวแบบขาลงและทำหน้าที่เป็นแนวต้านซ้อนกัน ด้านโมเมนตัมยังก้ำกึ่ง โดย MACD (12/26/9 — ตัวชี้วัดแรงส่งแนวโน้ม) อยู่ที่ -0.64 ยังอยู่ในแดนลบ แม้จะอยู่เหนือเส้น Signal ที่ -2.18 โดยมี Histogram เป็นบวก +1.54 สะท้อนแรงฟื้นตัวระยะสั้นที่ยังไม่มั่นคง ขณะที่ RSI 14 (ดัชนีวัดแรงซื้อขายระดับ 0–100; ต่ำกว่า 30 คือขายมากเกินไป สูงกว่า 70 คือซื้อมากเกินไป) อยู่ที่ 50.42 เป็นกลาง ในกรอบ Bollinger Bands (20/2 — แถบวัดความผันผวน) ราคาขึ้นไปทดสอบ $138.29 ระหว่างวันเกือบชนกรอบบน ($138.94) ก่อนถูกขายกลับลงมาใกล้แนวรับเส้นกลางที่ $128.10 (กรอบล่าง $117.27) ราคาอยู่ในโซนล่างของกรอบ 52 สัปดาห์ ($110.89–$182.56) และการร่วง 3.96% บนปริมาณซื้อขาย 5.50 ล้านหุ้น (สูงกว่าค่าเฉลี่ย 20 วันที่ 4.47 ล้านหุ้นถึง 23%) ยืนยันแรงขายหนาแน่นบริเวณแนวต้าน $135–$139"
+               "summary":  "Vistra (VST) ปิดที่ $148.74 เมื่อวันที่ 24 ธ.ค. 2026 ฟื้นตัวกลับมายืนเหนือเส้นค่าเฉลี่ยเคลื่อนที่ EMA 200 วัน ($146.31) หลังประกาศดีลนิวเคลียร์ Beaver Valley 20 ปี ขนาด 1,872 MW กับ Amazon และชนะประมูล PJM ปี 2029/2030 รวม 12,529 MW ที่ราคาเพดาน $337.83/MW-day ด้านงบ Q3 2026 มี Adjusted EBITDA พุ่งกว่า 50% YoY แตะ $2,378 ล้าน ตอกย้ำความแข็งแกร่งของพอร์ตก๊าซและนิวเคลียร์ อย่างไรก็ตาม เท็กซัสคุมเข้มคิวดาต้าเซ็นเตอร์มากขึ้น เส้น EMA ยังเรียงกลับหัว และปริมาณซื้อขายช่วงวันหยุดเบาบาง ทำให้มุมมองเทคนิคโดยรวมยังเป็นกลาง (neutral)",
+               "technical":  "วันที่ 24 ธ.ค. 2026 หุ้น VST ปิดที่ $148.74 (+0.55%) แกว่งในกรอบ $147.02–$149.69 โดยกลับมายืนเหนือ EMA 50 ($136.11), EMA 100 ($139.90) และ EMA 200 ($146.31) ซึ่งเป็นเส้นค่าเฉลี่ยเคลื่อนที่สำหรับดูแนวโน้มระยะสั้น กลาง และยาว อย่างไรก็ตาม ลำดับเส้นยังคงกลับหัว (50 \u003c 100 \u003c 200) แปลว่าแนวโน้มหลักยังไม่เปลี่ยนเป็นขาขึ้นเต็มตัว ด้านแรงส่ง (momentum) ดูแข็งแรงขึ้น โดย MACD 12/26/9 (เครื่องมือดูการตัดกันของแนวโน้ม) อยู่ที่ 4.03 สูงกว่าเส้นสัญญาณ 1.53 และมี histogram บวก +2.50 ส่วน RSI 14 (มาตรวัดแรงซื้อขาย 0–100; เกิน 70 คือซื้อมากเกินไป) อยู่ที่ 64.72 ในกรอบความผันผวน Bollinger Bands 20/2 ราคาเข้าใกล้ขอบบนที่ $150.39 ซึ่งอยู่สูงกว่าเส้นกลาง $134.41 และขอบล่าง $118.43 มาก จึงมีแนวต้านระยะสั้นแถว $150.39 และแนวรับที่ $146.31 และ $136.11 เมื่อเทียบกรอบ 52 สัปดาห์ ($110.89–$182.56) ราคาอยู่เหนือจุดกึ่งกลางเล็กน้อย แต่ปริมาณซื้อขาย 1.22 ล้านหุ้นคิดเป็นเพียง 27% ของค่าเฉลี่ย 20 วัน (4.56 ล้านหุ้น) ในช่วงวันคริสต์มาสอีฟ จึงยังไม่ยืนยันการเบรกเอาต์"
            },
     "sources":  [
                     {
-                        "date":  "2026-12-02",
-                        "publisher":  "Vistra Corp. Investor Relations",
-                        "title":  "Vistra, Diamondback Energy, and Helix Digital Infrastructure Announce Partnership and Multi-Technology Power Agreement for a Data Center Campus in West Texas",
-                        "url":  "https://investor.vistracorp.com/2026-12-02-Vistra,-Diamondback-Energy,-and-Helix-Digital-Infrastructure-Announce-Partnership-and-Multi-Technology-Power-Agreement-for-a-Data-Center-Campus-in-West-Texas"
-                    },
-                    {
-                        "date":  "2026-12-02",
-                        "publisher":  "Diamondback Energy Investor Relations",
-                        "title":  "Vistra, Diamondback Energy, and Helix Digital Infrastructure Announce Partnership and Multi-Technology Power Agreement for a Data Center Campus in West Texas",
-                        "url":  "https://ir.diamondbackenergy.com/news-releases/news-release-details/vistra-diamondback-energy-and-helix-digital-infrastructure"
-                    },
-                    {
-                        "date":  "2026-11-06",
-                        "publisher":  "Vistra Corp. Investor Relations",
-                        "title":  "Vistra Reports Third Quarter 2026 Results",
-                        "url":  "https://investor.vistracorp.com/news-releases/news-release-details/vistra-reports-third-quarter-2026-results"
-                    },
-                    {
                         "date":  "2026-02-27",
-                        "publisher":  "U.S. Securities and Exchange Commission (SEC EDGAR)",
-                        "title":  "Vistra Corp. Form 10-K Annual Report for the Fiscal Year Ended December 31, 2025",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000006/0001692819-26-000006-index.htm"
+                        "publisher":  "U.S. SEC (Vistra Corp. FY2025 Form 10-K)",
+                        "title":  "Vistra Corp. Form 10-K for Fiscal Year Ended December 31, 2025",
+                        "url":  "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000006/0001692819-26-000006-index.html"
+                    },
+                    {
+                        "date":  "2026-11-09",
+                        "publisher":  "U.S. SEC (Vistra Corp. Q3 2026 Form 10-Q)",
+                        "title":  "Vistra Corp. Form 10-Q for Quarterly Period Ended September 30, 2026",
+                        "url":  "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/0001692819-26-000025-index.html"
+                    },
+                    {
+                        "date":  "2026-12-22",
+                        "publisher":  "U.S. SEC EDGAR (Vistra Corp. Filings)",
+                        "title":  "Vistra Corp. CIK 0001692819 EDGAR Filings (incl. Dec 2026 Form 8-K for Beaver Valley \u0026 PJM 2029/2030 Auction)",
+                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0001692819"
+                    },
+                    {
+                        "date":  "2026-12-21",
+                        "publisher":  "Vistra Corp. Investor Relations",
+                        "title":  "Vistra Corp. Investor Relations — News Releases \u0026 Financial Results",
+                        "url":  "https://investor.vistracorp.com/"
                     }
                 ],
     "revenueMix":  {
-                       "fiscalYear":  "FY2025",
+                       "fiscalYear":  "FY2025 (gross segment share before intersegment eliminations; consolidated revenue $17,738M)",
                        "segments":  [
                                         {
                                             "ai":  "none",
-                                            "name":  "Retail Electricity (ERCOT \u0026 Northeast/Midwest)",
-                                            "name_th":  "ไฟฟ้าค้าปลีก (ERCOT และตะวันออกเฉียงเหนือ/มิดเวสต์)",
-                                            "pct":  73
+                                            "name":  "Retail electricity \u0026 gas",
+                                            "name_th":  "ค้าปลีกไฟฟ้าและก๊าซ",
+                                            "pct":  55
                                         },
                                         {
                                             "ai":  "partly",
-                                            "name":  "East Wholesale \u0026 Nuclear Generation (PJM, ISO-NE, NYISO)",
-                                            "name_th":  "ผลิตไฟฟ้าค้าส่งและนิวเคลียร์ภาคตะวันออก (PJM, ISO-NE, NYISO)",
-                                            "pct":  19
+                                            "name":  "East generation (PJM/ISO-NE)",
+                                            "name_th":  "ผลิตไฟฟ้าฝั่งตะวันออก (PJM/ISO-NE)",
+                                            "pct":  24
                                         },
                                         {
                                             "ai":  "partly",
-                                            "name":  "Texas Wholesale \u0026 Nuclear Generation (ERCOT)",
-                                            "name_th":  "ผลิตไฟฟ้าค้าส่งและนิวเคลียร์รัฐเท็กซัส (ERCOT)",
-                                            "pct":  5
+                                            "name":  "Texas generation (ERCOT)",
+                                            "name_th":  "ผลิตไฟฟ้าเท็กซัส (ERCOT)",
+                                            "pct":  20
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "West Generation, Asset Closure \u0026 Other",
-                                            "name_th":  "ผลิตไฟฟ้าภาคตะวันตก การปิดโรงไฟฟ้า และอื่นๆ",
-                                            "pct":  3
+                                            "name":  "West \u0026 asset closure",
+                                            "name_th":  "ฝั่งตะวันตกและโรงไฟฟ้าที่อยู่ระหว่างปิด",
+                                            "pct":  1
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000006/0001692819-26-000006-index.htm"
+                       "source":  "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000006/0001692819-26-000006-index.html"
                    }
 }

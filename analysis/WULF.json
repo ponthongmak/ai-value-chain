@@ -2,85 +2,47 @@
     "ticker":  "WULF",
     "name":  "TeraWulf",
     "symbol":  "NASDAQ:WULF",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:16:37Z",
+    "generatedAt":  "2026-12-25T14:24:23Z",
     "costUsd":  null,
+    "durationSec":  77,
+    "tokens":  null,
     "stance":  "bearish",
     "thesis":  "watch",
     "indicators":  {
                        "symbol":  "NASDAQ:WULF",
                        "yahoo":  "WULF",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:13:43Z",
-                       "price":  10.2,
-                       "open":  10.79,
-                       "high":  11.23,
-                       "low":  10.15,
-                       "volume":  42235500,
-                       "avgVolume20":  45611750,
-                       "changePct":  -8.85,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T14:23:09Z",
+                       "price":  10.68,
+                       "open":  10.4,
+                       "high":  10.76,
+                       "low":  10.35,
+                       "volume":  22061800,
+                       "avgVolume20":  46332295,
+                       "changePct":  1.91,
                        "historyDays":  501,
-                       "ema50":  12.48,
-                       "ema100":  14.22,
-                       "ema200":  15.19,
+                       "ema50":  11.69,
+                       "ema100":  13.46,
+                       "ema200":  14.68,
                        "bb":  {
-                                  "upper":  13.51,
-                                  "middle":  11.43,
-                                  "lower":  9.34
+                                  "upper":  13.06,
+                                  "middle":  10.76,
+                                  "lower":  8.46
                               },
                        "macd":  {
                                     "macd":  -0.39,
-                                    "signal":  -0.35,
-                                    "hist":  -0.04
+                                    "signal":  -0.48,
+                                    "hist":  0.1
                                 },
-                       "rsi14":  42.27,
+                       "rsi14":  49.02,
                        "high52w":  29.84,
-                       "low52w":  9.05,
+                       "low52w":  8.26,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         28.78
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         26.97
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         26.06
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         25.83
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         25.58
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         24.7
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         23.58
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         21.18
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         22.21
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         20.24
-                                     ],
                                      [
                                          "2026-07-08",
                                          22.83
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          10.2
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         9.24
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         8.71
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         9.21
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         10.06
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         10.31
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         11.24
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         10.38
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         9.92
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         10.48
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         10.68
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          23.67,
-                                          23.8,
-                                          23.89,
-                                          23.97,
-                                          24.03,
-                                          24.06,
-                                          24.04,
-                                          23.93,
-                                          23.86,
-                                          23.72,
                                           23.68,
                                           23.66,
                                           23.6,
@@ -642,113 +634,121 @@
                                           12.71,
                                           12.63,
                                           12.57,
-                                          12.48
+                                          12.48,
+                                          12.35,
+                                          12.21,
+                                          12.09,
+                                          12.01,
+                                          11.95,
+                                          11.92,
+                                          11.86,
+                                          11.78,
+                                          11.73,
+                                          11.69
                                       ]
                    },
     "en":  {
-               "caution":  "The key warning sign is leverage colliding with tighter AI-infrastructure credit markets. TeraWulf already carried about $5.23B in debt on its Sep 30, 2026 balance sheet alongside -$12.8M in Q3 Adjusted EBITDA; adding a reported $5B high-yield bond plus ~$1B in equity would nearly double debt obligations. On Dec 10, competitor Nscale paused an Anthropic campus over financing, showing that even marquee AI leases face severe execution and refinancing risks if bond yields stay elevated.",
+               "caution":  "The $5.25 billion senior secured note offering at 10.250% substantially lifts leverage and interest expenses, even with Anthropic sharing part of the coupon. While Q3 2026 net income jumped on non-cash warrant gains, Adjusted EBITDA stayed negative at $(12.8) million due to heavy upfront build-out costs. Any construction delay or cost overrun at the Kentucky Justified campus, or renewed weakness in high-yield credit markets, could pressure the stock further toward its $8.26 52-week low.",
                "cons":  [
-                            "Early-December reports of a $5B high-yield bond sale plus ~$1B in equity would nearly double debt on top of ~$5.23B carrying debt as of Sep 30, 2026.",
-                            "Non-GAAP Adjusted EBITDA remained negative at -$12.8M in Q3 2026 despite 51% revenue growth, leaving cash flow thin during peak capex.",
-                            "Peer Nscale paused its Anthropic data center on Dec 10 over financing, amplifying sector-wide fears around neocloud funding and delays.",
-                            "Heavy customer concentration in Anthropic and multi-year construction timelines (late 2027–Q2 2028) expose WULF to cost overruns and rate risk."
+                            "The $5.25 billion 10.250% note offering roughly doubles total debt and raises interest costs to 8.5625% net for TeraWulf.",
+                            "Shares trade below all three EMAs and remain down 64% from the $29.84 52-week high.",
+                            "Q3 2026 Adjusted EBITDA stayed negative at $(12.8) million despite strong top-line revenue growth.",
+                            "Heavy capital spending and prior equity/warrant structures expose shareholders to financing and execution risk in Kentucky.",
+                            "Bitcoin mining revenue shrank to $13.2 million in Q3 2026, leaving little cash buffer during the AI ramp."
                         ],
-               "fundamental":  "TeraWulf has rapidly repositioned itself from a Bitcoin miner into a power-first AI data center landlord. In Q3 2026 (ended Sep 30), total revenue rose 51% year-over-year to $76.2M, with HPC leasing surging to $63.0M (83% of sales) while Bitcoin mining fell 69.5% to $13.2M. Lake Mariner operates 102 MW of live IT capacity with 336 MW under construction (CB-4 delivering in Q4 2026; CB-5 in early 2027). Strategically, TeraWulf\u0027s 20-year, ~$19B Anthropic lease for 401 MW in Hawesville, Kentucky—backed by a Google credit guarantee and a Fluor EPC contract—plus 1 GW of contracted power at Muskie validate its low-carbon power moat. Yet Non-GAAP Adjusted EBITDA was still -$12.8M in Q3, and roughly $5.23B in carrying debt (~$5.73B principal) before any new $5B bond issue makes capital discipline critical.",
-               "headline":  "AI lease boom clashes with $5B bond fears, leaving WULF near 52-week lows",
+               "fundamental":  "TeraWulf has rapidly pivoted from Bitcoin mining to AI and high-performance computing (HPC) data center leasing. In FY2025 (Form 10-K, filed Feb 27, 2026), digital asset mining still supplied $151.6 million (90%) of $168.5 million total revenue, while HPC leasing was just $16.9 million (10%). By Q3 2026, total revenue reached $76.2 million (+51% YoY), with HPC leasing surging to $63.0 million (83% of revenue) and mining falling to $13.2 million. Using trailing twelve months through Q3 2026 ($190.8 million total), AI/HPC leasing now represents roughly 66% ($125.6 million) and mining 34% ($65.1 million). Delivery of the 168 MW CB-4 facility in December 2026 lifts active Lake Mariner IT capacity to 270 MW and annualized lease revenue to roughly $500 million. A $19 billion, 20-year Anthropic lease in Kentucky backed by Google credit support anchors long-term visibility, though profitability remains weighed down by heavy upfront build-out spending and 10.250% project debt.",
+               "headline":  "AI Data Center Ramp Accelerates, but $5.25B High-Yield Debt Pressures Shares",
                "news":  [
-                            "Nov 4, 2026: TeraWulf secured a Google credit backstop to support project financing for its 20-year, ~$19B Anthropic lease (401 MW in Hawesville, KY) and signed a GMP EPC contract with Fluor for late 2027–Q2 2028 delivery.",
-                            "Nov 6, 2026: Q3 2026 revenue climbed 51% YoY to $76.2M as HPC lease revenue jumped to $63.0M (83% of total), while Adjusted EBITDA came in at -$12.8M and contracted power at Muskie, KY expanded to 1 GW.",
-                            "Nov 27, 2026: Jane Street Group disclosed a 5.9% passive stake in TeraWulf via a Schedule 13G filing with the SEC.",
-                            "Dec 3–4, 2026: Financial Times and Reuters reported TeraWulf is preparing a $5B Morgan Stanley-led high-yield bond sale (plus ~$1B equity) to build the Kentucky Anthropic campus, sparking a 13%–14.5% one-day stock drop on Dec 4.",
-                            "Dec 10, 2026: WULF fell 8.85% to $10.20 after reports that rival Nscale paused its Anthropic campus over financing and Nvidia\u0027s 10-Q flagged neocloud funding hurdles amid a broader market selloff."
+                            "On December 16, 2026, TeraWulf subsidiary Raylan Finance LLC priced $5.25 billion of 10.250% senior secured notes due 2031 (closing scheduled December 28, 2026) to fund the Justified Data Campus in Hawesville, Kentucky under a 20-year lease with Anthropic; Anthropic covers 1.6875% of the coupon and TeraWulf bears 8.5625%.",
+                            "In mid-December 2026, TeraWulf delivered CB-4, a 168 MW purpose-built AI data center at Lake Mariner in New York on budget and in under 12 months, raising active IT capacity to 270 MW and average annual run-rate lease revenue to roughly $500 million.",
+                            "On November 6, 2026, TeraWulf reported Q3 2026 revenue of $76.2 million (+51% YoY), led by $63.0 million in HPC lease revenue (83% of total), with net income lifted by non-cash warrant fair-value gains while Adjusted EBITDA came in at $(12.8) million.",
+                            "On November 4, 2026, TeraWulf secured a Google credit backstop supporting project financing for its $19 billion Anthropic lease and executed a definitive EPC construction agreement with Fluor Enterprises for three Kentucky data center buildings.",
+                            "In December 2026, several analysts trimmed price targets while keeping Buy/Overweight ratings to reflect heavier debt—including Jefferies ($14 to $12), Cantor Fitzgerald ($28 to $20), and Oppenheimer ($25 to $20)."
                         ],
-               "opportunity":  "If TeraWulf secures reasonable terms on its Kentucky project financing, the Google credit backstop sharply reduces tenant credit risk until Anthropic reaches investment grade. Meanwhile, Lake Mariner\u0027s CB-4 hall is slated to begin rent in Q4 2026 and CB-5 in early 2027, offering near-term cash-flow inflection as contracted megawatts turn into recurring lease revenue. With WULF trading near its $9.05 52-week low, successful debt pricing and on-time megawatt deliveries could narrow the gap between contracted backlog and valuation.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity profile understates how fast TeraWulf has shifted. AI revenue exposure deserves an upward revision because HPC leasing already makes up 83% of Q3 2026 revenue and 66% over the trailing twelve months, far beyond the old FY2025 split. Market position should also move higher after TeraWulf landed a 20-year, ~$19B Anthropic lease with a Google credit backstop and expanded Kentucky power to 1 GW, though heavy debt-financing dependence keeps its competitive standing below tier-one data center REITs.",
+               "opportunity":  "TeraWulf now converts contracted AI power into recurring rent at meaningful scale. With CB-4 online, annualized lease revenue sits near $500 million, and management targets roughly $700 million once CB-5 delivers in Q1 2027. Backed by Google credit support and a 20-year Anthropic lease, plus expanded power access up to 1 GW at its Muskie site, successful execution and stable cash-flow conversion could gradually shift investor focus from debt fears back to long-duration infrastructure value.",
+               "opportunityCheck":  "The AI revenue exposure score looks slightly too low because it lags TeraWulf’s rapid 2026 pivot: trailing twelve-month HPC leasing has already reached 66% of revenue (and 83% in Q3 2026), with CB-4 lifting run-rate leases to about $500 million. I would also nudge the market-position score upward modestly, since the Google credit backstop, $19 billion Anthropic lease, and fast 168 MW CB-4 delivery prove execution credibility beyond an early-stage entrant. Optionality should stay restrained until the heavy Kentucky debt load is absorbed.",
                "pros":  [
-                            "Q3 2026 HPC lease revenue surged to $63.0M (83% of total sales), proving the pivot from Bitcoin mining to AI hosting is live.",
-                            "Secured a 20-year, ~$19B Anthropic lease (401 MW in Kentucky) backed by a Google credit guarantee and a Fluor EPC contract on Nov 4, 2026.",
-                            "Lake Mariner runs 102 MW of revenue-generating IT capacity with 336 MW under construction (CB-4 starting rent in Q4 2026) and 1 GW contracted at Muskie.",
-                            "Ended Q3 2026 with ~$2.4B in total cash and restricted cash to support near-term construction milestones."
+                            "CB-4 delivery (168 MW) lifts Lake Mariner active IT capacity to 270 MW and run-rate lease revenue to ~$500 million.",
+                            "Q3 2026 HPC lease revenue surged to $63.0 million (83% of total), confirming the pivot away from Bitcoin mining.",
+                            "A Google credit backstop and 20-year, $19 billion Anthropic lease anchor long-term contracted revenue visibility.",
+                            "Anthropic shares part of the new note coupon, trimming TeraWulf\u0027s net interest cost from 10.250% to 8.5625%."
                         ],
                "risks":  [
-                             "High-yield bond market stress could raise borrowing costs or delay closing the reported $5B Kentucky financing package.",
-                             "Further equity issuance (~$1B reported alongside the bonds) and warrant/convertible note overhangs risk diluting shareholders.",
-                             "Construction delays or cost overruns beyond the $8M–$10M per IT MW budget at Lake Mariner or Hawesville would push back rent start dates.",
-                             "Counterparty and AI-capex cyclicality: heavy dependence on Anthropic and broader neocloud financing sentiment."
+                             "High debt service burden from $5.25 billion of 10.250% senior secured notes due 2031 (8.5625% net to WULF).",
+                             "Construction execution, cost overrun, and permitting risks across the Kentucky Justified campus and Lake Mariner CB-5.",
+                             "Tenant concentration risk tied heavily to Anthropic and Fluidstack AI infrastructure build-outs.",
+                             "Negative Adjusted EBITDA ($(12.8) million in Q3 2026) and potential future equity dilution if capital costs rise.",
+                             "Sensitivity to U.S. high-yield credit spreads and valuation swings across AI infrastructure peers."
                          ],
-               "summary":  "TeraWulf (WULF) closed at $10.20 on Dec 10, 2026, down 8.85% on the day and 65.8% below its 52-week high, even as its AI pivot accelerates. In Q3 2026 (reported Nov 6), HPC lease revenue jumped to $63.0M—83% of total sales—and the company secured a Google credit backstop for its 20-year, ~$19B Anthropic lease in Kentucky. However, Dec 4 reports of a planned $5B high-yield bond sale and Dec 10 peer financing delays triggered heavy selling, putting the balance-sheet execution of its moat thesis on watch.",
-               "technical":  "WULF\u0027s technical posture is bearish across all timeframes as of Dec 10, 2026. At $10.20, the stock trades in a classic downtrend below its three exponential moving averages (EMAs, which track average price trends): EMA 50 at $12.48, EMA 100 at $14.22, and EMA 200 at $15.19, stacked in bearish order. Momentum confirms the weakness: MACD (a trend-momentum gauge comparing two moving averages) sits at -0.39 below its -0.35 signal line with a -0.04 histogram, while RSI 14 (a 0–100 momentum index; under 30 is oversold) reads 42.27—weak, but not yet oversold. Volatility bands show price sitting well under the 20-day Bollinger Band middle line ($11.43) and approaching the lower band ($9.34), near the bottom of its $9.05–$29.84 52-week range. Volume on Dec 10\u0027s 8.85% drop was 42.24M shares, slightly below the 45.61M 20-day average, showing steady selling rather than capitulation. Immediate support sits at $9.34 and $9.05; overhead resistance starts at $11.43 and $12.48."
+               "summary":  "TeraWulf (WULF) closed December 24, 2026 at $10.68 (+1.91%), sitting near the lower end of its 52-week range ($8.26–$29.84) as investors weigh rapid AI data center execution against sharply higher leverage. On December 16, 2026, a subsidiary priced $5.25 billion of 10.250% senior secured notes to build its Kentucky campus leased to Anthropic, while mid-December delivery of the 168 MW CB-4 building lifted annualized lease revenue to roughly $500 million. Technical posture remains bearish below all key moving averages, and the long-term thesis shifts to watch pending debt-funded execution.",
+               "technical":  "As of December 24, 2026, WULF closed at $10.68 (+1.91%; range $10.35–$10.76) with 501 trading days of history. The primary trend is bearish: price sits below all three EMAs — exponential moving averages that track trend speed — stacked negatively with EMA 50 at $11.69, EMA 100 at $13.46, and EMA 200 at $14.68. That puts shares 8.6% below the 50-day and 27.2% below the 200-day trend line. Momentum shows early stabilization rather than a reversal. MACD (12/26/9) — a trend-momentum gauge comparing fast and slow averages — is still negative at -0.39, but above its -0.48 signal line with a +0.10 histogram. RSI 14 — a 0–100 momentum gauge where under 30 is oversold — reads a neutral 49.02. Within the Bollinger Bands (20/2) — a volatility envelope around the 20-day average — price sits just under the $10.76 middle band ($8.46 lower, $13.06 upper), leaving WULF down 64.2% from its $29.84 52-week high and near the bottom 11% of its $8.26–$29.84 range. Volume of 22.1 million was less than half the 20-day average (46.3 million), so the rebound lacks conviction. Support sits at $8.46 and $8.26; resistance stands at $10.76, $11.69, and $13.06–$13.46."
            },
     "th":  {
-               "caution":  "จุดที่ต้องระวังที่สุดคือภาระหนี้ที่พุ่งสูงท่ามกลางตลาดสินเชื่อกลุ่ม AI ที่ตึงตัวขึ้น ณ 30 ก.ย. 2026 TeraWulf มีหนี้ตามบัญชีราว $5.23B ขณะที่ Adjusted EBITDA ไตรมาส 3 ยังติดลบ -$12.8M หากออกหุ้นกู้ความเสี่ยงสูงเพิ่ม $5B และเพิ่มทุนอีกราว $1B ภาระหนี้จะเกือบเท่าตัว ยิ่งเมื่อวันที่ 10 ธ.ค. คู่แข่งอย่าง Nscale ต้องพักงานสร้างศูนย์ข้อมูลให้ Anthropic เพราะจัดหาเงินทุนไม่ทัน สะท้อนว่าแม้มีสัญญาใหญ่ก็ยังเสี่ยงด้านการเงินและดอกเบี้ยสูง",
+               "caution":  "การออกหุ้นกู้มีหลักประกันมูลค่า 5.25 พันล้านดอลลาร์ ที่ดอกเบี้ย 10.250% ทำให้ภาระหนี้และดอกเบี้ยจ่ายพุ่งขึ้นมาก แม้ Anthropic จะช่วยรับภาระบางส่วนแล้วก็ตาม แม้กำไรสุทธิ Q3 2026 จะพลิกเป็นบวกจากรายการที่ไม่ใช่เงินสด (การตีมูลค่าวอร์แรนต์) แต่ Adjusted EBITDA ยังติดลบ 12.8 ล้านดอลลาร์ จากต้นทุนก่อสร้างล่วงหน้า หากโครงการที่เคนทักกีล่าช้า ต้นทุนบานปลาย หรือตลาดตราสารหนี้ผลตอบแทนสูงตึงตัว หุ้นอาจถูกกดดันกลับลงไปทดสอบจุดต่ำสุด 52 สัปดาห์ที่ $8.26 ได้",
                "cons":  [
-                            "ข่าวแผนออกหุ้นกู้ high-yield $5B บวกเพิ่มทุน ~$1B เมื่อต้น ธ.ค. จะดันภาระหนี้เกือบเท่าตัวจากหนี้ตามบัญชี ~$5.23B ณ 30 ก.ย. 2026",
-                            "Non-GAAP Adjusted EBITDA ไตรมาส 3 ปี 2026 ยังติดลบ -$12.8M แม้งบรายได้โต 51% ทำให้กระแสเงินสดจากการดำเนินงานยังบางช่วงลงทุนหนัก",
-                            "วันที่ 10 ธ.ค. คู่แข่ง Nscale พักการก่อสร้างศูนย์ข้อมูลให้ Anthropic จากปัญหาจัดหาเงินทุน กดดันความเชื่อมั่นทั้งกลุ่ม neocloud",
-                            "รายได้ในอนาคตกระจุกตัวกับ Anthropic สูง และระยะเวลาก่อสร้างยาวถึงปลายปี 2027–Q2 2028 เสี่ยงงบบานปลายและดอกเบี้ยแพง"
+                            "หุ้นกู้ใหม่ 5.25 พันล้านดอลลาร์ ดอกเบี้ย 10.250% ทำให้หนี้รวมเพิ่มราวเท่าตัว และภาระดอกเบี้ยสุทธิของ TeraWulf อยู่ที่ 8.5625%",
+                            "ราคาหุ้นยังอยู่ต่ำกว่า EMA ทั้ง 3 เส้น และลดลงราว 64% จากจุดสูงสุด 52 สัปดาห์ที่ $29.84",
+                            "Adjusted EBITDA ใน Q3 2026 ยังติดลบที่ -12.8 ล้านดอลลาร์ แม้ว่ารายได้รวมจะเติบโตแรง",
+                            "งบลงทุนก่อสร้างขนาดใหญ่และโครงสร้างวอร์แรนต์เดิมสร้างความเสี่ยงด้านการเงินและงานก่อสร้างในรัฐเคนทักกี",
+                            "รายได้จากการขุดบิตคอยน์ลดลงเหลือ 13.2 ล้านดอลลาร์ใน Q3 2026 ทำให้เหลือกันชนเงินสดจำกัดช่วงเร่งลงทุน AI"
                         ],
-               "fundamental":  "TeraWulf เปลี่ยนผ่านจากธุรกิจขุดบิตคอยน์สู่ผู้ให้เช่าศูนย์ข้อมูล AI ที่เน้นจุดแข็งด้านแหล่งไฟฟ้าคาร์บอนต่ำได้อย่างรวดเร็ว งบไตรมาส 3 ปี 2026 (สิ้นสุด 30 ก.ย.) รายได้รวมโต 51% YoY แตะ $76.2M โดยรายได้เช่า HPC พุ่งเป็น $63.0M (83% ของรายได้ทั้งหมด) ขณะที่ขุดบิตคอยน์ลดลง 69.5% เหลือ $13.2M ศูนย์ Lake Mariner เดินเครื่องแล้ว 102 MW และกำลังสร้างเพิ่ม 336 MW (อาคาร CB-4 เริ่มส่งมอบ Q4 2026 และ CB-5 ต้นปี 2027) ด้านกลยุทธ์ สัญญาเช่า 20 ปี มูลค่า ~$19B กับ Anthropic ขนาด 401 MW ในเคนทักกีที่มี Google ค้ำประกันเครดิตและเซ็น EPC กับ Fluor พร้อมไฟฟ้าตามสัญญาที่ Muskie ครบ 1 GW ช่วยยืนยันจุดแข็งด้านพลังงาน ทว่า Adjusted EBITDA ยังติดลบ -$12.8M และหนี้ตามบัญชี ~$5.23B (เงินต้น ~$5.73B) ก่อนดีลหุ้นกู้ใหม่ ทำให้วินัยการเงินคือบทพิสูจน์สำคัญ",
-               "headline":  "รายได้เช่า AI โตแรงแต่แพ้แรงกังวลหุ้นกู้ $5B กด WULF ใกล้จุดต่ำสุดรอบปี",
+               "fundamental":  "TeraWulf เปลี่ยนผ่านจากธุรกิจขุดบิตคอยน์มาสู่การให้เช่าดาต้าเซ็นเตอร์ AI และ HPC อย่างรวดเร็ว ในปีงบประมาณ 2025 (รายงาน 10-K ยื่นวันที่ 27 ก.พ. 2026) รายได้รวมอยู่ที่ 168.5 ล้านดอลลาร์ โดยยังมาจากการขุดบิตคอยน์ 151.6 ล้านดอลลาร์ (90%) และเช่า HPC เพียง 16.9 ล้านดอลลาร์ (10%) แต่ใน Q3 2026 รายได้รวมเพิ่มเป็น 76.2 ล้านดอลลาร์ (+51% YoY) โดยรายได้เช่า HPC พุ่งแตะ 63.0 ล้านดอลลาร์ (83% ของรายได้รวม) ขณะที่การขุดเหลือ 13.2 ล้านดอลลาร์ หากดูย้อนหลัง 12 เดือนถึง Q3 2026 (รวม 190.8 ล้านดอลลาร์) สัดส่วน AI/HPC ขยับขึ้นมาที่ราว 66% (125.6 ล้านดอลลาร์) และบิตคอยน์ 34% (65.1 ล้านดอลลาร์) การส่งมอบอาคาร CB-4 ขนาด 168 MW ในเดือนธันวาคม 2026 ดันกำลังผลิตพร้อมใช้งานที่ Lake Mariner สู่ 270 MW และรายได้ค่าเช่าระดับ Run-rate ราว 500 ล้านดอลลาร์ต่อปี โดยมีสัญญาเช่า 20 ปีมูลค่า 1.9 หมื่นล้านดอลลาร์กับ Anthropic ที่มี Google ช่วยค้ำประกันสินเชื่อรองรับระยะยาว แต่ระยะสั้นยังถูกกดดันจากค่าใช้จ่ายลงทุนและหนี้ดอกเบี้ยสูง",
+               "headline":  "ดาต้าเซ็นเตอร์ AI เดินเครื่องเร็ว แต่หนี้ดอกเบี้ยสูง $5.25B กดดันราคาหุ้น",
                "news":  [
-                            "4 พ.ย. 2026: TeraWulf ได้รับการค้ำประกันเครดิตจาก Google เพื่อหนุนการจัดหาเงินทุนสำหรับสัญญาเช่า 20 ปี มูลค่า ~$19B กับ Anthropic (401 MW ในเคนทักกี) พร้อมเซ็นสัญญาก่อสร้าง EPC แบบคุมงบสูงสุดกับ Fluor กำหนดส่งมอบปลายปี 2027–Q2 2028",
-                            "6 พ.ย. 2026: รายงานงบ Q3 2026 รายได้รวมโต 51% YoY เป็น $76.2M นำโดยรายได้เช่า HPC ที่ $63.0M (83% ของรายได้รวม) ขณะที่ Adjusted EBITDA อยู่ที่ -$12.8M และขยายไฟฟ้าตามสัญญาที่ Muskie เคนทักกีเป็น 1 GW",
-                            "27 พ.ย. 2026: กองทุน Jane Street Group ยื่นแบบ Schedule 13G ต่อ SEC รายงานการถือหุ้นแบบไม่แทรกแซงการบริหารในสัดส่วน 5.9%",
-                            "3–4 ธ.ค. 2026: Financial Times และ Reuters รายงานว่า TeraWulf เตรียมเสนอขายหุ้นกู้ high-yield มูลค่า $5B ผ่าน Morgan Stanley (ควบคู่เพิ่มทุน ~$1B) เพื่อสร้างศูนย์ข้อมูลในเคนทักกี กดราคาหุ้นร่วงแรง 13%–14.5% ในวันที่ 4 ธ.ค.",
-                            "10 ธ.ค. 2026: หุ้น WULF ร่วงอีก 8.85% ปิด $10.20 หลังข่าวคู่แข่ง Nscale พักงานสร้างศูนย์ข้อมูลให้ Anthropic เพราะติดปัญหาแหล่งเงินทุน ประกอบกับรายงาน 10-Q ของ Nvidia เตือนความเสี่ยงด้านเงินทุนกลุ่ม neocloud ท่ามกลางแรงขายตลาดรวม"
+                            "วันที่ 16 ธ.ค. 2026 บริษัทย่อย Raylan Finance LLC ของ TeraWulf กำหนดราคาหุ้นกู้มีหลักประกันมูลค่า 5.25 พันล้านดอลลาร์ อัตราดอกเบี้ย 10.250% ครบกำหนดปี 2031 (ปิดดีล 28 ธ.ค. 2026) เพื่อสร้างโครงการ Justified Data Campus ในรัฐเคนทักกีภายใต้สัญญาเช่า 20 ปีกับ Anthropic โดย Anthropic ช่วยรับดอกเบี้ย 1.6875% และ TeraWulf รับภาระสุทธิ 8.5625%",
+                            "กลางเดือนธันวาคม 2026 TeraWulf ส่งมอบอาคาร CB-4 ขนาด 168 MW ที่ Lake Mariner รัฐนิวยอร์กได้ตามงบและใช้เวลาก่อสร้างไม่ถึง 12 เดือน ดันกำลังไฟ IT พร้อมสร้างรายได้รวมเป็น 270 MW และรายได้ค่าเช่าเฉลี่ยต่อปี (run-rate) ราว 500 ล้านดอลลาร์",
+                            "วันที่ 6 พ.ย. 2026 TeraWulf รายงานงบ Q3 2026 มีรายได้รวม 76.2 ล้านดอลลาร์ (+51% YoY) นำโดยรายได้เช่า HPC ที่ 63.0 ล้านดอลลาร์ (83% ของรายได้รวม) ส่วนกำไรสุทธิพุ่งแรงจากรายการตีมูลค่าวอร์แรนต์ที่ไม่ใช่เงินสด ขณะที่ Adjusted EBITDA อยู่ที่ -12.8 ล้านดอลลาร์",
+                            "วันที่ 4 พ.ย. 2026 TeraWulf ได้รับการค้ำประกันเครดิตจาก Google เพื่อสนับสนุนเงินกู้โครงการสำหรับสัญญาเช่ามูลค่า 1.9 หมื่นล้านดอลลาร์กับ Anthropic พร้อมเซ็นสัญญาก่อสร้าง EPC ขั้นสุดท้ายกับ Fluor Enterprises สำหรับอาคารดาต้าเซ็นเตอร์ 3 แห่งในเคนทักกี",
+                            "ในเดือนธันวาคม 2026 โบรกเกอร์หลายแห่งปรับลดราคาเป้าหมายเพื่อสะท้อนภาระหนี้ที่สูงขึ้น แม้ยังคงคำแนะนำ Buy/Overweight เช่น Jefferies ลดจาก $14 เป็น $12, Cantor Fitzgerald ลดจาก $28 เป็น $20 และ Oppenheimer ลดจาก $25 เป็น $20"
                         ],
-               "opportunity":  "หาก TeraWulf ปิดดีลจัดหาเงินทุนโครงการเคนทักกีได้ในต้นทุนดอกเบี้ยที่รับได้ การค้ำประกันเครดิตจาก Google จะช่วยลดความเสี่ยงด้านผู้เช่าอย่างมากจนกว่า Anthropic จะได้เรตติ้งระดับลงทุน ขณะเดียวกัน อาคาร CB-4 ที่ Lake Mariner กำลังเริ่มรับรู้ค่าเช่าใน Q4 2026 ตามด้วย CB-5 ต้นปี 2027 ซึ่งจะช่วยพลิกกระแสเงินสดให้ชัดเจนขึ้น เมื่อหุ้นลงมาใกล้จุดต่ำสุดรอบ 52 สัปดาห์ที่ $9.05 การปิดดีลหนี้และส่งมอบเมกะวัตต์ตามแผนอาจช่วยลดช่องว่างระหว่างมูลค่าสัญญากับราคาหุ้นได้",
-               "opportunityCheck":  "คะแนนโอกาส AI เดิมของหน้าเว็บยังประเมินการเปลี่ยนผ่านของ TeraWulf ต่ำเกินจริง สัดส่วนรายได้จาก AI ควรปรับขึ้นชัดเจนเพราะรายได้เช่า HPC แตะ 83% ในไตรมาส 3 ปี 2026 และคิดเป็น 66% ในรอบ 12 เดือนล่าสุด สูงกว่าตัวเลขปี 2025 มาก ขณะที่ตำแหน่งทางการตลาดก็ควรขยับขึ้นหลังคว้าสัญญาเช่า 20 ปี มูลค่า ~$19B จาก Anthropic พร้อม Google ค้ำประกันและไฟฟ้า 1 GW ในเคนทักกี แม้การพึ่งพาหนี้สูงจะยังจำกัดไม่ให้เทียบเท่าเจ้าของศูนย์ข้อมูลรายใหญ่ระดับท็อปก็ตาม",
+               "opportunity":  "TeraWulf เริ่มแปลงกำลังไฟ AI ที่มีสัญญาในมือให้กลายเป็นรายได้ค่าเช่าประจำในสเกลใหญ่ได้จริง หลัง CB-4 เปิดดำเนินการ รายได้ค่าเช่าระดับ Run-rate ขยับแตะราว 500 ล้านดอลลาร์ต่อปี และบริษัทตั้งเป้าราว 700 ล้านดอลลาร์เมื่ออาคาร CB-5 ส่งมอบใน Q1 2027 โดยมี Google ช่วยค้ำประกันสินเชื่อและสัญญาเช่า 20 ปีกับ Anthropic รวมถึงสิทธิ์กำลังไฟที่ขยายเป็น 1 GW ในโครงการ Muskie หากส่งมอบได้ตามแผน ตลาดอาจค่อยๆ กลับมาให้น้ำหนักกับมูลค่าระยะยาวแทนความกังวลเรื่องหนี้",
+               "opportunityCheck":  "คะแนนสัดส่วนรายได้ AI ดูต่ำไปเล็กน้อยเพราะตามไม่ทันการเปลี่ยนผ่านในปี 2026 เนื่องจากรายได้เช่า HPC ย้อนหลัง 12 เดือนขยับขึ้นมาถึง 66% ของรายได้รวมแล้ว (และพุ่งเป็น 83% ใน Q3 2026) แถมการส่งมอบ CB-4 ยังดันรายได้ค่าเช่าต่อปีสู่ราว 500 ล้านดอลลาร์ ส่วนคะแนนตำแหน่งการแข่งขันก็ขยับขึ้นได้บ้าง เพราะการได้ Google ค้ำประกันสินเชื่อ สัญญาเช่ากับ Anthropic และการสร้าง CB-4 ขนาด 168 MW ได้รวดเร็วช่วยยืนยันความน่าเชื่อถือเกินกว่าระดับผู้เล่นหน้าใหม่ ขณะที่คะแนนโอกาสต่อยอดควรถือไว้อย่างระมัดระวังจนกว่าภาระหนี้ที่เคนทักกีจะเริ่มสร้างกระแสเงินสดได้จริง",
                "pros":  [
-                            "รายได้เช่า HPC ไตรมาส 3 ปี 2026 พุ่งเป็น $63.0M คิดเป็น 83% ของรายได้รวม พิสูจน์ว่าการเปลี่ยนจากขุดบิตคอยน์สู่โฮสติ้ง AI เกิดขึ้นจริงแล้ว",
-                            "คว้าสัญญาเช่า 20 ปี มูลค่า ~$19B กับ Anthropic (401 MW ในเคนทักกี) พร้อม Google ค้ำประกันเครดิตและสัญญา EPC กับ Fluor เมื่อ 4 พ.ย. 2026",
-                            "ศูนย์ Lake Mariner เดินเครื่องทำรายได้แล้ว 102 MW กำลังสร้างเพิ่ม 336 MW (CB-4 เริ่มเก็บค่าเช่า Q4 2026) และมีไฟฟ้าตามสัญญาที่ Muskie อีก 1 GW",
-                            "ปิดไตรมาส 3 ปี 2026 ด้วยเงินสดและเงินสดที่มีข้อจำกัดรวมราว $2.4B รองรับการก่อสร้างระยะสั้นได้"
+                            "การส่งมอบ CB-4 ขนาด 168 MW ดันกำลังไฟ IT พร้อมใช้ที่ Lake Mariner เป็น 270 MW และรายได้ค่าเช่า Run-rate ราว 500 ล้านดอลลาร์/ปี",
+                            "รายได้เช่า HPC ใน Q3 2026 พุ่งแตะ 63.0 ล้านดอลลาร์ (83% ของรายได้รวม) ยืนยันการเปลี่ยนผ่านจากธุรกิจขุดบิตคอยน์",
+                            "มี Google ช่วยค้ำประกันเครดิตและสัญญาเช่า 20 ปีมูลค่า 1.9 หมื่นล้านดอลลาร์กับ Anthropic ช่วยสร้างความชัดเจนของรายได้ระยะยาว",
+                            "Anthropic ช่วยรับภาระดอกเบี้ยหุ้นกู้บางส่วน ทำให้ต้นทุนดอกเบี้ยสุทธิของ TeraWulf ลดลงจาก 10.250% เหลือ 8.5625%"
                         ],
                "risks":  [
-                             "ภาวะตึงตัวในตลาดหุ้นกู้ high-yield อาจทำให้ดอกเบี้ยแพงขึ้นหรือปิดดีลระดมทุน $5B ในเคนทักกีล่าช้า",
-                             "ความเสี่ยงหุ้นถูกไดลูตจากการเพิ่มทุน (~$1B ตามข่าว) รวมถึงใบสำคัญแสดงสิทธิและหุ้นกู้แปลงสภาพที่มีอยู่เดิม",
-                             "ความเสี่ยงงานก่อสร้างล่าช้าหรืองบบานปลายเกินกรอบ $8M–$10M ต่อ IT MW ที่ Lake Mariner หรือ Hawesville ซึ่งจะเลื่อนวันรับรู้ค่าเช่า",
-                             "ความเสี่ยงพึ่งพิงลูกค้ารายหลักอย่าง Anthropic และความผันผวนของกระแสเงินทุนในกลุ่ม neocloud"
+                             "ภาระดอกเบี้ยสูงมากจากหุ้นกู้มีหลักประกัน 5.25 พันล้านดอลลาร์ ดอกเบี้ย 10.250% ครบกำหนดปี 2031 (สุทธิที่ WULF รับ 8.5625%)",
+                             "ความเสี่ยงด้านการก่อสร้าง งบประมาณบานปลาย และใบอนุญาตในโครงการ Justified ที่เคนทักกีและอาคาร CB-5 ที่ Lake Mariner",
+                             "ความเสี่ยงจากการพึ่งพิงลูกค้ารายใหญ่สูง โดยเฉพาะ Anthropic และ Fluidstack",
+                             "Adjusted EBITDA ยังติดลบ (-12.8 ล้านดอลลาร์ใน Q3 2026) และเสี่ยงเพิ่มทุนหากต้นทุนโครงการสูงเกินคาด",
+                             "ความอ่อนไหวต่อส่วนต่างดอกเบี้ยตราสารหนี้ผลตอบแทนสูงในสหรัฐฯ และความผันผวนของกลุ่มหุ้นโครงสร้างพื้นฐาน AI"
                          ],
-               "summary":  "TeraWulf (WULF) ปิดตลาดวันที่ 10 ธ.ค. 2026 ที่ $10.20 ร่วง 8.85% และต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ถึง 65.8% แม้ธุรกิจ AI จะเร่งตัวชัด งบไตรมาส 3 ปี 2026 (ประกาศ 6 พ.ย.) รายได้เช่า HPC พุ่งแตะ $63.0M คิดเป็น 83% ของรายได้รวม พร้อมได้ Google ค้ำประกันเครดิตให้สัญญาเช่า 20 ปี มูลค่า ~$19B กับ Anthropic แต่ข่าวแผนออกหุ้นกู้ high-yield $5B เมื่อ 4 ธ.ค. และปัญหาแหล่งเงินทุนของคู่แข่งเมื่อ 10 ธ.ค. กดดันหุ้นหนัก ทำให้จุดแข็งระยะยาวอยู่ในสถานะต้องเฝ้าติดตามการบริหารหนี้",
-               "technical":  "ภาพเทคนิคของ WULF ณ วันที่ 10 ธ.ค. 2026 อยู่ในแนวโน้มขาลง (bearish) ชัดเจนทุกระยะ ราคาปิด $10.20 เคลื่อนไหวต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA ซึ่งสะท้อนแนวโน้มราคาเฉลี่ย) ทั้งสามเส้น โดยเรียงตัวขาลงสมบูรณ์: EMA 50 ที่ $12.48, EMA 100 ที่ $14.22 และ EMA 200 ที่ $15.19 ด้านโมเมนตัมยืนยันความอ่อนแอ โดย MACD (ตัวชี้วัดโมเมนตัมแนวโน้มจากเส้นค่าเฉลี่ยสองเส้น) อยู่ที่ -0.39 ต่ำกว่าเส้น signal ที่ -0.35 (histogram -0.04) ส่วน RSI 14 (ดัชนีวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 42.27 สะท้อนแรงขายคุมตลาดแต่ยังไม่ถึงเขต oversold ราคาอยู่ต่ำกว่าเส้นกลางของ Bollinger Bands 20 วัน ($11.43) และเข้าใกล้กรอบล่าง ($9.34) ใกล้จุดต่ำสุดในรอบ 52 สัปดาห์ ($9.05–$29.84) วอลุ่มวันที่ 10 ธ.ค. อยู่ที่ 42.24M หุ้น ต่ำกว่าค่าเฉลี่ย 20 วันที่ 45.61M เล็กน้อย สะท้อนแรงขายต่อเนื่องแต่ยังไม่ถึงขั้นเทขายล้างพอร์ต แนวรับใกล้สุดอยู่ที่ $9.34 และ $9.05 ส่วนแนวต้านแรกอยู่ที่ $11.43 และ $12.48"
+               "summary":  "TeraWulf (WULF) ปิดวันที่ 24 ธ.ค. 2026 ที่ $10.68 (+1.91%) ใกล้โซนล่างของกรอบ 52 สัปดาห์ ($8.26–$29.84) ขณะที่ตลาดกำลังชั่งน้ำหนักระหว่างการขยายดาต้าเซ็นเตอร์ AI ที่เร็วขึ้นกับภาระหนี้ที่พุ่งสูง วันที่ 16 ธ.ค. 2026 บริษัทย่อยกำหนดราคาหุ้นกู้ 5.25 พันล้านดอลลาร์ ดอกเบี้ย 10.250% เพื่อสร้างแคมปัสในเคนทักกีให้ Anthropic เช่า ขณะที่การส่งมอบ CB-4 ขนาด 168 MW ดันรายได้ค่าเช่าต่อปีสู่ราว 500 ล้านดอลลาร์ เชิงเทคนิคยังเป็นขาลงและต้องเฝ้าติดตามความเสี่ยงหนี้ระยะยาว",
+               "technical":  "ณ วันที่ 24 ธ.ค. 2026 WULF ปิดที่ $10.68 (+1.91%, กรอบวัน $10.35–$10.76) โดยมีข้อมูลย้อนหลัง 501 วันทำการ แนวโน้มหลักยังเป็นขาลง ราคาอยู่ต่ำกว่า EMA — เส้นค่าเฉลี่ยเคลื่อนที่แบบถ่วงน้ำหนักเวลา — ทั้ง 3 เส้นที่เรียงตัวกดลง ได้แก่ EMA 50 ที่ $11.69, EMA 100 ที่ $13.46 และ EMA 200 ที่ $14.68 หรือต่ำกว่าเส้น 50 วันราว 8.6% และต่ำกว่าเส้น 200 วันถึง 27.2% ด้านโมเมนตัมเริ่มเห็นการทรงตัวแต่ยังไม่กลับตัว โดย MACD (12/26/9) — เครื่องมือวัดแรงส่งจากส่วนต่างเส้นค่าเฉลี่ย — ยังติดลบที่ -0.39 แต่อยู่เหนือเส้น Signal (-0.48) พร้อม Histogram เป็นบวกที่ +0.10 ส่วน RSI 14 — มาตรวัดแรงซื้อขาย 0–100 (ต่ำกว่า 30 คือขายมากเกินไป) — อยู่ที่ 49.02 ระดับกลาง ในกรอบ Bollinger Bands (20/2) — กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน — ราคาอยู่ใต้เส้นกลาง $10.76 เล็กน้อย (ขอบล่าง $8.46, ขอบบน $13.06) และต่ำกว่าจุดสูงสุด 52 สัปดาห์ ($29.84) ถึง 64.2% เหลืออยู่โซนล่างราว 11% ของกรอบปี ($8.26–$29.84) วอลุ่ม 22.1 ล้านหุ้นน้อยกว่าครึ่งหนึ่งของค่าเฉลี่ย 20 วัน (46.3 ล้านหุ้น) ทำให้แรงรีบาวด์ยังไม่แข็งแรง แนวรับอยู่ที่ $8.46 และ $8.26 แนวต้านอยู่ที่ $10.76, $11.69 และ $13.06–$13.46"
            },
     "sources":  [
                     {
-                        "date":  "2026-11-04",
+                        "date":  "2026-12-16",
                         "publisher":  "TeraWulf Investor Relations",
-                        "title":  "TeraWulf Secures Google Credit Backstop for Project Financing Supporting $19B Anthropic Lease and Executes Fluor EPC Agreement",
-                        "url":  "https://investors.terawulf.com/news-and-events/press-releases/detail/2408/terawulf-secures-google-credit-backstop-for-project"
+                        "title":  "TeraWulf Press Releases ($5.25B Senior Secured Notes Pricing, 168 MW CB-4 Delivery, Q3 2026 Results)",
+                        "url":  "https://investors.terawulf.com/news-events/press-releases/"
                     },
                     {
                         "date":  "2026-11-06",
-                        "publisher":  "TeraWulf Investor Relations",
-                        "title":  "TeraWulf Reports Third Quarter 2026 Results",
-                        "url":  "https://investors.terawulf.com/news-events/press-releases/detail/147/terawulf-reports-third-quarter-2026-results"
+                        "publisher":  "TeraWulf SEC Filings",
+                        "title":  "TeraWulf Investor Relations SEC Filings (FY2025 10-K and 2026 10-Q Reports)",
+                        "url":  "https://ir.terawulf.com"
                     },
                     {
-                        "date":  "2026-12-04",
-                        "publisher":  "Reuters",
-                        "title":  "AI data center firm Terawulf looks to raise $5 billion in bonds, FT reports",
-                        "url":  "https://www.reuters.com/technology/ai-data-center-firm-terawulf-looks-raise-5-billion-in-bonds-ft-reports-2026-12-04/"
+                        "date":  "2026-11-06",
+                        "publisher":  "U.S. SEC EDGAR",
+                        "title":  "TeraWulf Inc. Periodic Reports (Form 10-K FY2025 \u0026 Form 10-Q Q1–Q3 2026)",
+                        "url":  "https://www.sec.gov"
                     },
                     {
-                        "date":  "2026-12-04",
-                        "publisher":  "Investing.com",
-                        "title":  "Why is Terawulf stock sliding today?",
-                        "url":  "https://investing.com/news/stock-market-news/why-is-terawulf-stock-sliding-today-432SI-3245671"
+                        "date":  "2026-12-24",
+                        "publisher":  "MarketBeat",
+                        "title":  "TeraWulf (WULF) Stock Forecast, Price Targets and Analyst Ratings",
+                        "url":  "https://www.marketbeat.com/stocks/NASDAQ/WULF/"
                     },
                     {
-                        "date":  "2026-12-10",
-                        "publisher":  "TechCrunch",
-                        "title":  "Nscale\u0027s Anthropic data center on hold as Nvidia\u0027s austerity bites",
-                        "url":  "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
-                    },
-                    {
-                        "date":  "2026-02-27",
-                        "publisher":  "TeraWulf Investor Relations",
-                        "title":  "TeraWulf Reports Fourth Quarter and Full Year 2025 Results",
-                        "url":  "https://investors.terawulf.com/news-events/press-releases/detail/144/terawulf-reports-fourth-quarter-and-full-year-2025-results"
+                        "date":  "2026-12-24",
+                        "publisher":  "Stock Analysis",
+                        "title":  "TeraWulf Inc. (WULF) Financials \u0026 Recent Developments",
+                        "url":  "https://stockanalysis.com/stocks/wulf/"
                     }
                 ],
     "revenueMix":  {
@@ -756,17 +756,17 @@
                        "segments":  [
                                         {
                                             "ai":  "ai",
-                                            "name":  "AI / HPC Leasing",
-                                            "name_th":  "ให้เช่าศูนย์ข้อมูล AI / HPC",
+                                            "name":  "AI / HPC data center leasing",
+                                            "name_th":  "เช่าดาต้าเซ็นเตอร์ AI / HPC",
                                             "pct":  66
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Bitcoin Mining",
+                                            "name":  "Bitcoin mining",
                                             "name_th":  "ขุดบิตคอยน์",
                                             "pct":  34
                                         }
                                     ],
-                       "source":  "https://investors.terawulf.com/news-events/press-releases/detail/147/terawulf-reports-third-quarter-2026-results"
+                       "source":  "https://investors.terawulf.com/news-events/press-releases/"
                    }
 }

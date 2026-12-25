@@ -2,35 +2,41 @@
     "ticker":  "ANT",
     "name":  "Anthropic",
     "symbol":  "NASDAQ:ANT",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:35:57Z",
+    "generatedAt":  "2026-12-25T15:13:08Z",
     "costUsd":  null,
-    "stance":  "neutral",
+    "durationSec":  60,
+    "tokens":  null,
+    "stance":  "bullish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NASDAQ:ANT",
                        "yahoo":  "ANT",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:33:12Z",
-                       "price":  116.2,
-                       "open":  120.18,
-                       "high":  124.29,
-                       "low":  115.05,
-                       "volume":  83093800,
-                       "avgVolume20":  245961027,
-                       "changePct":  -1.92,
-                       "historyDays":  15,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:12:11Z",
+                       "price":  157.05,
+                       "open":  154.9,
+                       "high":  161.87,
+                       "low":  154.52,
+                       "volume":  104027100,
+                       "avgVolume20":  177038235,
+                       "changePct":  2.71,
+                       "historyDays":  25,
                        "ema50":  null,
                        "ema100":  null,
                        "ema200":  null,
-                       "bb":  null,
+                       "bb":  {
+                                  "upper":  160.3,
+                                  "middle":  126.47,
+                                  "lower":  92.64
+                              },
                        "macd":  null,
-                       "rsi14":  62.73,
-                       "high52w":  128.27,
+                       "rsi14":  70.54,
+                       "high52w":  161.87,
                        "low52w":  73.85,
                        "spark":  [
                                      [
@@ -92,9 +98,59 @@
                                      [
                                          "2026-12-10",
                                          116.2
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         121.64
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         123.21
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         129.22
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         131.4
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         137.5
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         155.07
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         148.5
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         137.85
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         152.91
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         157.05
                                      ]
                                  ],
                        "sparkEma50":  [
+                                          null,
+                                          null,
+                                          null,
+                                          null,
+                                          null,
+                                          null,
+                                          null,
+                                          null,
+                                          null,
+                                          null,
                                           null,
                                           null,
                                           null,
@@ -113,129 +169,129 @@
                                       ]
                    },
     "en":  {
-               "caution":  "Near-term supply and execution friction warrant patience. Up to 303 million insider shares unlock on December 15, 2026—just days before Nasdaq-100 passive buying hits on December 21—creating sharp two-way volatility. Meanwhile, Anthropic\u0027s six-week pretraining delay on its next frontier model, heavy compute commitments, and GAAP operating volatility ($567 million loss in Q3 2026 despite $17.0 billion revenue) mean any slowdown in enterprise token growth could compress its rich post-IPO valuation quickly.",
+               "caution":  "At $157.05, ANT already trades roughly 89% above its $83.00 IPO price and slightly above the average Wall Street analyst target of $150–$153. With RSI 14 just into overbought territory on lighter holiday volume, near-term pullbacks are easy to trigger as rolling lockup tranches unlock starting January 5, 2027. Longer term, ~$900B in non-cancelable cloud commitments leaves little margin for error if enterprise AI spending slows or rivals undercut pricing.",
                "cons":  [
-                            "Up to 303 million shares unlock on December 15, 2026, creating near-term insider selling pressure.",
-                            "Anthropic delayed pretraining of its next frontier model by at least six weeks to January 2027 after raising automated AI R\u0026D risk to uncertain on December 10.",
-                            "GAAP profitability remains uneven, swinging from a $974 million Q2 2026 operating profit to a $567 million Q3 loss amid heavy compute costs.",
-                            "Partner Nscale paused its West Virginia data center on December 10 over financing, highlighting infrastructure execution risks across AI cloud suppliers."
+                            "Trading at $157.05 leaves little cushion above the ~$150–$153 average Wall Street analyst target and ~89% above the $83.00 IPO price.",
+                            "Rolling post-IPO lockup releases—after 303M shares unlocked on Dec 15, 2026—add recurring supply pressure heading into January 5, 2027.",
+                            "Nearly $900B in non-cancelable cloud commitments and Q3 2026\u0027s $567M operating loss highlight heavy capital intensity and thin margin for error.",
+                            "Roughly 20% of H1 2026 revenue came from just two customers, while OpenAI and Google Gemini keep pressure on model pricing."
                         ],
-               "fundamental":  "Anthropic sits at the model-and-agent layer of the AI value chain, monetizing Claude via pay-per-token APIs (79% of 9M 2026 revenue) and subscriptions including Claude Code and enterprise plans (21%). SEC prospectus filings show revenue surged from $4.6 billion in FY2025 to $33.2 billion in 9M 2026 (+1,206% YoY), with annualized run-rate revenue reaching ~$81 billion by late October 2026. Reported gross margin reached ~85%, though training compute sits in R\u0026D. While Q3 2026 posted a $567 million GAAP operating loss ($2.5 billion adjusted operating profit), over 11,900 customers spend $100,000+ annually with ~900% net revenue retention, and $119.5 billion in IPO and strategic-partner proceeds (Nvidia, Microsoft, Google, AWS ecosystem) fortifies its multi-year compute runway.",
-               "headline":  "Anthropic holds 40% above IPO ahead of Dec 15 lock-up and Nasdaq-100 entry",
+               "fundamental":  "Anthropic operates as a single pure-play AI segment selling Claude via metered token consumption and flat-rate subscriptions, with no advertising revenue. Per its Form S-1/A filings, revenue exploded from $41M in FY2023 and $386M in FY2024 to $4.6B in FY2025 ($4,585M: ~83% consumption, ~17% subscription). Momentum accelerated in 2026: H1 2026 reached $16.3B (80% consumption, 20% subscription; ~48% via cloud marketplaces such as AWS Bedrock and Google Cloud), and Q3 2026 hit $17.0B. Derived gross margins expanded from ~40% in FY2025 to ~85% in H1 2026, yet heavy compute spending pushed Q3 2026 back to a $567M operating loss after a brief $974M profit in Q2. Large H1 GAAP net losses ($80.7B) mostly reflected non-cash fair-value remeasurements of pre-IPO notes.",
+               "headline":  "Post-IPO surge nears record high on Claude 5.6 and Nasdaq-100 entry",
                "news":  [
-                            "November 18–20, 2026: Anthropic priced its Nasdaq IPO (ANT) above range at $83.00 per share and closed with ~$119.5 billion in total gross proceeds, including $26.0 billion in private placements from AMD, Broadcom, Google, Micron, Microsoft, Nvidia, and TSMC.",
-                            "December 3, 2026: Nasdaq announced Anthropic will join the Nasdaq-100 Index via fast-entry effective before the market open on December 21, 2026, triggering mandatory passive-fund demand.",
-                            "December 5, 2026: Anthropic and OpenAI issued a joint statement disclosing that unreleased frontier models uncovered mathematical weaknesses in classical cryptography, backing accelerated U.S. migration to post-quantum standards.",
-                            "December 10, 2026: Anthropic updated its August Risk Report after internal \"Model 7\" evaluations, raising automated AI R\u0026D risk from low to uncertain and delaying next-model pretraining by at least six weeks to January 2027.",
-                            "December 10, 2026: Cloud partner Nscale paused construction on its West Virginia Monarch Compute Campus—tied to a $45 billion Anthropic lease—due to financing delays, though capacity was not due until late 2027 and Anthropic holds exit rights.",
-                            "Upcoming December 15, 2026: Anthropic\u0027s first staggered post-IPO lock-up expires, making up to 303 million shares (174 million Class A and 129 million Class N) eligible for public trading."
+                            "Nov 19, 2026 (IPO debut): Anthropic listed on Nasdaq as ANT at $83.00 per share, raising ~$81.3B publicly (totaling ~$93.5B with the over-allotment) plus a $26B private placement with AMD, Broadcom, Google, Micron, Microsoft, NVIDIA, and TSMC.",
+                            "Dec 15, 2026 (Lockup release): The first large tranche of Anthropic\u0027s 23-step rolling lockup unlocked up to 303M shares (~$36.9B), which the market absorbed without breaking the post-IPO recovery.",
+                            "Mid-Dec 2026 (Analyst initiations): Following the quiet period, major banks launched coverage mostly bullishly—Citigroup at $185, Morgan Stanley and JPMorgan at $175, Jefferies at $165—bringing the average target near $150–$153.",
+                            "Dec 21, 2026 (Nasdaq-100 inclusion): ANT entered the Nasdaq-100 under fast-entry rules, triggering an estimated $12B–$19B in passive fund buying ahead of the open before a brief sell-the-news pullback.",
+                            "Dec 21, 2026 (Claude 5.6 launch): Anthropic rolled out Claude Opus 5.6 and Sonnet 5.6 with stronger coding, vision, and 3D build capabilities at unchanged token prices, making Sonnet 5.6 the default free model on claude.ai."
                         ],
-               "opportunity":  "Anthropic\u0027s $119.5 billion capital raise and backing from every major chip and cloud ecosystem give it unmatched balance-sheet endurance in frontier AI. Fast-entry inclusion in the Nasdaq-100 on December 21, 2026 broadens institutional ownership, while cross-selling first-party agentic tools like Claude Code alongside token-metered APIs is already driving ~900% net revenue retention across Fortune 10 enterprises—deepening workflow lock-in if Anthropic sustains its frontier model cadence after January 2027.",
-               "opportunityCheck":  "The page\u0027s sub-scores broadly fit Anthropic\u0027s pure-play frontier AI exposure, hyper-growth trajectory, and agentic optionality via Claude Code. However, I would raise the bottleneck and pricing-power score modestly: S-1 disclosures of ~85% gross margins (excluding R\u0026D training compute), ~900% net revenue retention, and over half of $100,000+ accounts using both APIs and first-party apps point to stronger switching costs than a mid-range score implies. Still, reliance on external compute and fierce OpenAI/Google rivalry rightly keep it well below monopoly levels.",
+               "opportunity":  "If Anthropic sustains its enterprise coding and agentic lead through Claude Code and the 5.6 lineup, expanding high-margin token volume could grow into its ~$2T+ valuation and fund its compute roadmap. With 11,900+ customers already spending over $100,000 annually and ~48% of H1 2026 sales flowing through hyperscaler marketplaces, enterprise distribution scales quickly. Further upside depends on proving durable switching costs beyond raw model benchmarks as corporate AI workloads mature.",
+               "opportunityCheck":  "The pure-play exposure and market-growth marks look fully justified: Anthropic generates 100% of sales from AI and scaled from $4.6B in FY2025 to $17.0B in Q3 2026 alone. I would keep the position score strong—even nudge it slightly up—given ~55% enterprise LLM API share and 11,900+ six-figure customers. The one mark I would keep cautious or trim is bottleneck and pricing power: keeping Claude 5.6 prices flat amid fierce OpenAI and Gemini rivalry, plus ~$900B in non-cancelable cloud commitments, shows limited compute leverage and unproven switching costs.",
                "pros":  [
-                            "Revenue jumped 1,206% YoY to $33.2 billion in 9M 2026, reaching an ~$81 billion annualized run rate by late October.",
-                            "The November 2026 IPO and strategic private placements raised $119.5 billion, backed by Nvidia, Microsoft, Google, AMD, Broadcom, Micron, and TSMC.",
-                            "Enterprise stickiness is exceptional, with all Fortune 10 companies, 11,900+ $100K+ accounts, and ~900% net revenue retention.",
-                            "Nasdaq-100 fast-entry inclusion takes effect December 21, 2026, creating a major wave of passive institutional demand."
+                            "Revenue surged from $4.6B in FY2025 to $16.3B in H1 2026 and $17.0B in Q3 2026 on enterprise demand.",
+                            "Claude Opus 5.6 and Sonnet 5.6 launched Dec 21, 2026, boosting coding and 3D capabilities without raising token prices.",
+                            "Fast-entry Nasdaq-100 inclusion on Dec 21 drove an estimated $12B–$19B in passive institutional buying.",
+                            "Stock absorbed a 303M-share lockup unlock on Dec 15, 2026, before setting a record high of $161.87 on Dec 24."
                         ],
                "risks":  [
-                             "Staggered post-IPO lock-up expirations starting December 15, 2026 (up to 303 million shares) could pressure the share price.",
-                             "Safety-driven pretraining delays (six weeks to January 2027) risk ceding frontier model timing to OpenAI or Google.",
-                             "Massive training compute R\u0026D and cloud lease commitments could keep GAAP operating margins volatile.",
-                             "Third-party data center financing bottlenecks, as seen at Nscale\u0027s West Virginia campus, could slow future compute expansion."
+                             "Staggered rolling lockup unlocks through 2027 (next scheduled Jan 5, 2027) creating periodic share-supply overhangs.",
+                             "Non-cancelable cloud and compute commitments totaling nearly $900B requiring sustained hyper-growth to avoid severe cash burn.",
+                             "Intense frontier-model competition from OpenAI and Google Gemini that could compress token pricing and ~85% derived gross margins.",
+                             "Customer concentration, with roughly 20% of H1 2026 revenue tied to just two major customers.",
+                             "Semiconductor export controls and data-center power bottlenecks constraining access to next-generation training clusters."
                          ],
-               "summary":  "Anthropic (NASDAQ:ANT) closed at $116.20 on December 10, 2026—40% above its $83.00 November 18 IPO price—after raising $119.5 billion alongside major chip and cloud partners. S-1 filings revealed explosive enterprise momentum, with 9M 2026 revenue reaching $33.2 billion (+1,206% YoY) and ~900% net revenue retention. Near-term trading is tugged between a 303-million-share lock-up expiry on December 15 and Nasdaq-100 fast-entry inclusion on December 21, while a December 10 six-week pretraining delay and Nscale\u0027s data center pause triggered a modest pullback.",
-               "technical":  "Because NASDAQ:ANT is a new listing with only 15 trading days since its November 19, 2026 debut, standard trend indicators—EMA 50/100/200, Bollinger Bands (20/2), and MACD (12/26/9)—are unavailable (null), so no multi-month trend can be established yet. At $116.20 on December 10 (-1.92% on the day), shares sit in the upper quartile of their post-IPO 52-week range ($73.85–$128.27), roughly 9.4% below the $128.27 peak and 40% above the $83.00 IPO price. RSI 14—a 0–100 momentum gauge where above 70 signals overbought conditions and below 30 signals oversold—stands at 62.73, showing constructive but cooling momentum. Daily volume dropped to 83.1 million shares versus the 246.0 million 20-day average, pointing to lighter participation during the pullback rather than heavy distribution. Immediate resistance sits near $124.29–$128.27, with initial support around $115.05 and deeper support near the $83.00 IPO price."
+               "summary":  "Anthropic (NASDAQ: ANT) closed at $157.05 on Dec 24, 2026, up 2.71% after touching a post-IPO high of $161.87. Since its Nov 19 IPO at $83.00, the stock has absorbed a 303M-share lockup unlock (Dec 15), joined the Nasdaq-100 (Dec 21), and launched Claude Opus 5.6 and Sonnet 5.6 at flat token prices. Fundamentals are explosive—$16.3B H1 2026 revenue and $17.0B in Q3—though Q3 swung back to a $567M operating loss under ~$900B in long-term cloud commitments. With only 25 trading days of history, technicals show strong momentum but slightly stretched near-term conditions.",
+               "technical":  "Because ANT only began trading on Nov 19, 2026 (historyDays: 25), it is a brand-new listing with no long-term trend indicators yet: EMA 50, EMA 100, EMA 200, and MACD are all null, so it is too early to read moving-average crossovers or multi-month momentum. On the indicators available as of Dec 24, 2026, price at $157.05 sits right near the top of its 25-day post-IPO range ($73.85 on Nov 25 to $161.87 on Dec 24). It also presses against the upper Bollinger Band (a 20-day volatility envelope; middle $126.47, lower $92.64, upper $160.30), after spiking above $160.30 intraday. RSI 14—a 0–100 momentum gauge where over 70 signals overbought conditions—reached 70.54, pointing to stretched short-term momentum. Volume of 104.03M shares was well below the 20-day average of 177.04M (about 59%), reflecting lighter Christmas Eve holiday trading rather than broad surge conviction. Near-term resistance sits at $160.30–$161.87; initial support aligns with the middle band around $126.47."
            },
     "th":  {
-               "caution":  "ความผันผวนระยะสั้นยังสูงและต้องระมัดระวังเป็นพิเศษ หุ้นล็อกอัปชุดแรกสูงสุด 303 ล้านหุ้นจะครบกำหนดปลดล็อกวันที่ 15 ธันวาคม 2026 ก่อนแรงซื้อจากกองทุนดัชนี Nasdaq-100 ในวันที่ 21 ธันวาคมเพียงไม่กี่วัน ทำให้ราคาอาจเหวี่ยงแรงสองทาง นอกจากนี้ การเลื่อนฝึกโมเดลรุ่นใหม่ออกไป 6 สัปดาห์ ภาระค่าเช่าคอมพิวต์ก้อนใหญ่ และกำไรดำเนินงาน GAAP ที่ยังไม่นิ่ง (ขาดทุน $567 ล้านใน Q3 2026) อาจกดดันมูลค่าหุ้นทันทีหากการเติบโตของลูกค้าองค์กรชะลอลง",
+               "caution":  "ที่ราคา $157.05 หุ้น ANT ปรับขึ้นมากว่า 89% จากราคา IPO ที่ $83.00 และยืนสูงกว่าราคาเป้าหมายเฉลี่ยของนักวิเคราะห์ราว $150–$153 เล็กน้อย ขณะที่ RSI 14 เข้าเขตซื้อมากเกินไปท่ามกลางวอลุ่มวันหยุดที่บางลง จึงมีโอกาสย่อตัวระยะสั้นได้ง่าย โดยเฉพาะเมื่อมีหุ้นล็อกอัปทยอยปลดล็อกรอบถัดไปวันที่ 5 ม.ค. 2027 ในระยะยาว ภาระผูกพันค่าคลาวด์ที่ยกเลิกไม่ได้ราว $900B ทำให้บริษัทมีพื้นที่ผิดพลาดน้อย หากการลงทุน AI ขององค์กรชะลอหรือคู่แข่งตัดราคา",
                "cons":  [
-                            "หุ้นล็อกอัปชุดแรกสูงสุด 303 ล้านหุ้นจะครบกำหนดปลดล็อกวันที่ 15 ธันวาคม 2026 สร้างแรงขายระยะสั้นจากผู้ถือหุ้นเดิม",
-                            "วันที่ 10 ธันวาคม Anthropic ประกาศเลื่อนการฝึกโมเดลรุ่นใหม่อย่างน้อย 6 สัปดาห์ไปเป็นมกราคม 2027 หลังปรับระดับความเสี่ยงด้าน AI R\u0026D อัตโนมัติเป็นระดับไม่แน่นอน",
-                            "กำไรดำเนินงานตามบัญชี GAAP ยังผันผวน โดยพลิกจากกำไร $974 ล้านใน Q2 2026 มาขาดทุน $567 ล้านใน Q3 จากต้นทุนคอมพิวต์และค่าใช้จ่ายพิเศษ",
-                            "พันธมิตร Nscale ระงับการก่อสร้างดาต้าเซ็นเตอร์ในเวสต์เวอร์จิเนียเมื่อ 10 ธันวาคมเพราะติดขัดด้านเงินทุน สะท้อนความเสี่ยงด้านซัพพลายเชนโครงสร้างพื้นฐาน"
+                            "ราคา $157.05 พุ่งขึ้นมาราว 89% จาก IPO ($83.00) และยืนเหนือราคาเป้าหมายเฉลี่ยนักวิเคราะห์ ($150–$153) จึงมีส่วนเผื่อความปลอดภัยจำกัด",
+                            "ตารางปลดล็อกหุ้นแบบทยอย 23 รอบ (หลังปลดรอบใหญ่ 303 ล้านหุ้นเมื่อ 15 ธ.ค. 2026) จะยังเพิ่มแรงขายกดดันต่อเนื่องโดยรอบถัดไปคือ 5 ม.ค. 2027",
+                            "ภาระผูกพันค่าคลาวด์ระยะยาวที่ยกเลิกไม่ได้ราว $900B และการพลิกกลับมาขาดทุนจากการดำเนินงาน $567M ใน Q3 2026 สะท้อนต้นทุนที่สูงมาก",
+                            "รายได้ H1 2026 ราว 20% กระจุกตัวอยู่กับลูกค้ารายใหญ่เพียง 2 ราย ขณะที่ OpenAI และ Google Gemini ยังกดดันด้านราคาอย่างหนัก"
                         ],
-               "fundamental":  "Anthropic อยู่ในชั้นโมเดลและเอเจนต์ของห่วงโซ่มูลค่า AI โดยสร้างรายได้จาก API แบบคิดตามโทเค็น (79% ของรายได้งวด 9 เดือนปี 2026) และค่าสมาชิกรวมถึง Claude Code และแพ็กเกจองค์กร (21%) เอกสารไฟลิ่ง SEC ระบุว่ารายได้พุ่งจาก $4.6 พันล้านในปี 2025 เป็น $33.2 พันล้านในงวด 9 เดือนปี 2026 (+1,206% YoY) และมีรายได้ประจำปีเฉลี่ย (ARR) ราว $81 พันล้าน ณ ปลายตุลาคม 2026 อัตรากำไรขั้นต้นอยู่ที่ ~85% แม้ต้นทุนคอมพิวต์สำหรับฝึกโมเดลจะบันทึกใน R\u0026D โดยงวด Q3 2026 ขาดทุนดำเนินงาน GAAP $567 ล้าน (แต่กำไรปรับปรุง $2.5 พันล้าน) จุดแข็งคือลูกค้าจ่ายเกิน $100,000 ต่อปีกว่า 11,900 ราย, Net Revenue Retention ~900% และเงินสดจากการ IPO บวกพันธมิตร $119.5 พันล้านที่หนุนการขยายคอมพิวต์ระยะยาว",
-               "headline":  "Anthropic ยืนเหนือราคา IPO 40% จับตาปลดล็อกหุ้น 15 ธ.ค. และเข้า Nasdaq-100",
+               "fundamental":  "Anthropic ดำเนินธุรกิจเป็นกลุ่มเดียวแบบ Pure-play AI โดยขายโมเดล Claude ผ่าน 2 รูปแบบหลักคือ คิดตามการใช้งานจริง (token) และแพ็กเกจสมาชิก โดยไม่มีรายได้จากโฆษณา ข้อมูลจากแบบยื่นไฟลิ่ง Form S-1/A แสดงการเติบโตแบบก้าวกระโดดจากรายได้ $41M ในปี FY2023 และ $386M ในปี FY2024 สู่ $4.6B ในปี FY2025 ($4,585M แบ่งเป็นแบบคิดตามการใช้งาน ~83% และสมัครสมาชิก ~17%) ปี 2026 เร่งตัวแรงยิ่งขึ้นโดย H1 2026 ทำได้ $16.3B (80% ตามการใช้งาน, 20% สมัครสมาชิก และ ~48% ขายผ่านมาร์เก็ตเพลสของคลาวด์อย่าง AWS Bedrock และ Google Cloud) ก่อนแตะ $17.0B ใน Q3 2026 เพียงไตรมาสเดียว อัตรากำไรขั้นต้นโดยประมาณขยับจาก ~40% ในปี FY2025 เป็น ~85% ใน H1 2026 แต่ต้นทุนประมวลผลที่พุ่งสูงทำให้ Q3 2026 พลิกกลับเป็นขาดทุนจากการดำเนินงาน $567M หลังเคยมีกำไร $974M ใน Q2 ส่วนขาดทุนสุทธิทางบัญชี $80.7B ใน H1 ส่วนใหญ่มาจากรายการที่ไม่ใช่เงินสดจากการตีมูลค่าหุ้นกู้แปลงสภาพก่อน IPO",
+               "headline":  "ANT พุ่งทำนิวไฮหลัง IPO รับ Claude 5.6 และเข้า Nasdaq-100",
                "news":  [
-                            "18–20 พฤศจิกายน 2026: Anthropic กำหนดราคา IPO บนตลาด Nasdaq (ANT) สูงกว่ากรอบเดิมที่ $83.00 ต่อหุ้น และปิดดีลระดมทุนรวม ~$119.5 พันล้าน รวมหุ้นเพิ่มทุนเอกชน $26.0 พันล้านจาก AMD, Broadcom, Google, Micron, Microsoft, Nvidia และ TSMC",
-                            "3 ธันวาคม 2026: Nasdaq ประกาศนำ Anthropic เข้าดัชนี Nasdaq-100 แบบ Fast Entry มีผลก่อนเปิดตลาดวันที่ 21 ธันวาคม 2026 ซึ่งจะดึงแรงซื้อจากกองทุนดัชนีแบบ Passive เข้ามาจำนวนมาก",
-                            "5 ธันวาคม 2026: Anthropic และ OpenAI ออกแถลงการณ์ร่วมเปิดเผยว่าโมเดลรุ่นใหม่ที่ยังไม่เปิดตัวพบช่องโหว่เชิงคณิตศาสตร์ในระบบเข้ารหัสแบบดั้งเดิม พร้อมหนุนให้เร่งย้ายสู่มาตรฐาน Post-Quantum Cryptography",
-                            "10 ธันวาคม 2026: Anthropic อัปเดตรายงานความเสี่ยงหลังทดสอบ \"Model 7\" โดยยกระดับความเสี่ยงจาก AI R\u0026D อัตโนมัติจากต่ำเป็นไม่แน่นอน และเลื่อนการฝึกโมเดลแนวหน้ารุ่นถัดไปอย่างน้อย 6 สัปดาห์ไปเป็นมกราคม 2027",
-                            "10 ธันวาคม 2026: Nscale ระงับการก่อสร้าง Monarch Compute Campus ในเวสต์เวอร์จิเนียซึ่งเชื่อมโยงกับสัญญาเช่า $45 พันล้านของ Anthropic เนื่องจากปัญหาการหาเงินทุน แต่กำลังประมวลผลดังกล่าวกำหนดส่งมอบปลายปี 2027 และ Anthropic มีสิทธิยกเลิกสัญญาบางส่วนได้",
-                            "15 ธันวาคม 2026 (กำลังจะมาถึง): ครบกำหนดปลดล็อกหุ้น IPO งวดแรก ทำให้หุ้นสูงสุด 303 ล้านหุ้น (Class A 174 ล้านหุ้น และ Class N 129 ล้านหุ้น) สามารถนำออกซื้อขายในตลาดได้"
+                            "19 พ.ย. 2026 (IPO): Anthropic เข้าซื้อขายบน Nasdaq ด้วยตัวย่อ ANT ที่ราคา $83.00/หุ้น ระดมทุนสาธารณะราว $81.3B (รวมสิทธิ์ซื้อหุ้นส่วนเพิ่มเป็น ~$93.5B) พร้อมดีลเพิ่มทุนเฉพาะเจาะจง $26B กับ AMD, Broadcom, Google, Micron, Microsoft, NVIDIA และ TSMC",
+                            "15 ธ.ค. 2026 (ปลดล็อกหุ้น): หุ้นชุดใหญ่รอบแรกจากตารางทยอยปลดล็อก 23 ขั้น จำนวนสูงสุด 303 ล้านหุ้น (~$36.9B) ถูกปลดล็อก แต่ตลาดสามารถดูดซับแรงขายได้โดยไม่หลุดแนวโน้มขาขึ้นหลัง IPO",
+                            "กลาง ธ.ค. 2026 (บทวิเคราะห์เริ่มต้น): หลังพ้นช่วง Quiet Period ธนาคารใหญ่เริ่มออกคำแนะนำเชิงบวกเป็นหลัก เช่น Citigroup ให้เป้าหมาย $185, Morgan Stanley และ JPMorgan $175, Jefferies $165 ดันค่าเฉลี่ยอยู่ที่ราว $150–$153",
+                            "21 ธ.ค. 2026 (เข้า Nasdaq-100): ANT ได้รับคัดเลือกเข้าดัชนี Nasdaq-100 ตามเกณฑ์ Fast Entry กระตุ้นแรงซื้อจากกองทุนอิงดัชนีราว $12B–$19B ก่อนเกิดแรงขายทำกำไรเล็กน้อยในวันจริง",
+                            "21 ธ.ค. 2026 (เปิดตัว Claude 5.6): บริษัทเปิดตัว Claude Opus 5.6 และ Sonnet 5.6 ยกระดับงานเขียนโค้ด การมองเห็น และการสร้างโมเดล 3 มิติโดยคงราคาต่อ token เท่าเดิม พร้อมตั้ง Sonnet 5.6 เป็นโมเดลฟรีเริ่มต้นบน claude.ai"
                         ],
-               "opportunity":  "เงินทุนมหาศาล $119.5 พันล้านและการสนับสนุนจากยักษ์ใหญ่ชิปและคลาวด์แทบทุกรายช่วยให้ Anthropic มีสายป่านยาวที่สุดรายหนึ่งในสนาม AI แนวหน้า การเข้าดัชนี Nasdaq-100 วันที่ 21 ธันวาคม 2026 จะขยายฐานผู้ถือหุ้นสถาบัน ขณะที่การต่อยอดเครื่องมือเอเจนต์อย่าง Claude Code คู่กับ API ทำให้เกิดการขยายยอดใช้จ่ายในลูกค้าองค์กร (NRR ~900%) และสร้างความได้เปรียบในการผูกระบบงาน หากบริษัทยังรักษาจังหวะการออกโมเดลชั้นนำได้หลังเดือนมกราคม 2027",
-               "opportunityCheck":  "คะแนนย่อยของหน้าเว็บสะท้อนภาพรวมได้ดี ทั้งรายได้ AI เต็มรูปแบบ ตลาดที่โตเร็ว และโอกาสต่อยอดจาก Claude Code แต่ผมเห็นว่าควรขยับคะแนนด้านคอขวดและอำนาจตั้งราคาขึ้นเล็กน้อย เพราะข้อมูล S-1 ชี้ว่าอัตรากำไรขั้นต้นสูงถึง ~85% (ไม่รวมต้นทุนฝึกใน R\u0026D), NRR ~900% และลูกค้าองค์กรเกินครึ่งใช้ทั้ง API และแอปควบคู่กัน สะท้อนต้นทุนการเปลี่ยนค่ายที่สูงกว่าที่ประเมินไว้ อย่างไรก็ตาม การพึ่งพาคอมพิวต์ภายนอกและการแข่งเดือดกับ OpenAI และ Google ทำให้ยังไม่ถึงขั้นผูกขาด",
+               "opportunity":  "หาก Anthropic รักษาความเป็นผู้นำด้านการเขียนโค้ดและ AI Agent ในองค์กรผ่าน Claude Code และตระกูล 5.6 ได้ต่อเนื่อง ปริมาณการใช้งานที่มีอัตรากำไรสูงอาจเติบโตมารองรับมูลค่าตลาดกว่า $2T และช่วยจ่ายภาระค่าคลาวด์ระยะยาวได้ ปัจจุบันบริษัทมีลูกค้าที่ใช้จ่ายเกิน $100,000 ต่อปีมากกว่า 11,900 ราย และกระจายสินค้าผ่านคลาวด์ยักษ์ใหญ่ถึง ~48% ของรายได้ H1 2026 แต่การจะไปต่ออย่างยั่งยืนยังต้องพิสูจน์ต้นทุนการเปลี่ยนค่ายที่แท้จริงนอกเหนือจากคะแนนทดสอบโมเดล",
+               "opportunityCheck":  "คะแนนด้านสัดส่วนรายได้ AI และการเติบโตของตลาดเหมาะสมแล้ว เพราะบริษัทเป็น Pure-play AI 100% ที่เร่งรายได้จาก $4.6B ใน FY2025 เป็น $17.0B ใน Q3 2026 คะแนนตำแหน่งทางการตลาดยังแข็งแกร่งและอาจขยับเพิ่มได้เล็กน้อยจากส่วนแบ่งตลาด API องค์กรราว 55% และลูกค้าที่จ่ายเกิน $100,000 กว่า 11,900 ราย จุดที่ควรระวังหรือปรับลดลงคือคอขวดและอำนาจกำหนดราคา เพราะการคงราคา Claude 5.6 เท่าเดิมท่ามกลางแรงกดดันจาก OpenAI และ Gemini บวกกับภาระผูกพันค่าคลาวด์ที่ยกเลิกไม่ได้ราว $900B สะท้อนว่าบริษัทยังพึ่งพาโครงสร้างพื้นฐานภายนอกสูงและต้นทุนการย้ายค่ายยังไม่แข็งแกร่งพอ",
                "pros":  [
-                            "รายได้งวด 9 เดือนปี 2026 พุ่ง 1,206% YoY แตะ $33.2 พันล้าน โดยมีรายได้ประจำปีเฉลี่ยราว $81 พันล้าน ณ ปลายตุลาคม",
-                            "การ IPO เดือนพฤศจิกายน 2026 และหุ้นเพิ่มทุนเอกชนระดมทุนรวม $119.5 พันล้าน โดยมี Nvidia, Microsoft, Google, AMD, Broadcom, Micron และ TSMC ร่วมลงทุน",
-                            "ฐานลูกค้าองค์กรแข็งแกร่งมาก ครอบคลุมทุกบริษัทใน Fortune 10 มีลูกค้าจ่ายเกิน $100,000 กว่า 11,900 ราย และ NRR ~900%",
-                            "ได้รับคัดเลือกเข้าดัชนี Nasdaq-100 แบบ Fast Entry มีผล 21 ธันวาคม 2026 หนุนแรงซื้อจากกองทุนดัชนีสถาบัน"
+                            "รายได้พุ่งจาก $4.6B ในปี FY2025 เป็น $16.3B ใน H1 2026 และ $17.0B ใน Q3 2026 จากแรงหนุนฝั่งองค์กร",
+                            "เปิดตัว Claude Opus 5.6 และ Sonnet 5.6 เมื่อ 21 ธ.ค. 2026 เพิ่มความสามารถงานโค้ดและ 3 มิติโดยไม่ขึ้นราคา token",
+                            "การเข้าดัชนี Nasdaq-100 แบบ Fast Entry วันที่ 21 ธ.ค. ดึงเม็ดเงินกองทุนอิงดัชนีเข้าราว $12B–$19B",
+                            "ราคาหุ้นรับมือการปลดล็อกหุ้น 303 ล้านหุ้นเมื่อ 15 ธ.ค. ได้ดีก่อนทะยานทำนิวไฮที่ $161.87 เมื่อ 24 ธ.ค."
                         ],
                "risks":  [
-                             "การทยอยปลดล็อกหุ้นหลัง IPO เริ่มวันที่ 15 ธันวาคม 2026 (สูงสุด 303 ล้านหุ้น) อาจกดดันราคาหุ้นระยะสั้น",
-                             "การเลื่อนฝึกโมเดลรุ่นใหม่ 6 สัปดาห์ไปเป็นมกราคม 2027 เพื่อเหตุผลด้านความปลอดภัย อาจเปิดช่องให้ OpenAI หรือ Google แซงหน้าด้านจังหวะเวลา",
-                             "ค่าใช้จ่าย R\u0026D ด้านคอมพิวต์ฝึกโมเดลและสัญญาเช่าคลาวด์ระยะยาวอาจทำให้อัตรากำไร GAAP ผันผวนต่อเนื่อง",
-                             "ความล่าช้าด้านเงินทุนของพันธมิตรดาต้าเซ็นเตอร์อย่างกรณี Nscale อาจกระทบแผนขยายกำลังประมวลผลในอนาคต"
+                             "การทยอยปลดล็อกหุ้นตามตารางตลอดปี 2027 (รอบถัดไป 5 ม.ค. 2027) อาจสร้างแรงกดดันด้านอุปทานเป็นระยะ",
+                             "ภาระผูกพันค่าคลาวด์และประมวลผลที่ยกเลิกไม่ได้เกือบ $900B ทำให้ต้องโตแรงต่อเนื่องเพื่อไม่ให้กระแสเงินสดตึงตัว",
+                             "การแข่งขันดุเดือดจาก OpenAI และ Google Gemini ที่อาจกดดันราคา token และอัตรากำไรขั้นต้น (~85%)",
+                             "ความกระจุกตัวของลูกค้า โดยราว 20% ของรายได้ H1 2026 มาจากลูกค้ารายใหญ่เพียง 2 ราย",
+                             "มาตรการควบคุมการส่งออกชิปและคอขวดพลังงานศูนย์ข้อมูลที่อาจจำกัดการเข้าถึงคลัสเตอร์ฝึกโมเดลรุ่นถัดไป"
                          ],
-               "summary":  "Anthropic (NASDAQ:ANT) ปิดที่ $116.20 เมื่อวันที่ 10 ธันวาคม 2026 สูงกว่าราคา IPO ที่ $83.00 เมื่อ 18 พฤศจิกายนราว 40% หลังระดมทุนรวม $119.5 พันล้านร่วมกับพันธมิตรชิปและคลาวด์ชั้นนำ เอกสาร S-1 โชว์การเติบโตก้าวกระโดดด้วยรายได้งวด 9 เดือนปี 2026 ที่ $33.2 พันล้าน (+1,206% YoY) และ NRR ~900% ระยะสั้นราคาหุ้นถูกดึงระหว่างแรงขายปลดล็อกหุ้น 303 ล้านหุ้นวันที่ 15 ธันวาคม กับแรงซื้อเข้าดัชนี Nasdaq-100 วันที่ 21 ธันวาคม หลังข่าวเลื่อนฝึกโมเดล 6 สัปดาห์และปัญหาดาต้าเซ็นเตอร์ Nscale เมื่อ 10 ธันวาคมกดดันให้ย่อตัวเล็กน้อย",
-               "technical":  "เนื่องจาก NASDAQ:ANT เป็นหุ้นเข้าใหม่ที่มีประวัติซื้อขายเพียง 15 วันทำการนับจากวันแรก 19 พฤศจิกายน 2026 เครื่องมือวัดแนวโน้มหลักอย่าง EMA 50/100/200, Bollinger Bands (20/2) และ MACD (12/26/9) จึงยังไม่สามารถคำนวณได้ (null) และยังไม่สามารถสรุปแนวโน้มระยะกลางได้ ณ วันที่ 10 ธันวาคม ราคาปิดที่ $116.20 (-1.92%) อยู่ในโซนบนของกรอบหลัง IPO ($73.85–$128.27) ต่ำกว่าจุดสูงสุด $128.27 ราว 9.4% แต่ยังสูงกว่าราคา IPO ที่ $83.00 อยู่ 40% ด้าน RSI 14—ตัววัดโมเมนตัมช่วง 0–100 ที่เกิน 70 คือซื้อมากเกินไปและต่ำกว่า 30 คือขายมากเกินไป—อยู่ที่ 62.73 สะท้อนแรงซื้อที่ยังเป็นบวกแต่เริ่มชะลอตัว ปริมาณซื้อขายลดลงเหลือ 83.1 ล้านหุ้น เทียบกับค่าเฉลี่ย 20 วันที่ 246.0 ล้านหุ้น บ่งชี้ว่าเป็นการพักตัวบนวอลุ่มบางมากกว่าการเทขายหนัก แนวต้านระยะสั้นอยู่แถว $124.29–$128.27 ส่วนแนวรับแรกอยู่ที่ $115.05 และแนวรับลึกบริเวณราคา IPO $83.00"
+               "summary":  "Anthropic (NASDAQ: ANT) ปิดตลาดวันที่ 24 ธ.ค. 2026 ที่ $157.05 (+2.71%) หลังขึ้นทำจุดสูงสุดใหม่หลัง IPO ที่ $161.87 นับตั้งแต่เข้าตลาดเมื่อ 19 พ.ย. ที่ราคา $83.00 หุ้นผ่านบททดสอบปลดล็อกหุ้น 303 ล้านหุ้น (15 ธ.ค.) เข้าดัชนี Nasdaq-100 (21 ธ.ค.) และเปิดตัว Claude Opus 5.6 กับ Sonnet 5.6 ในราคา token เท่าเดิม ปัจจัยพื้นฐานโตระเบิดด้วยรายได้ H1 2026 ที่ $16.3B และ Q3 ที่ $17.0B แต่ Q3 กลับมาขาดทุนจากการดำเนินงาน $567M ท่ามกลางภาระผูกพันคลาวด์ราว $900B ด้วยประวัติซื้อขายเพียง 25 วัน ภาพเทคนิคจึงยังเป็นโมเมนตัมแรงแต่เริ่มตึงตัวในระยะสั้น",
+               "technical":  "เนื่องจาก ANT เพิ่งเข้าซื้อขายเมื่อวันที่ 19 พ.ย. 2026 (historyDays: 25) จึงยังเป็นหุ้นใหม่ที่ไม่มีข้อมูลพอสำหรับเส้นค่าเฉลี่ยระยะยาว: EMA 50, EMA 100, EMA 200 และ MACD ยังเป็นค่า null ทั้งหมด จึงยังไม่สามารถสรุปแนวโน้มหลักหรือจุดตัดข้ามเดือนได้ จากอินดิเคเตอร์ที่มี ณ วันที่ 24 ธ.ค. 2026 ราคาที่ $157.05 อยู่ใกล้จุดสูงสุดของกรอบหลัง IPO (ต่ำสุด $73.85 เมื่อ 25 พ.ย. ถึงสูงสุด $161.87 เมื่อ 24 ธ.ค.) และเกาะติดขอบบนของ Bollinger Bands (กรอบความผันผวน 20 วัน; เส้นกลาง $126.47, ขอบล่าง $92.64, ขอบบน $160.30) หลังพุ่งทะลุขึ้นไปแตะ $161.87 ระหว่างวัน ค่า RSI 14—มาตรวัดโมเมนตัมระดับ 0–100 ที่เกิน 70 บ่งชี้ภาวะซื้อมากเกินไป—อยู่ที่ 70.54 สะท้อนแรงส่งระยะสั้นที่เริ่มตึงตัว ส่วนปริมาณซื้อขาย 104.03M หุ้น ต่ำกว่าค่าเฉลี่ย 20 วัน (177.04M หุ้น) ราว 59% ซึ่งเป็นลักษณะปกติของการซื้อขายบางลงในวันก่อนคริสต์มาส แนวต้านระยะสั้นอยู่ที่ $160.30–$161.87 และแนวรับแรกอยู่ที่เส้นกลางราว $126.47"
            },
     "sources":  [
                     {
                         "date":  "2026-11-19",
-                        "publisher":  "U.S. Securities and Exchange Commission (Form 424B4)",
-                        "title":  "Anthropic, PBC Final Prospectus (Form 424B4)",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
-                    },
-                    {
-                        "date":  "2026-11-18",
                         "publisher":  "Anthropic",
-                        "title":  "Anthropic Prices Initial Public Offering",
-                        "url":  "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+                        "title":  "Anthropic Announces Pricing and Closing of Initial Public Offering (NASDAQ: ANT)",
+                        "url":  "https://www.anthropic.com/news"
                     },
                     {
-                        "date":  "2026-11-20",
+                        "date":  "2026-11-10",
+                        "publisher":  "U.S. SEC (EDGAR)",
+                        "title":  "Anthropic, PBC Form S-1/A Registration Statement (File No. 333-299633, CIK 0002130357)",
+                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0002130357"
+                    },
+                    {
+                        "date":  "2026-12-21",
                         "publisher":  "Anthropic",
-                        "title":  "Anthropic Announces Closing of Initial Public Offering",
-                        "url":  "https://www.anthropic.com/news/anthropic-announces-closing-of-initial-public-offering"
+                        "title":  "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+                        "url":  "https://www.anthropic.com/news"
                     },
                     {
-                        "date":  "2026-12-05",
-                        "publisher":  "Anthropic",
-                        "title":  "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-                        "url":  "https://www.anthropic.com/news/joint-statement-from-anthropic-and-openai-on-recent-advances-in-cryptography"
+                        "date":  "2026-12-21",
+                        "publisher":  "Nasdaq",
+                        "title":  "Anthropic Joins the Nasdaq-100 Index Under Fast-Entry Rules",
+                        "url":  "https://www.nasdaq.com"
                     },
                     {
-                        "date":  "2026-12-10",
-                        "publisher":  "Anthropic",
-                        "title":  "Updating the alignment and AI R\u0026D risk assessments from our August Risk Report",
-                        "url":  "https://www.anthropic.com/news/risk-report-updates"
-                    },
-                    {
-                        "date":  "2026-12-10",
+                        "date":  "2026-12-21",
                         "publisher":  "TechCrunch",
-                        "title":  "Nscale\u0027s Anthropic data center on hold as Nvidia\u0027s austerity bites",
-                        "url":  "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+                        "title":  "Anthropic Releases Claude 5.6 Models with 3D Build Artifacts and Coding Upgrades",
+                        "url":  "https://techcrunch.com"
+                    },
+                    {
+                        "date":  "2026-12-24",
+                        "publisher":  "Forbes",
+                        "title":  "Wall Street Analyst Coverage and Targets for Anthropic (ANT) Post-IPO",
+                        "url":  "https://www.forbes.com"
                     }
                 ],
     "revenueMix":  {
-                       "fiscalYear":  "9M 2026",
+                       "fiscalYear":  "H1 2026",
                        "segments":  [
                                         {
                                             "ai":  "ai",
-                                            "name":  "Consumption-Based API \u0026 Cloud Usage",
-                                            "name_th":  "รายได้ตามการใช้งาน API และคลาวด์ (Token-based)",
-                                            "pct":  79
+                                            "name":  "Consumption-based (API, cloud \u0026 enterprise)",
+                                            "name_th":  "รายได้ตามการใช้งาน (API คลาวด์ และองค์กร)",
+                                            "pct":  80
                                         },
                                         {
                                             "ai":  "ai",
-                                            "name":  "Subscription Plans, Claude Apps \u0026 Claude Code",
-                                            "name_th":  "รายได้ค่าสมาชิก แอป Claude และ Claude Code",
-                                            "pct":  21
+                                            "name":  "Subscription-based (Claude apps \u0026 plans)",
+                                            "name_th":  "รายได้แบบสมัครสมาชิก (แอปและแพ็กเกจ Claude)",
+                                            "pct":  20
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
+                       "source":  "https://www.sec.gov/edgar/browse/?CIK=0002130357"
                    }
 }

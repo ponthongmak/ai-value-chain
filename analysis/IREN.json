@@ -2,85 +2,47 @@
     "ticker":  "IREN",
     "name":  "IREN",
     "symbol":  "NASDAQ:IREN",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:34:07Z",
+    "generatedAt":  "2026-12-25T15:02:34Z",
     "costUsd":  null,
+    "durationSec":  113,
+    "tokens":  null,
     "stance":  "bearish",
     "thesis":  "watch",
     "indicators":  {
                        "symbol":  "NASDAQ:IREN",
                        "yahoo":  "IREN",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:29:57Z",
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:00:45Z",
                        "price":  13.74,
-                       "open":  13.84,
-                       "high":  14.53,
-                       "low":  13.46,
-                       "volume":  57800900,
-                       "avgVolume20":  82805970,
-                       "changePct":  -3.85,
+                       "open":  12.52,
+                       "high":  13.96,
+                       "low":  12.42,
+                       "volume":  61403400,
+                       "avgVolume20":  74360240,
+                       "changePct":  8.62,
                        "historyDays":  501,
-                       "ema50":  22.33,
-                       "ema100":  29.5,
-                       "ema200":  34.75,
+                       "ema50":  19.18,
+                       "ema100":  26.47,
+                       "ema200":  32.56,
                        "bb":  {
-                                  "upper":  18.51,
-                                  "middle":  14.89,
-                                  "lower":  11.26
+                                  "upper":  16.37,
+                                  "middle":  13.66,
+                                  "lower":  10.96
                               },
                        "macd":  {
-                                    "macd":  -2.57,
-                                    "signal":  -3.11,
-                                    "hist":  0.54
+                                    "macd":  -1.6,
+                                    "signal":  -2.09,
+                                    "hist":  0.49
                                 },
-                       "rsi14":  37.8,
+                       "rsi14":  44.93,
                        "high52w":  70.71,
-                       "low52w":  11.34,
+                       "low52w":  11.07,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         54.72
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         50.3
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         47.74
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         47.21
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         45.91
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         45.73
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         43.32
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         38.82
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         43.91
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         39.81
-                                     ],
                                      [
                                          "2026-07-08",
                                          43.01
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          13.74
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         12.06
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         11.54
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         11.84
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         12.29
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         13.19
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         14.18
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         13.5
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         12.34
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         12.65
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         13.74
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          54.63,
-                                          54.46,
-                                          54.2,
-                                          53.92,
-                                          53.61,
-                                          53.3,
-                                          52.91,
-                                          52.36,
-                                          52.02,
-                                          51.55,
                                           51.21,
                                           50.84,
                                           50.46,
@@ -642,105 +634,119 @@
                                           23.42,
                                           23.02,
                                           22.68,
-                                          22.33
+                                          22.33,
+                                          21.93,
+                                          21.52,
+                                          21.14,
+                                          20.79,
+                                          20.49,
+                                          20.25,
+                                          19.98,
+                                          19.68,
+                                          19.41,
+                                          19.18
                                       ]
                    },
     "en":  {
-               "caution":  "Watch two near-term catalysts closely: whether IREN closes its estimated $6 billion FY27 funding gap without heavy share dilution or punitive debt terms, and whether Microsoft\u0027s Childress, Texas expansion actually reaches service in January–February 2027. If neocloud credit conditions tighten further or delivery slips again, the stock could test and break its $11.26–$11.34 support zone despite strong underlying AI demand.",
+               "caution":  "Heavy capital intensity remains the central risk. With roughly $6 billion in unfunded FY2027 capex needs and a $263 million net loss in Q1 FY2027, IREN relies on external debt, convertible notes, or equity issuance that could dilute shareholders if credit markets tighten. Customer-driven design changes already pushed the $4 billion ARR target from late 2026 into January–February 2027. Technically, the stock trades far below all major moving averages, and holiday rebounds on lighter volume can fail quickly near resistance.",
                "cons":  [
-                            "Estimated $6 billion FY27 funding gap raises dilution and high-cost debt risks as neocloud credit tightens.",
-                            "Target of over $4 billion in annualized run-rate revenue slipped from late 2026 to January–February 2027 on Microsoft design changes.",
-                            "Q1 FY27 net loss remained wide at $263 million alongside $4.82 billion in quarterly capital spending.",
-                            "Stock sits 81% below its $70.71 52-week high with all major moving averages stacked bearishly overhead."
+                            "Roughly $6 billion in FY2027 capital expenditure remains unfunded, creating persistent dilution and refinancing risk.",
+                            "Net loss hit $263 million in Q1 FY2027 (ended Sep 30, 2026) and the $4 billion ARR target slipped to January–February 2027.",
+                            "Cantor Fitzgerald slashed its price target from $47 to $24 on December 21, 2026 over funding and execution concerns.",
+                            "Price sits 80.6% below its $70.71 52-week high and far below EMA 50 ($19.18), EMA 100 ($26.47), and EMA 200 ($32.56).",
+                            "The +8.62% bounce on December 24, 2026 came on below-average volume (61.4M vs 74.4M shares)."
                         ],
-               "fundamental":  "IREN has executed one of the fastest pivots from Bitcoin mining to AI infrastructure. In FY2026 (ended June 30, 2026), Bitcoin mining still made up 82% of $707 million in revenue, but by Q1 FY27 (ended September 30, 2026), AI Cloud surged 182% quarter-over-quarter to $200 million—88% of total sales—at an 86% segment gross margin, lifting trailing-twelve-month AI Cloud share to 46%. Its $20.3 billion contracted backlog, roughly two-thirds investment-grade and anchored by Microsoft and NVIDIA, validates its 5+ GW power portfolio. However, the business remains intensely capital-hungry: Q1 FY27 capex hit $4.82 billion against ~$15 billion in remaining FY27 spending, leaving an estimated $6 billion funding gap that is now the market\u0027s primary overhang.",
-               "headline":  "AI Cloud surges to 88% of sales, but $6B funding gap crushes stock",
+               "fundamental":  "IREN has rapidly pivoted from legacy bitcoin mining into a vertically integrated AI cloud operator backed by owned, power-rich sites. The page\u0027s stale FY2025 split (97% mining, 3% AI cloud) no longer reflects the business: in FY2026 (ended June 30, 2026), total revenue rose 41% to $707.0 million, with AI Cloud jumping nearly 8x to $128.8 million (18%) and bitcoin mining at $578.2 million (82%). The shift accelerated sharply in Q1 FY2027 (ended September 30, 2026), when AI Cloud revenue surged 182% sequentially to $200 million (88% of $228 million total revenue) with an 86% segment gross margin, while mining fell to $28 million (12%). Backlog reached $20.3 billion, roughly two-thirds with investment-grade counterparties such as Microsoft and NVIDIA. However, scaling costs produced a $263 million Q1 FY2027 net loss alongside $66 million in Adjusted EBITDA, keeping financing execution pivotal.",
+               "headline":  "Strong Texas grid and AI cloud wins clash with funding pressure",
                "news":  [
-                            "On November 5, 2026, IREN reported Q1 FY27 revenue of $228 million (+66% QoQ) as AI Cloud nearly tripled to $200 million and backlog rose 22% to $20.3 billion, though net loss was $263 million and management shifted its \u003e$4 billion ARR target to January–February 2027 due to Microsoft-requested network changes at Childress, Texas.",
-                            "Throughout November and early December 2026, neocloud peers sold off sharply on tightening GPU-backed loan terms and investor scrutiny of IREN\u0027s ~$6 billion remaining FY27 funding gap, prompting target cuts from JPMorgan (to $55), Compass Point (to $55), and a downgrade to Neutral ($40) by CCB International.",
-                            "On December 1, 2026, IREN filed a Form 8-K disclosing shareholder approval of all November 24 Annual General Meeting proposals, including executive retention grants and share-repurchase authority tied to capped call and prepaid forward structures.",
-                            "On December 4, 2026, Citigroup initiated coverage on IREN with a Buy rating and $26 price target, arguing its \u003e$4 billion ARR goal remains reachable and owned power/GPU assets provide financing flexibility despite ~$6 billion in remaining FY27 capital needs."
+                            "On December 24, 2026, IREN jumped 8.62% to $13.74 in holiday-shortened trading amid a relief bounce in beaten-down AI infrastructure stocks and easing U.S.–China tariff-truce headlines.",
+                            "On December 21, 2026, Cantor Fitzgerald kept an Overweight rating on IREN but cut its price target from $47 to $24, citing ~$6 billion in unfunded FY2027 capex and timeline risk.",
+                            "On December 18, 2026, IREN confirmed 3.2 GW across four Texas projects (Sweetwater 1 at 1.4 GW, Sweetwater 2 at 0.6 GW, Childress at 0.6 GW, and Roscoe at 0.6 GW) received Base Load status in ERCOT\u0027s Batch Zero review.",
+                            "On December 17, 2026, IREN brought its first managed AI cloud services capacity online at Mackenzie, British Columbia, delivering a Kubernetes cluster on NVIDIA B300 GPUs using Mirantis k0rdent AI software.",
+                            "On November 5, 2026, IREN reported Q1 FY2027 AI Cloud revenue of $200 million (+182% sequentially), an 86% segment gross margin, and a $20.3 billion backlog, while pushing its \u003e$4 billion ARR target to January–February 2027."
                         ],
-               "opportunity":  "If IREN hands over its incremental 150 MW Texas IT load to Microsoft on the revised January–February 2027 schedule and secures non-dilutive project or GPU financing, sentiment could reset sharply from near 52-week lows. Owning 5+ GW of renewable-backed power sites and a $20.3 billion backlog gives long-term investors rare direct exposure to hyperscaler AI compute capacity once balance-sheet stress eases.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity profile looks mostly sensible, but two adjustments are warranted after Q1 FY27. First, AI revenue exposure should move higher: AI Cloud jumped to 88% of quarterly revenue (46% trailing twelve months), making the old Bitcoin-heavy mix obsolete. Second, market position deserves a modest lift as a $20.3 billion backlog—two-thirds investment-grade with Microsoft and NVIDIA—proves hyperscaler credibility. Conversely, bottleneck and pricing power should not be raised, since heavy financing needs and customer-driven design tweaks currently limit near-term leverage.",
+               "opportunity":  "Few independent operators combine owned land, liquid-cooled buildouts, and 3.2 GW of Texas Base Load capacity confirmed under ERCOT Batch Zero. With Horizon 1 already live for Microsoft and earning NVIDIA Exemplar Cloud status, plus Mackenzie launching managed B300 services, IREN is moving up the AI stack from raw power to higher-margin cloud software. If management funds its FY2027 buildout on manageable terms and hits the \u003e$4 billion ARR milestone in early 2027, contracted hyperscaler demand could meaningfully narrow its steep valuation discount.",
+               "opportunityCheck":  "The AI-opportunity sub-scores look slightly conservative on the operational side now that IREN is no longer a 3%-AI bitcoin miner. AI Cloud already generated 88% of Q1 FY2027 revenue (46% on a trailing twelve-month basis), supporting a modest upward move in revenue exposure. Position in the market and bottleneck pricing power also deserve higher marks after IREN locked in a $20.3 billion backlog with counterparties like Microsoft and NVIDIA and secured 3.2 GW of ERCOT Batch Zero Base Load power in Texas. Still, heavy external financing needs argue against pushing those scores to elite levels.",
                "pros":  [
-                            "Q1 FY27 AI Cloud revenue surged 182% quarter-over-quarter to $200 million (88% of total sales) at an 86% gross margin.",
-                            "Contracted revenue backlog climbed 22% sequentially to $20.3 billion, roughly two-thirds backed by investment-grade counterparties like Microsoft and NVIDIA.",
-                            "Citigroup initiated coverage at Buy ($26 target) on December 4, 2026, highlighting owned power-rich sites and GPU assets.",
-                            "Bitcoin mining is being rapidly retired to reallocate 5+ GW of power capacity toward higher-margin AI data centers."
+                            "Confirmed 3.2 GW of Texas Base Load capacity under ERCOT Batch Zero on December 18, 2026, validating its scarce power moat.",
+                            "Q1 FY2027 AI Cloud revenue surged 182% sequentially to $200 million (88% of total) at an 86% segment gross margin.",
+                            "Revenue backlog grew 22% sequentially to $20.3 billion, with roughly two-thirds from investment-grade counterparties including Microsoft and NVIDIA.",
+                            "First managed Kubernetes AI cloud deployment using NVIDIA B300 GPUs went live at Mackenzie, BC on December 17, 2026."
                         ],
                "risks":  [
-                             "Equity dilution or expensive debt if the ~$6 billion FY27 funding gap is bridged in a tight credit market.",
-                             "Further delivery delays at Childress, Texas or other hyperscaler builds pushing out the \u003e$4 billion ARR ramp.",
-                             "High customer concentration with Microsoft and dependence on continued hyperscaler AI capex.",
-                             "Rapid GPU depreciation and heavy fixed costs keeping GAAP net income deeply negative ($263 million loss in Q1 FY27)."
+                             "Funding gap of roughly $6 billion for FY2027 capital expenditures, exposing shareholders to dilution or high-cost debt.",
+                             "Execution and customer-requested design delays pushing the \u003e$4 billion ARR milestone into January–February 2027.",
+                             "Grid interconnection and regulatory hurdles, including resolving the omitted 0.15 GW portion at Childress under ERCOT Batch Zero.",
+                             "Customer concentration and partner-financing scrutiny across the neocloud industry, alongside sharp GPU depreciation cycles."
                          ],
-               "summary":  "IREN\u0027s operational pivot is working, yet its stock is in a severe downtrend at $13.74 (down 81% from its $70.71 high). On November 5, 2026, Q1 FY27 AI Cloud revenue jumped 182% QoQ to $200 million (88% of sales) and backlog reached $20.3 billion. However, pushing its \u003e$4 billion ARR goal to January–February 2027 and facing an estimated $6 billion FY27 funding gap amid tighter neocloud credit have hammered shares, placing the long-term thesis on watch.",
-               "technical":  "IREN\u0027s technical picture is firmly bearish as of December 10, 2026. At $13.74 (down 3.85% on the day), shares sit deeply below all three Exponential Moving Averages (EMA — trendlines weighting recent prices), which are stacked in full bearish order: EMA 50 at $22.33, EMA 100 at $29.50, and EMA 200 at $34.75. Price sits just 4% above its $11.34 52-week low and 81% below its $70.71 high. Within Bollinger Bands (20-day volatility channels), price trades in the lower half below the $14.89 middle band toward lower-band support at $11.26. Momentum shows early stabilization but no reversal: MACD (a trend-momentum gauge comparing two moving averages) sits deeply negative at -2.57 versus its -3.11 signal line, with a +0.54 histogram signaling slower downside speed, while RSI 14 (a 0–100 momentum gauge; under 30 is oversold) is weak at 37.8. Volume of 57.8 million shares trailed the 82.8 million 20-day average, showing neither capitulation nor strong buying. Key support lies at $11.26–$11.34; resistance sits at $14.89, $18.51, and $22.33."
+               "summary":  "IREN closed December 24, 2026 at $13.74 (+8.62%), rebounding off its $11.07 52-week low but still down 80.6% from its $70.71 high. Fundamentally, its pivot is accelerating: Q1 FY2027 AI Cloud revenue hit $200 million (88% of total) alongside a $20.3 billion backlog, and on December 18 Texas utilities confirmed 3.2 GW in ERCOT Batch Zero Base Load. Yet roughly $6 billion in unfunded FY2027 capex, a $263 million quarterly loss, and Cantor Fitzgerald\u0027s December 21 target cut to $24 keep the technical trend bearish and the moat thesis on watch.",
+               "technical":  "IREN remains in a pronounced downtrend across all major timeframes. As of December 24, 2026, price ($13.74) sits well below all three exponential moving averages (EMA — a trend line weighting recent prices more heavily), arranged in a bearish stack: EMA 50 at $19.18, EMA 100 at $26.47, and EMA 200 at $32.56. Near-term momentum is attempting to stabilize: MACD (12/26/9 — a trend-following momentum indicator) sits at -1.60 above its signal line (-2.09), giving a positive histogram of +0.49 even though both lines remain below zero. RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 is overbought) recovered to 44.93, still shy of the neutral 50 mark. On volatility and positioning, price just cleared the middle Bollinger Band (a 20-day volatility envelope; lower $10.96, middle $13.66, upper $16.37), placing $10.96–$11.07 as near-term support and $16.37–$19.18 as key resistance. However, IREN trades just 4.5% above its 52-week range floor ($11.07 to $70.71). Volume on the +8.62% rally was 61.40 million shares—17.4% below the 20-day average of 74.36 million—signaling weak institutional conviction behind the holiday bounce."
            },
     "th":  {
-               "caution":  "จุดที่ต้องจับตาใกล้ชิดมี 2 เรื่อง คือ IREN จะปิดช่องว่างเงินทุนปีงบ 2027 ราว $6 พันล้านได้อย่างไรโดยไม่เพิ่มทุนจนไดลูทหนักหรือกู้ดอกเบี้ยแพง และโครงการที่ Childress รัฐเท็กซัสสำหรับ Microsoft จะส่งมอบได้จริงตามกำหนดใหม่ช่วง ม.ค.–ก.พ. 2027 หรือไม่ หากภาวะสินเชื่อกลุ่ม neocloud ตึงตัวขึ้นหรือส่งมอบล่าช้าอีก ราคาอาจหลุดแนวรับ $11.26–$11.34 แม้ความต้องการ AI พื้นฐานจะยังแรงก็ตาม",
+               "caution":  "ความเสี่ยงหลักยังคงเป็นเรื่องเงินทุนและงบลงทุนที่สูงมาก โดยบริษัทยังขาดแหล่งเงินทุนราว 6 พันล้านดอลลาร์สหรัฐสำหรับงบลงทุนปีบัญชี 2027 และมีผลขาดทุนสุทธิ 263 ล้านดอลลาร์สหรัฐใน Q1 FY2027 ทำให้ต้องพึ่งพาการออกหนี้ หุ้นกู้แปลงสภาพ หรือการเพิ่มทุน ซึ่งอาจกดดันผู้ถือหุ้นเดิมหากภาวะตลาดเครดิตตึงตัวขึ้น นอกจากนี้การปรับแบบตามคำขอลูกค้ายังทำให้เป้าหมาย ARR 4 พันล้านดอลลาร์สหรัฐเลื่อนจากสิ้นปี 2026 ไปเป็นมกราคม–กุมภาพันธ์ 2027 ด้านเทคนิค ราคาหุ้นยังอยู่ต่ำกว่าเส้นค่าเฉลี่ยหลักทุกเส้น และการรีบาวด์ช่วงวันหยุดที่วอลุ่มบางอาจชะลอตัวได้ง่ายเมื่อชนแนวต้าน",
                "cons":  [
-                            "ช่องว่างเงินทุนราว $6 พันล้านสำหรับงบลงทุนปีงบ 2027 สร้างความกังวลเรื่องการเพิ่มทุนและต้นทุนหนี้สูงขึ้นในภาวะสินเชื่อ neocloud ตึงตัว",
-                            "เป้าหมายรายได้ประจำต่อปี (ARR) กว่า $4 พันล้านถูกเลื่อนจากปลายปี 2026 ไปเป็น ม.ค.–ก.พ. 2027 จากการปรับแบบเครือข่ายของ Microsoft",
-                            "งบ Q1 FY27 ยังขาดทุนสุทธิสูง $263 ล้าน ควบคู่กับงบลงทุนรายไตรมาสที่พุ่งถึง $4.82 พันล้าน",
-                            "ราคาหุ้นร่วงลงถึง 81% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $70.71 โดยมีเส้นค่าเฉลี่ยหลักทั้งหมดกดทับอยู่ด้านบน"
+                            "ยังขาดแหล่งเงินทุนราว 6 พันล้านดอลลาร์สหรัฐสำหรับงบลงทุนปีบัญชี 2027 ทำให้มีความเสี่ยงเรื่องการเพิ่มทุนและต้นทุนดอกเบี้ย",
+                            "ขาดทุนสุทธิ 263 ล้านดอลลาร์สหรัฐใน Q1 FY2027 (สิ้นสุด 30 ก.ย. 2026) และเป้าหมาย ARR 4 พันล้านดอลลาร์สหรัฐเลื่อนไปมกราคม–กุมภาพันธ์ 2027",
+                            "Cantor Fitzgerald หั่นราคาเป้าหมายจาก 47 ดอลลาร์สหรัฐเหลือ 24 ดอลลาร์สหรัฐเมื่อ 21 ธ.ค. 2026 จากความกังวลด้านเงินทุนและการส่งมอบ",
+                            "ราคาหุ้นต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($70.71) ถึง 80.6% และอยู่ใต้ EMA 50 ($19.18), EMA 100 ($26.47) และ EMA 200 ($32.56) อย่างมาก",
+                            "การดีดตัว +8.62% เมื่อ 24 ธ.ค. 2026 มีปริมาณการซื้อขายต่ำกว่าค่าเฉลี่ย (61.4 ล้านหุ้น เทียบกับ 74.4 ล้านหุ้น)"
                         ],
-               "fundamental":  "IREN เปลี่ยนผ่านจากธุรกิจขุดบิตคอยน์สู่โครงสร้างพื้นฐาน AI ได้เร็วมาก โดยปีงบ 2026 (สิ้นสุด 30 มิ.ย. 2026) รายได้ 82% จาก $707 ล้านยังมาจากการขุดบิตคอยน์ แต่ใน Q1 FY27 (สิ้นสุด 30 ก.ย. 2026) รายได้ AI Cloud พุ่ง 182% จากไตรมาสก่อนสู่ $200 ล้าน คิดเป็น 88% ของรายได้รวม ด้วยอัตรากำไรขั้นต้นสูงถึง 86% ดันสัดส่วน AI Cloud รอบ 12 เดือนล่าสุดขึ้นเป็น 46% ขณะที่แบ็กล็อกสัญญาโตสู่ $20.3 พันล้าน (ราวสองในสามเป็นลูกค้าเกรดลงทุนนำโดย Microsoft และ NVIDIA) ยืนยันคุณค่าพอร์ตพลังงานกว่า 5 GW แต่จุดเปราะบางคือการใช้เงินลงทุนมหาศาล โดย Q1 FY27 ใช้งบลงทุน $4.82 พันล้าน และยังเหลือแผนลงทุนปีงบ 2027 อีกราว $15 พันล้าน ทิ้งช่องว่างเงินทุนราว $6 พันล้านที่เป็นแรงกดดันหลักของตลาด",
-               "headline":  "AI Cloud พุ่งครอง 88% ของรายได้ แต่ช่องว่างเงินทุน $6 พันล้านกดหุ้นร่วงหนัก",
+               "fundamental":  "IREN กำลังเร่งเปลี่ยนผ่านจากเหมืองขุดบิตคอยน์สู่ผู้ให้บริการ AI คลาวด์แบบครบวงจรบนที่ดินและระบบไฟฟ้าที่เป็นเจ้าของเอง สัดส่วนรายได้ปีบัญชี 2025 ที่หน้าเว็บระบุ (เหมืองขุด 97%, AI คลาวด์ 3%) ล้าสมัยไปแล้ว เพราะในปีบัญชี 2026 (สิ้นสุด 30 มิ.ย. 2026) รายได้รวมโต 41% เป็น 707.0 ล้านดอลลาร์สหรัฐ โดย AI คลาวด์โตเกือบ 8 เท่าเป็น 128.8 ล้านดอลลาร์สหรัฐ (18%) และเหมืองขุดอยู่ที่ 578.2 ล้านดอลลาร์สหรัฐ (82%) ยิ่งใน Q1 FY2027 (สิ้นสุด 30 ก.ย. 2026) รายได้ AI คลาวด์พุ่ง 182% จากไตรมาสก่อนเป็น 200 ล้านดอลลาร์สหรัฐ (88% ของรายได้รวม 228 ล้านดอลลาร์สหรัฐ) พร้อมอัตรากำไรขั้นต้นของเซกเมนต์สูงถึง 86% ขณะที่เหมืองขุดลดลงเหลือ 28 ล้านดอลลาร์สหรัฐ (12%) และมียอด Backlog รวม 20.3 พันล้านดอลลาร์สหรัฐ โดยราวสองในสามมาจากลูกค้าระดับ Investment Grade เช่น Microsoft และ NVIDIA อย่างไรก็ตาม ต้นทุนการขยายกำลังผลิตยังกดดันให้ขาดทุนสุทธิ 263 ล้านดอลลาร์สหรัฐ แม้ Adjusted EBITDA จะอยู่ที่ 66 ล้านดอลลาร์สหรัฐ",
+               "headline":  "ข่าวดีโครงข่ายไฟเท็กซัสและ AI คลาวด์ปะทะแรงกดดันเงินทุน",
                "news":  [
-                            "5 พ.ย. 2026 IREN รายงานงบ Q1 FY27 รายได้รวม $228 ล้าน (+66% QoQ) โดย AI Cloud โตเกือบ 3 เท่าเป็น $200 ล้าน และแบ็กล็อกเพิ่ม 22% สู่ $20.3 พันล้าน แต่ยังขาดทุนสุทธิ $263 ล้าน และเลื่อนเป้า ARR กว่า $4 พันล้านไปเป็น ม.ค.–ก.พ. 2027 จากการปรับแบบเครือข่ายที่ Childress รัฐเท็กซัสตามคำขอของ Microsoft",
-                            "ตลอด พ.ย.–ต้น ธ.ค. 2026 หุ้นกลุ่ม neocloud ถูกเทขายหนักจากเงื่อนไขสินเชื่อค้ำประกันด้วย GPU ที่เข้มงวดขึ้นและความกังวลเรื่องช่องว่างเงินทุน $6 พันล้านของ IREN ส่งผลให้ JPMorgan และ Compass Point หั่นเป้าราคาลงเหลือ $55 ขณะที่ CCB International ปรับลดคำแนะนำเป็น Neutral ($40)",
-                            "1 ธ.ค. 2026 IREN ยื่นแบบ Form 8-K รายงานผลประชุมผู้ถือหุ้นประจำปีวันที่ 24 พ.ย. ซึ่งอนุมัติทุกวาระ รวมถึงแผนให้หุ้นจูงใจผู้บริหารและอำนาจซื้อหุ้นคืนที่เชื่อมโยงกับโครงสร้าง capped call และ prepaid forward",
-                            "4 ธ.ค. 2026 Citigroup เริ่มวิเคราะห์หุ้น IREN ด้วยคำแนะนำ Buy และเป้าราคา $26 โดยมองว่าเป้า ARR กว่า $4 พันล้านยังเป็นไปได้และการถือครองโรงไฟฟ้า/GPU เองช่วยให้มีความยืดหยุ่นด้านการจัดหาเงินทุน แม้ยังต้องใช้เงินอีกราว $6 พันล้านในปีงบ 2027"
+                            "วันที่ 24 ธ.ค. 2026 หุ้น IREN ดีดตัวขึ้น 8.62% ปิดที่ 13.74 ดอลลาร์สหรัฐในการซื้อขายช่วงวันหยุด หลังแรงซื้อกลับหุ้นกลุ่มโครงสร้างพื้นฐาน AI ที่ร่วงแรงและบรรยากาศผ่อนคลายจากข่าวขยายเวลาพักรบภาษีสหรัฐฯ–จีน",
+                            "วันที่ 21 ธ.ค. 2026 Cantor Fitzgerald คงคำแนะนำ Overweight แต่ลดราคาเป้าหมายจาก 47 เหลือ 24 ดอลลาร์สหรัฐ โดยระบุถึงความเสี่ยงงบลงทุนปีบัญชี 2027 ที่ยังไม่ปิดดีลราว 6 พันล้านดอลลาร์สหรัฐและการเลื่อนกำหนดส่งมอบ",
+                            "วันที่ 18 ธ.ค. 2026 IREN ยืนยันว่าโครงการในเท็กซัส 4 แห่งรวม 3.2 GW (Sweetwater 1 1.4 GW, Sweetwater 2 0.6 GW, Childress 0.6 GW และ Roscoe 0.6 GW) ได้รับสถานะ Base Load ในกระบวนการ ERCOT Batch Zero",
+                            "วันที่ 17 ธ.ค. 2026 IREN เปิดให้บริการ AI คลาวด์แบบ Managed Services ชุดแรกที่ศูนย์ข้อมูล Mackenzie ในรัฐบริติชโคลัมเบีย โดยส่งมอบคลัสเตอร์ Kubernetes บน GPU NVIDIA B300 ผ่านซอฟต์แวร์ Mirantis k0rdent AI",
+                            "วันที่ 5 พ.ย. 2026 IREN รายงานงบ Q1 FY2027 โดยมีรายได้ AI คลาวด์ 200 ล้านดอลลาร์สหรัฐ (+182% QoQ) อัตรากำไรขั้นต้น 86% และ Backlog 20.3 พันล้านดอลลาร์สหรัฐ พร้อมเลื่อนเป้าหมาย ARR เกิน 4 พันล้านดอลลาร์สหรัฐไปมกราคม–กุมภาพันธ์ 2027"
                         ],
-               "opportunity":  "หาก IREN ส่งมอบกำลังไฟ IT Load เพิ่มอีก 150 MW ในเท็กซัสให้ Microsoft ได้ตามกำหนดใหม่ช่วง ม.ค.–ก.พ. 2027 และจัดหาเงินทุนระดับโครงการหรือสินเชื่อ GPU ได้โดยไม่เพิ่มทุนหนัก มุมมองตลาดอาจพลิกฟื้นแรงจากระดับใกล้จุดต่ำสุดรอบ 52 สัปดาห์ การถือครองพื้นที่ไฟฟ้าพลังงานหมุนเวียนกว่า 5 GW พร้อมแบ็กล็อก $20.3 พันล้านยังเป็นสินทรัพย์หายากสำหรับนักลงทุนระยะยาวเมื่อแรงกดดันงบดุลคลี่คลาย",
-               "opportunityCheck":  "คะแนนโอกาส AI บนหน้าเว็บโดยรวมถือว่าสมเหตุสมผล แต่ควรปรับ 2 ด้านหลังงบ Q1 FY27 ด้านแรกควรปรับคะแนนสัดส่วนรายได้ AI ขึ้น เพราะ AI Cloud พุ่งเป็น 88% ของรายได้รายไตรมาส (46% รอบ 12 เดือน) ทำให้ภาพเดิมที่พึ่งพาบิตคอยน์เปลี่ยนไปอย่างสิ้นเชิง ด้านที่สองตำแหน่งการแข่งขันในตลาดขยับขึ้นได้เล็กน้อยจากแบ็กล็อก $20.3 พันล้านที่สองในสามเป็นลูกค้าเกรดลงทุนอย่าง Microsoft และ NVIDIA ส่วนด้านคอขวดและอำนาจต่อรองราคายังไม่ควรปรับขึ้น เพราะการพึ่งพาเงินทุนสูงและการต้องปรับแบบตามลูกค้าจำกัดอำนาจต่อรองระยะสั้น",
+               "opportunity":  "มีผู้ให้บริการอิสระไม่กี่รายที่มีทั้งที่ดินเป็นของตัวเอง ศูนย์ข้อมูลระบายความร้อนด้วยของเหลว และกำลังไฟระดับ Base Load 3.2 GW ในเท็กซัสที่ผ่านการยืนยัน ERCOT Batch Zero การที่ Horizon 1 เปิดใช้งานให้ Microsoft และได้รับสถานะ NVIDIA Exemplar Cloud รวมถึงการเริ่มให้บริการ B300 แบบ Managed Services ที่ Mackenzie ช่วยขยับ IREN ขึ้นสู่ซอฟต์แวร์คลาวด์ที่มีอัตรากำไรสูงขึ้น หากบริษัทจัดหาเงินทุนปีบัญชี 2027 ได้ในต้นทุนที่บริหารจัดการได้และทำยอด ARR ทะลุ 4 พันล้านดอลลาร์สหรัฐในช่วงต้นปี 2027 สัญญาระยะยาวจาก Hyperscaler อาจช่วยลดส่วนลดด้านมูลค่าที่หุ้นกำลังเผชิญอยู่ได้",
+               "opportunityCheck":  "คะแนนโอกาส AI ในหน้านี้ดูค่อนข้างระมัดระวังเกินไปในด้านการดำเนินงาน เพราะ IREN ไม่ได้เป็นเหมืองขุดบิตคอยน์ที่มีรายได้ AI เพียง 3% อีกต่อไปแล้ว โดยรายได้ AI คลาวด์คิดเป็น 88% ของไตรมาสล่าสุด Q1 FY2027 (หรือ 46% บนฐาน 12 เดือนย้อนหลัง) จึงน่าขยับคะแนนด้านสัดส่วนรายได้ AI ขึ้นเล็กน้อย ส่วนคะแนนด้านตำแหน่งทางการตลาดและอำนาจในการกำหนดราคาจากคอขวดก็ควรสูงขึ้นหลังคว้า Backlog 20.3 พันล้านดอลลาร์สหรัฐกับลูกค้าระดับ Microsoft และ NVIDIA พร้อมยืนยันกำลังไฟ 3.2 GW ใน ERCOT Batch Zero แต่ความต้องการเงินทุนภายนอกที่สูงยังเป็นเหตุผลที่ยังไม่ควรดันคะแนนขึ้นไประดับสูงสุด",
                "pros":  [
-                            "รายได้ AI Cloud ไตรมาส Q1 FY27 พุ่ง 182% จากไตรมาสก่อนสู่ $200 ล้าน (88% ของรายได้รวม) ด้วยอัตรากำไรขั้นต้นสูงถึง 86%",
-                            "แบ็กล็อกตามสัญญาเพิ่มขึ้น 22% สู่ $20.3 พันล้าน โดยราวสองในสามเป็นคู่ค้าระดับ Investment Grade นำโดย Microsoft และ NVIDIA",
-                            "Citigroup เริ่มวิเคราะห์ด้วยคำแนะนำ Buy (เป้าราคา $26) เมื่อ 4 ธ.ค. 2026 ชูจุดแข็งการเป็นเจ้าของพื้นที่ไฟฟ้าและ GPU เอง",
-                            "บริษัททยอยปลดระวางเครื่องขุดบิตคอยน์อย่างรวดเร็วเพื่อนำกำลังไฟกว่า 5 GW ไปรองรับดาต้าเซ็นเตอร์ AI ที่อัตรากำไรสูงกว่า"
+                            "ยืนยันกำลังไฟ Base Load 3.2 GW ในเท็กซัสภายใต้ ERCOT Batch Zero เมื่อ 18 ธ.ค. 2026 ตอกย้ำจุดแข็งด้านพลังงานที่หายาก",
+                            "รายได้ AI คลาวด์ Q1 FY2027 พุ่ง 182% จากไตรมาสก่อนเป็น 200 ล้านดอลลาร์สหรัฐ (88% ของรายได้รวม) ที่อัตรากำไรขั้นต้น 86%",
+                            "ยอด Backlog โต 22% จากไตรมาสก่อนแตะ 20.3 พันล้านดอลลาร์สหรัฐ ราวสองในสามเป็นลูกค้าระดับ Investment Grade เช่น Microsoft และ NVIDIA",
+                            "เปิดใช้งาน AI คลาวด์แบบ Managed Kubernetes บน GPU NVIDIA B300 ชุดแรกที่ Mackenzie ประเทศแคนาดาเมื่อ 17 ธ.ค. 2026"
                         ],
                "risks":  [
-                             "ความเสี่ยงการเพิ่มทุนไดลูทผู้ถือหุ้นหรือต้นทุนกู้ยืมสูง หากต้องปิดช่องว่างเงินทุน ~$6 พันล้านในภาวะตลาดสินเชื่อตึงตัว",
-                             "ความเสี่ยงการส่งมอบโครงการที่ Childress รัฐเท็กซัสหรือศูนย์ข้อมูลอื่นล่าช้าซ้ำ จนกระทบจังหวะรายได้ ARR กว่า $4 พันล้าน",
-                             "การพึ่งพิงลูกค้ารายใหญ่อย่าง Microsoft ในสัดส่วนสูง และความเสี่ยงหาก hyperscaler ชะลองบลงทุน AI",
-                             "ค่าเสื่อมราคา GPU และต้นทุนคงที่สูง กดดันให้กำไรสุทธิทางบัญชียังติดลบหนัก (ขาดทุน $263 ล้านใน Q1 FY27)"
+                             "ช่องว่างเงินทุนราว 6 พันล้านดอลลาร์สหรัฐสำหรับงบลงทุนปีบัญชี 2027 ทำให้เสี่ยงต่อการเพิ่มทุนหรือหนี้ต้นทุนสูง",
+                             "ความล่าช้าในการก่อสร้างและการปรับแบบตามคำขอลูกค้า ซึ่งเลื่อนเป้าหมาย ARR เกิน 4 พันล้านดอลลาร์สหรัฐไปมกราคม–กุมภาพันธ์ 2027",
+                             "อุปสรรคด้านการเชื่อมโครงข่ายไฟฟ้าและกฎระเบียบ รวมถึงการเคลียร์กำลังไฟส่วนที่ตกหล่น 0.15 GW ที่โครงการ Childress ภายใต้ ERCOT Batch Zero",
+                             "ความเสี่ยงจากการกระจุกตัวของลูกค้า ความกังวลเรื่องเงินทุนในอุตสาหกรรม Neocloud และค่าเสื่อมราคา GPU ที่สูง"
                          ],
-               "summary":  "การเปลี่ยนธุรกิจของ IREN เห็นผลชัด แต่ราคาหุ้นยังเป็นขาลงรุนแรงที่ $13.74 (ร่วง 81% จากจุดสูงสุด $70.71) โดยงบ Q1 FY27 วันที่ 5 พ.ย. 2026 โชว์รายได้ AI Cloud พุ่ง 182% จากไตรมาสก่อนสู่ $200 ล้าน (88% ของรายได้) และแบ็กล็อกแตะ $20.3 พันล้าน ทว่าการเลื่อนเป้า ARR กว่า $4 พันล้านไป ม.ค.–ก.พ. 2027 และช่องว่างเงินทุนปีงบ 2027 ราว $6 พันล้านท่ามกลางสินเชื่อ neocloud ตึงตัวกดดันหุ้นหนัก ทำให้ต้องจับตาความแข็งแกร่งของจุดแข็งระยะยาวอย่างใกล้ชิด",
-               "technical":  "ภาพเทคนิคของ IREN ณ วันที่ 10 ธ.ค. 2026 ยังเป็นขาลงชัดเจน ราคาปิดที่ $13.74 (-3.85%) อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA — เส้นแนวโน้มที่ให้น้ำหนักราคาล่าสุด) ทั้ง 3 เส้นซึ่งเรียงตัวเป็นขาลงเต็มรูปแบบ ได้แก่ EMA 50 ที่ $22.33, EMA 100 ที่ $29.50 และ EMA 200 ที่ $34.75 ราคาอยู่เหนือจุดต่ำสุดรอบ 52 สัปดาห์ ($11.34) เพียง 4% และต่ำกว่าจุดสูงสุด ($70.71) ถึง 81% ในกรอบ Bollinger Bands (กรอบความผันผวน 20 วัน) ราคาเคลื่อนไหวในครึ่งล่างใต้เส้นกลาง $14.89 มุ่งหาแนวรับขอบล่างที่ $11.26 ด้านโมเมนตัมเริ่มชะลอแรงลงแต่ยังไม่กลับตัว โดย MACD (เครื่องมือวัดแรงส่งของแนวโน้ม) ยังติดลบลึกที่ -2.57 เทียบเส้นสัญญาณ -3.11 แต่ค่าฮิสโตแกรมเป็นบวก +0.54 ขณะที่ RSI 14 (มาตรวัดโมเมนตัม 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 37.8 ยังอ่อนแรง ปริมาณซื้อขาย 57.8 ล้านหุ้นต่ำกว่าค่าเฉลี่ย 20 วันที่ 82.8 ล้านหุ้น สะท้อนว่ายังไม่เกิดแรงซื้อกลับจริงจัง แนวรับสำคัญอยู่ที่ $11.26–$11.34 แนวต้านอยู่ที่ $14.89, $18.51 และ $22.33"
+               "summary":  "IREN ปิดตลาดวันที่ 24 ธ.ค. 2026 ที่ 13.74 ดอลลาร์สหรัฐ (+8.62%) ฟื้นตัวจากจุดต่ำสุดรอบ 52 สัปดาห์ที่ 11.07 ดอลลาร์สหรัฐ แต่ยังต่ำกว่าจุดสูงสุดที่ 70.71 ดอลลาร์สหรัฐถึง 80.6% ด้านพื้นฐานการเปลี่ยนผ่านเร่งตัวขึ้นชัดเจน โดย Q1 FY2027 มีรายได้ AI คลาวด์ 200 ล้านดอลลาร์สหรัฐ (88% ของรายได้รวม) พร้อม Backlog 20.3 พันล้านดอลลาร์สหรัฐ และยืนยันกำลังไฟ 3.2 GW ในเท็กซัสเมื่อ 18 ธ.ค. ทว่างบลงทุนปีบัญชี 2027 ที่ยังไม่ปิดแหล่งเงินราว 6 พันล้านดอลลาร์สหรัฐ ผลขาดทุนสุทธิ 263 ล้านดอลลาร์สหรัฐ และการหั่นเป้าของ Cantor Fitzgerald เหลือ 24 ดอลลาร์สหรัฐเมื่อ 21 ธ.ค. ทำให้ภาพเทคนิคยังเป็นขาลงและต้องเฝ้าติดตามความเสี่ยงด้านเงินทุน",
+               "technical":  "IREN ยังอยู่ในแนวโน้มขาลงที่ชัดเจนทุกกรอบเวลา ณ วันที่ 24 ธ.ค. 2026 ราคาหุ้น ($13.74) อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA — เส้นบอกแนวโน้มที่ให้น้ำหนักราคาล่าสุดมากกว่า) ทั้งสามเส้นแบบเรียงตัวขาลง ได้แก่ EMA 50 ($19.18), EMA 100 ($26.47) และ EMA 200 ($32.56) ด้านโมเมนตัมระยะสั้นเริ่มทรงตัว โดย MACD (12/26/9 — ตัวชี้วัดโมเมนตัมตามแนวโน้ม) อยู่ที่ -1.60 สูงกว่าเส้น Signal (-2.09) ทำให้ Histogram เป็นบวกที่ +0.49 แม้ทั้งสองเส้นยังติดลบ ส่วน RSI 14 (มาตรวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป สูงกว่า 70 คือซื้อมากเกินไป) ฟื้นขึ้นมาที่ 44.93 แต่ยังไม่ข้ามระดับกลางที่ 50 ด้านความผันผวน ราคาเพิ่งขึ้นมาเหนือเส้นกลางของ Bollinger Bands (กรอบความผันผวน 20 วัน; ขอบล่าง $10.96 กลาง $13.66 บน $16.37) โดยมีแนวรับใกล้ที่ $10.96–$11.07 และแนวต้านสำคัญที่ $16.37–$19.18 อย่างไรก็ตาม ราคายังอยู่สูงกว่าขอบล่างรอบ 52 สัปดาห์ ($11.07–$70.71) เพียง 4.5% และวอลุ่มในวันพุ่ง +8.62% อยู่ที่ 61.40 ล้านหุ้น ต่ำกว่าค่าเฉลี่ย 20 วัน (74.36 ล้านหุ้น) อยู่ 17.4% สะท้อนแรงซื้อสถาบันที่ยังไม่หนาแน่นนัก"
            },
     "sources":  [
                     {
-                        "date":  "2026-11-05",
-                        "publisher":  "GlobeNewswire",
-                        "title":  "IREN Reports Q1 FY27 Results",
-                        "url":  "https://www.globenewswire.com/news-release/2026/11/05/3188544/0/en/IREN-Reports-Q1-FY27-Results.html"
+                        "date":  "2026-12-18",
+                        "publisher":  "IREN Investor Relations",
+                        "title":  "IREN Confirms 3.2GW of Texas Projects Included in ERCOT Batch Zero Base Load",
+                        "url":  "https://iren.gcs-web.com/news-releases"
                     },
                     {
                         "date":  "2026-11-05",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "IREN Limited Form 10-Q (Period Ended September 30, 2026)",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm"
+                        "publisher":  "SEC EDGAR (IREN)",
+                        "title":  "IREN Reports Q1 FY27 Results (Quarter Ended September 30, 2026)",
+                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0001878848"
                     },
                     {
                         "date":  "2026-08-27",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "IREN Limited Form 10-K (Fiscal Year Ended June 30, 2026)",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm"
+                        "publisher":  "IREN Investor Relations",
+                        "title":  "IREN Reports Full Year FY26 Results (Year Ended June 30, 2026)",
+                        "url":  "https://iren.gcs-web.com/news-releases"
                     },
                     {
-                        "date":  "2026-12-04",
-                        "publisher":  "Seeking Alpha",
-                        "title":  "IREN receives Buy rating as its $4B ARR target remains within reach: Citi",
-                        "url":  "https://seekingalpha.com/news/4405315-iren-receives-buy-rating-as-its-4b-arr-target-remains-within-reach-citi"
+                        "date":  "2026-12-21",
+                        "publisher":  "Investing.com",
+                        "title":  "IREN stock coverage and Cantor Fitzgerald target cut to $24",
+                        "url":  "https://www.investing.com"
                     },
                     {
-                        "date":  "2026-12-01",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "IREN Limited SEC EDGAR Filings (including Dec 1, 2026 Form 8-K AGM Results)",
-                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0001878848"
+                        "date":  "2026-12-24",
+                        "publisher":  "24/7 Wall St.",
+                        "title":  "IREN stock late-December 2026 rebound and FY27 capex analysis",
+                        "url":  "https://247wallst.com"
                     }
                 ],
     "revenueMix":  {
@@ -749,16 +755,16 @@
                                         {
                                             "ai":  "none",
                                             "name":  "Bitcoin mining",
-                                            "name_th":  "ขุดบิตคอยน์",
+                                            "name_th":  "เหมืองขุดบิตคอยน์",
                                             "pct":  54
                                         },
                                         {
                                             "ai":  "ai",
-                                            "name":  "AI cloud services",
-                                            "name_th":  "คลาวด์ AI",
+                                            "name":  "AI cloud \u0026 GPU hosting",
+                                            "name_th":  "AI คลาวด์และให้เช่า GPU",
                                             "pct":  46
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm"
+                       "source":  "https://www.sec.gov/edgar/browse/?CIK=0001878848"
                    }
 }

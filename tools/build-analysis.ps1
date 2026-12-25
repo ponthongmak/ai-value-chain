@@ -6,6 +6,7 @@
     data\fundamentals.json -> fundamentals.js  (window.FUND)
     data\judge\*.json      -> judgments.js     (window.JUDGE)
     data\profiles\*.json   -> profiles.js      (window.PROFILES)
+    data\criteria\*.json   -> criteria.js      (window.CRITERIA)
 #>
 $ErrorActionPreference = 'Stop'
 . (Join-Path $PSScriptRoot 'common.ps1')
@@ -46,4 +47,7 @@ Write-Bundle 'judgments.js' ($head + "window.JUDGE = {panel:$panel, runs:{" + ($
 # Company profiles (plain-language "What the company does"), one file per sector.
 $pr = Get-Parts (Join-Path $DataDir 'profiles') '*.json'
 Write-Bundle 'profiles.js' ($head + "window.PROFILES = {" + ($pr -join ",`n") + "};`n")
-Write-Host "ai-analysis.js: $($a.Count) stock(s) | ai-news.js: $($n.Count) layer(s) | fundamentals.js: $(if ($f -ne 'null') { 'yes' } else { 'none' }) | judgments.js: $($jr.Count) run(s) | profiles.js: $($pr.Count) sector(s)"
+# Colour criteria for the peer table (sourced cut-offs), one file per sector.
+$cr = Get-Parts (Join-Path $DataDir 'criteria') '*.json'
+Write-Bundle 'criteria.js' ($head + "window.CRITERIA = {" + ($cr -join ",`n") + "};`n")
+Write-Host "ai-analysis.js: $($a.Count) stock(s) | ai-news.js: $($n.Count) layer(s) | fundamentals.js: $(if ($f -ne 'null') { 'yes' } else { 'none' }) | judgments.js: $($jr.Count) run(s) | profiles.js: $($pr.Count) sector(s) | criteria.js: $($cr.Count) sector(s)"

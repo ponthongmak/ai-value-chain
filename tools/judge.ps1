@@ -59,6 +59,8 @@ try {
   Write-JobStatus $key 'done' "$got scored$(if ($miss.Count) { "; missing: $($miss -join ', ')" })"
   Write-Host "[$key] $got of $($tick.Count) scored."
 } catch {
+  # Out of usage: this model is skipped and the other judges carry on (its earlier scores stay).
+  if (Test-LimitError $_.Exception.Message) { Write-JobStatus $key 'skipped' "Skipped, $Judge $($cfg.model) hit a usage limit: $($_.Exception.Message)"; Write-Warning "[$key] skipped: $($_.Exception.Message)"; exit 1 }
   Write-JobStatus $key 'error' $_.Exception.Message
   Write-Warning "[$key] $($_.Exception.Message)"; exit 1
 }

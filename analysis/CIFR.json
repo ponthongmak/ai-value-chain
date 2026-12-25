@@ -2,85 +2,47 @@
     "ticker":  "CIFR",
     "name":  "Cipher Digital",
     "symbol":  "NASDAQ:CIFR",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:15:53Z",
+    "generatedAt":  "2026-12-25T14:22:53Z",
     "costUsd":  null,
+    "durationSec":  70,
+    "tokens":  null,
     "stance":  "bearish",
-    "thesis":  "watch",
+    "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NASDAQ:CIFR",
                        "yahoo":  "CIFR",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:13:43Z",
-                       "price":  7.38,
-                       "open":  7.4,
-                       "high":  8.07,
-                       "low":  7.24,
-                       "volume":  61110700,
-                       "avgVolume20":  48554705,
-                       "changePct":  -2.25,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T14:21:46Z",
+                       "price":  6.89,
+                       "open":  6.8,
+                       "high":  7.02,
+                       "low":  6.72,
+                       "volume":  17506500,
+                       "avgVolume20":  46745325,
+                       "changePct":  -0.14,
                        "historyDays":  501,
-                       "ema50":  8.87,
-                       "ema100":  11.85,
-                       "ema200":  13.93,
+                       "ema50":  8.22,
+                       "ema100":  10.95,
+                       "ema200":  13.24,
                        "bb":  {
-                                  "upper":  7.81,
-                                  "middle":  6.56,
-                                  "lower":  5.32
+                                  "upper":  7.89,
+                                  "middle":  6.88,
+                                  "lower":  5.87
                               },
                        "macd":  {
-                                    "macd":  -0.33,
-                                    "signal":  -0.65,
-                                    "hist":  0.32
+                                    "macd":  -0.12,
+                                    "signal":  -0.22,
+                                    "hist":  0.1
                                 },
-                       "rsi14":  51,
+                       "rsi14":  48.19,
                        "high52w":  30.14,
                        "low52w":  4.89,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         27.64
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         26.22
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         25.68
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         25.94
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         24.83
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         24.5
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         22.84
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         20.04
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         21.73
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         20.47
-                                     ],
                                      [
                                          "2026-07-08",
                                          21.85
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          7.38
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         6.62
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         6.41
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         6.28
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         6.59
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         7.44
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         7.84
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         7.35
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         6.65
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         6.9
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         6.89
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          22.12,
-                                          22.28,
-                                          22.41,
-                                          22.55,
-                                          22.64,
-                                          22.71,
-                                          22.72,
-                                          22.61,
-                                          22.58,
-                                          22.49,
                                           22.47,
                                           22.5,
                                           22.48,
@@ -642,105 +634,127 @@
                                           9.08,
                                           8.98,
                                           8.93,
-                                          8.87
+                                          8.87,
+                                          8.78,
+                                          8.69,
+                                          8.59,
+                                          8.51,
+                                          8.47,
+                                          8.45,
+                                          8.4,
+                                          8.34,
+                                          8.28,
+                                          8.22
                                       ]
                    },
     "en":  {
-               "caution":  "Investors should watch the financing gap and dilution risk closely. Cipher still faces over $2.3 billion in remaining capital expenditures to build out its contracted AI data centers, while legacy bitcoin mining cash flows have shrunk and Adjusted EBITDA turned negative at -$10.0 million in Q3 2026. Convertible debt issuance ($850 million in October 2026) and ongoing share supply from major holders settling forward contracts can keep rallies capped until HPC rent scales meaningfully.",
+               "caution":  "Do not mistake a $16.6 billion contracted backlog for near-term cash flow. Q3 2026 total revenue fell 62.8% year-over-year to $26.7 million, and the $31.6 million GAAP net profit came largely from a $127.2 million non-cash warrant revaluation gain, not operations. Total debt has climbed to roughly $6.7 billion alongside an $850 million zero-coupon convertible offering due 2032, leaving shareholders exposed to interest, construction-cost, and dilution risk until more data halls come online.",
                "cons":  [
-                            "Q3 2026 revenue fell 62.8% year-over-year to $26.7 million as mining shrank faster than HPC ramped.",
-                            "Adjusted EBITDA swung to a -$10.0 million loss, with GAAP profit reliant on a $127.2 million warrant gain.",
-                            "Over $2.3 billion in remaining capex and $850 million in new convertible notes raise financing and dilution risks.",
-                            "Stock remains down 75.5% from its $30.14 52-week high, with all three major EMAs sloped bearishly.",
-                            "Key ERCOT power classifications for 1 GW at Colchis and 1.6 GW of studied load remain conditional."
+                            "Shares trade 48% below EMA 200 ($13.24) and 77% off the 52-week high of $30.14.",
+                            "Total debt reached roughly $6.7 billion after financing heavy AI data center buildouts, including $850 million in 2032 convertibles.",
+                            "Realized AI/HPC revenue is still only $5.9 million (~4% of TTM revenue), while legacy bitcoin mining revenue keeps falling.",
+                            "Wells Fargo cut its price target from $15 to $10 on Dec 16, 2026, citing higher financing and construction costs.",
+                            "The 1 GW Colchis site has no signed tenant yet and is not expected to draw initial power until around 2028."
                         ],
-               "fundamental":  "Cipher Digital (formerly Cipher Mining) is pivoting from volatile bitcoin mining into a long-term AI and high-performance computing (HPC) data center landlord in Texas. On November 2, 2026, Q3 2026 results showed total revenue dropping 62.8% year-over-year to $26.70 million, missing roughly $37–$38 million consensus as bitcoin mining fell to $20.85 million. The milestone was its first-ever $5.85 million in HPC lease revenue from Black Pearl. GAAP net income of $31.6 million was driven by a $127.2 million non-cash warrant gain, while Adjusted EBITDA was -$10.0 million. Long-term demand looks strong, with ~$16.6 billion in contracted HPC backlog across ~700 MW, including a 20-year, $9.1 billion Barber Lake lease, plus a multi-gigawatt Texas power pipeline. However, funding $2.3 billion+ in remaining capex keeps execution risk elevated.",
-               "headline":  "First AI lease revenue arrives, but heavy capex keeps CIFR in downtrend",
+               "fundamental":  "Cipher Digital (formerly Cipher Mining, rebranded in February 2026) sits in the power-and-shell layer of the AI value chain, converting Texas power sites into long-term HPC data centers for hyperscalers such as AWS and Fluidstack/Google. In Q3 2026 (reported Nov 2, 2026), total revenue was $26.7 million—down 62.8% year-over-year as legacy bitcoin mining wound down—but it recognized its first HPC lease revenue of $5.9 million from Black Pearl. The FY2025 filing was 100% bitcoin mining ($223.9 million); across TTM Sep 2026, mining still accounts for ~96% and HPC ~4% (~22% of Q3 alone). Contracted HPC revenue stands near $16.6 billion across 700 gross MW, anchored by an expanded 20-year, $9.1 billion Barber Lake lease, while total debt rose to roughly $6.7 billion and adjusted EBITDA was a $10.0 million loss.",
+               "headline":  "Grid approvals validate Cipher\u0027s moat, yet debt keeps shares deeply bearish",
                "news":  [
-                            "On November 2, 2026, Cipher Digital reported Q3 2026 revenue of $26.7 million (-62.8% YoY), recording its first $5.85 million in HPC lease revenue from Black Pearl alongside a -$10.0 million Adjusted EBITDA loss.",
-                            "In the same Q3 update, Cipher expanded its Barber Lake AI-lab lease to 20 years (adding ~$5.2 billion for $9.1 billion total), lifting total contracted HPC backlog to ~$16.6 billion, and disclosed conditional ERCOT classifications for 1 GW at Colchis plus 1.6 GW of studied load.",
-                            "Across November and early December 2026, Wall Street kept Buy/Overweight ratings but slashed price targets on capex and transition timing—Morgan Stanley to $28 (Nov 9), Jefferies to $10 (Nov 10), Bernstein to $15 (mid-Nov), and Rosenblatt reiterating $19 (Dec 3).",
-                            "SEC Form 4 filings showed major holder Bitfury affiliates settled final variable prepaid forward tranches, transferring 1.805 million shares on December 1 and 1.84 million shares on December 8, 2026.",
-                            "Management presented its multi-gigawatt HPC buildout strategy at the Morgan Stanley Data Center \u0026 AI Summit (Dec 2), Jefferies Real Estate Conference (Dec 7), and Wells Fargo TMT Summit (Dec 8)."
+                            "Dec 17, 2026: ERCOT granted final Base Load classifications to Cipher\u0027s 1 GW Colchis and 100 MW Stingray sites in West Texas, plus Provisional Controllable Load Resource (PCLR) status on 2.2 GW of studied load, formally integrating them into transmission planning.",
+                            "Dec 16, 2026: Wells Fargo analyst Eric Luebchow kept an Overweight rating and named CIFR a top 2027 idea, but cut the price target from $15 to $10 on higher sector financing and construction costs.",
+                            "Dec 10, 2026: ERCOT released its Batch Zero audit report, qualifying 234 conditional large loads (344 total, ~180.1 GW including energized sites) and clearing the way for studies starting in January 2027.",
+                            "Dec 8, 2026: CEO Tyler Page presented at the 10th Annual Wells Fargo TMT Summit, emphasizing the valuation gap between CIFR\u0027s share price and its hyperscale lease portfolio projected to generate ~$860 million in annual NOI at maturity.",
+                            "Nov 2, 2026 (prior context): Q3 2026 earnings showed first-ever HPC lease revenue of $5.9 million out of $26.7 million total revenue, while confirming $16.6 billion in total contracted HPC revenue across 700 gross MW."
                         ],
-               "opportunity":  "If Cipher delivers Black Pearl, Barber Lake, and Stingray on schedule, its $16.6 billion contracted lease backlog offers multi-year, utility-like cash flows backed by major AI tenants. Securing final ERCOT approval for the 1 GW Colchis base load and advancing up to 2.5 GW of lateral natural-gas generation would further strengthen its power-first moat. With shares trading near the bottom 10% of their 52-week range, credible execution and non-dilutive project financing could trigger a meaningful re-rating.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores are broadly sensible, but two adjustments are warranted. First, AI revenue exposure looks slightly ahead of reality: recognized HPC leasing is still only 4% of trailing-twelve-month revenue (21.9% in Q3 2026), so nudging exposure slightly lower until more data halls energize is more grounded. Second, market position looks understated now that Cipher holds $16.6 billion in contracted leases—including a 20-year, $9.1 billion Barber Lake agreement—proving real hyperscaler and AI-lab validation. Bottleneck and optionality assessments remain fair while ERCOT approvals stay conditional.",
+               "opportunity":  "Large, firm grid-connected power blocks in Texas are scarce, and ERCOT\u0027s Dec 17 final Base Load approval for the 1 GW Colchis campus gives Cipher a rare multi-year development asset. If management executes sequential Barber Lake and Black Pearl hall deliveries into 2027, signs a creditworthy tenant for Colchis, and funds growth without excessive dilution, revenue mix should shift rapidly from shrinking bitcoin mining toward contracted, long-duration AI infrastructure cash flows.",
+               "opportunityCheck":  "The page\u0027s sub-scores look mixed. AI revenue exposure appears too generous today: FY2025 was entirely bitcoin mining ($223.9 million), and even after Black Pearl\u0027s first HPC rent in Q3 2026, HPC is only ~4% of TTM revenue (~22% in Q3). Lowering that score until more halls commence rent would better reflect current reality. Conversely, bottleneck and pricing power deserves a slight upward nudge after ERCOT\u0027s Dec 17 final Base Load approvals for 1 GW Colchis and 100 MW Stingray confirmed rare firm grid access, though higher buildout costs cap the upside.",
                "pros":  [
-                            "Recognized first-ever HPC lease revenue of $5.85 million in Q3 2026 as Black Pearl began generating rent.",
-                            "Expanded Barber Lake lease to 20 years ($9.1 billion total), lifting total contracted HPC backlog to ~$16.6 billion.",
-                            "Secured conditional ERCOT base load for 1 GW at Colchis and began 2.5 GW gas-pipeline work.",
-                            "Wall Street consensus remains Buy/Overweight despite target cuts, reflecting confidence in power-backed sites."
+                            "ERCOT granted final Base Load classifications on Dec 17, 2026 for the 1 GW Colchis and 100 MW Stingray sites, plus 2.2 GW of PCLR capacity.",
+                            "First HPC lease revenue of $5.9 million arrived in Q3 2026 at Black Pearl, shifting the AI pivot from promises to billing.",
+                            "Contracted HPC backlog totals roughly $16.6 billion across 700 gross MW, including an expanded 20-year, $9.1 billion Barber Lake lease.",
+                            "Pro forma liquidity near $724 million helps fund near-term contracted buildouts toward 2027 data hall deliveries."
                         ],
                "risks":  [
-                             "Heavy capital requirements ($2.3 billion+ remaining capex) could force further equity or convertible-debt dilution.",
-                             "Construction delays at Black Pearl, Barber Lake, or Stingray would postpone HPC cash-flow ramp.",
-                             "Conditional ERCOT grid classifications (1 GW Colchis, 1.6 GW studied load) may face regulatory delays or curtailment rules.",
-                             "Higher interest rates raise project financing costs for capital-intensive AI data center builds.",
-                             "High tenant concentration among a small number of AI labs and hyperscalers increases counterparty risk."
+                             "Execution delays or cost overruns at Barber Lake and Black Pearl could push back rent commencement.",
+                             "Heavy leverage (~$6.7 billion total debt) and convertible notes raise refinancing and shareholder-dilution risk.",
+                             "Texas political and regulatory scrutiny over large data-center power demand could slow future permitting or grid timelines.",
+                             "Customer concentration and reliance on hyperscaler/AI-lab credit and continued AI capex spending.",
+                             "Ongoing decline in legacy bitcoin mining revenue and exposure to BTC price swings during the transition."
                          ],
-               "summary":  "Cipher Digital (NASDAQ: CIFR) closed at $7.38 on December 10, 2026, down 75.5% from its $30.14 52-week high. On November 2, 2026, Q3 results delivered a milestone—its first $5.85 million in AI/HPC lease revenue from Black Pearl—and lifted contracted backlog to ~$16.6 billion. However, total revenue fell 62.8% year-over-year to $26.7 million as bitcoin mining shrank, and Adjusted EBITDA turned negative (-$10.0 million). Heavy remaining capex ($2.3 billion+), analyst target cuts, and Bitfury forward-contract share deliveries keep the technical trend bearish while the long-term thesis stays on watch.",
-               "technical":  "CIFR\u0027s primary technical trend remains firmly bearish as of December 10, 2026. At $7.38, the stock trades well below its exponential moving averages (EMAs—weighted trend averages): EMA 50 ($8.87), EMA 100 ($11.85), and EMA 200 ($13.93), which are stacked in bearish order. Price also sits in the bottom 10% of its $4.89–$30.14 52-week range. Short-term momentum, however, has begun stabilizing after late-November lows. The MACD (12/26/9—a trend-momentum gauge) stands at -0.33, above its -0.65 signal line, producing a positive +0.32 histogram that signals easing selling pressure even though both lines remain below zero. RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 overbought) sits at a neutral 51. Within Bollinger Bands (20/2—a volatility channel from $5.32 to $7.81), price holds above the $6.56 middle band but retreated -2.25% from an $8.07 intraday high on 61.11 million volume (26% above its 48.55 million 20-day average), flagging supply near $7.81–$8.07 resistance. Key support sits at $6.56, $5.32, and $4.89, with major resistance at $8.87."
+               "summary":  "Cipher Digital (CIFR) closed at $6.89 on Dec 24, 2026, down 77% from its 52-week high ($30.14) and well below all major moving averages. December brought real fundamental validation: ERCOT granted final Base Load classifications to the 1 GW Colchis and 100 MW Stingray sites on Dec 17, following the company\u0027s first $5.9 million HPC lease revenue in Q3 2026. Yet market skepticism persists after Wells Fargo trimmed its price target from $15 to $10 on Dec 16, citing sector financing and construction costs alongside Cipher\u0027s ~$6.7 billion debt load. The moat thesis remains intact, while technicals stay bearish.",
+               "technical":  "With 501 trading days of history, CIFR\u0027s broader trend is firmly bearish. At $6.89 on Dec 24, 2026 (-0.14%), price sits below a bearishly stacked EMA set: EMA 50 at $8.22 (-16.2%), EMA 100 at $10.95 (-37.1%), and EMA 200 at $13.24 (-48.0%). In the 52-week range ($4.89–$30.14), the stock sits near the bottom 8%. Short-term momentum shows modest stabilization: MACD (12/26/9, a trend-momentum gauge) remains negative at -0.12 but sits above its signal line (-0.22) with a +0.10 histogram, while RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 is overbought) is neutral at 48.19. Price rests directly on the Bollinger Band middle line ($6.88; 20/2 bands measure short-term volatility), between lower support at $5.87 and upper resistance at $7.89. Volume of 17.5 million shares was only 37.5% of the 20-day average (46.7 million), reflecting thin holiday-eve participation rather than decisive accumulation. Key support sits at $5.87 and $4.89; overhead resistance stands at $7.89, $8.22, $10.95, and $13.24."
            },
     "th":  {
-               "caution":  "นักลงทุนควรจับตาความเสี่ยงด้านเงินทุนและการเพิ่มทุนอย่างใกล้ชิด เพราะ Cipher ยังต้องใช้เงินลงทุน (capex) อีกกว่า $2.3 พันล้าน เพื่อสร้างศูนย์ข้อมูล AI ตามสัญญา ในขณะที่กระแสเงินสดจากการขุดบิตคอยน์หดตัวลงจน Adjusted EBITDA ติดลบ -$10.0 ล้านใน Q3 2026 การออกหุ้นกู้แปลงสภาพ $850 ล้านในเดือนตุลาคม 2026 และแรงขายหุ้นจากการส่งมอบสัญญาของกลุ่ม Bitfury อาจยังกดดันการฟื้นตัวของราคาจนกว่ารายได้ค่าเช่า HPC จะเติบโตเป็นกอบเป็นกำ",
+               "caution":  "ไม่ควรมองแบ็กล็อกสัญญาเช่า 1.66 หมื่นล้านดอลลาร์ว่าเป็นกระแสเงินสดระยะสั้น รายได้รวมไตรมาส 3/2026 ลดลง 62.8% YoY เหลือ 26.7 ล้านดอลลาร์ และกำไรสุทธิ GAAP 31.6 ล้านดอลลาร์ส่วนใหญ่มาจากกำไรทางบัญชีที่ไม่ได้เป็นเงินสดจากการปรับมูลค่าวอร์แรนต์ 127.2 ล้านดอลลาร์ ไม่ใช่จากธุรกิจหลัก ขณะที่หนี้สินรวมพุ่งขึ้นราว 6.7 พันล้านดอลลาร์พร้อมหุ้นกู้แปลงสภาพดอกเบี้ย 0% ครบกำหนดปี 2032 มูลค่า 850 ล้านดอลลาร์ ทำให้ผู้ถือหุ้นยังมีความเสี่ยงเรื่องต้นทุนดอกเบี้ย ค่าก่อสร้าง และการลดสัดส่วนการถือหุ้น (dilution)",
                "cons":  [
-                            "รายได้ Q3 2026 ร่วงลง 62.8% YoY เหลือ $26.7 ล้าน เนื่องจากธุรกิจขุดบิตคอยน์ลดลงเร็วกว่าค่าเช่า HPC ที่เพิ่งเริ่มเข้ามา",
-                            "Adjusted EBITDA พลิกขาดทุน -$10.0 ล้าน ส่วนกำไรสุทธิ GAAP มาจากกำไรทางบัญชีของวอร์แรนต์ $127.2 ล้านเป็นหลัก",
-                            "ภาระงบลงทุนคงเหลือกว่า $2.3 พันล้าน และหุ้นกู้แปลงสภาพใหม่ $850 ล้าน เพิ่มความเสี่ยงด้านการเงินและ dilution",
-                            "ราคาหุ้นยังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($30.14) ถึง 75.5% โดยเส้น EMA หลักทั้งสามเส้นยังเรียงตัวเป็นขาลง",
-                            "สิทธิเชื่อมไฟฟ้า ERCOT ที่ Colchis 1 GW และ studied load อีก 1.6 GW ยังเป็นสถานะแบบมีเงื่อนไข (conditional)"
+                            "ราคาหุ้นต่ำกว่า EMA 200 ($13.24) อยู่ 48% และร่วงลง 77% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $30.14",
+                            "หนี้สินรวมแตะราว 6.7 พันล้านดอลลาร์เพื่อรองรับการสร้างดาต้าเซ็นเตอร์ AI รวมถึงหุ้นกู้แปลงสภาพ 850 ล้านดอลลาร์ครบกำหนดปี 2032",
+                            "รายได้ AI/HPC ที่รับรู้จริงยังอยู่ที่เพียง 5.9 ล้านดอลลาร์ (~4% ของรายได้ TTM) ขณะที่รายได้ขุดบิตคอยน์ยังคงลดลงต่อเนื่อง",
+                            "Wells Fargo ปรับลดราคาเป้าหมายจาก $15 เหลือ $10 เมื่อ 16 ธ.ค. 2026 จากต้นทุนการเงินและค่าก่อสร้างที่สูงขึ้นในกลุ่ม",
+                            "ไซต์ Colchis ขนาด 1 GW ยังไม่มีผู้เช่าลงนามสัญญา และคาดว่าจะเริ่มใช้ไฟฟ้าได้ราวปี 2028"
                         ],
-               "fundamental":  "Cipher Digital (เดิมคือ Cipher Mining) กำลังเปลี่ยนผ่านจากการขุดบิตคอยน์ไปสู่ผู้พัฒนาและให้เช่าศูนย์ข้อมูล AI/HPC ระยะยาวในรัฐเท็กซัส งบ Q3 2026 ที่ประกาศเมื่อ 2 พ.ย. 2026 รายได้รวมลดลง 62.8% YoY เหลือ $26.70 ล้าน ต่ำกว่าคาดการณ์ตลาดราว $37–$38 ล้าน เพราะรายได้ขุดบิตคอยน์ลดเหลือ $20.85 ล้าน แต่จุดเปลี่ยนสำคัญคือการรับรู้รายได้ค่าเช่า HPC ครั้งแรก $5.85 ล้านจากโครงการ Black Pearl ด้านกำไรสุทธิ GAAP $31.6 ล้านมาจากกำไรทางบัญชีของวอร์แรนต์ $127.2 ล้าน ขณะที่ Adjusted EBITDA ติดลบ -$10.0 ล้าน ภาพระยะยาวยังมีดีมานด์รองรับชัดเจนด้วยมูลค่าสัญญาเช่าสะสม ~$16.6 พันล้านบนกำลังไฟ ~700 MW รวมถึงสัญญา Barber Lake 20 ปี มูลค่า $9.1 พันล้าน แต่ภาระ capex คงเหลือกว่า $2.3 พันล้านทำให้ความเสี่ยงด้านการส่งมอบและจัดหาเงินทุนยังสูง",
-               "headline":  "เริ่มรับรู้รายได้เช่า AI ครั้งแรก แต่งบลงทุนหนักยังกด CIFR ในขาลง",
+               "fundamental":  "Cipher Digital (เดิมคือ Cipher Mining รีแบรนด์เมื่อกุมภาพันธ์ 2026) อยู่ในชั้นธุรกิจโครงสร้างพื้นฐานไฟฟ้าและอาคารดาต้าเซ็นเตอร์ (power \u0026 shell) ของห่วงโซ่มูลค่า AI โดยเปลี่ยนไซต์ไฟฟ้าในเท็กซัสให้เป็นดาต้าเซ็นเตอร์ HPC ให้เช่าระยะยาวแก่ไฮเปอร์สเกลเลอร์อย่าง AWS และ Fluidstack/Google ในไตรมาส 3/2026 (ประกาศ 2 พ.ย. 2026) รายได้รวมอยู่ที่ 26.7 ล้านดอลลาร์ ลดลง 62.8% YoY จากการทยอยลดการขุดบิตคอยน์ แต่เริ่มรับรู้รายได้ค่าเช่า HPC ครั้งแรก 5.9 ล้านดอลลาร์จากไซต์ Black Pearl โดยปี FY2025 รายได้ทั้งหมด 223.9 ล้านดอลลาร์ยังมาจากการขุดบิตคอยน์ 100% ส่วน TTM ถึง ก.ย. 2026 การขุดบิตคอยน์ยังคิดเป็นราว 96% และ HPC ~4% (~22% ของเฉพาะไตรมาส 3) บริษัทมีรายได้ตามสัญญาเช่า HPC รวมราว 1.66 หมื่นล้านดอลลาร์บนกำลังรวม 700 MW นำโดยสัญญา Barber Lake ระยะ 20 ปีมูลค่า 9.1 พันล้านดอลลาร์ ขณะที่หนี้สินรวมเพิ่มเป็นราว 6.7 พันล้านดอลลาร์ และ Adjusted EBITDA ขาดทุน 10.0 ล้านดอลลาร์",
+               "headline":  "อนุมัติไฟฟ้าหนุนจุดแข็งระยะยาว แต่หนี้สินยังกดดันกราฟเป็นขาลง",
                "news":  [
-                            "วันที่ 2 พ.ย. 2026 Cipher Digital รายงานงบ Q3 2026 รายได้ $26.7 ล้าน (-62.8% YoY) โดยเริ่มรับรู้รายได้ค่าเช่า HPC ครั้งแรก $5.85 ล้านจาก Black Pearl ขณะที่ Adjusted EBITDA ขาดทุน -$10.0 ล้าน",
-                            "ในรายงานงบ Q3 เดียวกัน บริษัทขยายสัญญาเช่า Barber Lake กับแล็บ AI เป็น 20 ปี (เพิ่มค่าเช่า ~$5.2 พันล้าน รวมเป็น $9.1 พันล้าน) ดัน backlog สัญญาเช่า HPC รวมเป็น ~$16.6 พันล้าน พร้อมได้สถานะ ERCOT แบบมีเงื่อนไขสำหรับ Colchis 1 GW และ studied load อีก 1.6 GW",
-                            "ช่วงเดือน พ.ย.–ต้น ธ.ค. 2026 โบรกเกอร์ส่วนใหญ่ยังคงคำแนะนำ Buy/Overweight แต่ปรับลดราคาเป้าหมายจากแรงกดดัน capex โดย Morgan Stanley ลดเหลือ $28 (9 พ.ย.), Jefferies ลดเหลือ $10 (10 พ.ย.), Bernstein ปรับลงเหลือ $15 (กลาง พ.ย.) และ Rosenblatt ย้ำเป้าหมาย $19 (3 ธ.ค.)",
-                            "แบบรายงาน SEC Form 4 ระบุว่ากลุ่มผู้ถือหุ้นใหญ่ในเครือ Bitfury ส่งมอบหุ้นงวดสุดท้ายตามสัญญา prepaid forward โดย V3 Holding โอน 1.805 ล้านหุ้นวันที่ 1 ธ.ค. และ Bitfury Top HoldCo โอน 1.84 ล้านหุ้นวันที่ 8 ธ.ค. 2026",
-                            "ผู้บริหารเดินสายนำเสนอแผนขยายศูนย์ข้อมูล AI ระดับหลายกิกะวัตต์ในงาน Morgan Stanley Data Center \u0026 AI Summit (2 ธ.ค.), Jefferies Real Estate Conference (7 ธ.ค.) และ Wells Fargo TMT Summit (8 ธ.ค.)"
+                            "17 ธ.ค. 2026: ERCOT อนุมัติการจัดประเภท Base Load ขั้นสุดท้ายให้ไซต์ Colchis (1 GW) และ Stingray (100 MW) ในเท็กซัสตะวันตก พร้อมสถานะ PCLR บนกำลังโหลดอื่นรวม 2.2 GW ทำให้ถูกบรรจุเข้าสู่แผนระบบส่งไฟฟ้าอย่างเป็นทางการ",
+                            "16 ธ.ค. 2026: นักวิเคราะห์ Eric Luebchow จาก Wells Fargo คงคำแนะนำ Overweight และเลือก CIFR เป็นหุ้นเด่นปี 2027 แต่ปรับลดราคาเป้าหมายจาก $15 เหลือ $10 เนื่องจากต้นทุนการเงินและค่าก่อสร้างในอุตสาหกรรมสูงขึ้น",
+                            "10 ธ.ค. 2026: ERCOT เผยแพร่รายงานตรวจสอบ Batch Zero โดยรับรองโหลดขนาดใหญ่แบบมีเงื่อนไข 234 โครงการ (รวมที่จ่ายไฟแล้วเป็น 344 โครงการ ราว 180.1 GW) เปิดทางให้เริ่มศึกษาโครงข่ายในเดือนมกราคม 2027",
+                            "8 ธ.ค. 2026: ซีอีโอ Tyler Page ขึ้นเวที Wells Fargo TMT Summit ครั้งที่ 10 ย้ำว่าตลาดประเมินมูลค่าพอร์ตสัญญาเช่าไฮเปอร์สเกลต่ำเกินไป โดยคาดว่าจะสร้าง NOI เฉลี่ยราว 860 ล้านดอลลาร์ต่อปีเมื่อเปิดเต็มรูปแบบ",
+                            "2 พ.ย. 2026 (บริบทก่อนหน้า): งบ Q3/2026 บันทึกรายได้ค่าเช่า HPC ครั้งแรก 5.9 ล้านดอลลาร์จากรายได้รวม 26.7 ล้านดอลลาร์ และยืนยันมูลค่าสัญญาเช่า HPC รวม 1.66 หมื่นล้านดอลลาร์บนกำลัง 700 MW"
                         ],
-               "opportunity":  "หาก Cipher สามารถส่งมอบโครงการ Black Pearl, Barber Lake และ Stingray ได้ตามกำหนด สัญญาเช่าระยะยาวมูลค่า $16.6 พันล้านจะเปลี่ยนบริษัทให้มีกระแสเงินสดสม่ำเสมอคล้ายสาธารณูปโภค โดยมีลูกค้ารายใหญ่ด้าน AI หนุนหลัง นอกจากนี้ หากได้อนุมัติ ERCOT ขั้นสุดท้ายสำหรับ Colchis 1 GW และเดินหน้าท่อส่งก๊าซผลิตไฟฟ้าเองสูงสุด 2.5 GW ได้สำเร็จ จะยิ่งตอกย้ำจุดแข็งด้านพลังงาน ท่ามกลางราคาหุ้นที่อยู่ใกล้โซนล่าง 10% ของกรอบ 52 สัปดาห์ ความคืบหน้าด้านส่งมอบและแหล่งเงินทุนที่ไม่ลดสัดส่วนผู้ถือหุ้นมากนักอาจช่วยหนุนการปรับมูลค่าใหม่ได้",
-               "opportunityCheck":  "คะแนนโอกาสด้าน AI บนหน้าเว็บโดยรวมสมเหตุสมผล แต่มีสองมิติที่ควรปรับ มิติด้านสัดส่วนรายได้จาก AI ดูสูงกว่าความเป็นจริงเล็กน้อย เพราะรายได้ค่าเช่า HPC ที่รับรู้จริงยังอยู่ที่เพียง 4% ของรายได้ 12 เดือนย้อนหลัง (21.9% ใน Q3 2026) จึงควรลดลงเล็กน้อยจนกว่าจะเปิดรับรู้ค่าเช่าเพิ่ม ส่วนมิติด้านตำแหน่งทางการตลาดดูต่ำเกินไป หลังบริษัทปิดสัญญาเช่าระยะยาวสะสมถึง $16.6 พันล้าน รวมถึงสัญญา Barber Lake 20 ปี มูลค่า $9.1 พันล้าน ซึ่งพิสูจน์การยอมรับจากผู้เล่น AI รายใหญ่แล้ว ส่วนด้านคอขวดพลังงานและทางเลือกการเติบโตถือว่าเหมาะสมระหว่างรอ ERCOT อนุมัติขั้นสุดท้าย",
+               "opportunity":  "สิทธิ์ใช้ไฟฟ้าขนาดใหญ่แบบมีเสถียรภาพในเท็กซัสเป็นทรัพยากรที่หายากขึ้นเรื่อยๆ และการที่ ERCOT อนุมัติ Base Load ขั้นสุดท้ายให้ไซต์ Colchis ขนาด 1 GW เมื่อ 17 ธ.ค. 2026 ทำให้ Cipher มีสินทรัพย์รองรับการเติบโตระยะยาวที่หาคู่แข่งเทียบยาก หากบริษัทสามารถส่งมอบดาต้าฮอลล์ที่ Barber Lake และ Black Pearl ได้ตามแผนในปี 2027 ปิดดีลผู้เช่ารายใหญ่สำหรับ Colchis และบริหารเงินทุนโดยไม่เพิ่ม dilution มากเกินไป สัดส่วนรายได้จะเปลี่ยนจากการขุดบิตคอยน์สู่กระแสเงินสดค่าเช่า AI ระยะยาวได้อย่างรวดเร็ว",
+               "opportunityCheck":  "คะแนนย่อยของหน้าเว็บมีความเหมาะสมเพียงบางส่วน โดยคะแนนการเปิดรับรายได้ AI ดูสูงเกินจริงในปัจจุบัน เพราะปี FY2025 รายได้ 100% มาจากการขุดบิตคอยน์ (223.9 ล้านดอลลาร์) และแม้จะเริ่มรับรู้ค่าเช่า HPC จาก Black Pearl ในไตรมาส 3/2026 แต่ในรอบ TTM ยังมีสัดส่วนเพียง ~4% (~22% ของไตรมาส 3) จึงควรลดคะแนนด้านนี้ลงจนกว่าดาต้าฮอลล์จะส่งมอบเพิ่ม ในทางกลับกัน คะแนนด้านคอขวดและอำนาจตั้งราคาอาจขยับขึ้นได้เล็กน้อยหลัง ERCOT อนุมัติ Base Load ขั้นสุดท้ายให้ Colchis (1 GW) และ Stingray (100 MW) เมื่อ 17 ธ.ค. 2026 แม้ต้นทุนก่อสร้างที่สูงขึ้นจะยังจำกัดเพดานคะแนนก็ตาม",
                "pros":  [
-                            "เริ่มรับรู้รายได้ค่าเช่า HPC ครั้งแรก $5.85 ล้านใน Q3 2026 หลังโครงการ Black Pearl เริ่มเก็บค่าเช่า",
-                            "ขยายสัญญาเช่า Barber Lake เป็น 20 ปี ($9.1 พันล้าน) ดันมูลค่าสัญญารวมสู่ระดับ ~$16.6 พันล้าน",
-                            "ได้สิทธิ ERCOT แบบมีเงื่อนไขสำหรับ Colchis 1 GW และเริ่มพัฒนาท่อก๊าซรองรับผลิตไฟฟ้าเองสูงสุด 2.5 GW",
-                            "นักวิเคราะห์ส่วนใหญ่ยังคงคำแนะนำ Buy/Overweight แม้ปรับลดเป้าหมาย สะท้อนความเชื่อมั่นในทำเลพลังงานพร้อมใช้"
+                            "ERCOT อนุมัติ Base Load ขั้นสุดท้ายเมื่อ 17 ธ.ค. 2026 ให้ไซต์ Colchis (1 GW) และ Stingray (100 MW) พร้อมสถานะ PCLR อีก 2.2 GW",
+                            "เริ่มรับรู้รายได้ค่าเช่า HPC ครั้งแรก 5.9 ล้านดอลลาร์ในไตรมาส 3/2026 ที่ไซต์ Black Pearl สะท้อนการเปลี่ยนผ่านจากแผนสู่รายได้จริง",
+                            "มีรายได้ตามสัญญาเช่า HPC รวมราว 1.66 หมื่นล้านดอลลาร์บนกำลัง 700 MW นำโดยสัญญา Barber Lake ระยะ 20 ปีมูลค่า 9.1 พันล้านดอลลาร์",
+                            "สภาพคล่องแบบ pro forma ราว 724 ล้านดอลลาร์ช่วยรองรับการก่อสร้างโครงการที่มีสัญญาแล้วสู่การส่งมอบในปี 2027"
                         ],
                "risks":  [
-                             "ความต้องการเงินลงทุนสูง (capex คงเหลือกว่า $2.3 พันล้าน) อาจนำไปสู่การเพิ่มทุนหรือออกหุ้นกู้แปลงสภาพเพิ่ม",
-                             "ความล่าช้าในการก่อสร้าง Black Pearl, Barber Lake หรือ Stingray จะเลื่อนการรับรู้กระแสเงินสดค่าเช่า HPC ออกไป",
-                             "สิทธิเชื่อมไฟฟ้า ERCOT แบบมีเงื่อนไข (Colchis 1 GW และ studied load 1.6 GW) มีความเสี่ยงด้านกฎระเบียบหรือความล่าช้า",
-                             "อัตราดอกเบี้ยที่อยู่ในระดับสูงเพิ่มต้นทุนทางการเงินสำหรับการพัฒนาศูนย์ข้อมูล AI ที่ใช้ทุนหนาแน่น",
-                             "การพึ่งพิงผู้เช่ารายใหญ่ด้าน AI เพียงไม่กี่รายสร้างความเสี่ยงจากการกระจุกตัวของคู่สัญญา"
+                             "ความล่าช้าหรือต้นทุนบานปลายในการก่อสร้างที่ Barber Lake และ Black Pearl อาจทำให้เริ่มเก็บค่าเช่าช้ากว่ากำหนด",
+                             "ภาระหนี้สูง (ราว 6.7 พันล้านดอลลาร์) และหุ้นกู้แปลงสภาพเพิ่มความเสี่ยงด้านการรีไฟแนนซ์และ dilution ต่อผู้ถือหุ้น",
+                             "การตรวจสอบทางการเมืองและกฎระเบียบในเท็กซัสต่อการใช้ไฟฟ้าของดาต้าเซ็นเตอร์ขนาดใหญ่อาจชะลอใบอนุญาตในอนาคต",
+                             "ความเสี่ยงจากการกระจุกตัวของลูกค้า และความพึ่งพาความแข็งแกร่งทางการเงินรวมถึงงบลงทุน AI ของไฮเปอร์สเกลเลอร์",
+                             "รายได้จากการขุดบิตคอยน์ที่ลดลงต่อเนื่องและความผันผวนของราคา BTC ระหว่างช่วงเปลี่ยนผ่าน"
                          ],
-               "summary":  "Cipher Digital (NASDAQ: CIFR) ปิดตลาดวันที่ 10 ธ.ค. 2026 ที่ $7.38 ลดลง 75.5% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $30.14 งบ Q3 2026 เมื่อ 2 พ.ย. 2026 สร้างหมุดหมายสำคัญด้วยการรับรู้รายได้ค่าเช่า AI/HPC ครั้งแรก $5.85 ล้านจาก Black Pearl พร้อมดันมูลค่าสัญญาเช่าสะสมสู่ ~$16.6 พันล้าน แต่รายได้รวมยังลดลง 62.8% YoY เหลือ $26.7 ล้านตามธุรกิจขุดบิตคอยน์ที่หดตัว และ Adjusted EBITDA ติดลบ -$10.0 ล้าน ภาระ capex กว่า $2.3 พันล้าน การลดเป้านักวิเคราะห์ และแรงส่งมอบหุ้นของ Bitfury ทำให้เทคนิคยังเป็นขาลงและต้องติดตามสมมติฐานระยะยาวอย่างใกล้ชิด",
-               "technical":  "ภาพรวมทางเทคนิคของ CIFR ณ วันที่ 10 ธ.ค. 2026 ยังคงเป็นขาลงชัดเจน ราคาปิด $7.38 อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบถ่วงน้ำหนัก (EMA—ตัวชี้วัดแนวโน้ม) ทั้งสามเส้น ได้แก่ EMA 50 ($8.87), EMA 100 ($11.85) และ EMA 200 ($13.93) ซึ่งเรียงตัวในลักษณะขาลง พร้อมอยู่บริเวณโซนล่าง 10% ของกรอบ 52 สัปดาห์ ($4.89–$30.14) อย่างไรก็ตาม โมเมนตัมระยะสั้นเริ่มทรงตัวหลังทำจุดต่ำช่วงปลายเดือน พ.ย. โดย MACD (12/26/9—ตัววัดแรงส่งแนวโน้ม) อยู่ที่ -0.33 สูงกว่าเส้นสัญญาณ -0.65 ทำให้ค่า histogram เป็นบวก +0.32 สะท้อนแรงขายที่ชะลอลงแม้ทั้งสองเส้นยังต่ำกว่าศูนย์ ด้าน RSI 14 (มาตรวัดโมเมนตัม 0–100; ต่ำกว่า 30 คือขายมากเกินไป สูงกว่า 70 คือซื้อมากเกินไป) อยู่ที่ระดับกลาง 51 ในกรอบ Bollinger Bands (20/2—กรอบความผันผวน $5.32–$7.81) ราคายืนเหนือเส้นกลาง $6.56 แต่ย่อตัว -2.25% จากจุดสูงสุดระหว่างวัน $8.07 ด้วยวอลุ่ม 61.11 ล้านหุ้น (สูงกว่าค่าเฉลี่ย 20 วันที่ 48.55 ล้านราว 26%) บ่งชี้แรงขายแถวแนวต้าน $7.81–$8.07 โดยมีแนวรับสำคัญที่ $6.56, $5.32 และ $4.89 ส่วนแนวต้านหลักอยู่ที่ $8.87"
+               "summary":  "Cipher Digital (CIFR) ปิดที่ $6.89 เมื่อวันที่ 24 ธ.ค. 2026 ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($30.14) อยู่ 77% และอยู่ใต้เส้นค่าเฉลี่ยหลักทุกเส้น แม้เดือนธันวาคมจะมีข่าวดีเชิงพื้นฐานสำคัญจากการที่ ERCOT อนุมัติ Base Load ขั้นสุดท้ายให้ไซต์ Colchis (1 GW) และ Stingray (100 MW) เมื่อ 17 ธ.ค. ต่อเนื่องจากรายได้ค่าเช่า HPC ก้อนแรก 5.9 ล้านดอลลาร์ในไตรมาส 3/2026 แต่ตลาดยังกังวลหลัง Wells Fargo ลดราคาเป้าหมายจาก $15 เหลือ $10 เมื่อ 16 ธ.ค. จากต้นทุนการเงิน ค่าก่อสร้าง และหนี้สินรวมราว 6.7 พันล้านดอลลาร์ จุดแข็งเชิงโครงสร้างยังอยู่ครบ แต่สัญญาณเทคนิคยังคงเป็นขาลง",
+               "technical":  "จากข้อมูลย้อนหลัง 501 วันทำการ แนวโน้มหลักของ CIFR ยังคงเป็นขาลงชัดเจน ราคาปิด $6.89 เมื่อ 24 ธ.ค. 2026 (-0.14%) อยู่ต่ำกว่าเส้นค่าเฉลี่ย EMA ทั้งสามเส้นที่เรียงตัวแบบขาลง ได้แก่ EMA 50 ที่ $8.22 (-16.2%), EMA 100 ที่ $10.95 (-37.1%) และ EMA 200 ที่ $13.24 (-48.0%) และอยู่บริเวณ 8% ล่างของกรอบ 52 สัปดาห์ ($4.89–$30.14) ด้านโมเมนตัมระยะสั้นเริ่มทรงตัวขึ้น โดย MACD (12/26/9 ซึ่งใช้วัดโมเมนตัมแนวโน้ม) ยังติดลบที่ -0.12 แต่อยู่เหนือเส้น Signal (-0.22) ทำให้ Histogram เป็นบวก +0.10 ส่วน RSI 14 (มาตรวัดโมเมนตัม 0–100; ต่ำกว่า 30 คือขายมากเกินไป เกิน 70 คือซื้อมากเกินไป) อยู่ที่ 48.19 ในโซนเป็นกลาง ราคาพักตัวตรงเส้นกลาง Bollinger Bands (20/2 ซึ่งวัดความผันผวนระยะสั้น) ที่ $6.88 ระหว่างกรอบล่าง $5.87 และกรอบบน $7.89 ปริมาณซื้อขาย 17.5 ล้านหุ้นคิดเป็นเพียง 37.5% ของค่าเฉลี่ย 20 วัน (46.7 ล้านหุ้น) สะท้อนการซื้อขายบางเบาช่วงก่อนวันหยุด แนวรับสำคัญอยู่ที่ $5.87 และ $4.89 ส่วนแนวต้านอยู่ที่ $7.89, $8.22, $10.95 และ $13.24"
            },
     "sources":  [
                     {
-                        "date":  "2026-11-02",
-                        "publisher":  "Cipher Digital Investor Relations",
-                        "title":  "Cipher Digital Q3 2026 Business Update and Investor Releases",
-                        "url":  "https://investors.cipherdigital.com"
+                        "date":  "2026-12-17",
+                        "publisher":  "TradingView / News Release",
+                        "title":  "Cipher Digital Receives Final ERCOT Base Load Classifications for Colchis (1 GW) and Stingray (100 MW)",
+                        "url":  "https://www.tradingview.com/"
                     },
                     {
-                        "date":  "2026-11-02",
-                        "publisher":  "U.S. Securities and Exchange Commission (EDGAR)",
-                        "title":  "Cipher Digital Inc. (CIK 0001819989) Form 10-K (FY2025) and Form 10-Q (Q3 2026) Filings",
-                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0001819989"
+                        "date":  "2026-12-16",
+                        "publisher":  "TipRanks",
+                        "title":  "Wells Fargo Lowers Cipher Digital Price Target to $10 from $15, Maintains Overweight",
+                        "url":  "https://www.tipranks.com/"
                     },
                     {
                         "date":  "2026-12-10",
-                        "publisher":  "StockTitan",
-                        "title":  "Cipher Digital (CIFR) SEC Form 4 Filings – Bitfury Forward Contract Settlements",
-                        "url":  "https://www.stocktitan.net/sec-filings/cifr"
+                        "publisher":  "ERCOT",
+                        "title":  "ERCOT Batch Zero Eligibility Verification and Audit Report",
+                        "url":  "https://www.ercot.com/"
                     },
                     {
-                        "date":  "2026-12-03",
-                        "publisher":  "Stock Analysis",
-                        "title":  "Cipher Digital (CIFR) Stock Forecast \u0026 Analyst Price Targets",
-                        "url":  "https://stockanalysis.com/stocks/cifr/forecast/"
+                        "date":  "2026-12-08",
+                        "publisher":  "Investing.com",
+                        "title":  "Cipher Digital CEO Presents at 10th Annual Wells Fargo TMT Summit",
+                        "url":  "https://www.investing.com/"
+                    },
+                    {
+                        "date":  "2026-11-02",
+                        "publisher":  "GlobeNewswire",
+                        "title":  "Cipher Digital Reports Third Quarter 2026 Financial Results and First HPC Lease Revenue",
+                        "url":  "https://www.globenewswire.com/"
+                    },
+                    {
+                        "date":  "2026-02-24",
+                        "publisher":  "GlobeNewswire",
+                        "title":  "Cipher Digital Reports Fourth Quarter and Full Year 2025 Financial Results and Rebrand",
+                        "url":  "https://www.globenewswire.com/"
                     }
                 ],
     "revenueMix":  {
@@ -749,16 +763,16 @@
                                         {
                                             "ai":  "none",
                                             "name":  "Bitcoin mining",
-                                            "name_th":  "ขุดบิตคอยน์",
+                                            "name_th":  "การขุดบิตคอยน์",
                                             "pct":  96
                                         },
                                         {
                                             "ai":  "ai",
-                                            "name":  "AI / HPC data center leasing",
-                                            "name_th":  "ให้เช่าศูนย์ข้อมูล AI / HPC",
+                                            "name":  "AI / HPC data center leases",
+                                            "name_th":  "ค่าเช่าดาต้าเซ็นเตอร์ AI / HPC",
                                             "pct":  4
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/edgar/browse/?CIK=0001819989"
+                       "source":  "https://www.globenewswire.com/"
                    }
 }

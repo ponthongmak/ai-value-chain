@@ -2,85 +2,47 @@
     "ticker":  "NEE",
     "name":  "NextEra Energy",
     "symbol":  "NYSE:NEE",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:34:00Z",
+    "generatedAt":  "2026-12-25T14:35:11Z",
     "costUsd":  null,
-    "stance":  "bearish",
+    "durationSec":  119,
+    "tokens":  null,
+    "stance":  "neutral",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NYSE:NEE",
                        "yahoo":  "NEE",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:32:02Z",
-                       "price":  82.43,
-                       "open":  84.01,
-                       "high":  84.64,
-                       "low":  82.28,
-                       "volume":  12470200,
-                       "avgVolume20":  10645595,
-                       "changePct":  -2.92,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T14:33:17Z",
+                       "price":  83.95,
+                       "open":  83.79,
+                       "high":  84.01,
+                       "low":  83.5,
+                       "volume":  2968600,
+                       "avgVolume20":  10107975,
+                       "changePct":  0.5,
                        "historyDays":  501,
-                       "ema50":  84,
-                       "ema100":  84.03,
-                       "ema200":  84.29,
+                       "ema50":  83.26,
+                       "ema100":  83.6,
+                       "ema200":  84.01,
                        "bb":  {
-                                  "upper":  87.82,
-                                  "middle":  85.2,
-                                  "lower":  82.57
+                                  "upper":  88.89,
+                                  "middle":  83.69,
+                                  "lower":  78.48
                               },
                        "macd":  {
-                                    "macd":  0.45,
-                                    "signal":  0.82,
-                                    "hist":  -0.38
+                                    "macd":  -0.42,
+                                    "signal":  -0.48,
+                                    "hist":  0.05
                                 },
-                       "rsi14":  38.93,
+                       "rsi14":  53.22,
                        "high52w":  98.75,
                        "low52w":  74.41,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         86.43
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         87.62
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         87.7
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         88.56
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         88.66
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         87.77
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         86.37
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         88.34
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         87.44
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         88.47
-                                     ],
                                      [
                                          "2026-07-08",
                                          87.44
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          82.43
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         80.04
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         80.28
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         79.2
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         80.09
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         81.33
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         82.24
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         82.23
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         83.04
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         83.53
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         83.95
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          88.75,
-                                          88.71,
-                                          88.67,
-                                          88.67,
-                                          88.67,
-                                          88.63,
-                                          88.54,
-                                          88.53,
-                                          88.49,
-                                          88.49,
                                           88.45,
                                           88.4,
                                           88.38,
@@ -642,111 +634,111 @@
                                           83.97,
                                           84.03,
                                           84.06,
-                                          84
+                                          84,
+                                          83.84,
+                                          83.7,
+                                          83.52,
+                                          83.39,
+                                          83.31,
+                                          83.27,
+                                          83.23,
+                                          83.22,
+                                          83.23,
+                                          83.26
                                       ]
                    },
     "en":  {
-               "caution":  "Near-term risk centers on regulatory and financing drag from the $66.8 billion Dominion Energy merger. On December 8, 2026, NextEra agreed to $499 million in shareholder-funded concessions in South Carolina, alongside extended four-year residential bill credits in Virginia. Final state rulings are due in January 2027, and any unfavorable conditions or delays could weigh on sentiment. Meanwhile, FPL\u0027s $2.5 billion bond sale on December 4 underscores ongoing capital intensity and sensitivity to interest rates.",
+               "caution":  "Key near-term risks center on multi-state regulatory approval for the $67 billion Dominion Energy merger, particularly unresolved Virginia board-independence terms and final South Carolina orders expected by January 29, 2027. Large shareholder-funded concessions—including $499 million in South Carolina and $2.25 billion in broader bill credits—add upfront cash commitments before synergies materialize. Higher interest rates, transmission cost inflation, and thin pre-holiday trading volume also keep the stock sensitive to macro shifts while it remains pinned below the $84.01 200-day moving average.",
                "cons":  [
-                            "Shareholder-funded merger concessions reached $499 million in South Carolina on December 8, 2026, plus four-year Virginia bill credits.",
-                            "Price broke below its $84.00–$84.29 EMA cluster and lower Bollinger Band ($82.57) on December 10, 2026.",
-                            "Regulated utility FPL still represents 67% of FY2025 revenue, limiting pure-play AI earnings leverage today.",
-                            "Heavy capital needs required a $2.5 billion FPL first-mortgage bond sale on December 4, 2026, keeping rate sensitivity high."
+                            "The pending $67 billion Dominion merger still faces multi-state and federal reviews, with Virginia board-independence terms debated in late November 2026.",
+                            "Shareholder-funded merger concessions—including $499 million in South Carolina and $2.25 billion in bill credits—weigh on near-term cash flexibility.",
+                            "Short-, medium-, and long-term EMAs sit in a slight bearish order (EMA 50 below EMA 100 below EMA 200), keeping upside capped near $84.01.",
+                            "AI revenue exposure remains indirect today, as regulated utility Florida Power \u0026 Light generated 67% of FY2025 revenue ($18.26 billion)."
                         ],
-               "fundamental":  "NextEra pairs Florida Power \u0026 Light (67% of FY2025 revenue of $27.41 billion) with NextEra Energy Resources (32%), giving it regulated cash flow plus scale in clean power for AI data centers. In Q3 2026 (reported October 21, 2026), consolidated revenue reached $8.09 billion and adjusted EPS rose 9.7% year-over-year to $1.24, supporting reaffirmed FY2026 adjusted EPS guidance of $3.92–$4.02 and 8%+ annual growth through 2032. NEER added 3.7 GW in Q3 to lift its backlog to 36.7 GW and targets at least 30 GW of data-center hub capacity by 2035 via its Bring Your Own Generation model. The pending $66.8 billion Dominion merger could further expand its regulated footprint into Virginia\u0027s data-center corridor.",
-               "headline":  "NEE breaks below EMA cluster as Dominion merger concessions weigh",
+               "fundamental":  "NextEra Energy combines Florida Power \u0026 Light (FPL), a regulated utility that generated $18,262 million (67% of FY2025 revenue), with NextEra Energy Resources (NEER), which contributed $8,760 million (32%) and Corporate \u0026 Other at $390 million (1%), per the FY2025 Form 10-K filed February 13, 2026. In Q3 2026 (reported October 21, 2026), adjusted EPS grew 9.7% year-over-year to $1.24, while NEER added 3.7 GW to its renewables and storage backlog (including 2.4 GW of battery storage), lifting total backlog to roughly 36.7 GW. Its AI value-chain role is expanding through 30 active data-center power-hub discussions, the Paducah energy-hub partnership (up to 2 GW gas and 2.6 GW storage), the Duane Arnold nuclear restart backed by Google, and the pending $67 billion Dominion Energy merger targeting Northern Virginia\u0027s Data Center Alley.",
+               "headline":  "Regulatory progress and XPLR deal steady NEE near key moving averages",
                "news":  [
-                            "On December 8, 2026, NextEra and Dominion reached a South Carolina merger settlement offering $499 million in shareholder-funded benefits, including $494 million to end the V.C. Summer nuclear surcharge early; a state commission decision is expected by January 29, 2027.",
-                            "In late November 2026, executives made their final pitch to Virginia\u0027s State Corporation Commission on the $66.8 billion merger, accepting roughly 50 of 57 staff conditions while opposing a majority-independent board mandate; a ruling is due by January 11, 2027.",
-                            "On December 4, 2026, subsidiary Florida Power \u0026 Light completed a $2.5 billion multi-tranche first-mortgage bond offering to fund grid and infrastructure investments.",
-                            "On October 21, 2026, NextEra reported Q3 2026 adjusted EPS of $1.24 (+9.7% YoY) on $8.09 billion revenue, reaffirmed $3.92–$4.02 FY2026 guidance, and grew NEER\u0027s backlog to 36.7 GW."
+                            "On December 24, 2026, Ares Management agreed to acquire XPLR Infrastructure for $11.00 per common unit in cash, extinguishing roughly $3.3 billion in convertible equity portfolio financings. NextEra retains a 30% stake in XPLR OpCo, NEER continues operating the portfolio, and the deal includes about $400 million in asset sales to NextEra, with closing targeted for Q2 2027.",
+                            "On December 8, 2026, NextEra and Dominion Energy announced a South Carolina settlement (Docket No. 2026-186-EG) committing $499 million in shareholder-funded benefits—$494 million to accelerate ending the V.C. Summer nuclear surcharge and $5 million in gas bill credits—while restoring the SCE\u0026G brand; a final order is expected by January 29, 2027.",
+                            "On December 9, 2026, BMO Capital Markets analyst James Thalacker kept an Outperform rating on NEE and lifted his price target from $88 to $92, citing reduced regulatory risk following the South Carolina merger settlement.",
+                            "In November 2026 Virginia SCC proceedings (following a November 3 rebuttal filing), NextEra and Dominion accepted 101 of 117 proposed merger conditions plus 13 with modifications to strengthen financial safeguards, though staff\u0027s push for a majority-independent utility board drew company pushback during late-November hearings.",
+                            "On December 15, 2026, NextEra paid its regular Q4 2026 quarterly dividend of $0.6232 per share (ex-dividend November 27, 2026)."
                         ],
-               "opportunity":  "For long-term AI infrastructure investors, NextEra offers scarce grid-scale execution backed by a 36.7 GW renewables and storage backlog and a 30 GW data-center hub target by 2035. Its Bring Your Own Generation model addresses hyperscaler grid bottlenecks while protecting utility ratepayers. If Virginia and South Carolina regulators approve the Dominion Energy combination in January 2027 as scheduled, NextEra would gain direct regulated exposure to Northern Virginia\u0027s Data Center Alley alongside durable 8%+ projected annual EPS growth.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores look largely well calibrated. AI revenue exposure is rightly modest today because regulated utility FPL still accounts for 67% of FY2025 revenue, while market growth and competitive position reflect NEER\u0027s 36.7 GW backlog and 30 GW data-center hub target by 2035. However, I would move optionality slightly higher: if regulators approve the $66.8 billion Dominion Energy merger in January 2027, NextEra gains direct regulated utility exposure to Northern Virginia\u0027s Data Center Alley on top of its Bring Your Own Generation campuses and nuclear restart plans.",
+               "opportunity":  "If approved across Virginia, the Carolinas, and federal agencies in H2 2027, the Dominion combination would expand NextEra\u0027s regulated footprint directly into Northern Virginia\u0027s Data Center Alley. Combined with NEER\u0027s ~36.7 GW backlog, rapid battery-storage additions (2.4 GW in Q3 2026 alone), dedicated gas-plus-storage hubs like Paducah, and the Duane Arnold nuclear restart, NextEra can package reliable, multi-technology power for hyperscalers while keeping consumer rates insulated. Resolving XPLR\u0027s financing overhang further cleans up the story entering 2027.",
+               "opportunityCheck":  "Most of the page\u0027s AI-opportunity sub-scores look broadly reasonable: current AI revenue exposure is still modest because FPL dominates consolidated sales, while market growth and competitive position reflect strong scale. However, optionality looks slightly understated given what unfolded in late 2026—specifically the South Carolina settlement advancing the Dominion merger into Northern Virginia\u0027s Data Center Alley, the 30-hub data-center pipeline, the Paducah gas-and-storage hub, and the Duane Arnold nuclear restart with Google. I would nudge optionality modestly higher while keeping near-term exposure conservative until these projects and the merger close.",
                "pros":  [
-                            "Q3 2026 adjusted EPS rose 9.7% YoY to $1.24 on October 21, 2026, with 8%+ annual growth guided through 2032.",
-                            "NEER added 3.7 GW in Q3 2026, lifting its renewables and storage backlog to 36.7 GW to serve surging data-center demand.",
-                            "South Carolina\u0027s December 8, 2026 settlement clears a major regulatory hurdle toward closing the $66.8 billion Dominion Energy merger in 2027.",
-                            "Long-term AI optionality includes a 30 GW data-center hub target by 2035 and potential Virginia Data Center Alley utility scale."
+                            "December 24 Ares/XPLR buyout ($11.00/unit cash) retires ~$3.3 billion in financing overhang while NEER keeps operating the assets and retains a 30% stake.",
+                            "December 8 South Carolina settlement de-risks a key state hurdle for the proposed $67 billion Dominion Energy merger ahead of an expected January 29, 2027 order.",
+                            "Q3 2026 adjusted EPS rose 9.7% YoY to $1.24, backed by a ~36.7 GW renewables and storage backlog and 30 data-center hub discussions.",
+                            "December 15 dividend payout of $0.6232/share and BMO\u0027s target lift to $92 on December 9 reinforce steady institutional confidence."
                         ],
                "risks":  [
-                             "Adverse or delayed Virginia (January 11, 2027) or South Carolina (January 29, 2027) merger rulings.",
-                             "Further shareholder-funded concessions eroding near-term merger accretion.",
-                             "Higher-for-longer interest rates increasing financing costs on heavy utility capex and debt.",
-                             "Execution, permitting, or interconnection delays across NEER\u0027s 36.7 GW development backlog."
+                             "Regulatory denial, delay, or stricter conditions on the Dominion Energy merger in Virginia, North Carolina, South Carolina, or at federal agencies (FERC, NRC).",
+                             "Execution and financing costs tied to large shareholder-funded customer bill credits and a 36.7 GW capital-intensive buildout backlog.",
+                             "Interest-rate sensitivity typical of regulated utilities and long-duration renewable developers.",
+                             "Data-center power demand materializing more slowly than hyperscaler inquiries imply, or delays in dedicated gas, storage, and nuclear projects."
                          ],
-               "summary":  "NextEra Energy (NEE) fell 2.92% to $82.43 on December 10, 2026, breaking below its tightly clustered moving averages as investors digested mounting merger concessions. On December 8, NextEra and Dominion Energy committed $499 million in shareholder-funded benefits to settle South Carolina\u0027s review of their $66.8 billion combination, following contentious Virginia hearings in late November. Fundamentals remain solid—Q3 2026 adjusted EPS grew 9.7% to $1.24 and the renewables backlog hit 36.7 GW—keeping the long-term AI power moat intact despite near-term technical weakness.",
-               "technical":  "NEE\u0027s chart turned bearish on December 10, 2026, as shares dropped 2.92% to $82.43 on 12.47 million shares—17% above the 20-day average of 10.65 million—confirming selling pressure. Price sliced below all three tightly bunched exponential moving averages (EMA 50, 100, and 200—trendlines tracking average closing prices over 50, 100, and 200 days), which sit in a bearish stack at $84.00, $84.03, and $84.29. Shares also closed beneath the lower Bollinger Band (a 20-day volatility envelope) at $82.57, signaling short-term downside stretch, and sit in the lower third of their $74.41–$98.75 52-week range. Momentum confirms the breakdown: MACD (a 12/26-day trend-momentum gauge) is positive at 0.45 but below its 0.82 signal line, leaving a -0.38 negative histogram. RSI 14 (a 0–100 momentum gauge; under 30 is oversold) fell to 38.93, showing weak momentum without reaching oversold territory. Immediate resistance lies at $84.00–$84.29 and the $85.20 Bollinger midline; support sits at the $82.28 intraday low and $74.41 52-week low."
+               "summary":  "NextEra Energy (NYSE:NEE) closed at $83.95 on December 24, 2026 (+0.5%), holding steady near its major moving averages on light pre-holiday volume. Constructive late-year news supports the long-term thesis: a December 8 South Carolina settlement advanced the proposed $67 billion Dominion Energy merger, BMO lifted its price target to $92 on December 9, and a December 24 Ares buyout of XPLR Infrastructure eases a major affiliate financing overhang. Technically, momentum is stabilizing but remains neutral, with the stock sitting just $0.06 below its 200-day EMA ($84.01) while pending multi-state merger approvals remain the key swing factor.",
+               "technical":  "As of December 24, 2026 (501 trading days of history), NEE trades at $83.95 (+0.5%, intraday range $83.50–$84.01), placing it in a tight consolidation. On trend, price sits above EMA 50 ($83.26) and EMA 100 ($83.60) but just $0.06 beneath EMA 200 ($84.01), while those exponential moving averages—smoothed trend lines giving more weight to recent prices—remain slightly bearishly stacked (50 below 100 below 200) within a narrow $0.75 band. On momentum, MACD 12/26/9 (a trend-momentum crossover gauge) stands at -0.42 versus its signal line of -0.48, leaving a small positive histogram of +0.05 that signals early stabilization even though both lines remain below zero. RSI 14 (a 0–100 momentum gauge where under 30 is oversold and over 70 is overbought) is 53.22, firmly neutral. Price hovers just above the Bollinger Bands 20/2 middle line ($83.69), well inside the $78.48 lower and $88.89 upper volatility bands, and roughly 39% above the bottom of its 52-week range ($74.41–$98.75). Volume was just 2.97 million shares—about 29% of the 20-day average of 10.11 million—typical for a quiet pre-holiday session and offering little breakout conviction. Key resistance sits at $84.01 and $88.89; support sits near $83.26–$83.69, then $78.48."
            },
     "th":  {
-               "caution":  "ความเสี่ยงระยะสั้นอยู่ที่ต้นทุนและแรงกดดันด้านกฎระเบียบจากดีลควบรวม Dominion Energy มูลค่า $66.8 พันล้าน โดยเมื่อ 8 ธ.ค. 2026 บริษัทตกลงจ่ายผลประโยชน์ให้ลูกค้าเซาท์แคโรไลนา $499 ล้านจากเงินผู้ถือหุ้น ควบคู่ส่วนลดค่าไฟ 4 ปีในเวอร์จิเนีย คำตัดสินขั้นสุดท้ายของหน่วยงานรัฐจะมีขึ้นในเดือน ม.ค. 2027 หากมีเงื่อนไขเข้มงวดหรือล่าช้าอาจกดดันหุ้นต่อ ขณะที่การออกหุ้นกู้ FPL มูลค่า $2.5 พันล้านเมื่อ 4 ธ.ค. สะท้อนภาระลงทุนสูงและความอ่อนไหวต่อดอกเบี้ย",
+               "caution":  "ความเสี่ยงระยะใกล้หลักอยู่ที่การอนุมัติจากหน่วยงานกำกับดูแลหลายรัฐสำหรับดีลควบรวม Dominion Energy มูลค่า $67 พันล้าน โดยเฉพาะเงื่อนไขความเป็นอิสระของบอร์ดในเวอร์จิเนียที่ยังไม่จบ และคำสั่งขั้นสุดท้ายในเซาท์แคโรไลนาที่คาดภายในวันที่ 29 มกราคม 2027 นอกจากนี้ ภาระสิทธิประโยชน์ลูกค้าที่ผู้ถือหุ้นต้องรับผิดชอบ (รวม $499 ล้านในเซาท์แคโรไลนา และส่วนลดค่าไฟรวม $2.25 พันล้าน) จะเพิ่มภาระเงินสดล่วงหน้าก่อนเกิด Synergy ขณะที่อัตราดอกเบี้ยที่สูง ต้นทุนสายส่งที่แพงขึ้น และปริมาณซื้อขายช่วงวันหยุดที่บางมาก ทำให้ราคายังเปราะบางใต้เส้น EMA 200 ที่ $84.01",
                "cons":  [
-                            "ข้อตกลงเยียวยาลูกค้าจากเงินผู้ถือหุ้นในดีลควบรวมสูงถึง $499 ล้านในเซาท์แคโรไลนา (8 ธ.ค. 2026) และส่วนลดค่าไฟ 4 ปีในเวอร์จิเนีย",
-                            "ราคาหุ้นหลุดแนวรับ EMA 50/100/200 ($84.00–$84.29) และปิดต่ำกว่าขอบล่าง Bollinger Band ($82.57) เมื่อ 10 ธ.ค. 2026",
-                            "ธุรกิจไฟฟ้าควบคุมอัตราค่าไฟ FPL ยังคิดเป็น 67% ของรายได้ปี FY2025 ทำให้สัดส่วนรายได้จาก AI โดยตรงยังไม่สูงนัก",
-                            "ภาระลงทุนโครงข่ายสูงจนต้องออกหุ้นกู้ FPL มูลค่า $2.5 พันล้านเมื่อ 4 ธ.ค. 2026 ทำให้หุ้นยังอ่อนไหวต่อดอกเบี้ย"
+                            "ดีลควบรวม Dominion มูลค่า $67 พันล้านยังต้องผ่านการอนุมัติจากหลายรัฐและหน่วยงานกลาง โดยเงื่อนไขความเป็นอิสระของบอร์ดในเวอร์จิเนียยังถูกถกเถียงเมื่อปลายเดือนพฤศจิกายน 2026",
+                            "สิทธิประโยชน์ลูกค้าที่ผู้ถือหุ้นเป็นผู้จ่าย—รวม $499 ล้านในเซาท์แคโรไลนา และเครดิตค่าไฟรวม $2.25 พันล้าน—กดดันความยืดหยุ่นด้านเงินสดระยะสั้น",
+                            "เส้น EMA 50, 100 และ 200 ยังเรียงตัวแบบขาลงอ่อน ๆ (50 ต่ำกว่า 100 ต่ำกว่า 200) ทำให้แนวต้านบริเวณ $84.01 ยังจำกัดการปรับขึ้น",
+                            "สัดส่วนรายได้จาก AI ทางตรงยังน้อยในปัจจุบัน เพราะ Florida Power \u0026 Light ที่เป็นสาธารณูปโภคภายใต้การกำกับดูแลคิดเป็น 67% ของรายได้ปี FY2025 ($18.26 พันล้าน)"
                         ],
-               "fundamental":  "NextEra ผสานจุดแข็งระหว่าง Florida Power \u0026 Light (67% ของรายได้ปี FY2025 ที่ $27.41 พันล้าน) กับ NextEra Energy Resources (32%) ทำให้มีกระแสเงินสดมั่นคงควบคู่ศักยภาพพัฒนาพลังงานสะอาดป้อนดาต้าเซ็นเตอร์ AI ผลประกอบการ Q3 2026 (ประกาศ 21 ต.ค. 2026) มีรายได้รวม $8.09 พันล้าน และกำไรต่อหุ้นปรับปรุงโต 9.7% YoY เป็น $1.24 พร้อมยืนยันเป้างบปี 2026 ที่ $3.92–$4.02 และโตเฉลี่ยปีละ 8%+ ถึงปี 2032 ด้าน NEER ได้งานใหม่เพิ่ม 3.7 GW ดัน backlog แตะ 36.7 GW และตั้งเป้าจ่ายไฟศูนย์ดาต้าเซ็นเตอร์อย่างน้อย 30 GW ภายในปี 2035 ผ่านโมเดล Bring Your Own Generation ส่วนดีลควบรวม Dominion มูลค่า $66.8 พันล้านมีโอกาสขยายฐานสู่ศูนย์กลางดาต้าเซ็นเตอร์ในเวอร์จิเนีย",
-               "headline":  "NEE หลุดแนวรับ EMA ท่ามกลางแรงกดดันต้นทุนดีลควบรวม Dominion",
+               "fundamental":  "NextEra Energy ผสานธุรกิจ Florida Power \u0026 Light (FPL) สาธารณูปโภคภายใต้การกำกับดูแลที่มีรายได้ FY2025 ที่ $18,262 ล้าน (67% ของรายได้รวม) เข้ากับ NextEra Energy Resources (NEER) ที่ทำรายได้ $8,760 ล้าน (32%) และส่วน Corporate \u0026 Other $390 ล้าน (1%) ตามแบบ Form 10-K ปี FY2025 ที่ยื่นเมื่อ 13 กุมภาพันธ์ 2026 ในไตรมาส Q3 2026 (รายงานเมื่อ 21 ตุลาคม 2026) กำไรต่อหุ้นปรับปรุง (adjusted EPS) เติบโต 9.7% YoY สู่ $1.24 พร้อมเพิ่ม backlog พลังงานหมุนเวียนและแบตเตอรี่อีก 3.7 GW (เป็นแบตเตอรี่ถึง 2.4 GW) ดัน backlog รวมแตะราว 36.7 GW บทบาทในห่วงโซ่ AI ขยายตัวผ่านโครงการศูนย์พลังงานดาต้าเซ็นเตอร์ที่อยู่ระหว่างเจรจา 30 แห่ง ความร่วมมือ Paducah (ก๊าซสูงสุด 2 GW และแบตเตอรี่ 2.6 GW) การรีสตาร์ตโรงไฟฟ้านิวเคลียร์ Duane Arnold ร่วมกับ Google และดีลควบรวม Dominion Energy มูลค่า $67 พันล้านที่เจาะพื้นที่ Data Center Alley ในเวอร์จิเนียตอนเหนือ",
+               "headline":  "ข้อตกลงเซาท์แคโรไลนาและดีล XPLR หนุน NEE ทรงตัวใกล้เส้นค่าเฉลี่ยหลัก",
                "news":  [
-                            "เมื่อ 8 ธ.ค. 2026 NextEra และ Dominion บรรลุข้อตกลงกับหน่วยงานกำกับดูแลเซาท์แคโรไลนา เสนอผลประโยชน์ลูกค้า $499 ล้านจากเงินผู้ถือหุ้น เพื่อยกเลิกค่าธรรมเนียมนิวเคลียร์ V.C. Summer เร็วขึ้น โดยคาดว่าจะทราบคำตัดสินภายใน 29 ม.ค. 2027",
-                            "ปลายเดือน พ.ย. 2026 ผู้บริหารเข้าชี้แจงรอบสุดท้ายต่อหน่วยงานกำกับดูแลเวอร์จิเนียเรื่องดีลควบรวม $66.8 พันล้าน โดยยอมรับเงื่อนไขราว 50 จาก 57 ข้อ แต่คัดค้านข้อกำหนดเรื่องบอร์ดอิสระเสียงข้างมาก คาดตัดสินภายใน 11 ม.ค. 2027",
-                            "เมื่อ 4 ธ.ค. 2026 บริษัทลูก Florida Power \u0026 Light ปิดการเสนอขายหุ้นกู้มีหลักประกันมูลค่า $2.5 พันล้าน เพื่อระดมทุนขยายและปรับปรุงโครงข่ายไฟฟ้า",
-                            "เมื่อ 21 ต.ค. 2026 NextEra รายงานกำไรต่อหุ้นปรับปรุง Q3 2026 ที่ $1.24 (+9.7% YoY) บนรายได้ $8.09 พันล้าน ยืนยันเป้าทั้งปี $3.92–$4.02 และขยาย backlog ของ NEER เป็น 36.7 GW"
+                            "วันที่ 24 ธันวาคม 2026 Ares Management ตกลงซื้อกิจการ XPLR Infrastructure ด้วยเงินสด $11.00 ต่อหน่วย เพื่อล้างภาระเงินกู้แปลงสภาพ (convertible equity portfolio financings) ราว $3.3 พันล้าน โดย NextEra ยังถือหุ้น 30% ใน XPLR OpCo และ NEER ยังเป็นผู้บริหารพอร์ต พร้อมขายสินทรัพย์ราว $400 ล้านให้ NextEra คาดปิดดีล Q2 2027",
+                            "วันที่ 8 ธันวาคม 2026 NextEra และ Dominion Energy บรรลุข้อตกลงยุติข้อพิพาทในเซาท์แคโรไลนา (Docket No. 2026-186-EG) โดยให้สิทธิประโยชน์ลูกค้าจากฝั่งผู้ถือหุ้น $499 ล้าน ($494 ล้านเพื่อเร่งยกเลิกค่าธรรมเนียมนิวเคลียร์ V.C. Summer และเครดิตค่าก๊าซ $5 ล้าน) พร้อมนำแบรนด์ SCE\u0026G กลับมาใช้ คาดมีคำสั่งขั้นสุดท้ายภายใน 29 มกราคม 2027",
+                            "วันที่ 9 ธันวาคม 2026 นักวิเคราะห์ James Thalacker จาก BMO Capital Markets คงคำแนะนำ Outperform และปรับเพิ่มราคาเป้าหมาย NEE จาก $88 เป็น $92 โดยมองว่าความเสี่ยงด้านกฎระเบียบลดลงหลังข้อตกลงในเซาท์แคโรไลนา",
+                            "ในกระบวนการพิจารณาของ Virginia SCC เดือนพฤศจิกายน 2026 (หลังยื่นคำชี้แจงโต้แย้งเมื่อ 3 พฤศจิกายน) NextEra และ Dominion ยอมรับเงื่อนไข 101 จาก 117 ข้อ และยอมรับแบบมีแก้ไขอีก 13 ข้อเพื่อเสริมเกราะป้องกันทางการเงิน แต่ข้อเสนอให้บอร์ดมีกรรมการอิสระเสียงข้างมากยังเป็นประเด็นถกเถียงในการไต่สวนปลายเดือนพฤศจิกายน",
+                            "วันที่ 15 ธันวาคม 2026 NextEra จ่ายเงินปันผลประจำไตรมาส Q4 2026 ที่ $0.6232 ต่อหุ้น (ขึ้นเครื่องหมาย XD วันที่ 27 พฤศจิกายน 2026)"
                         ],
-               "opportunity":  "สำหรับนักลงทุนระยะยาวในโครงสร้างพื้นฐาน AI หุ้น NextEra โดดเด่นด้วยความสามารถพัฒนาโครงการระดับโครงข่ายจาก backlog พลังงานสะอาดและระบบกักเก็บ 36.7 GW และเป้าฮับดาต้าเซ็นเตอร์ 30 GW ภายในปี 2035 โมเดล Bring Your Own Generation ช่วยปลดล็อกคอขวดสายส่งให้กลุ่มไฮเปอร์สเกลโดยไม่ผลักภาระให้ผู้ใช้ไฟทั่วไป หากหน่วยงานรัฐเวอร์จิเนียและเซาท์แคโรไลนาอนุมัติดีลควบรวม Dominion Energy ในเดือน ม.ค. 2027 บริษัทจะได้ฐานลูกค้าในพื้นที่ Data Center Alley ของเวอร์จิเนียเสริมเป้าโต EPS 8%+ ต่อปี",
-               "opportunityCheck":  "คะแนนโอกาส AI บนหน้าเว็บถือว่าเหมาะสมโดยรวม สัดส่วนรายได้จาก AI โดยตรงยังต่ำเพราะ FPL คิดเป็น 67% ของรายได้ปี FY2025 ขณะที่การเติบโตของตลาดและสถานะการแข่งขันสะท้อน backlog 36.7 GW ของ NEER และเป้าดาต้าเซ็นเตอร์ 30 GW ภายในปี 2035 ได้ดี อย่างไรก็ตาม ควรปรับคะแนนด้าน optionality ขึ้นเล็กน้อย เพราะหากดีลควบรวม Dominion Energy มูลค่า $66.8 พันล้านผ่านอนุมัติในเดือน ม.ค. 2027 NextEra จะได้ฐานธุรกิจไฟฟ้าโดยตรงใน Data Center Alley ของเวอร์จิเนีย เสริมโครงการ BYOG และแผนเดินเครื่องโรงไฟฟ้านิวเคลียร์อีกครั้ง",
+               "opportunity":  "หากดีลควบรวม Dominion ได้รับอนุมัติจากรัฐเวอร์จิเนีย กลุ่มรัฐแคโรไลนา และหน่วยงานรัฐบาลกลางในช่วงครึ่งหลังปี 2027 NextEra จะขยายฐานสาธารณูปโภคเข้าสู่พื้นที่ Data Center Alley ในเวอร์จิเนียตอนเหนือโดยตรง เมื่อผนวกกับ backlog ~36.7 GW ของ NEER การขยายระบบกักเก็บพลังงานอย่างรวดเร็ว (2.4 GW ใน Q3 2026 เพียงไตรมาสเดียว) โครงการศูนย์พลังงานแบบเฉพาะกิจอย่าง Paducah และการรีสตาร์ตโรงไฟฟ้านิวเคลียร์ Duane Arnold บริษัทจะสามารถจัดหาไฟฟ้าเสถียรหลายเทคโนโลยีให้กลุ่ม hyperscalers ได้โดยไม่ผลักภาระค่าไฟให้ผู้ใช้ทั่วไป ขณะที่ดีล XPLR ช่วยปลดล็อกภาระ overhang ด้านการเงินเข้าสู่ปี 2027",
+               "opportunityCheck":  "คะแนนย่อยโอกาสทาง AI บนหน้าเว็บส่วนใหญ่ดูสมเหตุสมผลแล้ว สัดส่วนรายได้ AI ปัจจุบันยังต่ำจริงเพราะ FPL ครองรายได้รวมส่วนใหญ่ ส่วนคะแนนการเติบโตของตลาดและสถานะการแข่งขันสะท้อนขนาดธุรกิจที่แข็งแกร่งได้ดี อย่างไรก็ตาม ด้าน optionality ดูต่ำไปเล็กน้อยเมื่อเทียบกับความคืบหน้าปลายปี 2026 ทั้งข้อตกลงเซาท์แคโรไลนาที่ช่วยผลักดันดีล Dominion เข้าสู่ Data Center Alley, ท่อโครงการดาต้าเซ็นเตอร์ 30 แห่ง, โครงการ Paducah และดีลรีสตาร์ตนิวเคลียร์ Duane Arnold กับ Google ผมมองว่าควรขยับ optionality ขึ้นเล็กน้อย แต่ยังคงคะแนน exposure ระยะสั้นไว้แบบระมัดระวังจนกว่าโครงการและดีลควบรวมจะปิดจริง",
                "pros":  [
-                            "กำไรต่อหุ้นปรับปรุง Q3 2026 โต 9.7% YoY เป็น $1.24 (ประกาศ 21 ต.ค. 2026) พร้อมคงเป้าโต 8%+ ต่อปีถึงปี 2032",
-                            "NEER เพิ่มสัญญาใหม่ 3.7 GW ใน Q3 2026 ดัน backlog พลังงานสะอาดและแบตเตอรี่แตะ 36.7 GW รับดีมานด์ดาต้าเซ็นเตอร์",
-                            "ข้อตกลงในเซาท์แคโรไลนาเมื่อ 8 ธ.ค. 2026 ช่วยปลดล็อกด่านสำคัญสู่การปิดดีลควบรวม Dominion Energy มูลค่า $66.8 พันล้านในปี 2027",
-                            "มีโอกาสเติบโตระยะยาวจาก AI ด้วยเป้าฮับดาต้าเซ็นเตอร์ 30 GW ภายในปี 2035 และฐานลูกค้าในเวอร์จิเนียหากควบรวมสำเร็จ"
+                            "ดีล Ares ซื้อ XPLR เมื่อ 24 ธันวาคม ($11.00/หน่วย เงินสด) ช่วยล้างภาระเงินกู้แปลงสภาพราว $3.3 พันล้าน ขณะที่ NEER ยังบริหารสินทรัพย์และถือหุ้น 30%",
+                            "ข้อตกลงเซาท์แคโรไลนาเมื่อ 8 ธันวาคมช่วยลดความเสี่ยงด่านสำคัญของดีลควบรวม Dominion Energy มูลค่า $67 พันล้าน ก่อนคำสั่งที่คาดออกภายใน 29 มกราคม 2027",
+                            "กำไร adjusted EPS ไตรมาส Q3 2026 โต 9.7% YoY สู่ $1.24 หนุนด้วย backlog พลังงานหมุนเวียนและแบตเตอรี่ราว 36.7 GW และการเจรจาศูนย์พลังงานดาต้าเซ็นเตอร์ 30 แห่ง",
+                            "การจ่ายปันผล $0.6232/หุ้นเมื่อ 15 ธันวาคม และการปรับเป้าราคาโดย BMO เป็น $92 เมื่อ 9 ธันวาคม สะท้อนความเชื่อมั่นของนักลงทุนสถาบัน"
                         ],
                "risks":  [
-                             "ความเสี่ยงที่หน่วยงานกำกับดูแลเวอร์จิเนีย (11 ม.ค. 2027) หรือเซาท์แคโรไลนา (29 ม.ค. 2027) ไม่อนุมัติหรือเลื่อนดีลควบรวม",
-                             "ข้อตกลงชดเชยลูกค้าเพิ่มเติมจากเงินผู้ถือหุ้นที่อาจลดความคุ้มค่าของดีลควบรวมในระยะสั้น",
-                             "อัตราดอกเบี้ยที่ทรงตัวสูงนานกว่าคาด เพิ่มต้นทุนการเงินของโครงการลงทุนขนาดใหญ่",
-                             "ความล่าช้าในการขออนุญาตหรือเชื่อมต่อสายส่งในโครงการ backlog ขนาด 36.7 GW ของ NEER"
+                             "การถูกปฏิเสธ เลื่อน หรือโดนเงื่อนไขที่เข้มงวดขึ้นในดีลควบรวม Dominion Energy จากเวอร์จิเนีย นอร์ทแคโรไลนา เซาท์แคโรไลนา หรือหน่วยงานกลาง (FERC, NRC)",
+                             "ต้นทุนการดำเนินงานและภาระเงินสดจากเครดิตค่าไฟที่ผู้ถือหุ้นต้องรับผิดชอบ รวมถึงการลงทุนสร้างโครงการใน backlog ขนาด 36.7 GW",
+                             "ความอ่อนไหวต่ออัตราดอกเบี้ยซึ่งเป็นลักษณะปกติของหุ้นสาธารณูปโภคและผู้พัฒนาพลังงานหมุนเวียนระยะยาว",
+                             "ความต้องการใช้ไฟฟ้าดาต้าเซ็นเตอร์อาจแปลงเป็นสัญญาช้ากว่าความสนใจเบื้องต้น หรือโครงการก๊าซ แบตเตอรี่ และนิวเคลียร์อาจล่าช้ากว่าแผน"
                          ],
-               "summary":  "หุ้น NextEra Energy (NEE) ร่วง 2.92% ปิดที่ $82.43 เมื่อ 10 ธ.ค. 2026 หลุดกลุ่มเส้นค่าเฉลี่ยเคลื่อนที่ หลังตลาดรับข่าวต้นทุนการประนีประนอมในดีลควบรวม Dominion Energy มูลค่า $66.8 พันล้าน โดยเมื่อ 8 ธ.ค. บริษัทตกลงจ่ายผลประโยชน์ให้ลูกค้าเซาท์แคโรไลนา $499 ล้านจากเงินผู้ถือหุ้น ต่อจากการไต่สวนที่เข้มข้นในเวอร์จิเนียช่วงปลาย พ.ย. อย่างไรก็ดี ปัจจัยพื้นฐานยังแกร่งด้วยกำไรปรับปรุง Q3 2026 โต 9.7% เป็น $1.24 และ backlog พลังงานสะอาดแตะ 36.7 GW ทำให้ความได้เปรียบด้านพลังงานป้อน AI ระยะยาวยังไม่เปลี่ยน",
-               "technical":  "ภาพทางเทคนิคของ NEE พลิกเป็นขาลงเมื่อ 10 ธ.ค. 2026 โดยราคาร่วง 2.92% มาที่ $82.43 ด้วยปริมาณซื้อขาย 12.47 ล้านหุ้น สูงกว่าค่าเฉลี่ย 20 วันที่ 10.65 ล้านหุ้นราว 17% ยืนยันแรงขาย ราคาหลุดต่ำกว่ากลุ่ม EMA 50, 100 และ 200 (เส้นค่าเฉลี่ยเคลื่อนที่แบบถ่วงน้ำหนักระยะกลางถึงยาว) ที่เรียงตัวเชิงลบและกระจุกตัวแน่นที่ $84.00, $84.03 และ $84.29 ตามลำดับ อีกทั้งยังปิดต่ำกว่าขอบล่างของ Bollinger Band (กรอบความผันผวน 20 วัน) ที่ $82.57 สะท้อนแรงขายระยะสั้นที่ตึงตัว และอยู่โซนล่างของกรอบรอบ 52 สัปดาห์ ($74.41–$98.75) ด้านโมเมนตัม MACD (ตัวชี้วัดแนวโน้มและแรงส่ง) อยู่แดนบวกที่ 0.45 แต่ตัดลงต่ำกว่าเส้นสัญญาณ 0.82 ทำให้ฮิสโตแกรมติดลบ -0.38 ส่วน RSI 14 (ดัชนีวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป) ลดลงมาที่ 38.93 บ่งชี้แรงอ่อนตัวแต่ยังไม่ถึงเขต oversold แนวต้านแรกอยู่ที่ $84.00–$84.29 และเส้นกลาง Bollinger $85.20 ส่วนแนวรับอยู่ที่จุดต่ำสุดระหว่างวัน $82.28 และจุดต่ำสุดรอบ 52 สัปดาห์ที่ $74.41"
+               "summary":  "NextEra Energy (NYSE:NEE) ปิดตลาดวันที่ 24 ธันวาคม 2026 ที่ $83.95 (+0.5%) แกว่งตัวแคบใกล้เส้นค่าเฉลี่ยหลักท่ามกลางปริมาณซื้อขายช่วงก่อนวันหยุดที่เบาบาง ข่าวช่วงปลายปีช่วยหนุนมุมมองระยะยาว ทั้งข้อตกลงเซาท์แคโรไลนาเมื่อ 8 ธันวาคมที่ผลักดันดีลควบรวม Dominion Energy มูลค่า $67 พันล้าน, การปรับเพิ่มราคาเป้าหมายของ BMO เป็น $92 เมื่อ 9 ธันวาคม และดีล Ares ซื้อกิจการ XPLR Infrastructure เมื่อ 24 ธันวาคมที่ช่วยคลายแรงกดดันด้านการเงินของบริษัทในเครือ ในเชิงเทคนิคโมเมนตัมเริ่มทรงตัวแต่ยังเป็นกลาง โดยราคาอยู่ต่ำกว่า EMA 200 ($84.01) เพียง $0.06 ขณะที่การอนุมัติดีลควบรวมหลายรัฐยังเป็นตัวแปรสำคัญ",
+               "technical":  "ณ วันที่ 24 ธันวาคม 2026 (มีข้อมูลย้อนหลัง 501 วันทำการ) NEE ปิดที่ $83.95 (+0.5% กรอบวัน $83.50–$84.01) สะท้อนการแกว่งตัวสะสมกำลังในกรอบแคบ ด้านแนวโน้ม ราคาอยู่เหนือ EMA 50 ($83.26) และ EMA 100 ($83.60) แต่ยังต่ำกว่า EMA 200 ($84.01) เพียง $0.06 โดยเส้น EMA ทั้งสาม (เส้นค่าเฉลี่ยเคลื่อนที่แบบถ่วงน้ำหนักราคาล่าสุดมากกว่า) ยังเรียงตัวแบบขาลงอ่อน ๆ (50 ต่ำกว่า 100 ต่ำกว่า 200) แต่เกาะกลุ่มกันแคบเพียง $0.75 ด้านโมเมนตัม MACD 12/26/9 (ตัววัดการตัดกันของแนวโน้มและโมเมนตัม) อยู่ที่ -0.42 เหนือเส้น signal ที่ -0.48 เล็กน้อย ทำให้ histogram เป็นบวกที่ +0.05 บ่งชี้การเริ่มทรงตัวแม้ยังอยู่ต่ำกว่าศูนย์ ส่วน RSI 14 (ดัชนีโมเมนตัม 0–100 ต่ำกว่า 30 คือขายมากเกินไป สูงกว่า 70 คือซื้อมากเกินไป) อยู่ที่ 53.22 เป็นกลางชัดเจน ราคาอยู่เหนือเส้นกลาง Bollinger Bands 20/2 ($83.69) เล็กน้อย ภายในกรอบ $78.48–$88.89 และอยู่สูงกว่าระดับต่ำสุดของกรอบ 52 สัปดาห์ ($74.41–$98.75) ราว 39% ปริมาณซื้อขายอยู่ที่ 2.97 ล้านหุ้น หรือเพียง ~29% ของค่าเฉลี่ย 20 วัน (10.11 ล้านหุ้น) ตามบรรยากาศก่อนวันหยุด จึงยังไม่ยืนยันการเบรกเอาต์ แนวต้านหลักอยู่ที่ $84.01 และ $88.89 ส่วนแนวรับอยู่ที่ $83.26–$83.69 และ $78.48"
            },
     "sources":  [
                     {
-                        "date":  "2026-12-08",
-                        "publisher":  "Business Wire",
-                        "title":  "NextEra Energy and Dominion Energy reach South Carolina Agreement and Stipulation of Settlement to end V.C. Summer surcharge early and restore SCE\u0026G",
-                        "url":  "https://www.businesswire.com/news/home/20261207860155/en/NextEra-Energy-and-Dominion-Energy-reach-South-Carolina-Agreement-and-Stipulation-of-Settlement-to-end-V.C.-Summer-surcharge-early-and-restore-SCE-G"
+                        "date":  "2026-12-24",
+                        "publisher":  "XPLR Infrastructure Investor Relations",
+                        "title":  "XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash",
+                        "url":  "https://www.investor.xplrinfrastructure.com/news/news-details/2026/XPLR-Infrastructure-to-be-acquired-by-Ares-for-11.00-per-common-unit-in-cash/default.aspx"
                     },
                     {
-                        "date":  "",
-                        "publisher":  "Utility Dive",
-                        "title":  "Dominion and NextEra make final pitch on merger to Virginia regulators",
-                        "url":  "https://www.utilitydive.com/news/dominion-nextera-virginia-state-corporation-commission-merger-board/769395/"
-                    },
-                    {
-                        "date":  "2026-12-04",
-                        "publisher":  "Hunton Andrews Kurth",
-                        "title":  "Hunton Advises on Florida Power \u0026 Light Company\u0027s $2.5B First Mortgage Bonds Offering",
-                        "url":  "https://www.hunton.com/en/news/hunton-advises-on-florida-power-and-light-companys-2.5b-first-mortgage-bonds-offering.html"
-                    },
-                    {
-                        "date":  "2026-10-21",
+                        "date":  "2026-12-24",
                         "publisher":  "PR Newswire",
-                        "title":  "NextEra Energy third-quarter 2026 financial results available on company\u0027s website",
-                        "url":  "https://www.prnewswire.com/news-releases/nextera-energy-third-quarter-2026-financial-results-available-on-companys-website-302915390.html"
+                        "title":  "XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash",
+                        "url":  "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302337190.html"
                     },
                     {
-                        "date":  "2026-10-23",
-                        "publisher":  "NextEra Energy Newsroom",
-                        "title":  "MISO selects consortium of Ameren, GridLiance, Dairyland to deliver foundational energy grid project in Iowa",
-                        "url":  "https://newsroom.nexteraenergy.com/2026-10-23-MISO-selects-consortium-of-Ameren-GridLiance-Dairyland-to-deliver-foundational-energy-grid-project-in-Iowa"
+                        "date":  "2026-12-08",
+                        "publisher":  "NextEra Energy",
+                        "title":  "NextEra Energy and Dominion Energy announce South Carolina settlement agreement",
+                        "url":  "https://www.nexteraenergy.com/news/press-releases/2026/12-08-26.html"
                     },
                     {
-                        "date":  "",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "NextEra Energy, Inc. Form 10-K for the Fiscal Year Ended December 31, 2025",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/37634/000075330826000015/nee-20251231.htm"
+                        "date":  "2026-02-13",
+                        "publisher":  "U.S. SEC (Form 10-K)",
+                        "title":  "NextEra Energy, Inc. FY2025 Form 10-K",
+                        "url":  "https://www.sec.gov/ix?doc=/Archives/edgar/data/0000753308/000075330826000015/nee-20251231.htm"
                     }
                 ],
     "revenueMix":  {
@@ -754,23 +746,23 @@
                        "segments":  [
                                         {
                                             "ai":  "none",
-                                            "name":  "Florida Power \u0026 Light (Regulated Utility)",
-                                            "name_th":  "Florida Power \u0026 Light (ธุรกิจไฟฟ้าควบคุมอัตราค่าไฟ)",
+                                            "name":  "Florida Power \u0026 Light (FPL)",
+                                            "name_th":  "Florida Power \u0026 Light (FPL)",
                                             "pct":  67
                                         },
                                         {
                                             "ai":  "partly",
-                                            "name":  "NextEra Energy Resources (Renewables, Storage \u0026 Data-Center Deals)",
-                                            "name_th":  "NextEra Energy Resources (พลังงานสะอาด ระบบกักเก็บพลังงาน และดีลดาต้าเซ็นเตอร์)",
+                                            "name":  "NextEra Energy Resources (NEER)",
+                                            "name_th":  "NextEra Energy Resources (NEER)",
                                             "pct":  32
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "Corporate and Other",
-                                            "name_th":  "ธุรกิจส่วนกลางและอื่นๆ",
+                                            "name_th":  "อื่น ๆ และส่วนกลาง (Corporate and Other)",
                                             "pct":  1
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/37634/000075330826000015/nee-20251231.htm"
+                       "source":  "https://www.sec.gov/ix?doc=/Archives/edgar/data/0000753308/000075330826000015/nee-20251231.htm"
                    }
 }

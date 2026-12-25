@@ -6,32 +6,34 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
     "model":  "gemini-4-neon-high",
     "effort":  "high",
     "account":  "Antigravity (Google)",
-    "generatedAt":  "2026-12-11T05:42:12Z",
+    "generatedAt":  "2026-12-19T13:22:53Z",
     "costUsd":  null,
+    "durationSec":  146,
+    "tokens":  null,
     "stocks":  {
                    "AEHR":  {
                                 "m":  [
                                           11,
                                           11,
-                                          7,
-                                          7,
-                                          6
+                                          6,
+                                          5,
+                                          5
                                       ],
                                 "o":  [
                                           14,
                                           16,
-                                          12,
                                           11,
-                                          14
+                                          10,
+                                          12
                                       ],
-                                "why_en":  "Niche burn-in IP lacks scale, margin durability, and customer diversification, though surging hyperscaler AI processor orders create meaningful—yet concentrated—AI upside.",
-                                "why_th":  "เทคโนโลยีทดสอบเฉพาะทางยังขาดขนาด ความสม่ำเสมอของกำไร และการกระจายฐานลูกค้า แต่คำสั่งซื้อชิป AI จากไฮเปอร์สเกลเลอร์ที่พุ่งสูงสร้างโอกาสเติบโตอย่างมีนัยสำคัญแม้ยังกระจุกตัว"
+                                "why_en":  "Niche burn-in technology faces tiny scale, concentrated customers, and unproven margins, though rapid hyperscaler AI processor orders create emerging growth opportunity.",
+                                "why_th":  "เทคโนโลยีทดสอบเบิร์นอินเฉพาะทางยังมีขนาดเล็ก พึ่งพาลูกค้าน้อยราย และอัตรากำไรยังไม่พิสูจน์ แต่คำสั่งซื้อชิป AI จากไฮเปอร์สเกลเลอร์ที่โตเร็วสร้างโอกาสใหม่"
                             },
                    "AMAT":  {
                                 "m":  [
                                           16,
                                           17,
-                                          14,
+                                          13,
                                           18,
                                           17
                                       ],
@@ -42,8 +44,8 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                           15,
                                           15
                                       ],
-                                "why_en":  "Unmatched wafer-fab breadth, global scale, and sticky services create a durable moat, while broad mature-node exposure modestly dilutes strong GAA and packaging AI tailwinds.",
-                                "why_th":  "พอร์ตเครื่องจักรผลิตชิปที่ครอบคลุมที่สุด ขนาดธุรกิจระดับโลก และบริการที่เปลี่ยนยากสร้างความได้เปรียบที่ยั่งยืน แต่สัดส่วนชิปรุ่นเก่าช่วยลดทอนแรงส่งจาก AI ลงบ้าง"
+                                "why_en":  "Broad wafer-fab portfolio, massive installed base, and steady 30% margins anchor a wide moat, while GAA, backside power, and packaging drive solid AI upside.",
+                                "why_th":  "พอร์ตเครื่องจักรผลิตเวเฟอร์ที่ครบวงจร ฐานติดตั้งขนาดใหญ่ และอัตรากำไรราว 30% อย่างสม่ำเสมอสร้างป้อมปราการแข็งแกร่ง ขณะที่ GAA ระบบจ่ายไฟด้านหลัง และแพ็กเกจจิ้งหนุนการเติบโตจาก AI"
                             },
                    "ASML":  {
                                 "m":  [
@@ -54,122 +56,122 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                           18
                                       ],
                                 "o":  [
-                                          16,
+                                          15,
                                           16,
                                           20,
                                           20,
                                           14
                                       ],
-                                "why_en":  "An unassailable EUV lithography monopoly delivers an unmatched moat and makes ASML the ultimate physical bottleneck for leading-edge AI logic and HBM build-outs.",
-                                "why_th":  "การผูกขาดเครื่องพิมพ์วงจร EUV อย่างสมบูรณ์สร้างปราการธุรกิจที่ไร้คู่แข่ง และทำให้ ASML เป็นคอขวดสำคัญที่สุดของการผลิตชิป AI ขั้นสูงและหน่วยความจำ HBM"
+                                "why_en":  "An unassailable EUV and High-NA lithography monopoly with unmatched ecosystem and scale makes ASML the ultimate leading-edge AI bottleneck despite mature DUV exposure.",
+                                "why_th":  "การผูกขาดเครื่องลิโทกราฟี EUV และ High-NA พร้อมระบบนิเวศและขนาดที่ไร้คู่แข่ง ทำให้ ASML เป็นคอขวดสำคัญที่สุดของชิป AI ขั้นสูง แม้ยังมีสัดส่วน DUV รุ่นเก่าอยู่บ้าง"
                             },
                    "ENTG":  {
                                 "m":  [
-                                          15,
-                                          17,
-                                          11,
                                           14,
+                                          16,
+                                          10,
+                                          13,
                                           13
                                       ],
                                 "o":  [
-                                          12,
-                                          14,
+                                          11,
+                                          13,
                                           15,
                                           14,
                                           13
                                       ],
-                                "why_en":  "Qualified specialty materials and filtration create sticky, recurring fab revenues despite moderate margins, with steady AI upside as advanced nodes double materials content per wafer.",
-                                "why_th":  "เคมีภัณฑ์เฉพาะทางและระบบกรองที่ผ่านการรับรองสร้างรายได้ประจำที่ลูกค้าเปลี่ยนยากแม้กำไรอยู่ในระดับปานกลาง และได้อานิสงส์ต่อเนื่องจากชิป AI ที่ใช้วัสดุต่อเวเฟอร์เพิ่มขึ้นเท่าตัว"
+                                "why_en":  "Qualified ultra-pure materials and filters create high switching costs and recovering margins, while rising AI node complexity offers steady but wafer-volume-moderated opportunity.",
+                                "why_th":  "วัสดุและตัวกรองความบริสุทธิ์สูงที่ผ่านการรับรองสร้างต้นทุนการเปลี่ยนเจ้าที่สูงและอัตรากำไรที่ฟื้นตัว ขณะที่ความซับซ้อนของโหนด AI ให้โอกาสเติบโตมั่นคงแต่ยังอิงปริมาณเวเฟอร์โดยรวม"
                             },
                    "KLAC":  {
                                 "m":  [
                                           18,
                                           18,
-                                          14,
-                                          17,
+                                          13,
+                                          16,
                                           19
                                       ],
                                 "o":  [
-                                          14,
+                                          13,
                                           15,
                                           18,
                                           17,
                                           14
                                       ],
-                                "why_en":  "Dominant process-control share and industry-leading 40%+ operating margins underpin an elite moat, with strong AI tailwinds as shrinking nodes and chiplets raise inspection intensity.",
-                                "why_th":  "ส่วนแบ่งตลาดระบบตรวจสอบชั้นนำและอัตรากำไรจากการดำเนินงานกว่า 40% สร้างปราการธุรกิจระดับแนวหน้า พร้อมโอกาส AI ที่แข็งแกร่งเมื่อชิปขนาดเล็กลงและซับซ้อนขึ้นต้องตรวจสอบมากขึ้น"
+                                "why_en":  "Dominant process-control share and exceptional 40%+ operating margins create an elite moat, as angstrom-node yields and advanced packaging make KLA an indispensable AI bottleneck.",
+                                "why_th":  "ส่วนแบ่งตลาดระบบควบคุมกระบวนการผลิตที่เหนือกว่าและอัตรากำไรจากการดำเนินงานเกิน 40% สร้างป้อมปราการระดับท็อป โดยความยากของการคุมยีลด์โหนดขั้นสูงและแพ็กเกจจิ้งทำให้ KLA เป็นคอขวดสำคัญของ AI"
                             },
                    "LRCX":  {
                                 "m":  [
                                           17,
                                           17,
-                                          13,
-                                          16,
-                                          16
+                                          12,
+                                          17,
+                                          17
                                       ],
                                 "o":  [
+                                          14,
                                           15,
-                                          16,
                                           17,
                                           16,
                                           15
                                       ],
-                                "why_en":  "Etch and deposition leadership with high switching costs builds a strong moat despite memory cyclicality, while surging HBM stacking and GAA demand drive major AI growth.",
-                                "why_th":  "ความเป็นผู้นำด้านการกัดและเคลือบผิวชิปที่มีต้นทุนการเปลี่ยนสูงสร้างปราการแข็งแกร่งแม้ผันผวนตามวัฏจักรหน่วยความจำ โดยได้แรงหนุน AI สูงจากการซ้อนชั้น HBM และทรานซิสเตอร์ GAA"
+                                "why_en":  "Leadership in etch and deposition with high service lock-in and 37% margins builds a strong moat, amplified by surging HBM, GAA, and 3D packaging demand.",
+                                "why_th":  "ความเป็นผู้นำด้านการกัดและเคลือบผิวพร้อมรายได้บริการที่ผูกแน่นและอัตรากำไร 37% สร้างป้อมปราการแข็งแกร่ง และได้แรงหนุนเต็มที่จากความต้องการ HBM, GAA และแพ็กเกจจิ้งสามมิติ"
                             },
                    "MKSI":  {
                                 "m":  [
-                                          14,
-                                          14,
-                                          10,
                                           13,
-                                          12
+                                          14,
+                                          9,
+                                          12,
+                                          11
                                       ],
                                 "o":  [
-                                          12,
-                                          14,
-                                          14,
-                                          12,
-                                          13
+                                          11,
+                                          13,
+                                          13,
+                                          11,
+                                          12
                                       ],
-                                "why_en":  "Design-in subsystems and packaging chemistries support a solid but cyclical tier-two moat, while 30% industrial exposure tempers strong AI substrate and semiconductor demand.",
-                                "why_th":  "ระบบย่อยในเครื่องผลิตชิปและเคมีภัณฑ์บรรจุภัณฑ์สร้างความได้เปรียบระดับกลางที่ยังผันผวนตามวัฏจักร โดยสัดส่วนธุรกิจอุตสาหกรรมราว 30% ลดทอนแรงหนุนจากความต้องการซับสเตรต AI"
+                                "why_en":  "Designed-in fab subsystems and packaging chemistry provide solid stickiness, but cyclical margins, industrial dilution, and upstream OEM pricing pressure cap both moat and AI upside.",
+                                "why_th":  "ระบบย่อยในเครื่องจักรผลิตชิปและเคมีภัณฑ์แพ็กเกจจิ้งสร้างความเหนียวแน่นได้ดี แต่อัตรากำไรที่ผันผวน สัดส่วนอุตสาหกรรมทั่วไป และอำนาจต่อรองของลูกค้า OEM จำกัดทั้งป้อมปราการและโอกาสจาก AI"
                             },
                    "ONTO":  {
                                 "m":  [
-                                          15,
-                                          15,
-                                          11,
-                                          12,
-                                          14
+                                          13,
+                                          13,
+                                          9,
+                                          10,
+                                          12
                                       ],
                                 "o":  [
-                                          16,
-                                          17,
                                           15,
+                                          17,
                                           14,
-                                          15
+                                          13,
+                                          13
                                       ],
-                                "why_en":  "Specialized packaging inspection and metrology give a solid niche moat despite smaller scale than KLA, while surging CoWoS and HBM adoption drives high AI opportunity.",
-                                "why_th":  "ระบบตรวจสอบและวัดผลสำหรับบรรจุภัณฑ์ขั้นสูงสร้างปราการเฉพาะทางที่แข็งแกร่งแม้ขนาดเล็กกว่า KLA ขณะที่การขยายตัวของ CoWoS และ HBM หนุนโอกาสเติบโตจาก AI สูง"
+                                "why_en":  "Strong Dragonfly inspection positioning gives high direct exposure to fast-growing CoWoS and HBM4 packaging, though smaller scale and fierce KLA and Camtek rivalry limit moat.",
+                                "why_th":  "จุดแข็งของระบบตรวจสอบ Dragonfly เปิดรับการเติบโตเร็วของแพ็กเกจจิ้ง CoWoS และ HBM4 โดยตรง แต่ขนาดธุรกิจที่เล็กกว่าและการแข่งขันดุเดือดจาก KLA และ Camtek จำกัดความแข็งแกร่งของป้อมปราการ"
                             },
                    "TER":  {
                                "m":  [
                                          15,
                                          16,
                                          13,
-                                         14,
-                                         15
+                                         13,
+                                         13
                                      ],
                                "o":  [
                                          16,
                                          16,
-                                         15,
+                                         13,
                                          14,
-                                         15
+                                         14
                                      ],
-                               "why_en":  "Its ATE duopoly and sticky test software underpin a strong moat, while \u003e60% AI compute, HBM, and networking test exposure drives compelling growth despite robotics drag.",
-                               "why_th":  "ตลาดเครื่องทดสอบชิปแบบกึ่งผูกขาดสองรายและซอฟต์แวร์ที่เปลี่ยนยากสร้างปราการแข็งแกร่ง ขณะที่รายได้กลุ่มทดสอบชิป AI และ HBM กว่า 60% หนุนการเติบโตเด่นแม้ธุรกิจหุ่นยนต์ยังฉุดรั้ง"
+                               "why_en":  "ATE duopoly status and sticky test software underpin a solid moat, while booming AI and HBM test intensity drives growth despite trailing Advantest and robotics drag.",
+                               "why_th":  "สถานะผู้เล่นหลักหนึ่งในสองรายของตลาดเครื่องทดสอบชิปและซอฟต์แวร์ทดสอบที่เปลี่ยนยากสร้างป้อมปราการที่มั่นคง ขณะที่ความเข้มข้นการทดสอบชิป AI และ HBM หนุนการเติบโต แม้ตามหลัง Advantest และถูกถ่วงด้วยธุรกิจหุ่นยนต์"
                            }
                }
 },
@@ -354,98 +356,100 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
     "model":  "gpt-6.2-sol",
     "effort":  "high",
     "account":  "Codex (ChatGPT)",
-    "generatedAt":  "2026-12-11T05:42:10Z",
+    "generatedAt":  "2026-12-19T13:22:22Z",
     "costUsd":  null,
+    "durationSec":  108,
+    "tokens":  167128,
     "stocks":  {
                    "AEHR":  {
                                 "m":  [
-                                          13,
+                                          14,
                                           12,
-                                          7,
+                                          5,
                                           6,
                                           5
                                       ],
                                 "o":  [
+                                          15,
                                           17,
-                                          16,
-                                          12,
-                                          10,
+                                          13,
+                                          11,
                                           14
                                       ],
-                                "why_en":  "Specialized burn-in tools help Aehr retain customers, though concentrated sales weaken durability, and rising AI processor shipments are already driving substantial demand. [FY2027 results](https://www.aehr.com/2026/11/aehr-test-systems-reports-record-first-quarter-fiscal-2027-revenue-of-33-0-million-raises-full-year-revenue-outlook-to-150-million-triple-fiscal-2026-revenue/)",
-                                "why_th":  "เครื่องทดสอบเบิร์นอินเฉพาะทางช่วยให้ Aehr รักษาฐานลูกค้าไว้ได้ แม้รายได้ที่กระจุกตัวจะทำให้ความได้เปรียบไม่มั่นคงนัก ขณะที่การผลิตชิป AI ที่เพิ่มขึ้นกำลังหนุนความต้องการเครื่องทดสอบอย่างมาก"
+                                "why_en":  "Aehr’s specialized wafer and package burn-in tools are winning AI accelerator orders, and reliance on a few customers limits its moat. [Earnings release](https://www.sec.gov/Archives/edgar/data/1040470/000165495426009385/aehr_ex991.htm) [Quarterly filing](https://www.sec.gov/Archives/edgar/data/1040470/000165495426009601/aehr_10q.htm)",
+                                "why_th":  "เครื่องทดสอบความทนทานเฉพาะทางทั้งระดับเวเฟอร์และแพ็กเกจของ Aehr ได้รับคำสั่งซื้อสำหรับชิปเร่งความเร็ว AI และการพึ่งพาลูกค้าเพียงไม่กี่รายจำกัดความได้เปรียบระยะยาว"
                             },
                    "AMAT":  {
                                 "m":  [
+                                          18,
                                           17,
-                                          16,
-                                          13,
+                                          12,
                                           19,
                                           17
                                       ],
                                 "o":  [
-                                          12,
+                                          13,
                                           17,
-                                          17,
-                                          14,
+                                          18,
+                                          15,
                                           16
                                       ],
-                                "why_en":  "A broad tool portfolio and large service base reinforce Applied’s fab relationships, while advanced logic, HBM and chip bonding give it several ways to benefit from AI spending. [FY2026 results](https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026)",
-                                "why_th":  "เครื่องจักรที่หลากหลายและฐานเครื่องที่ให้บริการขนาดใหญ่ช่วยให้ Applied รักษาความสัมพันธ์กับโรงงานชิป ส่วนชิปตรรกะขั้นสูง หน่วยความจำ HBM และเทคโนโลยีเชื่อมชิปเปิดทางให้บริษัทได้ประโยชน์จากการลงทุนด้าน AI หลายด้าน"
+                                "why_en":  "Applied’s broad tool portfolio and installed base sustain service revenue, and AI investment lifts demand for advanced logic, memory and packaging tools. [Earnings remarks](https://ir.appliedmaterials.com/static-files/14fd85ae-ff29-4756-879c-c899da301ae6#page=6)",
+                                "why_th":  "เครื่องจักรที่หลากหลายและฐานเครื่องที่ติดตั้งแล้วช่วยให้ Applied มีรายได้จากบริการต่อเนื่อง และการลงทุนด้าน AI เพิ่มความต้องการเครื่องจักรสำหรับชิปลอจิกขั้นสูง หน่วยความจำ และการทำแพ็กเกจชิป"
                             },
                    "ASML":  {
                                 "m":  [
                                           20,
                                           19,
-                                          17,
+                                          15,
                                           19,
-                                          19
+                                          18
                                       ],
                                 "o":  [
                                           13,
-                                          17,
+                                          18,
                                           20,
                                           20,
                                           14
                                       ],
-                                "why_en":  "ASML’s EUV monopoly and specialized supplier network are exceptionally hard to replicate, and AI capacity expansion increases demand for its lithography systems in advanced logic and memory. [Annual report](https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm)",
-                                "why_th":  "ความเป็นผู้ผลิตเครื่อง EUV รายเดียวและเครือข่ายซัพพลายเออร์เฉพาะทางของ ASML ทำให้คู่แข่งตามได้ยากมาก ขณะที่การเพิ่มกำลังผลิตชิป AI หนุนความต้องการเครื่องลิโทกราฟีสำหรับชิปตรรกะและหน่วยความจำขั้นสูง"
+                                "why_en":  "ASML’s EUV monopoly is exceptionally hard to replicate, and AI investment increases demand for lithography capacity in advanced logic and memory. [EUV systems](https://www.asml.com/en/en/products/euv-lithography-systems) [Quarterly results](https://www.investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026)",
+                                "why_th":  "ASML เป็นผู้ผลิตเครื่อง EUV เพียงรายเดียวและเทคโนโลยีนี้เลียนแบบได้ยากมาก โดยการลงทุนด้าน AI เพิ่มความต้องการกำลังการผลิตในขั้นตอนสร้างลายวงจรสำหรับชิปลอจิกและหน่วยความจำขั้นสูง"
                             },
                    "ENTG":  {
                                 "m":  [
                                           14,
-                                          17,
-                                          8,
+                                          16,
+                                          7,
                                           13,
                                           11
                                       ],
                                 "o":  [
-                                          9,
+                                          10,
                                           15,
                                           14,
-                                          13,
-                                          12
+                                          12,
+                                          13
                                       ],
-                                "why_en":  "Fab qualification makes Entegris materials and filters costly to replace, while advanced AI chip production raises purity requirements and drives consumables demand. [Capital markets day](https://investor.entegris.com/news/news-details/2026/Entegris-Details-Growth-Strategy-and-Long-Term-Financial-Model-at-2026-Capital-Markets-Day/default.aspx)",
-                                "why_th":  "โรงงานชิปต้องทดสอบและรับรองวัสดุและตัวกรองใหม่ก่อนเปลี่ยนจาก Entegris จึงมีต้นทุนในการเปลี่ยนสูง ขณะที่การผลิตชิป AI ขั้นสูงต้องการความบริสุทธิ์มากขึ้นและเพิ่มความต้องการวัสดุสิ้นเปลือง"
+                                "why_en":  "Requalifying materials makes supplier changes costly, and growth in advanced logic, HBM and AI packaging raises demand for Entegris’s consumables. [Capacity announcement](https://investor.entegris.com/news/news-details/2026/Entegris-Announces-Major-Expansion-of-CMP-Pad-Manufacturing-Capacity-in-the-U-S--and-Taiwan/default.aspx)",
+                                "why_th":  "การเปลี่ยนซัพพลายเออร์ต้องทดสอบและรับรองวัสดุใหม่จึงมีต้นทุนสูง และการเติบโตของชิปลอจิกขั้นสูง หน่วยความจำ HBM และแพ็กเกจชิป AI เพิ่มความต้องการวัสดุสิ้นเปลืองของ Entegris"
                             },
                    "KLAC":  {
                                 "m":  [
                                           19,
                                           18,
                                           12,
-                                          17,
+                                          18,
                                           19
                                       ],
                                 "o":  [
                                           13,
                                           17,
+                                          19,
                                           18,
-                                          17,
-                                          15
+                                          14
                                       ],
-                                "why_en":  "KLA’s inspection leadership and established yield-control workflows make its tools hard to replace, while larger AI dies and complex packages require more defect detection. [FY2027 results](https://ir.kla.com/news-events/press-releases/detail/523/kla-corporation-reports-fiscal-2027-first-quarter-results)",
-                                "why_th":  "ความเป็นผู้นำด้านการตรวจสอบและการที่เครื่องมือ KLA ฝังอยู่ในกระบวนการควบคุมอัตราผลิตชิปดีทำให้เปลี่ยนยาก ขณะที่ชิป AI ขนาดใหญ่ขึ้นและแพ็กเกจที่ซับซ้อนขึ้นต้องตรวจหาข้อบกพร่องมากขึ้น"
+                                "why_en":  "KLA’s inspection leadership and tools embedded in fab workflows support high margins, and increasingly complex AI chips and packages require more process control. [Annual report](https://ir.kla.com/sec-filings/annual-reports/content/0001193125-26-397978/0001193125-26-397978.pdf#page=3)",
+                                "why_th":  "ความเป็นผู้นำด้านการตรวจสอบและเครื่องมือที่ฝังอยู่ในกระบวนการผลิตของโรงงานช่วยให้ KLA รักษาอัตรากำไรสูง และชิป AI กับแพ็กเกจที่ซับซ้อนขึ้นก็ต้องอาศัยการควบคุมกระบวนการมากขึ้น"
                             },
                    "LRCX":  {
                                 "m":  [
@@ -453,35 +457,35 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                           17,
                                           11,
                                           18,
-                                          18
+                                          17
                                       ],
                                 "o":  [
-                                          13,
+                                          14,
                                           18,
-                                          17,
+                                          18,
                                           16,
-                                          15
+                                          16
                                       ],
-                                "why_en":  "Lam’s etch and deposition expertise and large installed base are hard to replicate, while HBM and advanced logic increase demand for its most specialized tools. [Annual report](https://www.sec.gov/Archives/edgar/data/707549/000114036126037568/ef20082688_ars.pdf)",
-                                "why_th":  "ความเชี่ยวชาญด้านการกัดและเคลือบฟิล์มบาง รวมถึงฐานเครื่องที่ติดตั้งจำนวนมากของ Lam ทำให้คู่แข่งตามได้ยาก ขณะที่ HBM และชิปตรรกะขั้นสูงเพิ่มความต้องการเครื่องมือเฉพาะทางของบริษัท"
+                                "why_en":  "Lam’s etch and deposition expertise and large installed base reinforce its position, and HBM and advanced logic drive demand for its tools. [Annual report](https://www.sec.gov/Archives/edgar/data/707549/000114036126037568/ef20082688_ars.pdf#page=4)",
+                                "why_th":  "ความเชี่ยวชาญด้านการกัดลายและการเคลือบชั้นวัสดุ รวมถึงฐานเครื่องจักรที่ติดตั้งไว้จำนวนมาก ช่วยเสริมความได้เปรียบของ Lam และการผลิต HBM กับชิปลอจิกขั้นสูงก็เพิ่มความต้องการเครื่องจักรของบริษัท"
                             },
                    "MKSI":  {
                                 "m":  [
                                           14,
                                           15,
                                           8,
-                                          12,
-                                          9
+                                          13,
+                                          10
                                       ],
                                 "o":  [
                                           11,
                                           16,
                                           14,
-                                          11,
-                                          13
+                                          12,
+                                          14
                                       ],
-                                "why_en":  "Designing MKS subsystems into fab tools makes replacement costly, and AI infrastructure is increasing demand for its packaging chemistry and advanced circuit board equipment. [Q3 results](https://investor.mks.com/news-releases/news-release-details/mks-inc-reports-third-quarter-2026-financial-results)",
-                                "why_th":  "ระบบย่อยของ MKS ถูกออกแบบให้เป็นส่วนหนึ่งของเครื่องจักรผลิตชิปจึงเปลี่ยนได้ยาก ขณะที่การลงทุนในโครงสร้างพื้นฐาน AI เพิ่มความต้องการเคมีภัณฑ์สำหรับงานแพ็กเกจและเครื่องจักรผลิตแผงวงจรขั้นสูง"
+                                "why_en":  "Subsystems designed into fab tools are costly to replace, and MKS gains from AI-driven demand for advanced packaging and substrate processing. [Quarterly results](https://investor.mks.com/node/24536/pdf#page=1)",
+                                "why_th":  "ระบบย่อยที่ออกแบบให้เป็นส่วนหนึ่งของเครื่องจักรผลิตชิปมีต้นทุนสูงในการเปลี่ยน และ MKS ได้ประโยชน์จากความต้องการเทคโนโลยีแพ็กเกจขั้นสูงและการผลิตแผ่นฐานรองชิปที่เพิ่มขึ้นตามการเติบโตของ AI"
                             },
                    "ONTO":  {
                                 "m":  [
@@ -489,17 +493,17 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                           14,
                                           8,
                                           11,
-                                          13
+                                          11
                                       ],
                                 "o":  [
-                                          16,
-                                          17,
                                           15,
-                                          12,
+                                          18,
+                                          16,
+                                          14,
                                           15
                                       ],
-                                "why_en":  "Specialized inspection and metrology tools are embedded in customer workflows, and AI chip stacking is driving demand for Onto’s advanced packaging tools. [Annual report](https://www.sec.gov/Archives/edgar/data/704532/000119312526143707/onto_annualreport_2026.pdf)",
-                                "why_th":  "เครื่องมือตรวจสอบและวัดขนาดเฉพาะทางของ Onto เป็นส่วนหนึ่งของกระบวนการผลิตของลูกค้า ขณะที่การซ้อนชิป AI เพิ่มความต้องการเครื่องมือสำหรับงานแพ็กเกจขั้นสูงของบริษัท"
+                                "why_en":  "Onto’s specialized inspection and metrology tools help customers improve yields, and AI accelerator and HBM production drive demand for advanced packaging inspection. [Quarterly results](https://investors.ontoinnovation.com/news/news-details/2026/Onto-Innovation-Reports-2026-Third-Quarter-Results/default.aspx)",
+                                "why_th":  "เครื่องมือตรวจสอบและวัดขนาดเฉพาะทางของ Onto ช่วยให้ลูกค้าลดของเสียในการผลิต และการผลิตชิปเร่งความเร็ว AI กับหน่วยความจำ HBM เพิ่มความต้องการตรวจสอบแพ็กเกจชิปขั้นสูง"
                             },
                    "TER":  {
                                "m":  [
@@ -507,17 +511,17 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                          17,
                                          12,
                                          15,
-                                         14
+                                         13
                                      ],
                                "o":  [
-                                         16,
+                                         17,
                                          18,
-                                         15,
-                                         13,
-                                         16
+                                         16,
+                                         14,
+                                         15
                                      ],
-                               "why_en":  "Validated test programs and installed testers make switching costly, while AI compute and memory drive demand and optical interconnects open another testing market. [Q3 filing](https://investors.teradyne.com/sec-filings/all-sec-filings/content/0001193125-26-441091/ter-20260927.htm)",
-                               "why_th":  "โปรแกรมทดสอบที่ผ่านการรับรองและเครื่องทดสอบที่ติดตั้งอยู่แล้วทำให้เปลี่ยนผู้ขายได้ยาก ขณะที่ชิปประมวลผล AI และหน่วยความจำหนุนความต้องการ และการเชื่อมต่อด้วยแสงเปิดตลาดทดสอบเพิ่มอีกทาง"
+                               "why_en":  "Teradyne’s installed testers and customer-specific test programs raise switching costs, and AI accelerators and HBM drive demand for more complex testing. [Annual filing](https://investors.teradyne.com/sec-filings/all-sec-filings/content/0001193125-26-059002/0001193125-26-059002.pdf) [Quarterly results](https://investors.teradyne.com/news-events/press-releases/detail/455/teradyne-reports-third-quarter-2026-results)",
+                               "why_th":  "เครื่องทดสอบที่ติดตั้งแล้วและโปรแกรมทดสอบที่ปรับเฉพาะลูกค้าแต่ละรายทำให้การเปลี่ยนผู้ให้บริการมีต้นทุนสูง และชิปเร่งความเร็ว AI กับหน่วยความจำ HBM เพิ่มความต้องการการทดสอบที่ซับซ้อนขึ้น"
                            }
                }
 },
@@ -528,16 +532,18 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
     "model":  "gemini-4-neon-high",
     "effort":  "high",
     "account":  "Antigravity (Google)",
-    "generatedAt":  "2026-12-11T03:47:04Z",
+    "generatedAt":  "2026-12-19T13:34:38Z",
     "costUsd":  null,
+    "durationSec":  122,
+    "tokens":  null,
     "stocks":  {
                    "ANT":  {
                                "m":  [
                                          16,
+                                         11,
                                          13,
-                                         15,
-                                         14,
-                                         10
+                                         13,
+                                         7
                                      ],
                                "o":  [
                                          20,
@@ -546,62 +552,62 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                          12,
                                          16
                                      ],
-                               "why_en":  "Frontier Claude models and enterprise coding leadership drive exceptional pure-play AI opportunity, while multi-model switching and an unproven profit track record cap moat durability.",
-                               "why_th":  "โมเดล Claude ระดับแนวหน้าและความเป็นผู้นำด้านโค้ดดิ้งองค์กรสร้างโอกาสเติบโตจาก AI อย่างโดดเด่น แต่การสลับใช้หลายโมเดลได้ง่ายและประวัติกำไรที่ยังพิสูจน์ไม่นานจำกัดความแข็งแกร่งของคูเมือง"
+                               "why_en":  "Frontier Claude models and coding dominance drive exceptional pure-play AI opportunity, but unproven profitability, reliance on external compute, and intense lab rivalry limit moat durability.",
+                               "why_th":  "โมเดล Claude ระดับแนวหน้าและการครองตลาดโค้ดดิ้งสร้างโอกาส AI เต็มรูปแบบที่โดดเด่น แต่ความสามารถทำกำไรที่ยังไม่พิสูจน์ การพึ่งพาคอมพิวต์ภายนอก และการแข่งขันดุเดือดจำกัดความยั่งยืนของคูเมือง"
                            },
                    "BABA":  {
                                 "m":  [
                                           13,
-                                          14,
+                                          13,
                                           16,
                                           16,
-                                          11
+                                          13
                                       ],
                                 "o":  [
                                           11,
                                           15,
                                           15,
                                           10,
-                                          14
+                                          13
                                       ],
-                                "why_en":  "China\u0027s largest cloud and commerce ecosystem support a solid moat and Qwen-led AI upside, though intense domestic competition and mostly non-AI revenue restrain margins and exposure.",
-                                "why_th":  "ระบบนิเวศอีคอมเมิร์ซและคลาวด์อันดับหนึ่งของจีนหนุนคูเมืองและโอกาสจากโมเดล Qwen แต่การแข่งขันในประเทศที่รุนแรงและรายได้ส่วนใหญ่ที่ไม่ใช่ AI กดดันมาร์จิ้นและสัดส่วนรายได้ AI"
+                                "why_en":  "China’s leading commerce and cloud scale builds a solid moat, while fast-growing Qwen and AI cloud provide strong regional upside despite margin pressure and modest AI share.",
+                                "why_th":  "ความได้เปรียบด้านขนาดจากอีคอมเมิร์ซและคลาวด์อันดับหนึ่งในจีนสร้างคูเมืองที่แข็งแกร่ง ขณะที่ Qwen และคลาวด์ AI ที่เติบโตเร็วหนุนโอกาสในภูมิภาค แม้กำไรถูกกดดันและสัดส่วนรายได้ AI ยังไม่สูง"
                             },
                    "BIDU":  {
                                 "m":  [
-                                          12,
-                                          10,
-                                          10,
-                                          10,
+                                          11,
+                                          8,
+                                          9,
+                                          9,
                                           8
                                       ],
                                 "o":  [
-                                          13,
-                                          14,
                                           11,
-                                          8,
-                                          14
+                                          14,
+                                          10,
+                                          7,
+                                          13
                                       ],
-                                "why_en":  "Strong China AI cloud and Apollo Go robotaxi optionality lift AI opportunity, but eroding search margins and fierce ERNIE rivalry against Qwen and DeepSeek weigh on its moat.",
-                                "why_th":  "AI คลาวด์จีนและโอกาสเติบโตจากโรโบแท็กซี่ Apollo Go ช่วยหนุนศักยภาพ AI แต่กำไรธุรกิจเสิร์ชที่ถดถอยและการแข่งขันรุนแรงของ ERNIE กับ Qwen และ DeepSeek กดดันคูเมืองธุรกิจ"
+                                "why_en":  "Eroding search share and falling profits weaken Baidu’s moat, while growing AI cloud and Apollo Go robotaxis offer moderate upside against fierce competition from Qwen and DeepSeek.",
+                                "why_th":  "ส่วนแบ่งตลาดเสิร์ชที่หดตัวและกำไรที่ลดลงบั่นทอนคูเมือง ขณะที่คลาวด์ AI และแท็กซี่ไร้คนขับ Apollo Go สร้างโอกาสเติบโตระดับปานกลางท่ามกลางการแข่งขันรุนแรงจาก Qwen และ DeepSeek"
                             },
                    "SPCX":  {
                                 "m":  [
                                           18,
-                                          13,
+                                          14,
                                           12,
                                           19,
-                                          13
+                                          11
                                       ],
                                 "o":  [
                                           13,
-                                          17,
+                                          18,
+                                          13,
                                           12,
-                                          11,
-                                          17
+                                          16
                                       ],
-                                "why_en":  "Unmatched reusable-launch and Starlink scale anchor a wide moat, while fast-scaling Colossus compute and broad optionality drive AI upside despite Grok\u0027s modest model share.",
-                                "why_th":  "ความได้เปรียบด้านขนาดจากจรวดใช้ซ้ำและ Starlink สร้างคูเมืองที่แข็งแกร่ง ขณะที่คลัสเตอร์ Colossus และทางเลือกต่อยอดใหม่หนุนโอกาส AI แม้ส่วนแบ่งตลาดโมเดล Grok ยังไม่สูงนัก"
+                                "why_en":  "Unmatched reusable-launch and Starlink scale anchors a wide moat, while rapidly scaling Colossus compute, Cursor, and Grok create strong AI upside despite heavy capex and challenger model status.",
+                                "why_th":  "ความได้เปรียบด้านขนาดจากจรวดใช้ซ้ำและ Starlink สร้างคูเมืองที่แข็งแกร่ง ขณะที่คอมพิวต์ Colossus, Cursor และ Grok ที่ขยายตัวเร็วสร้างโอกาส AI สูง แม้ต้องลงทุนหนักและโมเดลยังเป็นผู้ท้าชิง"
                             }
                }
 },
@@ -696,80 +702,82 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
     "model":  "gpt-6.2-sol",
     "effort":  "high",
     "account":  "Codex (ChatGPT)",
-    "generatedAt":  "2026-12-11T03:48:15Z",
+    "generatedAt":  "2026-12-19T13:34:20Z",
     "costUsd":  null,
+    "durationSec":  59,
+    "tokens":  161639,
     "stocks":  {
                    "ANT":  {
                                "m":  [
-                                         19,
-                                         12,
+                                         18,
+                                         13,
                                          14,
-                                         15,
-                                         5
+                                         16,
+                                         4
                                      ],
                                "o":  [
                                          20,
                                          19,
-                                         19,
+                                         18,
                                          10,
                                          17
                                      ],
-                               "why_en":  "Frontier Claude models and Claude Code give Anthropic an enterprise lead and room to expand into new workflows, with operating margins still volatile. [Prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm) [Menlo Ventures](https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/)",
-                               "why_th":  "โมเดล Claude ระดับแนวหน้าและ Claude Code ช่วยให้ Anthropic เป็นผู้นำในตลาดองค์กรและมีโอกาสขยายไปสู่งานประเภทใหม่ ๆ โดยอัตรากำไรจากการดำเนินงานยังผันผวน. [หนังสือชี้ชวน](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm) [Menlo Ventures](https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/)"
+                               "why_en":  "Claude’s frontier models and integration into enterprise workflows support its lead in a fast-growing AI market, while sustained operating profitability remains unproven. [Prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm) [Enterprise AI survey](https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/)",
+                               "why_th":  "โมเดล Claude ระดับแนวหน้าและการผนวกเข้ากับขั้นตอนการทำงานขององค์กรช่วยให้ Anthropic เป็นผู้นำในตลาด AI ที่โตเร็ว ส่วนความสามารถในการทำกำไรจากการดำเนินงานอย่างต่อเนื่องยังต้องพิสูจน์"
                            },
                    "BABA":  {
                                 "m":  [
                                           16,
-                                          14,
+                                          13,
                                           18,
                                           17,
-                                          13
+                                          12
                                       ],
                                 "o":  [
-                                          7,
-                                          18,
+                                          8,
                                           17,
-                                          11,
+                                          17,
+                                          12,
                                           16
                                       ],
-                                "why_en":  "Taobao and Tmall benefit from a large network of shoppers and merchants, and Qwen helps Alibaba turn AI demand into revenue through China’s leading cloud platform. [Alibaba results](https://home.alibabagroup.com/en-US/document-2060213191907999744) [IDC](https://www.idc.com/resource-center/blog/resource-region/3_337/)",
-                                "why_th":  "Taobao และ Tmall ได้เปรียบจากเครือข่ายผู้ซื้อและร้านค้าขนาดใหญ่ ส่วน Qwen ช่วยให้ Alibaba สร้างรายได้จากความต้องการ AI ผ่านแพลตฟอร์มคลาวด์ชั้นนำของจีน. [ผลประกอบการ Alibaba](https://home.alibabagroup.com/en-US/document-2060213191907999744) [IDC](https://www.idc.com/resource-center/blog/resource-region/3_337/)"
+                                "why_en":  "Taobao and Tmall benefit from a vast buyer and seller network, while Qwen and Alibaba Cloud’s lead in China help capture growing demand for AI computing. [Quarterly results](https://data.alibabagroup.com/ecms-files/1567773279/2c7cfa39-3aa7-466f-b4d2-fb597bc48fd5/September%20Quarter%202026%20Results.pdf#page=11) [Cloud market share](https://omdia.tech.informa.com/pr/2026/apr/mainland-china-cloud-infrastructure-spending-rises-26percent-in-q4-2025-driven-by-ai-and-agent-growth)",
+                                "why_th":  "Taobao และ Tmall ได้เปรียบจากเครือข่ายผู้ซื้อและผู้ขายขนาดใหญ่ ส่วน Qwen และความเป็นผู้นำของ Alibaba Cloud ในจีนช่วยให้บริษัทรับประโยชน์จากความต้องการประมวลผล AI ที่เพิ่มขึ้น"
                             },
                    "BIDU":  {
                                 "m":  [
-                                          15,
-                                          10,
-                                          13,
                                           14,
-                                          10
+                                          11,
+                                          14,
+                                          13,
+                                          9
                                       ],
                                 "o":  [
-                                          12,
-                                          18,
-                                          15,
+                                          13,
+                                          17,
+                                          14,
                                           10,
-                                          17
+                                          16
                                       ],
-                                "why_en":  "Baidu’s search audience gives it broad distribution, and fast-growing AI cloud infrastructure and Apollo Go expand its growth prospects as traditional advertising declines. [Baidu results](https://ir.baidu.com/news-releases/news-release-details/baidu-announces-third-quarter-2026-results)",
-                                "why_th":  "ฐานผู้ใช้เสิร์ชเอนจินช่วยให้ Baidu เข้าถึงผู้คนจำนวนมาก ส่วนโครงสร้างพื้นฐานคลาวด์ AI ที่โตเร็วและ Apollo Go เพิ่มโอกาสเติบโตในช่วงที่รายได้โฆษณาแบบเดิมลดลง. [ผลประกอบการ Baidu](https://ir.baidu.com/news-releases/news-release-details/baidu-announces-third-quarter-2026-results)"
+                                "why_en":  "Baidu’s large search audience supports its moat despite weakening ad sales, while rapid AI cloud growth and Apollo Go’s expanding robotaxi operations support its AI opportunity. [Q3 results](https://baidu.gcs-web.com/news-releases/news-release-details/baidu-announces-third-quarter-2026-results)",
+                                "why_th":  "ฐานผู้ใช้บริการค้นหาขนาดใหญ่ยังช่วยรักษาความได้เปรียบของ Baidu แม้รายได้โฆษณาอ่อนตัว ขณะที่คลาวด์ AI ที่โตเร็วและบริการแท็กซี่ไร้คนขับ Apollo Go ที่กำลังขยายตัวช่วยเพิ่มโอกาสเติบโตด้าน AI"
                             },
                    "SPCX":  {
                                 "m":  [
                                           19,
                                           13,
-                                          15,
+                                          13,
                                           19,
                                           9
                                       ],
                                 "o":  [
-                                          13,
+                                          15,
                                           18,
-                                          15,
-                                          15,
-                                          14
+                                          13,
+                                          14,
+                                          16
                                       ],
-                                "why_en":  "Reusable rockets and Starlink underpin SpaceX’s moat, and compute rentals made its AI segment the largest by revenue in Q3 2026. [SpaceX quarterly filing](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm)",
-                                "why_th":  "จรวดใช้ซ้ำและ Starlink เป็นรากฐานความได้เปรียบของ SpaceX ส่วนการให้เช่ากำลังประมวลผลทำให้ธุรกิจ AI กลายเป็นกลุ่มธุรกิจที่มีรายได้สูงสุดในไตรมาส 3 ปี 2026. [รายงานรายไตรมาสของ SpaceX](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm)"
+                                "why_en":  "Reusable rockets and Starlink’s scale underpin the moat, while cloud contracts, Cursor and Grok lifted the AI segment above half of revenue in the latest quarter. [Q3 results](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm)",
+                                "why_th":  "จรวดที่นำกลับมาใช้ซ้ำได้และเครือข่าย Starlink ขนาดใหญ่เป็นฐานความได้เปรียบ ส่วนสัญญาบริการคลาวด์ Cursor และ Grok ช่วยให้ธุรกิจ AI ทำรายได้เกินครึ่งของรายได้รวมในไตรมาสล่าสุด"
                             }
                }
 },
@@ -780,188 +788,190 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
     "model":  "gemini-4-neon-high",
     "effort":  "high",
     "account":  "Antigravity (Google)",
-    "generatedAt":  "2026-12-11T03:41:52Z",
+    "generatedAt":  "2026-12-19T13:33:47Z",
     "costUsd":  null,
+    "durationSec":  136,
+    "tokens":  null,
     "stocks":  {
                    "APLD":  {
                                 "m":  [
-                                          7,
-                                          12,
-                                          4,
-                                          10,
-                                          5
-                                      ],
-                                "o":  [
-                                          15,
-                                          17,
-                                          13,
-                                          13,
-                                          10
-                                      ],
-                                "why_en":  "Debt-funded rural campuses limit moat durability despite take-or-pay leases, while a $41B-plus AI backlog with CoreWeave and hyperscalers drives strong growth opportunity.",
-                                "why_th":  "ศูนย์ข้อมูลชนบทที่พึ่งพาหนี้สูงจำกัดความทนทานของคูเมืองแม้มีสัญญาเช่าระยะยาว แต่งานในมือด้าน AI กว่า 4.1 หมื่นล้านดอลลาร์กับ CoreWeave และไฮเปอร์สเกลเลอร์สร้างโอกาสเติบโตสูง"
-                            },
-                   "CIFR":  {
-                                "m":  [
                                           6,
                                           10,
-                                          4,
-                                          9,
+                                          3,
+                                          8,
                                           4
                                       ],
                                 "o":  [
-                                          8,
-                                          17,
+                                          14,
+                                          16,
                                           11,
                                           12,
-                                          11
+                                          8
                                       ],
-                                "why_en":  "An unproven pivot from bitcoin mining with minimal network effects yields a weak moat, though $16.6B in contracted Texas AI leases creates moderate upside.",
-                                "why_th":  "การเปลี่ยนผ่านจากขุดบิตคอยน์ที่ยังไม่พิสูจน์ผลและไร้ผลกระทบเครือข่ายทำให้คูเมืองอ่อนแอ แม้สัญญาเช่า AI ในเท็กซัสมูลค่า 1.66 หมื่นล้านดอลลาร์จะเปิดโอกาสเติบโตระดับปานกลาง"
+                                "why_en":  "Large North Dakota power campuses and long AI leases drive solid opportunity, but high financing dependence, ongoing losses, and no ecosystem moat limit defensibility.",
+                                "why_th":  "แคมปัสพลังงานขนาดใหญ่ในนอร์ทดาโคตาและสัญญาเช่า AI ระยะยาวสร้างโอกาสที่ดี แต่การพึ่งพาเงินกู้ ภาวะขาดทุนต่อเนื่อง และไร้ระบบนิเวศจำกัดความแข็งแกร่งของคูเมือง"
+                            },
+                   "CIFR":  {
+                                "m":  [
+                                          5,
+                                          9,
+                                          2,
+                                          7,
+                                          3
+                                      ],
+                                "o":  [
+                                          7,
+                                          16,
+                                          9,
+                                          11,
+                                          8
+                                      ],
+                                "why_en":  "Texas power sites and early hyperscaler leases offer moderate AI upside, yet tiny realized AI revenue, widening losses, and capital dependence keep moat weak.",
+                                "why_th":  "แหล่งพลังงานในเท็กซัสและสัญญาเช่าไฮเปอร์สเกลเลอร์ช่วงเริ่มต้นให้โอกาส AI ปานกลาง แต่รายได้ AI ที่เกิดขึ้นจริงยังน้อย ขาดทุนเพิ่มขึ้น และต้องพึ่งพาเงินทุนทำให้คูเมืองอ่อนแอ"
                             },
                    "CORZ":  {
                                 "m":  [
-                                          7,
-                                          12,
-                                          4,
+                                          5,
                                           10,
-                                          5
+                                          3,
+                                          8,
+                                          4
                                       ],
                                 "o":  [
-                                          16,
-                                          17,
-                                          12,
                                           13,
-                                          10
+                                          16,
+                                          11,
+                                          12,
+                                          8
                                       ],
-                                "why_en":  "Commodity hosting, post-bankruptcy finances, and heavy CoreWeave dependence limit its moat, while nearly 500 MW of live AI capacity captures strong near-term demand.",
-                                "why_th":  "บริการรับฝากเครื่องที่แข่งขันง่าย ฐานะการเงินหลังฟื้นฟูกิจการ และการพึ่งพา CoreWeave สูงจำกัดคูเมือง แต่กำลังไฟฟ้า AI ที่ใช้งานจริงเกือบ 500 เมกะวัตต์ช่วยจับโอกาสระยะสั้นได้ดี"
+                                "why_en":  "Energized power capacity under large CoreWeave hosting leases fuels solid AI opportunity, but extreme single-tenant concentration, thin differentiation, and weak financial durability constrain moat.",
+                                "why_th":  "กำลังไฟฟ้าพร้อมใช้งานภายใต้สัญญาเช่าระยะยาวกับ CoreWeave หนุนโอกาส AI ได้ดี แต่การพึ่งพาลูกค้ารายเดียวสูง ขาดความแตกต่าง และความมั่นคงทางการเงินอ่อนแอจำกัดคูเมือง"
                             },
                    "CRWV":  {
                                 "m":  [
-                                          12,
-                                          12,
                                           11,
+                                          11,
+                                          8,
                                           14,
                                           6
                                       ],
                                 "o":  [
-                                          20,
+                                          19,
                                           18,
                                           16,
                                           13,
-                                          14
+                                          12
                                       ],
-                                "why_en":  "Neocloud scale, NVIDIA ties, and Weights \u0026 Biases build a solid moat tempered by massive debt, while pure-play AI leadership and $132B backlog drive top opportunity.",
-                                "why_th":  "ขนาดระดับผู้นำนีโอคลาวด์ ความสัมพันธ์กับ NVIDIA และซอฟต์แวร์ Weights \u0026 Biases สร้างคูเมืองที่แกร่งขึ้นแต่ถูกลดทอนด้วยหนี้มหาศาล ขณะที่ความเป็นผู้นำ AI เต็มตัวและงานในมือ 1.32 แสนล้านดอลลาร์หนุนโอกาสสูงสุด"
+                                "why_en":  "Pure-play GPU cloud scale, massive backlog, and tight NVIDIA ties create top AI opportunity, while heavy debt, thin margins, and customer concentration limit moat durability.",
+                                "why_th":  "ขนาดคลาวด์ GPU เฉพาะทาง แบ็กล็อกมหาศาล และความร่วมมือใกล้ชิดกับ NVIDIA สร้างโอกาส AI ระดับแนวหน้า แต่หนี้สินสูง มาร์จินบาง และการกระจุกตัวของลูกค้าจำกัดความทนทานของคูเมือง"
                             },
                    "DLR":  {
                                "m":  [
-                                         9,
-                                         14,
-                                         13,
+                                         7,
                                          15,
-                                         12
+                                         12,
+                                         16,
+                                         14
                                      ],
                                "o":  [
                                          12,
                                          15,
                                          15,
-                                         14,
-                                         12
+                                         13,
+                                         11
                                      ],
-                               "why_en":  "Global scale across 300-plus facilities and carrier interconnection support a durable moat despite modest ROIC, while surging hyperscale AI bookings provide strong, steady upside.",
-                               "why_th":  "ขนาดระดับโลกกว่า 300 แห่งและการเชื่อมต่อเครือข่ายสร้างคูเมืองที่มั่นคงแม้ผลตอบแทนต่อเงินทุนจะไม่สูงนัก ขณะที่ยอดจองพื้นที่ AI จากไฮเปอร์สเกลเลอร์ที่พุ่งสูงสร้างโอกาสเติบโตต่อเนื่อง"
+                               "why_en":  "Global hyperscale footprint, sticky leases, and solid interconnection build a strong moat and steady AI upside, though broad non-AI exposure tempers pure-play growth.",
+                               "why_th":  "เครือข่ายดาต้าเซ็นเตอร์ระดับโลก สัญญาเช่าที่เหนียวแน่น และการเชื่อมต่อที่แข็งแกร่งสร้างคูเมืองมั่นคงและโอกาส AI ต่อเนื่อง แม้งบส่วนใหญ่ยังไม่ใช่ AI โดยตรง"
                            },
                    "EQIX":  {
                                 "m":  [
-                                          11,
-                                          16,
+                                          9,
+                                          17,
                                           18,
-                                          15,
-                                          15
+                                          17,
+                                          17
                                       ],
                                 "o":  [
                                           11,
                                           14,
                                           16,
                                           13,
-                                          14
+                                          13
                                       ],
-                                "why_en":  "Its unmatched 529,000-plus interconnection ecosystem and high switching costs form the sector\u0027s strongest moat, positioning it well for distributed enterprise AI inference despite moderate direct AI mix.",
-                                "why_th":  "ระบบนิเวศการเชื่อมต่อกว่า 529,000 จุดและต้นทุนการย้ายค่ายที่สูงสร้างคูเมืองแข็งแกร่งที่สุดในกลุ่ม พร้อมรับโอกาสงาน AI Inference ระดับองค์กร แม้สัดส่วนรายได้ AI โดยตรงยังปานกลาง"
+                                "why_en":  "Unmatched global interconnection network effects, high switching costs, and durable margins yield the sector\u0027s widest moat, while distributed AI inference provides steady, diversified opportunity.",
+                                "why_th":  "เครือข่ายการเชื่อมต่อระดับโลกที่ไร้คู่แข่ง ต้นทุนการย้ายค่ายสูง และมาร์จินที่มั่นคงสร้างคูเมืองกว้างที่สุดในกลุ่ม ขณะที่การประมวลผล AI แบบกระจายตัวหนุนโอกาสเติบโตอย่างสม่ำเสมอ"
                             },
                    "IREN":  {
                                 "m":  [
+                                          7,
                                           9,
-                                          10,
-                                          6,
-                                          11,
-                                          6
+                                          4,
+                                          8,
+                                          4
                                       ],
                                 "o":  [
+                                          9,
+                                          17,
                                           11,
-                                          18,
-                                          13,
-                                          13,
-                                          13
+                                          12,
+                                          11
                                       ],
-                                "why_en":  "Owned low-cost renewable sites and vertical GPU cloud execution modestly outpace hosting peers despite financing dependence, while $4B ARR with Microsoft and NVIDIA drives strong AI upside.",
-                                "why_th":  "การเป็นเจ้าของแหล่งพลังงานหมุนเวียนต้นทุนต่ำและการรุกคลาวด์ GPU แบบครบวงจรทำให้คูเมืองเหนือกว่าคู่แข่งกลุ่มรับฝากแม้ต้องพึ่งเงินกู้ ขณะที่สัญญา 4 พันล้านดอลลาร์กับ Microsoft และ NVIDIA หนุนโอกาสเติบโตสูง"
+                                "why_en":  "Owned gigawatt-scale power and a major Microsoft AI cloud contract create strong upside, but small current AI revenue, heavy losses, and financing needs limit moat.",
+                                "why_th":  "แหล่งพลังงานระดับกิกะวัตต์ที่เป็นเจ้าของเองและสัญญาคลาวด์ AI รายใหญ่กับ Microsoft สร้างโอกาสเติบโตสูง แต่รายได้ AI ปัจจุบันยังน้อย ขาดทุนหนัก และต้องพึ่งพาเงินทุนจำกัดคูเมือง"
                             },
                    "IRM":  {
                                "m":  [
-                                         7,
-                                         16,
+                                         5,
+                                         15,
                                          5,
                                          14,
-                                         14
+                                         15
                                      ],
                                "o":  [
                                          7,
                                          14,
                                          10,
                                          9,
-                                         11
+                                         10
                                      ],
-                               "why_en":  "Sticky physical records storage with 98% retention underpins a resilient moat, but AI data centers remain only about 10% of revenue, limiting overall AI upside.",
-                               "why_th":  "ธุรกิจจัดเก็บเอกสารที่มีอัตราการต่อสัญญา 98% สร้างคูเมืองที่มั่นคงและทนทาน แต่ศูนย์ข้อมูล AI ยังมีสัดส่วนเพียงราว 10% ของรายได้ จึงจำกัดโอกาสรับอานิสงส์ AI โดยรวม"
+                               "why_en":  "Sticky physical records storage generates durable cash flows and a solid moat, but a small data-center revenue share limits direct AI upside.",
+                               "why_th":  "ธุรกิจจัดเก็บเอกสารที่มีต้นทุนการย้ายค่ายสูงสร้างกระแสเงินสดมั่นคงและคูเมืองที่ดี แต่สัดส่วนรายได้ดาต้าเซ็นเตอร์ยังน้อยจึงจำกัดโอกาสจาก AI โดยตรง"
                            },
                    "NBIS":  {
                                 "m":  [
-                                          13,
-                                          11,
+                                          12,
                                           10,
-                                          11,
-                                          7
-                                      ],
-                                "o":  [
-                                          19,
-                                          18,
-                                          14,
-                                          12,
-                                          15
-                                      ],
-                                "why_en":  "Full-stack AI engineering, Token Factory, and non-core asset cushions strengthen an emerging moat despite unproven durability, while $38.7B backlog with Meta and Microsoft fuels major AI upside.",
-                                "why_th":  "วิศวกรรมคลาวด์ AI ครบวงจร แพลตฟอร์ม Token Factory และสินทรัพย์เสริมช่วยสร้างคูเมืองที่เติบโตแม้ยังต้องพิสูจน์ความทนทาน ขณะที่งานในมือ 3.87 หมื่นล้านดอลลาร์กับ Meta และ Microsoft ผลักดันโอกาส AI สูงมาก"
-                            },
-                   "WULF":  {
-                                "m":  [
-                                          6,
-                                          12,
-                                          4,
-                                          9,
+                                          7,
+                                          10,
                                           5
                                       ],
                                 "o":  [
-                                          13,
                                           17,
-                                          12,
+                                          18,
                                           13,
-                                          11
+                                          11,
+                                          14
                                       ],
-                                "why_en":  "Long Google-backstopped leases add stickiness to an otherwise narrow, capital-intensive moat, while low-carbon sites and a $19B Anthropic deal create substantial AI growth opportunity.",
-                                "why_th":  "สัญญาระยะยาวที่มี Google ค้ำประกันช่วยเพิ่มความเหนียวแน่นให้คูเมืองที่ยังแคบและใช้ทุนสูง ขณะที่ศูนย์ข้อมูลคาร์บอนต่ำและดีล 1.9 หมื่นล้านดอลลาร์กับ Anthropic สร้างโอกาสเติบโตด้าน AI อย่างมีนัยสำคัญ"
+                                "why_en":  "Full-stack AI cloud engineering, rapid contract scaling, and software optionality drive strong AI opportunity, though early-stage losses, smaller scale, and heavy capex restrain moat.",
+                                "why_th":  "วิศวกรรมคลาวด์ AI แบบครบวงจร การขยายสัญญาอย่างรวดเร็ว และต่อยอดซอฟต์แวร์สร้างโอกาส AI สูง แต่ภาวะขาดทุนช่วงเริ่มต้น ขนาดที่เล็กกว่า และงบลงทุนมหาศาลยังจำกัดคูเมือง"
+                            },
+                   "WULF":  {
+                                "m":  [
+                                          5,
+                                          9,
+                                          2,
+                                          7,
+                                          4
+                                      ],
+                                "o":  [
+                                          10,
+                                          16,
+                                          10,
+                                          12,
+                                          8
+                                      ],
+                                "why_en":  "Scarce zero-carbon power and Google-backed hosting leases provide credible AI opportunity, but small revenue scale, persistent losses, and replicable facilities keep moat weak.",
+                                "why_th":  "พลังงานคาร์บอนต่ำที่หายากและสัญญาเช่าที่ได้รับการค้ำประกันจาก Google สร้างโอกาส AI ที่น่าสนใจ แต่ขนาดรายได้ยังเล็ก ขาดทุนต่อเนื่อง และโครงสร้างที่ลอกเลียนแบบได้ทำให้คูเมืองอ่อนแอ"
                             }
                }
 },
@@ -1164,8 +1174,10 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
     "model":  "gpt-6.2-sol",
     "effort":  "high",
     "account":  "Codex (ChatGPT)",
-    "generatedAt":  "2026-12-11T03:44:52Z",
+    "generatedAt":  "2026-12-19T13:33:11Z",
     "costUsd":  null,
+    "durationSec":  93,
+    "tokens":  175944,
     "stocks":  {
                    "APLD":  {
                                 "m":  [
@@ -1173,7 +1185,7 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                           13,
                                           4,
                                           12,
-                                          6
+                                          3
                                       ],
                                 "o":  [
                                           15,
@@ -1182,170 +1194,170 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                           15,
                                           11
                                       ],
-                                "why_en":  "Power-ready campuses attract long AI leases, while recurring rent is still ramping and tenant fit-outs account for much of quarterly HPC revenue. [Results](https://ir.applieddigital.com/news-events/press-releases/detail/163/applied-digital-reports-fiscal-first-quarter-2027-results)",
-                                "why_th":  "แคมปัสที่มีไฟฟ้าพร้อมใช้ดึงดูดสัญญาเช่าระยะยาวเพื่อรองรับ AI โดยรายได้ค่าเช่าประจำกำลังทยอยเพิ่มขึ้น และรายได้ HPC ไตรมาสล่าสุดส่วนใหญ่มาจากงานติดตั้งระบบให้ผู้เช่า [ผลประกอบการ](https://ir.applieddigital.com/news-events/press-releases/detail/163/applied-digital-reports-fiscal-first-quarter-2027-results)"
+                                "why_en":  "Power-ready campuses and long leases make relocation costly and support AI hosting growth, while new campuses still require substantial financing. [Company results](https://ir.applieddigital.com/news-events/press-releases/detail/163/applied-digital-reports-fiscal-first-quarter-2027-results)",
+                                "why_th":  "แคมปัสที่มีไฟฟ้าพร้อมใช้และสัญญาเช่าระยะยาวทำให้ลูกค้าย้ายออกได้ยากและหนุนการเติบโตของบริการโฮสต์ AI ขณะที่การสร้างแคมปัสใหม่ยังต้องใช้เงินทุนมาก"
                             },
                    "CIFR":  {
                                 "m":  [
                                           7,
-                                          12,
+                                          11,
                                           3,
                                           10,
-                                          5
+                                          2
                                       ],
                                 "o":  [
                                           8,
                                           17,
-                                          11,
+                                          13,
                                           13,
                                           8
                                       ],
-                                "why_en":  "Power-ready Texas sites have secured long AI leases, with initial HPC rent supplying 22% of quarterly revenue as the first capacity came online. [Results](https://www.sec.gov/Archives/edgar/data/1819989/000181998926000047/exh991-q326_earningsxprxvf.htm)",
-                                "why_th":  "ไซต์ในเท็กซัสที่มีไฟฟ้าพร้อมใช้ได้สัญญาเช่าระยะยาวเพื่อรองรับ AI และเมื่อเริ่มเปิดให้บริการ ค่าเช่า HPC คิดเป็น 22% ของรายได้ไตรมาสล่าสุด [ผลประกอบการ](https://www.sec.gov/Archives/edgar/data/1819989/000181998926000047/exh991-q326_earningsxprxvf.htm)"
+                                "why_en":  "Access to power in Texas helps Cipher win long AI hosting leases, and its first lease revenue marks the start of commercial operations. [Company results](https://investors.cipherdigital.com/news-releases/news-release-details/cipher-digital-provides-third-quarter-2026-business-update)",
+                                "why_th":  "การเข้าถึงไฟฟ้าในเท็กซัสช่วยให้ Cipher ได้สัญญาโฮสต์ AI ระยะยาว โดยรายได้ค่าเช่างวดแรกเป็นจุดเริ่มต้นของการดำเนินงานเชิงพาณิชย์"
                             },
                    "CORZ":  {
                                 "m":  [
                                           9,
                                           14,
-                                          4,
+                                          3,
                                           13,
-                                          7
+                                          4
                                       ],
                                 "o":  [
-                                          18,
+                                          17,
                                           17,
                                           15,
                                           15,
-                                          9
+                                          8
                                       ],
-                                "why_en":  "Powered sites and long leases support Core Scientific’s position, with colocation supplying 84% of nine-month revenue and AMD leases adding room to grow. [10-Q](https://investors.corescientific.com/sec-filings/all-sec-filings/content/0001839341-26-000030/core-20260930.htm)",
-                                "why_th":  "ไซต์ที่มีไฟฟ้าพร้อมใช้และสัญญาเช่าระยะยาวเสริมความได้เปรียบของ Core Scientific โดยโคโลเคชันคิดเป็น 84% ของรายได้เก้าเดือนแรก และสัญญาเช่ากับ AMD เปิดทางให้เติบโตต่อ [10-Q](https://investors.corescientific.com/sec-filings/all-sec-filings/content/0001839341-26-000030/core-20260930.htm)"
+                                "why_en":  "Large powered sites and long leases make relocation costly, and AI colocation now drives most revenue through a single customer, CoreWeave. [Quarterly filing](https://www.sec.gov/Archives/edgar/data/1839341/000183934126000030/core-20260930.htm)",
+                                "why_th":  "ศูนย์ขนาดใหญ่ที่มีไฟฟ้าพร้อมใช้และสัญญาเช่าระยะยาวทำให้การย้ายมีต้นทุนสูง โดยปัจจุบันรายได้ส่วนใหญ่มาจากบริการโคโลเคชันสำหรับ AI ให้ลูกค้ารายเดียวคือ CoreWeave"
                             },
                    "CRWV":  {
                                 "m":  [
-                                          15,
                                           14,
                                           13,
+                                          11,
                                           16,
-                                          8
+                                          6
                                       ],
                                 "o":  [
                                           20,
                                           18,
-                                          17,
-                                          15,
-                                          16
+                                          18,
+                                          16,
+                                          15
                                       ],
-                                "why_en":  "Large NVIDIA clusters and integrated developer tools underpin a leading AI cloud, while heavy financing costs weigh on returns. [Results](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/)",
-                                "why_th":  "คลัสเตอร์ NVIDIA ขนาดใหญ่และเครื่องมือนักพัฒนาที่ทำงานร่วมกันช่วยให้ CoreWeave อยู่ในกลุ่มผู้นำคลาวด์ AI ขณะที่ต้นทุนทางการเงินสูงกดดันผลตอบแทน [ผลประกอบการ](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/)"
+                                "why_en":  "Large NVIDIA clusters and software integrated into customer workflows support leadership in specialist AI cloud, while heavy financing costs limit proven durability. [Company results](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/)",
+                                "why_th":  "คลัสเตอร์ NVIDIA ขนาดใหญ่และซอฟต์แวร์ที่ผสานกับขั้นตอนการทำงานของลูกค้าช่วยให้ CoreWeave เป็นผู้นำคลาวด์เฉพาะทางด้าน AI ขณะที่ต้นทุนทางการเงินสูงทำให้ยังต้องพิสูจน์ความยั่งยืนของผลตอบแทน"
                             },
                    "DLR":  {
                                "m":  [
-                                         9,
+                                         10,
                                          16,
-                                         14,
+                                         15,
                                          17,
-                                         14
+                                         13
                                      ],
                                "o":  [
                                          10,
                                          17,
                                          17,
                                          16,
-                                         12
+                                         11
                                      ],
-                               "why_en":  "Global reach and dense interconnection make migrations costly, while strong leasing of high-capacity sites positions Digital Realty to capture growing AI demand. [10-K](https://www.sec.gov/Archives/edgar/data/1297996/000110465926015365/dlr-20251231x10k.htm) [Results](https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-reports-third-quarter-2026-results)",
-                               "why_th":  "เครือข่ายศูนย์ข้อมูลทั่วโลกและการเชื่อมต่อที่หนาแน่นทำให้ลูกค้าย้ายออกได้ยาก ขณะที่ยอดสัญญาเช่าศูนย์ข้อมูลขนาดใหญ่ช่วยให้ Digital Realty พร้อมรับความต้องการด้าน AI ที่เพิ่มขึ้น [10-K](https://www.sec.gov/Archives/edgar/data/1297996/000110465926015365/dlr-20251231x10k.htm) [ผลประกอบการ](https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-reports-third-quarter-2026-results)"
+                               "why_en":  "A global network of interconnected facilities makes relocation costly, and scarce power-ready capacity positions Digital Realty to capture hyperscale AI leasing demand. [Company results](https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-reports-third-quarter-2026-results)",
+                               "why_th":  "เครือข่ายศูนย์ข้อมูลที่เชื่อมถึงกันทั่วโลกทำให้ลูกค้าย้ายออกได้ยาก ส่วนพื้นที่พร้อมไฟฟ้าที่มีจำกัดช่วยให้ Digital Realty รับความต้องการเช่าศูนย์ AI ขนาดใหญ่ได้"
                            },
                    "EQIX":  {
                                 "m":  [
-                                          10,
+                                          11,
                                           18,
-                                          19,
+                                          20,
                                           17,
-                                          16
+                                          15
                                       ],
                                 "o":  [
                                           8,
                                           16,
                                           16,
-                                          16,
-                                          15
+                                          15,
+                                          14
                                       ],
-                                "why_en":  "Dense interconnection and costly migrations underpin Equinix’s moat, while Inference Exchange extends its network into enterprise AI inference. [Results](https://investor.equinix.com/news-events/press-releases/detail/1128/equinix-reports-third-quarter-results-and-raises-2026)",
-                                "why_th":  "การเชื่อมต่อที่หนาแน่นและต้นทุนการย้ายระบบสูงช่วยรักษาความได้เปรียบของ Equinix ขณะที่ Inference Exchange ต่อยอดเครือข่ายไปสู่บริการรันโมเดล AI สำหรับองค์กร [ผลประกอบการ](https://investor.equinix.com/news-events/press-releases/detail/1128/equinix-reports-third-quarter-results-and-raises-2026)"
+                                "why_en":  "Dense networks of carriers, clouds and enterprises make Equinix hard to leave and give it a distribution advantage for AI inference. [Company results](https://newsroom.equinix.com/2026-10-28-Equinix-Reports-Third-Quarter-Results-and-Raises-2026-Guidance)",
+                                "why_th":  "เครือข่ายผู้ให้บริการสื่อสาร ผู้ให้บริการคลาวด์ และองค์กรที่เชื่อมต่อกันหนาแน่นทำให้ลูกค้าย้ายออกจาก Equinix ได้ยาก และช่วยให้บริษัทนำบริการรันโมเดล AI ไปถึงลูกค้าได้ง่ายขึ้น"
                             },
                    "IREN":  {
                                 "m":  [
+                                          10,
                                           11,
+                                          5,
                                           13,
-                                          7,
-                                          12,
-                                          6
+                                          3
                                       ],
                                 "o":  [
-                                          16,
+                                          17,
                                           18,
-                                          13,
+                                          14,
                                           15,
-                                          13
+                                          12
                                       ],
-                                "why_en":  "IREN’s power-rich sites and Microsoft deployment helped lift quarterly AI cloud revenue to $200 million, with a short track record of returns. [Results](https://iren.gcs-web.com/news-releases/news-release-details/iren-reports-q1-fy27-results)",
-                                "why_th":  "ไซต์ของ IREN ที่มีกำลังไฟรองรับสูงและการเปิดให้บริการแก่ Microsoft ช่วยดันรายได้คลาวด์ AI รายไตรมาสขึ้นแตะ 200 ล้านดอลลาร์ โดยมีประวัติผลตอบแทนให้ประเมินเพียงช่วงสั้น ๆ [ผลประกอบการ](https://iren.gcs-web.com/news-releases/news-release-details/iren-reports-q1-fy27-results)"
+                                "why_en":  "Control of powered sites helps IREN deploy GPU capacity quickly, and AI cloud now supplies most quarterly revenue as Microsoft capacity comes online. [Company results](https://iren.gcs-web.com/news-releases/news-release-details/iren-reports-q1-fy27-results)",
+                                "why_th":  "การควบคุมพื้นที่ที่มีไฟฟ้าพร้อมใช้ช่วยให้ IREN ติดตั้ง GPU ได้รวดเร็ว และคลาวด์ AI กลายเป็นแหล่งรายได้หลักในไตรมาสล่าสุดเมื่อศูนย์ที่รองรับ Microsoft เริ่มให้บริการ"
                             },
                    "IRM":  {
                                "m":  [
-                                         6,
+                                         7,
                                          17,
-                                         5,
-                                         16,
-                                         14
+                                         6,
+                                         15,
+                                         15
                                      ],
                                "o":  [
                                          6,
                                          17,
                                          12,
-                                         12,
-                                         11
+                                         11,
+                                         10
                                      ],
-                               "why_en":  "High records-storage retention anchors the moat, while growing data-center leasing offers AI upside from a small share of group revenue. [Investor profile](https://investors.ironmountain.com/overview/) [10-Q](https://www.sec.gov/Archives/edgar/data/1020569/000102056926000084/irm-20260930.htm)",
-                               "why_th":  "ธุรกิจจัดเก็บเอกสารรักษาลูกค้าไว้ได้ในอัตราสูง ส่วนการให้เช่าศูนย์ข้อมูลที่กำลังเติบโตเปิดโอกาสรับความต้องการด้าน AI จากฐานรายได้ที่ยังคิดเป็นสัดส่วนเล็กของทั้งกลุ่ม [ข้อมูลบริษัท](https://investors.ironmountain.com/overview/) [10-Q](https://www.sec.gov/Archives/edgar/data/1020569/000102056926000084/irm-20260930.htm)"
+                               "why_en":  "Costly records migration protects Iron Mountain’s core business, and hyperscale leasing gives it a growing route to AI demand from a small revenue base. [Company results](https://investors.ironmountain.com/news/news-details/2026/Iron-Mountain-Reports-Third-Quarter-2026-Results/default.aspx)",
+                               "why_th":  "ต้นทุนสูงในการย้ายเอกสารช่วยรักษาฐานลูกค้าธุรกิจหลักของ Iron Mountain ส่วนการให้เช่าศูนย์ข้อมูลขนาดใหญ่เปิดทางให้บริษัทเติบโตตามความต้องการ AI จากฐานรายได้ที่ยังเล็ก"
                            },
                    "NBIS":  {
                                 "m":  [
-                                          14,
-                                          12,
+                                          13,
+                                          11,
                                           10,
-                                          14,
-                                          6
+                                          12,
+                                          4
                                       ],
                                 "o":  [
-                                          20,
+                                          19,
                                           18,
-                                          15,
+                                          16,
                                           13,
-                                          15
+                                          16
                                       ],
-                                "why_en":  "GPU orchestration and inference tools differentiate Nebius, whose AI cloud supplied 99% of quarterly revenue and has a short track record of returns. [Shareholder letter](https://assets.nebius.com/assets/721c566e-9ba5-4935-ad24-b1209116a4cc/Nebius-SHL-2026-Q3.pdf)",
-                                "why_th":  "เครื่องมือจัดสรรงานบน GPU และรันโมเดลช่วยสร้างความแตกต่างให้ Nebius โดยคลาวด์ AI คิดเป็น 99% ของรายได้ไตรมาสล่าสุด และมีประวัติผลตอบแทนให้ประเมินเพียงช่วงสั้น ๆ [จดหมายถึงผู้ถือหุ้น](https://assets.nebius.com/assets/721c566e-9ba5-4935-ad24-b1209116a4cc/Nebius-SHL-2026-Q3.pdf)"
+                                "why_en":  "Integrated GPU infrastructure and developer tools help retain customers, while managed inference and agent tools create growth beyond renting GPUs. [Quarterly shareholder letter](https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm)",
+                                "why_th":  "โครงสร้างพื้นฐาน GPU ที่ผสานกับเครื่องมือสำหรับนักพัฒนาช่วยรักษาลูกค้า ส่วนบริการรันโมเดลแบบจัดการให้และเครื่องมือสำหรับเอเจนต์ AI เปิดทางให้เติบโตนอกเหนือจากการให้เช่า GPU"
                             },
                    "WULF":  {
                                 "m":  [
                                           8,
                                           13,
-                                          4,
+                                          3,
                                           11,
-                                          5
+                                          3
                                       ],
                                 "o":  [
+                                          16,
                                           17,
-                                          17,
-                                          12,
                                           14,
-                                          9
+                                          14,
+                                          8
                                       ],
-                                "why_en":  "Power-secured sites and long leases underpin TeraWulf’s position, with HPC generating 83% of quarterly revenue and the Anthropic lease supporting further growth. [Results](https://investors.terawulf.com/news-events/press-releases/detail/149/terawulf-reports-third-quarter-2026-results)",
-                                "why_th":  "ไซต์ที่จัดหาไฟฟ้าไว้แล้วและสัญญาเช่าระยะยาวเสริมความได้เปรียบของ TeraWulf โดย HPC คิดเป็น 83% ของรายได้ไตรมาสล่าสุด และสัญญาเช่ากับ Anthropic ช่วยหนุนการเติบโตต่อไป [ผลประกอบการ](https://investors.terawulf.com/news-events/press-releases/detail/149/terawulf-reports-third-quarter-2026-results)"
+                                "why_en":  "Secured power and long leases support customer retention, and AI hosting now drives most quarterly revenue as Lake Mariner delivers contracted capacity. [Company results](https://www.sec.gov/Archives/edgar/data/1083301/000162828026071306/a_wulfearningsreleaseq32026.htm)",
+                                "why_th":  "ไฟฟ้าที่จัดหาไว้แล้วและสัญญาเช่าระยะยาวช่วยรักษาลูกค้า โดยรายได้ไตรมาสล่าสุดส่วนใหญ่มาจากการโฮสต์ AI หลังศูนย์ Lake Mariner เริ่มส่งมอบกำลังรองรับตามสัญญา"
                             }
                }
 },
@@ -1356,51 +1368,53 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
     "model":  "gemini-4-neon-high",
     "effort":  "high",
     "account":  "Antigravity (Google)",
-    "generatedAt":  "2026-12-11T03:37:57Z",
+    "generatedAt":  "2026-12-19T13:32:15Z",
     "costUsd":  null,
+    "durationSec":  223,
+    "tokens":  null,
     "stocks":  {
                    "AAOI":  {
                                 "m":  [
-                                          12,
-                                          8,
+                                          11,
+                                          7,
                                           4,
-                                          8,
-                                          5
+                                          6,
+                                          4
                                       ],
                                 "o":  [
                                           15,
-                                          17,
+                                          16,
+                                          8,
                                           10,
-                                          11,
-                                          10
+                                          7
                                       ],
-                                "why_en":  "Internal laser fabs aid AI transceiver growth, but small scale, customer concentration, and a loss-prone record keep its moat weak and opportunity mid-tier.",
-                                "why_th":  "โรงงานผลิตเลเซอร์เองช่วยหนุนการเติบโตของตัวรับส่งแสง AI แต่ขนาดเล็ก การพึ่งพาลูกค้าน้อยราย และประวัติขาดทุนทำให้ป้อมปราการอ่อนแอและโอกาสอยู่ระดับกลาง"
+                                "why_en":  "In-house laser fabrication gives overflow upside in tight AI optics markets, but tiny scale, weak switching costs, and chronic losses limit its moat.",
+                                "why_th":  "การผลิตเลเซอร์เองช่วยรับอานิสงส์จากตลาดออปติกส์ AI ที่ขาดแคลน แต่ขนาดธุรกิจเล็ก ต้นทุนเปลี่ยนเจ้าต่ำ และขาดทุนเรื้อรังทำให้ป้อมปราการอ่อนแอ"
                             },
                    "ALAB":  {
                                 "m":  [
                                           16,
                                           13,
-                                          11,
+                                          9,
                                           10,
                                           10
                                       ],
                                 "o":  [
                                           19,
-                                          18,
-                                          16,
+                                          17,
+                                          15,
                                           13,
-                                          16
+                                          15
                                       ],
-                                "why_en":  "Pure-play AI rack connectivity and Scorpio switch optionality drive top-tier opportunity, while a short track record against Broadcom and Marvell moderates its moat.",
-                                "why_th":  "ธุรกิจชิปเชื่อมต่อแร็ค AI แบบเต็มตัวและโอกาสจากสวิตช์ Scorpio ผลักดันโอกาสระดับท็อป แต่ประวัติการดำเนินงานที่ยังสั้นท่ามกลางคู่แข่งอย่าง Broadcom และ Marvell ทำให้ป้อมปราการอยู่ระดับปานกลาง"
+                                "why_en":  "Pure-play AI server connectivity with strong PCIe/CXL silicon and software drives huge opportunity, though short profitability history and big-chip rivals cap moat durability.",
+                                "why_th":  "ผู้นำชิปและซอฟต์แวร์เชื่อมต่อเซิร์ฟเวอร์ AI แบบเต็มตัวสร้างโอกาสเติบโตสูงมาก แต่ประวัติการทำกำไรยังสั้นและมีคู่แข่งชิปรายใหญ่จึงจำกัดความทนทานของป้อมปราการ"
                             },
                    "ANET":  {
                                 "m":  [
-                                          16,
-                                          16,
-                                          13,
-                                          15,
+                                          17,
+                                          17,
+                                          12,
+                                          14,
                                           18
                                       ],
                                 "o":  [
@@ -1408,10 +1422,10 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                           16,
                                           16,
                                           12,
-                                          15
+                                          13
                                       ],
-                                "why_en":  "EOS software stickiness and 40%-plus margin durability anchor an elite moat, while open AI Ethernet leadership drives strong opportunity despite NVIDIA Spectrum-X competition.",
-                                "why_th":  "ซอฟต์แวร์ EOS ที่ลูกค้าเปลี่ยนย้ายยากและอัตรากำไรสูงกว่า 40% อย่างยั่งยืนสร้างป้อมปราการแข็งแกร่ง ขณะที่ความเป็นผู้นำอีเทอร์เน็ต AI แบบเปิดสร้างโอกาสสูงแม้แข่งกับ NVIDIA Spectrum-X"
+                                "why_en":  "Industry-leading EOS software, high switching costs, and 40%+ operating margins create a wide moat alongside strong leadership in fast-growing AI Ethernet switching.",
+                                "why_th":  "ระบบปฏิบัติการ EOS ที่เหนือชั้น ต้นทุนเปลี่ยนเจ้าสูง และมาร์จิ้นกว่า 40% สร้างป้อมปราการแข็งแกร่งควบคู่ตำแหน่งผู้นำสวิตช์อีเทอร์เน็ต AI ที่โตเร็ว"
                             },
                    "APH":  {
                                "m":  [
@@ -1423,147 +1437,147 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                      ],
                                "o":  [
                                          13,
-                                         16,
+                                         15,
                                          17,
                                          14,
-                                         14
+                                         13
                                      ],
-                               "why_en":  "Decentralized scale and multi-decade high returns build a formidable moat, while #1 AI copper-and-fiber interconnect leadership expanded by CommScope fuels strong opportunity.",
-                               "why_th":  "ขนาดธุรกิจ การบริหารแบบกระจายอำนาจ และผลตอบแทนสูงต่อเนื่องหลายทศวรรษสร้างป้อมปราการแกร่ง ส่วนความเป็นเบอร์ 1 ตัวเชื่อมต่อทองแดงและไฟเบอร์ AI หลังซื้อ CommScope หนุนโอกาสสูง"
+                               "why_en":  "Unmatched connector scale, designed-in switching costs, and 28% margins anchor a wide moat, while dominant AI copper and optical interconnect share drives strong growth.",
+                               "why_th":  "ขนาดธุรกิจคอนเนกเตอร์อันดับหนึ่ง ต้นทุนเปลี่ยนเจ้าสูง และมาร์จิ้น 28% สร้างป้อมปราการแกร่ง พร้อมส่วนแบ่งตลาดสูงสุดในสายเชื่อมต่อทองแดงและออปติกส์ AI"
                            },
                    "CIEN":  {
                                 "m":  [
                                           16,
                                           14,
-                                          9,
-                                          14,
-                                          12
+                                          7,
+                                          12,
+                                          11
                                       ],
                                 "o":  [
-                                          13,
-                                          15,
-                                          17,
-                                          13,
-                                          14
+                                          12,
+                                          14,
+                                          16,
+                                          12,
+                                          12
                                       ],
-                                "why_en":  "WaveLogic coherent optical IP builds a solid moat, while leading AI data-center interconnect share and Nubis intra-rack optics create strong opportunity.",
-                                "why_th":  "เทคโนโลยีออปติคัลโคฮีเรนต์ WaveLogic สร้างป้อมปราการที่แข็งแกร่ง ขณะที่ส่วนแบ่งผู้นำในการเชื่อมโยงศูนย์ข้อมูล AI และเทคโนโลยีออปติคัลในแร็คจาก Nubis หนุนโอกาสเติบโตสูง"
+                                "why_en":  "Coherent optical leadership gives strong positioning in AI data-center interconnect, though cyclical telco exposure and moderate historical margins temper its overall moat.",
+                                "why_th":  "ความเป็นผู้นำเทคโนโลยีออปติกส์โคฮีเรนต์หนุนโอกาสเชื่อมต่อระหว่างศูนย์ข้อมูล AI ได้ดี แต่การพึ่งพาธุรกิจโทรคมนาคมที่เป็นวัฏจักรและมาร์จิ้นในอดีตจำกัดป้อมปราการ"
                             },
                    "CLS":  {
                                "m":  [
-                                         11,
+                                         10,
                                          12,
-                                         7,
-                                         13,
-                                         11
+                                         6,
+                                         12,
+                                         10
                                      ],
                                "o":  [
                                          15,
                                          16,
-                                         15,
-                                         10,
-                                         12
+                                         14,
+                                         9,
+                                         10
                                      ],
-                               "why_en":  "Deep hyperscaler switch and custom-rack engineering drives high AI exposure, though thin contract-manufacturing margins and dual-sourcing keep its moat and pricing power moderate.",
-                               "why_th":  "ความเชี่ยวชาญออกแบบสวิตช์และแร็ค AI ให้ไฮเปอร์สเกลเลอร์สร้างสัดส่วนรายได้ AI สูง แต่อัตรากำไรรับจ้างผลิตที่บางและการใช้ผู้ผลิตหลายรายจำกัดป้อมปราการและอำนาจต่อรองราคา"
+                               "why_en":  "Deep hyperscaler switch and rack co-design fuels rapid AI growth, but contract-manufacturing economics and thin margins restrict long-term moat and pricing power.",
+                               "why_th":  "การร่วมออกแบบสวิตช์และแร็กให้ไฮเปอร์สเกลเลอร์หนุนรายได้ AI โตเร็ว แต่ธรรมชาติธุรกิจรับจ้างผลิตและมาร์จิ้นบางจำกัดป้อมปราการและอำนาจตั้งราคา"
                            },
                    "COHR":  {
                                 "m":  [
                                           16,
-                                          12,
-                                          7,
-                                          15,
-                                          10
+                                          11,
+                                          6,
+                                          14,
+                                          9
                                       ],
                                 "o":  [
                                           14,
-                                          17,
                                           16,
                                           16,
-                                          15
+                                          16,
+                                          14
                                       ],
-                                "why_en":  "Vertically integrated 6-inch InP lasers and top Western transceiver scale create strong bottleneck-driven AI opportunity, though historical cyclicality caps its moat.",
-                                "why_th":  "การผลิตเลเซอร์ InP ขนาด 6 นิ้วแบบครบวงจรและขนาดตัวรับส่งแสงระดับแนวหน้าของตะวันตกสร้างโอกาสจากคอขวด AI สูง แต่ความผันผวนตามวัฏจักรในอดีตจำกัดคะแนนป้อมปราการ"
+                                "why_en":  "Vertically integrated InP lasers and transceivers sit on a core AI optical bottleneck with NVIDIA backing, though past cyclicality and M\u0026A weigh on moat durability.",
+                                "why_th":  "การผลิตเลเซอร์ InP และทรานซีฟเวอร์ครบวงจรครองคอขวดสำคัญของออปติกส์ AI พร้อมแรงหนุนจาก NVIDIA แต่ความผันผวนในอดีตยังกดดันความทนทานของป้อมปราการ"
                             },
                    "CRDO":  {
                                 "m":  [
                                           15,
-                                          12,
-                                          8,
-                                          10,
+                                          11,
+                                          7,
+                                          9,
                                           10
                                       ],
                                 "o":  [
                                           18,
-                                          17,
                                           16,
-                                          13,
-                                          15
+                                          15,
+                                          12,
+                                          13
                                       ],
-                                "why_en":  "Active electrical cable leadership and ~90% AI exposure deliver top-tier opportunity, while a young operating record and larger semiconductor rivals moderate its moat.",
-                                "why_th":  "ความเป็นผู้นำสายไฟฟ้าแอ็กทีฟ (AEC) และสัดส่วนรายได้ AI ราว 90% สร้างโอกาสระดับสูง แต่ประวัติการทำกำไรที่ยังใหม่และคู่แข่งชิปรายใหญ่ทำให้ป้อมปราการอยู่ระดับปานกลาง"
+                                "why_en":  "First-mover dominance in active electrical cables and 90% AI exposure create major upside, while modest scale and short margin history limit moat durability.",
+                                "why_th":  "ความเป็นผู้บุกเบิกสาย AEC และสัดส่วนรายได้ AI ถึง 90% สร้างโอกาสเติบโตสูง แต่ขนาดธุรกิจยังเล็กและประวัติมาร์จิ้นสั้นจำกัดความทนทานของป้อมปราการ"
                             },
                    "CSCO":  {
                                 "m":  [
-                                          13,
+                                          14,
                                           17,
                                           16,
                                           17,
-                                          15
+                                          16
                                       ],
                                 "o":  [
-                                          8,
-                                          15,
+                                          7,
                                           13,
-                                          10,
-                                          13
+                                          12,
+                                          7,
+                                          12
                                       ],
-                                "why_en":  "Massive enterprise installed base, channel ecosystem, and scale sustain a wide moat, but legacy revenue dilutes its fast-growing Silicon One AI opportunity.",
-                                "why_th":  "ฐานลูกค้าองค์กรขนาดมหาศาล ระบบนิเวศช่องทางจำหน่าย และขนาดธุรกิจสร้างป้อมปราการกว้าง แต่ฐานรายได้เดิมขนาดใหญ่ทำให้สัดส่วนโอกาสจาก Silicon One AI ยังค่อนข้างเจือจาง"
+                                "why_en":  "Massive enterprise installed base, partner ecosystem, and 27% margins provide the sector\u0027s broadest moat, but tiny direct AI share and slower markets limit upside.",
+                                "why_th":  "ฐานลูกค้าองค์กรขนาดมหาศาล เครือข่ายพันธมิตร และมาร์จิ้น 27% สร้างป้อมปราการกว้างที่สุดในกลุ่ม แต่สัดส่วนรายได้ AI ทางตรงที่ยังน้อยจำกัดโอกาสเติบโต"
                             },
                    "DELL":  {
                                 "m":  [
                                           10,
                                           12,
-                                          11,
+                                          10,
                                           16,
                                           12
                                       ],
                                 "o":  [
-                                          13,
-                                          16,
+                                          12,
+                                          15,
                                           16,
                                           8,
-                                          13
+                                          12
                                       ],
-                                "why_en":  "Global supply-chain scale and enterprise relationships support a moderate moat and #1 AI server share, though thin GPU-integration margins limit bottleneck pricing power.",
-                                "why_th":  "ขนาดห่วงโซ่อุปทานระดับโลกและฐานลูกค้าองค์กรหนุนป้อมปราการระดับกลางและส่วนแบ่งเซิร์ฟเวอร์ AI อันดับ 1 แต่อัตรากำไรประกอบเซิร์ฟเวอร์ GPU ที่บางจำกัดอำนาจตั้งราคาจากคอขวด"
+                                "why_en":  "Huge supply-chain scale and enterprise reach make Dell a top AI server OEM, but low server pricing power and heavy PC exposure constrain margins and upside.",
+                                "why_th":  "ขนาดซัพพลายเชนและฐานลูกค้าองค์กรใหญ่ทำให้เป็นผู้นำเซิร์ฟเวอร์ AI แต่แรงกดดันด้านราคาและสัดส่วนธุรกิจพีซีสูงยังจำกัดมาร์จิ้นและโอกาสจาก AI"
                             },
                    "FN":  {
                               "m":  [
+                                        14,
+                                        14,
+                                        5,
                                         13,
-                                        14,
-                                        7,
-                                        14,
-                                        16
+                                        14
                                     ],
                               "o":  [
-                                        14,
-                                        17,
-                                        17,
+                                        13,
+                                        16,
+                                        16,
                                         12,
-                                        13
+                                        12
                                     ],
-                              "why_en":  "Hard-to-copy optical packaging craft and consistent returns build a solid moat, while dominant AI transceiver manufacturing for NVIDIA drives strong opportunity despite cost-plus pricing.",
-                              "why_th":  "ความเชี่ยวชาญประกอบชิ้นส่วนแสงที่เลียนแบบยากและผลตอบแทนสม่ำเสมอสร้างป้อมปราการดี ขณะที่การเป็นผู้ผลิตตัวรับส่งแสง AI หลักให้ NVIDIA หนุนโอกาสสูงแม้ราคาเป็นแบบบวกกำไรจำกัด"
+                              "why_en":  "Specialized precision optical packaging know-how yields durable margins for a contract manufacturer and strong AI transceiver volume, though pricing power trails IP owners.",
+                              "why_th":  "ความเชี่ยวชาญเฉพาะทางในการประกอบออปติกส์แม่นยำสูงช่วยรักษามาร์จิ้นมั่นคงและรับอานิสงส์ทรานซีฟเวอร์ AI เต็มที่ แต่อำนาจตั้งราคายังเป็นรองเจ้าของเทคโนโลยี"
                           },
                    "GLW":  {
                                "m":  [
                                          16,
                                          12,
-                                         7,
-                                         17,
-                                         13
+                                         5,
+                                         16,
+                                         12
                                      ],
                                "o":  [
                                          10,
@@ -1572,98 +1586,98 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                          13,
                                          13
                                      ],
-                               "why_en":  "Materials-science IP and unmatched fiber scale anchor a solid moat and leading AI cabling share, though non-AI segments dilute overall AI opportunity.",
-                               "why_th":  "ทรัพย์สินทางปัญญาด้านวัสดุศาสตร์และขนาดการผลิตไฟเบอร์อันดับหนึ่งสร้างป้อมปราการแข็งแกร่งและส่วนแบ่งสายไฟเบอร์ AI สูง แต่ธุรกิจที่ไม่ใช่ AI ช่วยเจือจางโอกาส AI โดยรวม"
+                               "why_en":  "World-class glass and fiber IP plus scale drive major hyperscaler AI fiber deals, though capital intensity and large non-AI segments cap overall exposure.",
+                               "why_th":  "เทคโนโลยีและขนาดการผลิตใยแก้วนำแสงระดับโลกช่วยคว้าดีลไฟเบอร์ AI รายใหญ่ แต่ธุรกิจใช้เงินลงทุนสูงและสัดส่วนธุรกิจอื่นยังมากจึงจำกัดแรงส่งรวม"
                            },
                    "HPE":  {
                                "m":  [
-                                         12,
-                                         13,
                                          11,
+                                         13,
+                                         10,
                                          14,
-                                         11
+                                         10
                                      ],
                                "o":  [
                                          10,
-                                         15,
-                                         12,
-                                         8,
-                                         13
+                                         14,
+                                         11,
+                                         7,
+                                         11
                                      ],
-                               "why_en":  "Enterprise scale plus Juniper networking and Cray supercomputing strengthen its moat, while thin AI server margins and legacy IT mix keep opportunity moderate.",
-                               "why_th":  "ขนาดธุรกิจองค์กรบวกเครือข่าย Juniper และซูเปอร์คอมพิวเตอร์ Cray ช่วยเสริมป้อมปราการ แต่อัตรากำไรเซิร์ฟเวอร์ AI ที่บางและสัดส่วนไอทีดั้งเดิมทำให้โอกาสอยู่ระดับกลาง"
+                               "why_en":  "Enterprise scale and the Juniper networking acquisition strengthen stickiness, but thin operating margins and third-tier AI positioning keep both moat and upside moderate.",
+                               "why_th":  "ฐานลูกค้าองค์กรและการเข้าซื้อ Juniper ช่วยเพิ่มความเหนียวแน่น แต่กำไรจากการดำเนินงานที่บางและตำแหน่งอันดับรองในตลาด AI ทำให้ป้อมปราการและโอกาสอยู่ในระดับปานกลาง"
                            },
                    "JBL":  {
                                "m":  [
-                                         10,
-                                         11,
-                                         6,
-                                         15,
-                                         12
-                                     ],
-                               "o":  [
-                                         11,
-                                         15,
-                                         13,
                                          8,
+                                         11,
+                                         5,
+                                         15,
                                          11
                                      ],
-                               "why_en":  "Massive global manufacturing scale and steady execution underpin a moderate moat, while diversified non-AI segments and contract-manufacturing pricing cap AI opportunity.",
-                               "why_th":  "ขนาดโรงงานผลิตระดับโลกและการดำเนินงานสม่ำเสมอช่วยพยุงป้อมปราการระดับกลาง แต่ธุรกิจที่ไม่ใช่ AI ที่หลากหลายและข้อจำกัดราคาของธุรกิจรับจ้างผลิตจำกัดโอกาสจาก AI"
+                               "o":  [
+                                         10,
+                                         14,
+                                         12,
+                                         6,
+                                         10
+                                     ],
+                               "why_en":  "Global manufacturing scale captures growing cloud and AI rack assembly volume, but commodity contract-manufacturing economics and 5% margins limit moat and pricing power.",
+                               "why_th":  "ขนาดโรงงานระดับโลกช่วยรับงานประกอบแร็กคลาวด์และ AI ที่เพิ่มขึ้น แต่ธุรกิจรับจ้างผลิตที่มีมาร์จิ้นราว 5% จำกัดป้อมปราการและอำนาจตั้งราคา"
                            },
                    "KEYS":  {
                                 "m":  [
                                           17,
                                           16,
-                                          13,
+                                          11,
                                           15,
-                                          16
+                                          15
                                       ],
                                 "o":  [
                                           9,
                                           14,
                                           17,
-                                          14,
-                                          13
+                                          13,
+                                          12
                                       ],
-                                "why_en":  "Industry-standard high-speed test IP and lab switching costs build a wide moat and gatekeeper role, though modest AI revenue share moderates total opportunity.",
-                                "why_th":  "เทคโนโลยีเครื่องมือทดสอบความเร็วสูงที่เป็นมาตรฐานอุตสาหกรรมและต้นทุนเปลี่ยนย้ายในแล็บสร้างป้อมปราการกว้างและบทบาทด่านสำคัญ แต่สัดส่วนรายได้ AI ที่ยังไม่สูงมากจำกัดโอกาสโดยรวม"
+                                "why_en":  "Dominant high-speed test IP and lab lock-in create a wide moat and essential AI validation role, though modest 15% AI exposure limits total upside.",
+                                "why_th":  "ความเป็นผู้นำเครื่องมือทดสอบความเร็วสูงและมาตรฐานในห้องแล็บสร้างป้อมปราการแกร่งและบทบาทสำคัญต่อ AI แต่สัดส่วนรายได้ AI เพียง 15% จำกัดแรงหนุนรวม"
                             },
                    "LITE":  {
                                 "m":  [
-                                          16,
+                                          17,
                                           12,
-                                          7,
+                                          6,
                                           13,
                                           8
                                       ],
                                 "o":  [
-                                          15,
-                                          18,
                                           16,
                                           17,
-                                          16
+                                          17,
+                                          17,
+                                          15
                                       ],
-                                "why_en":  "Acute 200G EML and CW laser bottlenecks plus OCS and CPO optionality create top-tier AI opportunity, while historically volatile margins constrain its moat.",
-                                "why_th":  "ภาวะขาดแคลนชิปเลเซอร์ EML 200G และ CW รวมถึงโอกาสจากสวิตช์แสง OCS และ CPO สร้างโอกาส AI ระดับท็อป แต่อัตรากำไรที่ผันผวนในอดีตจำกัดคะแนนป้อมปราการ"
+                                "why_en":  "Sold-out InP laser chips, NVIDIA backing, and optical circuit switches put Lumentum at AI\u0027s premier photonic bottleneck, though past losses temper moat durability.",
+                                "why_th":  "ชิปเลเซอร์ InP ที่ขายหมดล่วงหน้า แรงหนุนจาก NVIDIA และสวิตช์ OCS ทำให้ครองคอขวดสำคัญที่สุดของ AI แต่ประวัติขาดทุนในอดีตยังจำกัดความทนทานของป้อมปราการ"
                             },
                    "MTSI":  {
                                 "m":  [
                                           15,
                                           13,
-                                          6,
-                                          10,
+                                          5,
+                                          9,
                                           13
                                       ],
                                 "o":  [
                                           11,
-                                          16,
+                                          15,
                                           13,
-                                          12,
-                                          13
+                                          11,
+                                          12
                                       ],
-                                "why_en":  "Specialized compound-semiconductor optical and analog IP sustains strong margins and niche AI growth, though modest scale and 70% non-AI mix moderate both scores.",
-                                "why_th":  "ความเชี่ยวชาญชิปแอนะล็อกและออปติคัลสารกึ่งตัวนำเฉพาะทางช่วยรักษาอัตรากำไรสูงและการเติบโตเฉพาะกลุ่มด้าน AI แต่ขนาดธุรกิจไม่ใหญ่และสัดส่วนนอก AI 70% ทำให้คะแนนทั้งสองด้านอยู่ระดับกลาง"
+                                "why_en":  "Specialized high-speed analog and optical chip IP supports solid margins and steady AI datacom growth, though modest scale and 70% non-AI mix cap upside.",
+                                "why_th":  "เทคโนโลยีชิปแอนะล็อกและออปติกส์ความเร็วสูงช่วยหนุนมาร์จิ้นและการเติบโตในดาต้าเซ็นเตอร์ AI แต่ขนาดธุรกิจเล็กและสัดส่วนนอก AI สูงถึง 70% จำกัดโอกาส"
                             },
                    "NTAP":  {
                                 "m":  [
@@ -1675,35 +1689,35 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                       ],
                                 "o":  [
                                           8,
+                                          12,
                                           13,
-                                          13,
-                                          9,
-                                          12
+                                          7,
+                                          11
                                       ],
-                                "why_en":  "Sticky ONTAP data gravity and native three-cloud integration build a strong moat, but modest direct AI share and storage competition limit AI opportunity.",
-                                "why_th":  "ระบบปฏิบัติการข้อมูล ONTAP ที่เปลี่ยนย้ายยากและการเชื่อมต่อเนทีฟกับคลาวด์ใหญ่ทั้งสามแห่งสร้างป้อมปราการแกร่ง แต่สัดส่วนรายได้ AI โดยตรงที่ยังน้อยและการแข่งขันสูงจำกัดโอกาส AI"
+                                "why_en":  "High ONTAP data gravity and native multi-cloud integration sustain a strong storage moat, but slow overall growth and modest direct AI exposure limit opportunity.",
+                                "why_th":  "ความเหนียวแน่นของระบบจัดเก็บข้อมูล ONTAP และการผสานคลาวด์หลักสร้างป้อมปราการแกร่ง แต่การเติบโตช้าและสัดส่วนรายได้ AI โดยตรงที่จำกัดลดทอนโอกาส"
                             },
                    "ONDS":  {
                                 "m":  [
-                                          10,
                                           9,
+                                          8,
+                                          4,
                                           5,
-                                          6,
-                                          4
+                                          2
                                       ],
                                 "o":  [
                                           9,
-                                          15,
-                                          9,
+                                          13,
                                           7,
-                                          13
+                                          5,
+                                          10
                                       ],
-                                "why_en":  "Early autonomous drone and counter-UAS wins tap a fast-growing defense market, but small scale, losses, and major defense rivals keep both scores low.",
-                                "why_th":  "โดรนอัตโนมัติและระบบต่อต้านโดรนเจาะตลาดกลาโหมที่โตเร็วได้ดีในช่วงต้น แต่ขนาดเล็ก ผลขาดทุน และคู่แข่งกลาโหมรายใหญ่ทำให้คะแนนทั้งป้อมปราการและโอกาสยังต่ำ"
+                                "why_en":  "Rapid defense-drone roll-up offers niche autonomy optionality, but tiny scale, severe operating losses, and fierce defense rivals leave a weak moat and unproven AI upside.",
+                                "why_th":  "การขยายธุรกิจโดรนกลาโหมผ่านการควบรวมเปิดโอกาสเฉพาะกลุ่ม แต่ขนาดเล็ก ขาดทุนหนัก และคู่แข่งด้านกลาโหมที่แข็งแกร่งทำให้ป้อมปราการอ่อนแอและโอกาส AI ยังไม่พิสูจน์"
                             },
                    "SANM":  {
                                 "m":  [
-                                          10,
+                                          9,
                                           11,
                                           5,
                                           13,
@@ -1711,49 +1725,49 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                       ],
                                 "o":  [
                                           13,
-                                          16,
-                                          13,
-                                          9,
-                                          11
+                                          15,
+                                          12,
+                                          7,
+                                          10
                                       ],
-                                "why_en":  "Acquiring ZT Systems\u0027 factories lifts AI rack scale and opportunity, though low contract-manufacturing margins, integration risk, and limited pricing power constrain its moat.",
-                                "why_th":  "การซื้อโรงงาน ZT Systems ยกระดับขนาดการผลิตแร็ค AI และโอกาสเติบโต แต่อัตรากำไรรับจ้างผลิตที่ต่ำ ความเสี่ยงในการควบรวม และอำนาจตั้งราคาจำกัดกดดันคะแนนป้อมปราการ"
+                                "why_en":  "Acquiring ZT Systems\u0027 factories lifted Sanmina into major AI rack assembly, yet low-margin contract manufacturing and intense ODM competition constrain its moat and pricing power.",
+                                "why_th":  "การซื้อโรงงาน ZT Systems ยกระดับสู่ผู้ประกอบแร็ก AI รายใหญ่ แต่ธุรกิจรับจ้างผลิตมาร์จิ้นต่ำและการแข่งขัน ODM รุนแรงจำกัดป้อมปราการและอำนาจตั้งราคา"
                             },
                    "SMCI":  {
                                 "m":  [
-                                          10,
+                                          11,
                                           7,
-                                          5,
-                                          12,
-                                          6
+                                          6,
+                                          14,
+                                          7
                                       ],
                                 "o":  [
                                           16,
                                           16,
-                                          13,
-                                          7,
+                                          14,
+                                          8,
                                           10
                                       ],
-                                "why_en":  "High AI GPU server exposure drives strong revenue growth, but low switching costs, thin volatile margins, and intense OEM competition keep its moat weak.",
-                                "why_th":  "สัดส่วนเซิร์ฟเวอร์ AI GPU ที่สูงช่วยดันรายได้โตแรง แต่ต้นทุนการเปลี่ยนผู้ขายต่ำ อัตรากำไรบางและผันผวน รวมถึงการแข่งขันรุนแรงจากผู้ผลิตรายอื่นทำให้ป้อมปราการอ่อนแอ"
+                                "why_en":  "Rapid liquid-cooled AI rack execution drove explosive revenue scale, but low switching costs, volatile margins, and governance overhangs keep its moat weak.",
+                                "why_th":  "ความเร็วในการส่งมอบแร็ก AI ระบายความร้อนด้วยของเหลวหนุนรายได้โตก้าวกระโดด แต่ต้นทุนเปลี่ยนเจ้าต่ำ มาร์จิ้นผันผวน และประเด็นธรรมาภิบาลทำให้ป้อมปราการอ่อนแอ"
                             },
                    "TEL":  {
                                "m":  [
-                                         14,
                                          15,
+                                         16,
                                          8,
-                                         17,
+                                         16,
                                          16
                                      ],
                                "o":  [
                                          8,
                                          15,
-                                         13,
+                                         14,
                                          11,
                                          12
                                      ],
-                               "why_en":  "Specified automotive and industrial connectors provide durable margins and a strong moat, while a small 12% AI mix trailing Amphenol limits opportunity.",
-                               "why_th":  "ตัวเชื่อมต่อเฉพาะทางในยานยนต์และอุตสาหกรรมสร้างอัตรากำไรที่ยั่งยืนและป้อมปราการแข็งแกร่ง แต่สัดส่วน AI ที่เล็กเพียง 12% และตามหลัง Amphenol จำกัดโอกาสจาก AI"
+                               "why_en":  "Highly specified connectors, global scale, and rising 20% margins create a strong moat, while growing AI/CPO share is diluted by heavy automotive exposure.",
+                               "why_th":  "คอนเนกเตอร์มาตรฐานเฉพาะทาง ขนาดธุรกิจระดับโลก และมาร์จิ้น 20% สร้างป้อมปราการแข็งแกร่ง แต่โอกาสจาก AI และ CPO ยังถูกถ่วงด้วยสัดส่วนธุรกิจยานยนต์สูง"
                            }
                }
 },
@@ -2172,88 +2186,90 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
     "model":  "gpt-6.2-sol",
     "effort":  "high",
     "account":  "Codex (ChatGPT)",
-    "generatedAt":  "2026-12-11T03:37:50Z",
+    "generatedAt":  "2026-12-19T13:31:18Z",
     "costUsd":  null,
+    "durationSec":  94,
+    "tokens":  24389,
     "stocks":  {
                    "AAOI":  {
                                 "m":  [
                                           13,
                                           9,
                                           4,
-                                          8,
-                                          3
+                                          9,
+                                          4
                                       ],
                                 "o":  [
-                                          12,
-                                          18,
+                                          14,
+                                          17,
+                                          9,
                                           10,
-                                          8,
-                                          10
+                                          11
                                       ],
-                                "why_en":  "In-house lasers support faster AI optics, with recurring operating losses limiting durability and reported FY2025 data-center sales accounting for 43% of revenue. [FY2025 filing](https://www.sec.gov/Archives/edgar/data/1158114/000143774926005875/aaoi20251231_10k.htm)",
-                                "why_th":  "เลเซอร์ที่ผลิตเองช่วยให้บริษัททำโมดูลออปติคัลความเร็วสูงขึ้นสำหรับ AI โดยผลขาดทุนจากการดำเนินงานต่อเนื่องจำกัดความแข็งแกร่งระยะยาว และยอดขายให้ศูนย์ข้อมูลคิดเป็น 43% ของรายได้ปีงบประมาณ 2025"
+                                "why_en":  "In-house lasers differentiate its transceivers, and rising AI optics demand offers substantial upside from a small base with inconsistent profitability.",
+                                "why_th":  "เลเซอร์ที่ผลิตเองช่วยให้ทรานซีฟเวอร์แตกต่างจากคู่แข่ง และความต้องการอุปกรณ์ออปติกสำหรับ AI เปิดโอกาสให้โตจากฐานธุรกิจขนาดเล็กที่กำไรยังไม่สม่ำเสมอ"
                             },
                    "ALAB":  {
                                 "m":  [
-                                          17,
-                                          14,
-                                          11,
+                                          16,
+                                          15,
                                           12,
-                                          12
+                                          11,
+                                          10
                                       ],
                                 "o":  [
                                           19,
                                           18,
-                                          17,
+                                          16,
                                           14,
                                           17
                                       ],
-                                "why_en":  "Qualified connectivity chips raise switching costs, and the Scorpio production ramp and CXL memory expansion broaden Astera’s AI opportunity beyond retimers. [Q3 results](https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-reports-third-quarter-2026-financial-results)",
-                                "why_th":  "ชิปเชื่อมต่อที่ผ่านการรับรองทำให้ลูกค้าเปลี่ยนผู้ขายได้ยากขึ้น ส่วนการเร่งผลิต Scorpio และการขยายหน่วยความจำผ่าน CXL เปิดโอกาสในตลาด AI นอกเหนือจากชิปรีไทเมอร์"
+                                "why_en":  "Qualified PCIe and CXL designs underpin a young moat, and growing AI server complexity creates demand for its retimers, cables and fabric switches.",
+                                "why_th":  "ชิป PCIe และ CXL ที่ผ่านการรับรองในระบบลูกค้าเริ่มสร้างความได้เปรียบ และเซิร์ฟเวอร์ AI ที่ซับซ้อนขึ้นหนุนความต้องการชิปปรับสัญญาณ สายเชื่อมต่อ และสวิตช์ของบริษัท"
                             },
                    "ANET":  {
                                 "m":  [
                                           17,
                                           18,
-                                          15,
                                           16,
+                                          17,
                                           19
                                       ],
                                 "o":  [
                                           13,
-                                          19,
                                           18,
-                                          13,
+                                          18,
+                                          14,
                                           16
                                       ],
-                                "why_en":  "EOS is embedded in network operations and supports sustained high margins, giving Arista a strong position as hyperscalers expand Ethernet fabrics for AI clusters. [Q3 results](https://www.arista.com/en/company/news/press-release/25025-pr-20261103)",
-                                "why_th":  "EOS ฝังอยู่ในกระบวนการดูแลเครือข่ายและช่วยรักษาอัตรากำไรสูง ทำให้ Arista อยู่ในตำแหน่งที่ได้เปรียบเมื่อผู้ให้บริการคลาวด์รายใหญ่ขยายเครือข่าย Ethernet สำหรับคลัสเตอร์ AI"
+                                "why_en":  "EOS is deeply embedded in customer operations and supports consistently high margins, and Ethernet adoption in large AI clusters extends Arista\u0027s leadership.",
+                                "why_th":  "EOS ฝังอยู่ในระบบงานของลูกค้าและช่วยให้อัตรากำไรสูงสม่ำเสมอ ขณะที่การใช้ Ethernet ในคลัสเตอร์ AI ขนาดใหญ่ช่วยต่อยอดความเป็นผู้นำของ Arista"
                             },
                    "APH":  {
                                "m":  [
-                                         16,
-                                         16,
-                                         9,
+                                         15,
+                                         15,
+                                         7,
                                          18,
                                          18
                                      ],
                                "o":  [
-                                         12,
+                                         11,
                                          17,
-                                         18,
-                                         13,
+                                         17,
+                                         14,
                                          15
                                      ],
-                               "why_en":  "Design wins and manufacturing scale protect Amphenol’s connector franchise, and its copper, fiber and power products capture more spending per AI rack. [Q3 results](https://investors.amphenol.com/news-and-events/news-details/2026/Amphenol-Reports-Record-Third-Quarter-2026-Results-and-Announces-Dividend-Increase-and-New-Stock-Repurchase-Program/default.aspx)",
-                               "why_th":  "การที่ลูกค้าเลือกใช้ชิ้นส่วนตั้งแต่ขั้นออกแบบและกำลังผลิตขนาดใหญ่ช่วยรักษาความได้เปรียบในธุรกิจคอนเนกเตอร์ ส่วนผลิตภัณฑ์ทองแดง ใยแก้ว และระบบจ่ายไฟช่วยเพิ่มยอดขายต่อแร็ก AI"
+                               "why_en":  "Amphenol\u0027s scale and connectors designed into customer products support durable profitability, and faster copper and fiber links increase the value it can capture per AI rack.",
+                               "why_th":  "ขนาดธุรกิจและคอนเน็กเตอร์ที่ลูกค้าเลือกใช้ตั้งแต่ขั้นออกแบบช่วยให้ Amphenol ทำกำไรได้ต่อเนื่อง ส่วนลิงก์ทองแดงและใยแก้วที่เร็วขึ้นเพิ่มมูลค่าที่บริษัทขายได้ต่อแร็ก AI"
                            },
                    "CIEN":  {
                                 "m":  [
-                                          18,
+                                          17,
                                           15,
                                           9,
                                           14,
-                                          11
+                                          10
                                       ],
                                 "o":  [
                                           11,
@@ -2262,314 +2278,314 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                           14,
                                           15
                                       ],
-                                "why_en":  "WaveLogic coherent optics and installed transport systems underpin Ciena’s lead in linking data centers, with emerging opportunities for shorter optical links inside AI facilities. [Investor forum](https://s25.q4cdn.com/550667411/files/content_files/Ciena_2026_Investor_Forum_Highlights_FINAL.pdf)",
-                                "why_th":  "เทคโนโลยีออปติคัลแบบโคฮีเรนต์ WaveLogic และระบบรับส่งข้อมูลที่ติดตั้งแล้วหนุนความเป็นผู้นำด้านการเชื่อมศูนย์ข้อมูล พร้อมเปิดโอกาสในลิงก์ออปติคัลระยะสั้นภายในศูนย์ข้อมูล AI"
+                                "why_en":  "Ciena\u0027s coherent optics and installed systems support customer retention, and expanding AI campuses create demand for faster links between data centers.",
+                                "why_th":  "เทคโนโลยีออปติกแบบโคฮีเรนต์และระบบที่ติดตั้งอยู่แล้วช่วยให้ Ciena รักษาลูกค้าได้ ส่วนการขยายศูนย์ข้อมูล AI เพิ่มความต้องการลิงก์ความเร็วสูงระหว่างศูนย์"
                             },
                    "CLS":  {
                                "m":  [
-                                         12,
+                                         11,
                                          13,
                                          7,
-                                         14,
-                                         11
+                                         15,
+                                         10
                                      ],
                                "o":  [
                                          15,
-                                         18,
+                                         17,
                                          15,
-                                         9,
-                                         13
+                                         10,
+                                         14
                                      ],
-                               "why_en":  "Co-design relationships with hyperscalers make Celestica harder to replace and position it to grow with AI rack deployments and the transition to 1.6T switches. [Investor day](https://celestica.gcs-web.com/static-files/eae1cdfa-c5fe-40df-84d4-fa8f145491aa)",
-                               "why_th":  "การร่วมออกแบบกับผู้ให้บริการคลาวด์รายใหญ่ทำให้หาผู้ผลิตมาทดแทน Celestica ได้ยากขึ้น และช่วยให้บริษัทเติบโตตามการติดตั้งแร็ก AI และการเปลี่ยนไปใช้สวิตช์ 1.6T"
+                               "why_en":  "Joint design and manufacturing with hyperscalers make Celestica harder to replace and position it to capture rising demand for AI racks and switches.",
+                               "why_th":  "การร่วมออกแบบและผลิตกับผู้ให้บริการคลาวด์รายใหญ่ทำให้เปลี่ยนจาก Celestica ได้ยากขึ้น และช่วยให้บริษัทรับความต้องการแร็กและสวิตช์ AI ที่เพิ่มขึ้น"
                            },
                    "COHR":  {
                                 "m":  [
-                                          18,
-                                          13,
-                                          8,
                                           17,
-                                          9
+                                          13,
+                                          6,
+                                          16,
+                                          10
                                       ],
                                 "o":  [
-                                          14,
+                                          15,
                                           18,
                                           17,
-                                          17,
+                                          16,
                                           16
                                       ],
-                                "why_en":  "Integrated photonics and high-volume six-inch indium phosphide production give Coherent a cost and supply advantage as demand for high-speed AI transceivers grows. [CHIPS program](https://www.nist.gov/system/files/documents/2026/06/16/CHIPS%20Coherent%20Press%20Release%202026-06-16_Final%20Version.pdf#page=1)",
-                                "why_th":  "การผลิตชิ้นส่วนโฟโตนิกส์ครบวงจรและเวเฟอร์อินเดียมฟอสไฟด์ขนาดหกนิ้วในปริมาณมากทำให้ Coherent ได้เปรียบด้านต้นทุนและการจัดหา เมื่อความต้องการโมดูลรับส่งข้อมูลความเร็วสูงสำหรับ AI เพิ่มขึ้น"
+                                "why_en":  "Coherent\u0027s integrated materials, laser and transceiver production gives it a manufacturing edge as AI networks move to 800G and 1.6T links.",
+                                "why_th":  "Coherent ผลิตได้ครบตั้งแต่วัสดุและเลเซอร์ไปจนถึงทรานซีฟเวอร์ จึงได้เปรียบด้านการผลิตเมื่อเครือข่าย AI ขยับไปใช้ลิงก์ 800G และ 1.6T"
                             },
                    "CRDO":  {
                                 "m":  [
                                           17,
                                           13,
-                                          8,
+                                          9,
                                           12,
-                                          11
+                                          10
                                       ],
                                 "o":  [
                                           19,
                                           18,
-                                          18,
+                                          17,
                                           15,
-                                          17
+                                          16
                                       ],
-                                "why_en":  "SerDes expertise underpins Credo’s lead in active electrical cables for AI clusters, and silicon photonics opens a second growth path in optical links. [Optics expansion](https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Completes-Acquisition-of-DustPhotonics/default.aspx)",
-                                "why_th":  "ความเชี่ยวชาญด้าน SerDes ช่วยให้ Credo เป็นผู้นำด้านสายเคเบิลไฟฟ้าแบบแอ็กทีฟสำหรับคลัสเตอร์ AI ส่วนซิลิคอนโฟโตนิกส์เปิดทางให้เติบโตในตลาดลิงก์ออปติคัล"
+                                "why_en":  "Low-power SerDes and qualified cable designs differentiate Credo, and AI clusters are driving demand for its active electrical cables and optical signal processors.",
+                                "why_th":  "SerDes ที่กินไฟต่ำและสายที่ผ่านการรับรองช่วยให้ Credo แตกต่างจากคู่แข่ง ส่วนคลัสเตอร์ AI หนุนความต้องการสายไฟฟ้าแบบแอ็กทีฟและชิปประมวลผลสัญญาณออปติก"
                             },
                    "CSCO":  {
                                 "m":  [
-                                          17,
+                                          16,
                                           18,
                                           18,
                                           19,
-                                          18
+                                          17
                                       ],
                                 "o":  [
-                                          6,
-                                          19,
-                                          14,
-                                          12,
-                                          16
+                                          5,
+                                          17,
+                                          13,
+                                          9,
+                                          15
                                       ],
-                                "why_en":  "Cisco’s installed base and partner ecosystem sustain high switching costs, and Silicon One gives it an AI growth path from 6% FY2026 hyperscaler AI exposure. [FY2026 annual report](https://www.cisco.com/c/dam/en_us/about/annual-report/2026-cisco-full-annual-report.pdf#page=4)",
-                                "why_th":  "ฐานลูกค้าเดิมและเครือข่ายพันธมิตรทำให้การเปลี่ยนผู้ขายมีต้นทุนสูง ขณะที่ Silicon One เปิดทางให้เติบโตจากรายได้โครงสร้างพื้นฐาน AI ของผู้ให้บริการคลาวด์รายใหญ่ ซึ่งคิดเป็น 6% ของรายได้ปีงบประมาณ 2026"
+                                "why_en":  "Cisco\u0027s installed base and partner ecosystem make switching costly, and Ethernet and networking chips offer expansion from a small direct AI revenue base.",
+                                "why_th":  "ฐานลูกค้าเดิมและเครือข่ายพันธมิตรของ Cisco ทำให้การย้ายระบบมีต้นทุนสูง ส่วน Ethernet และชิปเครือข่ายเปิดทางให้รายได้จาก AI โดยตรงเติบโตจากฐานที่ยังเล็ก"
                             },
                    "DELL":  {
                                 "m":  [
+                                          11,
                                           12,
-                                          13,
-                                          12,
+                                          10,
                                           18,
-                                          12
+                                          13
                                       ],
                                 "o":  [
-                                          13,
-                                          18,
+                                          11,
                                           17,
+                                          16,
                                           8,
                                           14
                                       ],
-                                "why_en":  "Supply-chain scale and enterprise support help Dell ship AI racks at volume, with AI-optimized servers reaching 40% of latest-quarter sales and accelerator suppliers retaining leverage. [Q3 results](https://www.dell.com/en-us/newsroom/announcements/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results/)",
-                                "why_th":  "ห่วงโซ่อุปทานขนาดใหญ่และบริการสำหรับลูกค้าองค์กรช่วยให้ Dell ส่งมอบแร็ก AI ได้จำนวนมาก โดยเซิร์ฟเวอร์ที่ปรับแต่งสำหรับ AI คิดเป็น 40% ของยอดขายไตรมาสล่าสุด และผู้ขายชิปเร่งประมวลผลยังมีอำนาจต่อรอง"
+                                "why_en":  "Dell\u0027s supply-chain scale and enterprise relationships help it win AI rack deployments, with dependence on third-party accelerators limiting pricing power.",
+                                "why_th":  "ขนาดห่วงโซ่อุปทานและความสัมพันธ์กับลูกค้าองค์กรช่วยให้ Dell ชนะงานติดตั้งแร็ก AI โดยการพึ่งชิปเร่งประมวลผลจากผู้ผลิตรายอื่นจำกัดอำนาจตั้งราคา"
                             },
                    "FN":  {
                               "m":  [
-                                        14,
-                                        14,
+                                        15,
+                                        15,
                                         6,
                                         15,
                                         14
                                     ],
                               "o":  [
-                                        13,
-                                        18,
-                                        16,
                                         12,
-                                        12
+                                        17,
+                                        16,
+                                        13,
+                                        13
                                     ],
-                              "why_en":  "Precision optical assembly and customer qualification make Fabrinet hard to replace, and rising data-center demand increases utilization of its specialized manufacturing capacity. [Quarterly filing](https://www.sec.gov/Archives/edgar/data/1408710/000140871026000041/fn-20260925.htm)",
-                              "why_th":  "การประกอบชิ้นส่วนออปติคัลความแม่นยำสูงและการผ่านการรับรองจากลูกค้าทำให้หาผู้ผลิตมาทดแทน Fabrinet ได้ยาก ส่วนความต้องการจากศูนย์ข้อมูลที่เพิ่มขึ้นช่วยให้โรงงานเฉพาะทางใช้กำลังผลิตได้มากขึ้น"
+                              "why_en":  "Precision optical assembly and lengthy customer qualification make Fabrinet hard to replace as AI demand grows for higher-speed transceivers.",
+                              "why_th":  "ความชำนาญด้านการประกอบออปติกความแม่นยำสูงและการรับรองที่ใช้เวลานานทำให้เปลี่ยนจาก Fabrinet ได้ยาก ในช่วงที่ AI ดันความต้องการทรานซีฟเวอร์ความเร็วสูงขึ้น"
                           },
                    "GLW":  {
                                "m":  [
                                          18,
-                                         14,
+                                         13,
                                          7,
                                          18,
                                          13
                                      ],
                                "o":  [
                                          9,
+                                         16,
                                          17,
-                                         17,
-                                         15,
+                                         14,
                                          14
                                      ],
-                               "why_en":  "Materials expertise and fiber manufacturing scale support Corning’s moat, and its multiyear Meta agreement gives it direct exposure to denser AI data-center cabling. [Meta agreement](https://investor.corning.com/news-and-events/news/news-details/2026/Corning-and-Meta-Announce-Multiyear-up-to-6-Billion-Agreement-to-Accelerate-US-Data-Center-Buildout/)",
-                               "why_th":  "ความเชี่ยวชาญด้านวัสดุและการผลิตใยแก้วนำแสงขนาดใหญ่ช่วยรักษาความได้เปรียบของ Corning ส่วนสัญญาหลายปีกับ Meta ทำให้บริษัทได้ประโยชน์โดยตรงจากการเดินสายที่หนาแน่นขึ้นในศูนย์ข้อมูล AI"
+                               "why_en":  "Corning\u0027s materials expertise and fiber production scale are hard to replicate, and denser AI networks increase demand for its fiber and cabling.",
+                               "why_th":  "ความเชี่ยวชาญด้านวัสดุและกำลังผลิตใยแก้วของ Corning เลียนแบบได้ยาก ส่วนเครือข่าย AI ที่หนาแน่นขึ้นเพิ่มความต้องการใยแก้วและระบบสาย"
                            },
                    "HPE":  {
                                "m":  [
+                                         13,
                                          14,
-                                         15,
-                                         14,
-                                         16,
-                                         10
-                                     ],
-                               "o":  [
-                                         10,
-                                         18,
-                                         14,
-                                         9,
-                                         15
-                                     ],
-                               "why_en":  "Enterprise support and installed infrastructure anchor HPE’s moat, and Juniper broadens its opportunity to sell networking alongside AI systems. [FY2026 results](https://www.hpe.com/us/en/newsroom/press-release/2026/11/hpe-reports-fiscal-2026-fourth-quarter-results.html)",
-                               "why_th":  "บริการสำหรับองค์กรและระบบที่ลูกค้าใช้อยู่ช่วยรักษาความได้เปรียบของ HPE ส่วน Juniper เพิ่มโอกาสขายระบบเครือข่ายควบคู่กับระบบ AI"
-                           },
-                   "JBL":  {
-                               "m":  [
-                                         11,
                                          12,
-                                         7,
                                          16,
                                          11
                                      ],
                                "o":  [
-                                         13,
+                                         9,
                                          17,
+                                         13,
+                                         9,
+                                         14
+                                     ],
+                               "why_en":  "Enterprise relationships and systems integration support HPE\u0027s moat, and supercomputing expertise and Juniper networking broaden its AI infrastructure opportunity.",
+                               "why_th":  "ความสัมพันธ์กับลูกค้าองค์กรและความสามารถในการรวมระบบช่วยรักษาความได้เปรียบของ HPE ส่วนความเชี่ยวชาญด้านซูเปอร์คอมพิวเตอร์และเครือข่ายของ Juniper เพิ่มโอกาสในตลาดโครงสร้างพื้นฐาน AI"
+                           },
+                   "JBL":  {
+                               "m":  [
+                                         10,
+                                         13,
+                                         6,
+                                         17,
+                                         11
+                                     ],
+                               "o":  [
+                                         10,
+                                         16,
                                          14,
                                          8,
-                                         13
+                                         12
                                      ],
-                               "why_en":  "Global manufacturing scale and qualified production lines help Jabil win AI infrastructure work, with modest operating margins limiting evidence of pricing power. [FY2026 results](https://www.sec.gov/Archives/edgar/data/898293/000162828026063890/jbl-20260930ex991.htm)",
-                               "why_th":  "เครือข่ายการผลิตทั่วโลกและสายการผลิตที่ผ่านการรับรองช่วยให้ Jabil ได้งานโครงสร้างพื้นฐาน AI โดยอัตรากำไรจากการดำเนินงานยังอยู่ในระดับจำกัด จึงมีหลักฐานเรื่องอำนาจกำหนดราคาไม่มาก"
+                               "why_en":  "Manufacturing scale and customer qualifications support recurring programs, and AI hardware adds volume in a competitive contract manufacturing market.",
+                               "why_th":  "ขนาดการผลิตและการผ่านการรับรองจากลูกค้าช่วยให้ Jabil ได้งานต่อเนื่อง ส่วนฮาร์ดแวร์ AI เพิ่มปริมาณงานในตลาดรับจ้างผลิตที่แข่งขันสูง"
                            },
                    "KEYS":  {
                                 "m":  [
                                           17,
+                                          17,
+                                          12,
                                           16,
-                                          13,
-                                          15,
-                                          16
+                                          15
                                       ],
                                 "o":  [
-                                          9,
+                                          8,
                                           16,
                                           17,
-                                          13,
-                                          14
+                                          14,
+                                          15
                                       ],
-                                "why_en":  "Calibrated instruments and established test workflows make Keysight difficult to replace, and faster AI interconnects increase demand for wireline validation. [FY2026 presentation](https://s22.q4cdn.com/444849635/files/doc_earnings/2026/q4/presentation/Q4-26-Results-Presentation.pdf#page=9)",
-                                "why_th":  "เครื่องมือที่ผ่านการสอบเทียบและกระบวนการทดสอบที่ลูกค้าใช้อยู่ทำให้เปลี่ยนจาก Keysight ได้ยาก ส่วนการเชื่อมต่อ AI ที่เร็วขึ้นเพิ่มความต้องการทดสอบและตรวจสอบลิงก์แบบใช้สาย"
+                                "why_en":  "Keysight\u0027s instruments and software are embedded in engineering workflows, and faster AI links require increasingly demanding testing and validation.",
+                                "why_th":  "เครื่องมือและซอฟต์แวร์ของ Keysight ฝังอยู่ในกระบวนการทำงานของวิศวกร และลิงก์ AI ที่เร็วขึ้นต้องอาศัยการทดสอบและตรวจสอบที่เข้มงวดขึ้น"
                             },
                    "LITE":  {
                                 "m":  [
                                           17,
-                                          13,
-                                          8,
-                                          15,
+                                          14,
+                                          6,
+                                          14,
                                           9
                                       ],
                                 "o":  [
                                           16,
                                           18,
                                           17,
-                                          18,
-                                          16
+                                          17,
+                                          17
                                       ],
-                                "why_en":  "Specialized laser chips give Lumentum leverage over tight AI optics supply, and optical circuit switches add growth after a volatile profitability record. [Q1 results](https://www.sec.gov/Archives/edgar/data/1633978/000162828026068655/lite_ex991xq1fy27.htm)",
-                                "why_th":  "ชิปเลเซอร์เฉพาะทางช่วยให้ Lumentum มีอำนาจต่อรองเมื่ออุปทานชิ้นส่วนออปติคัลสำหรับ AI ตึงตัว และสวิตช์วงจรออปติคัลเพิ่มช่องทางเติบโต หลังจากที่ผลกำไรในอดีตผันผวน"
+                                "why_en":  "Qualified laser chips are difficult to replicate and in tight supply, and optical circuit switches provide another avenue for growth in AI networks.",
+                                "why_th":  "ชิปเลเซอร์ที่ผ่านการรับรองเลียนแบบได้ยากและมีอุปทานจำกัด ส่วนสวิตช์วงจรออปติกเปิดโอกาสเติบโตอีกทางในเครือข่าย AI"
                             },
                    "MTSI":  {
                                 "m":  [
-                                          16,
+                                          15,
                                           13,
-                                          7,
-                                          12,
-                                          11
+                                          6,
+                                          11,
+                                          12
                                       ],
                                 "o":  [
-                                          11,
+                                          10,
                                           17,
-                                          14,
+                                          13,
                                           12,
                                           14
                                       ],
-                                "why_en":  "Analog design expertise and qualified components secure MACOM’s design wins, and faster AI optical links increase demand for its drivers, amplifiers and lasers. [FY2026 filing](https://ir.macom.com/static-files/bd2be4e4-354e-4778-b8b5-779368b7f39d#page=35)",
-                                "why_th":  "ความเชี่ยวชาญด้านการออกแบบวงจรแอนะล็อกและชิ้นส่วนที่ผ่านการรับรองช่วยให้ MACOM ได้รับเลือกใช้ในผลิตภัณฑ์ของลูกค้า ส่วนลิงก์ออปติคัล AI ที่เร็วขึ้นเพิ่มความต้องการชิปไดรเวอร์ แอมพลิฟายเออร์ และเลเซอร์"
+                                "why_en":  "Analog chip expertise and qualified designs help MACOM retain customers, and faster optical links expand demand for its drivers, amplifiers and lasers.",
+                                "why_th":  "ความเชี่ยวชาญด้านชิปแอนะล็อกและชิปที่ผ่านการรับรองช่วยให้ MACOM รักษาลูกค้าได้ ส่วนลิงก์ออปติกที่เร็วขึ้นหนุนความต้องการชิปขับสัญญาณ ตัวขยายสัญญาณ และเลเซอร์"
                             },
                    "NTAP":  {
                                 "m":  [
                                           15,
                                           17,
-                                          13,
                                           14,
+                                          15,
                                           16
                                       ],
                                 "o":  [
                                           6,
-                                          15,
-                                          13,
+                                          14,
+                                          12,
                                           8,
                                           14
                                       ],
-                                "why_en":  "ONTAP workflows create costly migrations, and Novus opens a path into GPU-cluster storage from a largely general-purpose enterprise storage base. [Q2 results](https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm)",
-                                "why_th":  "กระบวนการจัดการข้อมูลบน ONTAP ทำให้การย้ายระบบมีต้นทุนสูง ส่วน Novus เปิดทางสู่ตลาดระบบจัดเก็บข้อมูลสำหรับคลัสเตอร์ GPU ต่อยอดจากธุรกิจจัดเก็บข้อมูลทั่วไปสำหรับองค์กร"
+                                "why_en":  "ONTAP makes data migration costly, and enterprise AI can expand demand for NetApp\u0027s hybrid storage and data management.",
+                                "why_th":  "ONTAP ทำให้การย้ายข้อมูลไปยังระบบอื่นมีต้นทุนสูง และการใช้ AI ในองค์กรมีโอกาสเพิ่มความต้องการระบบจัดเก็บข้อมูลแบบไฮบริดและเครื่องมือจัดการข้อมูลของ NetApp"
                             },
                    "ONDS":  {
                                 "m":  [
-                                          10,
+                                          9,
                                           8,
+                                          4,
                                           5,
-                                          7,
-                                          3
+                                          1
                                       ],
                                 "o":  [
                                           8,
-                                          14,
-                                          9,
+                                          15,
+                                          8,
                                           5,
-                                          11
+                                          12
                                       ],
-                                "why_en":  "Integrated autonomy software supports early growth in unmanned systems, with acquisition-led expansion and operating losses limiting evidence of a durable moat. [Q3 filing](https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm)",
-                                "why_th":  "ซอฟต์แวร์ควบคุมอัตโนมัติแบบรวมระบบช่วยให้ธุรกิจระบบไร้คนขับเริ่มเติบโต โดยการขยายตัวที่ขับเคลื่อนด้วยการซื้อกิจการและผลขาดทุนจากการดำเนินงานทำให้ยังมีหลักฐานจำกัดว่าความได้เปรียบจะยั่งยืน"
+                                "why_en":  "Early autonomous systems deployments offer a foothold in a growing market, with limited scale and sustained losses holding down moat scores.",
+                                "why_th":  "การนำระบบอัตโนมัติไปใช้กับลูกค้ากลุ่มแรกช่วยให้ Ondas มีจุดยืนในตลาดที่กำลังโต โดยขนาดธุรกิจที่เล็กและการขาดทุนต่อเนื่องยังจำกัดความได้เปรียบ"
                             },
                    "SANM":  {
                                 "m":  [
-                                          10,
-                                          12,
+                                          11,
+                                          13,
                                           6,
-                                          15,
+                                          16,
                                           10
                                       ],
                                 "o":  [
                                           12,
-                                          18,
-                                          15,
+                                          17,
+                                          14,
                                           8,
-                                          12
+                                          13
                                       ],
-                                "why_en":  "Complex manufacturing and customer qualification support Sanmina’s position, and ZT Systems expands its AI rack capacity in a market with multiple qualified assemblers. [FY2026 presentation](https://s201.q4cdn.com/209924174/files/doc_financials/2026/q4/FINAL-SANM-Q4-and-FY26-Presentation-11_9_26.pdf#page=19)",
-                                "why_th":  "ความสามารถในการผลิตงานซับซ้อนและการผ่านการรับรองจากลูกค้าช่วยรักษาตำแหน่งของ Sanmina ส่วน ZT Systems เพิ่มกำลังผลิตแร็ก AI ในตลาดที่มีผู้ประกอบผ่านการรับรองหลายราย"
+                                "why_en":  "Sanmina\u0027s manufacturing scale and customer relationships support repeat business, and ZT\u0027s manufacturing operations give it a larger role in building AI racks.",
+                                "why_th":  "ขนาดการผลิตและความสัมพันธ์กับลูกค้าช่วยให้ Sanmina ได้งานต่อเนื่อง ส่วนธุรกิจการผลิตที่ซื้อจาก ZT ทำให้บริษัทมีบทบาทมากขึ้นในการประกอบแร็ก AI"
                             },
                    "SMCI":  {
                                 "m":  [
                                           12,
                                           10,
-                                          9,
+                                          11,
                                           16,
-                                          8
+                                          10
                                       ],
                                 "o":  [
-                                          18,
-                                          18,
                                           17,
-                                          8,
+                                          17,
+                                          16,
+                                          9,
                                           13
                                       ],
-                                "why_en":  "Fast integration of liquid-cooled racks gives Supermicro substantial AI exposure, with volatile margins limiting evidence of durable pricing power. [Q1 results](https://ir.supermicro.com/news/news-details/2026/Supermicro-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/)",
-                                "why_th":  "การประกอบแร็กระบายความร้อนด้วยของเหลวได้รวดเร็วทำให้ Supermicro มีรายได้ที่พึ่งพา AI สูง โดยอัตรากำไรที่ผันผวนทำให้ยังมีหลักฐานจำกัดเรื่องอำนาจกำหนดราคาในระยะยาว"
+                                "why_en":  "Fast integration of liquid-cooled racks drives AI sales, with thin margins and reliance on third-party accelerators limiting Supermicro\u0027s pricing power.",
+                                "why_th":  "การประกอบแร็กระบายความร้อนด้วยของเหลวได้รวดเร็วช่วยดันยอดขาย AI โดยอัตรากำไรที่บางและการพึ่งชิปเร่งประมวลผลจากผู้ผลิตรายอื่นจำกัดอำนาจตั้งราคาของ Supermicro"
                             },
                    "TEL":  {
                                "m":  [
                                          16,
-                                         17,
-                                         8,
+                                         16,
+                                         7,
                                          18,
                                          17
                                      ],
                                "o":  [
-                                         8,
+                                         7,
                                          17,
-                                         16,
-                                         12,
+                                         15,
+                                         13,
                                          14
                                      ],
-                               "why_en":  "Long connector qualification cycles and global scale defend TE’s margins, and rising AI rack bandwidth and power requirements expand demand from a modest revenue base. [FY2026 results](https://investors.te.com/news-releases/press-release-details/2026/TE-Connectivity-delivers-12-sales-increase-and-over-20-EPS-growth-in-fiscal-fourth-quarter/)",
-                               "why_th":  "กระบวนการรับรองคอนเนกเตอร์ที่ใช้เวลานานและการผลิตขนาดใหญ่ทั่วโลกช่วยรักษาอัตรากำไรของ TE ส่วนความต้องการรับส่งข้อมูลและจ่ายไฟในแร็ก AI ที่เพิ่มขึ้นช่วยให้รายได้จากฐานที่ยังเล็กเติบโต"
+                               "why_en":  "Design specifications and manufacturing scale protect TE\u0027s connector business, and faster AI interconnects offer growth from a modest share of company revenue.",
+                               "why_th":  "การที่ลูกค้าระบุคอนเน็กเตอร์ของ TE ไว้ตั้งแต่ขั้นออกแบบและกำลังผลิตขนาดใหญ่ช่วยปกป้องธุรกิจ ส่วนการเชื่อมต่อ AI ความเร็วสูงเปิดโอกาสเติบโตจากสัดส่วนรายได้ที่ยังไม่มาก"
                            }
                }
 },
@@ -2580,464 +2596,466 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
     "model":  "gemini-4-neon-high",
     "effort":  "high",
     "account":  "Antigravity (Google)",
-    "generatedAt":  "2026-12-11T03:31:11Z",
+    "generatedAt":  "2026-12-19T13:29:33Z",
     "costUsd":  null,
+    "durationSec":  258,
+    "tokens":  null,
     "stocks":  {
                    "BE":  {
                               "m":  [
-                                        14,
-                                        10,
-                                        6,
-                                        10,
-                                        7
+                                        15,
+                                        12,
+                                        8,
+                                        12,
+                                        8
                                     ],
                               "o":  [
-                                        16,
-                                        16,
+                                        17,
+                                        18,
                                         16,
                                         15,
                                         14
                                     ],
-                              "why_en":  "Proprietary fuel-cell tech faces unproven durability, but surging on-site AI data-center power demand makes it a top time-to-power bottleneck winner.",
-                              "why_th":  "เทคโนโลยีเซลล์เชื้อเพลิงเฉพาะตัวยังรอพิสูจน์ความทนทานระยะยาว แต่ความต้องการไฟฟ้าหน้าไซต์สำหรับดาต้าเซ็นเตอร์ AI ที่พุ่งสูงทำให้เป็นผู้ชนะหลักด้านแก้คอขวดการจ่ายไฟเร็ว"
+                              "why_en":  "Leading commercial solid-oxide fuel cells solve AI grid delays with surging backlog, but newly reached profitability keeps long-term moat durability unproven.",
+                              "why_th":  "เซลล์เชื้อเพลิงโซลิดออกไซด์ชั้นนำช่วยแก้ปัญหาการรอสายส่งของดาต้าเซ็นเตอร์ AI จนมียอดสั่งซื้อพุ่งสูง แต่เพิ่งเริ่มทำกำไรทำให้ความทนทานของคูเมืองระยะยาวยังไม่พิสูจน์ชัดเจน"
                           },
                    "BWXT":  {
                                 "m":  [
-                                          18,
                                           19,
-                                          7,
-                                          14,
-                                          15
+                                          19,
+                                          6,
+                                          15,
+                                          17
                                       ],
                                 "o":  [
-                                          4,
-                                          11,
-                                          11,
-                                          12,
-                                          14
+                                          7,
+                                          14,
+                                          16,
+                                          16,
+                                          15
                                       ],
-                                "why_en":  "Sole-source US naval nuclear monopoly creates a wide, durable moat, while limited commercial AI exposure leaves near-term opportunity modest despite microreactor optionality.",
-                                "why_th":  "การผูกขาดเตาปฏิกรณ์นิวเคลียร์กองทัพเรือสหรัฐฯ สร้างคูเมืองที่กว้างและทนทาน แต่สัดส่วนรายได้ AI เชิงพาณิชย์ยังต่ำ ทำให้โอกาสระยะสั้นปานกลางแม้มีทางเลือกไมโครรีแอกเตอร์"
+                                "why_en":  "Sole-source US naval nuclear monopoly creates an elite moat, while commercial SMR component bottlenecks offer strong upside diluted by 80% defense revenue.",
+                                "why_th":  "การผูกขาดเตาปฏิกรณ์นิวเคลียร์กองทัพเรือสหรัฐสร้างคูเมืองระดับสูง ขณะที่คอขวดชิ้นส่วน SMR เชิงพาณิชย์สร้างโอกาสเติบโตแต่ยังถูกเจือจางด้วยรายได้กลาโหมถึง 80%"
                             },
                    "CARR":  {
                                 "m":  [
-                                          12,
-                                          12,
-                                          11,
-                                          14,
-                                          13
-                                      ],
-                                "o":  [
-                                          8,
-                                          15,
                                           13,
                                           12,
+                                          11,
+                                          15,
                                           12
                                       ],
-                                "why_en":  "Strong HVAC brands and distribution build a solid moat, though heavy residential exposure dilutes fast-growing AI data-center chiller and liquid-cooling demand.",
-                                "why_th":  "แบรนด์ระบบปรับอากาศและช่องทางจัดจำหน่ายที่แข็งแกร่งสร้างคูเมืองที่ดี แต่สัดส่วนตลาดที่อยู่อาศัยสูงช่วยลดทอนแรงหนุนจากระบบทำความเย็นดาต้าเซ็นเตอร์ AI ที่โตเร็ว"
+                                "o":  [
+                                          9,
+                                          16,
+                                          13,
+                                          11,
+                                          12
+                                      ],
+                                "why_en":  "Strong HVAC brands and growing data-center chillers provide solid scale, though residential cyclicality, compressed margins, and modest AI mix restrain both scores.",
+                                "why_th":  "แบรนด์ระบบปรับอากาศแข็งแกร่งและชิลเลอร์ดาต้าเซ็นเตอร์กำลังเติบโต แต่ความผันผวนของตลาดที่อยู่อาศัย มาร์จินที่หดตัว และสัดส่วนรายได้ AI ที่ยังน้อยจำกัดคะแนนทั้งสองด้าน"
                             },
                    "CAT":  {
                                "m":  [
-                                         14,
-                                         14,
-                                         17,
-                                         17,
-                                         15
-                                     ],
-                               "o":  [
-                                         10,
                                          15,
                                          16,
-                                         14,
-                                         13
+                                         16,
+                                         18,
+                                         17
                                      ],
-                               "why_en":  "Its unmatched global dealer network and scale anchor an elite moat, while booming data-center generators and Solar Turbines drive strong, diversified AI upside.",
-                               "why_th":  "เครือข่ายตัวแทนจำหน่ายระดับโลกและขนาดธุรกิจที่เหนือคู่แข่งสร้างคูเมืองระดับสูง ขณะที่เครื่องกำเนิดไฟฟ้าและกังหันก๊าซสำหรับดาต้าเซ็นเตอร์หนุนโอกาส AI อย่างแข็งแกร่ง"
+                               "o":  [
+                                         11,
+                                         16,
+                                         17,
+                                         15,
+                                         14
+                                     ],
+                               "why_en":  "Unrivaled global dealer network and scale underpin an elite industrial moat, while booming data-center gensets and turbines are diluted by cyclical machinery.",
+                               "why_th":  "เครือข่ายดีลเลอร์ระดับโลกและขนาดธุรกิจที่เหนือชั้นสร้างคูเมืองแข็งแกร่งมาก ส่วนเครื่องปั่นไฟและกังหันดาต้าเซ็นเตอร์ที่เติบโตแรงยังถูกถ่วงสัดส่วนด้วยเครื่องจักรกลหนักตามวัฏจักร"
                            },
                    "CCJ":  {
                                "m":  [
-                                         12,
-                                         12,
-                                         6,
-                                         15,
-                                         10
-                                     ],
-                               "o":  [
-                                         8,
-                                         12,
-                                         15,
                                          14,
-                                         13
-                                     ],
-                               "why_en":  "Tier-one uranium mines and Westinghouse stake provide scarce scale despite commodity cyclicality, capturing steady indirect AI upside from the nuclear renaissance.",
-                               "why_th":  "เหมืองยูเรเนียมชั้นนำและหุ้นใน Westinghouse สร้างความได้เปรียบด้านขนาดแม้ผันผวนตามวัฏจักรสินค้าโภคภัณฑ์ พร้อมรับโอกาสทางอ้อมอย่างมั่นคงจากการฟื้นตัวของนิวเคลียร์เพื่อ AI"
-                           },
-                   "CEG":  {
-                               "m":  [
-                                         12,
                                          13,
-                                         5,
-                                         17,
+                                         7,
+                                         16,
                                          11
                                      ],
                                "o":  [
                                          10,
-                                         14,
+                                         15,
                                          17,
-                                         17,
-                                         13
+                                         16,
+                                         14
                                      ],
-                               "why_en":  "The largest US nuclear fleet offers irreplaceable clean baseload scale, positioning Constellation as a premier bottleneck supplier for hyperscaler AI power deals.",
-                               "why_th":  "โรงไฟฟ้านิวเคลียร์ที่ใหญ่ที่สุดในสหรัฐฯ มอบกำลังผลิตไฟฟ้าสะอาด 24 ชั่วโมงที่หาทดแทนยาก ทำให้เป็นผู้คุมคอขวดสำคัญในสัญญาขายไฟให้ไฮเปอร์สเกลเลอร์ AI"
+                               "why_en":  "Tier-one uranium mines and Westinghouse ownership anchor a scarce Western nuclear bottleneck, though historical uranium cyclicality tempers moat durability.",
+                               "why_th":  "เหมืองยูเรเนียมชั้นนำและการถือหุ้น Westinghouse ทำให้ครองคอขวดนิวเคลียร์ฝั่งตะวันตกที่หายาก แต่วัฏจักรราคายูเรเนียมในอดีตลดทอนความมั่นคงของคูเมือง"
+                           },
+                   "CEG":  {
+                               "m":  [
+                                         14,
+                                         14,
+                                         8,
+                                         18,
+                                         14
+                                     ],
+                               "o":  [
+                                         13,
+                                         17,
+                                         18,
+                                         18,
+                                         15
+                                     ],
+                               "why_en":  "America\u0027s largest nuclear and Calpine gas fleet creates an irreplaceable 24/7 clean AI power bottleneck, though merchant power cyclicality slightly caps moat durability.",
+                               "why_th":  "โรงไฟฟ้านิวเคลียร์ใหญ่ที่สุดในสหรัฐและโรงไฟฟ้าก๊าซจาก Calpine สร้างคอขวดพลังงานสะอาด 24 ชั่วโมงที่ทดแทนไม่ได้สำหรับ AI แต่วัฏจักรราคาไฟฟ้าตลาดเสรีจำกัดความทนทานของคูเมืองเล็กน้อย"
                            },
                    "CMI":  {
                                "m":  [
                                          14,
-                                         13,
+                                         14,
                                          13,
                                          15,
-                                         13
-                                     ],
-                               "o":  [
-                                         9,
-                                         14,
-                                         14,
-                                         13,
-                                         12
-                                     ],
-                               "why_en":  "Proven engine IP and global service scale sustain a sturdy moat, while surging data-center generator demand provides solid upside alongside cyclical truck exposure.",
-                               "why_th":  "เทคโนโลยีเครื่องยนต์และเครือข่ายบริการทั่วโลกสร้างคูเมืองที่มั่นคง ขณะที่ยอดขายเครื่องกำเนิดไฟฟ้าดาต้าเซ็นเตอร์ที่โตแรงช่วยหนุนโอกาส AI ควบคู่ธุรกิจรถบรรทุกตามวัฏจักร"
-                           },
-                   "EME":  {
-                               "m":  [
-                                         8,
-                                         11,
-                                         7,
-                                         14,
                                          14
                                      ],
                                "o":  [
-                                         12,
+                                         11,
                                          15,
+                                         16,
                                          14,
-                                         13,
-                                         11
+                                         12
                                      ],
-                               "why_en":  "Skilled-labor scale and strong execution support a moderate contracting moat, with fast-growing US data-center mechanical and electrical projects driving solid AI opportunity.",
-                               "why_th":  "ขนาดแรงงานช่างฝีมือและการบริหารโครงการที่โดดเด่นสร้างคูเมืองรับเหมาในระดับปานกลาง โดยมีงานระบบไฟฟ้าและเครื่องกลดาต้าเซ็นเตอร์ AI ในสหรัฐฯ เป็นแรงขับเคลื่อนหลัก"
+                               "why_en":  "Proven engine technology and global service support a durable moat and #2 data-center genset share, though commercial trucking dominates overall revenue.",
+                               "why_th":  "เทคโนโลยีเครื่องยนต์และเครือข่ายบริการทั่วโลกสร้างคูเมืองที่มั่นคงพร้อมส่วนแบ่งเครื่องปั่นไฟดาต้าเซ็นเตอร์อันดับ 2 แต่รายได้หลักยังขึ้นกับตลาดรถบรรทุกเชิงพาณิชย์"
+                           },
+                   "EME":  {
+                               "m":  [
+                                         9,
+                                         12,
+                                         8,
+                                         16,
+                                         15
+                                     ],
+                               "o":  [
+                                         14,
+                                         18,
+                                         16,
+                                         14,
+                                         12
+                                     ],
+                               "why_en":  "Top-scale US electrical-mechanical workforce captures surging data-center backlogs and margin gains, though project-based contracting limits structural IP and switching-cost moats.",
+                               "why_th":  "ขนาดแรงงานช่างไฟฟ้าและเครื่องกลชั้นนำในสหรัฐช่วยให้คว้างานดาต้าเซ็นเตอร์และขยายมาร์จินได้เด่น แต่ธุรกิจรับเหมาแบบรายโครงการมีข้อจำกัดด้านทรัพย์สินทางปัญญาและต้นทุนการเปลี่ยนคู่ค้า"
                            },
                    "ETN":  {
                                "m":  [
                                          15,
-                                         15,
-                                         14,
                                          16,
-                                         16
+                                         13,
+                                         17,
+                                         17
                                      ],
                                "o":  [
-                                         12,
-                                         16,
+                                         13,
+                                         17,
                                          17,
                                          16,
                                          15
                                      ],
-                               "why_en":  "Specified electrical gear, deep channels, and 25% margins forge a wide moat, while acute switchgear bottlenecks and liquid cooling drive standout AI opportunity.",
-                               "why_th":  "อุปกรณ์ไฟฟ้าที่ลูกค้ากำหนดสเปก ช่องทางจำหน่ายกว้าง และมาร์จิ้น 25% สร้างคูเมืองที่แข็งแกร่ง ขณะที่คอขวดสวิตช์เกียร์และระบบระบายความร้อนด้วยของเหลวหนุนโอกาส AI โดดเด่น"
+                               "why_en":  "Entrenched electrical-grid standards, durable high margins, and switchgear bottlenecks—plus Boyd liquid cooling—deliver top-tier moat and AI opportunity despite non-AI segments.",
+                               "why_th":  "มาตรฐานอุปกรณ์ไฟฟ้าที่ฝังรากลึก มาร์จินสูงสม่ำเสมอ และคอขวดสวิตช์เกียร์ผสานระบบระบายความร้อนด้วยของเหลวจาก Boyd สร้างทั้งคูเมืองและโอกาส AI ระดับแนวหน้าแม้มีธุรกิจอื่นเจือจาง"
                            },
                    "FCX":  {
                                "m":  [
-                                         10,
-                                         5,
-                                         3,
+                                         11,
+                                         4,
+                                         2,
                                          16,
-                                         9
+                                         12
                                      ],
                                "o":  [
-                                         5,
-                                         11,
-                                         12,
-                                         12,
-                                         7
+                                         7,
+                                         13,
+                                         15,
+                                         13,
+                                         9
                                      ],
-                               "why_en":  "World-class copper reserves give low-cost scale but weak commodity moat, while AI data centers remain a small indirect slice of global copper demand.",
-                               "why_th":  "แหล่งสำรองทองแดงระดับโลกสร้างความได้เปรียบด้านต้นทุนและขนาด แต่คูเมืองสินค้าโภคภัณฑ์ยังอ่อน โดยดาต้าเซ็นเตอร์ AI ยังเป็นเพียงสัดส่วนทางอ้อมขนาดเล็กของดีมานด์ทองแดงโลก"
+                               "why_en":  "World-class copper reserves provide scale and supply scarcity, but commodity price-taking eliminates switching costs and AI remains a small slice of global copper.",
+                               "why_th":  "แหล่งสำรองทองแดงระดับโลกสร้างความได้เปรียบด้านขนาดและภาวะขาดแคลน แต่การเป็นผู้รับราคาสินค้าโภคภัณฑ์ทำให้ไม่มีต้นทุนการเปลี่ยนผู้ขาย และ AI ยังเป็นสัดส่วนเล็กของความต้องการทองแดงโลก"
                            },
                    "FIX":  {
                                "m":  [
-                                         9,
+                                         10,
                                          12,
-                                         7,
-                                         14,
+                                         9,
+                                         15,
                                          14
                                      ],
                                "o":  [
+                                         17,
+                                         18,
+                                         16,
                                          15,
-                                         15,
-                                         15,
-                                         14,
-                                         12
+                                         13
                                      ],
-                               "why_en":  "Modular fabrication and skilled trades support a solid contracting moat, and heavy data-center mix makes Comfort Systems a prime AI build-out beneficiary.",
-                               "why_th":  "ความเชี่ยวชาญการประกอบแบบโมดูลาร์และแรงงานฝีมือสร้างคูเมืองรับเหมาที่ดี โดยสัดส่วนงานดาต้าเซ็นเตอร์ที่สูงทำให้เป็นผู้ได้ประโยชน์หลักจากการสร้างโครงสร้างพื้นฐาน AI"
+                               "why_en":  "Leading modular MEP scale and skilled-labor scarcity drive explosive AI data-center revenue and margins, though contracting lacks deep patent barriers.",
+                               "why_th":  "ขนาดงานระบบ MEP แบบโมดูลาร์และความขาดแคลนแรงงานช่างฝีมือหนุนรายได้และมาร์จินจากดาต้าเซ็นเตอร์ AI พุ่งสูง แต่ธุรกิจรับเหมาขาดเกราะสิทธิบัตรเชิงเทคโนโลยี"
                            },
                    "FPS":  {
                                "m":  [
                                          10,
-                                         10,
+                                         11,
                                          6,
                                          9,
                                          8
                                      ],
                                "o":  [
-                                         15,
                                          16,
-                                         12,
+                                         17,
+                                         11,
                                          13,
                                          12
                                      ],
-                               "why_en":  "Short public history and modest scale limit its moat, yet high data-center mix and tight custom electrical gear supply drive strong near-term AI growth.",
-                               "why_th":  "ประวัติในตลาดหุ้นที่สั้นและขนาดธุรกิจที่เล็กกว่าคู่แข่งจำกัดความแข็งแกร่งของคูเมือง แต่สัดส่วนดาต้าเซ็นเตอร์สูงและภาวะขาดแคลนอุปกรณ์ไฟฟ้าเฉพาะทางหนุนการเติบโตจาก AI ระยะสั้นได้ดี"
+                               "why_en":  "High data-center switchgear exposure captures acute power-distribution shortages, but small scale and a short post-roll-up history leave its moat unproven.",
+                               "why_th":  "สัดส่วนรายได้สวิตช์เกียร์ดาต้าเซ็นเตอร์สูงช่วยรับประโยชน์จากภาวะขาดแคลนอุปกรณ์จ่ายไฟ แต่ขนาดธุรกิจที่ยังเล็กและประวัติการดำเนินงานสั้นทำให้คูเมืองยังไม่ชัดเจน"
                            },
                    "GEV":  {
                                "m":  [
+                                         18,
                                          17,
-                                         16,
-                                         12,
-                                         17,
-                                         10
+                                         11,
+                                         18,
+                                         11
                                      ],
                                "o":  [
-                                         11,
-                                         16,
+                                         14,
                                          17,
                                          18,
-                                         15
+                                         19,
+                                         16
                                      ],
-                               "why_en":  "Oligopoly gas-turbine and grid technology with sticky service contracts build a wide moat, capturing one of AI\u0027s tightest multi-year power and grid bottlenecks.",
-                               "why_th":  "เทคโนโลยีกังหันก๊าซและโครงข่ายไฟฟ้าแบบผู้เล่นน้อยรายพร้อมสัญญาบริการระยะยาวสร้างคูเมืองกว้าง โดยครองหนึ่งในคอขวดด้านไฟฟ้าและกริดที่ตึงตัวที่สุดของยุค AI"
+                               "why_en":  "Oligopolistic gas turbines sold out into the 2030s and grid equipment create an unmatched AI power bottleneck, though wind losses shorten profit history.",
+                               "why_th":  "ธุรกิจกังหันก๊าซในตลาดผู้ขายน้อยรายที่จองคิวถึงทศวรรษ 2030 และอุปกรณ์โครงข่ายไฟฟ้าสร้างคอขวดพลังงาน AI ที่เหนือชั้น แต่ผลขาดทุนธุรกิจกังหันลมในอดีตทำให้ประวัติกำไรยังสั้น"
                            },
                    "GNRC":  {
                                 "m":  [
-                                          10,
+                                          11,
                                           10,
                                           12,
                                           11,
-                                          10
+                                          11
                                       ],
                                 "o":  [
-                                          8,
-                                          14,
                                           10,
+                                          15,
                                           11,
-                                          12
+                                          11,
+                                          13
                                       ],
-                                "why_en":  "Home-standby brand and dealer reach underpin a moderate moat, while large data-center generators offer growing upside as a challenger behind larger industrial rivals.",
-                                "why_th":  "แบรนด์เครื่องปั่นไฟสำรองบ้านและเครือข่ายดีลเลอร์สร้างคูเมืองระดับปานกลาง ส่วนเครื่องกำเนิดไฟฟ้าขนาดใหญ่สำหรับดาต้าเซ็นเตอร์สร้างโอกาสเติบโตในฐานะผู้ท้าชิงรองจากรายใหญ่"
+                                "why_en":  "Dominant home-standby brand is breaking into hyperscale backup generators, but cyclical residential reliance and smaller C\u0026I scale limit both moat and AI upside.",
+                                "why_th":  "แบรนด์เครื่องปั่นไฟสำรองบ้านชั้นนำเริ่มเจาะตลาดไฮเปอร์สเกลได้ แต่การพึ่งพาตลาดที่อยู่อาศัยตามวัฏจักรและขนาดธุรกิจอุตสาหกรรมที่เล็กกว่าคู่แข่งจำกัดทั้งคูเมืองและโอกาส AI"
                             },
                    "HUBB":  {
                                 "m":  [
                                           13,
-                                          15,
-                                          11,
+                                          16,
+                                          10,
                                           14,
-                                          16
+                                          17
                                       ],
                                 "o":  [
-                                          10,
+                                          9,
                                           13,
-                                          13,
+                                          15,
                                           13,
                                           11
                                       ],
-                                "why_en":  "Utility-specified grid components and high margins create a durable moat, delivering steady AI upside from grid hardening and expanding data-center electrical content.",
-                                "why_th":  "อุปกรณ์กริดที่การไฟฟ้ากำหนดสเปกและมาร์จิ้นสูงสร้างคูเมืองที่ทนทาน พร้อมรับโอกาส AI อย่างสม่ำเสมอจากการขยายโครงข่ายไฟฟ้าและอุปกรณ์ไฟฟ้าในดาต้าเซ็นเตอร์"
+                                "why_en":  "Deeply specified utility grid hardware delivers durable high margins, while AI provides a steady indirect transmission tailwind rather than explosive direct exposure.",
+                                "why_th":  "อุปกรณ์โครงข่ายไฟฟ้าที่ผ่านมาตรฐานการไฟฟ้าสร้างมาร์จินสูงและทนทาน ขณะที่ AI เป็นแรงหนุนทางอ้อมต่อการขยายสายส่งอย่างสม่ำเสมอมากกว่าการเติบโตทางตรงแบบก้าวกระโดด"
                             },
                    "JCI":  {
                                "m":  [
-                                         13,
                                          14,
-                                         12,
                                          15,
-                                         12
+                                         11,
+                                         16,
+                                         13
                                      ],
                                "o":  [
-                                         10,
-                                         15,
-                                         14,
                                          12,
-                                         12
+                                         16,
+                                         15,
+                                         13,
+                                         13
                                      ],
-                               "why_en":  "Global building-systems installed base and service support a solid moat, with York chillers and liquid-cooling pipelines providing healthy AI data-center cooling upside.",
-                               "why_th":  "ฐานติดตั้งระบบอาคารและงานบริการทั่วโลกสร้างคูเมืองที่มั่นคง โดยมีชิลเลอร์ York และกลุ่มผลิตภัณฑ์ระบายความร้อนด้วยของเหลวหนุนโอกาสจากดาต้าเซ็นเตอร์ AI ได้ดี"
+                               "why_en":  "Large commercial building installed base and leading York data-center chillers drive improving margins and solid AI cooling growth across its restructured portfolio.",
+                               "why_th":  "ฐานติดตั้งระบบอาคารขนาดใหญ่และชิลเลอร์ York ชั้นนำสำหรับดาต้าเซ็นเตอร์หนุนมาร์จินฟื้นตัวและการเติบโตด้านระบบทำความเย็น AI หลังปรับโครงสร้างธุรกิจ"
                            },
                    "MOD":  {
                                "m":  [
                                          13,
                                          12,
-                                         8,
+                                         7,
                                          11,
-                                         12
+                                         11
                                      ],
                                "o":  [
-                                         14,
+                                         15,
                                          17,
-                                         14,
                                          13,
+                                         12,
                                          13
                                      ],
-                               "why_en":  "Growing thermal IP and hyperscaler capacity contracts build a moderate moat, while high data-center cooling exposure drives strong AI opportunity.",
-                               "why_th":  "เทคโนโลยีจัดการความร้อนและสัญญาจองกำลังการผลิตจากไฮเปอร์สเกลเลอร์สร้างคูเมืองระดับปานกลาง ขณะที่สัดส่วนรายได้ระบบทำความเย็นดาต้าเซ็นเตอร์สูงหนุนโอกาส AI อย่างแข็งแกร่ง"
+                               "why_en":  "Rapidly scaling Airedale data-center cooling wins large AI contracts, though legacy automotive thermal exposure and smaller scale constrain moat durability.",
+                               "why_th":  "ธุรกิจทำความเย็นดาต้าเซ็นเตอร์ Airedale เติบโตเร็วและคว้าสัญญา AI ขนาดใหญ่ได้ แต่ธุรกิจชิ้นส่วนระบายความร้อนยานยนต์เดิมและขนาดที่เล็กกว่าคู่แข่งจำกัดความแข็งแกร่งของคูเมือง"
                            },
                    "NEE":  {
                                "m":  [
-                                         11,
-                                         15,
-                                         7,
+                                         12,
                                          17,
-                                         13
+                                         9,
+                                         18,
+                                         17
                                      ],
                                "o":  [
-                                         8,
-                                         14,
+                                         9,
                                          15,
-                                         12,
+                                         16,
+                                         13,
                                          14
                                      ],
-                               "why_en":  "Regulated Florida utility and unmatched renewables scale form a durable moat, supporting solid AI power upside tempered by regulated returns.",
-                               "why_th":  "ธุรกิจไฟฟ้าภายใต้การกำกับในฟลอริดาและขนาดธุรกิจพลังงานหมุนเวียนอันดับหนึ่งสร้างคูเมืองที่ทนทาน พร้อมโอกาสขายไฟฟ้าให้ AI ที่ดีแม้ถูกจำกัดผลตอบแทนส่วนหนึ่งจากกฎระเบียบ"
+                               "why_en":  "Regulated Florida monopoly and unmatched renewables development scale create a fortress moat, though ROE-capped utility earnings dilute direct AI upside.",
+                               "why_th":  "ธุรกิจสาธารณูปโภคผูกขาดในฟลอริดาและขนาดการพัฒนาพลังงานหมุนเวียนอันดับหนึ่งสร้างคูเมืองแข็งแกร่ง แต่รายได้สาธารณูปโภคที่ถูกคุมผลตอบแทนทำให้สัดส่วนอัพไซด์จาก AI โดยตรงยังจำกัด"
                            },
                    "NRG":  {
                                "m":  [
                                          7,
-                                         9,
-                                         7,
-                                         12,
+                                         10,
+                                         8,
+                                         13,
                                          9
                                      ],
                                "o":  [
-                                         6,
-                                         12,
+                                         7,
+                                         14,
                                          10,
                                          10,
-                                         10
+                                         11
                                      ],
-                               "why_en":  "Retail scale and gas plants offer a narrow, volatile moat, with indirect grid benefits providing modest AI opportunity compared with nuclear peers.",
-                               "why_th":  "ฐานลูกค้ารายย่อยและโรงไฟฟ้าก๊าซให้คูเมืองที่แคบและผันผวน โดยได้รับอานิสงส์ทางอ้อมจากกริดที่ตึงตัว ทำให้โอกาส AI จำกัดกว่าคู่แข่งกลุ่มนิวเคลียร์"
+                               "why_en":  "Large retail power and gas footprint yields modest wholesale uplift from AI load, but low margins and no nuclear fleet weaken both scores.",
+                               "why_th":  "ฐานลูกค้าค้าปลีกและโรงไฟฟ้าก๊าซขนาดใหญ่ได้อานิสงส์ทางอ้อมจากราคาไฟขายส่งที่สูงขึ้น แต่มาร์จินต่ำและการไม่มีโรงไฟฟ้านิวเคลียร์ทำให้คะแนนทั้งสองด้านอ่อนแอ"
                            },
                    "NVT":  {
                                "m":  [
-                                         14,
                                          13,
-                                         11,
+                                         13,
+                                         9,
                                          12,
-                                         13
+                                         15
                                      ],
                                "o":  [
-                                         13,
+                                         14,
                                          18,
                                          14,
-                                         14,
+                                         13,
                                          14
                                      ],
-                               "why_en":  "Specified enclosures and liquid-cooling engineering sustain a solid moat, while surging high-density AI rack cooling demand creates strong, scarce-component opportunity.",
-                               "why_th":  "ตู้แร็คเฉพาะทางและวิศวกรรมระบายความร้อนด้วยของเหลวสร้างคูเมืองที่แข็งแรง ขณะที่ความต้องการระบายความร้อนแร็ค AI ความหนาแน่นสูงสร้างโอกาสเด่นในชิ้นส่วนขาดแคลน"
+                               "why_en":  "Specified electrical enclosures and strong margins pair with fast-growing liquid-cooling solutions and switchgear expansion, though mid-cap scale trails larger electrical peers.",
+                               "why_th":  "ตู้และอุปกรณ์ไฟฟ้ามาตรฐานเฉพาะที่ทำมาร์จินได้ดีผสานกับระบบระบายความร้อนด้วยของเหลวและการขยายสู่สวิตช์เกียร์ที่โตเร็ว แต่ขนาดธุรกิจยังเล็กกว่ายักษ์ใหญ่ด้านไฟฟ้า"
                            },
                    "OKLO":  {
                                 "m":  [
                                           10,
+                                          4,
                                           5,
-                                          4,
-                                          4,
+                                          3,
                                           1
                                       ],
                                 "o":  [
                                           1,
-                                          10,
-                                          9,
-                                          5,
+                                          15,
+                                          8,
+                                          7,
                                           14
                                       ],
-                                "why_en":  "Pre-revenue status and unapproved fast-reactor design leave a minimal moat and limited near-term AI revenue, though commercial nuclear deals offer long-term optionality.",
-                                "why_th":  "สถานะยังไม่มีรายได้และแบบเตาปฏิกรณ์ที่ยังไม่ผ่านการอนุมัติทำให้คูเมืองและรายได้ AI ระยะสั้นต่ำมาก แม้ข้อตกลงนิวเคลียร์เชิงพาณิชย์จะให้ทางเลือกเติบโตระยะยาว"
+                                "why_en":  "Pre-revenue fast-reactor developer attracts hyperscaler interest, but unproven unlicensed technology, zero revenue, and post-2030 timelines severely constrain near-term moat and opportunity.",
+                                "why_th":  "ผู้พัฒนาเตาปฏิกรณ์รุ่นใหม่ที่ยังไม่มีรายได้ได้รับความสนใจจากไฮเปอร์สเกล แต่เทคโนโลยียังไม่ผ่านใบอนุญาต ขาดรายได้จริง และกำหนดเปิดเชิงพาณิชย์ยังอีกไกลจำกัดคะแนนทั้งสองด้านอย่างมาก"
                             },
                    "PWR":  {
                                "m":  [
                                          10,
                                          14,
-                                         9,
+                                         11,
+                                         17,
+                                         15
+                                     ],
+                               "o":  [
+                                         13,
+                                         17,
+                                         18,
                                          16,
                                          14
                                      ],
-                               "o":  [
-                                         11,
-                                         15,
-                                         16,
-                                         15,
-                                         12
-                                     ],
-                               "why_en":  "North America\u0027s largest skilled grid workforce creates a durable service moat, capturing strong AI opportunity as an essential transmission and substation bottleneck.",
-                               "why_th":  "กำลังแรงงานช่างฝีมือโครงข่ายไฟฟ้าที่ใหญ่ที่สุดในอเมริกาเหนือสร้างคูเมืองบริการที่ทนทาน และรับโอกาส AI สูงในฐานะผู้แก้คอขวดสายส่งและสถานีไฟฟ้าย่อยที่ขาดไม่ได้"
+                               "why_en":  "North America\u0027s largest skilled grid-construction workforce commands a $64B backlog and real labor bottleneck pricing power despite services-style operating margins.",
+                               "why_th":  "แรงงานก่อสร้างโครงข่ายไฟฟ้าขนาดใหญ่ที่สุดในอเมริกาเหนือครองงานในมือ 6.4 หมื่นล้านดอลลาร์และอำนาจต่อรองจากภาวะขาดแคลนช่าง แม้โครงสร้างมาร์จินจะเป็นแบบธุรกิจบริการ"
                            },
                    "SMR":  {
                                "m":  [
                                          13,
                                          6,
-                                         5,
-                                         5,
-                                         1
+                                         4,
+                                         4,
+                                         2
                                      ],
                                "o":  [
-                                         1,
-                                         10,
-                                         11,
-                                         6,
-                                         13
+                                         2,
+                                         15,
+                                         9,
+                                         9,
+                                         12
                                      ],
-                               "why_en":  "First US NRC-approved SMR design provides niche IP, but pre-revenue losses limit moat durability and near-term AI opportunity despite long-term deployment optionality.",
-                               "why_th":  "การเป็นแบบ SMR รายแรกที่ผ่านการรับรองจาก NRC สหรัฐฯ สร้างทรัพย์สินทางปัญญาเฉพาะตัว แต่ภาวะยังไม่มีรายได้และขาดทุนจำกัดความทนทานและโอกาส AI ระยะสั้นแม้มีศักยภาพระยะยาว"
+                               "why_en":  "First NRC-approved small modular reactor design provides real IP, yet zero revenue, project cancellations, and distant commercialization weigh heavily on both scores.",
+                               "why_th":  "แบบเตาปฏิกรณ์ SMR รายแรกที่ผ่านการรับรองจาก NRC เป็นจุดแข็งด้านทรัพย์สินทางปัญญา แต่การยังไม่มีรายได้ การยกเลิกโครงการ และเวลาสู่เชิงพาณิชย์ที่ยาวนานกดดันคะแนนทั้งสองด้าน"
                            },
                    "TLN":  {
                                "m":  [
                                          10,
-                                         12,
-                                         4,
+                                         13,
+                                         5,
                                          11,
                                          8
                                      ],
                                "o":  [
-                                         11,
-                                         14,
-                                         11,
+                                         15,
+                                         16,
                                          13,
-                                         10
+                                         15,
+                                         11
                                      ],
-                               "why_en":  "Its Susquehanna nuclear site creates a narrow, concentrated moat, delivering meaningful AI upside via Amazon power contracts tempered by regulatory and scale limits.",
-                               "why_th":  "โรงไฟฟ้านิวเคลียร์ Susquehanna สร้างคูเมืองเฉพาะจุดที่กระจุกตัว โดยได้แรงหนุน AI จากสัญญาขายไฟให้ Amazon แต่ถูกจำกัดด้วยขนาดสินทรัพย์และความเสี่ยงด้านกฎระเบียบ"
+                               "why_en":  "Direct 1.9 GW Amazon nuclear PPA creates high AI power leverage, but single-plant nuclear concentration and post-bankruptcy history keep its moat modest.",
+                               "why_th":  "สัญญาขายไฟฟ้านิวเคลียร์ตรง 1.9 กิกะวัตต์กับ Amazon สร้างแรงหนุน AI สูง แต่การพึ่งพาโรงไฟฟ้านิวเคลียร์หลักแห่งเดียวและประวัติการฟื้นฟูกิจการทำให้คูเมืองอยู่ในระดับปานกลาง"
                            },
                    "TT":  {
                               "m":  [
-                                        14,
-                                        14,
-                                        13,
                                         15,
-                                        16
+                                        15,
+                                        11,
+                                        16,
+                                        18
                                     ],
                               "o":  [
-                                        9,
+                                        10,
+                                        16,
                                         15,
-                                        14,
                                         13,
                                         13
                                     ],
-                              "why_en":  "Leading commercial HVAC brands, service base, and top margins build a wide moat, while chillers and liquid-cooling deals add steady AI upside.",
-                              "why_th":  "แบรนด์ระบบปรับอากาศเชิงพาณิชย์ชั้นนำ ฐานบริการ และมาร์จิ้นอันดับต้นสร้างคูเมืองกว้าง โดยมีชิลเลอร์และการขยายสู่ระบบระบายความร้อนด้วยของเหลวช่วยเพิ่มโอกาส AI ต่อเนื่อง"
+                              "why_en":  "Elite commercial HVAC margins, direct-service lock-in, and leading chillers deliver a premier moat, while 10% data-center mix moderates total AI exposure.",
+                              "why_th":  "มาร์จินระบบปรับอากาศเชิงพาณิชย์ระดับแนวหน้า บริการหลังการขายที่เหนียวแน่น และชิลเลอร์ชั้นนำสร้างคูเมืองแกร่ง แต่สัดส่วนดาต้าเซ็นเตอร์ 10% ทำให้แรงขับเคลื่อน AI โดยรวมอยู่ในระดับกลาง"
                           },
                    "VRT":  {
                                "m":  [
                                          15,
                                          15,
-                                         14,
+                                         12,
                                          15,
                                          13
                                      ],
@@ -3045,29 +3063,29 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                          18,
                                          18,
                                          18,
-                                         16,
+                                         15,
                                          15
                                      ],
-                               "why_en":  "Integrated data-center power, liquid cooling, and global service forge a wide moat, making Vertiv the purest, best-positioned large-scale AI infrastructure winner.",
-                               "why_th":  "ระบบไฟฟ้า การระบายความร้อนด้วยของเหลว และเครือข่ายบริการดาต้าเซ็นเตอร์แบบครบวงจรสร้างคูเมืองกว้าง ทำให้เป็นผู้เล่นขนาดใหญ่ที่ได้ประโยชน์จาก AI โดยตรงและโดดเด่นที่สุด"
+                               "why_en":  "Pure-play 80% data-center exposure and #1 integrated power-and-cooling leadership maximize AI upside, supported by strong service scale despite a shorter high-margin track record.",
+                               "why_th":  "สัดส่วนรายได้ดาต้าเซ็นเตอร์ถึง 80% และความเป็นผู้นำระบบไฟฟ้าและทำความเย็นแบบครบวงจรสร้างโอกาส AI สูงสุด พร้อมเครือข่ายบริการขนาดใหญ่แม้ประวัติมาร์จินสูงจะยังไม่ยาวนาน"
                            },
                    "VST":  {
                                "m":  [
-                                         10,
                                          11,
-                                         6,
-                                         15,
-                                         10
-                                     ],
-                               "o":  [
-                                         8,
-                                         14,
-                                         14,
-                                         14,
+                                         11,
+                                         7,
+                                         16,
                                          12
                                      ],
-                               "why_en":  "Large nuclear and gas scale in key markets builds a moderate, cyclical moat, capturing solid AI upside from scarce ERCOT and PJM firm power.",
-                               "why_th":  "โรงไฟฟ้านิวเคลียร์และก๊าซขนาดใหญ่ในตลาดหลักสร้างคูเมืองระดับปานกลางที่ผันผวนตามวัฏจักร พร้อมรับโอกาส AI ที่ดีจากกำลังผลิตไฟฟ้ามั่นคงที่ขาดแคลนในตลาด ERCOT และ PJM"
+                               "o":  [
+                                         11,
+                                         16,
+                                         16,
+                                         16,
+                                         14
+                                     ],
+                               "why_en":  "Large PJM and ERCOT nuclear-and-gas fleet secures major hyperscaler deals like Meta, though merchant-power earnings volatility limits moat durability.",
+                               "why_th":  "โรงไฟฟ้านิวเคลียร์และก๊าซขนาดใหญ่ในตลาด PJM และ ERCOT คว้าสัญญากับไฮเปอร์สเกลอย่าง Meta ได้ดี แต่ความผันผวนของกำไรโรงไฟฟ้าตลาดเสรีจำกัดความทนทานของคูเมือง"
                            }
                }
 },
@@ -3576,284 +3594,286 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
     "model":  "gpt-6.2-sol",
     "effort":  "high",
     "account":  "Codex (ChatGPT)",
-    "generatedAt":  "2026-12-11T03:33:18Z",
+    "generatedAt":  "2026-12-19T13:31:13Z",
     "costUsd":  null,
+    "durationSec":  225,
+    "tokens":  482719,
     "stocks":  {
                    "BE":  {
                               "m":  [
                                         16,
                                         12,
-                                        7,
-                                        12,
-                                        8
+                                        8,
+                                        13,
+                                        7
                                     ],
                               "o":  [
                                         17,
                                         18,
                                         16,
-                                        16,
-                                        15
+                                        15,
+                                        13
                                     ],
-                              "why_en":  "Proprietary fuel cells let Bloom power AI sites quickly while they await grid connections, and its record of strong margins is still short. [Oracle deployment](https://investor.bloomenergy.com/press-releases/press-release-details/2026/Bloom-Energy-and-Oracle-Expand-Strategic-Partnership-to-Deploy-up-to-2-8-GW-to-Accelerate-AI-Infrastructure-Build-Out/default.aspx) [Results](https://www.sec.gov/Archives/edgar/data/1664703/000162828026066890/ex991_q326financialresults.htm)",
-                              "why_th":  "เทคโนโลยีเซลล์เชื้อเพลิงของ Bloom ช่วยจ่ายไฟให้ศูนย์ข้อมูล AI ได้รวดเร็วระหว่างรอเชื่อมต่อโครงข่าย ส่วนประวัติการทำกำไรในอัตราสูงยังค่อนข้างสั้น"
+                              "why_en":  "Proprietary fuel cells give Bloom a fast route to on-site AI power, backed by Oracle deployments and a short record of profitability. [Bloom](https://investor.bloomenergy.com/press-releases/press-release-details/2026/Bloom-Energy-and-Oracle-Expand-Strategic-Partnership-to-Deploy-up-to-2-8-GW-to-Accelerate-AI-Infrastructure-Build-Out/default.aspx)",
+                              "why_th":  "เทคโนโลยีเซลล์เชื้อเพลิงของ Bloom ช่วยให้จ่ายไฟในพื้นที่ดาต้าเซ็นเตอร์ AI ได้เร็วและมีโครงการกับ Oracle รองรับ แต่บริษัทเพิ่งเริ่มทำกำไรได้ไม่นาน"
                           },
                    "BWXT":  {
                                 "m":  [
                                           18,
                                           19,
-                                          7,
+                                          10,
                                           16,
-                                          17
+                                          15
                                       ],
                                 "o":  [
                                           2,
                                           11,
-                                          11,
-                                          8,
-                                          12
+                                          10,
+                                          10,
+                                          13
                                       ],
-                                "why_en":  "Sole-source naval nuclear work creates exceptional customer lock-in, while commercial reactor components and microreactors offer mainly indirect AI upside. [Annual report](https://www.sec.gov/Archives/edgar/data/1486957/000148695726000020/bwxtechnologiesinc2025annu.pdf) [Results](https://investors.bwxt.com/news-releases/news-release-details/bwx-technologies-reports-third-quarter-2026-results)",
-                                "why_th":  "การเป็นผู้จัดหาเพียงรายเดียวให้งานนิวเคลียร์ของกองทัพเรือสหรัฐฯ ทำให้ลูกค้าเปลี่ยนผู้ขายได้ยากมาก ส่วนชิ้นส่วนเครื่องปฏิกรณ์เชิงพาณิชย์และไมโครรีแอกเตอร์มีโอกาสได้ประโยชน์จาก AI ทางอ้อมเป็นหลัก"
+                                "why_en":  "Sole-source naval reactor manufacturing anchors the moat, while AI upside depends on commercial nuclear components and microreactors. [BWXT](https://investors.bwxt.com/static-files/664d825b-7f69-46d5-aa8a-f48b4f0ce65b#page=3)",
+                                "why_th":  "การเป็นผู้ผลิตเครื่องปฏิกรณ์ให้กองทัพเรือสหรัฐฯ เพียงรายเดียวสร้างความได้เปรียบ ส่วนโอกาสจาก AI ขึ้นอยู่กับชิ้นส่วนนิวเคลียร์เชิงพาณิชย์และเครื่องปฏิกรณ์ขนาดจิ๋ว"
                             },
                    "CARR":  {
                                 "m":  [
                                           13,
-                                          13,
+                                          12,
                                           13,
                                           15,
-                                          12
+                                          11
                                       ],
                                 "o":  [
-                                          9,
+                                          8,
                                           17,
-                                          14,
-                                          11,
-                                          14
+                                          13,
+                                          10,
+                                          13
                                       ],
-                                "why_en":  "Carrier’s HVAC distribution and service base support its chiller business, and large data-center commitments point to growth from a small revenue base. [Results](https://www.carrier.com/us/en/news/corporate/2026/carrierreports-third-quarter-2026-results/)",
-                                "why_th":  "เครือข่ายจัดจำหน่ายและบริการด้านระบบปรับอากาศหนุนธุรกิจชิลเลอร์ของ Carrier และสัญญาซื้อระยะยาวขนาดใหญ่จากศูนย์ข้อมูลบ่งชี้โอกาสเติบโตจากฐานรายได้ที่ยังเล็ก"
+                                "why_en":  "Established HVAC brands and distribution support Carrier’s moat, while growing data-center cooling orders expand AI exposure from a modest base. [Carrier](https://www.carrier.com/us/en/news/corporate/2026/carrierreports-third-quarter-2026-results/)",
+                                "why_th":  "แบรนด์และเครือข่ายจัดจำหน่ายระบบปรับอากาศที่แข็งแรงสร้างความได้เปรียบ ส่วนคำสั่งซื้อระบบหล่อเย็นดาต้าเซ็นเตอร์ที่เพิ่มขึ้นช่วยขยายสัดส่วนธุรกิจ AI จากฐานที่ยังเล็ก"
                             },
                    "CAT":  {
                                "m":  [
                                          16,
                                          16,
                                          18,
-                                         19,
-                                         16
+                                         18,
+                                         17
                                      ],
                                "o":  [
-                                         10,
-                                         17,
+                                         9,
                                          17,
                                          16,
-                                         14
+                                         15,
+                                         13
                                      ],
-                               "why_en":  "Caterpillar’s dealer network and installed base reinforce its moat, while turbines and generator sets give AI campuses alternatives to waiting for grid power. [Results](https://www.caterpillar.com/en/news/corporate-press-releases/h/3q26-results-caterpillar-inc.html) [AI power agreement](https://investors.caterpillar.com/news/news-details/2026/American-Intelligence--Power-Forms-Strategic-Alliance-with-Caterpillar-and-Boyd-CAT-to-Deploy-2-Gigawatts-of-Dedicated-Power-for-Hyperscale-AI-Infrastructure/default.aspx)",
-                               "why_th":  "เครือข่ายตัวแทนจำหน่ายและฐานเครื่องจักรที่ใช้งานอยู่เสริมความได้เปรียบของ Caterpillar ส่วนกังหันและชุดเครื่องกำเนิดไฟฟ้าช่วยให้ศูนย์ข้อมูล AI เริ่มเดินระบบได้ระหว่างรอไฟจากโครงข่าย"
+                               "why_en":  "Caterpillar’s global dealers and installed base protect aftermarket returns, while turbines and large generators gain from data-center demand for on-site power. [Caterpillar](https://investors.caterpillar.com/financials/quarterly-results/default.aspx?refid=20251036)",
+                               "why_th":  "เครือข่ายตัวแทนทั่วโลกและฐานเครื่องจักรที่ติดตั้งแล้วช่วยรักษาผลตอบแทนจากอะไหล่และบริการ ส่วนกังหันและเครื่องกำเนิดไฟฟ้าขนาดใหญ่ได้แรงหนุนจากความต้องการผลิตไฟในพื้นที่ดาต้าเซ็นเตอร์"
                            },
                    "CCJ":  {
                                "m":  [
                                          12,
                                          13,
-                                         10,
+                                         11,
                                          17,
                                          10
                                      ],
                                "o":  [
                                          2,
-                                         11,
-                                         16,
-                                         11,
-                                         11
+                                         10,
+                                         14,
+                                         10,
+                                         10
                                      ],
-                               "why_en":  "High-grade uranium assets and Westinghouse’s installed base are hard to replicate, while AI benefits Cameco chiefly through additional reactor and fuel demand. [Quarterly report](https://www.cameco.com/invest/financial-information/quarterly-reports/2026/q3)",
-                               "why_th":  "แหล่งแร่ยูเรเนียมคุณภาพสูงและฐานเครื่องปฏิกรณ์ของ Westinghouse ที่ใช้งานอยู่สร้างทดแทนได้ยาก ส่วน Cameco ได้ประโยชน์จาก AI เป็นหลักผ่านความต้องการเครื่องปฏิกรณ์และเชื้อเพลิงนิวเคลียร์ที่เพิ่มขึ้น"
+                               "why_en":  "High-grade uranium mines and Westinghouse’s reactor-service base underpin Cameco’s moat, with AI exposure mostly indirect through nuclear fuel and plant investment. [Cameco](https://www.cameco.com/invest/financial-information/quarterly-reports/2026/q3)",
+                               "why_th":  "เหมืองยูเรเนียมเกรดสูงและฐานลูกค้าบริการเครื่องปฏิกรณ์ของ Westinghouse หนุนความได้เปรียบ ส่วนประโยชน์จาก AI ส่วนใหญ่มาทางอ้อมผ่านเชื้อเพลิงนิวเคลียร์และการลงทุนในโรงไฟฟ้า"
                            },
                    "CEG":  {
                                "m":  [
-                                         14,
                                          13,
-                                         6,
-                                         18,
-                                         13
+                                         13,
+                                         8,
+                                         19,
+                                         12
                                      ],
                                "o":  [
-                                         7,
+                                         9,
                                          16,
                                          18,
                                          18,
-                                         16
+                                         15
                                      ],
-                               "why_en":  "Constellation’s large operating nuclear fleet gives it scarce round-the-clock clean power, and long-term hyperscaler contracts support reactor restarts and capacity expansions. [Results](https://www.constellationenergy.com/news/2026/11/constellation-reports-third-quarter-2026-results.html)",
-                               "why_th":  "โรงไฟฟ้านิวเคลียร์ขนาดใหญ่หลายแห่งที่ Constellation เดินเครื่องอยู่ทำให้มีไฟฟ้าสะอาดตลอด 24 ชั่วโมงซึ่งหาได้ยาก และสัญญาระยะยาวกับผู้ให้บริการคลาวด์รายใหญ่ช่วยหนุนการเดินเครื่องใหม่และการเพิ่มกำลังผลิต"
+                               "why_en":  "The largest U.S. nuclear fleet is difficult to replicate and gives Constellation scarce round-the-clock capacity to sell under long-term contracts with major cloud providers. [Constellation](https://investors.constellationenergy.com/news-releases/news-release-details/constellation-and-amazon-announce-20-year-power-purchase)",
+                               "why_th":  "กองโรงไฟฟ้านิวเคลียร์ที่ใหญ่ที่สุดในสหรัฐฯ สร้างทดแทนได้ยากและทำให้ Constellation มีกำลังผลิตไฟฟ้าตลอด 24 ชั่วโมงที่หาได้ยากสำหรับทำสัญญาระยะยาวกับผู้ให้บริการคลาวด์รายใหญ่"
                            },
                    "CMI":  {
                                "m":  [
-                                         16,
+                                         15,
                                          15,
                                          16,
-                                         17,
-                                         14
-                                     ],
-                               "o":  [
-                                         10,
                                          16,
-                                         16,
-                                         14,
                                          13
                                      ],
-                               "why_en":  "Engine engineering and global service strengthen Cummins’s installed base, while AI data centers are driving demand for large generators and battery storage. [Results](https://investor.cummins.com/news/detail/705/cummins-reports-strong-third-quarter-2026-results)",
-                               "why_th":  "ความเชี่ยวชาญด้านเครื่องยนต์และเครือข่ายบริการทั่วโลกเสริมความได้เปรียบจากฐานเครื่องจักรของ Cummins ขณะที่ศูนย์ข้อมูล AI ดันความต้องการเครื่องกำเนิดไฟฟ้าขนาดใหญ่และระบบกักเก็บพลังงานด้วยแบตเตอรี่"
+                               "o":  [
+                                         8,
+                                         16,
+                                         15,
+                                         13,
+                                         11
+                                     ],
+                               "why_en":  "Engine engineering and global service support repeat business, while rising data-center generator sales give Cummins a growing AI opportunity within a diversified business. [Cummins](https://www.cummins.com/sites/default/files/2026-11/cummins-third-quarter-results.pdf#page=3)",
+                               "why_th":  "ความเชี่ยวชาญด้านเครื่องยนต์และบริการทั่วโลกช่วยให้ลูกค้ากลับมาใช้บริการ ส่วนยอดขายเครื่องกำเนิดไฟฟ้าให้ดาต้าเซ็นเตอร์ที่เพิ่มขึ้นเปิดโอกาสจาก AI ในธุรกิจที่ยังมีรายได้หลายทาง"
                            },
                    "EME":  {
                                "m":  [
                                          8,
+                                         11,
                                          10,
-                                         9,
-                                         15,
+                                         16,
                                          13
                                      ],
                                "o":  [
-                                         13,
-                                         16,
-                                         15,
                                          12,
-                                         12
+                                         17,
+                                         15,
+                                         13,
+                                         11
                                      ],
-                               "why_en":  "EMCOR can staff and execute complex electrical and mechanical projects at scale, and data centers are driving substantial growth in its construction business. [Quarterly filing](https://www.sec.gov/Archives/edgar/data/105634/000010563426000130/eme-20260930.htm)",
-                               "why_th":  "EMCOR ระดมช่างฝีมือและรับงานระบบไฟฟ้าและเครื่องกลที่ซับซ้อนได้ในปริมาณมาก โดยงานศูนย์ข้อมูลเป็นแรงขับเคลื่อนสำคัญของการเติบโตในธุรกิจก่อสร้าง"
+                               "why_en":  "Skilled crews and project references help EMCOR win complex contracts, with expanding data-center electrical and cooling work driving its AI opportunity. [EMCOR](https://emcorgroup.com/application/files/4217/9321/1316/Final_Press_Release_-_09.30.26.pdf#page=2)",
+                               "why_th":  "ทีมช่างฝีมือและผลงานที่ผ่านมาเอื้อให้ EMCOR ชนะงานซับซ้อน ส่วนงานระบบไฟฟ้าและระบบหล่อเย็นดาต้าเซ็นเตอร์ที่เพิ่มขึ้นเป็นแรงขับเคลื่อนหลักของโอกาสจาก AI"
                            },
                    "ETN":  {
                                "m":  [
+                                         16,
+                                         16,
                                          15,
-                                         17,
-                                         15,
-                                         17,
-                                         17
+                                         18,
+                                         16
                                      ],
                                "o":  [
                                          13,
                                          18,
-                                         18,
+                                         17,
                                          17,
                                          17
                                      ],
-                               "why_en":  "Eaton’s specified electrical equipment and distribution channels defend its installed base, while scarce switchgear capacity and liquid cooling deepen its AI opportunity. [Results](https://www.eaton.com/us/en-us/company/news-insights/news-releases/2026/eaton-reports-record-third-quarter-2026-results.html)",
-                               "why_th":  "อุปกรณ์ไฟฟ้าของ Eaton ที่ถูกระบุในแบบโครงการและเครือข่ายจัดจำหน่ายช่วยรักษาฐานลูกค้าเดิม ส่วนกำลังผลิตสวิตช์เกียร์ที่มีจำกัดและระบบระบายความร้อนด้วยของเหลวเพิ่มโอกาสจาก AI"
+                               "why_en":  "Eaton’s specified electrical equipment and distribution scale protect its installed base, while scarce power gear and Boyd Thermal extend its reach in AI infrastructure. [Eaton](https://www.eaton.com/us/en-us/company/news-insights/news-releases/2026/eaton-completes-acquisition-of-leading-liquid-cooling-solutions-provider-boyd-thermal.html)",
+                               "why_th":  "อุปกรณ์ไฟฟ้าที่ถูกระบุไว้ในแบบและเครือข่ายจัดจำหน่ายขนาดใหญ่ช่วยรักษาฐานลูกค้าเดิม ส่วนอุปกรณ์จ่ายไฟที่ขาดแคลนและ Boyd Thermal ช่วยขยายบทบาทของ Eaton ในโครงสร้างพื้นฐาน AI"
                            },
                    "FCX":  {
                                "m":  [
-                                         11,
+                                         10,
                                          4,
                                          3,
                                          18,
-                                         10
-                                     ],
-                               "o":  [
-                                         1,
-                                         9,
-                                         15,
-                                         9,
-                                         5
-                                     ],
-                               "why_en":  "Freeport’s large, long-lived copper deposits are hard to replicate, while data centers account for a small share of global copper demand. [Filing](https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm) [IEA](https://www.iea.org/files/ef5e9b70-3374-4caa-ba9d-19c72253bfc4/GlobalCriticalMineralsOutlook2025.pdf#page=111)",
-                               "why_th":  "แหล่งแร่ทองแดงขนาดใหญ่ที่ผลิตได้นานของ Freeport หาเลียนแบบได้ยาก ขณะที่ศูนย์ข้อมูลยังมีสัดส่วนเล็กในความต้องการทองแดงทั่วโลก"
-                           },
-                   "FIX":  {
-                               "m":  [
-                                         9,
-                                         11,
-                                         10,
-                                         15,
                                          14
                                      ],
                                "o":  [
+                                         1,
+                                         10,
+                                         14,
+                                         10,
+                                         5
+                                     ],
+                               "why_en":  "Large, long-lived copper deposits underpin Freeport’s cost position, while data-center electrification adds incremental demand to a global commodity market. [Freeport](https://investors.fcx.com/investors/news-releases/news-release-details/2026/Freeport-Announces-Plans-to-Boost-U-S--Copper--Molybdenum-Production/default.aspx)",
+                               "why_th":  "แหล่งทองแดงขนาดใหญ่ที่ทำเหมืองได้อีกนานช่วยให้ Freeport แข่งขันด้านต้นทุนได้ ส่วนการติดตั้งระบบไฟฟ้าในดาต้าเซ็นเตอร์เพิ่มอุปสงค์ทองแดงเพียงส่วนหนึ่งในตลาดสินค้าโภคภัณฑ์โลก"
+                           },
+                   "FIX":  {
+                               "m":  [
+                                         10,
+                                         12,
+                                         10,
                                          15,
-                                         17,
-                                         16,
-                                         13,
                                          13
                                      ],
-                               "why_en":  "Comfort Systems uses skilled crews and modular fabrication to deliver complex installations quickly, and data-center work drives a large share of revenue. [Quarterly filing](https://investors.comfortsystemsusa.com/static-files/8706afb9-18da-40fb-8674-31fe1a5ee0ec#page=26)",
-                               "why_th":  "Comfort Systems ใช้ทีมช่างฝีมือและการประกอบระบบแบบโมดูลาร์เพื่อส่งมอบงานติดตั้งที่ซับซ้อนได้เร็ว โดยงานศูนย์ข้อมูลสร้างรายได้สัดส่วนสูง"
+                               "o":  [
+                                         16,
+                                         17,
+                                         16,
+                                         14,
+                                         13
+                                     ],
+                               "why_en":  "Skilled crews and modular fabrication help Comfort Systems deliver projects faster, with substantial direct exposure to data-center mechanical and electrical construction. [Comfort Systems](https://investors.comfortsystemsusa.com/static-files/8706afb9-18da-40fb-8674-31fe1a5ee0ec#page=27)",
+                               "why_th":  "ทีมช่างฝีมือและการผลิตระบบเป็นโมดูลช่วยให้ Comfort Systems ส่งมอบงานได้เร็วขึ้น โดยมีรายได้สัดส่วนสูงจากงานระบบเครื่องกลและไฟฟ้าของดาต้าเซ็นเตอร์โดยตรง"
                            },
                    "FPS":  {
                                "m":  [
                                          11,
-                                         11,
+                                         13,
                                          8,
                                          12,
-                                         7
+                                         9
                                      ],
                                "o":  [
-                                         14,
-                                         17,
+                                         16,
+                                         18,
                                          13,
                                          14,
-                                         14
+                                         13
                                      ],
-                               "why_en":  "Forgent’s custom switchgear and integrated power systems address data-center equipment shortages, and its expanded manufacturing footprint has a short operating record. [Annual filing](https://www.sec.gov/Archives/edgar/data/2080126/000208012626000035/fps-20260630.htm)",
-                               "why_th":  "สวิตช์เกียร์สั่งทำและระบบจ่ายไฟแบบครบชุดของ Forgent ตอบโจทย์อุปกรณ์ศูนย์ข้อมูลที่ขาดแคลน ส่วนฐานการผลิตที่เพิ่งขยายยังมีประวัติการดำเนินงานสั้น"
+                               "why_en":  "Custom electrical gear creates design-in stickiness, and data centers supplied 59% of fiscal 2026 revenue, with limited evidence of durable returns. [Forgent](https://ir.forgentpower.com/sec-filings/all-sec-filings/content/0002080126-26-000035/fps-20260630.htm)",
+                               "why_th":  "อุปกรณ์ไฟฟ้าที่ออกแบบเฉพาะทำให้ลูกค้าเปลี่ยนผู้ผลิตได้ยาก และดาต้าเซ็นเตอร์คิดเป็น 59% ของรายได้ปีบัญชี 2026 แต่ประวัติผลตอบแทนที่ยั่งยืนยังมีจำกัด"
                            },
                    "GEV":  {
                                "m":  [
                                          18,
-                                         17,
-                                         13,
                                          18,
-                                         12
+                                         15,
+                                         18,
+                                         9
                                      ],
                                "o":  [
                                          9,
                                          17,
                                          18,
-                                         19,
-                                         17
+                                         18,
+                                         16
                                      ],
-                               "why_en":  "GE Vernova’s installed turbine fleet supports recurring service, while scarce gas-turbine slots and grid equipment give it pricing leverage as AI power demand rises. [Results](https://www.gevernova.com/news/ge-vernova-reports-strong-third-quarter-2026-financial-performance)",
-                               "why_th":  "ฐานกังหันที่ใช้งานอยู่สร้างรายได้บริการต่อเนื่องให้ GE Vernova ส่วนคิวผลิตกังหันก๊าซและอุปกรณ์โครงข่ายที่มีจำกัดช่วยเพิ่มอำนาจต่อรองด้านราคาเมื่อความต้องการไฟฟ้าจาก AI สูงขึ้น"
+                               "why_en":  "Turbine engineering and long service cycles create switching costs, while scarce gas-turbine delivery slots and grid equipment position GE Vernova for AI power growth. [GE Vernova](https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm)",
+                               "why_th":  "วิศวกรรมกังหันและการดูแลรักษาตลอดอายุใช้งานทำให้ลูกค้าเปลี่ยนผู้ให้บริการได้ยาก ส่วนคิวส่งมอบกังหันก๊าซที่ตึงตัวและอุปกรณ์โครงข่ายไฟฟ้าช่วยให้ GE Vernova ได้ประโยชน์จากความต้องการไฟฟ้าของ AI"
                            },
                    "GNRC":  {
                                 "m":  [
                                           12,
                                           10,
-                                          14,
-                                          14,
-                                          12
+                                          15,
+                                          13,
+                                          10
                                       ],
                                 "o":  [
-                                          7,
+                                          6,
                                           16,
                                           11,
-                                          11,
+                                          9,
                                           12
                                       ],
-                                "why_en":  "Generac’s brand and dealer network underpin home standby sales, while large data-center generators offer growth in a newer, more competitive market. [Results](https://investors.generac.com/news-releases/news-release-details/generac-reports-third-quarter-2026-results)",
-                                "why_th":  "แบรนด์และเครือข่ายตัวแทนจำหน่ายหนุนยอดขายเครื่องกำเนิดไฟฟ้าสำรองสำหรับบ้านของ Generac ส่วนเครื่องกำเนิดไฟฟ้าขนาดใหญ่สำหรับศูนย์ข้อมูลเปิดโอกาสเติบโตในตลาดที่บริษัทเพิ่งเข้าไปและมีการแข่งขันสูงกว่า"
+                                "why_en":  "Generac’s home standby brand and dealers underpin its moat, while large data-center generators offer growth from a smaller, more competitive business. [Generac](https://investors.generac.com/news-releases/news-release-details/generac-reports-third-quarter-2026-results)",
+                                "why_th":  "แบรนด์เครื่องกำเนิดไฟฟ้าสำรองสำหรับบ้านและเครือข่ายตัวแทนสร้างความได้เปรียบ ส่วนเครื่องกำเนิดไฟฟ้าขนาดใหญ่สำหรับดาต้าเซ็นเตอร์เปิดทางเติบโตในธุรกิจที่ยังเล็กกว่าและแข่งขันสูงกว่า"
                             },
                    "HUBB":  {
                                 "m":  [
                                           12,
                                           15,
                                           12,
-                                          16,
-                                          17
+                                          15,
+                                          16
                                       ],
                                 "o":  [
-                                          7,
-                                          14,
+                                          6,
                                           15,
+                                          14,
                                           13,
                                           11
                                       ],
-                                "why_en":  "Utility approvals and durable margins underpin Hubbell’s moat, while grid upgrades and electrical equipment sales to data centers provide AI growth. [Results](https://www.sec.gov/Archives/edgar/data/48898/000162828026067421/exhibit991_10272026.htm)",
-                                "why_th":  "การผ่านการรับรองจากผู้ให้บริการไฟฟ้าและอัตรากำไรที่รักษาได้ต่อเนื่องหนุนความได้เปรียบของ Hubbell ส่วนการปรับปรุงโครงข่ายและยอดขายอุปกรณ์ไฟฟ้าให้ศูนย์ข้อมูลเป็นช่องทางเติบโตจาก AI"
+                                "why_en":  "Utility specifications and long qualification cycles support durable margins, while data-center loads drive demand for grid connections and electrical components. [Hubbell](https://www.sec.gov/Archives/edgar/data/48898/000162828026067729/hubb-20260930.htm)",
+                                "why_th":  "ข้อกำหนดของการไฟฟ้าและการรับรองผลิตภัณฑ์ที่ใช้เวลานานช่วยรักษาอัตรากำไร ส่วนความต้องการไฟฟ้าของดาต้าเซ็นเตอร์เพิ่มความต้องการเชื่อมต่อโครงข่ายและใช้อุปกรณ์ไฟฟ้า"
                             },
                    "JCI":  {
                                "m":  [
                                          14,
                                          16,
-                                         13,
+                                         14,
                                          16,
                                          13
                                      ],
@@ -3861,11 +3881,11 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                          11,
                                          17,
                                          15,
-                                         13,
-                                         15
+                                         12,
+                                         14
                                      ],
-                               "why_en":  "Installed building controls and service relationships make switching costly, while YORK chillers and integrated thermal systems position Johnson Controls for higher-density AI facilities. [Cooling portfolio](https://www.johnsoncontrols.com/media-center/news/press-releases/2026/04/21/thermal-management-and-waste-heat-strategies)",
-                               "why_th":  "ระบบควบคุมอาคารที่ติดตั้งแล้วและความสัมพันธ์ด้านบริการทำให้เปลี่ยนผู้ขายได้ยาก ส่วนชิลเลอร์ YORK และระบบจัดการความร้อนแบบครบชุดช่วยให้ Johnson Controls รองรับศูนย์ข้อมูล AI ที่มีความหนาแน่นสูงขึ้น"
+                               "why_en":  "Installed building controls and service relationships raise switching costs, while YORK chillers and Silent-Aire liquid cooling address rising AI heat loads. [Johnson Controls](https://www.johnsoncontrols.com/media-center/news/press-releases/2026/04/21/thermal-management-and-waste-heat-strategies)",
+                               "why_th":  "ระบบควบคุมอาคารที่ติดตั้งแล้วและความสัมพันธ์จากงานบริการทำให้ลูกค้าเปลี่ยนผู้ให้บริการได้ยาก ส่วนชิลเลอร์ YORK และระบบหล่อเย็นด้วยของเหลวของ Silent-Aire รองรับความร้อนที่สูงขึ้นจาก AI"
                            },
                    "MOD":  {
                                "m":  [
@@ -3882,86 +3902,86 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                          13,
                                          15
                                      ],
-                               "why_en":  "Airedale’s thermal engineering and growing chiller capacity give Modexus substantial AI exposure after its industrial spin-off, with Samsung’s acquisition still pending. [Investor day](https://www.sec.gov/Archives/edgar/data/67347/000110465926129392/mod-ex99d1.htm) [Acquisition](https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth)",
-                               "why_th":  "ความเชี่ยวชาญด้านการจัดการความร้อนของ Airedale และกำลังผลิตชิลเลอร์ที่เพิ่มขึ้นทำให้ Modexus มีรายได้ที่เชื่อมโยงกับ AI ในสัดส่วนสูงหลังแยกธุรกิจอุตสาหกรรม โดยดีลซื้อกิจการของ Samsung ยังไม่เสร็จสิ้น"
+                               "why_en":  "Thermal engineering differentiates Modexus’s chillers and liquid cooling, and the completed Performance Technologies spin-off increases its exposure to data-center demand. [SEC filing](https://www.sec.gov/Archives/edgar/data/67347/000110465926115309/mod-20261113xdef14a.htm)",
+                               "why_th":  "ความเชี่ยวชาญด้านวิศวกรรมความร้อนสร้างความแตกต่างให้ชิลเลอร์และระบบหล่อเย็นด้วยของเหลวของ Modexus และการแยกธุรกิจ Performance Technologies ที่เสร็จแล้วทำให้ดาต้าเซ็นเตอร์มีน้ำหนักต่อรายได้มากขึ้น"
                            },
                    "NEE":  {
                                "m":  [
-                                         10,
+                                         11,
                                          16,
                                          8,
-                                         19,
-                                         16
+                                         18,
+                                         15
                                      ],
                                "o":  [
-                                         4,
+                                         5,
                                          15,
                                          15,
-                                         14,
+                                         13,
                                          16
                                      ],
-                               "why_en":  "Florida Power \u0026 Light’s regulated franchise and NextEra’s development scale underpin returns, while the Google-backed nuclear restart adds a path to supplying AI demand. [Results](https://www.investor.nexteraenergy.com/~/media/Files/N/NEE-IR/reports-and-fillings/quarterly-earnings/2026/Q3%202026/2026-1021%20NEEQ32026News%20Release%20vFinal.pdf) [Google agreement](https://newsroom.nexteraenergy.com/NextEra-Energy-and-Google-Announce-New-Collaboration-to-Accelerate-Nuclear-Energy-Deployment-in-the-U-S)",
-                               "why_th":  "เขตบริการไฟฟ้าที่อยู่ภายใต้การกำกับดูแลของ Florida Power \u0026 Light และขนาดธุรกิจพัฒนาโครงการของ NextEra หนุนผลตอบแทน ส่วนการกลับมาเดินเครื่องโรงไฟฟ้านิวเคลียร์ที่ Google สนับสนุนเปิดทางให้ขายไฟรองรับความต้องการจาก AI"
+                               "why_en":  "Florida Power \u0026 Light’s regulated franchise and development scale anchor the moat, while gas, storage and nuclear projects open new routes to serve AI loads. [NextEra](https://www.sec.gov/Archives/edgar/data/753308/000075330826000077/neeq32026exhibit99.htm)",
+                               "why_th":  "สิทธิให้บริการไฟฟ้าภายใต้การกำกับดูแลของ Florida Power \u0026 Light และขนาดธุรกิจพัฒนาโครงการสร้างความได้เปรียบ ส่วนโครงการก๊าซ ระบบกักเก็บพลังงาน และนิวเคลียร์เปิดทางรองรับความต้องการไฟฟ้าจาก AI"
                            },
                    "NRG":  {
                                "m":  [
                                          8,
                                          8,
-                                         6,
-                                         15,
-                                         11
+                                         8,
+                                         16,
+                                         9
                                      ],
                                "o":  [
-                                         3,
+                                         4,
                                          15,
                                          12,
-                                         13,
+                                         12,
                                          14
                                      ],
-                               "why_en":  "NRG pairs a sizable retail business with dispatchable generation, while its dedicated data-center power project offers upside with limited AI revenue today. [Results](https://investors.nrg.com/news-releases/news-release-details/nrg-energy-reports-third-quarter-2026-results-reaffirms-2026)",
-                               "why_th":  "NRG มีทั้งธุรกิจขายไฟปลีกขนาดใหญ่และโรงไฟฟ้าที่ปรับกำลังผลิตตามความต้องการได้ ส่วนโครงการจ่ายไฟเฉพาะให้ศูนย์ข้อมูลเปิดโอกาสเติบโตจากรายได้ AI ที่ปัจจุบันยังมีจำกัด"
+                               "why_en":  "Retail scale and a dispatchable fleet underpin a modest moat, while dedicated data-center generation projects provide upside with limited current AI revenue. [NRG](https://investors.nrg.com/news-releases/news-release-details/nrg-energy-reports-third-quarter-2026-results-reaffirms-2026)",
+                               "why_th":  "ฐานลูกค้ารายย่อยขนาดใหญ่และโรงไฟฟ้าที่ปรับกำลังผลิตได้สร้างความได้เปรียบระดับปานกลาง ส่วนโครงการผลิตไฟเฉพาะสำหรับดาต้าเซ็นเตอร์เปิดโอกาสเติบโต โดยรายได้จาก AI ในปัจจุบันยังจำกัด"
                            },
                    "NVT":  {
                                "m":  [
                                          13,
-                                         14,
+                                         13,
                                          12,
                                          14,
                                          13
                                      ],
                                "o":  [
-                                         12,
-                                         17,
-                                         15,
                                          13,
-                                         16
+                                         18,
+                                         14,
+                                         13,
+                                         15
                                      ],
-                               "why_en":  "Specified enclosures and connectors anchor nVent’s customer relationships, while rack-level liquid cooling and integrated power products expand its reach into AI infrastructure. [Product portfolio](https://investors.nvent.com/press-releases/press-release-details/2026/nVent-Features-Expanded-Liquid-Cooling-and-Power-Portfolio-at-SC26/default.aspx)",
-                               "why_th":  "ตู้และอุปกรณ์เชื่อมต่อไฟฟ้าของ nVent ที่ถูกระบุในแบบโครงการช่วยรักษาฐานลูกค้า ส่วนระบบระบายความร้อนด้วยของเหลวระดับแร็กและระบบจ่ายไฟแบบครบชุดช่วยขยายธุรกิจโครงสร้างพื้นฐาน AI"
+                               "why_en":  "Specified enclosures and integrated racks support customer retention, while expanding liquid-cooling capacity gives nVent direct exposure to higher-density AI deployments. [nVent](https://investors.nvent.com/press-releases/press-release-details/2026/nVent-Features-Expanded-Liquid-Cooling-and-Power-Portfolio-at-SC26/default.aspx)",
+                               "why_th":  "ตู้ไฟฟ้าที่ถูกระบุไว้ในแบบและตู้แร็กที่รวมหลายระบบช่วยรักษาฐานลูกค้า ส่วนการขยายกำลังผลิตระบบหล่อเย็นด้วยของเหลวช่วยให้ nVent ได้ประโยชน์โดยตรงจากการติดตั้งระบบ AI ที่มีความหนาแน่นสูงขึ้น"
                            },
                    "OKLO":  {
                                 "m":  [
-                                          11,
-                                          2,
+                                          12,
+                                          3,
                                           6,
-                                          5,
+                                          4,
                                           0
                                       ],
                                 "o":  [
                                           0,
                                           13,
-                                          8,
-                                          4,
-                                          11
+                                          10,
+                                          5,
+                                          12
                                       ],
-                                "why_en":  "Oklo’s compact reactor design and Meta agreement create a route into AI power, with the first commercial plant still dependent on approvals and construction. [Project status](https://oklo.com/projects-and-deployments/idaho) [Meta agreement](https://investor.oklo.com/news/news-details/2026/Oklo-Meta-Announce-Agreement-in-Support-of-1-2-GW-Nuclear-Energy-Development-in-Southern-Ohio/default.aspx)",
-                                "why_th":  "เครื่องปฏิกรณ์ขนาดเล็กของ Oklo และข้อตกลงกับ Meta เปิดทางเข้าสู่ตลาดไฟฟ้าสำหรับ AI โดยโรงไฟฟ้าเชิงพาณิชย์แห่งแรกยังขึ้นอยู่กับการอนุมัติและการก่อสร้าง"
+                                "why_en":  "Aurora’s design offers differentiation, while the Meta-backed project makes AI demand tangible ahead of licensing, commercial operation and power revenue. [Oklo](https://investor.oklo.com/news/news-details/2026/Oklo-Centrus-Secure-Fuel-Supply-for-Aurora-Powerhouse-Deployment-in-Ohio/default.aspx)",
+                                "why_th":  "แบบเครื่องปฏิกรณ์ Aurora สร้างความแตกต่าง และโครงการที่ Meta สนับสนุนทำให้เห็นความต้องการไฟฟ้าจาก AI ชัดขึ้น แม้ยังต้องผ่านการอนุญาตก่อนเดินเครื่องเชิงพาณิชย์และมีรายได้จากการขายไฟ"
                             },
                    "PWR":  {
                                "m":  [
                                          10,
                                          13,
-                                         12,
+                                         13,
                                          18,
                                          14
                                      ],
@@ -3969,101 +3989,101 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                          9,
                                          16,
                                          17,
-                                         15,
+                                         16,
                                          15
                                      ],
-                               "why_en":  "Quanta’s unusually large skilled workforce and utility relationships make it a leading contractor for grid connections and electrical infrastructure that AI campuses need. [Results](https://investors.quantaservices.com/news-events/press-releases/detail/407/quanta-services-reports-third-quarter-2026-results) [Data-center capabilities](https://investors.quantaservices.com/news-events/press-releases/detail/360/quanta-services-acquires-cupertino-electric-inc-a-premier-electrical-infrastructure-solutions-provider-to-the-technology-and-renewable-energy-industries)",
-                               "why_th":  "ทีมช่างฝีมือขนาดใหญ่และความสัมพันธ์กับผู้ให้บริการไฟฟ้าทำให้ Quanta เป็นผู้รับเหมาชั้นนำด้านงานเชื่อมต่อโครงข่ายและโครงสร้างพื้นฐานไฟฟ้าที่ศูนย์ข้อมูล AI ต้องใช้"
+                               "why_en":  "Quanta’s large skilled workforce and utility relationships are hard to replicate, positioning it to win transmission, substations and other power infrastructure for AI loads. [Quanta](https://investors.quantaservices.com/news-events/press-releases/detail/407/quanta-services-reports-third-quarter-2026-results)",
+                               "why_th":  "ทีมช่างฝีมือขนาดใหญ่และความสัมพันธ์กับการไฟฟ้าของ Quanta สร้างได้ยากและช่วยให้บริษัทมีโอกาสชนะงานสายส่ง สถานีไฟฟ้าย่อย และโครงสร้างพื้นฐานไฟฟ้าอื่นที่รองรับ AI"
                            },
                    "SMR":  {
                                "m":  [
-                                         13,
-                                         4,
+                                         14,
                                          6,
+                                         7,
                                          5,
                                          0
                                      ],
                                "o":  [
                                          0,
                                          12,
-                                         9,
-                                         4,
+                                         10,
+                                         5,
                                          9
                                      ],
-                               "why_en":  "NuScale’s NRC-approved 77 MW design gives it a licensing lead, while its AI opportunity depends on financing and building commercially viable plants. [NRC approval](https://www.nrc.gov/cdn/doc-collection-news/2025/25-033.pdf) [Results](https://www.sec.gov/Archives/edgar/data/1822966/000182296626000089/pressreleasenuscale2026q.htm)",
-                               "why_th":  "แบบเครื่องปฏิกรณ์ขนาด 77 เมกะวัตต์ที่หน่วยงานกำกับดูแลนิวเคลียร์สหรัฐฯ อนุมัติทำให้ NuScale ได้เปรียบด้านใบอนุญาต ส่วนโอกาสจาก AI ขึ้นอยู่กับการจัดหาเงินทุนและการสร้างโรงไฟฟ้าที่คุ้มค่าเชิงพาณิชย์"
+                               "why_en":  "U.S. design approval confers a licensing lead, while AI upside still hinges on financed deployments beyond the small engineering fees NuScale already earns. [NuScale](https://www.nuscalepower.com/press-releases/2026/nuscale-power-reports-third-quarter-2026-results)",
+                               "why_th":  "การอนุมัติแบบเครื่องปฏิกรณ์ในสหรัฐฯ ทำให้ NuScale นำหน้าด้านใบอนุญาต แต่โอกาสจาก AI ยังขึ้นอยู่กับการจัดหาเงินทุนเพื่อสร้างโรงไฟฟ้า โดยปัจจุบันมีเพียงรายได้จากงานวิศวกรรมจำนวนเล็กน้อย"
                            },
                    "TLN":  {
                                "m":  [
                                          11,
                                          13,
-                                         5,
+                                         6,
                                          14,
-                                         10
+                                         7
                                      ],
                                "o":  [
-                                         11,
+                                         10,
                                          16,
-                                         16,
+                                         15,
                                          17,
-                                         12
+                                         11
                                      ],
-                               "why_en":  "Susquehanna’s scarce operating nuclear capacity underpins a long-term AWS contract, giving Talen significant AI upside concentrated in one customer. [Contract filing](https://www.sec.gov/Archives/edgar/data/1622536/000162828025030559/a20250611pressreleasebusin.htm)",
-                               "why_th":  "กำลังผลิตไฟฟ้านิวเคลียร์ที่เดินเครื่องอยู่ของ Susquehanna เป็นทรัพยากรที่หาได้ยากและรองรับสัญญาระยะยาวกับ AWS ทำให้ Talen มีโอกาสเติบโตจาก AI สูงโดยกระจุกตัวอยู่กับลูกค้ารายเดียว"
+                               "why_en":  "Susquehanna’s scarce firm nuclear output supports Amazon’s long-term power contract, while reliance on one nuclear site limits the breadth of Talen’s moat. [Talen](https://ir.talenenergy.com/static-files/7815f553-8765-4877-a509-4552cc64c7b6#page=6)",
+                               "why_th":  "กำลังผลิตไฟฟ้านิวเคลียร์ที่จ่ายได้สม่ำเสมอและหาได้ยากของ Susquehanna รองรับสัญญาขายไฟระยะยาวกับ Amazon แต่การพึ่งพาโรงไฟฟ้านิวเคลียร์แห่งเดียวจำกัดขอบเขตความได้เปรียบของ Talen"
                            },
                    "TT":  {
                               "m":  [
                                         15,
                                         15,
-                                        14,
-                                        16,
+                                        15,
+                                        17,
                                         17
                                     ],
                               "o":  [
-                                        11,
+                                        10,
                                         17,
                                         16,
                                         13,
-                                        16
+                                        15
                                     ],
-                              "why_en":  "Trane’s chiller installed base and service network sustain returns, while modular plants and direct liquid cooling expand its AI opportunity. [Results](https://investors.tranetechnologies.com/news-and-events/news-releases/news-release-details/2026/Trane-Technologies-Reports-Strong-Third-Quarter-Results-Raises-Full-Year-Revenue-Guidance-Reaffirms-Full-Year-EPS-Guidance/default.aspx) [Cooling portfolio](https://www.tranetechnologies.com/en/index/blog/solutions-innovation/data-center-cooling-sustainable-ai.html)",
-                              "why_th":  "ฐานชิลเลอร์ที่ติดตั้งแล้วและเครือข่ายบริการช่วยให้ Trane รักษาผลตอบแทน ส่วนระบบทำความเย็นแบบโมดูลาร์และการระบายความร้อนด้วยของเหลวโดยตรงช่วยเพิ่มโอกาสจาก AI"
+                              "why_en":  "Trane’s installed HVAC base, service network and durable margins support its moat, while hyperscaler demand lifts sales of engineered chillers and cooling systems. [Trane](https://s2.q4cdn.com/950394465/files/content_files/Trane-Technologies-Q3-2026-Earnings-Transcript.pdf#page=3)",
+                              "why_th":  "ฐานระบบปรับอากาศที่ติดตั้งแล้ว เครือข่ายบริการ และอัตรากำไรที่รักษาได้ต่อเนื่องสร้างความได้เปรียบ ส่วนความต้องการจากผู้ให้บริการคลาวด์รายใหญ่หนุนยอดขายชิลเลอร์และระบบหล่อเย็นที่ออกแบบเฉพาะ"
                           },
                    "VRT":  {
                                "m":  [
-                                         16,
+                                         17,
                                          16,
                                          16,
                                          17,
-                                         14
+                                         13
                                      ],
                                "o":  [
                                          18,
                                          19,
                                          18,
-                                         16,
+                                         17,
                                          18
                                      ],
-                               "why_en":  "Integrated power, cooling and field service make Vertiv hard to replace, while AI rack density drives demand for liquid cooling and new power architectures. [Results](https://www.sec.gov/Archives/edgar/data/1674101/000162828026067707/q32026exhibit991vrt10282026.htm) [NVIDIA collaboration](https://www.vertiv.com/en-us/about/news-and-events/corporate-news/2026/vertiv-brings-converged-physical-infrastructure-to-nvidia-vera-rubin-dsx-ai-factories/)",
-                               "why_th":  "ระบบไฟฟ้า ระบบระบายความร้อน และบริการหน้างานแบบครบวงจรทำให้เปลี่ยนจาก Vertiv ได้ยาก ขณะที่ความหนาแน่นของแร็ก AI ดันความต้องการระบบระบายความร้อนด้วยของเหลวและระบบจ่ายไฟรูปแบบใหม่"
+                               "why_en":  "Integrated power, cooling and global service make Vertiv difficult to replace, while AI rack density lifts demand for liquid cooling and advanced power distribution. [Vertiv](https://investors.vertiv.com/js/pdf-js/web/viewer.html?file=https%3A%2F%2Fs205.q4cdn.com%2F554782763%2Ffiles%2Fcontent_files%2FVertiv-Third-Quarter-2026-Results-Presentation.pdf)",
+                               "why_th":  "ระบบไฟฟ้า ระบบหล่อเย็น และบริการทั่วโลกที่ทำงานร่วมกันทำให้ลูกค้าเปลี่ยนจาก Vertiv ได้ยาก ส่วนความหนาแน่นของแร็ก AI เพิ่มความต้องการระบบหล่อเย็นด้วยของเหลวและระบบจ่ายไฟขั้นสูง"
                            },
                    "VST":  {
                                "m":  [
-                                         12,
                                          11,
-                                         6,
+                                         12,
+                                         8,
                                          17,
-                                         13
+                                         11
                                      ],
                                "o":  [
-                                         5,
+                                         6,
                                          16,
                                          17,
-                                         16,
-                                         15
+                                         17,
+                                         14
                                      ],
-                               "why_en":  "Vistra’s large gas and nuclear fleet provides scarce dispatchable power, and long-term Meta and AWS contracts give it a path to growing AI revenue. [Contract outlook](https://investor.vistracorp.com/image/Q2_2026_Results_Presentation_vFinal.pdf#page=9)",
-                               "why_th":  "โรงไฟฟ้าก๊าซและนิวเคลียร์หลายแห่งของ Vistra จ่ายไฟได้ตามความต้องการในตลาดที่กำลังผลิตประเภทนี้มีจำกัด และสัญญาระยะยาวกับ Meta และ AWS เปิดทางให้รายได้จาก AI เติบโต"
+                               "why_en":  "Vistra’s large gas and nuclear fleet provides scarce firm capacity, and long-term Meta and AWS contracts expand AI exposure as deliveries ramp. [Vistra](https://investor.vistracorp.com/sec-filings/all-sec-filings/content/0001692819-26-000025/vistra-20260930.htm)",
+                               "why_th":  "กองโรงไฟฟ้าก๊าซและนิวเคลียร์ขนาดใหญ่ของ Vistra มีกำลังผลิตที่จ่ายได้สม่ำเสมอและหาได้ยาก ส่วนสัญญาระยะยาวกับ Meta และ AWS จะเพิ่มสัดส่วนรายได้จาก AI เมื่อทยอยส่งมอบไฟฟ้ามากขึ้น"
                            }
                }
 },
@@ -4074,80 +4094,82 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
     "model":  "gemini-4-neon-high",
     "effort":  "high",
     "account":  "Antigravity (Google)",
-    "generatedAt":  "2026-12-11T05:44:24Z",
+    "generatedAt":  "2026-12-19T13:24:55Z",
     "costUsd":  null,
+    "durationSec":  250,
+    "tokens":  null,
     "stocks":  {
                    "ADI":  {
                                "m":  [
-                                         17,
+                                         16,
                                          16,
                                          10,
                                          15,
-                                         18
+                                         17
                                      ],
                                "o":  [
-                                         10,
-                                         15,
-                                         15,
-                                         12,
-                                         14
+                                         8,
+                                         13,
+                                         13,
+                                         9,
+                                         12
                                      ],
-                               "why_en":  "Premier high-performance analog IP and 40%-plus margins create a wide moat, while surging AI data-center power and optical demand adds meaningful growth beyond core industrial markets.",
-                               "why_th":  "เทคโนโลยีชิปแอนะล็อกประสิทธิภาพสูงและอัตรากำไรกว่า 40% สร้างความได้เปรียบที่แข็งแกร่ง ขณะที่ความต้องการด้านพลังงานและออปติคอลในดาต้าเซ็นเตอร์ AI ช่วยเสริมการเติบโตนอกเหนือจากตลาดอุตสาหกรรมหลัก"
+                               "why_en":  "High-precision analog IP, long industrial-auto design cycles, and strong margins build a wide moat, but modest AI data-center revenue limits near-term AI upside.",
+                               "why_th":  "ทรัพย์สินทางปัญญาด้านชิปแอนะล็อกความแม่นยำสูง รอบการใช้งานยาวนาน และอัตรากำไรแข็งแกร่งสร้างคูเมืองกว้าง แต่สัดส่วนรายได้จากศูนย์ข้อมูล AI ยังจำกัดโอกาสเติบโตระยะสั้น"
                            },
                    "AMBQ":  {
                                 "m":  [
-                                          12,
+                                          13,
                                           9,
                                           6,
                                           5,
                                           5
                                       ],
                                 "o":  [
-                                          11,
-                                          14,
-                                          11,
-                                          9,
-                                          12
+                                          10,
+                                          13,
+                                          10,
+                                          7,
+                                          11
                                       ],
-                                "why_en":  "Patented subthreshold ultra-low-power IP offers early edge-AI appeal in wearables, but tiny scale, operating losses, and larger MCU rivals limit both moat and upside.",
-                                "why_th":  "สิทธิบัตรชิปประหยัดพลังงานพิเศษสร้างโอกาสเริ่มต้นในอุปกรณ์สวมใส่ Edge-AI แต่ขนาดธุรกิจที่เล็ก ผลขาดทุนต่อเนื่อง และคู่แข่งรายใหญ่จำกัดทั้งความได้เปรียบและโอกาสเติบโต"
+                                "why_en":  "Patented subthreshold SPOT technology differentiates its ultra-low-power chips, yet tiny scale, weak profitability, and niche wearable demand constrain both its moat and AI opportunity.",
+                                "why_th":  "เทคโนโลยี SPOT ประหยัดพลังงานขั้นสูงสร้างความแตกต่างให้ชิป แต่ขนาดธุรกิจที่เล็ก ขาดความสามารถทำกำไร และตลาดอุปกรณ์สวมใส่เฉพาะกลุ่มยังจำกัดทั้งคูเมืองและโอกาส AI"
                             },
                    "AMD":  {
                                "m":  [
                                          16,
-                                         13,
-                                         13,
+                                         12,
+                                         12,
                                          15,
-                                         13
+                                         12
                                      ],
                                "o":  [
                                          15,
                                          18,
-                                         15,
-                                         13,
+                                         14,
+                                         11,
                                          16
                                      ],
-                               "why_en":  "Strong EPYC server CPUs and number-two Instinct AI GPUs drive rapid data-center expansion, though CUDA\u0027s dominance and thinner historical margins keep its moat below NVIDIA.",
-                               "why_th":  "ซีพียูเซิร์ฟเวอร์ EPYC ที่แข็งแกร่งและจีพียู AI อันดับสอง Instinct หนุนดาต้าเซ็นเตอร์โตเร็ว แต่อิทธิพลของ CUDA และอัตรากำไรในอดีตที่ต่ำกว่าทำให้ความได้เปรียบยังเป็นรอง NVIDIA"
+                               "why_en":  "Strong EPYC server CPUs and Instinct GPUs make AMD the leading merchant NVIDIA alternative, though a weaker ROCm ecosystem and thinner margins cap its moat.",
+                               "why_th":  "ซีพียูเซิร์ฟเวอร์ EPYC และจีพียู Instinct ทำให้ AMD เป็นทางเลือกหลักรองจาก NVIDIA แต่ระบบนิเวศ ROCm ที่ยังตามหลังและอัตรากำไรที่ต่ำกว่าจำกัดความแกร่งของคูเมือง"
                            },
                    "AMKR":  {
                                 "m":  [
                                           12,
-                                          12,
-                                          8,
-                                          14,
+                                          11,
+                                          7,
+                                          13,
                                           11
                                       ],
                                 "o":  [
                                           11,
-                                          17,
-                                          14,
+                                          16,
                                           13,
+                                          12,
                                           12
                                       ],
-                                "why_en":  "Leading US outsourced packaging scale captures overflowing AI chip packaging demand, yet lower OSAT margins and TSMC\u0027s in-house CoWoS lead cap pricing power and durability.",
-                                "why_th":  "ขนาดธุรกิจรับจ้างบรรจุภัณฑ์ชิปอันดับหนึ่งของสหรัฐฯ รับอานิสงส์งานบรรจุภัณฑ์ชิป AI ที่ล้นตลาด แต่อัตรากำไรธุรกิจ OSAT ที่ต่ำกว่าและความเหนือชั้นของ CoWoS จาก TSMC จำกัดอำนาจต่อรองราคา"
+                                "why_en":  "Scale as the largest US-based OSAT supports steady advanced-packaging AI demand, but low margins and dependence on non-TSMC overflow packaging keep its moat moderate.",
+                                "why_th":  "ความได้เปรียบด้านขนาดในฐานะผู้รับจ้างบรรจุชิปรายใหญ่ที่สุดของสหรัฐฯ ช่วยรับแรงหนุนจากบรรจุภัณฑ์ขั้นสูงสำหรับ AI แต่อัตรากำไรต่ำและการเป็นตัวเลือกรองจาก TSMC ทำให้คูเมืองอยู่ในระดับกลาง"
                             },
                    "ARM":  {
                                "m":  [
@@ -4158,19 +4180,19 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                          15
                                      ],
                                "o":  [
-                                         12,
+                                         13,
                                          16,
                                          17,
-                                         15,
+                                         14,
                                          17
                                      ],
-                               "why_en":  "Ubiquitous CPU architecture and software ecosystem create formidable licensing lock-in, with rapid AI data-center CPU and edge-AI royalty growth offsetting mobile maturity.",
-                               "why_th":  "สถาปัตยกรรมซีพียูและระบบนิเวศซอฟต์แวร์ที่แพร่หลายสร้างต้นทุนการเปลี่ยนย้ายสูงมาก โดยค่าลิขสิทธิ์จากซีพียูดาต้าเซ็นเตอร์ AI และ Edge-AI ที่โตเร็วช่วยชดเชยตลาดสมาร์ตโฟนที่อิ่มตัว"
+                               "why_en":  "Ubiquitous CPU architecture and developer ecosystem create a deep licensing moat, while rising hyperscaler server share, Armv9/CSS royalties, and custom silicon expand AI upside.",
+                               "why_th":  "สถาปัตยกรรมซีพียูและระบบนิเวศนักพัฒนาที่แพร่หลายสร้างคูเมืองค่าลิขสิทธิ์ที่ลึก ขณะที่ส่วนแบ่งเซิร์ฟเวอร์คลาวด์ ค่าลิขสิทธิ์ Armv9/CSS และชิปเฉพาะทางช่วยขยายโอกาส AI"
                            },
                    "AVGO":  {
                                 "m":  [
                                           17,
-                                          17,
+                                          18,
                                           13,
                                           18,
                                           18
@@ -4179,29 +4201,29 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                           17,
                                           19,
                                           19,
-                                          17,
-                                          16
+                                          16,
+                                          15
                                       ],
-                                "why_en":  "Unmatched hyperscaler custom-ASIC relationships, Ethernet networking, and VMware cash flows build a wide moat powering explosive multi-year AI silicon growth.",
-                                "why_th":  "ความสัมพันธ์ด้านชิป AI เฉพาะทางกับไฮเปอร์สเกลเลอร์ ชิปเครือข่ายอีเทอร์เน็ต และกระแสเงินสดจาก VMware สร้างป้อมปราการแข็งแกร่งที่ขับเคลื่อนรายได้ชิป AI ให้พุ่งทะยานต่อเนื่อง"
+                                "why_en":  "Deep hyperscaler co-design lock-in, Ethernet switching dominance, and elite margins build a formidable moat, while surging custom AI ASIC and networking demand drives huge upside.",
+                                "why_th":  "ความผูกพันด้านการออกแบบชิปเฉพาะทางกับไฮเปอร์สเกลเลอร์ ความเป็นผู้นำสวิตช์อีเทอร์เน็ต และอัตรากำไรระดับสูงสร้างคูเมืองแกร่ง พร้อมรับแรงหนุนมหาศาลจากตลาด ASIC และเครือข่าย AI"
                             },
                    "CBRS":  {
                                 "m":  [
-                                          14,
-                                          8,
+                                          15,
+                                          10,
                                           7,
                                           8,
                                           5
                                       ],
                                 "o":  [
-                                          20,
                                           18,
+                                          18,
+                                          11,
                                           10,
-                                          9,
-                                          11
+                                          13
                                       ],
-                                "why_en":  "Pure-play wafer-scale AI silicon delivers fast inference and surging cloud revenue, but unproven durability, thin ecosystem lock-in, and fierce GPU/ASIC rivals keep its moat narrow.",
-                                "why_th":  "ชิป AI ขนาดเต็มแผ่นเวเฟอร์ให้การประมวลผลอินเฟอเรนซ์ความเร็วสูงและรายได้คลาวด์ที่พุ่งแรง แต่ความยั่งยืนยังไม่พิสูจน์ ระบบนิเวศยังเล็ก และคู่แข่ง GPU/ASIC แข็งแกร่งทำให้ป้อมปราการแคบ"
+                                "why_en":  "Differentiated wafer-scale SRAM inference delivers pure-play AI growth and large backlog, but heavy losses, small scale, and a narrow ecosystem leave its moat unproven.",
+                                "why_th":  "ชิปขนาดเวเฟอร์ที่มี SRAM สูงช่วยเร่งการประมวลผล AI และสร้างยอดสั่งซื้อสูง แต่ผลขาดทุนหนัก ขนาดธุรกิจที่เล็ก และระบบนิเวศแคบทำให้คูเมืองยังไม่ผ่านการพิสูจน์"
                             },
                    "CDNS":  {
                                 "m":  [
@@ -4209,114 +4231,114 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                           19,
                                           15,
                                           15,
-                                          19
+                                          18
                                       ],
                                 "o":  [
-                                          14,
+                                          12,
                                           15,
-                                          18,
+                                          17,
                                           17,
                                           15
                                       ],
-                                "why_en":  "Duopoly EDA software and hardware emulation lock in every major AI chip designer with durable margins, offering steady tollbooth upside tied to chip complexity.",
-                                "why_th":  "ซอฟต์แวร์ออกแบบชิปแบบผูกขาดร่วมและระบบจำลองฮาร์ดแวร์สร้างการผูกติดสูงในกลุ่มผู้ออกแบบชิป AI ทุกรายพร้อมอัตรากำไรยั่งยืน เก็บค่าผ่านทางเติบโตตามความซับซ้อนของชิป"
+                                "why_en":  "Its EDA duopoly, extreme chip-design switching costs, and consistent 30% margins create an elite moat, serving as an indispensable tollbooth for complex AI silicon.",
+                                "why_th":  "ตลาดกึ่งผูกขาดซอฟต์แวร์ออกแบบชิป ต้นทุนการเปลี่ยนระบบที่สูงมาก และอัตรากำไร 30% ที่สม่ำเสมอสร้างคูเมืองชั้นยอด โดยทำหน้าที่เป็นด่านเก็บค่าผ่านทางสำคัญของชิป AI"
                             },
                    "GFS":  {
                                "m":  [
                                          12,
                                          13,
-                                         9,
-                                         13,
+                                         8,
+                                         12,
                                          10
                                      ],
                                "o":  [
                                          9,
                                          15,
                                          13,
-                                         12,
+                                         10,
                                          12
                                      ],
-                               "why_en":  "Differentiated specialty processes and a US/European fab footprint provide moderate stickiness, while sold-out silicon photonics for AI optics offsets mature-node exposure and zero leading-edge compute.",
-                               "why_th":  "กระบวนการผลิตเฉพาะทางและฐานโรงงานในสหรัฐฯ และยุโรปสร้างการผูกติดระดับปานกลาง โดยกำลังผลิตซิลิคอนโฟโตนิกส์สำหรับออปติคอล AI ที่เต็มกำลังช่วยชดเชยการไม่มีชิปประมวลผลล้ำสมัย"
+                               "why_en":  "Specialty processes and US-European fabs offer sticky niche relationships, while fast-growing AI silicon photonics provides upside tempered by mature-node competition and modest AI mix.",
+                               "why_th":  "กระบวนการผลิตเฉพาะทางและโรงงานในสหรัฐฯ-ยุโรปสร้างฐานลูกค้าที่มั่นคง ขณะที่ซิลิคอนโฟโตนิกส์สำหรับ AI โตเร็ว แต่ยังถูกถ่วงด้วยการแข่งขันในชิปโหนดเก่าและสัดส่วน AI ที่ไม่สูงมาก"
                            },
                    "INTC":  {
                                 "m":  [
                                           12,
-                                          14,
-                                          14,
+                                          13,
+                                          13,
                                           12,
-                                          6
+                                          7
                                       ],
                                 "o":  [
-                                          9,
+                                          10,
                                           15,
                                           9,
                                           10,
-                                          14
+                                          15
                                       ],
-                                "why_en":  "Legacy x86 ecosystem still carries switching friction, but eroding share, heavy foundry losses, and unproven 18A external AI adoption weigh heavily on moat and opportunity.",
-                                "why_th":  "ระบบนิเวศ x86 เดิมยังมีแรงเสียดทานในการย้ายออก แต่ส่วนแบ่งตลาดที่ลดลง ผลขาดทุนหนักจากธุรกิจรับจ้างผลิต และการยอมรับโหนด 18A จากลูกค้าภายนอกที่ยังไม่พิสูจน์กดดันทั้งป้อมปราการและโอกาส AI"
+                                "why_en":  "Legacy x86 inertia, improving 18A manufacturing, and surging AI head-node CPU demand offer turnaround optionality, but eroded share and heavy foundry losses weaken its moat.",
+                                "why_th":  "ฐานระบบนิเวศ x86 เดิม ความคืบหน้าการผลิต 18A และความต้องการซีพียูเซิร์ฟเวอร์ AI สร้างโอกาสฟื้นตัว แต่ส่วนแบ่งตลาดที่ลดลงและผลขาดทุนโรงหล่อยังบั่นทอนคูเมือง"
                             },
                    "IONQ":  {
                                 "m":  [
-                                          12,
+                                          13,
+                                          8,
                                           7,
-                                          6,
                                           6,
                                           3
                                       ],
                                 "o":  [
-                                          3,
+                                          5,
                                           11,
                                           11,
                                           6,
-                                          12
+                                          14
                                       ],
-                                "why_en":  "Trapped-ion quantum IP offers long-dated optionality, yet heavy operating losses, intense big-tech competition, and minimal near-term AI revenue leave both moat and opportunity weak.",
-                                "why_th":  "เทคโนโลยีควอนตัมแบบ Trapped-ion ให้ทางเลือกในระยะยาว แต่ผลขาดทุนจากการดำเนินงานจำนวนมาก การแข่งขันจากยักษ์ใหญ่เทคโนโลยี และรายได้ AI ระยะสั้นที่แทบไม่มีทำให้คะแนนทั้งสองด้านต่ำ"
+                                "why_en":  "Leading trapped-ion technology and foundry integration provide long-term hybrid quantum-AI optionality, but deep operating losses and pre-commercial economics leave moat and near-term AI gains weak.",
+                                "why_th":  "เทคโนโลยีควอนตัมแบบ trapped-ion และการซื้อกิจการโรงหล่อสร้างโอกาสระยะยาวในควอนตัม-AI แต่ผลขาดทุนหนักและตลาดที่ยังไม่เข้าสู่เชิงพาณิชย์เต็มตัวทำให้คูเมืองและผลประโยชน์ AI ระยะใกล้ยังอ่อนแอ"
                             },
                    "LSCC":  {
                                 "m":  [
+                                          13,
                                           14,
-                                          15,
-                                          10,
-                                          10,
-                                          13
+                                          8,
+                                          9,
+                                          11
                                       ],
                                 "o":  [
-                                          13,
-                                          15,
-                                          15,
-                                          12,
-                                          13
+                                          11,
+                                          14,
+                                          14,
+                                          9,
+                                          12
                                       ],
-                                "why_en":  "Sticky low-power FPGAs and security firmware anchor a profitable niche benefiting from AI server control demand, though modest scale limits broader bottleneck power.",
-                                "why_th":  "ชิป FPGA พลังงานต่ำและเฟิร์มแวร์ความปลอดภัยที่ลูกค้าเปลี่ยนย้ายยากสร้างตลาดเฉพาะทางที่ทำกำไรได้ดีและได้อานิสงส์จากเซิร์ฟเวอร์ AI แต่ขนาดธุรกิจที่เล็กจำกัดอำนาจการเป็นคอขวดหลัก"
+                                "why_en":  "Sticky low-power FPGA design-ins for server control and security create a solid niche moat, though small scale and non-bottleneck status keep AI upside moderate.",
+                                "why_th":  "ชิป FPGA พลังงานต่ำที่ใช้ควบคุมและรักษาความปลอดภัยในเซิร์ฟเวอร์สร้างคูเมืองเฉพาะกลุ่มได้ดี แต่ขนาดบริษัทที่เล็กและไม่ใช่จุดคอขวดหลักทำให้โอกาสจาก AI อยู่ในระดับปานกลาง"
                             },
                    "MPWR":  {
                                 "m":  [
                                           16,
-                                          13,
+                                          14,
                                           9,
                                           13,
-                                          17
+                                          16
                                       ],
                                 "o":  [
-                                          14,
+                                          15,
                                           17,
                                           16,
-                                          14,
+                                          13,
                                           14
                                       ],
-                                "why_en":  "Differentiated monolithic power modules and strong historical ROIC support a solid moat, while surging AI server power density drives fast data-center growth despite multi-sourcing.",
-                                "why_th":  "โมดูลจัดการพลังงานที่มีความแตกต่างและผลตอบแทนต่อเงินทุนสูงในอดีตสร้างความได้เปรียบที่มั่นคง ขณะที่ความต้องการจ่ายไฟหนาแน่นสูงในเซิร์ฟเวอร์ AI หนุนการเติบโตเร็วแม้ลูกค้าใช้หลายซัพพลายเออร์"
+                                "why_en":  "Proprietary monolithic power technology and a strong margin track record underpin a solid moat, while surging 48V AI server power demand fuels high AI growth.",
+                                "why_th":  "เทคโนโลยีจัดการพลังงานแบบบูรณาการและประวัติอัตรากำไรที่แข็งแกร่งช่วยหนุนคูเมืองได้ดี ขณะที่ความต้องการระบบจ่ายไฟ 48V สำหรับเซิร์ฟเวอร์ AI ที่พุ่งสูงช่วยผลักดันการเติบโตเด่นชัด"
                             },
                    "MRVL":  {
                                 "m":  [
                                           15,
                                           14,
                                           10,
-                                          13,
+                                          12,
                                           11
                                       ],
                                 "o":  [
@@ -4324,213 +4346,213 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                           18,
                                           15,
                                           14,
-                                          14
+                                          16
                                       ],
-                                "why_en":  "High-speed optical DSPs and hyperscaler custom AI silicon provide heavy AI revenue exposure, though smaller scale and Broadcom competition temper long-term moat durability.",
-                                "why_th":  "ชิปประมวลผลแสงความเร็วสูง DSP และชิป AI เฉพาะทางให้สัดส่วนรายได้ AI สูงมาก แต่ขนาดธุรกิจที่เล็กกว่าและการแข่งขันโดยตรงกับ Broadcom จำกัดความทนทานของป้อมปราการในระยะยาว"
+                                "why_en":  "Leadership in 800G-1.6T optical DSPs and hyperscaler custom AI silicon creates strong AI leverage, though smaller scale and uneven historical profitability keep its moat moderate.",
+                                "why_th":  "ความเป็นผู้นำด้านชิปออปติคัล DSP ความเร็วสูงและชิป AI เฉพาะทางให้แรงส่งต่อ AI สูงมาก แต่ขนาดธุรกิจที่เล็กกว่าคู่แข่งและกำไรในอดีตที่ไม่สม่ำเสมอทำให้คูเมืองอยู่ในระดับกลาง"
                             },
                    "MU":  {
                               "m":  [
                                         15,
                                         12,
-                                        9,
-                                        17,
+                                        10,
+                                        16,
                                         10
                                     ],
                               "o":  [
-                                        16,
+                                        17,
                                         18,
                                         16,
                                         17,
                                         13
                                     ],
-                              "why_en":  "Memory oligopoly scale and rapid HBM ramp unlock massive AI pricing power today, but historically cyclical DRAM/NAND economics restrain long-term moat durability.",
-                              "why_th":  "ขนาดการผลิตในตลาดหน่วยความจำแบบผู้ขายน้อยรายและการขยายกำลังผลิต HBM สร้างอำนาจตั้งราคาจาก AI สูงมากในปัจจุบัน แต่วัฏจักรขึ้นลงรุนแรงของตลาด DRAM/NAND จำกัดความยั่งยืนระยะยาว"
+                              "why_en":  "Oligopoly DRAM scale and tight HBM supply drive extraordinary AI earnings leverage, though historic memory cyclicality and standardization limit long-term moat durability.",
+                              "why_th":  "ขนาดการผลิตในตลาดกึ่งผูกขาด DRAM และภาวะขาดแคลน HBM สร้างกำไรจาก AI อย่างมหาศาล แต่วัฏจักรขึ้นลงรุนแรงของหน่วยความจำและสินค้ามาตรฐานยังจำกัดความยั่งยืนของคูเมืองระยะยาว"
                           },
                    "NVDA":  {
                                 "m":  [
                                           19,
-                                          18,
+                                          19,
                                           20,
-                                          18,
+                                          19,
                                           16
                                       ],
                                 "o":  [
                                           20,
                                           18,
-                                          20,
                                           19,
-                                          19
+                                          18,
+                                          18
                                       ],
-                                "why_en":  "Unrivaled full-stack GPUs, networking, and CUDA developer lock-in forge an apex moat that dominates AI compute spend with exceptional pricing power and platform optionality.",
-                                "why_th":  "จีพียูครบวงจร ระบบเครือข่าย และการผูกติดของนักพัฒนาบน CUDA สร้างป้อมปราการระดับสูงสุดที่ครองงบประมวลผล AI พร้อมอำนาจตั้งราคาและโอกาสขยายสู่แพลตฟอร์มใหม่ที่โดดเด่น"
+                                "why_en":  "Unmatched GPU-networking rack systems and the dominant CUDA developer ecosystem create the sector\u0027s widest moat alongside massive, high-margin AI revenue exposure and optionality.",
+                                "why_th":  "ระบบแร็คจีพียู-เครือข่ายที่เหนือชั้นและระบบนิเวศนักพัฒนา CUDA ที่ครองตลาดสร้างคูเมืองกว้างที่สุดในกลุ่ม ควบคู่กับรายได้และกำไรจาก AI มหาศาลพร้อมโอกาสต่อยอดสูง"
                             },
                    "NVTS":  {
                                 "m":  [
-                                          11,
+                                          12,
                                           8,
                                           6,
                                           5,
                                           4
                                       ],
                                 "o":  [
-                                          9,
-                                          16,
+                                          10,
+                                          17,
                                           10,
                                           8,
-                                          12
+                                          13
                                       ],
-                                "why_en":  "Early GaN and SiC IP plus NVIDIA 800V DC partnerships create future optionality, but tiny revenue, ongoing losses, and entrenched power-chip giants severely limit moat.",
-                                "why_th":  "เทคโนโลยี GaN และ SiC รวมถึงความร่วมมือระบบไฟ 800V DC กับ NVIDIA สร้างโอกาสในอนาคต แต่รายได้ขนาดเล็ก ขาดทุนต่อเนื่อง และคู่แข่งรายใหญ่ในตลาดชิปพลังงานจำกัดความได้เปรียบอย่างมาก"
+                                "why_en":  "Early GaN and SiC collaboration on 800V AI data-center power offers niche optionality, but tiny revenue, ongoing losses, and fierce rivals leave its moat weak.",
+                                "why_th":  "ความร่วมมือด้านชิป GaN และ SiC สำหรับระบบไฟศูนย์ข้อมูล AI 800V สร้างโอกาสเฉพาะกลุ่ม แต่รายได้เล็กมาก ขาดทุนต่อเนื่อง และคู่แข่งรายใหญ่จำนวนมากทำให้คูเมืองอ่อนแอ"
                             },
                    "ON":  {
                               "m":  [
-                                        13,
                                         12,
-                                        7,
+                                        12,
+                                        6,
                                         13,
-                                        12
+                                        11
                                     ],
                               "o":  [
-                                        8,
-                                        15,
-                                        12,
-                                        9,
-                                        12
+                                        7,
+                                        14,
+                                        11,
+                                        7,
+                                        11
                                     ],
-                              "why_en":  "Vertically integrated SiC and power chips are gaining AI data-center traction, yet intense competition and heavy automotive exposure constrain pricing power and AI share.",
-                              "why_th":  "ชิป SiC และพลังงานแบบครบวงจรเริ่มเติบโตดีในดาต้าเซ็นเตอร์ AI แต่การแข่งขันที่รุนแรงและสัดส่วนรายได้หลักที่ยังอยู่ในอุตสาหกรรมยานยนต์จำกัดอำนาจราคาและสัดส่วน AI โดยรวม"
+                              "why_en":  "Vertical silicon-carbide scale supports a modest moat, but heavy automotive exposure, fierce power-chip competition, and small AI data-center mix limit overall AI upside.",
+                              "why_th":  "ขนาดการผลิตซิลิคอนคาร์ไบด์ครบวงจรช่วยสร้างคูเมืองระดับปานกลาง แต่การพึ่งพาตลาดยานยนต์สูง การแข่งขันชิปพลังงานที่รุนแรง และสัดส่วนรายได้ศูนย์ข้อมูล AI ที่น้อยจำกัดโอกาสเติบโตจาก AI"
                           },
                    "OSS":  {
                                "m":  [
                                          8,
-                                         10,
+                                         9,
                                          4,
                                          4,
                                          5
                                      ],
                                "o":  [
-                                         11,
-                                         13,
                                          9,
+                                         11,
                                          7,
-                                         9
+                                         5,
+                                         7
                                      ],
-                               "why_en":  "Defense ruggedized edge-AI systems bring contract stickiness, but micro-cap scale, reliance on third-party GPUs, and lack of silicon IP restrict both moat and opportunity.",
-                               "why_th":  "ระบบคอมพิวเตอร์ Edge-AI ทนทานสูงสำหรับกลาโหมมีความต่อเนื่องของสัญญา แต่ขนาดธุรกิจที่เล็กมาก การพึ่งพาจีพียูจากภายนอก และไม่มีทรัพย์สินทางปัญญาด้านซิลิคอนจำกัดทั้งป้อมปราการและโอกาสเติบโต"
+                               "why_en":  "Defense qualifications offer minor niche stickiness in rugged edge-AI hardware, yet tiny scale, breakeven margins, and lack of proprietary silicon keep moat and upside low.",
+                               "why_th":  "การผ่านมาตรฐานด้านกลาโหมสร้างความเหนียวแน่นเฉพาะกลุ่มในฮาร์ดแวร์ AI ภาคสนาม แต่ขนาดธุรกิจที่เล็กมาก อัตรากำไรปริ่มคุ้มทุน และไม่มีชิปเฉพาะของตนเองทำให้คูเมืองและโอกาส AI ต่ำ"
                            },
                    "QCOM":  {
                                 "m":  [
                                           16,
-                                          13,
-                                          13,
+                                          12,
+                                          12,
                                           16,
-                                          14
-                                      ],
-                                "o":  [
-                                          10,
-                                          14,
-                                          14,
-                                          10,
                                           15
                                       ],
-                                "why_en":  "Deep wireless IP and Snapdragon scale sustain a solid mobile moat, while on-device edge AI and nascent data-center silicon offer moderate diversification beyond handsets.",
-                                "why_th":  "สิทธิบัตรไร้สายที่แข็งแกร่งและขนาดของชิป Snapdragon รักษาความได้เปรียบในตลาดมือถือ ขณะที่ AI บนอุปกรณ์และธุรกิจชิปดาต้าเซ็นเตอร์ระยะเริ่มต้นช่วยกระจายโอกาสเติบโตได้ระดับปานกลาง"
+                                "o":  [
+                                          9,
+                                          13,
+                                          14,
+                                          8,
+                                          14
+                                      ],
+                                "why_en":  "Wireless patent licensing and flagship Snapdragon IP sustain a solid moat, but Apple\u0027s modem exit and modest near-term cloud-AI revenue cap its AI opportunity.",
+                                "why_th":  "ค่าลิขสิทธิ์สิทธิบัตรไร้สายและชิปเรือธง Snapdragon ช่วยรักษาคูเมืองให้แข็งแกร่ง แต่การสูญเสียคำสั่งซื้อโมเด็มจาก Apple และรายได้คลาวด์ AI ที่ยังน้อยจำกัดโอกาส AI ระยะใกล้"
                             },
                    "SITM":  {
                                 "m":  [
-                                          15,
+                                          16,
                                           13,
-                                          8,
+                                          7,
                                           10,
                                           10
                                       ],
                                 "o":  [
                                           14,
+                                          15,
                                           16,
-                                          16,
-                                          13,
-                                          13
+                                          12,
+                                          12
                                       ],
-                                "why_en":  "Proprietary MEMS timing chips capture surging AI data-center and optical synchronization demand, though niche scale and thinner GAAP profitability moderate overall moat strength.",
-                                "why_th":  "ชิปกำหนดจังหวะเวลาแบบ MEMS ที่เป็นกรรมสิทธิ์เฉพาะรับกระแสความต้องการในดาต้าเซ็นเตอร์และออปติคอล AI ที่พุ่งแรง แต่ตลาดเฉพาะทางและกำไร GAAP ที่ยังบางทำให้ความแข็งแกร่งโดยรวมอยู่ในระดับกลาง"
+                                "why_en":  "Dominant MEMS timing technology and the Renesas timing deal drive surging AI data-center growth, though small scale and recent GAAP losses keep its moat moderate.",
+                                "why_th":  "เทคโนโลยีชิปจับเวลา MEMS ที่ครองตลาดและการเข้าซื้อธุรกิจของ Renesas ผลักดันการเติบโตจากศูนย์ข้อมูล AI อย่างรวดเร็ว แต่ขนาดบริษัทยังไม่ใหญ่และเพิ่งฟื้นจากขาดทุนทำให้คูเมืองอยู่ระดับกลาง"
                             },
                    "SKHY":  {
                                 "m":  [
-                                          16,
+                                          17,
                                           13,
-                                          10,
+                                          12,
                                           17,
                                           11
                                       ],
                                 "o":  [
-                                          17,
                                           18,
                                           18,
+                                          19,
                                           18,
-                                          13
+                                          14
                                       ],
-                                "why_en":  "Leading HBM technology and oligopoly scale control a critical AI accelerator bottleneck with huge revenue exposure, though historical memory cyclicality caps durability.",
-                                "why_th":  "ความเป็นผู้นำด้านเทคโนโลยี HBM และขนาดการผลิตในตลาดผู้ขายน้อยรายควบคุมคอขวดสำคัญของชิป AI พร้อมสัดส่วนรายได้ AI สูงมาก แต่วัฏจักรของธุรกิจหน่วยความจำในอดีตจำกัดคะแนนความยั่งยืน"
+                                "why_en":  "Clear HBM leadership and tight NVIDIA-TSMC ties capture the sector\u0027s sharpest memory bottleneck and profit surge, though underlying memory cyclicality tempers moat durability.",
+                                "why_th":  "ความเป็นผู้นำ HBM อย่างชัดเจนและความร่วมมือใกล้ชิดกับ NVIDIA-TSMC ทำให้ได้ประโยชน์สูงสุดจากจุดคอขวดหน่วยความจำ AI แม้วัฏจักรอุตสาหกรรมหน่วยความจำจะยังลดทอนความยั่งยืนของคูเมืองก็ตาม"
                             },
                    "SNDK":  {
                                 "m":  [
                                           13,
-                                          10,
-                                          7,
-                                          15,
-                                          9
+                                          9,
+                                          6,
+                                          14,
+                                          8
                                       ],
                                 "o":  [
-                                          14,
-                                          16,
-                                          13,
-                                          13,
-                                          12
+                                          12,
+                                          15,
+                                          12,
+                                          12,
+                                          11
                                       ],
-                                "why_en":  "Large Kioxia-backed NAND scale captures surging AI enterprise SSD demand, yet fragmented flash competition and cyclical history limit durable moat and pricing power.",
-                                "why_th":  "ขนาดการผลิต NAND ร่วมกับ Kioxia รับแรงหนุนจากความต้องการ SSD องค์กรสำหรับ AI ที่พุ่งสูง แต่การแข่งขันในตลาดแฟลชที่กระจายตัวและวัฏจักรอุตสาหกรรมจำกัดความยั่งยืนและอำนาจราคา"
+                                "why_en":  "NAND fab scale delivers huge upcycle profits from AI-tightened flash supply, yet fierce competition and boom-bust NAND cyclicality produce a relatively narrow moat.",
+                                "why_th":  "ขนาดโรงงานผลิต NAND สร้างกำไรช่วงขาขึ้นได้สูงจากภาวะขาดแคลนแฟลชที่ AI กระตุ้น แต่การแข่งขันสูงและวัฏจักรขึ้นลงรุนแรงของตลาด NAND ทำให้คูเมืองค่อนข้างแคบ"
                             },
                    "SNPS":  {
                                 "m":  [
                                           18,
                                           19,
-                                          15,
                                           16,
-                                          18
+                                          16,
+                                          17
                                       ],
                                 "o":  [
-                                          13,
+                                          12,
                                           15,
                                           18,
                                           17,
-                                          16
+                                          15
                                       ],
-                                "why_en":  "Leading EDA duopoly, unmatched interface IP, and Ansys simulation create extreme switching costs, capturing durable tollbooth growth across complex AI chip and system designs.",
-                                "why_th":  "ผู้นำตลาด EDA แบบผูกขาดร่วม คลังทรัพย์สินทางปัญญาอินเทอร์เฟซที่ใหญ่ที่สุด และซอฟต์แวร์จำลอง Ansys สร้างต้นทุนเปลี่ยนย้ายสูงลิ่ว เก็บรายได้เติบโตยั่งยืนจากการออกแบบชิปและระบบ AI ที่ซับซ้อน"
+                                "why_en":  "Market-leading EDA tools, the largest chip-IP catalog, and Ansys simulation create an exceptional switching-cost moat and durable tollbooth on rising AI silicon complexity.",
+                                "why_th":  "ซอฟต์แวร์ออกแบบชิปอันดับหนึ่ง คลังทรัพย์สินทางปัญญาชิปที่ใหญ่ที่สุด และการจำลองของ Ansys สร้างคูเมืองจากต้นทุนเปลี่ยนระบบที่สูงมากและได้ประโยชน์ต่อเนื่องจากความซับซ้อนของชิป AI"
                             },
                    "STX":  {
                                "m":  [
                                          15,
-                                         12,
+                                         11,
                                          7,
                                          16,
                                          11
                                      ],
                                "o":  [
                                          14,
-                                         14,
+                                         15,
                                          17,
                                          15,
-                                         10
+                                         9
                                      ],
-                               "why_en":  "Hard-drive duopoly scale and a HAMR density lead drive strong AI data-lake storage margins today, though historical cyclicality and SSD competition limit long-term optionality.",
-                               "why_th":  "ขนาดการผลิตในตลาดฮาร์ดดิสก์แบบผูกขาดร่วมและความนำหน้าด้านเทคโนโลยี HAMR หนุนอัตรากำไรจากการเก็บข้อมูล AI Data Lake แข็งแกร่ง แต่วัฏจักรธุรกิจและการแข่งขันจาก SSD จำกัดทางเลือกในระยะยาว"
+                               "why_en":  "Nearline HDD duopoly scale and a first-mover HAMR lead capture booming AI data-lake storage demand with strong pricing, tempered by historical cyclicality and SSD competition.",
+                               "why_th":  "ตลาดกึ่งผูกขาดฮาร์ดดิสก์คลาวด์และความเป็นผู้นำเทคโนโลยี HAMR ช่วยรับความต้องการเก็บข้อมูล AI พร้อมอำนาจตั้งราคาที่ดี แต่ยังถูกจำกัดด้วยวัฏจักรธุรกิจและแรงแข่งจาก SSD"
                            },
                    "TSM":  {
                                "m":  [
                                          20,
-                                         17,
+                                         18,
                                          16,
                                          20,
                                          18
@@ -4542,44 +4564,44 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                          20,
                                          15
                                      ],
-                               "why_en":  "Unmatched leading-edge foundry scale, process leadership, and CoWoS packaging form an irreplaceable moat serving as the ultimate physical bottleneck for global AI silicon.",
-                               "why_th":  "ขนาดโรงงานรับจ้างผลิตชิปขั้นสูง ความนำหน้าด้านกระบวนการผลิต และบรรจุภัณฑ์ CoWoS ที่ไร้คู่เทียบสร้างป้อมปราการที่ทดแทนไม่ได้และเป็นคอขวดทางกายภาพสำคัญที่สุดของชิป AI โลก"
+                               "why_en":  "Unrivaled leading-edge process technology, CoWoS packaging, and massive fab scale make TSMC both an exceptional moat and the indispensable physical bottleneck of AI chips.",
+                               "why_th":  "เทคโนโลยีการผลิตระดับแนวหน้า บรรจุภัณฑ์ CoWoS และขนาดโรงงานที่ไร้คู่เทียบทำให้ TSMC มีคูเมืองแข็งแกร่งระดับโลกและเป็นจุดคอขวดทางกายภาพที่ชิป AI ขาดไม่ได้"
                            },
                    "TXN":  {
                                "m":  [
-                                         15,
+                                         14,
                                          16,
-                                         10,
+                                         11,
                                          18,
                                          18
                                      ],
                                "o":  [
+                                         7,
+                                         13,
+                                         12,
                                          8,
-                                         14,
-                                         14,
-                                         10,
-                                         12
+                                         11
                                      ],
-                               "why_en":  "Broad analog breadth and low-cost 300mm fabs ensure exceptional durability and margins, though modest data-center power mix limits direct AI growth leverage.",
-                               "why_th":  "พอร์ตชิปแอนะล็อกที่ครอบคลุมและโรงงานเวเฟอร์ 300 มม. ต้นทุนต่ำรับประกันความยั่งยืนและอัตรากำไรชั้นยอด แต่สัดส่วนรายได้พลังงานดาต้าเซ็นเตอร์ที่ยังน้อยจำกัดแรงส่งโดยตรงจาก AI"
+                               "why_en":  "Unmatched 300mm fab cost advantage, broad analog portfolio, and elite multi-cycle ROIC create a wide moat, but low AI revenue exposure limits AI upside.",
+                               "why_th":  "ความได้เปรียบด้านต้นทุนโรงงาน 300 มม. พอร์ตชิปแอนะล็อกที่กว้าง และผลตอบแทนเงินทุนที่แข็งแกร่งข้ามวัฏจักรสร้างคูเมืองกว้าง แต่สัดส่วนรายได้จาก AI ที่ต่ำจำกัดโอกาสเติบโตด้าน AI"
                            },
                    "WDC":  {
                                "m":  [
-                                         13,
-                                         12,
+                                         14,
+                                         11,
                                          7,
                                          16,
                                          11
                                      ],
                                "o":  [
-                                         14,
-                                         14,
+                                         15,
+                                         15,
                                          16,
-                                         14,
+                                         15,
                                          10
                                      ],
-                               "why_en":  "Nearline hard-drive duopoly scale captures surging hyperscale AI data-lake demand with strong current margins, though trailing HAMR timing and historical cyclicality temper upside.",
-                               "why_th":  "ขนาดการผลิตในตลาดฮาร์ดดิสก์คลาวด์แบบผูกขาดร่วมรับความต้องการจัดเก็บข้อมูล AI ขนาดใหญ่พร้อมอัตรากำไรสูงในปัจจุบัน แต่การเข้าสู่เทคโนโลยี HAMR ที่ช้ากว่าและวัฏจักรธุรกิจชะลอความโดดเด่นระยะยาว"
+                               "why_en":  "Pure-play cloud HDD duopoly scale delivers high AI data-lake exposure and strong margins, though a slight HAMR lag behind Seagate and cyclicality limit its moat.",
+                               "why_th":  "ขนาดธุรกิจในตลาดกึ่งผูกขาดฮาร์ดดิสก์คลาวด์เต็มตัวให้แรงส่งจากข้อมูล AI และอัตรากำไรสูง แต่การตามหลัง Seagate เล็กน้อยใน HAMR และวัฏจักรอุตสาหกรรมยังจำกัดคูเมือง"
                            }
                }
 },
@@ -5106,134 +5128,136 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
     "model":  "gpt-6.2-sol",
     "effort":  "high",
     "account":  "Codex (ChatGPT)",
-    "generatedAt":  "2026-12-11T05:46:33Z",
+    "generatedAt":  "2026-12-19T13:24:38Z",
     "costUsd":  null,
+    "durationSec":  122,
+    "tokens":  27087,
     "stocks":  {
                    "ADI":  {
                                "m":  [
                                          17,
                                          16,
-                                         8,
-                                         15,
-                                         16
-                                     ],
-                               "o":  [
                                          7,
                                          15,
-                                         12,
-                                         8,
-                                         12
+                                         17
                                      ],
-                               "why_en":  "Precision analog expertise and lengthy customer qualification defend returns, while AI demand is growing in data-center power and chip testing. [FY2026 results](https://investor.analog.com/news-releases/news-release-details/analog-devices-reports-record-fourth-quarter-and-fiscal-2026)",
-                               "why_th":  "ความเชี่ยวชาญด้านชิปแอนะล็อกความแม่นยำสูงและการรับรองจากลูกค้าที่ใช้เวลานานช่วยรักษาผลตอบแทน ขณะที่ AI หนุนความต้องการระบบจ่ายไฟในศูนย์ข้อมูลและอุปกรณ์ทดสอบชิป"
+                               "o":  [
+                                         6,
+                                         14,
+                                         12,
+                                         9,
+                                         11
+                                     ],
+                               "why_en":  "Precision analog expertise and long design cycles support durable margins, and AI demand reaches ADI mainly through data-center power and connectivity.",
+                               "why_th":  "ความเชี่ยวชาญด้านชิปแอนะล็อกความแม่นยำสูงและวงจรการออกแบบที่ยาวช่วยรักษาอัตรากำไร โดย ADI ได้ประโยชน์จาก AI หลัก ๆ ผ่านระบบจ่ายไฟและการเชื่อมต่อในดาต้าเซ็นเตอร์"
                            },
                    "AMBQ":  {
                                 "m":  [
                                           13,
-                                          10,
-                                          6,
+                                          9,
+                                          5,
                                           4,
-                                          2
+                                          1
                                       ],
                                 "o":  [
-                                          9,
-                                          13,
-                                          10,
-                                          6,
-                                          12
+                                          8,
+                                          12,
+                                          8,
+                                          5,
+                                          11
                                       ],
-                                "why_en":  "Ambiq’s subthreshold technology gives it an efficiency edge in battery-powered AI devices, with limited scale and profitability still unproven. [Q3 filing](https://www.sec.gov/Archives/edgar/data/1500412/000119312526455152/ambq-20260930.htm)",
-                                "why_th":  "เทคโนโลยีที่ทำงานด้วยแรงดันต่ำกว่าค่าขีดเริ่มช่วยให้ Ambiq ประหยัดพลังงานในอุปกรณ์ AI ที่ใช้แบตเตอรี่ แต่ธุรกิจยังมีขนาดเล็กและยังพิสูจน์ความสามารถในการทำกำไรไม่ได้"
+                                "why_en":  "Subthreshold chip design gives Ambiq a low-power edge in battery devices, and its edge AI opportunity depends on converting design wins into volume shipments.",
+                                "why_th":  "การออกแบบชิปให้ทำงานต่ำกว่าแรงดันขีดเริ่มช่วยให้ Ambiq ได้เปรียบด้านการประหยัดพลังงานในอุปกรณ์แบตเตอรี่ ส่วนโอกาสด้าน AI บนอุปกรณ์ขึ้นอยู่กับการเปลี่ยนชิปที่ลูกค้าเลือกใช้ให้เป็นยอดส่งมอบจำนวนมาก"
                             },
                    "AMD":  {
                                "m":  [
                                          17,
+                                         13,
                                          14,
                                          15,
-                                         16,
-                                         12
+                                         11
                                      ],
                                "o":  [
-                                         14,
-                                         19,
+                                         15,
+                                         18,
                                          16,
-                                         14,
-                                         17
+                                         13,
+                                         16
                                      ],
-                               "why_en":  "EPYC and chiplet expertise anchor AMD’s moat, while Instinct and Helios give cloud operators a credible alternative in AI computing. [Q3 results](https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results)",
-                               "why_th":  "EPYC และความเชี่ยวชาญด้านชิปเล็ตเป็นฐานความได้เปรียบของ AMD ขณะที่ Instinct และ Helios เป็นทางเลือกที่น่าเชื่อถือสำหรับผู้ให้บริการคลาวด์ที่ต้องการระบบประมวลผล AI"
+                               "why_en":  "EPYC and chiplet expertise anchor AMD’s moat, and Instinct accelerators and complete racks give it room to grow as the leading merchant alternative to NVIDIA.",
+                               "why_th":  "EPYC และความเชี่ยวชาญด้านชิปเล็ตเป็นฐานความได้เปรียบของ AMD โดยชิปเร่งประมวลผล Instinct และระบบครบทั้งแร็กเปิดทางให้เติบโตในฐานะผู้ขายชิปทางเลือกรายหลักรองจาก NVIDIA"
                            },
                    "AMKR":  {
                                 "m":  [
                                           13,
-                                          14,
+                                          13,
                                           8,
-                                          16,
+                                          15,
                                           10
                                       ],
                                 "o":  [
                                           8,
-                                          18,
+                                          17,
                                           13,
                                           12,
-                                          14
+                                          12
                                       ],
-                                "why_en":  "Amkor’s scale and qualified packaging lines protect customer relationships, while its Arizona expansion could capture more AI chip packaging demand. [Q3 filing](https://www.sec.gov/Archives/edgar/data/1047127/000104712726000052/amkr-20260930.htm) [Arizona expansion](https://ir.amkor.com/news-releases/news-release-details/amkor-technology-announces-phase-2-arizona-advanced-packaging)",
-                                "why_th":  "ขนาดธุรกิจและสายการแพ็กเกจชิปที่ผ่านการรับรองช่วยรักษาฐานลูกค้าของ Amkor ขณะที่การขยายโรงงานในแอริโซนาช่วยเพิ่มโอกาสรับงานแพ็กเกจชิป AI"
+                                "why_en":  "Packaging scale and customer qualification protect Amkor’s position, and advanced packaging offers AI upside as new capacity comes online and qualifies.",
+                                "why_th":  "ขนาดธุรกิจแพ็กเกจชิปและการผ่านเกณฑ์รับรองของลูกค้าช่วยรักษาฐานธุรกิจของ Amkor ส่วนแพ็กเกจขั้นสูงเปิดโอกาสจาก AI เมื่อกำลังผลิตใหม่เริ่มเดินเครื่องและผ่านการรับรอง"
                             },
                    "ARM":  {
                                "m":  [
-                                         18,
+                                         17,
                                          18,
                                          20,
-                                         17,
-                                         16
+                                         16,
+                                         14
                                      ],
                                "o":  [
-                                         10,
-                                         17,
+                                         11,
                                          16,
+                                         15,
                                          13,
-                                         17
+                                         16
                                      ],
-                               "why_en":  "Arm’s widely adopted instruction set and software ecosystem defend royalties, while hyperscaler adoption and its own server CPU expand its AI opportunity. [Quarterly shareholder letter](https://investors.arm.com/static-files/0b5baa2e-fc47-4d05-b724-e49de7bd4356#page=2)",
-                               "why_th":  "ชุดคำสั่งที่ใช้กันแพร่หลายและระบบนิเวศซอฟต์แวร์ช่วยรักษารายได้ค่าลิขสิทธิ์ของ Arm ขณะที่การใช้งานของผู้ให้บริการคลาวด์รายใหญ่และซีพียูเซิร์ฟเวอร์ของบริษัทเองช่วยเพิ่มโอกาสในตลาด AI"
+                               "why_en":  "Arm’s CPU architecture benefits from a broad software and licensing ecosystem, and increasing adoption in cloud servers creates a growing royalty opportunity from AI infrastructure.",
+                               "why_th":  "สถาปัตยกรรมซีพียูของ Arm ได้แรงหนุนจากระบบนิเวศซอฟต์แวร์และการให้สิทธิใช้งานที่กว้างขวาง โดยการใช้งานในเซิร์ฟเวอร์คลาวด์ที่เพิ่มขึ้นเปิดโอกาสให้รับค่าลิขสิทธิ์จากโครงสร้างพื้นฐาน AI มากขึ้น"
                            },
                    "AVGO":  {
                                 "m":  [
                                           18,
                                           18,
-                                          14,
+                                          13,
                                           18,
                                           17
                                       ],
                                 "o":  [
                                           16,
-                                          19,
+                                          18,
                                           19,
                                           17,
                                           16
                                       ],
-                                "why_en":  "Custom chip co-design and VMware switching costs defend returns, while hyperscaler accelerators and Ethernet networking drive substantial AI revenue. [FY2026 results](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm)",
-                                "why_th":  "การร่วมออกแบบชิปเฉพาะทางและต้นทุนการย้ายออกจาก VMware ช่วยรักษาผลตอบแทน ขณะที่ชิปเร่งประมวลผลสำหรับผู้ให้บริการคลาวด์รายใหญ่และเครือข่ายอีเทอร์เน็ตสร้างรายได้จาก AI ในสัดส่วนสูง"
+                                "why_en":  "Deep custom-silicon relationships and embedded infrastructure software support Broadcom’s moat, and hyperscaler ASICs and Ethernet switches drive its AI growth.",
+                                "why_th":  "ความสัมพันธ์กับลูกค้าในการออกแบบชิปเฉพาะทางและซอฟต์แวร์โครงสร้างพื้นฐานที่ฝังอยู่ในระบบช่วยสร้างความได้เปรียบให้ Broadcom โดยชิป ASIC สำหรับผู้ให้บริการคลาวด์รายใหญ่และสวิตช์อีเทอร์เน็ตเป็นแรงขับเคลื่อนการเติบโตด้าน AI"
                             },
                    "CBRS":  {
                                 "m":  [
                                           17,
-                                          11,
+                                          10,
                                           7,
-                                          8,
-                                          2
+                                          7,
+                                          1
                                       ],
                                 "o":  [
                                           20,
-                                          19,
-                                          11,
-                                          10,
-                                          15
+                                          18,
+                                          9,
+                                          8,
+                                          14
                                       ],
-                                "why_en":  "Wafer-scale chips differentiate Cerebras in fast AI inference, with major contracts driving growth amid customer concentration and persistent operating losses. [Q3 filing](https://investors.cerebras.ai/static-files/9c021f1a-3cc4-44b6-97fa-ef1a4ad2e0d8#page=47)",
-                                "why_th":  "ชิปขนาดเต็มเวเฟอร์ทำให้ Cerebras โดดเด่นด้านการรันโมเดล AI ความเร็วสูง โดยมีสัญญารายใหญ่หนุนการเติบโต แต่รายได้ยังกระจุกตัวและบริษัทยังขาดทุนจากการดำเนินงาน"
+                                "why_en":  "Wafer-scale engineering differentiates Cerebras, and its fully AI-exposed systems and inference cloud offer growth with recurring operating losses and a limited commercial track record.",
+                                "why_th":  "เทคโนโลยีชิปขนาดเต็มเวเฟอร์สร้างความแตกต่างให้ Cerebras โดยธุรกิจระบบและคลาวด์สำหรับรันโมเดลพึ่งพา AI ทั้งหมดและมีโอกาสเติบโต แม้ยังขาดทุนจากการดำเนินงานต่อเนื่องและมีประวัติการขายเชิงพาณิชย์จำกัด"
                             },
                    "CDNS":  {
                                 "m":  [
@@ -5244,140 +5268,140 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                           17
                                       ],
                                 "o":  [
-                                          11,
+                                          12,
                                           15,
                                           18,
                                           17,
-                                          16
+                                          15
                                       ],
-                                "why_en":  "Cadence’s tools are deeply embedded in chip design and verification, and increasingly complex AI chips raise demand for emulation and advanced packaging design. [Q3 results](https://investor.cadence.com/news/news-details/2026/Cadence-Reports-Third-Quarter-2026-Financial-Results/default.aspx)",
-                                "why_th":  "เครื่องมือของ Cadence ฝังอยู่ในกระบวนการออกแบบและตรวจสอบชิปอย่างลึกซึ้ง ขณะที่ชิป AI ที่ซับซ้อนขึ้นเพิ่มความต้องการเครื่องมือจำลองฮาร์ดแวร์และออกแบบแพ็กเกจขั้นสูง"
+                                "why_en":  "Cadence’s tools are embedded in qualified chip design flows, and more complex AI chips increase demand for verification, emulation and interface IP.",
+                                "why_th":  "เครื่องมือของ Cadence ฝังอยู่ในกระบวนการออกแบบชิปที่ผ่านการรับรองแล้ว และชิป AI ที่ซับซ้อนขึ้นเพิ่มความต้องการเครื่องมือตรวจสอบ เครื่องจำลองชิป และทรัพย์สินทางปัญญาด้านอินเทอร์เฟซ"
                             },
                    "GFS":  {
                                "m":  [
                                          14,
                                          15,
-                                         10,
+                                         9,
                                          14,
-                                         9
+                                         12
                                      ],
                                "o":  [
-                                         5,
-                                         16,
+                                         6,
+                                         15,
                                          11,
                                          9,
                                          13
                                      ],
-                               "why_en":  "Qualified specialty processes make customers sticky, while silicon photonics and power design wins offer early exposure to AI infrastructure. [Q3 investor presentation](https://gf.gcs-web.com/static-files/583a0cd2-826f-4724-abee-606b1c24ae5d#page=13)",
-                               "why_th":  "กระบวนการผลิตเฉพาะทางที่ผ่านการรับรองทำให้ลูกค้าเปลี่ยนผู้ผลิตได้ยาก ขณะที่การได้รับเลือกให้ออกแบบชิปซิลิคอนโฟโตนิกส์และชิปจ่ายไฟเริ่มเปิดโอกาสในตลาดโครงสร้างพื้นฐาน AI"
+                               "why_en":  "Qualified specialty processes and a geographically diverse fab footprint support customer retention, and silicon photonics offers an emerging route to AI growth.",
+                               "why_th":  "กระบวนการผลิตเฉพาะทางที่ผ่านการรับรองและโรงงานในหลายภูมิภาคช่วยรักษาฐานลูกค้า ส่วนซิลิคอนโฟโตนิกส์เป็นช่องทางใหม่ในการเติบโตจาก AI"
                            },
                    "INTC":  {
                                 "m":  [
+                                          15,
+                                          15,
+                                          17,
                                           16,
-                                          15,
-                                          18,
-                                          15,
-                                          8
+                                          6
                                       ],
                                 "o":  [
-                                          9,
+                                          8,
                                           16,
-                                          14,
-                                          11,
-                                          15
+                                          13,
+                                          10,
+                                          14
                                       ],
-                                "why_en":  "Intel’s x86 ecosystem remains sticky, and Xeon plus advanced packaging offer AI upside even as foundry losses weigh on returns. [Q3 filing](https://www.intc.com/filings-reports/all-sec-filings/content/0000050863-26-000191/intc-20260926.htm)",
-                                "why_th":  "ระบบนิเวศ x86 ยังทำให้ลูกค้าเปลี่ยนแพลตฟอร์มได้ยาก โดย Xeon และบริการแพ็กเกจชิปขั้นสูงเปิดโอกาสในตลาด AI แม้ธุรกิจรับจ้างผลิตชิปยังขาดทุนและกดผลตอบแทน"
+                                "why_en":  "Intel’s x86 ecosystem remains sticky despite volatile profitability, and Xeon, advanced packaging and foundry services offer AI upside contingent on execution.",
+                                "why_th":  "ระบบนิเวศ x86 ของ Intel ยังทำให้ลูกค้าย้ายออกได้ยากแม้กำไรผันผวน โดย Xeon แพ็กเกจชิปขั้นสูง และบริการรับจ้างผลิตชิปเปิดโอกาสจาก AI หากบริษัททำได้ตามแผน"
                             },
                    "IONQ":  {
                                 "m":  [
                                           13,
-                                          8,
-                                          7,
-                                          7,
-                                          2
+                                          5,
+                                          6,
+                                          5,
+                                          0
                                       ],
                                 "o":  [
                                           0,
-                                          6,
-                                          4,
+                                          3,
                                           2,
-                                          7
+                                          0,
+                                          4
                                       ],
-                                "why_en":  "Trapped-ion engineering differentiates IonQ, while its NVIDIA research deployment illustrates early hybrid computing potential and commercial AI demand remains unproven. [Q3 results](https://investors.ionq.com/news/news-details/2026/IonQ-Announces-Record-3Q26-Revenues-and-Raises-FY2026-Guidance-to-505---515-Million-as-Backlog-Grows-to-1-2-Billion/)",
-                                "why_th":  "เทคโนโลยีไอออนกักขังทำให้ IonQ แตกต่าง และการติดตั้งระบบเพื่อการวิจัยร่วมกับ NVIDIA แสดงศักยภาพเบื้องต้นของการประมวลผลแบบผสมผสาน แต่ความต้องการเชิงพาณิชย์จาก AI ยังไม่ชัดเจน"
+                                "why_en":  "Trapped-ion engineering differentiates IonQ, and its AI opportunity remains speculative given persistent losses and limited evidence of commercially useful quantum AI workloads.",
+                                "why_th":  "เทคโนโลยีไอออนกักขังสร้างความแตกต่างให้ IonQ ส่วนโอกาสจาก AI ยังเป็นการคาดการณ์ เพราะบริษัทยังขาดทุนต่อเนื่องและมีหลักฐานจำกัดว่างาน AI บนคอมพิวเตอร์ควอนตัมจะสร้างมูลค่าเชิงพาณิชย์ได้"
                             },
                    "LSCC":  {
                                 "m":  [
-                                          15,
-                                          15,
-                                          12,
-                                          11,
-                                          12
+                                          14,
+                                          14,
+                                          10,
+                                          10,
+                                          11
                                       ],
                                 "o":  [
-                                          13,
-                                          16,
-                                          16,
-                                          11,
-                                          15
+                                          9,
+                                          14,
+                                          14,
+                                          10,
+                                          12
                                       ],
-                                "why_en":  "Low-power FPGAs become embedded in customer designs, while AMI firmware broadens Lattice’s role in securing and managing AI servers. [Q3 results](https://ir.latticesemi.com/news-releases/news-release-details/lattice-semiconductor-reports-record-3q26-revenue-118-yoy)",
-                                "why_th":  "การฝัง FPGA ประหยัดพลังงานไว้ในแบบผลิตภัณฑ์ทำให้ลูกค้าเปลี่ยนชิปได้ยาก ขณะที่เฟิร์มแวร์ของ AMI ช่วยขยายบทบาทของ Lattice ในการจัดการและรักษาความปลอดภัยของเซิร์ฟเวอร์ AI"
+                                "why_en":  "Low-power FPGA designs and customer design-ins protect Lattice’s niche, and AI server control and edge inference add demand.",
+                                "why_th":  "ชิป FPGA ประหยัดพลังงานและการที่ลูกค้าเลือกใช้ชิปตั้งแต่ขั้นออกแบบช่วยรักษาตลาดเฉพาะของ Lattice โดยระบบควบคุมเซิร์ฟเวอร์ AI และการรันโมเดลบนอุปกรณ์ปลายทางช่วยเพิ่มความต้องการ"
                             },
                    "MPWR":  {
                                 "m":  [
                                           16,
                                           15,
-                                          9,
+                                          8,
                                           13,
                                           16
                                       ],
                                 "o":  [
-                                          13,
+                                          15,
                                           17,
                                           16,
-                                          13,
-                                          14
+                                          14,
+                                          15
                                       ],
-                                "why_en":  "Efficient power modules and qualification barriers defend design wins, while higher accelerator power requirements drive demand for Monolithic’s server products. [Q3 filing](https://media.monolithicpower.cn/investor-relations/filings/MPWR_Q3_26_10-Q.pdf#page=25)",
-                                "why_th":  "โมดูลจ่ายไฟประสิทธิภาพสูงและขั้นตอนการรับรองที่เข้มงวดช่วยรักษาตำแหน่งในระบบของลูกค้า ขณะที่ชิปเร่งประมวลผลที่ต้องการกำลังไฟสูงขึ้นหนุนความต้องการผลิตภัณฑ์เซิร์ฟเวอร์ของ Monolithic"
+                                "why_en":  "Efficient power conversion and board-level design-ins sustain Monolithic Power’s moat, and higher accelerator power density expands its market for power modules.",
+                                "why_th":  "การแปลงไฟฟ้าที่มีประสิทธิภาพและการที่ลูกค้าเลือกใช้ชิปตั้งแต่ขั้นออกแบบแผงวงจรช่วยรักษาความได้เปรียบของ Monolithic Power โดยความหนาแน่นกำลังไฟของชิปเร่ง AI ที่เพิ่มขึ้นช่วยขยายตลาดโมดูลจ่ายไฟ"
                             },
                    "MRVL":  {
                                 "m":  [
                                           17,
                                           16,
-                                          11,
+                                          10,
                                           14,
                                           10
                                       ],
                                 "o":  [
-                                          17,
+                                          16,
                                           18,
                                           16,
                                           15,
                                           16
                                       ],
-                                "why_en":  "Custom chip co-design and optical signal-processing expertise protect design wins as AI clusters drive demand for silicon and faster optical links. [Q3 filing](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000034/mrvl-20261031.htm)",
-                                "why_th":  "การร่วมออกแบบชิปเฉพาะทางและความเชี่ยวชาญด้านการประมวลผลสัญญาณในระบบสื่อสารด้วยแสงช่วยรักษาตำแหน่งในระบบของลูกค้า ขณะที่คลัสเตอร์ AI หนุนความต้องการชิปและการเชื่อมต่อด้วยแสงที่เร็วขึ้น"
+                                "why_en":  "Marvell’s custom design and optical DSP expertise embed it in cloud platforms, and AI accelerator and interconnect demand offers growth despite uneven historical profitability.",
+                                "why_th":  "ความเชี่ยวชาญด้านการออกแบบชิปเฉพาะทางและชิปประมวลผลสัญญาณแสงทำให้ Marvell เป็นส่วนหนึ่งของแพลตฟอร์มคลาวด์ โดยความต้องการชิปเร่ง AI และชิปเชื่อมต่อเปิดโอกาสเติบโตแม้กำไรในอดีตผันผวน"
                             },
                    "MU":  {
                               "m":  [
-                                        16,
-                                        13,
-                                        7,
                                         17,
-                                        12
+                                        13,
+                                        8,
+                                        18,
+                                        10
                                     ],
                               "o":  [
-                                        15,
+                                        16,
                                         18,
-                                        15,
+                                        16,
                                         17,
                                         13
                                     ],
-                              "why_en":  "Memory process know-how and manufacturing scale support Micron’s position, while scarce HBM and rising server DRAM demand lift AI earnings through a cyclical market. [FY2026 results](https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm)",
-                              "why_th":  "ความเชี่ยวชาญด้านกระบวนการผลิตหน่วยความจำและขนาดการผลิตช่วยรักษาฐานของ Micron ขณะที่ HBM ที่มีอุปทานจำกัดและความต้องการ DRAM สำหรับเซิร์ฟเวอร์ที่เพิ่มขึ้นหนุนกำไรจาก AI ในตลาดที่ผันผวนตามวัฏจักร"
+                              "why_en":  "Memory process expertise and fab scale protect Micron’s position, and tight supply of qualified HBM lifts AI upside amid cyclical profitability.",
+                              "why_th":  "ความเชี่ยวชาญด้านกระบวนการผลิตหน่วยความจำและขนาดโรงงานช่วยรักษาฐานธุรกิจของ Micron โดยอุปทาน HBM ที่ผ่านการรับรองและมีจำกัดเพิ่มโอกาสจาก AI ท่ามกลางกำไรที่ผันผวนตามวัฏจักร"
                           },
                    "NVDA":  {
                                 "m":  [
@@ -5385,179 +5409,179 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                           20,
                                           20,
                                           19,
-                                          18
+                                          19
                                       ],
                                 "o":  [
                                           20,
                                           19,
                                           20,
                                           19,
-                                          18
+                                          19
                                       ],
-                                "why_en":  "CUDA and integrated networking make switching costly, while NVIDIA’s leading accelerator platform captures demand across AI training and inference. [Q3 filing](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)",
-                                "why_th":  "CUDA และระบบเครือข่ายที่ทำงานร่วมกันทำให้การย้ายแพลตฟอร์มมีต้นทุนสูง ขณะที่ความเป็นผู้นำด้านชิปเร่งประมวลผลทำให้ NVIDIA ได้ประโยชน์จากทั้งการฝึกและการรันโมเดล AI"
+                                "why_en":  "CUDA and integrated compute, networking and rack systems create exceptional switching costs, and NVIDIA’s leadership in AI training and inference gives it substantial pricing power.",
+                                "why_th":  "CUDA และระบบที่รวมการประมวลผล เครือข่าย และอุปกรณ์ทั้งแร็กทำให้การย้ายค่ายมีต้นทุนสูงมาก โดยความเป็นผู้นำด้านการฝึกและรันโมเดล AI ทำให้ NVIDIA มีอำนาจกำหนดราคาสูง"
                             },
                    "NVTS":  {
                                 "m":  [
                                           12,
                                           8,
-                                          7,
+                                          6,
                                           4,
-                                          2
+                                          0
                                       ],
                                 "o":  [
-                                          10,
+                                          8,
                                           17,
                                           8,
                                           7,
                                           12
                                       ],
-                                "why_en":  "GaN and SiC power chips give Navitas a foothold in next-generation AI rack power, while limited scale and persistent losses weaken its moat. [Q3 results](https://www.sec.gov/Archives/edgar/data/1821769/000162828026069489/exhibit991-navitassemicond.htm)",
-                                "why_th":  "ชิปกำลัง GaN และ SiC เปิดทางให้ Navitas เข้าสู่ตลาดระบบจ่ายไฟสำหรับแร็ก AI รุ่นถัดไป แต่ขนาดธุรกิจที่เล็กและการขาดทุนต่อเนื่องยังจำกัดความได้เปรียบ"
+                                "why_en":  "GaN power designs differentiate Navitas, and higher-voltage AI data centers offer growth if customer designs progress to volume shipments.",
+                                "why_th":  "การออกแบบชิปกำลัง GaN สร้างความแตกต่างให้ Navitas โดยดาต้าเซ็นเตอร์ AI ที่ใช้แรงดันสูงขึ้นเปิดโอกาสเติบโต หากโครงการออกแบบของลูกค้าพัฒนาไปถึงขั้นส่งมอบจำนวนมาก"
                             },
                    "ON":  {
                               "m":  [
-                                        15,
                                         14,
-                                        8,
+                                        14,
+                                        7,
                                         15,
                                         12
                                     ],
                               "o":  [
+                                        7,
+                                        16,
+                                        11,
                                         8,
-                                        17,
-                                        12,
-                                        10,
-                                        14
+                                        12
                                     ],
-                              "why_en":  "Qualified automotive power devices and manufacturing scale support the moat, while sales of AI data-center power products are growing from a small base. [Q3 results](https://www.onsemi.com/company/newsroom/news-and-insights/onsemi-reports-third-quarter-2026-results)",
-                              "why_th":  "ชิปกำลังสำหรับรถยนต์ที่ผ่านการรับรองและขนาดการผลิตช่วยรักษาความได้เปรียบ ขณะที่ยอดขายผลิตภัณฑ์จ่ายไฟสำหรับศูนย์ข้อมูล AI กำลังเติบโตจากฐานที่ยังเล็ก"
+                              "why_en":  "Power semiconductor manufacturing scale and automotive qualification support onsemi’s moat, and AI data-center power is a growing market with several qualified suppliers.",
+                              "why_th":  "ขนาดการผลิตชิปกำลังและการผ่านเกณฑ์รับรองของอุตสาหกรรมยานยนต์ช่วยสร้างความได้เปรียบให้ onsemi ส่วนระบบจ่ายไฟสำหรับดาต้าเซ็นเตอร์ AI เป็นตลาดที่กำลังโตและมีผู้ขายที่ผ่านการรับรองหลายราย"
                           },
                    "OSS":  {
                                "m":  [
+                                         8,
                                          9,
-                                         11,
-                                         6,
                                          4,
-                                         3
+                                         3,
+                                         2
                                      ],
                                "o":  [
-                                         12,
+                                         10,
                                          13,
-                                         9,
+                                         8,
                                          5,
-                                         10
+                                         9
                                      ],
-                               "why_en":  "After selling Bressner, OSS is more focused on rugged edge computing, where custom integration helps retain customers and small production volumes limit pricing power. [Q3 filing](https://www.sec.gov/Archives/edgar/data/1394056/000119312526435152/oss-20260930.htm)",
-                               "why_th":  "หลังขาย Bressner บริษัท OSS มุ่งเน้นระบบประมวลผลที่ทนต่อสภาพแวดล้อมหน้างานมากขึ้น โดยการปรับระบบตามโจทย์ช่วยรักษาลูกค้า แต่ปริมาณผลิตที่น้อยจำกัดอำนาจตั้งราคา"
+                               "why_en":  "Rugged system integration and qualification create modest switching costs, and edge AI demand offers growth in a competitive hardware niche.",
+                               "why_th":  "ความสามารถในการประกอบและรับรองระบบคอมพิวเตอร์ทนสภาพแวดล้อมทำให้ลูกค้ามีต้นทุนในการเปลี่ยนผู้ขายอยู่บ้าง โดยความต้องการ AI บนอุปกรณ์ปลายทางเปิดโอกาสเติบโตในตลาดฮาร์ดแวร์เฉพาะทางที่มีการแข่งขัน"
                            },
                    "QCOM":  {
                                 "m":  [
                                           18,
                                           16,
-                                          17,
+                                          15,
                                           17,
                                           17
                                       ],
                                 "o":  [
-                                          7,
+                                          8,
                                           14,
-                                          15,
-                                          9,
-                                          16
+                                          16,
+                                          10,
+                                          14
                                       ],
-                                "why_en":  "Wireless patents and Snapdragon’s ecosystem sustain returns, while on-device inference and the Amazon data-center collaboration expand an AI business still in its early stages. [FY2026 results](https://www.sec.gov/Archives/edgar/data/804328/000080432826000127/qcom092726erex991.htm)",
-                                "why_th":  "สิทธิบัตรสื่อสารไร้สายและระบบนิเวศ Snapdragon ช่วยรักษาผลตอบแทน ขณะที่การรันโมเดลบนอุปกรณ์และความร่วมมือด้านศูนย์ข้อมูลกับ Amazon เพิ่มโอกาสให้ธุรกิจ AI ที่ยังอยู่ในช่วงเริ่มต้น"
+                                "why_en":  "Wireless patents and modem integration underpin Qualcomm’s moat, and on-device AI can improve chip mix across phones, PCs and cars.",
+                                "why_th":  "สิทธิบัตรการสื่อสารไร้สายและการผสานโมเด็มเข้ากับชิปเป็นฐานความได้เปรียบของ Qualcomm โดย AI บนอุปกรณ์เปิดทางให้ขายชิปรุ่นมูลค่าสูงขึ้นในมือถือ พีซี และรถยนต์"
                             },
                    "SITM":  {
                                 "m":  [
-                                          16,
-                                          14,
+                                          15,
+                                          13,
+                                          7,
                                           9,
-                                          11,
-                                          8
+                                          4
                                       ],
                                 "o":  [
-                                          13,
-                                          16,
+                                          11,
                                           15,
-                                          12,
-                                          14
+                                          14,
+                                          11,
+                                          13
                                       ],
-                                "why_en":  "MEMS timing expertise and design qualifications protect sockets, while faster optical links and the acquired Renesas clock portfolio expand SiTime’s AI networking opportunity. [Q3 filing](https://www.sec.gov/Archives/edgar/data/1451809/000145180926000077/sitm-20260930.htm)",
-                                "why_th":  "ความเชี่ยวชาญด้านวงจรจับเวลาแบบ MEMS และการรับรองในขั้นออกแบบช่วยรักษาตำแหน่งในระบบของลูกค้า ขณะที่การเชื่อมต่อด้วยแสงที่เร็วขึ้นและผลิตภัณฑ์สร้างสัญญาณนาฬิกาที่ซื้อจาก Renesas ช่วยเพิ่มโอกาสในเครือข่าย AI"
+                                "why_en":  "MEMS timing expertise and board qualification differentiate SiTime, and AI networking raises demand for precision clocks as the company works toward sustained profitability.",
+                                "why_th":  "ความเชี่ยวชาญด้านการกำหนดจังหวะสัญญาณด้วย MEMS และการรับรองระดับแผงวงจรสร้างความแตกต่างให้ SiTime โดยเครือข่าย AI เพิ่มความต้องการชิปสัญญาณนาฬิกาความแม่นยำสูง ขณะที่บริษัทยังอยู่ระหว่างสร้างกำไรให้ต่อเนื่อง"
                             },
                    "SKHY":  {
                                 "m":  [
-                                          17,
-                                          14,
-                                          8,
                                           18,
-                                          13
+                                          16,
+                                          9,
+                                          19,
+                                          12
                                       ],
                                 "o":  [
-                                          16,
                                           18,
                                           18,
-                                          18,
-                                          14
+                                          19,
+                                          19,
+                                          15
                                       ],
-                                "why_en":  "DRAM scale and HBM qualification protect SK hynix’s position, while tight supply supports pricing even as rivals narrow its HBM market-share lead. [Q3 results](https://news.skhynix.com/en/q3-2026-business-results/) [HBM industry analysis](https://www.trendforce.com/research/download/RP261105SQ3)",
-                                "why_th":  "ขนาดการผลิต DRAM และการผ่านการรับรอง HBM จากลูกค้าช่วยรักษาฐานของ SK hynix ขณะที่อุปทานตึงตัวช่วยพยุงราคาแม้คู่แข่งจะไล่ส่วนแบ่งตลาด HBM เข้ามาใกล้ขึ้น"
+                                "why_en":  "Scale in memory and expertise in qualifying HBM help secure accelerator design wins, and HBM leadership gives SK hynix substantial AI exposure and pricing power.",
+                                "why_th":  "ขนาดการผลิตหน่วยความจำและความเชี่ยวชาญในการทำให้ HBM ผ่านการรับรองช่วยให้ชิปของ SK hynix ได้รับเลือกใช้ในชิปเร่งประมวลผล โดยความเป็นผู้นำด้าน HBM ทำให้บริษัทได้ประโยชน์จาก AI โดยตรงและมีอำนาจกำหนดราคาสูง"
                             },
                    "SNDK":  {
                                 "m":  [
-                                          15,
+                                          16,
                                           11,
                                           7,
                                           16,
                                           9
                                       ],
                                 "o":  [
-                                          13,
-                                          17,
-                                          10,
                                           12,
-                                          13
+                                          16,
+                                          13,
+                                          12,
+                                          12
                                       ],
-                                "why_en":  "Joint NAND manufacturing with Kioxia gives Sandisk scale, while AI storage boosts demand for its SSDs from a modest enterprise market share. [Annual filing](https://www.sec.gov/Archives/edgar/data/2023554/000162828026057406/sndk-20260703.htm) [Enterprise SSD rankings](https://dramexchange.com/WeeklyResearch/Post/2/12915.html)",
-                                "why_th":  "การร่วมผลิต NAND กับ Kioxia ทำให้ Sandisk ได้เปรียบด้านขนาด ขณะที่ความต้องการพื้นที่จัดเก็บข้อมูลสำหรับ AI หนุนยอดขาย SSD ของบริษัท ซึ่งยังมีส่วนแบ่งตลาดองค์กรไม่มาก"
+                                "why_en":  "NAND process know-how and manufacturing scale protect Sandisk’s position, and AI data centers expand SSD demand within a cyclical memory market.",
+                                "why_th":  "ความเชี่ยวชาญด้านกระบวนการผลิต NAND และขนาดการผลิตช่วยรักษาฐานธุรกิจของ Sandisk โดยดาต้าเซ็นเตอร์ AI เพิ่มความต้องการ SSD ในตลาดหน่วยความจำที่ผันผวนตามวัฏจักร"
                             },
                    "SNPS":  {
                                 "m":  [
-                                          18,
                                           19,
-                                          17,
-                                          17,
-                                          16
+                                          19,
+                                          18,
+                                          18,
+                                          14
                                       ],
                                 "o":  [
                                           12,
                                           15,
                                           19,
                                           18,
-                                          17
+                                          16
                                       ],
-                                "why_en":  "Entrenched design workflows and interface IP defend Synopsys’s position, while more complex AI chips raise demand for verification, interface IP, and Ansys simulation. [FY2026 results](https://news.synopsys.com/2026-12-08-Synopsys-Posts-Financial-Results-for-Fourth-Quarter-and-Fiscal-Year-2026)",
-                                "why_th":  "เครื่องมือที่ฝังอยู่ในกระบวนการออกแบบและทรัพย์สินทางปัญญาด้านอินเทอร์เฟซช่วยรักษาฐานของ Synopsys ขณะที่ชิป AI ที่ซับซ้อนขึ้นเพิ่มความต้องการเครื่องมือตรวจสอบการออกแบบ ไอพีอินเทอร์เฟซ และซอฟต์แวร์จำลองของ Ansys"
+                                "why_en":  "Synopsys’s entrenched design flows and interface IP catalog deter switching, and AI chip complexity increases demand for verification, IP and simulation.",
+                                "why_th":  "กระบวนการออกแบบที่ลูกค้าใช้มานานและคลังทรัพย์สินทางปัญญาด้านอินเทอร์เฟซของ Synopsys ทำให้การเปลี่ยนผู้ขายทำได้ยาก โดยชิป AI ที่ซับซ้อนขึ้นเพิ่มความต้องการด้านการตรวจสอบ ทรัพย์สินทางปัญญา และการจำลอง"
                             },
                    "STX":  {
                                "m":  [
                                          17,
                                          13,
-                                         8,
+                                         6,
                                          17,
-                                         12
+                                         11
                                      ],
                                "o":  [
                                          12,
                                          14,
-                                         17,
+                                         18,
                                          15,
-                                         11
+                                         12
                                      ],
-                               "why_en":  "Seagate’s HAMR lead increases capacity per disk, and its manufacturing scale helps supply AI-driven growth in bulk cloud storage. [Quarterly results](https://investors.seagate.com/news/news-details/2026/Seagate-Technology-Reports-Fiscal-First-Quarter-2027-Financial-Results/)",
-                               "why_th":  "ความเป็นผู้นำด้าน HAMR ช่วยให้ Seagate เพิ่มความจุต่อจานดิสก์ ขณะที่ขนาดการผลิตช่วยรองรับความต้องการจัดเก็บข้อมูลปริมาณมากบนคลาวด์ที่เพิ่มขึ้นจาก AI"
+                               "why_en":  "HAMR leadership and hard-drive manufacturing scale improve Seagate’s cost per terabyte, and growing AI datasets support demand for bulk cloud storage.",
+                               "why_th":  "ความเป็นผู้นำด้าน HAMR และขนาดการผลิตฮาร์ดไดรฟ์ช่วยให้ Seagate ลดต้นทุนต่อเทราไบต์ โดยชุดข้อมูล AI ที่ใหญ่ขึ้นหนุนความต้องการจัดเก็บข้อมูลปริมาณมากบนคลาวด์"
                            },
                    "TSM":  {
                                "m":  [
@@ -5565,53 +5589,53 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                          19,
                                          18,
                                          20,
-                                         19
+                                         20
                                      ],
                                "o":  [
-                                         16,
-                                         19,
+                                         17,
+                                         18,
                                          20,
                                          20,
-                                         17
+                                         16
                                      ],
-                               "why_en":  "Leading-edge yields, manufacturing scale and CoWoS make TSMC hard to replace and let it capture growth across competing AI chip designs. [Earnings call](https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf#page=4) [Foundry rankings](https://www.trendforce.com/presscenter/news/20261210-13349.html)",
-                               "why_th":  "อัตราผลิตชิปผ่านเกณฑ์ในกระบวนการขั้นสูง ขนาดการผลิต และเทคโนโลยี CoWoS ทำให้ TSMC ถูกทดแทนได้ยากและได้ประโยชน์จากการเติบโตของชิป AI จากผู้พัฒนาหลายราย"
+                               "why_en":  "Leading-edge yields, manufacturing scale and qualified design flows defend TSMC’s returns, and scarce advanced-node and CoWoS capacity make it central to AI accelerators.",
+                               "why_th":  "อัตราผลผลิตชิปดีในกระบวนการผลิตล้ำหน้า ขนาดการผลิต และกระบวนการออกแบบที่ผ่านการรับรองช่วยรักษาผลตอบแทนของ TSMC โดยกำลังผลิตชิปขั้นสูงและ CoWoS ที่มีจำกัดทำให้บริษัทมีบทบาทสำคัญต่อการผลิตชิปเร่ง AI"
                            },
                    "TXN":  {
                                "m":  [
                                          16,
                                          15,
-                                         9,
-                                         18,
-                                         17
+                                         8,
+                                         19,
+                                         18
                                      ],
                                "o":  [
-                                         7,
+                                         6,
                                          16,
-                                         13,
+                                         12,
                                          9,
-                                         12
+                                         11
                                      ],
-                               "why_en":  "A broad analog catalog and low-cost 300 mm production defend returns, while data-center power offers growth from a small share of sales. [Q3 filing](https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm) [AI power platform](https://www.ti.com/en-us/about-ti/newsroom/news-releases/2026/2026-03-16-ti-unveils-complete-800-vdc-power-architecture-for-future-generation-ai-data-centers-with-nvidia)",
-                               "why_th":  "ผลิตภัณฑ์แอนะล็อกที่หลากหลายและต้นทุนต่ำจากการผลิตบนเวเฟอร์ 300 มม. ช่วยรักษาผลตอบแทน ขณะที่ชิปจ่ายไฟสำหรับศูนย์ข้อมูลมีโอกาสเติบโตจากสัดส่วนยอดขายที่ยังเล็ก"
+                               "why_en":  "Texas Instruments’ broad analog catalog and low-cost 300 mm manufacturing sustain returns, and AI data-center power offers growth from a small revenue base.",
+                               "why_th":  "ผลิตภัณฑ์แอนะล็อกที่หลากหลายและการผลิตด้วยเวเฟอร์ 300 มม. ที่มีต้นทุนต่ำช่วยรักษาผลตอบแทนของ Texas Instruments โดยระบบจ่ายไฟสำหรับดาต้าเซ็นเตอร์ AI เปิดโอกาสเติบโตจากฐานรายได้ขนาดเล็ก"
                            },
                    "WDC":  {
                                "m":  [
-                                         15,
+                                         16,
                                          13,
-                                         8,
+                                         6,
                                          17,
                                          11
                                      ],
                                "o":  [
-                                         12,
+                                         13,
                                          14,
-                                         17,
+                                         18,
                                          14,
                                          11
                                      ],
-                               "why_en":  "Western Digital’s scale and cloud customer qualifications protect its nearline drive franchise, while AI increases demand for inexpensive bulk storage. [Quarterly results](https://investor.wdc.com/node/28921) [Storage roadmap](https://www.westerndigital.com/en-au/company/newsroom/press-releases/2026/2026-02-03-western-digital-accelerates-storage-innovation-for-ai-era)",
-                               "why_th":  "ขนาดการผลิตและการรับรองจากลูกค้าคลาวด์ช่วยรักษาฐานธุรกิจฮาร์ดไดรฟ์เนียร์ไลน์ของ Western Digital ขณะที่ AI เพิ่มความต้องการจัดเก็บข้อมูลปริมาณมากด้วยต้นทุนต่ำ"
+                               "why_en":  "Hard-drive manufacturing scale and hyperscaler qualification protect Western Digital’s position, and AI data growth increases demand for high-capacity cloud drives.",
+                               "why_th":  "ขนาดการผลิตฮาร์ดไดรฟ์และการผ่านเกณฑ์รับรองของผู้ให้บริการคลาวด์รายใหญ่ช่วยรักษาฐานธุรกิจของ Western Digital โดยปริมาณข้อมูลจาก AI ที่เพิ่มขึ้นหนุนความต้องการฮาร์ดไดรฟ์ความจุสูงสำหรับคลาวด์"
                            }
                }
 },
@@ -5622,80 +5646,82 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
     "model":  "gemini-4-neon-high",
     "effort":  "high",
     "account":  "Antigravity (Google)",
-    "generatedAt":  "2026-12-11T05:47:07Z",
+    "generatedAt":  "2026-12-19T13:28:12Z",
     "costUsd":  null,
+    "durationSec":  302,
+    "tokens":  null,
     "stocks":  {
                    "AAPL":  {
                                 "m":  [
                                           17,
                                           19,
-                                          18,
                                           19,
-                                          19
+                                          19,
+                                          20
                                       ],
                                 "o":  [
                                           8,
                                           13,
                                           14,
                                           13,
-                                          14
+                                          15
                                       ],
-                                "why_en":  "Unmatched lock-in across two billion devices and elite margins anchor its moat, while modest direct AI monetization and reliance on partner frontier models temper near-term AI upside.",
-                                "why_th":  "ความแข็งแกร่งจากระบบนิเวศอุปกรณ์กว่าสองพันล้านเครื่องและอัตรากำไรระดับสูงสร้างป้อมปราการที่ยอดเยี่ยม แต่รายได้ AI โดยตรงยังน้อยและต้องพึ่งพาโมเดลพันธมิตรจึงจำกัดโอกาส AI ระยะสั้น"
+                                "why_en":  "Unmatched lock-in and durability across 2 billion devices anchor an elite moat, while reliance on partner models and limited direct AI revenue temper near-term opportunity.",
+                                "why_th":  "การยึดติดของผู้ใช้และความทนทานของระบบนิเวศกว่า 2 พันล้านเครื่องสร้างคูเมืองระดับสูงสุด แต่การพึ่งพาโมเดลพันธมิตรและรายได้ AI โดยตรงที่ยังน้อยจำกัดโอกาสระยะใกล้"
                             },
                    "ADBE":  {
                                 "m":  [
-                                          13,
+                                          14,
                                           15,
                                           15,
                                           16,
-                                          16
+                                          18
                                       ],
                                 "o":  [
-                                          11,
+                                          10,
                                           14,
                                           13,
-                                          9,
-                                          12
+                                          8,
+                                          13
                                       ],
-                                "why_en":  "Industry-standard creative workflows and strong margins support a durable moat, though generative AI rivals erode pricing power and constrain Firefly\u0027s incremental growth upside.",
-                                "why_th":  "มาตรฐานซอฟต์แวร์สร้างสรรค์และอัตรากำไรสูงช่วยรักษาความได้เปรียบได้แข็งแกร่ง แต่คู่แข่ง Generative AI บั่นทอนอำนาจการตั้งราคาและจำกัดการเติบโตส่วนเพิ่มจาก Firefly"
+                                "why_en":  "Industry-standard creative formats and 35%-plus operating margins sustain a wide moat, though intense generative-media competition caps Firefly\u0027s pricing power and AI upside.",
+                                "why_th":  "มาตรฐานไฟล์งานสร้างสรรค์และอัตรากำไรจากการดำเนินงานกว่า 35% สร้างคูเมืองที่แข็งแกร่ง แต่การแข่งขันด้าน AI สร้างสื่อที่รุนแรงจำกัดอำนาจตั้งราคาและโอกาสเติบโตของ Firefly"
                             },
                    "AI":  {
                               "m":  [
                                         7,
                                         8,
-                                        5,
-                                        5,
+                                        6,
+                                        4,
                                         2
                                     ],
                               "o":  [
-                                        12,
+                                        11,
                                         16,
-                                        5,
+                                        4,
                                         3,
                                         6
                                     ],
-                              "why_en":  "Shrinking FY2026 revenue, widening operating losses, and weak retention underscore a fragile moat and poor competitive standing despite operating in a booming enterprise AI market.",
-                              "why_th":  "รายได้ที่หดตัวในปีงบ 2026 ขาดทุนที่กว้างขึ้น และการรักษาลูกค้าที่อ่อนแอสะท้อนป้อมปราการที่เปราะบางและสถานะการแข่งขันที่เสียเปรียบแม้ตลาด AI องค์กรจะเติบโตแรง"
+                              "why_en":  "Shrinking revenue, steep losses, and repeated strategy resets leave a weak moat, while stronger enterprise AI rivals erode its standing despite a fast-growing market.",
+                              "why_th":  "รายได้ที่หดตัว การขาดทุนหนัก และการปรับกลยุทธ์ซ้ำซ้อนทำให้คูเมืองอ่อนแอ ขณะที่คู่แข่ง AI องค์กรที่แกร่งกว่าบั่นทอนสถานะการแข่งขันแม้ตลาดจะโตเร็ว"
                           },
                    "AMZN":  {
                                 "m":  [
                                           16,
                                           17,
                                           18,
-                                          19,
-                                          17
+                                          20,
+                                          15
                                       ],
                                 "o":  [
-                                          13,
+                                          14,
                                           17,
                                           17,
                                           14,
                                           16
                                       ],
-                                "why_en":  "Unrivaled cloud and logistics scale plus AWS switching costs forge a wide moat, while accelerating AWS AI workloads, Bedrock, and Trainium chips drive strong AI gains.",
-                                "why_th":  "ขนาดธุรกิจคลาวด์และโลจิสติกส์ที่ไร้คู่เทียบพร้อมต้นทุนการย้ายค่ายของ AWS สร้างป้อมปราการแข็งแกร่ง ขณะที่เวิร์กโหลด AI บน AWS, Bedrock และชิป Trainium หนุนโอกาสเติบโตสูง"
+                                "why_en":  "Unrivaled retail-cloud scale and AWS switching costs build a formidable moat, while surging AI cloud demand, Trainium silicon, and Anthropic ties drive strong opportunity.",
+                                "why_th":  "ขนาดธุรกิจค้าปลีกและคลาวด์ที่ไร้คู่เทียบพร้อมต้นทุนการย้ายระบบ AWS สร้างคูเมืองที่แกร่ง ขณะที่ความต้องการ AI คลาวด์ ชิป Trainium และพันธมิตร Anthropic หนุนโอกาสเติบโตสูง"
                             },
                    "APP":  {
                                "m":  [
@@ -5712,116 +5738,116 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                          11,
                                          16
                                      ],
-                               "why_en":  "Axon\u0027s high-ROI ad-data flywheel and ~84% EBITDA margins build a strong moat tempered by mobile OS reliance, while pure-play AI ad expansion into e-commerce drives exceptional upside.",
-                               "why_th":  "วงล้อข้อมูลโฆษณาของ Axon และมาร์จิ้น EBITDA ระดับ 84% สร้างความได้เปรียบสูงแม้ยังพึ่งพาระบบปฏิบัติการมือถือ ส่วนธุรกิจโฆษณา AI เต็มรูปแบบที่ขยายสู่อีคอมเมิร์ซสร้างโอกาสโดดเด่น"
+                               "why_en":  "Axon\u0027s high-margin AI ad engine and data flywheel support a solid moat despite portable ad budgets, while rapid e-commerce expansion powers exceptional AI opportunity.",
+                               "why_th":  "ระบบโฆษณา AI อย่าง Axon ที่มีอัตรากำไรสูงและวงล้อข้อมูลสร้างคูเมืองที่ดีแม้งบโฆษณาจะย้ายได้ง่าย ขณะที่การขยายสู่ตลาดอีคอมเมิร์ซหนุนโอกาสจาก AI อย่างโดดเด่น"
                            },
                    "AXON":  {
                                 "m":  [
-                                          15,
+                                          14,
                                           18,
                                           14,
                                           14,
-                                          13
+                                          12
                                       ],
                                 "o":  [
-                                          12,
+                                          11,
                                           15,
                                           17,
                                           12,
                                           15
                                       ],
-                                "why_en":  "Deep public-safety lock-in across TASERs, body cameras, and Evidence.com builds a wide niche moat, while dominant police distribution fuels rapid adoption of Draft One AI software.",
-                                "why_th":  "การผูกขาดระบบความปลอดภัยสาธารณะทั้ง TASER กล้องติดตัว และ Evidence.com สร้างป้อมปราการเฉพาะทางที่แข็งแกร่ง พร้อมฐานลูกค้าตำรวจที่หนุนการเติบโตของซอฟต์แวร์ AI Draft One"
+                                "why_en":  "Deeply embedded TASER, camera, and Evidence.com workflows create strong public-safety lock-in, giving Axon a dominant distribution channel to monetize police AI tools.",
+                                "why_th":  "ระบบ TASER กล้องติดตัว และคลาวด์ Evidence.com ที่ฝังลึกสร้างการยึดติดสูงในหน่วยงานรัฐ ทำให้มีช่องทางจำหน่ายที่เหนือกว่าคู่แข่งในการทำเงินจากเครื่องมือ AI ด้านความปลอดภัย"
                             },
                    "CRM":  {
                                "m":  [
-                                         12,
-                                         17,
+                                         13,
+                                         18,
                                          16,
                                          17,
                                          16
                                      ],
                                "o":  [
-                                         9,
+                                         11,
                                          15,
-                                         14,
+                                         15,
                                          10,
-                                         13
+                                         14
                                      ],
-                               "why_en":  "Entrenched CRM switching costs, vast ecosystem scale, and ~33% non-GAAP margins anchor the moat, whereas slow Agentforce revenue ramp and seat-compression risks moderate AI upside.",
-                               "why_th":  "ต้นทุนการเปลี่ยนระบบ CRM ที่สูง ระบบนิเวศขนาดใหญ่ และมาร์จิ้นราว 33% ช่วยพยุงป้อมปราการ แต่รายได้ Agentforce ที่ยังเริ่มต้นช้าและความเสี่ยงจำนวนไลเซนส์หดตัวลดทอนโอกาส AI"
+                               "why_en":  "High CRM switching costs, scale, and expanding margins fortify a strong moat, while Agentforce traction offers solid AI upside tempered by per-seat compression risk.",
+                               "why_th":  "ต้นทุนการย้ายระบบ CRM ที่สูง ขนาดธุรกิจ และอัตรากำไรที่เพิ่มขึ้นสร้างคูเมืองแข็งแกร่ง ขณะที่ Agentforce สร้างโอกาส AI ที่ดีแม้มีความเสี่ยงด้านจำนวนสิทธิ์ผู้ใช้ที่ลดลง"
                            },
                    "CRWD":  {
                                 "m":  [
                                           16,
-                                          16,
+                                          17,
                                           15,
-                                          14,
-                                          13
+                                          15,
+                                          11
                                       ],
                                 "o":  [
-                                          12,
+                                          13,
                                           16,
-                                          16,
+                                          17,
                                           11,
-                                          14
+                                          15
                                       ],
-                                "why_en":  "Its single-agent Falcon architecture and massive threat-data flywheel create sticky cybersecurity scale, positioning CrowdStrike well to monetize AI-era security despite fierce platform rivalry.",
-                                "why_th":  "สถาปัตยกรรม Falcon แบบเอเจนต์เดียวและฐานข้อมูลภัยคุกคามขนาดใหญ่สร้างความเหนียวแน่นสูง ทำให้พร้อมรับรายได้จากการปกป้องระบบยุค AI แม้ต้องเผชิญการแข่งขันรุนแรง"
+                                "why_en":  "CrowdStrike\u0027s single-agent Falcon platform and threat-data flywheel build strong switching costs despite thin GAAP margins, positioning it well to capture AI-driven cybersecurity demand.",
+                                "why_th":  "แพลตฟอร์ม Falcon แบบเอเจนต์เดียวและวงล้อข้อมูลภัยคุกคามสร้างต้นทุนการย้ายระบบสูงแม้กำไร GAAP ยังบาง ทำให้พร้อมคว้าความต้องการความปลอดภัยไซเบอร์ยุค AI"
                             },
                    "DDOG":  {
                                 "m":  [
                                           15,
-                                          15,
+                                          16,
                                           14,
-                                          13,
-                                          14
+                                          14,
+                                          12
                                       ],
                                 "o":  [
                                           13,
                                           16,
-                                          16,
-                                          11,
-                                          14
+                                          17,
+                                          10,
+                                          15
                                       ],
-                                "why_en":  "Unified cloud observability with deep instrumentation delivers sticky recurring revenue and solid margins, while rising AI-native customer spend and LLM monitoring provide strong AI tailwinds.",
-                                "why_th":  "แพลตฟอร์มตรวจสอบระบบคลาวด์แบบครบวงจรสร้างความเหนียวแน่นและกำไรดี ขณะที่การใช้จ่ายจากลูกค้า AI-native และการเฝ้าติดตามโมเดล LLM หนุนการเติบโตจาก AI อย่างชัดเจน"
+                                "why_en":  "Deep multi-cloud instrumentation creates sticky observability lock-in despite modest GAAP margins, while leading LLM monitoring and AI-native customer adoption fuel strong AI growth.",
+                                "why_th":  "การฝังตัวติดตามระบบคลาวด์แบบครบวงจรสร้างการยึดติดสูงแม้กำไร GAAP ยังไม่มาก ขณะที่ความเป็นผู้นำด้านติดตาม LLM และกลุ่มลูกค้า AI หนุนการเติบโตอย่างแข็งแกร่ง"
                             },
                    "DOCN":  {
                                 "m":  [
                                           9,
                                           10,
-                                          9,
+                                          10,
                                           7,
                                           11
                                       ],
                                 "o":  [
-                                          12,
+                                          13,
                                           16,
                                           9,
                                           6,
-                                          10
+                                          12
                                       ],
-                                "why_en":  "Developer-friendly SMB cloud positioning yields solid profitability but lacks hyperscaler scale or pricing power, leaving its growing GPU inference business vulnerable to commoditization.",
-                                "why_th":  "จุดเด่นด้านการใช้งานง่ายสำหรับนักพัฒนาและเอสเอ็มอีช่วยให้ทำกำไรได้ แต่ขาดขนาดและอำนาจต่อรองแบบไฮเปอร์สเกลเลอร์ ทำให้ธุรกิจ GPU Inference เสี่ยงถูกกดราคาจากสินค้าโภคภัณฑ์"
+                                "why_en":  "Developer-friendly SMB cloud positioning yields only a narrow moat against hyperscalers, though accelerating AI inference demand creates moderate niche growth opportunity.",
+                                "why_th":  "การวางตำแหน่งคลาวด์ที่ใช้ง่ายสำหรับนักพัฒนาและ SME สร้างคูเมืองที่แคบเมื่อเทียบกับยักษ์ใหญ่คลาวด์ แม้ความต้องการ AI inference ที่เร่งตัวจะเปิดโอกาสเติบโตเฉพาะกลุ่มได้ปานกลาง"
                             },
                    "DUOL":  {
                                 "m":  [
-                                          11,
+                                          10,
                                           12,
+                                          13,
                                           12,
-                                          12,
-                                          13
+                                          12
                                       ],
                                 "o":  [
                                           10,
                                           14,
-                                          13,
-                                          7,
+                                          12,
+                                          6,
                                           13
                                       ],
-                                "why_en":  "Habit-forming gamification and brand scale sustain profitable growth, yet low financial switching costs and competing frontier voice LLMs cap Duolingo Max\u0027s long-term AI pricing power.",
-                                "why_th":  "ระบบเกมมิฟิเคชันที่สร้างนิสัยและแบรนด์ที่แข็งแกร่งช่วยหนุนกำไรต่อเนื่อง แต่ต้นทุนเปลี่ยนค่ายต่ำและคู่แข่งโมเดลเสียง AI ชั้นนำจำกัดอำนาจตั้งราคาของ Duolingo Max ในระยะยาว"
+                                "why_en":  "Habit-forming gamification and brand strength build a moderate moat, but free multimodal AI tutors cap pricing power and balance Duolingo Max\u0027s AI upside.",
+                                "why_th":  "แบรนด์ที่แข็งแกร่งและระบบเกมที่สร้างนิสัยการเรียนทำให้มีคูเมืองระดับปานกลาง แต่ผู้ช่วยสอน AI แบบหลายรูปแบบที่ใช้งานฟรีจำกัดอำนาจตั้งราคาและถ่วงดุลโอกาสจาก Duolingo Max"
                             },
                    "FTNT":  {
                                 "m":  [
@@ -5832,14 +5858,14 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                           18
                                       ],
                                 "o":  [
-                                          9,
+                                          10,
                                           14,
                                           14,
                                           10,
                                           12
                                       ],
-                                "why_en":  "Proprietary FortiASIC chips and disciplined execution produce industry-leading 30%+ GAAP margins and a durable moat, though AI exposure remains secondary to core network-security demand.",
-                                "why_th":  "ชิปเฉพาะทาง FortiASIC และการบริหารที่เข้มงวดสร้างอัตรากำไร GAAP กว่า 30% และป้อมปราการที่ทนทาน แต่สัดส่วนรายได้จาก AI ยังเป็นรองธุรกิจความปลอดภัยเครือข่ายหลัก"
+                                "why_en":  "Custom security ASICs and durable 30%-plus GAAP operating margins underpin a strong moat, while AI acts mainly as an indirect tailwind to network security.",
+                                "why_th":  "ชิปความปลอดภัยเฉพาะทางและอัตรากำไร GAAP กว่า 30% อย่างต่อเนื่องสร้างคูเมืองที่แข็งแกร่ง ขณะที่ AI เป็นเพียงแรงหนุนทางอ้อมต่อธุรกิจความปลอดภัยเครือข่าย"
                             },
                    "GOOGL":  {
                                  "m":  [
@@ -5850,57 +5876,57 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                            18
                                        ],
                                  "o":  [
-                                           16,
+                                           15,
                                            18,
                                            18,
                                            16,
                                            18
                                        ],
-                                 "why_en":  "Full-stack mastery across custom TPUs, Gemini models, Search, and YouTube underpins an elite moat and the sector\u0027s strongest vertically integrated AI opportunity.",
-                                 "why_th":  "ความเหนือชั้นแบบครบวงจรทั้งชิป TPU โมเดล Gemini Search และ YouTube สร้างป้อมปราการระดับโลกและโอกาสเติบโตจาก AI แบบบูรณาการที่แข็งแกร่งที่สุดในกลุ่ม"
+                                 "why_en":  "Full-stack AI leadership across TPUs, Gemini, Search, and Cloud creates an exceptional moat and premier AI opportunity with unmatched silicon and distribution optionality.",
+                                 "why_th":  "ความเป็นผู้นำ AI ครบวงจรทั้งชิป TPU โมเดล Gemini Search และ Cloud สร้างคูเมืองระดับยอดเยี่ยมและโอกาส AI แถวหน้าด้วยข้อได้เปรียบด้านชิปและการเข้าถึงผู้ใช้"
                              },
                    "IBM":  {
                                "m":  [
-                                         12,
+                                         13,
                                          17,
-                                         14,
-                                         15,
+                                         13,
+                                         16,
                                          14
                                      ],
                                "o":  [
-                                         9,
+                                         10,
                                          14,
                                          11,
                                          7,
-                                         11
+                                         12
                                      ],
-                               "why_en":  "Mission-critical mainframes, Red Hat hybrid cloud, and entrenched enterprise ties sustain steady margins, but consulting-heavy watsonx adoption limits high-margin AI upside.",
-                               "why_th":  "ระบบเมนเฟรมสำคัญ Red Hat และความสัมพันธ์องค์กรที่ฝังรากลึกช่วยรักษากำไรให้มั่นคง แต่การเติบโตของ watsonx ที่หนักไปทางงานที่ปรึกษาจำกัดโอกาสทำกำไรสูงจาก AI"
+                               "why_en":  "Entrenched mainframe and Red Hat enterprise ties sustain a durable moat, but sluggish growth and fierce hyperscaler competition limit watsonx\u0027s AI upside.",
+                               "why_th":  "ความผูกพันกับลูกค้าองค์กรผ่านเมนเฟรมและ Red Hat สร้างคูเมืองที่มั่นคง แต่การเติบโตที่ช้าและการแข่งขันจากยักษ์ใหญ่คลาวด์จำกัดโอกาสเติบโตของ watsonx"
                            },
                    "INTU":  {
                                 "m":  [
                                           13,
-                                          18,
-                                          16,
                                           17,
+                                          15,
+                                          16,
                                           18
                                       ],
                                 "o":  [
                                           9,
                                           13,
-                                          16,
-                                          11,
+                                          15,
+                                          9,
                                           14
                                       ],
-                                "why_en":  "Deep accounting and tax lock-in across QuickBooks and TurboTax delivers exceptional durability and margins, while proprietary SMB financial data positions Intuit well for agentic upsells.",
-                                "why_th":  "การผูกขาดด้านบัญชีและภาษีผ่าน QuickBooks และ TurboTax สร้างความทนทานและอัตรากำไรยอดเยี่ยม พร้อมข้อมูลการเงินเอสเอ็มอีที่เอื้อต่อการต่อยอดขายเอเจนต์ AI"
+                                "why_en":  "QuickBooks and TurboTax lock-in with rising 30% margins create a wide moat, while AI agents add steady upsell rather than transformative standalone AI revenue.",
+                                "why_th":  "การยึดติดของลูกค้าใน QuickBooks และ TurboTax พร้อมอัตรากำไรราว 30% สร้างคูเมืองที่กว้าง ขณะที่เอเจนต์ AI ช่วยเพิ่มยอดขายเสริมอย่างต่อเนื่องมากกว่าสร้างรายได้ AI เฉพาะทางก้อนใหญ่"
                             },
                    "ISRG":  {
                                 "m":  [
                                           18,
                                           19,
-                                          14,
-                                          16,
+                                          15,
+                                          17,
                                           19
                                       ],
                                 "o":  [
@@ -5908,100 +5934,100 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                           13,
                                           16,
                                           12,
-                                          15
+                                          14
                                       ],
-                                "why_en":  "Robotic surgery IP, surgeon training lock-in, and 30%+ margins create a world-class moat, while surgical AI offers high long-term optionality despite minimal direct AI revenue today.",
-                                "why_th":  "ทรัพย์สินทางปัญญาหุ่นยนต์ผ่าตัด การฝึกอบรมศัลยแพทย์ และอัตรากำไรกว่า 30% สร้างป้อมปราการระดับโลก ขณะที่ AI ผ่าตัดมีศักยภาพต่อยอดสูงแม้รายได้ AI โดยตรงวันนี้ยังน้อย"
+                                "why_en":  "Dominant surgical-robot IP, surgeon training lock-in, and 30%-plus margins form an elite moat, though direct AI revenue remains minimal amid slow clinical adoption.",
+                                "why_th":  "เทคโนโลยีหุ่นยนต์ผ่าตัด การฝึกอบรมศัลยแพทย์ที่ย้ายยาก และอัตรากำไรกว่า 30% สร้างคูเมืองระดับสูง แต่รายได้จาก AI โดยตรงยังน้อยมากตามรอบการอนุมัติทางการแพทย์ที่ช้า"
                             },
                    "MDB":  {
                                "m":  [
-                                         13,
-                                         15,
                                          14,
-                                         11,
+                                         16,
+                                         14,
+                                         12,
                                          10
                                      ],
                                "o":  [
-                                         10,
+                                         11,
                                          15,
-                                         12,
+                                         13,
                                          8,
-                                         12
+                                         14
                                      ],
-                               "why_en":  "Developer loyalty and sticky operational database workloads sustain Atlas growth, but fierce PostgreSQL and hyperscaler competition limits pricing power and slows direct AI inflection.",
-                               "why_th":  "ความนิยมในหมู่นักพัฒนาและฐานข้อมูลที่ย้ายออกยากช่วยหนุนการเติบโตของ Atlas แต่การแข่งขันรุนแรงจาก PostgreSQL และคลาวด์ยักษ์ใหญ่จำกัดอำนาจตั้งราคาและชะลอแรงส่งจาก AI"
+                               "why_en":  "Developer preference and sticky operational databases support a solid moat despite nascent GAAP profitability, while Atlas AI workloads face fierce Postgres and hyperscaler competition.",
+                               "why_th":  "ความนิยมในหมู่นักพัฒนาและฐานข้อมูลหลักที่ย้ายยากสร้างคูเมืองที่ดีแม้เพิ่งเริ่มมีกำไร GAAP ขณะที่งาน AI บน Atlas ต้องเผชิญการแข่งขันรุนแรงจาก Postgres และคลาวด์ยักษ์ใหญ่"
                            },
                    "META":  {
                                 "m":  [
                                           16,
                                           14,
-                                          19,
+                                          20,
                                           18,
-                                          17
+                                          16
                                       ],
                                 "o":  [
-                                          13,
+                                          14,
                                           15,
                                           16,
-                                          11,
-                                          17
+                                          10,
+                                          16
                                       ],
-                                "why_en":  "Unrivaled three-billion-user social network effects and ~40% margins create a formidable moat, while AI ad ranking, Muse models, and wearables provide strong monetization optionality.",
-                                "why_th":  "ผลกระทบเครือข่ายจากผู้ใช้กว่าสามพันล้านคนและมาร์จิ้นราว 40% สร้างป้อมปราการที่ทรงพลัง ขณะที่ AI ยิงโฆษณา โมเดล Muse และอุปกรณ์สวมใส่เปิดโอกาสต่อยอดรายได้สูง"
+                                "why_en":  "Unmatched global social network effects and scale drive a wide moat, while AI boosts ad monetization and messaging optionality without controlling an external AI bottleneck.",
+                                "why_th":  "เอฟเฟกต์เครือข่ายโซเชียลระดับโลกและขนาดธุรกิจสร้างคูเมืองกว้าง ขณะที่ AI ช่วยเพิ่มรายได้โฆษณาและต่อยอดธุรกิจแชต แม้ไม่ได้คุมคอขวดโครงสร้างพื้นฐาน AI ภายนอก"
                             },
                    "MSFT":  {
                                 "m":  [
                                           16,
                                           19,
-                                          19,
+                                          18,
                                           19,
                                           19
                                       ],
                                 "o":  [
-                                          16,
+                                          17,
                                           17,
                                           18,
                                           14,
                                           16
                                       ],
-                                "why_en":  "Unmatched enterprise switching costs, ecosystem scale, and ~47% operating margins build a fortress moat, while Azure AI scale and paid Copilot seats drive top-tier AI gains.",
-                                "why_th":  "ต้นทุนการเปลี่ยนระบบองค์กรที่สูงมาก ระบบนิเวศขนาดมหึมา และอัตรากำไรเกือบ 47% สร้างป้อมปราการสุดแกร่ง ขณะที่ Azure AI และ Copilot แบบเสียเงินสร้างโอกาส AI ระดับแนวหน้า"
+                                "why_en":  "Entrenched enterprise switching costs, massive scale, and 47% operating margins create a world-class moat, paired with leading commercial AI monetization across Azure and Copilot.",
+                                "why_th":  "ต้นทุนการย้ายระบบองค์กรที่สูง ขนาดธุรกิจ และอัตรากำไร 47% สร้างคูเมืองระดับโลก ผสานกับการทำเงินจาก AI เชิงพาณิชย์ระดับแนวหน้าผ่าน Azure และ Copilot"
                             },
                    "NET":  {
                                "m":  [
-                                         16,
+                                         15,
                                          14,
                                          15,
-                                         15,
-                                         11
+                                         14,
+                                         9
                                      ],
                                "o":  [
-                                         10,
+                                         11,
                                          16,
-                                         15,
+                                         14,
                                          12,
                                          16
                                      ],
-                               "why_en":  "A programmable global edge network gives Cloudflare strong technical and cost advantages despite thin GAAP margins, with compelling optionality in Workers AI inference and bot governance.",
-                               "why_th":  "เครือข่าย Edge ระดับโลกที่โปรแกรมได้สร้างความได้เปรียบด้านเทคโนโลยีและต้นทุนแม้กำไร GAAP ยังบาง พร้อมโอกาสต่อยอดที่น่าสนใจใน Workers AI และการคุมบอท AI"
+                               "why_en":  "Cloudflare\u0027s global edge network builds a solid moat held back by persistent GAAP losses, while edge inference and AI bot control offer strong optionality.",
+                               "why_th":  "เครือข่ายเอดจ์ระดับโลกของ Cloudflare สร้างคูเมืองที่ดีแต่ยังถูกถ่วงด้วยผลขาดทุน GAAP ต่อเนื่อง ขณะที่การประมวลผล AI ที่เอดจ์และการคุมบอต AI เปิดโอกาสต่อยอดสูง"
                            },
                    "NOW":  {
                                "m":  [
                                          14,
                                          18,
+                                         14,
                                          15,
-                                         15,
-                                         17
-                                     ],
-                               "o":  [
-                                         10,
-                                         16,
-                                         16,
-                                         11,
                                          15
                                      ],
-                               "why_en":  "Mission-critical enterprise workflow lock-in and consistent 20%+ profitable growth anchor a wide moat, while fast-scaling Now Assist adoption leads enterprise agentic workflow monetization.",
-                               "why_th":  "การผูกขาดระบบเวิร์กโฟลว์สำคัญขององค์กรและการเติบโตอย่างมีกำไรกว่า 20% สร้างป้อมปราการแข็งแกร่ง ขณะที่ Now Assist ที่โตเร็วนำตลาดการสร้างรายได้จากเอเจนต์ AI องค์กร"
+                               "o":  [
+                                         11,
+                                         16,
+                                         16,
+                                         10,
+                                         15
+                                     ],
+                               "why_en":  "Mission-critical enterprise workflow lock-in underpins a strong moat, while $1B-plus Now Assist traction positions ServiceNow well in agentic enterprise software despite modest AI mix.",
+                               "why_th":  "การยึดติดในระบบเวิร์กโฟลว์สำคัญขององค์กรสร้างคูเมืองที่แข็งแกร่ง ขณะที่ยอดขาย Now Assist ทะลุพันล้านดอลลาร์หนุนสถานะในตลาดเอเจนต์ AI แม้สัดส่วนรายได้ AI ยังไม่สูงมาก"
                            },
                    "ORCL":  {
                                 "m":  [
@@ -6015,199 +6041,199 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                           15,
                                           18,
                                           15,
-                                          12,
+                                          13,
                                           14
                                       ],
-                                "why_en":  "Sticky mission-critical databases support durable cash flows alongside massive OCI GPU cluster growth and backlog, though hyperscaler rivalry and GPU reliance limit pure bottleneck power.",
-                                "why_th":  "ฐานข้อมูลสำคัญที่ย้ายออกยากช่วยพยุงกระแสเงินสดควบคู่กับการเติบโตมหาศาลของคลัสเตอร์ GPU บน OCI แต่การแข่งกับไฮเปอร์สเกลเลอร์และการพึ่งพาชิปภายนอกจำกัดอำนาจคอขวด"
+                                "why_en":  "Sticky enterprise databases anchor a durable moat despite leveraged capex, while a $600B-plus OCI backlog led by OpenAI fuels major AI infrastructure opportunity.",
+                                "why_th":  "ฐานข้อมูลองค์กรที่ย้ายออกยากสร้างคูเมืองที่มั่นคงแม้ภาระหนี้ลงทุนจะสูง ขณะที่งานในมือ OCI กว่า 6 แสนล้านดอลลาร์นำโดย OpenAI หนุนโอกาสโครงสร้างพื้นฐาน AI อย่างมาก"
                             },
                    "PANW":  {
                                 "m":  [
                                           15,
                                           17,
-                                          15,
-                                          16,
-                                          14
+                                          14,
+                                          17,
+                                          13
                                       ],
                                 "o":  [
                                           12,
                                           16,
                                           17,
                                           11,
-                                          14
+                                          15
                                       ],
-                                "why_en":  "Industry-leading cybersecurity scale and multi-product platformization drive high switching costs, positioning Palo Alto\u0027s Cortex and AI security suites as prime beneficiaries of expanding AI threats.",
-                                "why_th":  "ขนาดธุรกิจความปลอดภัยไซเบอร์อันดับหนึ่งและการรวมแพลตฟอร์มสร้างต้นทุนเปลี่ยนค่ายสูง ทำให้ชุด Cortex และระบบป้องกัน AI พร้อมรับประโยชน์เต็มที่จากภัยคุกคามยุค AI"
+                                "why_en":  "Industry-leading security scale and platform consolidation build a strong moat despite thinner GAAP margins, positioning Palo Alto well for AI-driven security operations.",
+                                "why_th":  "ขนาดธุรกิจความปลอดภัยไซเบอร์อันดับหนึ่งและกลยุทธ์รวมแพลตฟอร์มสร้างคูเมืองแกร่งแม้กำไร GAAP จะบางลง ทำให้ได้เปรียบในการรับกระแสระบบป้องกันภัยด้วย AI"
                             },
                    "PATH":  {
                                 "m":  [
                                           10,
                                           13,
                                           11,
-                                          11,
-                                          10
+                                          10,
+                                          9
                                       ],
                                 "o":  [
                                           11,
                                           15,
                                           9,
                                           6,
-                                          10
+                                          11
                                       ],
-                                "why_en":  "An enterprise RPA installed base and recent GAAP profitability offer a modest moat, but native LLM agents and mega-cap SaaS suites erode UiPath\u0027s competitive AI position.",
-                                "why_th":  "ฐานลูกค้า RPA องค์กรและการพลิกมีกำไร GAAP ช่วยประคองป้อมปราการระดับปานกลาง แต่เอเจนต์ LLM รุ่นใหม่และซอฟต์แวร์ยักษ์ใหญ่กำลังบั่นทอนตำแหน่งการแข่งขันด้าน AI"
+                                "why_en":  "An enterprise RPA installed base provides moderate switching costs, but native LLM agents and hyperscaler platforms erode UiPath\u0027s moat and agentic AI standing.",
+                                "why_th":  "ฐานลูกค้า RPA เดิมในองค์กรสร้างต้นทุนการย้ายระบบได้ปานกลาง แต่เอเจนต์ LLM และแพลตฟอร์มของคลาวด์ยักษ์ใหญ่บั่นทอนคูเมืองและความสามารถในการแข่งขันด้าน AI ของ UiPath"
                             },
                    "PLTR":  {
                                 "m":  [
                                           16,
                                           18,
                                           12,
-                                          12,
-                                          13
+                                          14,
+                                          14
                                       ],
                                 "o":  [
                                           19,
                                           18,
-                                          17,
-                                          13,
+                                          18,
+                                          14,
                                           16
                                       ],
-                                "why_en":  "Deeply embedded Ontology deployments and soaring ~40% GAAP margins strengthen a growing moat, while hyper-growth commercial and defense AIP demand delivers elite pure-play AI opportunity.",
-                                "why_th":  "ระบบ Ontology ที่ฝังลึกในองค์กรและอัตรากำไร GAAP ราว 40% เสริมป้อมปราการให้แข็งแกร่งขึ้น ขณะที่ความต้องการ AIP ทั้งภาคธุรกิจและกลาโหมสร้างโอกาส AI แท้ระดับแนวหน้า"
+                                "why_en":  "Deeply embedded Ontology deployments and surging 45% margins build a strong moat, while explosive commercial and defense AIP adoption drives premier pure-play AI opportunity.",
+                                "why_th":  "ระบบ Ontology ที่ฝังลึกในองค์กรพร้อมอัตรากำไรที่พุ่งแตะ 45% สร้างคูเมืองที่แกร่ง ขณะที่การใช้งาน AIP ที่เติบโตก้าวกระโดดทั้งภาคเอกชนและกลาโหมสร้างโอกาส AI แถวหน้า"
                             },
                    "RDDT":  {
                                 "m":  [
                                           10,
+                                          13,
+                                          17,
                                           12,
-                                          16,
-                                          12,
-                                          12
+                                          11
                                       ],
                                 "o":  [
                                           12,
                                           15,
                                           15,
-                                          13,
+                                          14,
                                           14
                                       ],
-                                "why_en":  "Irreplaceable human community discussions and rapidly expanding ~30% margins underpin a distinct data moat, creating valuable high-margin AI data licensing and search monetization upside.",
-                                "why_th":  "ชุมชนบทสนทนาจากมนุษย์ที่หาทดแทนได้ยากและอัตรากำไรที่พุ่งแตะ 30% สร้างป้อมปราการด้านข้อมูลที่โดดเด่น พร้อมโอกาสทำกำไรสูงจากการขายสิทธิ์ข้อมูล AI และการค้นหา"
+                                "why_en":  "Unique human community networks and newly strong margins form a real moat, while scarce conversation data licensing and AI-boosted ads create solid AI opportunity.",
+                                "why_th":  "เครือข่ายชุมชนมนุษย์ที่มีเอกลักษณ์และอัตรากำไรที่เพิ่งแข็งแกร่งสร้างคูเมืองที่แท้จริง ขณะที่การขายสิทธิ์ข้อมูลสนทนาที่หายากและโฆษณาที่ขับเคลื่อนด้วย AI หนุนโอกาสเติบโตได้ดี"
                             },
                    "RXRX":  {
                                 "m":  [
-                                          12,
+                                          11,
                                           6,
-                                          5,
                                           7,
-                                          2
+                                          6,
+                                          3
                                       ],
                                 "o":  [
-                                          13,
-                                          15,
+                                          10,
+                                          16,
                                           9,
                                           6,
                                           13
                                       ],
-                                "why_en":  "Automated phenomics wet labs build an intriguing biological dataset, but heavy cash burn, minimal revenue, and unproven clinical results leave its moat weak and AI upside binary.",
-                                "why_th":  "ห้องแล็บอัตโนมัติสร้างคลังข้อมูลชีวภาพที่น่าสนใจ แต่การเผาผลาญเงินสดสูง รายได้น้อย และผลคลินิกที่ยังไม่พิสูจน์ทำให้ป้อมปราการอ่อนแอและโอกาส AI มีความเสี่ยงสูงแบบชี้ขาด"
+                                "why_en":  "Automated biology labs offer intriguing tech, but clinically unproven drugs and heavy cash burn yield a weak moat and speculative, high-risk AI opportunity.",
+                                "why_th":  "ห้องแล็บชีววิทยาอัตโนมัติมีเทคโนโลยีที่น่าสนใจ แต่ยาที่ยังไม่ผ่านการพิสูจน์ทางคลินิกและการเผาเงินหนักทำให้คูเมืองอ่อนแอและโอกาสจาก AI ยังมีความเสี่ยงสูง"
                             },
                    "SNOW":  {
                                 "m":  [
                                           14,
-                                          15,
+                                          16,
                                           14,
-                                          13,
-                                          11
+                                          14,
+                                          9
                                       ],
                                 "o":  [
-                                          12,
+                                          13,
                                           17,
                                           14,
-                                          11,
-                                          14
+                                          10,
+                                          15
                                       ],
-                                "why_en":  "Enterprise data gravity and accelerating Cortex AI consumption support a solid platform moat, though fierce Databricks and hyperscaler rivalry plus GAAP losses restrain overall scores.",
-                                "why_th":  "แรงดึงดูดข้อมูลองค์กรและการใช้งาน Cortex AI ที่เร่งตัวช่วยเสริมป้อมปราการแพลตฟอร์ม แต่การแข่งขันดุเดือดกับ Databricks และคลาวด์ยักษ์ใหญ่รวมถึงขาดทุน GAAP ยังกดดันคะแนน"
+                                "why_en":  "Enterprise data gravity underpins a solid moat despite persistent GAAP losses, while Cortex AI and AI-driven data consumption re-accelerate growth amid fierce Databricks competition.",
+                                "why_th":  "แรงดึงดูดของข้อมูลองค์กรสร้างคูเมืองที่ดีแม้ยังขาดทุน GAAP ต่อเนื่อง ขณะที่ Cortex AI และการใช้ข้อมูลเพื่อ AI ช่วยเร่งการเติบโตท่ามกลางการแข่งขันดุเดือดกับ Databricks"
                             },
                    "SOUN":  {
                                 "m":  [
-                                          10,
                                           9,
-                                          6,
+                                          8,
+                                          7,
                                           6,
                                           4
                                       ],
                                 "o":  [
-                                          14,
-                                          14,
+                                          13,
+                                          15,
                                           8,
-                                          4,
-                                          10
+                                          5,
+                                          11
                                       ],
-                                "why_en":  "Pure-play voice AI exposure offers niche vertical traction, but persistent losses, tiny scale, and rapid commoditization by frontier multimodal voice models leave a weak moat.",
-                                "why_th":  "การโฟกัส Voice AI โดยตรงช่วยให้มีลูกค้าเฉพาะกลุ่ม แต่การขาดทุนต่อเนื่อง ขนาดธุรกิจเล็ก และการถูกตีตลาดโดยโมเดลเสียงมัลติโมดอลชั้นนำทำให้ป้อมปราการอ่อนแอมาก"
+                                "why_en":  "Small scale, persistent losses, and commoditizing voice AI leave a weak moat, while frontier multimodal models from Big Tech heavily cap its AI opportunity.",
+                                "why_th":  "ขนาดธุรกิจที่เล็ก การขาดทุนต่อเนื่อง และเทคโนโลยีเสียง AI ที่หาทดแทนได้ง่ายทำให้คูเมืองอ่อนแอ ขณะที่โมเดลหลายรูปแบบจากบิ๊กเทคจำกัดโอกาสเติบโตด้าน AI อย่างมาก"
                             },
                    "SYM":  {
                                "m":  [
                                          14,
-                                         15,
-                                         8,
-                                         11,
-                                         9
+                                         16,
+                                         9,
+                                         12,
+                                         8
                                      ],
                                "o":  [
-                                         13,
+                                         14,
                                          15,
-                                         13,
+                                         14,
                                          9,
                                          13
                                      ],
-                               "why_en":  "Sticky AI warehouse robotics and a FY2026 swing to GAAP profitability strengthen Symbotic\u0027s moat, though extreme Walmart customer concentration limits pricing power and durability.",
-                               "why_th":  "หุ่นยนต์คลังสินค้า AI ที่เปลี่ยนระบบยากและการพลิกมีกำไร GAAP ในปีงบ 2026 ช่วยเสริมป้อมปราการ แต่การพึ่งพาลูกค้ารายใหญ่อย่าง Walmart สูงเกินไปจำกัดอำนาจตั้งราคาและความทนทาน"
+                               "why_en":  "Sticky AI warehouse robotics build a real moat tempered by Walmart concentration and thin margins, while a $22B-plus backlog supports solid multi-year AI opportunity.",
+                               "why_th":  "หุ่นยนต์คลังสินค้า AI ที่เปลี่ยนระบบยากสร้างคูเมืองได้จริงแต่ถูกจำกัดด้วยการพึ่งพา Walmart และอัตรากำไรที่บาง ขณะที่แบ็กล็อกกว่า 2.2 หมื่นล้านดอลลาร์หนุนโอกาสระยะกลางได้ดี"
                            },
                    "TEM":  {
                                "m":  [
                                          13,
-                                         12,
                                          13,
+                                         14,
                                          11,
-                                         8
+                                         7
                                      ],
                                "o":  [
-                                         13,
+                                         12,
                                          16,
+                                         14,
                                          13,
-                                         11,
-                                         14
+                                         15
                                      ],
-                               "why_en":  "A scarce multimodal oncology clinical-genomic library fuels strong pharma data-licensing growth, yet ongoing GAAP losses and diagnostic competition keep its developing moat moderate.",
-                               "why_th":  "คลังข้อมูลจีโนมและคลินิกมะเร็งที่หายากหนุนการเติบโตของสัญญาขายข้อมูลให้บริษัทยา แต่การขาดทุน GAAP และการแข่งขันด้านการตรวจวินิจฉัยยังจำกัดความแข็งแกร่งของป้อมปราการ"
+                               "why_en":  "A growing multimodal clinical-genomic library builds an emerging moat despite GAAP losses, creating strong precision-oncology AI data licensing and diagnostics opportunity.",
+                               "why_th":  "คลังข้อมูลคลินิกและจีโนมิกส์ที่ขยายตัวต่อเนื่องสร้างคูเมืองที่กำลังก่อตัวแม้ยังขาดทุน GAAP เปิดโอกาสที่แข็งแกร่งในการขายสิทธิ์ข้อมูล AI และตรวจวินิจฉัยมะเร็งแม่นยำ"
                            },
                    "TSLA":  {
                                 "m":  [
-                                          16,
+                                          15,
                                           11,
                                           13,
                                           16,
-                                          11
+                                          9
                                       ],
                                 "o":  [
                                           9,
                                           18,
-                                          14,
-                                          11,
-                                          18
+                                          13,
+                                          10,
+                                          19
                                       ],
-                                "why_en":  "EV manufacturing scale and fleet driving data create real advantages offset by compressed ~3–5% auto margins, while robotaxis and Optimus provide huge yet execution-heavy AI optionality.",
-                                "why_th":  "ขนาดการผลิตรถอีวีและข้อมูลขับขี่จากฝูงรถสร้างความได้เปรียบแต่ถูกหักล้างด้วยอัตรากำไรรถยนต์ที่หดเหลือ 3–5% ขณะที่โรโบแท็กซี่และหุ่นยนต์ Optimus ให้โอกาสต่อยอด AI มหาศาลแต่เสี่ยงสูง"
+                                "why_en":  "EV scale and fleet data provide a moderate moat eroded by shrinking auto margins, while Robotaxi and Optimus offer vast optionality despite minimal current AI revenue.",
+                                "why_th":  "ขนาดการผลิต EV และข้อมูลฝูงรถสร้างคูเมืองระดับปานกลางที่ถูกกัดกร่อนจากอัตรากำไรรถยนต์ที่หดตัว ขณะที่ Robotaxi และ Optimus มีโอกาสต่อยอดมหาศาลแม้รายได้ AI ปัจจุบันยังน้อยมาก"
                             },
                    "ZS":  {
                               "m":  [
                                         14,
-                                        15,
+                                        16,
                                         13,
                                         13,
-                                        11
+                                        10
                                     ],
                               "o":  [
                                         11,
@@ -6216,8 +6242,8 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                         10,
                                         13
                                     ],
-                              "why_en":  "Inline zero-trust cloud scale creates sticky enterprise security deployments despite persistent GAAP losses, supporting solid AI-access governance growth amid intense SASE competition.",
-                              "why_th":  "เครือข่าย Zero Trust บนคลาวด์สร้างความเหนียวแน่นในองค์กรแม้ยังขาดทุน GAAP ต่อเนื่อง ช่วยหนุนการเติบโตด้านการควบคุมการเข้าถึงแอป AI ท่ามกลางการแข่งขัน SASE ที่รุนแรง"
+                              "why_en":  "Sticky zero-trust cloud routing builds a solid moat despite slight GAAP losses, while securing enterprise AI traffic offers steady growth amid strong SASE rivals.",
+                              "why_th":  "ระบบเครือข่าย Zero Trust บนคลาวด์ที่ย้ายออกยากสร้างคูเมืองที่ดีแม้ยังขาดทุน GAAP เล็กน้อย ขณะที่การควบคุมการรับส่งข้อมูล AI ขององค์กรหนุนการเติบโตท่ามกลางคู่แข่ง SASE ที่แกร่ง"
                           }
                }
 },
@@ -6834,284 +6860,286 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
     "model":  "gpt-6.2-sol",
     "effort":  "high",
     "account":  "Codex (ChatGPT)",
-    "generatedAt":  "2026-12-11T05:48:27Z",
+    "generatedAt":  "2026-12-19T13:27:07Z",
     "costUsd":  null,
+    "durationSec":  137,
+    "tokens":  28493,
     "stocks":  {
                    "AAPL":  {
                                 "m":  [
-                                          18,
-                                          18,
+                                          17,
+                                          19,
                                           19,
                                           19,
                                           19
                                       ],
                                 "o":  [
-                                          3,
-                                          14,
-                                          12,
-                                          9,
-                                          15
+                                          4,
+                                          15,
+                                          13,
+                                          11,
+                                          16
                                       ],
-                                "why_en":  "With live verification unavailable and financial histories omitted, Apple’s integrated devices and services support durable returns and broad on-device AI distribution, with limited direct AI revenue.",
-                                "why_th":  "เมื่อไม่สามารถตรวจสอบข้อมูลล่าสุดและไม่มีตัวเลขการเงินย้อนหลังประกอบ ระบบนิเวศที่เชื่อมอุปกรณ์กับบริการของ Apple ยังช่วยรักษาผลตอบแทนระยะยาวและกระจาย AI บนอุปกรณ์ได้กว้าง โดยมีรายได้จาก AI โดยตรงจำกัด"
+                                "why_en":  "Tightly integrated devices and services make switching costly, while Apple\u0027s installed base gives it a route to distribute AI features that generate little direct revenue today.",
+                                "why_th":  "อุปกรณ์และบริการที่ทำงานร่วมกันทำให้ผู้ใช้ย้ายค่ายได้ยาก ขณะที่ฐานผู้ใช้ขนาดใหญ่ช่วยให้ Apple กระจายฟีเจอร์ AI ได้กว้าง แม้ปัจจุบันฟีเจอร์เหล่านี้ยังสร้างรายได้โดยตรงน้อย"
                             },
                    "ADBE":  {
                                 "m":  [
                                           16,
-                                          17,
-                                          15,
+                                          18,
                                           16,
-                                          18
+                                          15,
+                                          17
                                       ],
                                 "o":  [
-                                          7,
-                                          15,
-                                          14,
                                           8,
-                                          14
+                                          17,
+                                          16,
+                                          10,
+                                          15
                                       ],
-                                "why_en":  "Industry-standard formats and ingrained creative workflows protect subscriptions and give Firefly a distribution advantage in a crowded generative media market.",
-                                "why_th":  "ฟอร์แมตมาตรฐานและขั้นตอนทำงานที่ฝังอยู่ในวงการสร้างสรรค์ช่วยรักษาฐานสมาชิกและทำให้ Firefly เข้าถึงลูกค้าได้ง่ายในตลาด AI สร้างสื่อที่มีคู่แข่งมาก"
+                                "why_en":  "Industry-standard tools and formats anchor professional workflows, giving Firefly an established customer base in a fast-growing market with credible alternatives.",
+                                "why_th":  "เครื่องมือและรูปแบบไฟล์ที่เป็นมาตรฐานฝังอยู่ในกระบวนการทำงานของมืออาชีพ ทำให้ Firefly มีฐานลูกค้าพร้อมในตลาดที่โตเร็วและมีคู่แข่งที่เป็นทางเลือกจริง"
                             },
                    "AI":  {
                               "m":  [
-                                        9,
+                                        10,
                                         11,
+                                        7,
                                         6,
-                                        6,
-                                        2
+                                        1
                                     ],
                               "o":  [
                                         19,
                                         17,
                                         8,
-                                        5,
-                                        10
+                                        4,
+                                        11
                                     ],
-                              "why_en":  "Industry-specific deployments create some switching costs, and C3.ai is highly exposed to enterprise AI demand with limited competitive scale and weak historical profitability.",
-                              "why_th":  "การติดตั้งซอฟต์แวร์เฉพาะอุตสาหกรรมทำให้ลูกค้าย้ายระบบได้ยากขึ้นบ้าง และ C3.ai ได้อานิสงส์โดยตรงจากความต้องการ AI องค์กร โดยยังมีขนาดจำกัดเมื่อเทียบกับคู่แข่งและประวัติการทำกำไรที่อ่อนแอ"
+                              "why_en":  "Industry-specific deployments provide some customer stickiness, but persistent losses and shrinking sales temper the upside of near-total exposure to enterprise AI demand.",
+                              "why_th":  "ระบบเฉพาะอุตสาหกรรมช่วยรักษาลูกค้าได้บ้าง แต่การขาดทุนต่อเนื่องและยอดขายที่หดตัวจำกัดโอกาสเติบโต แม้รายได้แทบทั้งหมดจะมาจากความต้องการ AI ขององค์กร"
                           },
                    "AMZN":  {
                                 "m":  [
-                                          17,
-                                          16,
+                                          18,
+                                          18,
                                           19,
                                           20,
                                           15
                                       ],
                                 "o":  [
-                                          11,
+                                          13,
                                           19,
                                           19,
                                           17,
                                           18
                                       ],
-                                "why_en":  "Amazon’s retail and cloud ecosystems reinforce its scale advantage, and AWS can capture growing AI infrastructure demand through Trainium and Bedrock.",
-                                "why_th":  "ระบบนิเวศค้าปลีกและคลาวด์ช่วยเสริมความได้เปรียบด้านขนาดของ Amazon และ AWS มีโอกาสรับความต้องการโครงสร้างพื้นฐาน AI ที่เพิ่มขึ้นผ่าน Trainium และ Bedrock"
+                                "why_en":  "AWS scale and ecosystem make workloads hard to move, while Bedrock and custom chips position Amazon to capture growing AI training and inference demand.",
+                                "why_th":  "ขนาดและระบบนิเวศของ AWS ทำให้การย้ายระบบทำได้ยาก ขณะที่ Bedrock และชิปที่ออกแบบเองช่วยให้ Amazon รับประโยชน์จากความต้องการฝึกและรันโมเดล AI ที่เพิ่มขึ้น"
                             },
                    "APP":  {
                                "m":  [
                                          15,
-                                         11,
-                                         15,
+                                         12,
                                          16,
-                                         13
+                                         16,
+                                         12
                                      ],
                                "o":  [
-                                         17,
+                                         18,
                                          14,
                                          16,
-                                         10,
-                                         14
+                                         12,
+                                         16
                                      ],
-                               "why_en":  "Mobile-ad transaction data improves Axon’s optimization at scale, making AI central to ad performance and supporting expansion into web advertising.",
-                               "why_th":  "ข้อมูลธุรกรรมโฆษณามือถือจำนวนมากช่วยให้ Axon ปรับการแสดงโฆษณาได้ดีขึ้น ทำให้ AI เป็นหัวใจของประสิทธิภาพโฆษณาและช่วยต่อยอดสู่โฆษณาบนเว็บ"
+                               "why_en":  "Axon improves with conversion data from a large ad marketplace, and its success in mobile gaming gives AppLovin a path into broader e-commerce advertising.",
+                               "why_th":  "Axon เรียนรู้จากข้อมูลผลลัพธ์ของโฆษณาในตลาดขนาดใหญ่ และความสำเร็จในเกมมือถือเปิดทางให้ AppLovin ขยายสู่โฆษณาอีคอมเมิร์ซในวงกว้าง"
                            },
                    "AXON":  {
                                 "m":  [
                                           15,
-                                          18,
+                                          17,
                                           13,
                                           14,
-                                          12
+                                          8
                                       ],
                                 "o":  [
                                           6,
-                                          13,
-                                          15,
-                                          10,
-                                          13
+                                          14,
+                                          16,
+                                          9,
+                                          14
                                       ],
-                                "why_en":  "Integrated cameras and evidence management embed Axon in agency workflows and provide a direct sales channel for AI reporting and video search.",
-                                "why_th":  "กล้องและระบบจัดการหลักฐานที่เชื่อมกันทำให้ Axon ฝังอยู่ในขั้นตอนทำงานของหน่วยงาน และเป็นช่องทางขายเครื่องมือ AI สำหรับเขียนรายงานและค้นหาวิดีโอให้ลูกค้าเดิม"
+                                "why_en":  "Integrated devices and evidence workflows make switching costly for agencies, giving Axon an installed base for AI report writing and video search while direct monetization remains early.",
+                                "why_th":  "อุปกรณ์ที่เชื่อมกับระบบจัดการหลักฐานทำให้หน่วยงานเปลี่ยนผู้ให้บริการได้ยาก Axon จึงมีฐานลูกค้าสำหรับ AI ช่วยเขียนรายงานและค้นหาวิดีโอ โดยการสร้างรายได้โดยตรงยังอยู่ช่วงเริ่มต้น"
                             },
                    "CRM":  {
                                "m":  [
-                                         14,
+                                         13,
                                          18,
-                                         17,
-                                         17,
-                                         15
+                                         16,
+                                         16,
+                                         13
                                      ],
                                "o":  [
                                          6,
                                          17,
-                                         15,
-                                         11,
+                                         16,
+                                         10,
                                          16
                                      ],
-                               "why_en":  "Deeply customized CRM workflows make migration expensive and give Agentforce access to established customers and their data, with AI monetization still early.",
-                               "why_th":  "ระบบ CRM ที่ปรับแต่งไว้มากทำให้การย้ายระบบมีต้นทุนสูง และเปิดให้ Agentforce เข้าถึงลูกค้าเดิมและข้อมูลของลูกค้า โดยการสร้างรายได้จาก AI ยังอยู่ในช่วงต้น"
+                               "why_en":  "Embedded CRM data and workflows make switching costly, giving Agentforce a strong route to enterprise customers while AI revenue remains a small share.",
+                               "why_th":  "ข้อมูลและขั้นตอนทำงานที่ฝังอยู่ใน CRM ทำให้การย้ายระบบมีต้นทุนสูง และช่วยให้ Agentforce เข้าถึงลูกค้าองค์กรได้ง่าย แม้รายได้จาก AI ยังมีสัดส่วนเล็ก"
                            },
                    "CRWD":  {
                                 "m":  [
                                           16,
-                                          17,
-                                          14,
                                           15,
-                                          10
+                                          15,
+                                          15,
+                                          7
                                       ],
                                 "o":  [
-                                          8,
+                                          7,
                                           16,
                                           16,
                                           11,
                                           15
                                       ],
-                                "why_en":  "Falcon’s embedded security agent and broad threat telemetry support retention and give CrowdStrike an advantage in selling AI-assisted detection and response.",
-                                "why_th":  "เอเจนต์ Falcon ที่ฝังอยู่ในระบบลูกค้าและข้อมูลภัยคุกคามที่ครอบคลุมช่วยรักษาฐานลูกค้า และทำให้ CrowdStrike ได้เปรียบในการขายระบบตรวจจับและรับมือภัยคุกคามที่ใช้ AI"
+                                "why_en":  "Falcon\u0027s single-agent deployment and threat telemetry reinforce retention and support AI security expansion, while operating profits and direct AI revenue remain limited.",
+                                "why_th":  "Falcon ใช้ซอฟต์แวร์เอเจนต์ตัวเดียวและมีข้อมูลภัยคุกคามจำนวนมาก จึงช่วยรักษาลูกค้าและต่อยอดบริการความปลอดภัยด้วย AI ขณะที่กำไรจากการดำเนินงานและรายได้จาก AI โดยตรงยังจำกัด"
                             },
                    "DDOG":  {
                                 "m":  [
                                           14,
                                           15,
-                                          12,
+                                          13,
                                           14,
-                                          11
+                                          8
                                       ],
                                 "o":  [
                                           10,
+                                          17,
                                           16,
-                                          14,
-                                          9,
+                                          10,
                                           14
                                       ],
-                                "why_en":  "Datadog’s integrations and shared dashboards embed it in engineering workflows, and AI-native customers create demand for monitoring models and applications.",
-                                "why_th":  "การเชื่อมต่อกับเครื่องมือจำนวนมากและแดชบอร์ดที่ใช้ร่วมกันทำให้ Datadog ฝังอยู่ในงานของทีมวิศวกรรม ขณะที่ลูกค้าที่สร้างธุรกิจบน AI เพิ่มความต้องการติดตามโมเดลและแอปพลิเคชัน"
+                                "why_en":  "Unified telemetry and integrations embed Datadog in incident response, while rising AI workloads expand monitoring demand beyond its existing AI-native customers.",
+                                "why_th":  "การรวมข้อมูลติดตามระบบและการเชื่อมต่อกับเครื่องมืออื่นทำให้ Datadog ฝังอยู่ในงานรับมือเหตุขัดข้อง ขณะที่งานประมวลผล AI ที่เพิ่มขึ้นขยายความต้องการติดตามระบบไปไกลกว่าฐานลูกค้าที่ทำธุรกิจ AI โดยตรง"
                             },
                    "DOCN":  {
                                 "m":  [
                                           9,
                                           10,
+                                          10,
                                           8,
-                                          9,
-                                          10
+                                          9
                                       ],
                                 "o":  [
-                                          10,
-                                          17,
+                                          11,
+                                          18,
                                           8,
                                           6,
-                                          11
+                                          12
                                       ],
-                                "why_en":  "DigitalOcean’s simple developer cloud supports niche retention, and GPU hosting and inference offer growth in a market where it has limited scale.",
-                                "why_th":  "คลาวด์ที่ใช้ง่ายช่วยให้ DigitalOcean รักษาฐานนักพัฒนาเฉพาะกลุ่ม ส่วนบริการเช่า GPU และรันโมเดล AI มีโอกาสเติบโตในตลาดที่บริษัทยังมีขนาดจำกัด"
+                                "why_en":  "An easy-to-use cloud appeals to smaller developers, and GPU hosting and inference offer growth in a market where DigitalOcean has limited scale and pricing power.",
+                                "why_th":  "คลาวด์ที่ใช้งานง่ายดึงดูดนักพัฒนารายเล็ก และบริการเช่า GPU กับการรันโมเดล AI มีโอกาสโตในตลาดที่ DigitalOcean ยังมีขนาดและอำนาจกำหนดราคาจำกัด"
                             },
                    "DUOL":  {
                                 "m":  [
                                           11,
-                                          8,
+                                          9,
                                           11,
                                           14,
                                           9
                                       ],
                                 "o":  [
                                           8,
-                                          13,
-                                          13,
-                                          5,
-                                          12
+                                          15,
+                                          16,
+                                          7,
+                                          15
                                       ],
-                                "why_en":  "Duolingo’s brand and daily learning habits support retention, while AI conversation practice gives subscribers a reason to upgrade to Max.",
-                                "why_th":  "แบรนด์และพฤติกรรมการเรียนทุกวันช่วยให้ Duolingo รักษาผู้ใช้ไว้ได้ ขณะที่การฝึกสนทนากับ AI เพิ่มเหตุผลให้สมาชิกอัปเกรดเป็น Max"
+                                "why_en":  "A recognizable brand and habit-forming lessons support retention, while AI conversation practice gives Duolingo a credible way to sell higher-priced subscriptions.",
+                                "why_th":  "แบรนด์ที่คนรู้จักและบทเรียนที่ทำให้ผู้เรียนกลับมาใช้เป็นประจำช่วยรักษาฐานผู้ใช้ ส่วนการฝึกสนทนาด้วย AI เปิดทางให้ Duolingo ขายแพ็กเกจที่ราคาสูงขึ้น"
                             },
                    "FTNT":  {
                                 "m":  [
-                                          17,
-                                          15,
-                                          11,
                                           16,
-                                          17
+                                          15,
+                                          12,
+                                          16,
+                                          16
                                       ],
                                 "o":  [
-                                          6,
+                                          5,
                                           14,
                                           13,
-                                          9,
+                                          8,
                                           12
                                       ],
-                                "why_en":  "Fortinet’s custom chips deliver durable price-performance advantages, and AI offers incremental demand for security automation and protection of AI workloads.",
-                                "why_th":  "ชิปที่ Fortinet ออกแบบเองช่วยให้ได้เปรียบระยะยาวด้านประสิทธิภาพต่อราคา และ AI เพิ่มความต้องการระบบรักษาความปลอดภัยอัตโนมัติและการป้องกันงานที่รันบน AI"
+                                "why_en":  "Custom security chips sustain a proven price-performance advantage, while AI mainly extends Fortinet\u0027s security products and benefits from rising traffic.",
+                                "why_th":  "ชิปความปลอดภัยที่ออกแบบเองช่วยให้ Fortinet รักษาความได้เปรียบด้านประสิทธิภาพต่อราคา ส่วนโอกาสจาก AI ส่วนใหญ่มาจากการเพิ่มความสามารถให้ผลิตภัณฑ์เดิมและปริมาณข้อมูลบนเครือข่ายที่สูงขึ้น"
                             },
                    "GOOGL":  {
                                  "m":  [
-                                           19,
-                                           14,
-                                           19,
+                                           20,
+                                           13,
+                                           20,
                                            20,
                                            19
                                        ],
                                  "o":  [
-                                           12,
+                                           14,
                                            19,
                                            19,
-                                           17,
+                                           18,
                                            19
                                        ],
-                                 "why_en":  "Search and YouTube generate durable platform economics, and TPUs, Gemini and Google Cloud give Alphabet multiple ways to monetize AI at scale.",
-                                 "why_th":  "Search และ YouTube สร้างผลตอบแทนจากแพลตฟอร์มได้ต่อเนื่อง ขณะที่ TPU, Gemini และ Google Cloud เปิดหลายช่องทางให้ Alphabet สร้างรายได้จาก AI ในวงกว้าง"
+                                 "why_en":  "Search and YouTube sustain a scaled advertising ecosystem, while Gemini, TPUs and Google Cloud give Alphabet several routes to monetize growing AI demand.",
+                                 "why_th":  "Search และ YouTube ทำให้ Alphabet มีระบบนิเวศโฆษณาขนาดใหญ่ ขณะที่ Gemini, TPU และ Google Cloud เปิดหลายช่องทางให้สร้างรายได้จากความต้องการ AI ที่เพิ่มขึ้น"
                              },
                    "IBM":  {
                                "m":  [
-                                         16,
-                                         19,
+                                         15,
+                                         18,
                                          14,
                                          15,
-                                         14
+                                         13
                                      ],
                                "o":  [
                                          7,
                                          15,
-                                         11,
+                                         12,
                                          8,
                                          13
                                      ],
-                               "why_en":  "Mainframe migration costs and Red Hat’s ecosystem support retention, and watsonx and consulting offer measured AI upside in regulated hybrid environments.",
-                               "why_th":  "ต้นทุนย้ายออกจากเมนเฟรมและระบบนิเวศของ Red Hat ช่วยรักษาฐานลูกค้า ส่วน watsonx และบริการที่ปรึกษามีโอกาสเติบโตจากการใช้ AI ในระบบไฮบริดขององค์กรที่อยู่ภายใต้ข้อกำกับ"
+                               "why_en":  "Mission-critical mainframes and Red Hat deepen enterprise ties, giving IBM an opening to sell AI governance and deployment across hybrid environments.",
+                               "why_th":  "เมนเฟรมสำหรับงานสำคัญและ Red Hat ช่วยให้ IBM ผูกพันกับลูกค้าองค์กร และเปิดทางให้ขายเครื่องมือกำกับดูแลและติดตั้งระบบ AI ในสภาพแวดล้อมแบบไฮบริด"
                            },
                    "INTU":  {
                                 "m":  [
-                                          14,
+                                          13,
                                           17,
                                           15,
-                                          16,
-                                          17
+                                          15,
+                                          16
                                       ],
                                 "o":  [
                                           4,
-                                          14,
-                                          14,
-                                          10,
-                                          14
+                                          15,
+                                          15,
+                                          9,
+                                          15
                                       ],
-                                "why_en":  "Tax records, accounting workflows and accountant relationships sustain retention, and AI bookkeeping and tax agents offer cross-selling opportunities with limited direct AI revenue today.",
-                                "why_th":  "ประวัติภาษี ขั้นตอนทำงานบัญชี และความสัมพันธ์กับนักบัญชีช่วยรักษาลูกค้า ส่วนเอเจนต์ AI สำหรับงานบัญชีและภาษีเปิดโอกาสขายบริการเพิ่ม โดยปัจจุบันรายได้จาก AI โดยตรงยังจำกัด"
+                                "why_en":  "Accounting records, tax histories and accountant relationships raise switching costs, giving Intuit a base to sell AI agents for bookkeeping and tax.",
+                                "why_th":  "ข้อมูลบัญชี ประวัติภาษี และเครือข่ายนักบัญชีทำให้การย้ายระบบมีต้นทุนสูง และเป็นฐานให้ Intuit ขายเอเจนต์ AI สำหรับงานบัญชีและภาษี"
                             },
                    "ISRG":  {
                                 "m":  [
-                                          18,
+                                          17,
                                           19,
-                                          16,
+                                          15,
                                           17,
                                           18
                                       ],
@@ -7120,100 +7148,100 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                           12,
                                           11,
                                           8,
-                                          12
+                                          13
                                       ],
-                                "why_en":  "Surgeon training and recurring instrument purchases reinforce da Vinci’s installed base, and surgical AI offers early opportunities in workflow assistance and analytics.",
-                                "why_th":  "การฝึกศัลยแพทย์และการซื้อเครื่องมือซ้ำช่วยเสริมความแข็งแกร่งของฐานเครื่อง da Vinci ส่วน AI สำหรับงานผ่าตัดเริ่มเปิดโอกาสด้านการช่วยงานและการวิเคราะห์ข้อมูล"
+                                "why_en":  "Surgeon training and recurring instrument use reinforce da Vinci\u0027s installed base, which creates a distribution channel for early AI-assisted surgery tools.",
+                                "why_th":  "การฝึกศัลยแพทย์และการใช้เครื่องมือในแต่ละหัตถการช่วยให้ลูกค้าใช้ระบบ da Vinci ต่อเนื่อง ฐานติดตั้งนี้จึงเป็นช่องทางนำเครื่องมือ AI ช่วยงานผ่าตัดระยะเริ่มต้นไปสู่ผู้ใช้"
                             },
                    "MDB":  {
                                "m":  [
                                          13,
                                          15,
-                                         13,
+                                         14,
                                          12,
-                                         6
+                                         5
                                      ],
                                "o":  [
                                          7,
-                                         16,
-                                         12,
-                                         8,
-                                         13
+                                         17,
+                                         13,
+                                         7,
+                                         14
                                      ],
-                               "why_en":  "Application dependencies and developer familiarity make MongoDB sticky, and Atlas vector search can capture AI workloads in a market with many database substitutes.",
-                               "why_th":  "แอปพลิเคชันที่พึ่งพา MongoDB และความคุ้นเคยของนักพัฒนาช่วยรักษาฐานลูกค้า ส่วนการค้นหาเวกเตอร์ใน Atlas มีโอกาสรองรับงาน AI ในตลาดที่มีฐานข้อมูลทางเลือกหลายราย"
+                               "why_en":  "Applications built around MongoDB\u0027s document model are costly to migrate, and integrated vector search can capture AI workloads in a crowded database market.",
+                               "why_th":  "แอปที่สร้างบนฐานข้อมูลแบบเอกสารของ MongoDB มีต้นทุนย้ายระบบสูง และการค้นหาแบบเวกเตอร์ในตัวช่วยดึงงาน AI เข้ามาในตลาดฐานข้อมูลที่มีคู่แข่งมาก"
                            },
                    "META":  {
                                 "m":  [
-                                          17,
-                                          12,
+                                          18,
+                                          13,
                                           20,
                                           19,
                                           18
                                       ],
                                 "o":  [
-                                          9,
+                                          12,
                                           16,
-                                          16,
-                                          10,
+                                          18,
+                                          13,
                                           17
                                       ],
-                                "why_en":  "Meta’s social networks aggregate users and advertisers at exceptional scale, giving it room to improve ad yields and distribute AI assistants and business messaging tools.",
-                                "why_th":  "เครือข่ายสังคมของ Meta รวมผู้ใช้และผู้ลงโฆษณาไว้ในระดับที่หาได้ยาก จึงมีโอกาสเพิ่มรายได้จากโฆษณาและกระจายผู้ช่วย AI กับเครื่องมือแชตสำหรับธุรกิจได้กว้าง"
+                                "why_en":  "Social network effects and advertiser scale underpin Meta\u0027s returns, while AI improves ad performance and creates openings in messaging and consumer assistants.",
+                                "why_th":  "ผลของเครือข่ายสังคมและฐานผู้ลงโฆษณาขนาดใหญ่หนุนผลตอบแทนของ Meta ขณะที่ AI ช่วยเพิ่มประสิทธิภาพโฆษณาและเปิดโอกาสในบริการส่งข้อความและผู้ช่วยสำหรับผู้บริโภค"
                             },
                    "MSFT":  {
                                 "m":  [
-                                          18,
+                                          19,
                                           20,
                                           19,
                                           20,
-                                          19
+                                          20
                                       ],
                                 "o":  [
-                                          14,
+                                          15,
                                           19,
                                           19,
                                           18,
                                           19
                                       ],
-                                "why_en":  "Deep enterprise dependencies and partner networks sustain Microsoft’s returns, while Azure, Microsoft 365 and GitHub provide multiple channels to monetize AI infrastructure and agents.",
-                                "why_th":  "การที่องค์กรพึ่งพาระบบของ Microsoft อย่างลึกซึ้งและมีเครือข่ายพันธมิตรช่วยรักษาผลตอบแทน ส่วน Azure, Microsoft 365 และ GitHub เปิดหลายช่องทางสร้างรายได้จากโครงสร้างพื้นฐานและเอเจนต์ AI"
+                                "why_en":  "Enterprise identity, productivity and developer tools create deep switching costs, while Azure and Copilot let Microsoft monetize AI across infrastructure and applications.",
+                                "why_th":  "ระบบจัดการตัวตน โปรแกรมสำนักงาน และเครื่องมือนักพัฒนาของ Microsoft ทำให้ลูกค้าองค์กรย้ายระบบได้ยาก ขณะที่ Azure และ Copilot สร้างรายได้จาก AI ได้ทั้งระดับโครงสร้างพื้นฐานและแอปพลิเคชัน"
                             },
                    "NET":  {
                                "m":  [
-                                         14,
-                                         14,
+                                         15,
                                          14,
                                          15,
-                                         7
+                                         16,
+                                         5
                                      ],
                                "o":  [
-                                         5,
+                                         6,
                                          17,
-                                         11,
-                                         9,
-                                         15
+                                         12,
+                                         10,
+                                         16
                                      ],
-                               "why_en":  "Cloudflare’s shared edge network supports integrated security and developer services, and Workers AI extends that footprint into inference with early monetization.",
-                               "why_th":  "เครือข่ายเอดจ์ของ Cloudflare รองรับบริการรักษาความปลอดภัยและเครื่องมือนักพัฒนาบนระบบเดียวกัน ส่วน Workers AI ต่อยอดเครือข่ายนี้ไปสู่บริการรันโมเดลที่ยังอยู่ในช่วงเริ่มสร้างรายได้"
+                               "why_en":  "Cloudflare\u0027s global edge network strengthens its integrated security platform and gives Workers AI a route to serve low-latency inference as demand grows.",
+                               "why_th":  "เครือข่ายเอดจ์ทั่วโลกช่วยเสริมแพลตฟอร์มความปลอดภัยของ Cloudflare และเปิดทางให้ Workers AI รองรับความต้องการรันโมเดลที่ต้องตอบสนองรวดเร็ว"
                            },
                    "NOW":  {
                                "m":  [
-                                         15,
+                                         14,
                                          19,
                                          15,
-                                         16,
-                                         13
+                                         15,
+                                         12
                                      ],
                                "o":  [
                                          7,
                                          17,
-                                         16,
-                                         12,
-                                         16
+                                         17,
+                                         11,
+                                         17
                                      ],
-                               "why_en":  "ServiceNow’s deeply embedded enterprise workflows create high migration costs and give AI agents a natural place to execute tasks across departments.",
-                               "why_th":  "ขั้นตอนทำงานขององค์กรที่ฝังอยู่ใน ServiceNow ทำให้การย้ายระบบมีต้นทุนสูง และเปิดทางให้เอเจนต์ AI ลงมือทำงานข้ามแผนกได้บนแพลตฟอร์มเดิม"
+                               "why_en":  "Deeply embedded service workflows are costly to replace and give ServiceNow a channel to sell AI agents that act on existing enterprise processes.",
+                               "why_th":  "กระบวนการบริการที่ฝังอยู่ในองค์กรมีต้นทุนเปลี่ยนระบบสูง และเป็นช่องทางให้ ServiceNow ขายเอเจนต์ AI ที่ทำงานต่อบนกระบวนการเดิมได้"
                            },
                    "ORCL":  {
                                 "m":  [
@@ -7221,35 +7249,35 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                           19,
                                           15,
                                           17,
-                                          16
+                                          17
                                       ],
                                 "o":  [
-                                          12,
+                                          13,
                                           19,
-                                          15,
-                                          15,
+                                          16,
+                                          16,
                                           16
                                       ],
-                                "why_en":  "Mission-critical database workloads and complex migrations protect Oracle’s installed base, and OCI’s large GPU clusters address rapidly growing demand for AI compute.",
-                                "why_th":  "งานฐานข้อมูลที่สำคัญต่อธุรกิจและการย้ายระบบที่ซับซ้อนช่วยรักษาฐานลูกค้าของ Oracle ส่วนคลัสเตอร์ GPU ขนาดใหญ่ของ OCI รองรับความต้องการกำลังประมวลผล AI ที่โตเร็ว"
+                                "why_en":  "Mission-critical databases sustain high switching costs, while OCI\u0027s ability to assemble large GPU clusters gives Oracle a position in scarce AI training capacity.",
+                                "why_th":  "ฐานข้อมูลสำหรับงานสำคัญทำให้การย้ายระบบมีต้นทุนสูง ขณะที่ความสามารถของ OCI ในการสร้างคลัสเตอร์ GPU ขนาดใหญ่ช่วยให้ Oracle แข่งขันในตลาดทรัพยากรประมวลผลสำหรับฝึก AI ที่มีจำกัด"
                             },
                    "PANW":  {
                                 "m":  [
                                           16,
-                                          17,
+                                          16,
                                           14,
                                           16,
-                                          13
+                                          9
                                       ],
                                 "o":  [
                                           8,
                                           16,
                                           16,
-                                          11,
+                                          10,
                                           15
                                       ],
-                                "why_en":  "Integrated security controls and workflows raise switching costs and give Palo Alto Networks a cross-selling advantage in AI-assisted security operations and AI workload protection.",
-                                "why_th":  "ระบบควบคุมและขั้นตอนงานรักษาความปลอดภัยที่เชื่อมกันเพิ่มต้นทุนการย้ายระบบ และช่วยให้ Palo Alto Networks ขายบริการเสริมด้านปฏิบัติการความปลอดภัยที่ใช้ AI และการป้องกันงาน AI ได้ง่ายขึ้น"
+                                "why_en":  "Integrated firewall, cloud and security operations products raise switching costs and give Cortex an established customer base for AI-powered security automation.",
+                                "why_th":  "การรวมไฟร์วอลล์ ความปลอดภัยบนคลาวด์ และระบบปฏิบัติการด้านความปลอดภัยทำให้ลูกค้าย้ายระบบได้ยาก และเป็นฐานให้ Cortex ขายระบบอัตโนมัติด้านความปลอดภัยที่ใช้ AI"
                             },
                    "PATH":  {
                                 "m":  [
@@ -7260,92 +7288,92 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                           7
                                       ],
                                 "o":  [
-                                          8,
-                                          16,
-                                          12,
-                                          8,
+                                          9,
+                                          17,
+                                          13,
+                                          7,
                                           13
                                       ],
-                                "why_en":  "Deployed automations are costly to rebuild and give UiPath a base for selling AI agent orchestration in an increasingly competitive market.",
-                                "why_th":  "ระบบอัตโนมัติที่ติดตั้งแล้วมีต้นทุนสูงหากต้องสร้างใหม่ และเป็นฐานให้ UiPath ขายเครื่องมือประสานงานเอเจนต์ AI ในตลาดที่แข่งขันมากขึ้น"
+                                "why_en":  "Deployed bots and integrations make UiPath costly to replace, offering a path into agentic automation as platform vendors compete for the same workflows.",
+                                "why_th":  "บอตและการเชื่อมต่อระบบที่ติดตั้งไว้ทำให้การเปลี่ยนจาก UiPath มีต้นทุนสูง และเปิดทางสู่ระบบอัตโนมัติที่ใช้เอเจนต์ AI ในตลาดที่ผู้ให้บริการแพลตฟอร์มต่างแย่งชิงงานเดียวกัน"
                             },
                    "PLTR":  {
                                 "m":  [
-                                          16,
-                                          18,
-                                          11,
-                                          12,
-                                          11
+                                          17,
+                                          19,
+                                          13,
+                                          14,
+                                          12
                                       ],
                                 "o":  [
-                                          15,
+                                          17,
                                           18,
-                                          16,
+                                          17,
                                           12,
-                                          16
+                                          17
                                       ],
-                                "why_en":  "Palantir’s deeply integrated data models and operational workflows make replacement difficult and position AIP to deploy AI in demanding enterprise and government environments.",
-                                "why_th":  "แบบจำลองข้อมูลและขั้นตอนปฏิบัติงานที่ Palantir เชื่อมเข้ากับระบบลูกค้าอย่างลึกซึ้งทำให้เปลี่ยนผู้ให้บริการได้ยาก และช่วยให้ AIP นำ AI ไปใช้ในองค์กรและหน่วยงานรัฐที่มีข้อกำหนดสูง"
+                                "why_en":  "Palantir\u0027s ontology and operational integrations make deployments hard to unwind, while rapid growth supports its position in AI applications for enterprises and governments.",
+                                "why_th":  "แบบจำลองข้อมูลและการเชื่อมต่อกับงานจริงทำให้ลูกค้าเปลี่ยนจาก Palantir ได้ยาก ขณะที่การเติบโตอย่างรวดเร็วหนุนสถานะในตลาดแอปพลิเคชัน AI สำหรับองค์กรและภาครัฐ"
                             },
                    "RDDT":  {
                                 "m":  [
-                                          9,
-                                          7,
+                                          10,
+                                          11,
                                           18,
-                                          13,
-                                          8
+                                          14,
+                                          9
                                       ],
                                 "o":  [
-                                          9,
-                                          14,
+                                          10,
                                           15,
-                                          13,
-                                          12
+                                          15,
+                                          14,
+                                          13
                                       ],
-                                "why_en":  "Active communities continually replenish Reddit’s distinctive conversation archive, making it valuable for AI data licensing while advertising remains the main business.",
-                                "why_th":  "ชุมชนที่มีส่วนร่วมช่วยเติมบทสนทนาใหม่ให้คลังข้อมูลเฉพาะตัวของ Reddit อย่างต่อเนื่อง ทำให้ข้อมูลมีมูลค่าสำหรับการขายสิทธิ์ใช้งานด้าน AI ขณะที่โฆษณายังเป็นธุรกิจหลัก"
+                                "why_en":  "Active communities generate a distinctive archive of human discussion, giving Reddit pricing leverage with AI labs while licensing remains smaller than advertising.",
+                                "why_th":  "ชุมชนที่มีผู้ร่วมสนทนาสม่ำเสมอสร้างคลังบทสนทนาของมนุษย์ที่มีเอกลักษณ์ ทำให้ Reddit มีอำนาจต่อรองกับผู้พัฒนา AI ขณะที่รายได้จากการให้สิทธิใช้ข้อมูลยังน้อยกว่าโฆษณา"
                             },
                    "RXRX":  {
                                 "m":  [
                                           13,
                                           8,
                                           7,
-                                          9,
+                                          10,
                                           1
                                       ],
                                 "o":  [
-                                          19,
-                                          14,
+                                          18,
+                                          13,
                                           11,
                                           8,
-                                          13
+                                          12
                                       ],
-                                "why_en":  "Proprietary research data differentiate Recursion’s platform, and AI discovery partnerships drive revenue, with durable returns dependent on clinical and commercial validation.",
-                                "why_th":  "ข้อมูลวิจัยเฉพาะของ Recursion ช่วยให้แพลตฟอร์มแตกต่าง และรายได้มาจากความร่วมมือด้านการค้นคว้ายาด้วย AI โดยผลตอบแทนระยะยาวยังขึ้นอยู่กับผลทางคลินิกและความสำเร็จเชิงพาณิชย์"
+                                "why_en":  "Automated labs and proprietary datasets differentiate Recursion\u0027s AI discovery partnerships, while uncertain clinical outcomes limit the case for durable returns.",
+                                "why_th":  "ห้องแล็บอัตโนมัติและชุดข้อมูลเฉพาะสร้างความแตกต่างให้ความร่วมมือด้านการค้นคว้ายาด้วย AI ของ Recursion ขณะที่ผลการทดลองทางคลินิกยังไม่แน่นอน จึงประเมินความยั่งยืนของผลตอบแทนได้ยาก"
                             },
                    "SNOW":  {
                                 "m":  [
                                           15,
                                           17,
-                                          14,
                                           15,
-                                          7
+                                          15,
+                                          5
                                       ],
                                 "o":  [
                                           8,
                                           17,
-                                          15,
+                                          16,
                                           11,
-                                          15
+                                          16
                                       ],
-                                "why_en":  "Governed data and interdependent pipelines make migration costly and give Snowflake a strong position in selling AI tools where enterprise data already resides.",
-                                "why_th":  "ข้อมูลที่อยู่ภายใต้ระบบกำกับดูแลและกระบวนการที่พึ่งพากันทำให้การย้ายแพลตฟอร์มมีต้นทุนสูง และช่วยให้ Snowflake ขายเครื่องมือ AI บนระบบที่เก็บข้อมูลขององค์กรอยู่แล้ว"
+                                "why_en":  "Governed data and embedded pipelines raise migration costs, giving Snowflake a route to sell AI workloads on customer data while operating losses persist.",
+                                "why_th":  "ข้อมูลที่อยู่ภายใต้การกำกับดูแลและระบบส่งต่อข้อมูลที่ฝังอยู่ทำให้ย้ายระบบได้ยาก Snowflake จึงมีทางขายบริการประมวลผล AI บนข้อมูลลูกค้า ขณะที่ยังขาดทุนจากการดำเนินงานต่อเนื่อง"
                             },
                    "SOUN":  {
                                 "m":  [
                                           12,
                                           12,
-                                          7,
+                                          8,
                                           8,
                                           2
                                       ],
@@ -7353,11 +7381,11 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                           19,
                                           16,
                                           11,
-                                          7,
-                                          12
+                                          6,
+                                          13
                                       ],
-                                "why_en":  "Embedded voice integrations create switching friction and direct exposure to conversational AI demand, with strong competition and limited evidence of durable profitability.",
-                                "why_th":  "การฝังระบบเสียงเข้ากับผลิตภัณฑ์ของลูกค้าทำให้เปลี่ยนผู้ให้บริการได้ยากขึ้นและรับอานิสงส์โดยตรงจากความต้องการ AI สนทนา โดยมีการแข่งขันสูงและหลักฐานการทำกำไรระยะยาวยังจำกัด"
+                                "why_en":  "Embedded voice integrations provide some switching costs, and nearly all revenue comes from conversational AI, where larger rivals and recurring losses limit SoundHound\u0027s leverage.",
+                                "why_th":  "การฝังระบบเสียงในผลิตภัณฑ์ลูกค้าทำให้การย้ายผู้ให้บริการมีต้นทุนอยู่บ้าง รายได้เกือบทั้งหมดมาจาก AI สนทนา ซึ่งเป็นตลาดที่คู่แข่งรายใหญ่และการขาดทุนต่อเนื่องจำกัดอำนาจต่อรองของ SoundHound"
                             },
                    "SYM":  {
                                "m":  [
@@ -7365,71 +7393,71 @@ window.JUDGE = {panel:[{"profile":"claude","model":"claude-opus-5-5","effort":"h
                                          17,
                                          8,
                                          12,
-                                         6
-                                     ],
-                               "o":  [
-                                         14,
-                                         15,
-                                         14,
-                                         11,
-                                         12
-                                     ],
-                               "why_en":  "Replacing an integrated warehouse system is disruptive, and demand for AI-enabled automation supports growth, with customer concentration limiting bargaining power.",
-                               "why_th":  "การเปลี่ยนระบบคลังสินค้าที่ติดตั้งแบบครบวงจรกระทบการดำเนินงาน และความต้องการระบบอัตโนมัติที่ใช้ AI ช่วยหนุนการเติบโต โดยการพึ่งลูกค้ารายใหญ่จำกัดอำนาจต่อรอง"
-                           },
-                   "TEM":  {
-                               "m":  [
-                                         13,
-                                         12,
-                                         12,
-                                         11,
                                          5
                                      ],
                                "o":  [
+                                         16,
+                                         16,
+                                         15,
+                                         11,
+                                         14
+                                     ],
+                               "why_en":  "Robotic systems are costly to replace once installed, and warehouse automation offers growth while dependence on Walmart limits Symbotic\u0027s bargaining power.",
+                               "why_th":  "ระบบหุ่นยนต์ที่ติดตั้งแล้วมีต้นทุนเปลี่ยนสูง และระบบคลังสินค้าอัตโนมัติมีโอกาสเติบโต ขณะที่การพึ่งพา Walmart จำกัดอำนาจต่อรองของ Symbotic"
+                           },
+                   "TEM":  {
+                               "m":  [
+                                         14,
+                                         12,
+                                         13,
+                                         12,
+                                         4
+                                     ],
+                               "o":  [
                                          12,
                                          15,
-                                         13,
+                                         14,
                                          12,
                                          14
                                      ],
-                               "why_en":  "Tempus’s linked clinical and genomic data distinguish its platform and support AI services for drugmakers, with returns still developing.",
-                               "why_th":  "ข้อมูลทางคลินิกและจีโนมที่เชื่อมโยงกันสร้างความแตกต่างให้แพลตฟอร์มของ Tempus และรองรับบริการ AI สำหรับบริษัทยา โดยผลตอบแทนยังอยู่ในช่วงสร้างฐาน"
+                               "why_en":  "Linked clinical and genomic datasets are hard to replicate and support AI analytics for drugmakers, while diagnostics still account for most revenue.",
+                               "why_th":  "ชุดข้อมูลที่เชื่อมข้อมูลคลินิกกับข้อมูลจีโนมสร้างเลียนแบบได้ยากและรองรับบริการวิเคราะห์ด้วย AI สำหรับบริษัทยา ขณะที่รายได้ส่วนใหญ่ยังมาจากการตรวจวินิจฉัย"
                            },
                    "TSLA":  {
                                 "m":  [
                                           16,
-                                          8,
+                                          10,
                                           13,
-                                          18,
-                                          11
+                                          17,
+                                          9
                                       ],
                                 "o":  [
                                           5,
                                           17,
                                           13,
-                                          10,
+                                          9,
                                           15
                                       ],
-                                "why_en":  "Manufacturing scale and fleet data support Tesla’s competitive position, and FSD and robotaxis offer AI upside with commercial scale still uncertain.",
-                                "why_th":  "ขนาดการผลิตและข้อมูลจากรถที่ใช้งานจริงช่วยเสริมความสามารถในการแข่งขันของ Tesla ส่วน FSD และโรโบแท็กซี่เปิดโอกาสด้าน AI โดยการขยายบริการเชิงพาณิชย์ยังมีความไม่แน่นอน"
+                                "why_en":  "Manufacturing scale and fleet data support Tesla\u0027s autonomy efforts, while falling margins and limited AI revenue leave most upside tied to broader robotaxi deployment.",
+                                "why_th":  "ขนาดการผลิตและข้อมูลจากรถที่ใช้งานจริงช่วยให้ Tesla พัฒนาระบบขับขี่อัตโนมัติ ขณะที่อัตรากำไรลดลงและรายได้จาก AI ยังน้อย โอกาสส่วนใหญ่จึงขึ้นอยู่กับการขยายบริการรถแท็กซี่ไร้คนขับ"
                             },
                    "ZS":  {
                               "m":  [
                                         14,
                                         16,
-                                        11,
-                                        14,
-                                        8
+                                        13,
+                                        15,
+                                        6
                                     ],
                               "o":  [
                                         6,
                                         15,
                                         14,
                                         9,
-                                        13
+                                        14
                                     ],
-                              "why_en":  "Deeply embedded access policies make Zscaler costly to replace and give it an established customer base for controls governing employee use of AI apps.",
-                              "why_th":  "นโยบายควบคุมการเข้าถึงที่ฝังลึกในระบบองค์กรทำให้เปลี่ยนจาก Zscaler ได้ยาก และเป็นฐานให้บริษัทขายเครื่องมือกำกับการใช้แอป AI ของพนักงานแก่ลูกค้าเดิม"
+                              "why_en":  "Embedded access policies and global network scale make Zscaler harder to replace, while controls for employee AI use extend its zero-trust offering.",
+                              "why_th":  "นโยบายควบคุมการเข้าถึงที่ฝังอยู่ในระบบลูกค้าและเครือข่ายทั่วโลกทำให้เปลี่ยนจาก Zscaler ได้ยาก ขณะที่เครื่องมือควบคุมการใช้ AI ของพนักงานช่วยต่อยอดบริการ Zero Trust"
                           }
                }
 }}};

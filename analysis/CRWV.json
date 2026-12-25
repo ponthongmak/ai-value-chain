@@ -2,85 +2,47 @@
     "ticker":  "CRWV",
     "name":  "CoreWeave",
     "symbol":  "NASDAQ:CRWV",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:27:10Z",
+    "generatedAt":  "2026-12-25T15:12:44Z",
     "costUsd":  null,
-    "stance":  "bearish",
+    "durationSec":  63,
+    "tokens":  null,
+    "stance":  "neutral",
     "thesis":  "watch",
     "indicators":  {
                        "symbol":  "NASDAQ:CRWV",
                        "yahoo":  "CRWV",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:24:47Z",
-                       "price":  43.93,
-                       "open":  45.22,
-                       "high":  47.28,
-                       "low":  43.78,
-                       "volume":  42898400,
-                       "avgVolume20":  62442205,
-                       "changePct":  -6.41,
-                       "historyDays":  429,
-                       "ema50":  57.14,
-                       "ema100":  68.03,
-                       "ema200":  79.27,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:11:44Z",
+                       "price":  57.05,
+                       "open":  55.67,
+                       "high":  58.08,
+                       "low":  54.9,
+                       "volume":  27062400,
+                       "avgVolume20":  51349115,
+                       "changePct":  2.35,
+                       "historyDays":  439,
+                       "ema50":  54.87,
+                       "ema100":  64.75,
+                       "ema200":  76.46,
                        "bb":  {
-                                  "upper":  56.26,
-                                  "middle":  47.7,
-                                  "lower":  39.15
+                                  "upper":  59.27,
+                                  "middle":  48.73,
+                                  "lower":  38.18
                               },
                        "macd":  {
-                                    "macd":  -2.97,
-                                    "signal":  -3.52,
-                                    "hist":  0.56
+                                    "macd":  0.71,
+                                    "signal":  -1.13,
+                                    "hist":  1.83
                                 },
-                       "rsi14":  42.23,
+                       "rsi14":  58.29,
                        "high52w":  138.25,
                        "low52w":  37.4,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         105.72
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         100.88
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         98.76
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         96.58
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         95.51
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         99.54
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         85.68
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         81.75
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         86.46
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         83.53
-                                     ],
                                      [
                                          "2026-07-08",
                                          90
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          43.93
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         40.75
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         39.55
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         41.24
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         47.16
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         51.61
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         55.51
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         54.86
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         52.27
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         55.74
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         57.05
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          106.49,
-                                          106.27,
-                                          105.97,
-                                          105.6,
-                                          105.21,
-                                          104.99,
-                                          104.23,
-                                          103.35,
-                                          102.69,
-                                          101.93,
                                           101.47,
                                           101,
                                           100.53,
@@ -642,107 +634,125 @@
                                           58.66,
                                           58.12,
                                           57.68,
-                                          57.14
+                                          57.14,
+                                          56.5,
+                                          55.83,
+                                          55.26,
+                                          54.94,
+                                          54.81,
+                                          54.84,
+                                          54.84,
+                                          54.74,
+                                          54.78,
+                                          54.87
                                       ]
                    },
     "en":  {
-               "caution":  "CoreWeave\u0027s equity sits beneath $46.87 billion in balance-sheet debt and $18.70 billion in operating leases as of September 30, 2026, with $10.57 billion of debt maturing within 12 months. Even after December\u0027s $3.0 billion raise, $37 billion–$39 billion in FY2026 CapEx leaves little margin for deployment delays or customer pushouts. Moreover, the 50 million $95 warrants and 43 million pre-funded warrants create a large dilution overhang, while peer Nscale\u0027s December 10 project pause shows how quickly neocloud credit sentiment can freeze.",
+               "caution":  "Debt servicing remains the biggest overhang: Q3 2026 net interest expense of $846 million was more than four times GAAP operating income of $207 million, while total debt sits near $46.9B–$47.5B. Full-year 2026 CapEx of $37B–$39B requires continuous execution without construction delays or GPU rental rate compression. Meanwhile, the December 7 Jane Street equity-and-warrant deal and ATM sales dilute shareholders, and Nasdaq-100 removal on December 21 underscores how sensitive the stock is to market-cap swings.",
                "cons":  [
-                            "Debt reached $46.87 billion ($47.51 billion principal) in Q3 2026, driving $846 million in quarterly interest and a $709 million GAAP net loss.",
-                            "December\u0027s $3.0 billion offering with 50 million $95 warrants plus $650 million in Q4 ATM sales adds heavy equity dilution.",
-                            "FY2026 CapEx of $37 billion–$39 billion keeps CoreWeave dependent on continuous capital-market access despite funding parent needs through 2027.",
-                            "Customer concentration remains high, with one customer representing 67% of FY2025 revenue, and CRWV sits 68% below its 52-week high."
+                            "Q3 2026 net interest expense hit $846M, pushing GAAP net loss to $709M despite $207M operating income.",
+                            "Total debt sits around $46.9B–$47.5B alongside heavy $37B–$39B full-year 2026 CapEx guidance.",
+                            "Microsoft accounted for 67% of FY2025 revenue, creating significant single-customer concentration risk.",
+                            "Nasdaq-100 removal on December 21, 2026 triggered forced selling by passive index funds.",
+                            "Equity issuance and warrants tied to the $3B Jane Street deal add shareholder dilution risk."
                         ],
-               "fundamental":  "CoreWeave is a pure-play AI GPU cloud (\"neocloud\") building dedicated NVIDIA clusters for hyperscalers and AI labs under long-term take-or-pay contracts. On November 10, 2026, Q3 2026 revenue jumped 168% year-over-year to $3.66 billion, with 62% adjusted EBITDA margin ($2.26 billion) and 10% adjusted operating margin ($379 million). Management raised FY2026 revenue guidance to $13.0 billion–$13.3 billion and exit ARR to $20 billion–$21 billion, backed by a $132.5 billion backlog and over 1.85 GW of year-end active power. However, $846 million in quarterly interest expense produced a $709 million GAAP net loss. December\u0027s $9.5 billion+ financing package—anchored by Jane Street\u0027s $3.0 billion equity/warrant deal and a Fitch \u0027A-(EXP)\u0027 rated $4.3 billion Meta-linked GPU loan—bridges funding through 2027, keeping operations intact while spotlighting high balance-sheet leverage.",
-               "headline":  "Backlog surges to $132.5B, but dilution and debt keep CRWV pressured",
+               "fundamental":  "CoreWeave rents large-scale NVIDIA GPU clusters on long-term contracts, operating as a single AI cloud segment. In FY2025, revenue reached $5.13 billion with Microsoft representing 67%. Momentum accelerated sharply in Q3 2026 (reported November 10, 2026): revenue jumped 168% YoY to $3.66 billion, adjusted EBITDA reached $2.26 billion (62% margin), and adjusted operating income hit $379 million (10% margin). Management raised FY2026 revenue guidance to $13.0B–$13.3B, backed by a $132.5 billion backlog and 4.6 GW of contracted power. Crucially, December 2026 financing—$3B in equity from Jane Street and a $4.347B investment-grade Meta-backed DDTL 4.5 facility—covers parent-level capital needs through 2027, lowering borrowing costs relative to its parent debt. Still, high leverage ($846M quarterly interest expense) and massive CapEx keep free cash flow heavily constrained.",
+               "headline":  "December financing sparks rebound, but heavy debt and trend damage remain",
                "news":  [
-                            "On December 10, 2026, CRWV fell 6.41% to $43.93 as peer Nscale paused its $45 billion Monarch Compute Campus over financing strains, renewing neocloud credit fears.",
-                            "On December 7–9, 2026, CoreWeave priced and closed a $3.0 billion equity and warrant offering at $60 per unit (25% premium) led by Jane Street, part of a $9.5 billion+ package funding parent needs through 2027; shares still slid on dilution concerns.",
-                            "On December 1, 2026, Fitch Ratings assigned an expected investment-grade \u0027A-(EXP)\u0027 rating to CoreWeave\u0027s $4.3 billion DDTL IV-V facility funding roughly 60,000 NVIDIA GB300 GPUs for Meta Platforms, well above its \u0027BB-\u0027 corporate rating.",
-                            "In early December 2026, Bernstein SocGen maintained an Underperform rating while nudging its price target from $54 to $55 after reviewing the $9.5 billion+ financing plan.",
-                            "On November 10, 2026, CoreWeave beat Q3 2026 revenue estimates at $3.66 billion (+168% YoY), grew backlog to $132.5 billion, and raised FY2026 revenue guidance to $13.0 billion–$13.3 billion alongside $37 billion–$39 billion in CapEx."
+                            "December 23, 2026: Altimeter Capital CEO Brad Gerstner disclosed buying back into CRWV on CNBC, calling the stock \"too cheap to ignore\" after its steep sell-off.",
+                            "December 21, 2026: CoreWeave was removed from the Nasdaq-100 Index in the annual reconstitution (announced December 11), forcing passive index-tracking funds to sell shares.",
+                            "December 11–14, 2026: Indirect subsidiary CoreWeave Financing DDTL IV-V closed a $4.347 billion investment-grade term loan (SOFR+300 bps, maturing December 2032) backed by Meta Platforms\u0027 AI cloud contract.",
+                            "December 7–9, 2026: CoreWeave priced a $3 billion equity and warrant offering fully purchased by Jane Street at $60 per share, covering parent-level funding needs through 2027.",
+                            "December 2026: CoreWeave signed a multi-year agreement with Mississippi to invest over $6.1 billion in a 140-megawatt AI data center in Ellisville.",
+                            "November 10, 2026: CoreWeave reported Q3 2026 revenue of $3.66 billion (+168% YoY), lifted FY2026 guidance to $13.0B–$13.3B, and disclosed a $132.5 billion backlog alongside $846 million in interest expense."
                         ],
-               "opportunity":  "If CoreWeave executes its \u003e1.85 GW power ramp and converts its $132.5 billion contracted backlog into $20 billion–$21 billion of exit-2026 ARR, operating leverage could accelerate as adjusted operating margins already hit 10% in Q3 2026. Fitch\u0027s \u0027A-(EXP)\u0027 rating on the Meta-backed $4.3 billion GB300 facility also proves CoreWeave can tap lower-cost, investment-grade SPV debt rather than relying solely on high-yield corporate borrowing. Stabilizing above the $37.40–$39.15 support zone while proving cash conversion would meaningfully reduce refinancing fear.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores look broadly reasonable for a pure-play GPU cloud, but two adjustments are warranted after Q3 2026 and December\u0027s financing. First, market position looks slightly understated: a $132.5 billion backlog, over 1.85 GW of year-end active power, and Fitch\u0027s \u0027A-(EXP)\u0027 rating on Meta-backed NVIDIA GB300 financing show stronger scale and institutional standing than the current score implies. Second, bottleneck and pricing power looks slightly generous: scarce NVIDIA clusters help, yet funding $37 billion–$39 billion in FY2026 CapEx still required dilutive warrants and heavy debt.",
+               "opportunity":  "If CoreWeave converts its $132.5 billion backlog and 4.6 GW contracted power pipeline on schedule, investment-grade project-level debt like the Meta-backed DDTL 4.5 facility could materially lower its cost of capital over time. Early multi-rack NVIDIA Vera Rubin performance, growing Fortune 500 adoption (~10%), and new enterprise software layers such as its managed PostgreSQL-compatible database could gradually diversify revenue beyond a handful of anchor AI labs.",
+               "opportunityCheck":  "The page\u0027s sub-scores broadly fit a pure-play AI cloud operator, with pure AI revenue exposure and rapid market expansion well captured. The area worth revisiting upward slightly is market position: securing a $132.5 billion backlog, early multi-rack NVIDIA Vera Rubin benchmarks, and investment-grade Meta-backed project debt separates CoreWeave from smaller neocloud rivals, even though hyperscalers still limit top-tier dominance. Optionality rightly remains constrained, because heavy debt obligations and concentrated GPU-rental contracts leave little flexibility to pivot into unrelated businesses.",
                "pros":  [
-                            "Q3 2026 revenue surged 168% YoY to $3.66 billion with contracted backlog hitting $132.5 billion and FY2026 revenue guidance raised to $13.0 billion–$13.3 billion.",
-                            "December\u0027s $9.5 billion+ financing package—including Jane Street\u0027s $3.0 billion equity deal at $60—covers parent-level backlog funding through 2027.",
-                            "Fitch\u0027s December 1 \u0027A-(EXP)\u0027 rating on the $4.3 billion Meta-backed NVIDIA GB300 loan validates ring-fenced, investment-grade project financing.",
-                            "Adjusted operating margin reached 10% ($379 million) ahead of schedule in Q3 2026 alongside a 62% adjusted EBITDA margin."
+                            "December 2026 financing ($3B Jane Street equity plus $4.347B investment-grade Meta-backed loan) covers parent capital needs through 2027.",
+                            "Q3 2026 revenue surged 168% YoY to $3.66B, lifting FY2026 guidance to $13.0B–$13.3B.",
+                            "Revenue backlog reached $132.5B with over 1.7 GW active power and 4.6 GW contracted power.",
+                            "First cloud provider to post multi-rack NVIDIA Vera Rubin (NVL72) MLPerf Training results.",
+                            "Altimeter Capital\u0027s Brad Gerstner disclosed re-entering CRWV on December 23, boosting investor sentiment."
                         ],
                "risks":  [
-                             "Refinancing risk: $10.57 billion of debt is current as of Q3 2026, and tighter credit markets could raise borrowing costs across future SPVs.",
-                             "Customer concentration: 67% of FY2025 revenue came from a single customer, leaving cash flows sensitive to hyperscaler contract renewals.",
-                             "Equity dilution: 43 million pre-funded warrants, 50 million $95 warrants, and ATM issuance expand the share count and cap rallies.",
-                             "Execution and power delays: Delivering $37 billion–$39 billion in FY2026 CapEx and \u003e1.85 GW of power leaves little room for supply-chain or grid bottlenecks."
+                             "Interest expense outpacing GAAP operating income if financing spreads widen or deployments slip.",
+                             "Heavy customer concentration (Microsoft at 67% of FY2025 revenue) and AI-lab spending swings.",
+                             "Ongoing equity dilution from ATM programs and Jane Street warrants.",
+                             "Rapid GPU depreciation and potential rental-rate compression as competing supply comes online.",
+                             "Technical overhead resistance around EMA 100 ($64.75) and EMA 200 ($76.46)."
                          ],
-               "summary":  "CoreWeave (NASDAQ: CRWV) closed at $43.93 on December 10, 2026 (-6.41%), sitting in a steep technical downtrend despite explosive operational growth. Q3 2026 revenue jumped 168% YoY to $3.66 billion with a $132.5 billion backlog, and December\u0027s $9.5 billion+ financing package—led by Jane Street\u0027s $3.0 billion equity/warrant deal—covers parent capital needs through 2027. Yet $46.87 billion in debt, $846 million in quarterly interest, fresh dilution, and peer Nscale\u0027s December 10 project halt keep the stock pinned near its $37.40 52-week low.",
-               "technical":  "CRWV remains in a clear bearish trend after 429 trading days since its March 2025 IPO. At $43.93 on December 10, 2026, price sits well below all three exponential moving averages (EMA — trend lines weighting recent prices), stacked in bearish order: EMA 50 at $57.14, EMA 100 at $68.03, and EMA 200 at $79.27. On Bollinger Bands (20-day volatility channels), CRWV trades below the $47.70 middle band and is sliding toward the $39.15 lower band, near the bottom of its $37.40–$138.25 52-week range. Momentum is weak but mixed: RSI 14 (a 0–100 momentum gauge; under 30 is oversold) stands at 42.23, while MACD (a trend-momentum crossover gauge) is negative at -2.97 yet slightly above its -3.52 signal line (histogram +0.56), showing a fragile pause in selling that December 10\u0027s -6.41% drop threatened. Volume of 42.90 million was 31% below the 62.44 million 20-day average, suggesting no capitulation spike yet. Key support lies at $39.15 and $37.40; resistance sits at $47.70 and $56.26–$57.14."
+               "summary":  "CoreWeave (NASDAQ:CRWV) closed at $57.05 on December 24, 2026, staging a short-term rebound after plunging nearly 59% from its 52-week high ($138.25). The recovery follows major December capital raises—a $3 billion equity deal with Jane Street and a $4.347 billion investment-grade Meta-backed loan—plus renewed investor interest from Altimeter Capital\u0027s Brad Gerstner. Technically, CRWV reclaimed its 50-day EMA ($54.87) with improving momentum, yet remains below its 100-day and 200-day EMAs, justifying a neutral stance. Long-term scale is validated by a $132.5 billion backlog, though heavy debt and interest costs keep the moat thesis on watch.",
+               "technical":  "As of December 24, 2026 (439 trading days of history), CRWV closed at $57.05 (+2.35%). The broader trend remains bearish: while price climbed above EMA 50 ($54.87), it sits well below EMA 100 ($64.75) and EMA 200 ($76.46), with all three exponential moving averages (smoothed trend lines) stacked bearishly from shortest to longest. However, short-term momentum is improving. MACD 12/26/9 (a trend-momentum gauge) shows the MACD line at 0.71 above its signal line at -1.13, with a positive histogram of 1.83 indicating strengthening upward pressure. RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 overbought) stands at 58.29—constructive without looking overextended. In Bollinger Bands 20/2 (a volatility envelope around the 20-day average of $48.73), CRWV trades near the upper band of $59.27, suggesting near-term resistance. Within its 52-week range ($37.40–$138.25), price sits roughly 19.5% above the low and 58.7% below the peak. Volume was 27.06 million shares, about 53% of the 20-day average (51.35 million), meaning the latest bounce lacked strong volume conviction. Support sits near $54.87 and $48.73; resistance sits near $59.27 and $64.75."
            },
     "th":  {
-               "caution":  "ผู้ถือหุ้น CoreWeave อยู่ใต้ภาระหนี้สินในงบดุล $46.87 พันล้าน และหนี้สินสัญญาเช่าดำเนินงาน $18.70 พันล้าน ณ วันที่ 30 กันยายน 2026 โดยมีหนี้ครบกำหนดใน 12 เดือนถึง $10.57 พันล้าน แม้เพิ่งระดมทุนเพิ่ม $3.0 พันล้าน แต่งบลงทุนปี 2026 ที่ $37–$39 พันล้าน ทำให้แทบไม่เหลือช่องว่างให้ความล่าช้าของการส่งมอบ ขณะเดียวกันใบสำคัญแสดงสิทธิ 50 ล้านหน่วย (ราคาใช้สิทธิ $95) และ pre-funded warrants 43 ล้านหน่วย สร้างแรงกดดันด้าน dilution และการที่คู่แข่ง Nscale ระงับโครงการเมื่อ 10 ธันวาคม สะท้อนว่าบรรยากาศสินเชื่อกลุ่ม neocloud เปราะบางได้เร็วมาก",
+               "caution":  "ภาระดอกเบี้ยยังเป็นตัวถ่วงหลัก โดยไตรมาส 3 ปี 2026 มีดอกเบี้ยจ่ายสุทธิสูงถึง 846 ล้านดอลลาร์ มากกว่ากำไรจากการดำเนินงานตามมาตรฐาน GAAP (207 ล้านดอลลาร์) ถึง 4 เท่า ท่ามกลางหนี้สินรวมราว 4.69–4.75 หมื่นล้านดอลลาร์ ส่วนงบลงทุนปี 2026 ที่ 3.7–3.9 หมื่นล้านดอลลาร์ต้องบริหารอย่างรัดกุมไม่ให้ก่อสร้างล่าช้าหรือถูกกดดันจากอัตราค่าเช่า GPU ที่ลดลง นอกจากนี้ ดีลออกหุ้นและวอร์แรนต์ให้ Jane Street และโครงการ ATM ยังสร้างความเสี่ยง Dilution ขณะที่การถูกถอดออกจาก Nasdaq-100 สะท้อนความอ่อนไหวต่อมูลค่าตลาดที่หดตัวแรง",
                "cons":  [
-                            "หนี้สินรวมพุ่งแตะ $46.87 พันล้านใน Q3 2026 กดดันให้มีดอกเบี้ยจ่ายถึง $846 ล้านต่อไตรมาส และขาดทุนสุทธิ GAAP $709 ล้าน",
-                            "การเพิ่มทุน $3.0 พันล้านพร้อมวอร์แรนต์ 50 ล้านหน่วย (ราคาใช้สิทธิ $95) และการขายหุ้น ATM $650 ล้านใน Q4 สร้าง dilution สูง",
-                            "งบลงทุนปี 2026 สูงถึง $37–$39 พันล้าน ทำให้บริษัทยังต้องพึ่งพาตลาดทุนอย่างต่อเนื่อง แม้จะมีเงินทุนระดับบริษัทแม่รองรับถึงปี 2027",
-                            "รายได้กระจุกตัวสูงโดยลูกค้ารายใหญ่ที่สุดคิดเป็น 67% ของรายได้ปี 2025 และราคาหุ้นยังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ถึง 68%"
+                            "ดอกเบี้ยจ่ายสุทธิไตรมาส 3 ปี 2026 พุ่งเป็น 846 ล้านดอลลาร์ กดดันให้ขาดทุนสุทธิ GAAP อยู่ที่ 709 ล้านดอลลาร์ แม้มีกำไรดำเนินงาน 207 ล้านดอลลาร์",
+                            "หนี้สินรวมสูงราว 4.69–4.75 หมื่นล้านดอลลาร์ พร้อมงบลงทุน (CapEx) ปี 2026 สูงถึง 3.7–3.9 หมื่นล้านดอลลาร์",
+                            "รายได้ปี 2025 พึ่งพา Microsoft สูงถึง 67% สร้างความเสี่ยงจากการกระจุกตัวของลูกค้ารายเดียว",
+                            "ถูกถอดออกจากดัชนี Nasdaq-100 มีผลวันที่ 21 ธันวาคม 2026 ทำให้กองทุน Passive ต้องบังคับขายหุ้น",
+                            "การออกหุ้นใหม่และวอร์แรนต์ในดีล Jane Street มูลค่า 3 พันล้านดอลลาร์เพิ่มความเสี่ยง Dilution ต่อผู้ถือหุ้นเดิม"
                         ],
-               "fundamental":  "CoreWeave เป็นผู้ให้บริการคลาวด์ GPU เฉพาะทาง (\"neocloud\") ที่สร้างคลัสเตอร์ NVIDIA ขนาดใหญ่ให้ยักษ์ใหญ่เทคโนโลยีและห้องแล็บ AI เช่าภายใต้สัญญาระยะยาวแบบ take-or-pay ในงบ Q3 2026 (10 พฤศจิกายน 2026) รายได้พุ่ง 168% YoY เป็น $3.66 พันล้าน มีอัตรากำไร Adjusted EBITDA 62% ($2.26 พันล้าน) และ Adjusted Operating Margin แตะ 10% ($379 ล้าน) พร้อมปรับเพิ่มเป้ารายได้ปี 2026 เป็น $13.0–$13.3 พันล้าน และ exit ARR เป็น $20–$21 พันล้าน หนุนด้วย backlog $132.5 พันล้าน และกำลังไฟฟ้าพร้อมใช้งานกว่า 1.85 GW ทว่าดอกเบี้ยจ่าย $846 ล้านในไตรมาสเดียวทำให้ยังขาดทุนสุทธิ $709 ล้าน แพ็กเกจระดมทุนกว่า $9.5 พันล้านในเดือนธันวาคม (ทั้งดีล $3.0 พันล้านกับ Jane Street และวงเงินกู้ $4.3 พันล้านเรตติ้ง A-(EXP) สำหรับงาน Meta) ช่วยปิดความเสี่ยงเงินทุนถึงปี 2027 แต่ตอกย้ำภาระหนี้ที่สูงมาก",
-               "headline":  "Backlog พุ่ง $132.5B แต่หนี้สูงและเพิ่มทุนยังกดดันหุ้น CRWV",
+               "fundamental":  "CoreWeave ให้เช่าคลัสเตอร์ GPU ของ NVIDIA ขนาดใหญ่ภายใต้สัญญาระยะยาว โดยดำเนินธุรกิจเป็นกลุ่มเดียวคือ AI Cloud ในปีงบประมาณ 2025 บริษัทมีรายได้ 5.13 พันล้านดอลลาร์ (มาจาก Microsoft 67%) ก่อนจะเร่งตัวแรงในไตรมาส 3 ปี 2026 (ประกาศวันที่ 10 พฤศจิกายน 2026) ด้วยรายได้ 3.66 พันล้านดอลลาร์ (+168% YoY) มี Adjusted EBITDA 2.26 พันล้านดอลลาร์ (มาร์จิ้น 62%) และ Adjusted Operating Income 379 ล้านดอลลาร์ (มาร์จิ้น 10%) ผู้บริหารปรับเพิ่มคาดการณ์รายได้ปี 2026 เป็น 1.30–1.33 หมื่นล้านดอลลาร์ โดยมี Backlog 1.325 แสนล้านดอลลาร์ และกำลังไฟฟ้าที่ทำสัญญาแล้ว 4.6 GW การระดมทุนเดือนธันวาคม 2026—หุ้น 3 พันล้านดอลลาร์จาก Jane Street และเงินกู้ DDTL 4.5 ระดับ Investment Grade 4.347 พันล้านดอลลาร์ที่มีสัญญา Meta หนุนหลัง—ช่วยปิดความต้องการทุนระดับบริษัทแม่ตลอดปี 2027 และลดต้นทุนกู้ยืม แต่ภาระดอกเบี้ยและ CapEx สูงยังจำกัดกระแสเงินสดอิสระ",
+               "headline":  "ดีลระดมทุนธันวาคมหนุนหุ้นรีบาวด์ แต่ภาระหนี้และแนวโน้มหลักยังกดดัน",
                "news":  [
-                            "วันที่ 10 ธันวาคม 2026 หุ้น CRWV ร่วง 6.41% ปิดที่ $43.93 หลังคู่แข่ง Nscale ระงับโครงการ Monarch Compute Campus มูลค่า $45 พันล้านเพราะปัญหาเงินทุน จุดกระแสกังวลสินเชื่อกลุ่ม neocloud อีกครั้ง",
-                            "วันที่ 7–9 ธันวาคม 2026 CoreWeave เสนอขายหุ้นและวอร์แรนต์มูลค่า $3.0 พันล้านที่ราคา $60 ต่อหน่วย (พรีเมียม 25%) โดย Jane Street เป็นผู้ซื้อหลัก ภายใต้แผนระดมทุนรวมกว่า $9.5 พันล้านเพื่อรองรับ backlog ถึงปี 2027 แต่หุ้นกลับร่วงรับความกังวล dilution",
-                            "วันที่ 1 ธันวาคม 2026 Fitch Ratings ให้อันดับเครดิตเบื้องต้น \u0027A-(EXP)\u0027 แก่วงเงินกู้ $4.3 พันล้าน (DDTL IV-V) เพื่อซื้อ NVIDIA GB300 ราว 60,000 ตัวรองรับสัญญา Meta ซึ่งสูงกว่าเรตติ้งองค์กร \u0027BB-\u0027 อย่างชัดเจน",
-                            "ต้นเดือนธันวาคม 2026 Bernstein SocGen คงคำแนะนำ Underperform โดยขยับราคาเป้าหมายขึ้นเล็กน้อยจาก $54 เป็น $55 หลังประเมินแผนระดมทุนรวมกว่า $9.5 พันล้าน",
-                            "วันที่ 10 พฤศจิกายน 2026 CoreWeave รายงานรายได้ Q3 2026 สูงกว่าคาดที่ $3.66 พันล้าน (+168% YoY) backlog แตะ $132.5 พันล้าน และปรับเพิ่มเป้ารายได้ปี 2026 เป็น $13.0–$13.3 พันล้าน พร้อมงบลงทุน $37–$39 พันล้าน"
+                            "23 ธันวาคม 2026: Brad Gerstner ซีอีโอ Altimeter Capital เปิดเผยทาง CNBC ว่ากลับเข้าซื้อหุ้น CRWV อีกครั้ง โดยมองว่าราคาที่ร่วงหนักทำให้ \"ถูกเกินกว่าจะมองข้าม\"",
+                            "21 ธันวาคม 2026: CoreWeave ถูกถอดออกจากดัชนี Nasdaq-100 ในการปรับพอร์ตประจำปี (ประกาศเมื่อ 11 ธันวาคม) ทำให้กองทุนที่อิงดัชนีต้องขายหุ้นออก",
+                            "11–14 ธันวาคม 2026: บริษัทย่อย CoreWeave Financing DDTL IV-V ปิดดีลเงินกู้ระดับ Investment Grade มูลค่า 4.347 พันล้านดอลลาร์ (SOFR+300 bps ครบกำหนดธันวาคม 2032) โดยใช้สัญญาคลาวด์ AI ของ Meta เป็นหลักประกัน",
+                            "7–9 ธันวาคม 2026: CoreWeave กำหนดราคาขายหุ้นและวอร์แรนต์มูลค่า 3 พันล้านดอลลาร์ให้แก่ Jane Street ที่ราคา 60 ดอลลาร์ต่อหุ้น ช่วยปิดความต้องการทุนระดับบริษัทแม่ตลอดปี 2027",
+                            "ธันวาคม 2026: CoreWeave ลงนามข้อตกลงหลายปีกับรัฐมิสซิสซิปปีเพื่อลงทุนกว่า 6.1 พันล้านดอลลาร์สร้างดาต้าเซ็นเตอร์ AI ขนาด 140 เมกะวัตต์ที่เมือง Ellisville",
+                            "10 พฤศจิกายน 2026: CoreWeave รายงานรายได้ไตรมาส 3 ปี 2026 ที่ 3.66 พันล้านดอลลาร์ (+168% YoY) ปรับเพิ่มเป้ารายได้ทั้งปีเป็น 1.30–1.33 หมื่นล้านดอลลาร์ และเผย Backlog 1.325 แสนล้านดอลลาร์ พร้อมดอกเบี้ยจ่าย 846 ล้านดอลลาร์"
                         ],
-               "opportunity":  "หาก CoreWeave ขยายกำลังไฟฟ้าเกิน 1.85 GW ได้ตามแผนและทยอยรับรู้รายได้จาก backlog $132.5 พันล้านจนดัน exit ARR ปี 2026 แตะ $20–$21 พันล้าน ความได้เปรียบเชิงขนาดจะยิ่งชัดขึ้น หลัง Adjusted Operating Margin แตะ 10% แล้วใน Q3 2026 นอกจากนี้ เรตติ้ง \u0027A-(EXP)\u0027 จาก Fitch ในวงเงินกู้ $4.3 พันล้านที่อิงสัญญา Meta ยังพิสูจน์ว่าบริษัทเข้าถึงหนี้ระดับ investment-grade ผ่านโครงสร้าง SPV ที่มีต้นทุนต่ำกว่าได้ หากราคาหุ้นทรงตัวเหนือแนวรับ $37.40–$39.15 และพิสูจน์กระแสเงินสดได้ แรงกังวลเรื่องรีไฟแนนซ์จะลดลงมาก",
-               "opportunityCheck":  "คะแนนโอกาส AI บนหน้าเว็บโดยรวมสมเหตุสมผลสำหรับผู้ให้บริการคลาวด์ GPU เฉพาะทาง แต่หลังงบ Q3 2026 และดีลระดมทุนเดือนธันวาคม ควรปรับสองจุด จุดแรกคือคะแนนด้านสถานะทางการตลาด (position) ดูต่ำไปเล็กน้อย เพราะ backlog $132.5 พันล้าน กำลังไฟฟ้ากว่า 1.85 GW และวงเงินกู้เรตติ้ง A-(EXP) สำหรับงาน Meta บนชิป GB300 สะท้อนขนาดและความน่าเชื่อถือที่แข็งแกร่งกว่าเดิม ส่วนคะแนนด้านคอขวดและอำนาจกำหนดราคา (bottleneck \u0026 pricing power) ดูสูงไปเล็กน้อย เพราะแม้คลัสเตอร์ NVIDIA จะหายาก แต่การลงทุน $37–$39 พันล้านต่อปียังต้องพึ่งหนี้หนักและวอร์แรนต์ที่ลดสัดส่วนผู้ถือหุ้น",
+               "opportunity":  "หาก CoreWeave สามารถเปลี่ยน Backlog มูลค่า 1.325 แสนล้านดอลลาร์และกำลังไฟฟ้าตามสัญญา 4.6 GW เป็นรายได้ได้ตามแผน เงินกู้ระดับโครงการที่ได้เครดิต Investment Grade เช่น DDTL 4.5 ที่มี Meta หนุนหลัง อาจช่วยลดต้นทุนทางการเงินเฉลี่ยลงอย่างมีนัยสำคัญในระยะยาว นอกจากนี้ ผลงานทดสอบคลัสเตอร์ NVIDIA Vera Rubin รายแรก การใช้งานในกลุ่ม Fortune 500 ราว 10% และบริการซอฟต์แวร์ใหม่อย่างฐานข้อมูลที่รองรับ PostgreSQL อาจช่วยกระจายรายได้ออกจากลูกค้ารายใหญ่บางรายในอนาคต",
+               "opportunityCheck":  "คะแนนย่อยบนหน้าเว็บสะท้อนภาพผู้เล่น AI Cloud บริสุทธิ์ได้ดี ทั้งสัดส่วนรายได้ที่ผูกกับ AI เต็มที่และการเติบโตของตลาดที่ร้อนแรง ส่วนที่ควรพิจารณาปรับขึ้นเล็กน้อยคือความแข็งแกร่งของตำแหน่งทางการตลาด เพราะ Backlog มูลค่า 1.325 แสนล้านดอลลาร์ ผลทดสอบ NVIDIA Vera Rubin หลายแร็กรายแรก และเงินกู้ระดับ Investment Grade ที่มีสัญญา Meta ค้ำประกัน ทำให้ CoreWeave โดดเด่นกว่าคู่แข่ง Neocloud รายเล็ก แม้ยังต้องแข่งกับ Hyperscaler รายใหญ่ ส่วนด้าน Optionality เหมาะสมแล้วที่ยังจำกัด เพราะภาระหนี้และสัญญาระยะยาวทำให้ความยืดหยุ่นในการขยายไปธุรกิจอื่นมีน้อย",
                "pros":  [
-                            "รายได้ Q3 2026 พุ่ง 168% YoY แตะ $3.66 พันล้าน พร้อม backlog $132.5 พันล้าน และปรับเพิ่มเป้ารายได้ปี 2026 เป็น $13.0–$13.3 พันล้าน",
-                            "แผนระดมทุนกว่า $9.5 พันล้านในเดือนธันวาคม รวมถึงดีลหุ้น $3.0 พันล้านกับ Jane Street ที่ $60 ช่วยรองรับเงินทุนระดับบริษัทแม่ถึงปี 2027",
-                            "Fitch ให้อันดับเครดิต \u0027A-(EXP)\u0027 เมื่อ 1 ธันวาคม แก่วงเงินกู้ $4.3 พันล้านสำหรับคลัสเตอร์ NVIDIA GB300 ของ Meta ยืนยันการเข้าถึงหนี้ต้นทุนต่ำแบบแยกความเสี่ยง",
-                            "Adjusted Operating Margin แตะ 10% ($379 ล้าน) เร็วกว่ากำหนดใน Q3 2026 ควบคู่กับ Adjusted EBITDA Margin สูงถึง 62%"
+                            "การระดมทุนเดือนธันวาคม 2026 (หุ้น 3 พันล้านดอลลาร์จาก Jane Street และเงินกู้ Meta-backed 4.347 พันล้านดอลลาร์) ปิดความต้องการทุนระดับบริษัทแม่ตลอดปี 2027",
+                            "รายได้ไตรมาส 3 ปี 2026 โต 168% YoY แตะ 3.66 พันล้านดอลลาร์ พร้อมปรับเพิ่มเป้าทั้งปีเป็น 1.30–1.33 หมื่นล้านดอลลาร์",
+                            "Backlog สูงถึง 1.325 แสนล้านดอลลาร์ โดยมีกำลังไฟฟ้าที่ใช้งานจริงกว่า 1.7 GW และทำสัญญาแล้ว 4.6 GW",
+                            "เป็นผู้ให้บริการคลาวด์รายแรกที่เผยผลทดสอบ MLPerf Training บนคลัสเตอร์ NVIDIA Vera Rubin (NVL72) แบบหลายแร็ก",
+                            "Brad Gerstner แห่ง Altimeter Capital เปิดเผยว่ากลับเข้าซื้อหุ้น CRWV วันที่ 23 ธันวาคม ช่วยหนุนบรรยากาศการลงทุน"
                         ],
                "risks":  [
-                             "ความเสี่ยงรีไฟแนนซ์: หนี้ระยะสั้นครบกำหนดใน 1 ปีสูงถึง $10.57 พันล้าน ณ Q3 2026 หากตลาดสินเชื่อตึงตัว ต้นทุนกู้ยืมของ SPV ใหม่จะสูงขึ้น",
-                             "การกระจุกตัวของลูกค้า: ลูกค้ารายใหญ่ที่สุดคิดเป็น 67% ของรายได้ปี 2025 ทำให้กระแสเงินสดอ่อนไหวต่อการต่อสัญญาของ hyperscaler",
-                             "การลดสัดส่วนผู้ถือหุ้น (Dilution): Pre-funded warrants 43 ล้านหน่วย วอร์แรนต์ราคาใช้สิทธิ $95 อีก 50 ล้านหน่วย และหุ้น ATM จะเพิ่มจำนวนหุ้นและกดดันการฟื้นตัว",
-                             "ความเสี่ยงด้านการส่งมอบและพลังงาน: งบลงทุนปี 2026 ที่ $37–$39 พันล้าน และเป้าไฟฟ้า \u003e1.85 GW มีโอกาสสะดุดหากสายส่งหรือซัพพลายเชนล่าช้า"
+                             "ดอกเบี้ยจ่ายอาจกดดันกำไรดำเนินงานต่อเนื่อง หากส่วนต่างอัตราดอกเบี้ยขยายตัวหรือการส่งมอบล่าช้า",
+                             "ความเสี่ยงจากการกระจุกตัวของลูกค้า (Microsoft 67% ของรายได้ปี 2025) และความผันผวนของงบลงทุนห้องแล็บ AI",
+                             "ความเสี่ยง Dilution จากโครงการออกหุ้น ATM และวอร์แรนต์ที่ออกให้ Jane Street",
+                             "ค่าเสื่อมราคา GPU ที่รวดเร็วและแรงกดดันต่อค่าเช่าเมื่อมีอุปทานคลาวด์คู่แข่งเข้าตลาดมากขึ้น",
+                             "แนวต้านทางเทคนิคบริเวณ EMA 100 (64.75 ดอลลาร์) และ EMA 200 (76.46 ดอลลาร์)"
                          ],
-               "summary":  "CoreWeave (NASDAQ: CRWV) ปิดที่ $43.93 เมื่อวันที่ 10 ธันวาคม 2026 (-6.41%) ยังอยู่ในขาลงทางเทคนิคชัดเจนแม้ธุรกิจเติบโตก้าวกระโดด โดยรายได้ Q3 2026 พุ่ง 168% YoY แตะ $3.66 พันล้าน พร้อม backlog $132.5 พันล้าน และแพ็กเกจระดมทุนกว่า $9.5 พันล้านในเดือนธันวาคม (นำโดยดีล $3.0 พันล้านกับ Jane Street) ช่วยรองรับเงินทุนถึงปี 2027 ทว่าหนี้สิน $46.87 พันล้าน ดอกเบี้ยจ่าย $846 ล้านต่อไตรมาส แรงกดดัน dilution และข่าวคู่แข่ง Nscale ระงับโครงการเมื่อ 10 ธันวาคม ยังกดหุ้นใกล้จุดต่ำสุดรอบ 52 สัปดาห์ที่ $37.40",
-               "technical":  "CRWV ยังอยู่ในแนวโน้มขาลงชัดเจนหลังเข้าตลาดมาแล้ว 429 วันทำการตั้งแต่เดือนมีนาคม 2025 ราคาปิดวันที่ 10 ธันวาคม 2026 ที่ $43.93 อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA — เส้นแนวโน้มที่ให้น้ำหนักราคาล่าสุด) ทั้งสามเส้นซึ่งเรียงตัวแบบขาลง คือ EMA 50 ที่ $57.14, EMA 100 ที่ $68.03 และ EMA 200 ที่ $79.27 บน Bollinger Bands (กรอบความผันผวน 20 วัน) ราคาอยู่ต่ำกว่าเส้นกลาง $47.70 และไหลเข้าใกล้ขอบล่าง $39.15 รวมถึงอยู่ใกล้ก้นกรอบรอบ 52 สัปดาห์ ($37.40–$138.25) ด้านโมเมนตัมยังอ่อนแอแต่เริ่มมีสัญญาณชะลอแรงขาย: RSI 14 (ดัชนีวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 42.23 ขณะที่ MACD (เครื่องมือจับจังหวะแนวโน้ม) ยังติดลบที่ -2.97 แต่ตัดขึ้นเหนือเส้น Signal ที่ -3.52 เล็กน้อย (histogram +0.56) ก่อนถูกแรงขาย -6.41% ในวันที่ 10 ธันวาคมกดทับอีกครั้ง ปริมาณซื้อขาย 42.90 ล้านหุ้น ต่ำกว่าค่าเฉลี่ย 20 วันที่ 62.44 ล้านหุ้นราว 31% แสดงว่ายังไม่ใช่แรงเทขายล้างพอร์ต แนวรับสำคัญอยู่ที่ $39.15 และ $37.40 ส่วนแนวต้านอยู่ที่ $47.70 และโซน $56.26–$57.14"
+               "summary":  "CoreWeave (NASDAQ:CRWV) ปิดที่ 57.05 ดอลลาร์เมื่อวันที่ 24 ธันวาคม 2026 ฟื้นตัวระยะสั้นหลังร่วงลงเกือบ 59% จากจุดสูงสุดรอบ 52 สัปดาห์ (138.25 ดอลลาร์) แรงหนุนมาจากดีลระดมทุนใหญ่เดือนธันวาคม—ขายหุ้นให้ Jane Street 3 พันล้านดอลลาร์ และเงินกู้ระดับ Investment Grade ที่มีสัญญา Meta หนุนหลัง 4.347 พันล้านดอลลาร์—รวมถึงข่าว Altimeter Capital กลับเข้าซื้อหุ้น ทางเทคนิค ราคาทะลุ EMA 50 (54.87 ดอลลาร์) พร้อมโมเมนตัมที่ดีขึ้น แต่ยังต่ำกว่า EMA 100 และ 200 จึงคงมุมมองเป็นกลาง ส่วนจุดแข็งระยะยาวมี Backlog 1.325 แสนล้านดอลลาร์หนุน แต่ภาระหนี้สูงทำให้ควรเฝ้าระวังต่อไป",
+               "technical":  "ณ วันที่ 24 ธันวาคม 2026 (มีข้อมูลซื้อขาย 439 วัน) CRWV ปิดที่ 57.05 ดอลลาร์ (+2.35%) แนวโน้มใหญ่ยังเป็นขาลง แม้ราคาจะดีดกลับเหนือ EMA 50 (54.87 ดอลลาร์) ได้ แต่ยังอยู่ต่ำกว่า EMA 100 (64.75 ดอลลาร์) และ EMA 200 (76.46 ดอลลาร์) โดยเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (เส้นบอกแนวโน้มที่ให้น้ำหนักราคาล่าสุด) ทั้งสามเรียงตัวแบบขาลงจากสั้นไปยาว อย่างไรก็ดี โมเมนตัมระยะสั้นเริ่มฟื้นตัว MACD 12/26/9 (เครื่องมือวัดแรงส่งและแนวโน้ม) อยู่ที่ 0.71 เหนือเส้น Signal ที่ -1.13 โดยมี Histogram เป็นบวกที่ 1.83 สะท้อนแรงซื้อระยะสั้นที่ดีขึ้น ขณะที่ RSI 14 (มาตรวัดแรงซื้อ-ขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป เกิน 70 คือซื้อมากเกินไป) อยู่ที่ 58.29 อยู่ในโซนกลางค่อนไปทางแข็งแกร่ง เมื่อเทียบ Bollinger Bands 20/2 (กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน ที่ 48.73 ดอลลาร์) ราคาเข้าใกล้กรอบบนที่ 59.27 ดอลลาร์ ในกรอบ 52 สัปดาห์ (37.40–138.25 ดอลลาร์) ราคาสูงกว่าจุดต่ำสุดราว 19.5% และยังต่ำกว่าจุดสูงสุด 58.7% ด้านปริมาณซื้อขายอยู่ที่ 27.06 ล้านหุ้น คิดเป็นราว 53% ของค่าเฉลี่ย 20 วัน (51.35 ล้านหุ้น) จึงยังขาดแรงยืนยันจากวอลุ่ม แนวรับสำคัญอยู่แถว 54.87 และ 48.73 ดอลลาร์ แนวต้านอยู่ที่ 59.27 และ 64.75 ดอลลาร์"
            },
     "sources":  [
                     {
-                        "date":  "2026-03-02",
-                        "publisher":  "SEC EDGAR (CoreWeave Form 10-K)",
-                        "title":  "CoreWeave, Inc. FY2025 Annual Report (Form 10-K)",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/0001769628-26-000104-index.htm"
-                    },
-                    {
-                        "date":  "2026-11-10",
-                        "publisher":  "SEC EDGAR (CoreWeave Form 8-K)",
-                        "title":  "CoreWeave Reports Q3 2026 Financial Results and Raises FY2026 Guidance",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/0001769628-26-000461-index.htm"
-                    },
-                    {
-                        "date":  "2026-11-12",
-                        "publisher":  "SEC EDGAR (CoreWeave Form 10-Q)",
-                        "title":  "CoreWeave, Inc. Quarterly Report for Period Ended September 30, 2026 (Form 10-Q)",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/0001769628-26-000465-index.htm"
-                    },
-                    {
-                        "date":  "2026-12-07",
+                        "date":  "2026-12-14",
                         "publisher":  "CoreWeave Investor Relations",
-                        "title":  "CoreWeave Announces $3.0 Billion Equity Offering and Financing Strategy Through 2027",
+                        "title":  "CoreWeave Investor Relations — Press Releases \u0026 Financial Results (Q3 2026 \u0026 Dec 2026 Financing)",
                         "url":  "https://investors.coreweave.com"
                     },
                     {
-                        "date":  "2026-12-07",
-                        "publisher":  "SEC EDGAR (CoreWeave Filings)",
-                        "title":  "CoreWeave, Inc. Form 8-K: Underwriting Agreement for $3.0 Billion Equity and Warrant Offering",
+                        "date":  "2026-12-11",
+                        "publisher":  "U.S. Securities and Exchange Commission",
+                        "title":  "SEC EDGAR Filings for CoreWeave, Inc. (CIK 0001769628 — FY2025 Form 10-K, Q3 2026 Form 10-Q, Dec 2026 Form 8-K)",
                         "url":  "https://www.sec.gov/edgar/browse/?CIK=0001769628"
+                    },
+                    {
+                        "date":  "2026-12-11",
+                        "publisher":  "Nasdaq",
+                        "title":  "Annual Changes to the Nasdaq-100 Index (December 2026 Reconstitution)",
+                        "url":  "https://www.nasdaq.com"
+                    },
+                    {
+                        "date":  "2026-12-14",
+                        "publisher":  "Business Wire",
+                        "title":  "CoreWeave Financing DDTL IV-V Closes $4.347 Billion Investment-Grade DDTL 4.5 Facility",
+                        "url":  "https://www.businesswire.com"
+                    },
+                    {
+                        "date":  "2026-12-23",
+                        "publisher":  "Investing.com",
+                        "title":  "Altimeter Capital Brad Gerstner Re-enters CoreWeave (CRWV) After Sell-Off",
+                        "url":  "https://www.investing.com"
                     }
                 ],
     "revenueMix":  {
@@ -750,11 +760,11 @@
                        "segments":  [
                                         {
                                             "ai":  "ai",
-                                            "name":  "AI Cloud Infrastructure (GPU Compute)",
-                                            "name_th":  "โครงสร้างพื้นฐานคลาวด์ AI (กำลังประมวลผล GPU)",
+                                            "name":  "AI cloud (GPU infrastructure \u0026 services)",
+                                            "name_th":  "AI Cloud (โครงสร้างพื้นฐานและบริการ GPU)",
                                             "pct":  100
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/0001769628-26-000104-index.htm"
+                       "source":  "https://www.sec.gov/edgar/browse/?CIK=0001769628"
                    }
 }

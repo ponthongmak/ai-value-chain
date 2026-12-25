@@ -1,0 +1,39 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["industries", "metrics"],
+  "properties": {
+    "industries": { "type": "string", "description": "Which industry groups of the sources this sector was matched to, e.g. 'Damodaran US: Semiconductor'" },
+    "metrics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["key", "lo", "hi", "anchor", "method", "why_en", "why_th", "sources"],
+        "properties": {
+          "key": { "type": "string", "enum": ["g_rev", "g_gp", "q_gpa", "q_om", "q_fcfm", "q_roa", "q_de"] },
+          "lo": { "type": "number", "description": "Lower cut-off as a decimal (0.15 = 15%); debt/equity as a multiple (0.5 = 0.5x)" },
+          "hi": { "type": "number", "description": "Upper cut-off, same unit, greater than lo" },
+          "anchor": { "type": "string", "description": "The figure(s) read from the source, with year, e.g. 'Semiconductor operating margin 29.6% (Jan 2026, 68 firms)'" },
+          "method": { "type": "string", "enum": ["quartiles", "from-average", "academic", "none"] },
+          "why_en": { "type": "string", "description": "One short sentence: how lo and hi follow from the anchor" },
+          "why_th": { "type": "string", "description": "The same sentence in Thai" },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["title", "publisher", "url", "date"],
+              "properties": {
+                "title": { "type": "string" },
+                "publisher": { "type": "string" },
+                "url": { "type": "string" },
+                "date": { "type": "string", "description": "Data date or publication year" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -2,85 +2,47 @@
     "ticker":  "NRG",
     "name":  "NRG Energy",
     "symbol":  "NYSE:NRG",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:32:45Z",
+    "generatedAt":  "2026-12-25T14:33:11Z",
     "costUsd":  null,
-    "stance":  "bearish",
+    "durationSec":  87,
+    "tokens":  null,
+    "stance":  "neutral",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NYSE:NRG",
                        "yahoo":  "NRG",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:30:01Z",
-                       "price":  98.23,
-                       "open":  99.84,
-                       "high":  102.77,
-                       "low":  98.17,
-                       "volume":  4569900,
-                       "avgVolume20":  3353175,
-                       "changePct":  -3.17,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T14:31:49Z",
+                       "price":  109.45,
+                       "open":  108.99,
+                       "high":  110.5,
+                       "low":  108.51,
+                       "volume":  1046400,
+                       "avgVolume20":  3616305,
+                       "changePct":  0.61,
                        "historyDays":  501,
-                       "ema50":  99.1,
-                       "ema100":  106.96,
-                       "ema200":  119.06,
+                       "ema50":  101.18,
+                       "ema100":  106.64,
+                       "ema200":  117.73,
                        "bb":  {
-                                  "upper":  104.36,
-                                  "middle":  96.39,
-                                  "lower":  88.41
+                                  "upper":  111.25,
+                                  "middle":  102.04,
+                                  "lower":  92.82
                               },
                        "macd":  {
-                                    "macd":  0.95,
-                                    "signal":  0.38,
-                                    "hist":  0.58
+                                    "macd":  3.25,
+                                    "signal":  2.27,
+                                    "hist":  0.97
                                 },
-                       "rsi14":  51.35,
+                       "rsi14":  63.45,
                        "high52w":  189.96,
                        "low52w":  79.65,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         137.66
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         142.21
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         147.11
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         149.36
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         149.11
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         146.06
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         140.8
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         136.7
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         141.01
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         138.01
-                                     ],
                                      [
                                          "2026-07-08",
                                          137.48
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          98.23
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         96.77
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         99.85
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         100.94
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         103.8
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         106.11
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         107.15
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         109.08
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         107.82
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         108.79
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         109.45
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          139.29,
-                                          139.4,
-                                          139.7,
-                                          140.08,
-                                          140.44,
-                                          140.66,
-                                          140.66,
-                                          140.51,
-                                          140.53,
-                                          140.43,
                                           140.31,
                                           140.32,
                                           140.32,
@@ -642,111 +634,125 @@
                                           99.12,
                                           99.04,
                                           99.13,
-                                          99.1
+                                          99.1,
+                                          99.01,
+                                          99.04,
+                                          99.11,
+                                          99.3,
+                                          99.57,
+                                          99.86,
+                                          100.22,
+                                          100.52,
+                                          100.85,
+                                          101.18
                                       ]
                    },
     "en":  {
-               "caution":  "NRG remains in a clear technical downtrend, trading 48% below its $189.96 52-week high and facing heavy selling whenever shares approach the 50-day EMA near $99.10. Texas wholesale power prices have softened as rapid solar and battery additions cap peak pricing, which weighed on investor sentiment and prompted November target cuts from Goldman Sachs and BMO. In addition, the $4 billion LS Power divestiture still needs FERC and New York regulatory approvals before its targeted Q2 2027 close.",
+               "caution":  "The main near-term caution is execution and regulatory risk rather than immediate balance-sheet stress. The 1.2 GW Texas BYOP hyperscaler deal is still pending final announcement amid ERCOT interconnection pauses and water-use scrutiny. Meanwhile, the $4.0 billion LS Power asset sale will not close until Q2 2027 and requires FERC, HSR, and New York regulatory approvals. Investors should also watch potential legal or customer-churn fallout from the December 4, 2026 data breach, plus the stock\u0027s inability so far to reclaim its 200-day EMA at $117.73 on convincing volume.",
                "cons":  [
-                            "Shares sit 48.3% below their $189.96 52-week high and rejected the $99.10 50-day EMA on 36% above-average volume on Dec 10, 2026.",
-                            "Surging solar and battery supply in Texas has compressed ERCOT wholesale power prices, prompting November target trims from Goldman Sachs ($149) and BMO ($124).",
-                            "The 1.2 GW Texas hyperscaler plant is not scheduled to come online until late 2029, leaving near-term AI revenue minimal.",
-                            "A Dec 4, 2026 Form 8-K disclosed an unauthorized third-party customer data breach, adding reputational risk despite no operational impact."
+                            "Shares remain 7.0% below the 200-day EMA ($117.73) and 42.4% below the 52-week high ($189.96), with all three EMAs stacked bearishly.",
+                            "Citi ($180 to $149 on Dec 15, 2026) and Jefferies ($131 to $120 on Dec 16–17, 2026) both trimmed targets despite keeping Buy ratings.",
+                            "A December 4, 2026 SEC Form 8-K disclosed a third-party data breach exposing customer names, addresses, and dates of birth.",
+                            "The flagship 1.2 GW Texas data center deal remains unsigned amid ERCOT interconnection pauses and state-level grid reviews.",
+                            "The Dec 24 advance occurred on thin 1.05M volume—just 29% of the 20-day average—signaling weak conviction behind the rally."
                         ],
-               "fundamental":  "NRG Energy pairs a large U.S. retail electricity and Vivint Smart Home franchise with a dispatchable natural gas fleet across Texas and the East. Following the Jan 30, 2026 LS Power acquisition, Q3 2026 revenue climbed 24% year-over-year to $9.47 billion, Adjusted EBITDA jumped 67% to $2.01 billion, and Adjusted EPS hit $4.68, with East expanding to 53% of nine-month 2026 revenue. Management reaffirmed 2026 free cash flow before growth of $2.8–$3.3 billion and guided 2027 to $2.9–$3.4 billion. Selling 4.9 GW back to LS Power for $4 billion in cash (8.0x 2027E EBITDA) lets NRG slash debt by $3 billion and buy back $3 billion in shares while keeping its entire PJM fleet, ~10 GW in ERCOT, and its 1.2 GW BYOP hyperscaler project.",
-               "headline":  "Strong Q3 cash flow and $4B asset sale clash with bearish chart",
+               "fundamental":  "NRG Energy operates an integrated power model combining roughly 89% retail electricity revenue across East and Texas markets, a dispatchable natural gas fleet, and Vivint Smart Home services. On November 9, 2026, Q3 2026 Adjusted EBITDA jumped 67% year-over-year to $2,013 million on $9.47 billion revenue (+24% YoY), beating estimates with $4.68 Adjusted EPS. Management reaffirmed FY2026 guidance and set FY2027 Adjusted EPS guidance at $8.05–$10.05. Crucially, NRG\u0027s AI value-chain angle is scarcity capacity rather than pure-play compute: clearing 6,203 MW in PJM\u0027s 2029–2030 auction at $338/MW-day locks in multi-year cash flow from tightening Eastern grids, while the planned $4.0 billion LS Power divestiture simplifies the fleet for debt paydown and buybacks.",
+               "headline":  "PJM auction windfall drives rebound, but 200-day EMA resistance remains",
                "news":  [
-                            "On Nov 9, 2026, NRG reported Q3 Adjusted EPS of $4.68 and Adjusted EBITDA of $2.01 billion (+67% YoY), reaffirmed FY2026 guidance, and initiated FY2027 Adjusted EBITDA guidance of $5.5–$6.0 billion.",
-                            "Alongside Q3 results on Nov 9, 2026, NRG agreed to sell six gas plants (~4.9 GW) to LS Power for $4 billion in cash to fund $3 billion each in debt reduction and share buybacks; the deal cleared U.S. HSR antitrust review on Dec 3, 2026.",
-                            "In November 2026, Goldman Sachs ($167 to $149), BMO Capital ($147 to $124), and Raymond James ($152 to $150) trimmed price targets on softer Texas power pricing, while Wells Fargo ($182, Dec 4) and DBS ($160, Dec 7) reiterated Buy ratings.",
-                            "In a Dec 4, 2026 Form 8-K, NRG disclosed unauthorized third-party access to limited customer data (names, addresses, dates of birth), confirming no financial data was exposed and power operations were unaffected."
+                            "December 22–23, 2026 (PJM capacity auction): NRG disclosed via Form 8-K that it cleared 6,203 MW in the PJM 2029–2030 delivery-year capacity auction at an average clearing price of $338/MW-day, matching the federally approved price cap amid tight grid supply and data center demand.",
+                            "December 15–17, 2026 (Analyst updates): Citigroup cut its price target from $180 to $149 (Dec 15) and Jefferies lowered its target from $131 to $120 (Dec 16–17), while Wells Fargo maintained its $182 target; all three kept Buy/Overweight ratings.",
+                            "December 4, 2026 (Cybersecurity disclosure): NRG filed an Item 8.01 Form 8-K confirming an unauthorized third party accessed customer and prospect names, addresses, and dates of birth. Power plants and financial data were unaffected, and NRG deemed the incident non-material at filing.",
+                            "November 9, 2026 (Q3 earnings \u0026 $4B asset sale): NRG beat Q3 2026 estimates with $4.68 Adjusted EPS and $2,013 million Adjusted EBITDA, initiated FY2027 Adjusted EPS guidance of $8.05–$10.05, and agreed to sell 4.9 GW of gas plants to LS Power for $4.0 billion cash to fund buybacks and debt reduction."
                         ],
-               "opportunity":  "For long-term AI infrastructure holders, NRG offers cash-generative exposure to dispatchable gas power without relying purely on speculative buildouts. Retaining its full PJM footprint and roughly 10 GW in ERCOT—two of the tightest U.S. data center grids—gives NRG a credible runway to sign additional Bring Your Own Power contracts beyond its initial 1.2 GW Texas hyperscaler deal. Meanwhile, $3 billion in planned buybacks and $3 billion in debt reduction from the $4 billion divestiture could support per-share cash flow once ERCOT pricing stabilizes.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity profile is broadly fair—direct AI revenue exposure is genuinely low today because retail power and Vivint Smart Home dominate sales and the 1.2 GW Texas hyperscaler plant will not start until late 2029. However, optionality deserves a modest upward revision: after integrating LS Power, NRG retained its entire PJM footprint, ~10 GW in ERCOT, and CPower virtual power plants, creating room for more BYOP deals. Conversely, bottleneck and pricing power should be nudged lower because fast-growing Texas solar and battery capacity have capped ERCOT wholesale power prices in 2026.",
+               "opportunity":  "NRG\u0027s core long-term opportunity lies in monetizing scarce dispatchable power as AI data center loads strain U.S. grids. Clearing 6,203 MW at PJM\u0027s $338/MW-day cap offers concrete, contracted revenue visibility out to 2029–2030 without speculative construction risk. In Texas, finalizing the 1.2 GW Bring Your Own Power (BYOP) hyperscaler agreement—scalable up to 2.4 GW—would validate NRG\u0027s disciplined, customer-backed build model. Alongside this, closing the $4.0 billion LS Power divestiture in Q2 2027 gives management capacity for $3 billion in buybacks (2026–2027) and $2 billion in debt reduction, supporting per-share cash flow compounding.",
+               "opportunityCheck":  "The page\u0027s AI-opportunity profile is broadly sensible, though one sub-score deserves a nudge higher. Keeping direct AI revenue exposure very low fits FY2025 results, where nearly all revenue still comes from conventional retail electricity and smart home subscriptions rather than hyperscaler contracts. However, we would raise bottleneck and pricing power slightly after PJM\u0027s 2029–2030 auction cleared 6,203 MW for NRG at the $338/MW-day price cap, proving existing gas capacity carries real scarcity pricing. Optionality should stay moderate until the 1.2 GW Texas BYOP data center deal moves from talks to a signed contract.",
                "pros":  [
-                            "Q3 2026 Adjusted EBITDA surged 67% YoY to $2.01 billion and Adjusted EPS reached $4.68 on Nov 9, 2026, comfortably beating consensus.",
-                            "Agreed on Nov 9, 2026 to sell 4.9 GW of gas plants to LS Power for $4 billion (cleared U.S. antitrust on Dec 3), funding $3 billion in buybacks and $3 billion in debt reduction.",
-                            "Retained its entire PJM fleet, ~10 GW of ERCOT gas capacity, and its 1.2 GW Texas Bring Your Own Power (BYOP) hyperscaler project.",
-                            "Reaffirmed 2026 free cash flow before growth of $2.8–$3.3 billion and initiated 2027 guidance of $2.9–$3.4 billion alongside an 8% dividend hike plan."
+                            "Cleared 6,203 MW in PJM\u0027s 2029–2030 capacity auction (Dec 22–23, 2026) at $338/MW-day, hitting the federal price cap and boosting multi-year cash flow visibility.",
+                            "Q3 2026 Adjusted EPS of $4.68 and Adjusted EBITDA of $2,013 million (+67% YoY) beat consensus on November 9, 2026.",
+                            "Agreed to sell 4.9 GW of gas plants to LS Power for $4.0 billion cash (8.0x 2027E EV/EBITDA) to fund $3 billion in buybacks and $2 billion in debt reduction.",
+                            "Short-term momentum is constructive: MACD is positive (3.25 vs 2.27 signal) and price sits above the 50-day ($101.18) and 100-day ($106.64) EMAs."
                         ],
                "risks":  [
-                             "Sustained weakness in ERCOT forward power prices if Texas solar and battery additions outpace data center load growth.",
-                             "Execution, construction-cost, and permitting delays on the $3.2 billion, 1.2 GW BYOP gas plant targeted for late 2029.",
-                             "Regulatory delays from FERC or New York authorities on closing the $4 billion LS Power asset sale in Q2 2027.",
-                             "Potential customer churn, remediation costs, or litigation stemming from the Dec 2026 cybersecurity data disclosure."
+                             "ERCOT interconnection pauses or regulatory hurdles delaying or shrinking the 1.2 GW Texas BYOP data center contract.",
+                             "Regulatory delays or closing conditions on the $4.0 billion LS Power asset sale (FERC, HSR, and New York PSC approvals).",
+                             "Potential class-action litigation, regulatory fines, or retail customer churn following the December 4, 2026 data breach.",
+                             "Volatility in wholesale natural gas and power spark spreads, alongside higher 2027 interest and depreciation costs flagged in guidance.",
+                             "Long-term technical overhang below the 200-day EMA ($117.73) and thin holiday-week volume failing to confirm the rebound."
                          ],
-               "summary":  "NRG Energy closed at $98.23 on Dec 10, 2026, down 3.17% on heavy volume and 48% below its $189.96 52-week high. Fundamentally, the moat remains intact: Q3 2026 Adjusted EBITDA jumped 67% year-over-year to $2.01 billion, the 1.2 GW Texas hyperscaler power project is on track, and a $4 billion gas-plant sale cleared U.S. antitrust review on Dec 3, 2026 to fund $3 billion in buybacks and $3 billion in debt cuts. Yet softer Texas power prices and November analyst target trims keep the chart firmly bearish.",
-               "technical":  "NRG sits in a clear primary downtrend as of Dec 10, 2026. At $98.23, price trades below all three exponential moving averages—EMA 50 ($99.10), EMA 100 ($106.96), and EMA 200 ($119.06), which measure average trend prices—stacked in bearish order (50 \u003c 100 \u003c 200). Momentum shows only a fragile pause in selling: the MACD (12/26/9, a trend-momentum gauge) stands at 0.95 above its 0.38 signal line with a +0.58 histogram, while RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 overbought) sits neutral at 51.35. Within the 20-day Bollinger Bands (a volatility channel), NRG rests just above the middle band ($96.39), well inside the $88.41–$104.36 range, yet sits near the bottom fifth of its $79.65–$189.96 52-week range. Critically, Dec 10\u0027s 3.17% drop occurred on 4.57 million shares—36% above the 20-day average of 3.35 million—confirming strong resistance near $99.10–$104.36. Key support lies at $96.39, then $88.41 and the $79.65 52-week low."
+               "summary":  "NRG Energy (NYSE:NRG) is rebounding to $109.45 after clearing 6,203 MW in PJM\u0027s 2029–2030 capacity auction at a capped $338/MW-day (Dec 22–23, 2026), reinforcing its November 9 Q3 beat ($4.68 Adjusted EPS) and $4.0 billion LS Power gas-plant divestiture. Technically, the posture is neutral: price reclaimed the 50- and 100-day EMAs with positive MACD and RSI 14 at 63.45, yet remains 7.0% below the 200-day EMA ($117.73) on light 29%-of-average volume. The long-term retail-plus-gas moat remains intact, though a Dec 4 customer data breach and analyst target trims bear watching.",
+               "technical":  "NRG shows a constructive short-term rebound inside an unresolved longer-term downtrend, keeping the technical posture neutral. At $109.45 (as of Dec 24, 2026), shares trade above the 50-day EMA ($101.18) and 100-day EMA ($106.64), but remain 7.0% below the 200-day EMA ($117.73). The three EMAs—smoothed trend averages—stay stacked bearishly (50 \u003c 100 \u003c 200), meaning $117.73 acts as key overhead resistance while $106.64 and $101.18 serve as nearby support. Momentum favors buyers: MACD (12/26/9, a trend-following gauge) sits at 3.25 above its 2.27 signal line with a +0.97 histogram, and RSI 14 (a 0–100 momentum gauge where above 70 is overbought) reads 63.45. Volatility-wise, price sits near the upper Bollinger Band ($111.25; middle $102.04, lower $92.82), yet remains in the bottom 27% of its 52-week range ($79.65–$189.96). Volume confirmation is weak: Dec 24 turnover of 1.05 million shares was only 29% of the 20-day average (3.62 million), suggesting thin holiday participation rather than decisive institutional accumulation."
            },
     "th":  {
-               "caution":  "กราฟราคา NRG ยังอยู่ในแนวโน้มขาลงอย่างชัดเจน โดยอยู่ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ที่ $189.96 ถึง 48% และมักเผชิญแรงขายหนักทุกครั้งที่เข้าใกล้เส้น EMA 50 แถว $99.10 ขณะที่ราคาไฟฟ้าขายส่งในเท็กซัสอ่อนตัวลงจากกำลังผลิตโซลาร์และแบตเตอรี่ที่เพิ่มขึ้นเร็ว ส่งผลให้ Goldman Sachs และ BMO ปรับลดราคาเป้าหมายในเดือน พ.ย. อีกทั้งดีลขายโรงไฟฟ้า $4 พันล้านให้ LS Power ยังต้องรอการอนุมัติจาก FERC และหน่วยงานรัฐนิวยอร์กก่อนปิดดีลตามเป้าใน Q2 2027",
+               "caution":  "ความเสี่ยงระยะสั้นหลักอยู่ที่การดำเนินการและกฎระเบียบมากกว่างบดุล ดีลโรงไฟฟ้า BYOP ขนาด 1.2 GW ในเท็กซัสสำหรับไฮเปอร์สเกลเลอร์ยังรอการประกาศอย่างเป็นทางการ ท่ามกลางการชะลอเชื่อมโยงระบบสายส่งของ ERCOT และการตรวจสอบด้านการใช้น้ำ ขณะที่ดีลขายสินทรัพย์ให้ LS Power มูลค่า $4.0 พันล้านจะปิดดีลได้ใน Q2 2027 และต้องรอการอนุมัติจาก FERC, HSR และหน่วยงานกำกับในนิวยอร์ก นอกจากนี้ควรติดตามผลกระทบทางกฎหมายหรืออัตราการย้ายออกของลูกค้าจากเหตุข้อมูลรั่ววันที่ 4 ธ.ค. 2026 รวมถึงการที่ราคายังไม่สามารถยืนเหนือ EMA 200 ที่ $117.73 ด้วยวอลุ่มที่หนาแน่นได้",
                "cons":  [
-                            "ราคาหุ้นอยู่ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ที่ $189.96 ถึง 48.3% และถูกปฏิเสธที่เส้น EMA 50 ($99.10) ด้วยวอลุ่มสูงกว่าค่าเฉลี่ย 36% ในวันที่ 10 ธ.ค. 2026",
-                            "กำลังผลิตโซลาร์และแบตเตอรี่ในเท็กซัสที่โตเร็วช่วยกดราคาไฟขายส่ง ERCOT ส่งผลให้ Goldman Sachs ($149) และ BMO ($124) หั่นราคาเป้าหมายในเดือน พ.ย.",
-                            "โรงไฟฟ้าก๊าซขนาด 1.2 GW สำหรับไฮเปอร์สเกลเลอร์ในเท็กซัสมีกำหนดเดินเครื่องช่วงปลายปี 2029 ทำให้รายได้จาก AI ในระยะสั้นยังน้อยมาก",
-                            "แบบฟอร์ม 8-K วันที่ 4 ธ.ค. 2026 เปิดเผยเหตุข้อมูลลูกค้ารั่วไหลจากบุคคลภายนอก แม้ไม่กระทบการผลิตไฟฟ้าแต่เพิ่มความเสี่ยงด้านชื่อเสียง"
+                            "ราคายังต่ำกว่า EMA 200 ($117.73) อยู่ 7.0% และต่ำกว่าจุดสูงสุด 52 สัปดาห์ ($189.96) ถึง 42.4% โดยเส้น EMA ทั้งสามยังเรียงตัวในฝั่งขาลง",
+                            "Citi (ลดจาก $180 เป็น $149 วันที่ 15 ธ.ค. 2026) และ Jefferies (ลดจาก $131 เป็น $120 วันที่ 16–17 ธ.ค. 2026) ปรับลดราคาเป้าหมายลงแม้ยังให้คำแนะนำ Buy",
+                            "เอกสาร SEC Form 8-K วันที่ 4 ธ.ค. 2026 เปิดเผยเหตุบุคคลภายนอกเข้าถึงข้อมูลลูกค้า (ชื่อ ที่อยู่ และวันเกิด) โดยไม่ได้รับอนุญาต",
+                            "ดีลโรงไฟฟ้าสำหรับศูนย์ข้อมูลขนาด 1.2 GW ในเท็กซัสยังไม่ลงนามอย่างเป็นทางการ ท่ามกลางการชะลอเชื่อมโยงโครงข่ายของ ERCOT และการทบทวนจากภาครัฐ",
+                            "การปรับตัวขึ้นวันที่ 24 ธ.ค. 2026 มีวอลุ่มเพียง 1.05 ล้านหุ้น หรือแค่ 29% ของค่าเฉลี่ย 20 วัน สะท้อนแรงซื้อที่ยังไม่หนักแน่น"
                         ],
-               "fundamental":  "NRG Energy ผสานฐานลูกค้าไฟฟ้าค้าปลีกขนาดใหญ่และธุรกิจ Vivint Smart Home เข้ากับโรงไฟฟ้าก๊าซธรรมชาติที่สั่งจ่ายไฟได้ตามต้องการในเท็กซัสและฝั่งตะวันออก หลังปิดดีลซื้อพอร์ตจาก LS Power วันที่ 30 ม.ค. 2026 รายได้ Q3 2026 พุ่ง 24% YoY สู่ $9.47 พันล้าน Adjusted EBITDA โต 67% สู่ $2.01 พันล้าน และ Adjusted EPS อยู่ที่ $4.68 โดยภูมิภาคตะวันออกขยายสัดส่วนเป็น 53% ของรายได้งวด 9 เดือนปี 2026 ผู้บริหารคงเป้ากระแสเงินสดอิสระก่อนการลงทุนเติบโตปี 2026 ที่ $2.8–$3.3 พันล้าน และเปิดเป้าปี 2027 ที่ $2.9–$3.4 พันล้าน ขณะที่ดีลขายโรงไฟฟ้า 4.9 GW คืนให้ LS Power มูลค่า $4 พันล้าน (8.0x 2027E EBITDA) ช่วยลดหนี้ $3 พันล้านและซื้อหุ้นคืน $3 พันล้าน โดยยังเก็บพอร์ต PJM ทั้งหมด กำลังผลิต ERCOT ~10 GW และโครงการ BYOP 1.2 GW ไว้ครบ",
-               "headline":  "งบ Q3 และดีลขายสินทรัพย์ $4 พันล้านแกร่ง แต่กราฟยังติดขาลง",
+               "fundamental":  "NRG Energy ดำเนินธุรกิจไฟฟ้าครบวงจร โดยมีรายได้ราว 89% มาจากธุรกิจค้าปลีกไฟฟ้าในตลาดภาคตะวันออกและเท็กซัส เสริมด้วยกองโรงไฟฟ้าก๊าซธรรมชาติที่สั่งการได้ (dispatchable) และบริการบ้านอัจฉริยะ Vivint Smart Home เมื่อวันที่ 9 พ.ย. 2026 บริษัทรายงาน Adjusted EBITDA ไตรมาส 3 ปี 2026 ที่ $2,013 ล้าน (+67% YoY) จากรายได้ $9.47 พันล้าน (+24% YoY) และ Adjusted EPS $4.68 ซึ่งสูงกว่าคาดการณ์ พร้อมคงเป้าทั้งปี 2026 และตั้งเป้า Adjusted EPS ปี 2027 ที่ $8.05–$10.05 บทบาทของ NRG ในห่วงโซ่อุปทาน AI คือกำลังผลิตไฟฟ้าที่ขาดแคลน: การประมูลผ่านในตลาด PJM ปี 2029–2030 ได้ 6,203 MW ที่ $338/MW-day ช่วยล็อกกระแสเงินสดระยะยาว ขณะที่ดีลขายโรงไฟฟ้า $4.0 พันล้านให้ LS Power จะช่วยปรับพอร์ตให้กระชับและคืนเงินให้ผู้ถือหุ้นผ่านการลดหนี้และซื้อหุ้นคืน",
+               "headline":  "ข่าวประมูล PJM หนุนหุ้นฟื้นตัว แต่ยังติดแนวต้าน EMA 200",
                "news":  [
-                            "วันที่ 9 พ.ย. 2026 NRG รายงานกำไรปรับปรุง Q3 2026 ที่ $4.68/หุ้น และ Adjusted EBITDA $2.01 พันล้าน (+67% YoY) พร้อมคงเป้าปี 2026 และเปิดเป้า Adjusted EBITDA ปี 2027 ที่ $5.5–$6.0 พันล้าน",
-                            "วันเดียวกัน NRG ประกาศขายโรงไฟฟ้าก๊าซ 6 แห่ง (~4.9 GW) ให้ LS Power มูลค่าเงินสด $4 พันล้าน เพื่อลดหนี้และซื้อหุ้นคืนอย่างละ $3 พันล้าน โดยดีลผ่านด่านป้องกันการผูกขาด (HSR) ของสหรัฐฯ แล้วเมื่อ 3 ธ.ค. 2026",
-                            "เดือน พ.ย. 2026 Goldman Sachs ($167 เหลือ $149), BMO ($147 เหลือ $124) และ Raymond James ($152 เหลือ $150) ปรับลดราคาเป้าหมายจากแรงกดดันราคาไฟเท็กซัส ส่วน Wells Fargo ($182, 4 ธ.ค.) และ DBS ($160, 7 ธ.ค.) ยังคงคำแนะนำ Buy",
-                            "แบบฟอร์ม 8-K วันที่ 4 ธ.ค. 2026 ระบุพบบุคคลภายนอกเข้าถึงข้อมูลลูกค้าบางส่วน (ชื่อ ที่อยู่ วันเกิด) โดยยืนยันว่าไม่มีข้อมูลการเงินรั่วไหลและไม่กระทบการเดินเครื่องโรงไฟฟ้า"
+                            "22–23 ธ.ค. 2026 (ผลประมูลกำลังผลิต PJM): NRG แจ้งผ่าน Form 8-K ว่าชนะการประมูลกำลังผลิตไฟฟ้าในตลาด PJM สำหรับปีส่งมอบ 2029–2030 รวม 6,203 MW ที่ราคาเฉลี่ย $338/MW-day แตะเพดานราคาที่ภาครัฐอนุมัติจากภาวะอุปทานตึงตัวและความต้องการศูนย์ข้อมูล",
+                            "15–17 ธ.ค. 2026 (มุมมองนักวิเคราะห์): Citigroup ปรับลดราคาเป้าหมายจาก $180 เป็น $149 (15 ธ.ค.) และ Jefferies ปรับลดจาก $131 เป็น $120 (16–17 ธ.ค.) ขณะที่ Wells Fargo คงเป้า $182 โดยทั้งสามแห่งยังคงคำแนะนำ Buy/Overweight",
+                            "4 ธ.ค. 2026 (แจ้งเหตุข้อมูลรั่ว): NRG ยื่น Form 8-K ภายใต้ Item 8.01 เปิดเผยว่ามีบุคคลภายนอกเข้าถึงข้อมูลชื่อ ที่อยู่ และวันเกิดของลูกค้าและผู้มุ่งหวัง แต่ยืนยันว่าระบบผลิตไฟฟ้าและข้อมูลทางการเงินไม่ได้รับผลกระทบ และประเมินว่ายังไม่มีนัยสำคัญต่อฐานะการเงิน",
+                            "9 พ.ย. 2026 (งบ Q3 และดีลขายสินทรัพย์ $4 พันล้าน): NRG รายงาน Adjusted EPS ไตรมาส 3 ที่ $4.68 และ Adjusted EBITDA $2,013 ล้าน พร้อมตั้งเป้า Adjusted EPS ปี 2027 ที่ $8.05–$10.05 และตกลงขายโรงไฟฟ้าก๊าซ 4.9 GW ให้ LS Power มูลค่า $4.0 พันล้านเป็นเงินสดเพื่อลดหนี้และซื้อหุ้นคืน"
                         ],
-               "opportunity":  "สำหรับนักลงทุนระยะยาวสายโครงสร้างพื้นฐาน AI หุ้น NRG ให้โอกาสลงทุนในโรงไฟฟ้าก๊าซที่สร้างกระแสเงินสดจริงโดยไม่ต้องพึ่งโครงการเก็งกำไรล้วนๆ การเก็บพอร์ต PJM ทั้งหมดและกำลังผลิต ~10 GW ใน ERCOT ซึ่งเป็นสองกริดที่มีดีมานด์ดาต้าเซ็นเตอร์ตึงตัวที่สุดในสหรัฐฯ เปิดทางให้ NRG เซ็นสัญญา Bring Your Own Power เพิ่มเติมต่อจากดีลแรก 1.2 GW ขณะที่แผนซื้อหุ้นคืน $3 พันล้านและลดหนี้ $3 พันล้านจะช่วยหนุนกระแสเงินสดต่อหุ้นเมื่อราคาไฟ ERCOT เริ่มนิ่ง",
-               "opportunityCheck":  "คะแนนโอกาส AI บนหน้าเว็บถือว่าสมเหตุสมผลในภาพรวม เพราะรายได้จาก AI โดยตรงวันนี้ยังต่ำจริงเนื่องจากรายได้หลักมาจากไฟฟ้าค้าปลีกและ Vivint ส่วนโรงไฟฟ้า 1.2 GW สำหรับดาต้าเซ็นเตอร์จะเริ่มจ่ายไฟปลายปี 2029 อย่างไรก็ดี คะแนนด้าน optionality ควรปรับขึ้นเล็กน้อย เพราะหลังควบรวมพอร์ต LS Power บริษัทยังถือพอร์ต PJM ครบชุด ก๊าซ ~10 GW ใน ERCOT และ CPower ทำให้มีศักยภาพเซ็นดีล BYOP เพิ่ม ในทางกลับกัน คะแนนด้าน bottleneck และอำนาจตั้งราคาควรลดลงเล็กน้อย เพราะโซลาร์และแบตเตอรี่ในเท็กซัสที่โตเร็วช่วยกดเพดานราคาไฟขายส่ง ERCOT ตลอดปี 2026",
+               "opportunity":  "โอกาสระยะยาวของ NRG อยู่ที่การสร้างมูลค่าจากกำลังผลิตไฟฟ้าที่สั่งการได้ ท่ามกลางความต้องการใช้ไฟจากศูนย์ข้อมูล AI ที่ทำให้โครงข่ายสหรัฐฯ ตึงตัว การล็อกกำลังผลิต 6,203 MW ใน PJM ที่ราคาเพดาน $338/MW-day ช่วยเพิ่มความชัดเจนของรายได้ไปจนถึงปี 2029–2030 โดยไม่ต้องแบกรับความเสี่ยงจากการสร้างโรงไฟฟ้าแบบเก็งกำไร ในเท็กซัส หากปิดดีลโรงไฟฟ้า BYOP ขนาด 1.2 GW (ขยายได้ถึง 2.4 GW) กับไฮเปอร์สเกลเลอร์ได้จริง จะเป็นการยืนยันโมเดลธุรกิจที่มีวินัยและมีลูกค้ารองรับ ขณะที่เงินสดจากดีล LS Power $4.0 พันล้าน (คาดปิด Q2 2027) จะช่วยหนุนแผนซื้อหุ้นคืน $3 พันล้าน (2026–2027) และลดหนี้ $2 พันล้าน",
+               "opportunityCheck":  "โครงสร้างคะแนนโอกาสทาง AI ของหน้านี้ถือว่าเหมาะสมในภาพรวม แต่มีหนึ่งด้านที่ควรขยับขึ้นเล็กน้อย การให้คะแนนสัดส่วนรายได้จาก AI ไว้ต่ำมากสอดคล้องกับงบปี FY2025 ที่รายได้เกือบทั้งหมดยังมาจากค่าไฟฟ้าค้าปลีกและบริการบ้านอัจฉริยะทั่วไป ไม่ใช่สัญญาขายไฟตรงให้ศูนย์ข้อมูล อย่างไรก็ตาม ควรปรับคะแนนด้านคอขวดและอำนาจตั้งราคา (bottleneck \u0026 pricing power) ขึ้นเล็กน้อยหลังผลประมูล PJM ปี 2029–2030 เคลียร์ได้ 6,203 MW ที่เพดานราคา $338/MW-day ซึ่งพิสูจน์ว่าโรงไฟฟ้าก๊าซที่มีอยู่จริงมีอำนาจต่อรองจากภาวะขาดแคลน ส่วนด้าน optionality ควรคงไว้ระดับปานกลางจนกว่าดีล BYOP 1.2 GW ในเท็กซัสจะเซ็นสัญญาอย่างเป็นทางการ",
                "pros":  [
-                            "Adjusted EBITDA ไตรมาส 3 ปี 2026 พุ่ง 67% YoY สู่ $2.01 พันล้าน และ Adjusted EPS แตะ $4.68 เมื่อ 9 พ.ย. 2026 สูงกว่าคาดการณ์ตลาดชัดเจน",
-                            "เซ็นสัญญาขายโรงไฟฟ้าก๊าซ 4.9 GW ให้ LS Power มูลค่า $4 พันล้านเมื่อ 9 พ.ย. 2026 (ผ่านด่าน HSR แล้ว 3 ธ.ค.) เพื่อนำเงินซื้อหุ้นคืน $3 พันล้านและลดหนี้ $3 พันล้าน",
-                            "ยังคงถือครองพอร์ตโรงไฟฟ้า PJM ทั้งหมด กำลังผลิตก๊าซใน ERCOT ราว 10 GW และโครงการไฟฟ้าดาต้าเซ็นเตอร์ BYOP 1.2 GW ในเท็กซัสตามแผน",
-                            "คงเป้ากระแสเงินสดอิสระก่อนลงทุนเติบโตปี 2026 ที่ $2.8–$3.3 พันล้าน และเปิดเป้าปี 2027 ที่ $2.9–$3.4 พันล้าน พร้อมแผนขึ้นปันผล 8%"
+                            "ชนะประมูลกำลังผลิต PJM ปี 2029–2030 (22–23 ธ.ค. 2026) รวม 6,203 MW ที่ราคาเฉลี่ย $338/MW-day แตะเพดานราคา ช่วยเพิ่มความแน่นอนของกระแสเงินสดระยะยาว",
+                            "งบไตรมาส 3 ปี 2026 (9 พ.ย. 2026) เติบโตแข็งแกร่ง โดยมี Adjusted EPS $4.68 และ Adjusted EBITDA $2,013 ล้าน (+67% YoY) สูงกว่าคาดการณ์",
+                            "ตกลงขายโรงไฟฟ้าก๊าซ 4.9 GW ให้ LS Power มูลค่า $4.0 พันล้าน (8.0x 2027E EV/EBITDA) เพื่อนำเงินไปซื้อหุ้นคืน $3 พันล้านและลดหนี้ $2 พันล้าน",
+                            "โมเมนตัมระยะสั้นเป็นบวก: MACD อยู่เหนือเส้น signal (3.25 เทียบกับ 2.27) และราคาฟื้นยืนเหนือ EMA 50 ($101.18) และ EMA 100 ($106.64)"
                         ],
                "risks":  [
-                             "ราคาไฟฟ้าล่วงหน้าในตลาด ERCOT อาจอ่อนแอต่อเนื่องหากกำลังผลิตโซลาร์และแบตเตอรี่ในเท็กซัสโตเร็วกว่าความต้องการไฟของดาต้าเซ็นเตอร์",
-                             "ความเสี่ยงด้านต้นทุนก่อสร้าง ใบอนุญาต และความล่าช้าของโรงไฟฟ้า BYOP 1.2 GW มูลค่า $3.2 พันล้านที่มีกำหนดเสร็จปลายปี 2029",
-                             "ความล่าช้าในการอนุมัติจาก FERC หรือหน่วยงานรัฐนิวยอร์ก ซึ่งอาจกระทบกำหนดปิดดีลขายสินทรัพย์ $4 พันล้านใน Q2 2027",
-                             "ความเสี่ยงลูกค้าย้ายค่าย ค่าใช้จ่ายเยียวยา หรือข้อพิพาททางกฎหมายจากเหตุข้อมูลลูกค้ารั่วไหลที่เปิดเผยในเดือน ธ.ค. 2026"
+                             "การชะลอเชื่อมโยงสายส่งของ ERCOT หรือข้อจำกัดด้านกฎระเบียบที่อาจทำให้ดีลโรงไฟฟ้า BYOP 1.2 GW ในเท็กซัสล่าช้าหรือลดขนาด",
+                             "ความล่าช้าในการอนุมัติหรือเงื่อนไขปิดดีลขายสินทรัพย์ให้ LS Power มูลค่า $4.0 พันล้าน (ต้องผ่าน FERC, HSR และหน่วยงานในนิวยอร์ก)",
+                             "ความเสี่ยงด้านคดีความ ค่าปรับ หรือการสูญเสียความเชื่อมั่นลูกค้าจากเหตุข้อมูลรั่ววันที่ 4 ธ.ค. 2026",
+                             "ความผันผวนของราคาก๊าซและส่วนต่างค่าไฟขายส่ง รวมถึงภาระดอกเบี้ยจ่ายและค่าเสื่อมราคาที่สูงขึ้นในปี 2027 ตามที่บริษัทส่งสัญญาณไว้",
+                             "แรงต้านทางเทคนิคระยะยาวใต้เส้น EMA 200 ($117.73) และวอลุ่มซื้อขายช่วงปลายปีที่เบาบางยังไม่ยืนยันการกลับตัว"
                          ],
-               "summary":  "NRG Energy ปิดที่ $98.23 เมื่อ 10 ธ.ค. 2026 ร่วง 3.17% ด้วยวอลุ่มหนาแน่นและต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ที่ $189.96 ถึง 48% ด้านพื้นฐานความได้เปรียบยังอยู่ครบ: Adjusted EBITDA ไตรมาส 3 โต 67% YoY แตะ $2.01 พันล้าน โครงการไฟดาต้าเซ็นเตอร์ 1.2 GW ในเท็กซัสยังเดินหน้าตามแผน และดีลขายโรงไฟฟ้า $4 พันล้านผ่านด่านป้องกันการผูกขาดสหรัฐฯ แล้วเมื่อ 3 ธ.ค. เพื่อนำไปซื้อหุ้นคืนและลดหนี้อย่างละ $3 พันล้าน ทว่าราคาไฟเท็กซัสที่อ่อนตัวและการหั่นราคาเป้าหมายในเดือน พ.ย. ยังกดดันกราฟให้อยู่ในฝั่งขาลง",
-               "technical":  "ณ วันที่ 10 ธ.ค. 2026 NRG ยังอยู่ในแนวโน้มขาลงหลักชัดเจน ราคาปิด $98.23 อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA — ใช้วัดแนวโน้มราคาเฉลี่ย) ทั้ง 3 เส้น ได้แก่ EMA 50 ($99.10), EMA 100 ($106.96) และ EMA 200 ($119.06) ซึ่งเรียงตัวแบบขาลง (50 \u003c 100 \u003c 200) ด้านโมเมนตัมสะท้อนเพียงการพักฐานระยะสั้น โดย MACD 12/26/9 (ตัวชี้วัดแรงส่งแนวโน้ม) อยู่ที่ 0.95 เหนือเส้น Signal ที่ 0.38 พร้อมฮิสโตแกรมบวก +0.58 ส่วน RSI 14 (มาตรวัดโมเมนตัม 0–100; ต่ำกว่า 30 คือขายมากเกินไป เกิน 70 คือซื้อมากเกินไป) อยู่ในโซนกลางที่ 51.35 ในกรอบ Bollinger Bands 20/2 (กรอบวัดความผันผวน) ราคาอยู่เหนือเส้นกลาง $96.39 เล็กน้อย ภายในกรอบ $88.41–$104.36 แต่อยู่ใกล้โซนล่างของกรอบ 52 สัปดาห์ ($79.65–$189.96) จุดสำคัญคือการร่วง 3.17% วันที่ 10 ธ.ค. เกิดบนวอลุ่ม 4.57 ล้านหุ้น สูงกว่าค่าเฉลี่ย 20 วัน (3.35 ล้านหุ้น) ถึง 36% ยืนยันแนวต้านแข็งบริเวณ $99.10–$104.36 โดยมีแนวรับที่ $96.39, $88.41 และจุดต่ำสุดรอบปี $79.65"
+               "summary":  "หุ้น NRG Energy (NYSE:NRG) ฟื้นตัวมาอยู่ที่ $109.45 หลังชนะประมูลกำลังผลิต PJM ปี 2029–2030 รวม 6,203 MW ที่ราคาเพดาน $338/MW-day (22–23 ธ.ค. 2026) ต่อเนื่องจากงบ Q3 วันที่ 9 พ.ย. ที่ออกมาดีกว่าคาด ($4.68 Adjusted EPS) และดีลขายโรงไฟฟ้าก๊าซ $4.0 พันล้านให้ LS Power ในเชิงเทคนิคยังเป็นกลาง: ราคากลับมายืนเหนือ EMA 50 และ 100 พร้อม MACD บวกและ RSI 14 ที่ 63.45 แต่ยังต่ำกว่า EMA 200 ($117.73) อยู่ 7.0% บนปริมาณการซื้อขายที่บางเพียง 29% ของค่าเฉลี่ย พื้นฐานระยะยาวยังแข็งแรง แต่ต้องจับตาเหตุข้อมูลรั่ววันที่ 4 ธ.ค. และการหั่นราคาเป้าหมายของนักวิเคราะห์",
+               "technical":  "NRG แสดงการฟื้นตัวระยะสั้นที่น่าพอใจแต่ยังอยู่ในกรอบแนวโน้มขาลงระยะยาว จึงประเมินมุมมองทางเทคนิคเป็นกลาง (neutral) ณ วันที่ 24 ธ.ค. 2026 ราคาปิดที่ $109.45 ยืนเหนือ EMA 50 ($101.18) และ EMA 100 ($106.64) แต่ยังต่ำกว่า EMA 200 ($117.73) อยู่ 7.0% โดยเส้น EMA ทั้งสาม (ค่าเฉลี่ยเคลื่อนที่ที่ช่วยบอกทิศทางแนวโน้ม) ยังเรียงตัวแบบขาลง (50 \u003c 100 \u003c 200) ทำให้ $117.73 เป็นแนวต้านสำคัญ ส่วน $106.64 และ $101.18 เป็นแนวรับระยะใกล้ ด้านโมเมนตัมฝั่งซื้อได้เปรียบ: MACD (12/26/9 ตัวชี้วัดแนวโน้มและแรงเหวี่ยง) อยู่ที่ 3.25 สูงกว่าเส้น signal ที่ 2.27 ให้ค่าฮิสโทแกรม +0.97 ขณะที่ RSI 14 (มาตรวัดแรงซื้อขาย 0–100 สูงกว่า 70 คือซื้อมากเกินไป) อยู่ที่ 63.45 ในด้านความผันผวน ราคาเข้าใกล้กรอบบนของ Bollinger Bands ($111.25; เส้นกลาง $102.04, กรอบล่าง $92.82) แต่ยังอยู่ในโซนล่างเพียง 27% ของกรอบ 52 สัปดาห์ ($79.65–$189.96) จุดอ่อนสำคัญคือวอลุ่มวันที่ 24 ธ.ค. มีเพียง 1.05 ล้านหุ้น หรือ 29% ของค่าเฉลี่ย 20 วัน (3.62 ล้านหุ้น) สะท้อนแรงซื้อช่วงวันหยุดที่ยังไม่ชัดเจน"
            },
     "sources":  [
                     {
-                        "date":  "2026-11-09",
-                        "publisher":  "NRG Energy Investor Relations",
-                        "title":  "NRG Energy Reports Third Quarter 2026 Results, Reaffirms 2026 Guidance, Initiates 2027 Guidance and Announces $4 Billion Asset Sale",
-                        "url":  "https://investors.nrg.com/news-releases/news-release-details/nrg-energy-reports-third-quarter-2026-results-reaffirms-2026"
+                        "date":  "2026-12-23",
+                        "publisher":  "Investing.com",
+                        "title":  "NRG Energy clears 6,203 MW in PJM 2029–2030 capacity auction at $338/MW-day",
+                        "url":  "https://www.investing.com"
+                    },
+                    {
+                        "date":  "2026-12-17",
+                        "publisher":  "StockAnalysis.com",
+                        "title":  "NRG Energy Analyst Price Targets \u0026 Ratings (Citi, Jefferies, Wells Fargo)",
+                        "url":  "https://stockanalysis.com/stocks/nrg/forecast/"
                     },
                     {
                         "date":  "2026-12-04",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "NRG Energy Form 8-K (HSR Antitrust Clearance for LS Power Asset Sale and Cybersecurity Incident Disclosure)",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/0001013871/000110465926134787/tm2631255d1_8k.htm"
+                        "publisher":  "NRG Energy / SEC Form 8-K",
+                        "title":  "Form 8-K Item 8.01 Cybersecurity Incident Disclosure (Dec 4, 2026)",
+                        "url":  "https://investors.nrg.com/news-releases"
                     },
                     {
                         "date":  "2026-11-09",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "NRG Energy Form 10-Q for the Quarterly Period Ended September 30, 2026",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/0001013871/000101387126000025/nrg-20260930.htm"
+                        "publisher":  "NRG Energy Investor Relations",
+                        "title":  "NRG Energy Reports Third Quarter 2026 Results, Reaffirms 2026 Guidance, Initiates 2027 Guidance and Announces $4B Asset Sale",
+                        "url":  "https://investors.nrg.com/news-releases"
                     },
                     {
                         "date":  "2026-02-24",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "NRG Energy Form 10-K for the Fiscal Year Ended December 31, 2025",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1013871/000101387126000004/nrg-20251231.htm"
+                        "publisher":  "U.S. SEC EDGAR",
+                        "title":  "NRG Energy FY2025 Form 10-K Annual Report (Accession 0001013871-26-000004)",
+                        "url":  "https://www.sec.gov/Archives/edgar/data/1013871/000101387126000004/nrg-20251231_g3.jpg"
                     },
                     {
-                        "date":  "",
+                        "date":  "2026-11-10",
                         "publisher":  "Utility Dive",
-                        "title":  "NRG nears 1.2 GW hyperscaler deal in Texas with Bring Your Own Power model",
-                        "url":  "https://www.utilitydive.com/news/nrg-nears-12-gw-hyperscaler-deal-texas-data-center-pause-byop/723485/"
-                    },
-                    {
-                        "date":  "2026-12-07",
-                        "publisher":  "StockAnalysis",
-                        "title":  "NRG Energy (NRG) Stock Forecast \u0026 Analyst Price Targets",
-                        "url":  "https://stockanalysis.com/stocks/nrg/forecast/"
+                        "title":  "NRG Energy advances Texas 1.2 GW BYOP data center gas plant strategy",
+                        "url":  "https://www.utilitydive.com"
                     }
                 ],
     "revenueMix":  {
@@ -755,28 +761,28 @@
                                         {
                                             "ai":  "partly",
                                             "name":  "East (Retail \u0026 Wholesale Power)",
-                                            "name_th":  "ภูมิภาคตะวันออก (ไฟฟ้าค้าปลีกและค้าส่ง)",
+                                            "name_th":  "ภาคตะวันออก (ค้าปลีกและค้าส่งไฟฟ้า)",
                                             "pct":  46.4
                                         },
                                         {
                                             "ai":  "partly",
-                                            "name":  "Texas (Retail \u0026 ERCOT Generation)",
-                                            "name_th":  "เท็กซัส (ไฟฟ้าค้าปลีกและโรงไฟฟ้า ERCOT)",
+                                            "name":  "Texas (Retail \u0026 Wholesale Power)",
+                                            "name_th":  "เท็กซัส (ค้าปลีกและค้าส่งไฟฟ้า)",
                                             "pct":  36.2
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "West \u0026 Other Services",
-                                            "name_th":  "ภูมิภาคตะวันตกและบริการอื่น",
+                                            "name":  "West, Services \u0026 Other",
+                                            "name_th":  "ภาคตะวันตก บริการและอื่น ๆ",
                                             "pct":  10.4
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "Vivint Smart Home",
-                                            "name_th":  "ธุรกิจสมาร์ทโฮม (Vivint)",
+                                            "name_th":  "Vivint Smart Home (บ้านอัจฉริยะ)",
                                             "pct":  7
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/1013871/000101387126000004/nrg-20251231.htm"
+                       "source":  "https://www.sec.gov/Archives/edgar/data/1013871/000101387126000004/nrg-20251231_g3.jpg"
                    }
 }

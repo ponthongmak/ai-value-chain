@@ -2,85 +2,47 @@
     "ticker":  "CLS",
     "name":  "Celestica",
     "symbol":  "NYSE:CLS",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:06:52Z",
+    "generatedAt":  "2026-12-25T15:31:28Z",
     "costUsd":  null,
+    "durationSec":  79,
+    "tokens":  null,
     "stance":  "bearish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NYSE:CLS",
                        "yahoo":  "CLS",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:04:20Z",
-                       "price":  198.4,
-                       "open":  205,
-                       "high":  218.73,
-                       "low":  197.78,
-                       "volume":  3505300,
-                       "avgVolume20":  3162320,
-                       "changePct":  -2.19,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:30:12Z",
+                       "price":  228.99,
+                       "open":  227.53,
+                       "high":  232.71,
+                       "low":  226,
+                       "volume":  777900,
+                       "avgVolume20":  2390080,
+                       "changePct":  0.55,
                        "historyDays":  501,
-                       "ema50":  251.55,
-                       "ema100":  282.19,
-                       "ema200":  294.66,
+                       "ema50":  243.06,
+                       "ema100":  271.87,
+                       "ema200":  287.88,
                        "bb":  {
-                                  "upper":  258.15,
-                                  "middle":  217.85,
-                                  "lower":  177.54
+                                  "upper":  251.84,
+                                  "middle":  217.36,
+                                  "lower":  182.88
                               },
                        "macd":  {
-                                    "macd":  -16.56,
-                                    "signal":  -17.55,
-                                    "hist":  0.99
+                                    "macd":  -1.3,
+                                    "signal":  -6.13,
+                                    "hist":  4.83
                                 },
-                       "rsi14":  40.31,
+                       "rsi14":  51.06,
                        "high52w":  474.03,
                        "low52w":  169.54,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         351.2
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         362.24
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         361.4
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         337.53
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         343.25
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         364.8
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         361.62
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         336.21
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         350.2
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         345.06
-                                     ],
                                      [
                                          "2026-07-08",
                                          360.74
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          198.4
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         202.33
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         201.17
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         203.42
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         230.11
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         239.36
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         243.8
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         243.38
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         226.54
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         227.73
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         228.99
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          372.04,
-                                          371.65,
-                                          371.25,
-                                          369.93,
-                                          368.88,
-                                          368.72,
-                                          368.44,
-                                          367.18,
-                                          366.51,
-                                          365.67,
                                           365.48,
                                           365.06,
                                           364.86,
@@ -558,7 +550,7 @@
                                           347.39,
                                           346.1,
                                           344.7,
-                                          344.49,
+                                          344.5,
                                           344.62,
                                           344.24,
                                           344.09,
@@ -642,111 +634,119 @@
                                           258.43,
                                           255.8,
                                           253.72,
-                                          251.55
+                                          251.55,
+                                          249.62,
+                                          247.72,
+                                          245.98,
+                                          245.36,
+                                          245.13,
+                                          245.07,
+                                          245.01,
+                                          244.28,
+                                          243.63,
+                                          243.06
                                       ]
                    },
     "en":  {
-               "caution":  "Near-term downside risk remains elevated while the stock trades well below all major moving averages. Celestica\u0027s top three customers generated 66% of Q3 2026 revenue, so any capex pause or program delay at a single hyperscaler could quickly test its $40 billion 2027 target. Meanwhile, management cut 2026 free cash flow guidance to $460 million to fund heavy working capital, and August\u0027s $3.45 billion equity raise reminds investors that rapid scaling requires substantial capital.",
+               "caution":  "The biggest near-term trap is assuming a steep 51.7% pullback automatically means safety. CLS remains in a confirmed downtrend below its three key EMAs, and its Dec. 24 rebound came on thin holiday volume. Fundamentally, extreme reliance on a few hyperscalers, lower 2026 free cash flow guidance ($460 million), and heavy 2027 capital spending ($1.5–$2.0 billion) mean any slowdown in AI rack or switch orders could trigger sharp downside.",
                "cons":  [
-                            "Shares sit 58% below their $474.03 52-week high and remain below the 50-, 100-, and 200-day EMAs.",
-                            "Customer concentration rose to 66% from the top three hyperscalers in Q3 2026, amplifying capex-cut risk.",
-                            "Full-year 2026 free cash flow guidance was trimmed from $600 million to $460 million due to working-capital buildout.",
-                            "August 2026\u0027s $3.45 billion share offering diluted holders and highlighted the heavy capital needed to scale."
+                            "Shares remain in a bearish trend 51.7% below the 52-week high ($474.03), trading below EMA 50, 100, and 200.",
+                            "U.S. Congress passed the Export Controls Modernization Act (Dec. 20–21, 2026), adding supply-chain and compliance uncertainty that knocked shares down 7.2% on Dec. 22.",
+                            "Top three customers account for roughly 63%–66% of revenue, creating sharp order-timing and program-loss risk.",
+                            "Management cut FY2026 free cash flow guidance to $460 million (from $600 million) and flagged $1.5–$2.0 billion in 2027 CapEx as a net cash use.",
+                            "Wall Street trimmed several price targets in Nov.–Dec. 2026, including Bernstein ($495 to $340) and Goldman Sachs ($435 to $370)."
                         ],
-               "fundamental":  "Celestica sits at the center of custom AI infrastructure as a design-and-manufacturing partner for hyperscaler switches and accelerator racks. In Q3 2026 (reported October 26, 2026), revenue jumped 83% year-over-year to $5.83 billion and adjusted EPS rose 109% to $3.30, while adjusted operating margin hit a record 8.5%. Connectivity \u0026 Cloud Solutions (CCS) surged 102% to $4.87 billion, led by 800G/1.6T networking and custom compute programs tied to Google TPUs, Broadcom/OpenAI\u0027s Jalapeno platform, and AMD Helios racks. Management raised FY2026 revenue guidance to $21.0 billion and issued initial FY2027 guidance of $40.0 billion (+90%) with 9.0% operating margin and $21.50 adjusted EPS. However, scaling working capital lowered 2026 free cash flow guidance to $460 million, and top-three customer concentration reached 66%.",
-               "headline":  "Bearish chart collides with hypergrowth 2027 AI rack guidance",
+               "fundamental":  "Celestica designs and builds AI server racks, liquid-cooled compute systems, and high-speed data-center switches (800G/1.6T) for hyperscalers and frontier AI labs via its Joint Design Manufacturing (JDM) model. In Q3 2026 (ended Sept. 30, 2026), revenue jumped 83% year-over-year to $5.83 billion, adjusted EPS more than doubled to $3.30 (+109% YoY), and adjusted operating margin hit a record 8.5%. CCS drove $4.87 billion (+102% YoY) while ATS generated $957 million (+23% YoY). On a TTM Sept. 2026 basis (~$18.23 billion), CCS now represents 81% of revenue versus 19% for ATS—a sharp shift from FY2025 (74%/26%) and the page\u0027s 70%/30% estimate. Management raised FY2026 revenue guidance to $21.0 billion and initiated a $40.0 billion FY2027 revenue outlook (9.0% adjusted margin), though working capital needs and $1.5–$2.0 billion in 2027 CapEx will weigh on near-term cash flow.",
+               "headline":  "Bearish chart battles surging AI revenue and new U.S. export rules",
                "news":  [
-                            "On December 4 and 7, 2026, CLS fell roughly 10.9% and another 8% alongside broader AI hardware sell-offs triggered by cautious OpenAI revenue commentary, trimmed 2027 AI server forecasts, and Nvidia Taiwan shipment scrutiny, with no negative Celestica filing.",
-                            "On November 20, 2026, shares dropped roughly 15% during a wider technology sell-off, extending a multi-month pullback from mid-2026 highs despite analysts at RBC ($450 target), Goldman Sachs ($435), and Bernstein ($340) maintaining Buy ratings.",
-                            "On November 3, 2026, Celestica commenced a new TSX-approved Normal Course Issuer Bid (announced October 30) authorizing buybacks of up to 3.13 million shares, or 2.5% of its public float, through November 2027.",
-                            "On October 26–27, 2026, Celestica reported Q3 2026 revenue of $5.83 billion (+83% YoY), raised FY2026 revenue guidance to $21.0 billion, and unveiled an initial FY2027 target of $40.0 billion at its Investor Day."
+                            "On Dec. 20–21, 2026, the U.S. Senate and House passed the Export Controls Modernization Act of 2026 (S. 6088), tightening AI chip export rules, remote-access limits, and location-verification mandates; CLS fell roughly 7.2% on Dec. 22 amid broad AI hardware jitters.",
+                            "On Dec. 21, 2026, Goldman Sachs kept a Buy rating on CLS but cut its target from $435 to $370, following Bernstein\u0027s Nov. 9 cut from $495 to $340 and Bank of America\u0027s Nov. 4 trim from $500 to $450; Scotiabank ($500) and RBC ($450) reaffirmed Buy ratings in December.",
+                            "On Nov. 20, 2026, CLS dropped about 15% during a broader technology and AI-hardware selloff despite no company-specific negative release, reflecting elevated sector volatility and profit-taking after its 2026 run.",
+                            "Following Q3 2026 results on Oct. 26, Celestica launched a TSX-approved Normal Course Issuer Bid on Nov. 3, 2026 (running through Nov. 2, 2027) allowing repurchases of up to 3,132,127 common shares, or roughly 2.5% of its public float."
                         ],
-               "opportunity":  "The sharp divergence between a 58% share-price drawdown and accelerating hyperscaler orders creates an asymmetric setup for patient AI-infrastructure investors. If Celestica executes on its $40.0 billion FY2027 revenue and $21.50 adjusted EPS roadmap across Google TPU, Broadcom/OpenAI, and liquid-cooled 102.4 Tbps switch ramps, earnings power could expand dramatically over the next 12 to 24 months. Active share repurchases under the new 2.5% buyback program also signal management confidence in long-term demand visibility.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity profile is mostly sensible, but AI revenue exposure looks understated and should be raised. Connectivity \u0026 Cloud Solutions now generates 81% of trailing-twelve-month revenue (83.5% in Q3 2026) and grew 102% year-over-year, making Celestica far closer to a pure-play AI data-center builder than the old FY2025 estimate implied. Market position also merits a modest bump given deeper custom hardware design wins, whereas bottleneck and pricing power should stay low because contract manufacturing remains single-digit-margin and heavily concentrated in three hyperscalers.",
+               "opportunity":  "For long-term investors tracking AI infrastructure, the core demand story remains intact. Hyperscaler relationships in custom AI compute racks and high-speed Ethernet switches have pushed Celestica\u0027s Q3 revenue up 83% and anchored management\u0027s $40.0 billion FY2027 target. The Nov. 3 share buyback program signals balance-sheet confidence during the drawdown. Stabilizing price action above the Bollinger middle band ($217.36) and a decisive reclaim of EMA 50 ($243.06) on stronger volume would improve the technical setup.",
+               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores mostly reflect Celestica\u0027s business, though AI revenue exposure looks slightly understated. The page still assumes a 70%/30% FY2025 split, whereas FY2025 was closer to 74%/26% and TTM Sept. 2026 has surged to 81% CCS (84% in Q3 2026 alone). Moving AI revenue exposure up slightly would better match current reality. Bottleneck \u0026 pricing power appropriately stays modest: record 8.5%–9.0% adjusted margins show improving JDM execution, but Celestica remains a capital-intensive contract manufacturer facing extreme customer concentration (~63%–66% from its top three buyers).",
                "pros":  [
-                            "Q3 2026 revenue surged 83% YoY to $5.83 billion with record 8.5% adjusted operating margin.",
-                            "Management guided FY2027 revenue to $40.0 billion (+90%) and adjusted EPS to $21.50 on multi-year hyperscaler visibility.",
-                            "Connectivity \u0026 Cloud Solutions grew 102% YoY to 83.5% of Q3 revenue, backed by Google, Broadcom/OpenAI, and liquid-cooled switches.",
-                            "A new buyback program launched November 3, 2026 authorizes repurchasing up to 2.5% of the public float."
+                            "Q3 2026 revenue surged 83% year-over-year to $5.83 billion, with adjusted EPS up 109% to $3.30 and record 8.5% operating margin.",
+                            "Management raised FY2026 revenue guidance to $21.0 billion and introduced a $40.0 billion FY2027 outlook (+90% YoY) driven by AI data centers.",
+                            "TSX-approved share buyback (NCIB) launched Nov. 3, 2026 covers up to 3.13 million shares (~2.5% of public float) through Nov. 2, 2027.",
+                            "Short-term momentum is improving, with MACD histogram positive (+4.83) and price holding above the Bollinger middle band ($217.36).",
+                            "Street consensus remains Strong Buy/Buy with average targets near $448–$450 despite recent target trims."
                         ],
                "risks":  [
-                             "Extreme customer concentration: top three hyperscalers accounted for 66% of Q3 2026 revenue and top ten represented 85%.",
-                             "Working-capital strain and supply-chain bottlenecks (such as memory or advanced packaging) could delay 2027 rack ramps and squeeze free cash flow.",
-                             "Thin contract-manufacturing margins (8.5%–9.0%) leave limited cushion if hyperscalers negotiate harder on pricing or shift to rival ODMs.",
-                             "Macro or AI-capex sentiment shocks can trigger sharp high-beta sell-offs regardless of company-specific execution."
+                             "Regulatory and geopolitical risk: Final enactment and enforcement of the Export Controls Modernization Act of 2026 could slow global AI hardware shipments or raise compliance costs.",
+                             "Customer concentration: Losing or experiencing a capex pause from any one of its top three hyperscaler/AI customers (~63%–66% of revenue) would severely hit growth.",
+                             "Cash-flow strain: Heavy working capital buildup and $1.5–$2.0 billion in planned 2027 CapEx will suppress free cash flow during the ramp.",
+                             "Technical breakdown: A drop below the Bollinger middle band ($217.36) and lower band ($182.88) would put the 52-week low ($169.54) back in focus."
                          ],
-               "summary":  "Celestica (CLS) closed at $198.40 on December 10, 2026, down 58% from its $474.03 52-week high amid sharp November–December AI hardware sell-offs. Technically the trend is firmly bearish, yet no company-specific negative news emerged over the past 30 days. Instead, Q3 2026 revenue jumped 83% YoY to $5.83 billion and management projected $40.0 billion in FY2027 revenue (+90%). While heavy customer concentration (66% from three clients) and lower 2026 free cash flow warrant caution, the long-term hyperscaler moat remains intact.",
-               "technical":  "CLS remains in a clear downtrend as of December 10, 2026, closing at $198.40 (-2.19%), roughly 58% below its $474.03 52-week high and just 9.5% above its $169.54 52-week low. Price trades well below all three Exponential Moving Averages (EMAs — trend lines weighting recent prices), which sit in a bearish stack: EMA 50 at $251.55, EMA 100 at $282.19, and EMA 200 at $294.66. Within Bollinger Bands (20-day volatility channels), price occupies the lower half below the $217.85 middle band; notably, shares rallied to $218.73 intraday before reversing to close near $197.78, confirming $218 as near-term resistance. Nearby support sits at the lower band ($177.54) and the $169.54 52-week low. Momentum shows only tentative stabilization: MACD (a trend-momentum gauge) is deeply negative at -16.56 but slightly above its -17.55 signal line (histogram +0.99), while RSI 14 (a 0–100 momentum gauge; under 30 is oversold) sits at a weak 40.31. Above-average volume of 3.51 million versus the 3.16 million 20-day average confirms overhead selling pressure."
+               "summary":  "Celestica (NYSE:CLS) closed at $228.99 on Dec. 24, 2026, down 51.7% from its $474.03 52-week high despite rapid AI-driven growth. Over the past month, U.S. Congress passed the Export Controls Modernization Act (Dec. 20–21), pressuring AI hardware stocks, while several analysts trimmed targets even as they kept Buy ratings. Fundamentals remain strong: Q3 2026 revenue jumped 83% year-over-year to $5.83 billion, and FY2027 guidance targets $40.0 billion. Technically the primary trend stays bearish below all three EMAs, though a positive MACD histogram signals a tentative bounce.",
+               "technical":  "With 501 trading days of history, Celestica\u0027s primary trend is bearish. At $228.99 (as of Dec. 24, 2026), the stock trades below all three exponential moving averages (EMAs — trend-smoothing price averages): EMA 50 ($243.06), EMA 100 ($271.87), and EMA 200 ($287.88), stacked in bearish order. That leaves shares 51.7% below the 52-week high ($474.03) and in the lower fifth of the 52-week range ($169.54–$474.03). Short-term momentum shows early stabilization: MACD (12/26/9 — a trend-and-momentum gauge) remains negative at -1.30, yet stands above its signal line (-6.13), yielding a positive +4.83 histogram. RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 overbought) sits neutral at 51.06. Price sits in the upper half of the Bollinger Bands (20/2 — volatility boundaries around a 20-day average) between the middle band ($217.36) and upper band ($251.84), with the lower band at $182.88. However, Dec. 24\u0027s +0.55% gain occurred on thin holiday volume (777,900 vs. 2.39 million 20-day average, ~33%), offering weak conviction until resistance at EMA 50 ($243.06) is reclaimed."
            },
     "th":  {
-               "caution":  "ความเสี่ยงขาลงระยะสั้นยังสูงตราบใดที่ราคายังต่ำกว่าเส้นค่าเฉลี่ยหลักทั้งหมด ลูกค้า 3 อันดับแรกสร้างรายได้ถึง 66% ใน Q3 2026 หากลูกค้ารายใหญ่เพียงรายเดียวชะลอการลงทุนหรือเลื่อนรับมอบสินค้า เป้ารายได้ $40 พันล้านในปี 2027 จะถูกตั้งคำถามทันที นอกจากนี้ การปรับลดเป้ากระแสเงินสดอิสระปี 2026 เหลือ $460 ล้านเพื่อรองรับเงินทุนหมุนเวียน และการเพิ่มทุน $3.45 พันล้านเมื่อเดือนสิงหาคม สะท้อนว่าการเร่งขยายกำลังผลิตต้องใช้เงินทุนมหาศาล",
+               "caution":  "กับดักสำคัญระยะสั้นคือการมองว่าหุ้นลงมา 51.7% แล้วจะปลอดภัยทันที เพราะในทางเทคนิค CLS ยังอยู่ในขาลงชัดเจนใต้ EMA ทั้งสามเส้น และการดีดตัววันที่ 24 ธ.ค. เกิดบนวอลุ่มที่บางมาก ส่วนด้านปัจจัยพื้นฐาน ความเสี่ยงจากการพึ่งพาลูกค้า Hyperscaler รายใหญ่ไม่กี่ราย การปรับลดเป้ากระแสเงินสดอิสระปี 2026 เหลือ 460 ล้านดอลลาร์ และงบลงทุนปี 2027 สูงถึง 1.5–2.0 พันล้านดอลลาร์ หมายความว่าหากคำสั่งซื้อแร็คหรือสวิตช์ AI ชะลอตัว ราคาหุ้นอาจผันผวนรุนแรงลงต่อได้",
                "cons":  [
-                            "ราคาร่วงลง 58% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $474.03 และยังต่ำกว่า EMA 50, 100 และ 200 วัน",
-                            "การพึ่งพาลูกค้า 3 รายใหญ่เพิ่มขึ้นเป็น 66% ของรายได้ Q3 2026 เสี่ยงสูงหาก hyperscaler ชะลอลงทุน",
-                            "ปรับลดเป้ากระแสเงินสดอิสระปี 2026 จาก $600 ล้านเหลือ $460 ล้านเพราะต้องใช้เงินทุนหมุนเวียนจำนวนมาก",
-                            "การเพิ่มทุน $3.45 พันล้านในเดือนสิงหาคม 2026 สร้างผลกระทบด้าน dilution และย้ำต้นทุนการขยายกำลังผลิตที่สูง"
+                            "แนวโน้มหลักยังเป็นขาลง ราคาอยู่ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ (474.03 ดอลลาร์) ถึง 51.7% และเคลื่อนไหวใต้ EMA 50, 100 และ 200",
+                            "สภาคองเกรสสหรัฐฯ ผ่านร่างกฎหมาย Export Controls Modernization Act (20–21 ธ.ค. 2026) เพิ่มความไม่แน่นอนด้านห่วงโซ่อุปทานและกดดันหุ้นร่วง 7.2% ในวันที่ 22 ธ.ค.",
+                            "ลูกค้ารายใหญ่สุด 3 รายสร้างรายได้ราว 63%–66% ของทั้งหมด ทำให้เสี่ยงสูงหากมีการชะลอคำสั่งซื้อหรือเปลี่ยนผู้ผลิต",
+                            "บริษัทปรับลดเป้ากระแสเงินสดอิสระปี 2026 จาก 600 เหลือ 460 ล้านดอลลาร์ และคาดว่าปี 2027 ต้องใช้งบลงทุน 1.5–2.0 พันล้านดอลลาร์จนกระแสเงินสดอาจติดลบ",
+                            "นักวิเคราะห์หลายแห่งปรับลดราคาเป้าหมายในช่วง พ.ย.–ธ.ค. 2026 เช่น Bernstein (495 เหลือ 340 ดอลลาร์) และ Goldman Sachs (435 เหลือ 370 ดอลลาร์)"
                         ],
-               "fundamental":  "Celestica เป็นพันธมิตรออกแบบและผลิตฮาร์ดแวร์หลักให้ศูนย์ข้อมูล AI ทั้งสวิตช์เครือข่ายความเร็วสูงและแร็คเซิร์ฟเวอร์เฉพาะทาง งบ Q3 2026 (ประกาศ 26 ต.ค. 2026) รายได้โต 83% YoY สู่ $5.83 พันล้าน กำไรต่อหุ้นปรับปรุงโต 109% เป็น $3.30 และอัตรากำไรจากการดำเนินงานปรับปรุงทำสถิติสูงสุดที่ 8.5% กลุ่ม Connectivity \u0026 Cloud Solutions (CCS) โต 102% เป็น $4.87 พันล้าน หนุนโดยสวิตช์ 800G/1.6T และโครงการร่วมกับ Google TPU, แพลตฟอร์ม Jalapeno ของ Broadcom/OpenAI และแร็ค AMD Helios บริษัทปรับเพิ่มเป้ารายได้ปี 2026 เป็น $21.0 พันล้าน และตั้งเป้ารายได้ปี 2027 ที่ $40.0 พันล้าน (+90%) อัตรากำไร 9.0% และกำไรต่อหุ้นปรับปรุง $21.50 อย่างไรก็ตาม เงินทุนหมุนเวียนที่พุ่งสูงทำให้เป้ากระแสเงินสดอิสระปี 2026 ลดลงเหลือ $460 ล้าน และรายได้ 66% ยังกระจุกตัวในลูกค้า 3 รายใหญ่",
-               "headline":  "กราฟขาลงสวนทางเป้ารายได้ AI ปี 2027 ที่โตก้าวกระโดด",
+               "fundamental":  "Celestica ออกแบบและผลิตแร็คเซิร์ฟเวอร์ AI ระบบระบายความร้อนด้วยของเหลว และสวิตช์ดาต้าเซ็นเตอร์ความเร็วสูง (800G/1.6T) ให้กับกลุ่ม Hyperscaler และห้องปฏิบัติการ AI ชั้นนำภายใต้โมเดล Joint Design Manufacturing (JDM) ในไตรมาส 3 ปี 2026 (สิ้นสุด 30 ก.ย. 2026) รายได้พุ่งขึ้น 83% YoY เป็น 5.83 พันล้านดอลลาร์ กำไรต่อหุ้นปรับปรุง (Adjusted EPS) โต 109% เป็น 3.30 ดอลลาร์ และอัตรากำไรจากการดำเนินงานปรับปรุงทำสถิติสูงสุดที่ 8.5% โดยกลุ่ม CCS ทำรายได้ 4.87 พันล้านดอลลาร์ (+102% YoY) ส่วน ATS ทำได้ 957 ล้านดอลลาร์ (+23% YoY) เมื่อคำนวณย้อนหลัง 12 เดือน (TTM ก.ย. 2026 รวมราว 18.23 พันล้านดอลลาร์) สัดส่วน CCS ขยับขึ้นเป็น 81% และ ATS เหลือ 19% เพิ่มขึ้นมากจากปี 2025 (74%/26%) และค่าประมาณบนหน้าเว็บ (70%/30%) ผู้บริหารปรับเพิ่มเป้ารายได้ปี 2026 เป็น 21.0 พันล้านดอลลาร์ และตั้งเป้าปี 2027 สูงถึง 40.0 พันล้านดอลลาร์ (มาร์จิน 9.0%) แต่ความต้องการเงินทุนหมุนเวียนและงบลงทุนปี 2027 ราว 1.5–2.0 พันล้านดอลลาร์จะกดดันกระแสเงินสดระยะสั้น",
+               "headline":  "กราฟยังเป็นขาลงสวนทางรายได้ AI โตแรงและกฎหมายคุมส่งออกสหรัฐฯ",
                "news":  [
-                            "วันที่ 4 และ 7 ธ.ค. 2026 หุ้น CLS ร่วงราว 10.9% และลงต่ออีกราว 8% ตามแรงขายกลุ่มฮาร์ดแวร์ AI หลังมีข่าว OpenAI ชะลอการเติบโตของรายได้ การปรับลดคาดการณ์เซิร์ฟเวอร์ AI ปี 2027 และข่าวตรวจสอบการส่งออกชิป Nvidia ในไต้หวัน โดยไม่มีข่าวลบเฉพาะตัวจาก Celestica",
-                            "วันที่ 20 พ.ย. 2026 หุ้นปรับตัวลงราว 15% ตามแรงเทขายกลุ่มเทคโนโลยีในวงกว้าง ซ้ำเติมการปรับฐานจากจุดสูงสุดกลางปี แม้โบรกเกอร์หลักอย่าง RBC (เป้า $450), Goldman Sachs ($435) และ Bernstein ($340) ยังคงคำแนะนำ Buy",
-                            "วันที่ 3 พ.ย. 2026 Celestica เริ่มโครงการซื้อหุ้นคืน (NCIB) ที่ได้รับอนุมัติจากตลาดหลักทรัพย์โตรอนโต (ประกาศ 30 ต.ค.) วงเงินสูงสุด 3.13 ล้านหุ้น หรือ 2.5% ของหุ้นหมุนเวียน จนถึงเดือนพฤศจิกายน 2027",
-                            "วันที่ 26–27 ต.ค. 2026 Celestica รายงานรายได้ Q3 2026 ที่ $5.83 พันล้าน (+83% YoY) ปรับเพิ่มเป้ารายได้ปี 2026 เป็น $21.0 พันล้าน และเปิดเป้ารายได้ปี 2027 ที่ $40.0 พันล้านในงาน Investor Day"
+                            "วันที่ 20–21 ธ.ค. 2026 วุฒิสภาและสภาผู้แทนราษฎรสหรัฐฯ ผ่านร่างกฎหมาย Export Controls Modernization Act of 2026 (S. 6088) เพื่อคุมเข้มการส่งออกชิป AI การเข้าถึงคลาวด์ระยะไกล และบังคับระบบตรวจสอบตำแหน่งชิป ส่งผลให้หุ้น CLS ร่วงราว 7.2% ในวันที่ 22 ธ.ค. ตามแรงขายหุ้นฮาร์ดแวร์ AI",
+                            "วันที่ 21 ธ.ค. 2026 Goldman Sachs คงคำแนะนำ Buy แต่ลดราคาเป้าหมายจาก 435 เหลือ 370 ดอลลาร์ ตามหลัง Bernstein ที่ลดจาก 495 เหลือ 340 ดอลลาร์ (9 พ.ย.) และ Bank of America ลดจาก 500 เหลือ 450 ดอลลาร์ (4 พ.ย.) ขณะที่ Scotiabank (500 ดอลลาร์) และ RBC (450 ดอลลาร์) ยังคงคำแนะนำ Buy ในเดือน ธ.ค.",
+                            "วันที่ 20 พ.ย. 2026 หุ้น CLS ปรับตัวลงราว 15% ท่ามกลางแรงเทขายกลุ่มเทคโนโลยีและฮาร์ดแวร์ AI โดยไม่มีข่าวลบเฉพาะตัว สะท้อนความผันผวนสูงและการขายทำกำไรหลังหุ้นพุ่งแรงช่วงต้นปี 2026",
+                            "หลังงบไตรมาส 3 (26 ต.ค.) Celestica เริ่มโครงการซื้อหุ้นคืน (NCIB) ที่ตลาดหลักทรัพย์โตรอนโต (TSX) อนุมัติเมื่อวันที่ 3 พ.ย. 2026 (ถึง 2 พ.ย. 2027) โดยซื้อคืนได้สูงสุด 3,132,127 หุ้น หรือราว 2.5% ของหุ้นหมุนเวียนสาธารณะ"
                         ],
-               "opportunity":  "ช่องว่างที่กว้างขึ้นระหว่างราคาหุ้นที่ปรับฐานลง 58% กับคำสั่งซื้อจาก hyperscaler ที่เร่งตัว สร้างโอกาสระยะยาวที่น่าสนใจสำหรับนักลงทุนโครงสร้างพื้นฐาน AI ที่รับความผันผวนได้ หาก Celestica ส่งมอบได้ตามเป้ารายได้ $40.0 พันล้านและกำไรต่อหุ้นปรับปรุง $21.50 ในปี 2027 ผ่านโครงการ Google TPU, Broadcom/OpenAI และสวิตช์ระบายความร้อนด้วยของเหลว 102.4 Tbps กำไรจะเติบโตก้าวกระโดดใน 12–24 เดือนข้างหน้า ขณะที่โครงการซื้อหุ้นคืน 2.5% ช่วยตอกย้ำความเชื่อมั่นของผู้บริหารต่อความชัดเจนของคำสั่งซื้อ",
-               "opportunityCheck":  "คะแนนโอกาสทาง AI บนหน้าเว็บส่วนใหญ่สมเหตุสมผล แต่สัดส่วนรายได้จาก AI ควรปรับเพิ่มขึ้น เพราะกลุ่ม Connectivity \u0026 Cloud Solutions ทำรายได้ถึง 81% ในรอบ 12 เดือนล่าสุด (และ 83.5% ใน Q3 2026) พร้อมเติบโต 102% YoY ทำให้บริษัทใกล้เคียงผู้ผลิตฮาร์ดแวร์ศูนย์ข้อมูล AI เต็มตัวมากกว่าตัวเลขเดิมมาก ด้านตำแหน่งทางการตลาดก็สมควรขยับขึ้นเล็กน้อยจากการได้งานออกแบบฮาร์ดแวร์เฉพาะทางมากขึ้น ส่วนอำนาจกำหนดราคาควรคงไว้ระดับต่ำเช่นเดิม เพราะธุรกิจรับจ้างผลิตยังมีอัตรากำไรเลขหลักเดียวและพึ่งพาลูกค้า 3 รายใหญ่สูง",
+               "opportunity":  "สำหรับนักลงทุนระยะยาวในธีมโครงสร้างพื้นฐาน AI ความต้องการหลักยังแข็งแกร่ง ความสัมพันธ์ใกล้ชิดกับ Hyperscaler ในงานแร็ค AI และสวิตช์อีเธอร์เน็ตความเร็วสูงหนุนให้รายได้ไตรมาส 3 โต 83% และรองรับเป้ารายได้ปี 2027 ที่ 40.0 พันล้านดอลลาร์ ขณะที่โครงการซื้อหุ้นคืนเริ่ม 3 พ.ย. สะท้อนความมั่นใจของฝ่ายบริหารช่วงหุ้นย่อตัว ในเชิงเทคนิค หากราคาทรงตัวเหนือเส้นกลาง Bollinger Band (217.36 ดอลลาร์) และกลับมายืนเหนือ EMA 50 (243.06 ดอลลาร์) พร้อมวอลุ่มที่หนาขึ้น จะช่วยปรับโครงสร้างราคาให้ดูดีขึ้น",
+               "opportunityCheck":  "คะแนนโอกาส AI บนหน้าเว็บโดยรวมสอดคล้องกับธุรกิจ แต่สัดส่วนการเปิดรับรายได้ AI (AI revenue exposure) ดูจะประเมินต่ำไปเล็กน้อย เพราะหน้าเว็บยังอิงสัดส่วนปี 2025 ที่ 70%/30% ทั้งที่ตัวเลขจริงปี 2025 อยู่ที่ราว 74%/26% และเมื่อคิดย้อนหลัง 12 เดือนถึง ก.ย. 2026 กลุ่ม CCS พุ่งขึ้นมาถึง 81% แล้ว (และแตะ 84% ในไตรมาส 3 เพียงไตรมาสเดียว) จึงควรขยับคะแนนด้านนี้ขึ้นเล็กน้อย ส่วนคะแนนด้านคอขวดและอำนาจกำหนดราคาเหมาะสมแล้วที่ระดับปานกลางถึงต่ำ เพราะแม้กำไรขั้นดำเนินงานจะแตะ 8.5%–9.0% แต่ยังเป็นผู้รับจ้างผลิตที่ต้องลงทุนสูงและพึ่งพาลูกค้าใหญ่ 3 รายราว 63%–66%",
                "pros":  [
-                            "รายได้ Q3 2026 พุ่ง 83% YoY สู่ $5.83 พันล้าน พร้อมอัตรากำไรจากการดำเนินงานปรับปรุงสูงสุดเป็นประวัติการณ์ที่ 8.5%",
-                            "ผู้บริหารตั้งเป้ารายได้ปี 2027 ที่ $40.0 พันล้าน (+90%) และกำไรต่อหุ้นปรับปรุง $21.50 จากคำสั่งซื้อระยะยาวของ hyperscaler",
-                            "กลุ่ม CCS โต 102% YoY คิดเป็น 83.5% ของรายได้ Q3 หนุนโดยงาน Google, Broadcom/OpenAI และสวิตช์ระบายความร้อนด้วยของเหลว",
-                            "เริ่มโครงการซื้อหุ้นคืนสูงสุด 2.5% ของหุ้นหมุนเวียนตั้งแต่วันที่ 3 พ.ย. 2026 สะท้อนความเชื่อมั่นของผู้บริหาร"
+                            "รายได้ไตรมาส 3 ปี 2026 พุ่ง 83% YoY แตะ 5.83 พันล้านดอลลาร์ กำไรต่อหุ้นปรับปรุงโต 109% เป็น 3.30 ดอลลาร์ พร้อมมาร์จินสูงสุดเป็นประวัติการณ์ 8.5%",
+                            "ผู้บริหารปรับเพิ่มเป้ารายได้ปี 2026 เป็น 21.0 พันล้านดอลลาร์ และเปิดเป้าปี 2027 ที่ 40.0 พันล้านดอลลาร์ (+90% YoY) จากแรงหนุนดาต้าเซ็นเตอร์ AI",
+                            "เริ่มโครงการซื้อหุ้นคืน (NCIB) วันที่ 3 พ.ย. 2026 สูงสุด 3.13 ล้านหุ้น (ราว 2.5% ของหุ้นหมุนเวียน) จนถึง 2 พ.ย. 2027",
+                            "โมเมนตัมระยะสั้นเริ่มฟื้นตัว โดย MACD histogram เป็นบวก (+4.83) และราคายืนเหนือเส้นกลาง Bollinger Band (217.36 ดอลลาร์)",
+                            "มุมมองเฉลี่ยนักวิเคราะห์ยังเป็น Strong Buy/Buy ด้วยราคาเป้าหมายเฉลี่ยราว 448–450 ดอลลาร์ แม้มีการปรับลดเป้าบางแห่ง"
                         ],
                "risks":  [
-                             "การกระจุกตัวของลูกค้าสูงมาก โดยลูกค้า 3 รายใหญ่คิดเป็น 66% ของรายได้ Q3 2026 และ 10 รายแรกคิดเป็น 85%",
-                             "แรงกดดันด้านเงินทุนหมุนเวียนและคอขวดห่วงโซ่อุปทาน (เช่น หน่วยความจำหรือแพ็กเกจจิ้งขั้นสูง) อาจทำให้การส่งมอบแร็คปี 2027 ล่าช้าและกดดันกระแสเงินสดอิสระ",
-                             "อัตรากำไรของธุรกิจรับจ้างผลิตที่บาง (8.5%–9.0%) มีกันชนจำกัดหาก hyperscaler กดราคาหรือกระจายคำสั่งซื้อไปยังคู่แข่ง ODM รายอื่น",
-                             "ความผันผวนของอารมณ์ตลาดต่อการลงทุน AI สามารถกดดันหุ้นเบต้าสูงอย่าง CLS ให้ร่วงแรงได้แม้ผลประกอบการบริษัทยังแข็งแกร่ง"
+                             "ความเสี่ยงด้านกฎระเบียบและภูมิรัฐศาสตร์: การบังคับใช้จริงของกฎหมาย Export Controls Modernization Act of 2026 อาจทำให้การส่งออกฮาร์ดแวร์ AI ชะลอลงหรือมีต้นทุนการปฏิบัติตามกฎหมายเพิ่มขึ้น",
+                             "การกระจุกตัวของลูกค้า: หากลูกค้า Hyperscaler หรือ AI รายใหญ่ 1 ใน 3 รายแรก (รวม ~63%–66% ของรายได้) ชะลอการลงทุน จะกระทบรายได้และการเติบโตอย่างรุนแรง",
+                             "แรงกดดันกระแสเงินสด: เงินทุนหมุนเวียนที่เพิ่มขึ้นและงบลงทุนปี 2027 สูงถึง 1.5–2.0 พันล้านดอลลาร์ จะกดดันกระแสเงินสดอิสระช่วงเร่งขยายกำลังผลิต",
+                             "ความเสี่ยงทางเทคนิค: หากราคาหลุดเส้นกลาง Bollinger Band (217.36 ดอลลาร์) และกรอบล่าง (182.88 ดอลลาร์) จะเสี่ยงลงไปทดสอบจุดต่ำสุด 52 สัปดาห์ (169.54 ดอลลาร์)"
                          ],
-               "summary":  "หุ้น Celestica (CLS) ปิดที่ $198.40 เมื่อวันที่ 10 ธ.ค. 2026 ลดลง 58% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $474.03 ท่ามกลางแรงเทขายกลุ่มฮาร์ดแวร์ AI ช่วงเดือนพฤศจิกายน–ธันวาคม กราฟทางเทคนิคยังเป็นขาลงชัดเจน แต่ตลอด 30 วันที่ผ่านมาไม่มีข่าวลบเฉพาะตัวของบริษัท โดยงบ Q3 2026 รายได้โต 83% YoY สู่ $5.83 พันล้าน และตั้งเป้ารายได้ปี 2027 ที่ $40.0 พันล้าน (+90%) แม้ต้องระวังการพึ่งพาลูกค้า 3 รายใหญ่ถึง 66% และกระแสเงินสดอิสระปี 2026 ที่ลดลง แต่ความได้เปรียบกับกลุ่ม hyperscaler ยังคงแข็งแกร่ง",
-               "technical":  "ณ วันที่ 10 ธ.ค. 2026 หุ้น CLS ยังอยู่ในแนวโน้มขาลงชัดเจน ปิดที่ $198.40 (-2.19%) ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($474.03) ราว 58% และอยู่สูงกว่าจุดต่ำสุดรอบปี ($169.54) เพียง 9.5% ราคาอยู่ต่ำกว่าเส้น Exponential Moving Average (EMA — เส้นค่าเฉลี่ยที่ให้น้ำหนักราคาล่าสุด) ทั้งสามเส้นซึ่งเรียงตัวเป็นขาลง ได้แก่ EMA 50 ที่ $251.55, EMA 100 ที่ $282.19 และ EMA 200 ที่ $294.66 เมื่อดู Bollinger Bands (กรอบความผันผวน 20 วัน) ราคาอยู่ครึ่งล่างใต้เส้นกลาง $217.85 โดยระหว่างวันดีดขึ้นแตะ $218.73 ก่อนถูกขายลงมาปิดใกล้จุดต่ำสุดที่ $197.78 ยืนยันแนวต้านสำคัญแถว $218 ส่วนแนวรับถัดไปอยู่ที่ขอบล่าง $177.54 และจุดต่ำสุดรอบปี $169.54 ด้านโมเมนตัมเริ่มชะลอแรงลงเพียงเล็กน้อย MACD (เครื่องมือวัดแรงส่งของแนวโน้ม) ยังติดลบหนักที่ -16.56 แต่ตัดขึ้นเหนือเส้นสัญญาณ -17.55 เล็กน้อย (histogram +0.99) ขณะที่ RSI 14 (ดัชนีวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 40.31 ซึ่งยังอ่อนแรง ปริมาณการซื้อขาย 3.51 ล้านหุ้น สูงกว่าค่าเฉลี่ย 20 วันที่ 3.16 ล้านหุ้น ยืนยันแรงขายบริเวณแนวต้าน"
+               "summary":  "Celestica (NYSE:CLS) ปิดที่ 228.99 ดอลลาร์เมื่อวันที่ 24 ธ.ค. 2026 ลดลง 51.7% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ 474.03 ดอลลาร์ แม้ธุรกิจ AI จะโตแรง ช่วงหนึ่งเดือนที่ผ่านมา สภาคองเกรสสหรัฐฯ ผ่านกฎหมาย Export Controls Modernization Act (20–21 ธ.ค.) กดดันหุ้นฮาร์ดแวร์ AI และนักวิเคราะห์หลายแห่งลดราคาเป้าหมายแม้ยังแนะนำ Buy ด้านพื้นฐาน ไตรมาส 3 ปี 2026 รายได้พุ่ง 83% YoY เป็น 5.83 พันล้านดอลลาร์ พร้อมตั้งเป้าปี 2027 ที่ 40.0 พันล้านดอลลาร์ ส่วนกราฟหลักยังเป็นขาลงใต้ EMA ทั้งสามเส้น แต่ MACD histogram ที่เป็นบวกสะท้อนการรีบาวด์ระยะสั้น",
+               "technical":  "จากข้อมูลการซื้อขาย 501 วัน แนวโน้มหลักของ Celestica ยังเป็นขาลงชัดเจน โดยราคาปิด 228.99 ดอลลาร์ (ณ 24 ธ.ค. 2026) อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โพเนนเชียล (EMA — เส้นค่าเฉลี่ยราคาที่ใช้ดูทิศทางแนวโน้ม) ทั้งสามเส้นที่เรียงตัวแบบขาลง ได้แก่ EMA 50 (243.06 ดอลลาร์) EMA 100 (271.87 ดอลลาร์) และ EMA 200 (287.88 ดอลลาร์) ราคาจึงต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ (474.03 ดอลลาร์) ถึง 51.7% และอยู่โซนล่างของกรอบปี (169.54–474.03 ดอลลาร์) ด้านโมเมนตัมระยะสั้นเริ่มทรงตัวขึ้น โดย MACD (12/26/9 — ตัวชี้วัดแนวโน้มและโมเมนตัม) ยังติดลบที่ -1.30 แต่อยู่สูงกว่าเส้นสัญญาณ (-6.13) ทำให้ histogram เป็นบวกที่ +4.83 ส่วน RSI 14 (มาตรวัดโมเมนตัมช่วง 0–100 ต่ำกว่า 30 คือขายมากเกินไป สูงกว่า 70 คือซื้อมากเกินไป) อยู่ที่ 51.06 ซึ่งถือเป็นกลาง ราคาเคลื่อนไหวในครึ่งบนของ Bollinger Bands (20/2 — กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ระหว่างเส้นกลาง (217.36 ดอลลาร์) กับกรอบบน (251.84 ดอลลาร์) โดยมีกรอบล่างที่ 182.88 ดอลลาร์ อย่างไรก็ดี การบวก +0.55% วันที่ 24 ธ.ค. เกิดบนปริมาณซื้อขายเบาบางช่วงวันหยุดเพียง 777,900 หุ้น เทียบค่าเฉลี่ย 20 วัน ที่ 2.39 ล้านหุ้น (ราว 33%) จึงยังไม่ยืนยันการกลับตัวจนกว่าจะผ่านแนวต้าน EMA 50 (243.06 ดอลลาร์) ได้อย่างชัดเจน"
            },
     "sources":  [
                     {
                         "date":  "2026-10-26",
                         "publisher":  "Celestica Investor Relations",
-                        "title":  "Celestica Announces Third Quarter 2026 Financial Results and Will Hold 2026 Investor and Analyst Day",
-                        "url":  "https://corporate.celestica.com/news-releases/news-release-details/celestica-announces-third-quarter-2026-financial-results-and"
-                    },
-                    {
-                        "date":  "2026-10-26",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "Celestica Inc. Form 10-Q for the Quarterly Period Ended September 30, 2026",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/0001030894/000103089426000050/cls-20260930.htm"
+                        "title":  "Celestica Announces Third Quarter 2026 Financial Results and 2026/2027 Outlook",
+                        "url":  "https://corporate.celestica.com/investors/financial-releases/news-release-details/celestica-announces-third-quarter-2026-financial-results-and"
                     },
                     {
                         "date":  "2026-10-30",
-                        "publisher":  "Celestica Investor Relations",
-                        "title":  "Celestica Announces TSX Acceptance of Normal Course Issuer Bid",
-                        "url":  "https://corporate.celestica.com/news-releases/news-release-details/celestica-announces-tsx-acceptance-normal-course-issuer-bid-6"
+                        "publisher":  "Celestica",
+                        "title":  "Celestica Newsroom \u0026 TSX Normal Course Issuer Bid Announcement",
+                        "url":  "https://www.celestica.com"
                     },
                     {
-                        "date":  "2026-12-07",
-                        "publisher":  "Trefis",
-                        "title":  "What Just Happened To Celestica Stock?",
-                        "url":  "https://www.trefis.com/companies/CLS/no-news-drop/what-just-happened-to-celestica-stock"
+                        "date":  "2026-12-21",
+                        "publisher":  "Stock Analysis",
+                        "title":  "Celestica (CLS) Stock Forecast \u0026 Analyst Price Targets",
+                        "url":  "https://stockanalysis.com/stocks/cls/forecast/"
                     },
                     {
-                        "date":  "2026-11-23",
-                        "publisher":  "Trefis",
-                        "title":  "What Explains The Move In Celestica Stock?",
-                        "url":  "https://www.trefis.com/companies/CLS/november-drop/what-explains-the-move-in-celestica-stock"
+                        "date":  "2026-12-21",
+                        "publisher":  "MarketBeat",
+                        "title":  "Celestica (NYSE:CLS) Analyst Ratings \u0026 Price Target Consensus",
+                        "url":  "https://www.marketbeat.com/stocks/NYSE/CLS/"
                     },
                     {
-                        "date":  "2026-12-10",
-                        "publisher":  "The Motley Fool",
-                        "title":  "Prediction: This Underrated Artificial Intelligence (AI) Stock Will Soar 101% in 2027",
-                        "url":  "https://www.fool.com/investing/2026/12/10/prediction-this-underrated-artificial-intelligence/"
+                        "date":  "2026-12-21",
+                        "publisher":  "Wikipedia",
+                        "title":  "Export Controls Modernization Act of 2026 (S. 6088)",
+                        "url":  "https://en.wikipedia.org/wiki/Export_Controls_Modernization_Act_of_2026"
                     }
                 ],
     "revenueMix":  {
@@ -755,7 +755,7 @@
                                         {
                                             "ai":  "ai",
                                             "name":  "Connectivity \u0026 Cloud Solutions (CCS)",
-                                            "name_th":  "โซลูชันเครือข่ายและคลาวด์ (CCS)",
+                                            "name_th":  "โซลูชันการเชื่อมต่อและคลาวด์ (CCS)",
                                             "pct":  81
                                         },
                                         {
@@ -765,6 +765,6 @@
                                             "pct":  19
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/0001030894/000103089426000050/cls-20260930.htm"
+                       "source":  "https://corporate.celestica.com/investors/financial-releases/news-release-details/celestica-announces-third-quarter-2026-financial-results-and"
                    }
 }

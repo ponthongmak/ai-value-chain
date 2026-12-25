@@ -1,0 +1,149 @@
+{
+    "sector":  "semi",
+    "name":  "Semiconductors",
+    "industries":  "Damodaran US (Jan 2026): Semiconductor (66 firms), the main group. Computers/Peripherals (STX, WDC, OSS) and Software (CDNS, SNPS) were checked but not blended in, because semiconductor-type firms dominate the sector.",
+    "provider":  "claude",
+    "model":  "claude-opus-5-5",
+    "account":  "Claude",
+    "generatedAt":  "2026-12-15T14:18:23Z",
+    "durationSec":  102,
+    "costUsd":  0.29599630000000005,
+    "metrics":  {
+                    "g_rev":  {
+                                  "lo":  0.06,
+                                  "hi":  0.16,
+                                  "anchor":  "Semiconductor 5-year revenue growth (CAGR) 11.18% (Damodaran, Jan 2026, 66 firms); Computers/Peripherals 6.71%",
+                                  "method":  "from-average",
+                                  "why_en":  "The industry\u0027s 5-year revenue growth is about 11%, so the cut-offs are 11% minus 5 points and 11% plus 5 points.",
+                                  "why_th":  "อัตราเติบโตของรายได้ 5 ปีของอุตสาหกรรมอยู่ที่ราว 11% จึงตั้งเกณฑ์ไว้ที่ 11% ลบ 5 จุดและบวก 5 จุด",
+                                  "sources":  [
+                                                  {
+                                                      "title":  "Historical Growth Rates in Earnings and Revenues by Industry (US)",
+                                                      "publisher":  "Aswath Damodaran, NYU Stern",
+                                                      "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histgr.html",
+                                                      "date":  "January 2026"
+                                                  }
+                                              ]
+                              },
+                    "g_gp":  {
+                                 "lo":  0.06,
+                                 "hi":  0.16,
+                                 "anchor":  "No gross-profit growth figure is published. Proxies: Semiconductor 5-year revenue CAGR 11.18% and net income CAGR 11.19% (Damodaran, Jan 2026)",
+                                 "method":  "from-average",
+                                 "why_en":  "No source publishes gross-profit growth, so the revenue and net-income growth rate of about 11% (the two match) is used as a proxy, with cut-offs 5 points below and above.",
+                                 "why_th":  "ไม่มีแหล่งข้อมูลที่เผยแพร่อัตราเติบโตของกำไรขั้นต้น จึงใช้อัตราเติบโตของรายได้และกำไรสุทธิราว 11% (ซึ่งเท่ากัน) แทน และตั้งเกณฑ์ต่ำกว่าและสูงกว่า 5 จุด",
+                                 "sources":  [
+                                                 {
+                                                     "title":  "Historical Growth Rates in Earnings and Revenues by Industry (US)",
+                                                     "publisher":  "Aswath Damodaran, NYU Stern",
+                                                     "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histgr.html",
+                                                     "date":  "January 2026"
+                                                 }
+                                             ]
+                             },
+                    "q_gpa":  {
+                                  "lo":  0.15,
+                                  "hi":  0.45,
+                                  "anchor":  "Estimated about 0.31 for Semiconductor: gross margin 58.97% × sales/total assets about 0.53. Sales/assets is my own calculation from capex US$53.6bn, capex/total assets 5.55% and net capex/sales 4.41% (Damodaran, Jan 2026)",
+                                  "method":  "from-average",
+                                  "why_en":  "Gross profit ÷ assets is estimated at about 0.31 from Damodaran\u0027s margin and asset figures, and the cut-offs are 0.5× and 1.5× that, rounded.",
+                                  "why_th":  "กำไรขั้นต้นต่อสินทรัพย์ประมาณได้ราว 0.31 จากตัวเลขอัตรากำไรและสินทรัพย์ของ Damodaran และตั้งเกณฑ์ที่ 0.5 เท่าและ 1.5 เท่าของค่านั้น แล้วปัดเศษ",
+                                  "sources":  [
+                                                  {
+                                                      "title":  "Operating and Net Margins by Industry (US)",
+                                                      "publisher":  "Aswath Damodaran, NYU Stern",
+                                                      "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html",
+                                                      "date":  "January 2026"
+                                                  },
+                                                  {
+                                                      "title":  "Capital Expenditures by Industry (US)",
+                                                      "publisher":  "Aswath Damodaran, NYU Stern",
+                                                      "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/capex.html",
+                                                      "date":  "January 2026"
+                                                  },
+                                                  {
+                                                      "title":  "Debt Fundamentals by Industry (US)",
+                                                      "publisher":  "Aswath Damodaran, NYU Stern",
+                                                      "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html",
+                                                      "date":  "January 2026"
+                                                  }
+                                              ]
+                              },
+                    "q_om":  {
+                                 "lo":  0.18,
+                                 "hi":  0.53,
+                                 "anchor":  "Semiconductor pre-tax unadjusted operating margin 35.33% (Damodaran, Jan 2026, 66 firms)",
+                                 "method":  "from-average",
+                                 "why_en":  "The industry\u0027s operating margin is about 35%, so the cut-offs are 0.5× and 1.5× that.",
+                                 "why_th":  "อัตรากำไรจากการดำเนินงานของอุตสาหกรรมอยู่ที่ราว 35% จึงตั้งเกณฑ์ที่ 0.5 เท่าและ 1.5 เท่าของค่านั้น",
+                                 "sources":  [
+                                                 {
+                                                     "title":  "Operating and Net Margins by Industry (US)",
+                                                     "publisher":  "Aswath Damodaran, NYU Stern",
+                                                     "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html",
+                                                     "date":  "January 2026"
+                                                 }
+                                             ]
+                             },
+                    "q_fcfm":  {
+                                   "lo":  0.12,
+                                   "hi":  0.38,
+                                   "anchor":  "Estimated about 25% for Semiconductor: EBITDA/sales 36.77% minus capex/sales about 10.6% (capex US$53.6bn ÷ estimated sales), with a little taken off for tax and working capital (Damodaran, Jan 2026)",
+                                   "method":  "from-average",
+                                   "why_en":  "No source publishes free-cash-flow margin directly, so it is estimated at about 25% from EBITDA margin minus capex intensity, and the cut-offs are 0.5× and 1.5× that.",
+                                   "why_th":  "ไม่มีแหล่งข้อมูลที่เผยแพร่อัตรากระแสเงินสดอิสระโดยตรง จึงประมาณได้ราว 25% จากอัตรา EBITDA หักสัดส่วนรายจ่ายลงทุน และตั้งเกณฑ์ที่ 0.5 เท่าและ 1.5 เท่าของค่านั้น",
+                                   "sources":  [
+                                                   {
+                                                       "title":  "Operating and Net Margins by Industry (US)",
+                                                       "publisher":  "Aswath Damodaran, NYU Stern",
+                                                       "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html",
+                                                       "date":  "January 2026"
+                                                   },
+                                                   {
+                                                       "title":  "Capital Expenditures by Industry (US)",
+                                                       "publisher":  "Aswath Damodaran, NYU Stern",
+                                                       "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/capex.html",
+                                                       "date":  "January 2026"
+                                                   }
+                                               ]
+                               },
+                    "q_roa":  {
+                                  "lo":  0.08,
+                                  "hi":  0.24,
+                                  "anchor":  "Estimated about 16% for Semiconductor: net margin 30.45% × sales/assets about 0.53 (Damodaran, Jan 2026); ROE 31.36%",
+                                  "method":  "from-average",
+                                  "why_en":  "Return on assets is estimated at about 16% (net margin × asset turnover), and the cut-offs are 0.5× and 1.5× that.",
+                                  "why_th":  "ผลตอบแทนต่อสินทรัพย์ประมาณได้ราว 16% (อัตรากำไรสุทธิคูณอัตราหมุนเวียนสินทรัพย์) และตั้งเกณฑ์ที่ 0.5 เท่าและ 1.5 เท่าของค่านั้น",
+                                  "sources":  [
+                                                  {
+                                                      "title":  "Operating and Net Margins by Industry (US)",
+                                                      "publisher":  "Aswath Damodaran, NYU Stern",
+                                                      "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html",
+                                                      "date":  "January 2026"
+                                                  },
+                                                  {
+                                                      "title":  "Return on Equity by Industry (US)",
+                                                      "publisher":  "Aswath Damodaran, NYU Stern",
+                                                      "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html",
+                                                      "date":  "January 2026"
+                                                  }
+                                              ]
+                              },
+                    "q_de":  {
+                                 "lo":  0.2,
+                                 "hi":  0.5,
+                                 "anchor":  "Semiconductor book debt/capital 25.54%, which gives book D/E of about 0.34x (Damodaran, Jan 2026, 66 firms)",
+                                 "method":  "from-average",
+                                 "why_en":  "Book debt/equity is about 0.34x, so the cut-offs are 0.5× and 1.5× that, rounded to 0.2x and 0.5x.",
+                                 "why_th":  "หนี้สินต่อทุนตามบัญชีอยู่ที่ราว 0.34 เท่า จึงตั้งเกณฑ์ที่ 0.5 เท่าและ 1.5 เท่าของค่านั้น ปัดเป็น 0.2 และ 0.5 เท่า",
+                                 "sources":  [
+                                                 {
+                                                     "title":  "Debt Fundamentals by Industry (US)",
+                                                     "publisher":  "Aswath Damodaran, NYU Stern",
+                                                     "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html",
+                                                     "date":  "January 2026"
+                                                 }
+                                             ]
+                             }
+                }
+}

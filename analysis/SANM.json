@@ -2,85 +2,47 @@
     "ticker":  "SANM",
     "name":  "Sanmina",
     "symbol":  "NASDAQ:SANM",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:47:03Z",
+    "generatedAt":  "2026-12-25T14:39:52Z",
     "costUsd":  null,
-    "stance":  "bearish",
+    "durationSec":  99,
+    "tokens":  null,
+    "stance":  "neutral",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NASDAQ:SANM",
                        "yahoo":  "SANM",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:44:36Z",
-                       "price":  156.67,
-                       "open":  156.31,
-                       "high":  159.8,
-                       "low":  153.49,
-                       "volume":  1358100,
-                       "avgVolume20":  905210,
-                       "changePct":  -1.71,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T14:38:17Z",
+                       "price":  175.01,
+                       "open":  175.14,
+                       "high":  177.99,
+                       "low":  174.38,
+                       "volume":  168200,
+                       "avgVolume20":  731200,
+                       "changePct":  -1.78,
                        "historyDays":  501,
-                       "ema50":  166.8,
-                       "ema100":  179.09,
-                       "ema200":  179.88,
+                       "ema50":  169.06,
+                       "ema100":  178.04,
+                       "ema200":  179.18,
                        "bb":  {
-                                  "upper":  170.19,
-                                  "middle":  153.92,
-                                  "lower":  137.66
+                                  "upper":  188.56,
+                                  "middle":  164.75,
+                                  "lower":  140.93
                               },
                        "macd":  {
-                                    "macd":  -2.26,
-                                    "signal":  -4.17,
-                                    "hist":  1.91
+                                    "macd":  5.23,
+                                    "signal":  2.87,
+                                    "hist":  2.36
                                 },
-                       "rsi14":  49.19,
+                       "rsi14":  55.9,
                        "high52w":  288.68,
                        "low52w":  118.1,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         247.04
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         248.81
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         253.56
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         236.55
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         240.41
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         253.08
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         246.39
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         219.77
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         217.61
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         205.75
-                                     ],
                                      [
                                          "2026-07-08",
                                          209.56
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          156.67
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         159.02
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         154.4
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         160.66
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         172.57
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         184.76
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         183.92
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         183.08
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         176.96
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         178.18
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         175.01
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          227.45,
-                                          228.29,
-                                          229.28,
-                                          229.57,
-                                          229.99,
-                                          230.9,
-                                          231.5,
-                                          231.04,
-                                          230.52,
-                                          229.55,
                                           228.76,
                                           228.14,
                                           227.38,
@@ -642,111 +634,103 @@
                                           168.08,
                                           167.53,
                                           167.21,
-                                          166.8
+                                          166.8,
+                                          166.5,
+                                          166.02,
+                                          165.81,
+                                          166.08,
+                                          166.81,
+                                          167.48,
+                                          168.09,
+                                          168.44,
+                                          168.82,
+                                          169.06
                                       ]
                    },
     "en":  {
-               "caution":  "Near-term caution centers on execution timing and cash conversion. Management guided Q1 FY2027 non-GAAP operating margin down sequentially from 9.0% to 7.0%–7.5% and EPS from $4.43 to $3.50–$3.85 as one-time tariff recoveries fade. With FY2027 growth heavily back-half-weighted and CapEx rising to roughly $450M, any delay in AMD Helios or hyperscaler rack ramps could extend technical weakness below $153.92 support.",
+               "caution":  "The biggest near-term risk is execution on heavily back-half-weighted FY2027 AI platform ramps, where any customer delay or yield hiccup could pressure shares. Contract rack assembly also carries lower pricing power and high working-capital needs. Note that Q4 FY2026\u0027s 9.0% non-GAAP operating margin included roughly 75 basis points (~$30 million) of unexpected tariff recoveries, so headline margin strength may not repeat linearly every quarter. High customer concentration tied to AMD and hyperscalers leaves Sanmina exposed to changes in AI data-center spending schedules.",
                "cons":  [
-                            "Shares trade at $156.67, down 45.7% from the $288.68 52-week high and below all three major EMAs.",
-                            "Q1 FY2027 guidance implies sequential non-GAAP margin compression to 7.0%–7.5% from 9.0% in Q4 FY2026.",
-                            "FY2027 Cloud \u0026 AI ramp is heavily weighted to the second half, creating near-term execution and visibility risk.",
-                            "Scaling AI racks demands roughly $450M in FY2027 CapEx and heavy working capital, squeezing Q4 free cash flow to $83M."
+                            "Shares sit below EMA 100 ($178.04) and EMA 200 ($179.18) in a bearish moving-average stack, 39.4% off the $288.68 52-week high.",
+                            "Q4 FY2026\u0027s 9.0% non-GAAP operating margin got a one-off ~75 bps (~$30 million) boost from unexpected tariff recoveries.",
+                            "FY2027 AI platform ramps like Helios are heavily weighted to the second half, pushing out revenue visibility and margin proof.",
+                            "Contract manufacturing faces limited pricing power, heavy capex and working-capital demands, and ongoing AMD/hyperscaler concentration risk."
                         ],
-               "fundamental":  "Acquiring ZT Systems\u0027 manufacturing assets from AMD in October 2025 transformed Sanmina into a scaled rack-level AI infrastructure builder. FY2026 revenue surged 79% to $14.53B with $13.28 non-GAAP EPS and $541M free cash flow. Communications Networks, Cloud \u0026 AI Infrastructure reached $9.25B (64% of sales), including $5.35B in Cloud \u0026 AI Systems. At the December 1, 2026 UBS conference, management projected over 60% FY2027 growth for ZT operations and active expansion beyond AMD\u0027s Helios platform into other hyperscalers and neoclouds, keeping the long-term scale moat intact.",
-               "headline":  "Strong FY2026 AI Growth Clashes With Bearish Chart and H2-Weighted FY2027 Ramp",
+               "fundamental":  "Sanmina is a complex-electronics contract manufacturer whose late-October 2025 purchase of ZT Systems\u0027 manufacturing operations from AMD transformed it into a major AI rack builder. For FY2026 (ended October 3, 2026), revenue surged 79% year over year to $14.53 billion, non-GAAP diluted EPS reached $13.28, and free cash flow totaled $541 million. ZT Systems contributed roughly $4.91 billion after closing, pushing combined Communications Networks, Cloud \u0026 AI Infrastructure sales to $9.25 billion (64% of total), while Industrial, Energy, Medical, Defense \u0026 Auto contributed $5.27 billion (36%). Management guided FY2027 revenue to $17.5–$19.5 billion, including $7.5–$9.0 billion from Cloud \u0026 AI Systems, alongside early limited-quantity Helios shipments and wins on a second non-AMD compute platform.",
+               "headline":  "AI rack scale drives FY2026 surge; stock tests moving-average ceiling",
                "news":  [
-                            "On November 9, 2026, Sanmina reported Q4 FY2026 revenue of $3.86B (+84% YoY) and non-GAAP EPS of $4.43, beating consensus estimates. Management guided FY2027 revenue to $17.5B–$19.5B and Cloud \u0026 AI revenue to $7.5B–$9.0B, though Q1 FY2027 margins step down sequentially to 7.0%–7.5%.",
-                            "Between November 10 and 11, 2026, Wall Street delivered mixed reactions to the back-half-weighted FY2027 outlook. JPMorgan kept Hold while cutting its target to $230 from $270, Susquehanna held at $210, Weiss downgraded to Hold, and Argus reiterated Buy at $260.",
-                            "On November 17, 2026, Sanmina filed its FY2026 Form 10-K, confirming $14.53B in annual net sales ($12.41B IMS and $2.26B CPS before eliminations) and $9.25B from Communications Networks, Cloud \u0026 AI Infrastructure.",
-                            "On December 1, 2026, at the UBS Global Technology and AI Conference, CFO Jon Faust highlighted ~$4.9B in first-11-month ZT Systems revenue, projected \u003e60% FY2027 ZT growth, and emphasized customer diversification beyond AMD toward additional hyperscalers and neoclouds."
+                            "December 1, 2026: CFO Jonathan Faust presented at the 30th Annual UBS Global Technology and AI Conference, highlighting Sanmina\u0027s expanded AI data-center addressable market and ongoing ZT Systems integration without issuing new financial guidance.",
+                            "December 11, 2026: Sanmina filed a Form 8-K disclosing Board Compensation Committee approval (December 7) of its FY2027 Corporate Bonus Plan, tying executive payouts of 90%–187.5% of base salary to revenue, non-GAAP operating margin, and operating cash flow thresholds.",
+                            "December 17–18, 2026: SEC Form 4 and Form 144 filings reported routine mid-December insider share transactions, with no material operational or contract announcements issued during the month.",
+                            "November 9 \u0026 17, 2026 (prior anchor): Just outside the 30-day window, Q4/FY2026 results ($14.53 billion full-year revenue, +79% YoY) and the Form 10-K filing anchored FY2027 guidance of $17.5–$19.5 billion; analyst consensus remains split between Buy and Hold after earlier target trims."
                         ],
-               "opportunity":  "The steep 45.7% pullback from the $288.68 52-week high contrasts sharply with Sanmina\u0027s operational trajectory. If management delivers its $17.5B–$19.5B FY2027 revenue outlook and $15.50–$17.50 non-GAAP EPS guidance as H2 AI rack programs scale, sentiment could stabilize. Winning non-AMD hyperscaler and neocloud rack orders alongside AMD\u0027s Helios platform would also strengthen earnings durability and reduce single-customer concentration over time.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity profile looks slightly conservative on revenue exposure and market position. Cloud \u0026 AI Systems already reached $5.35B (37% of FY2026 sales) in ZT Systems\u0027 first 11 months and is guided to $7.5B–$9.0B (~45% of FY2027 revenue), warranting a higher exposure score. Position also merits a modest upward adjustment as Sanmina expands beyond AMD\u0027s Helios NPI role into other hyperscalers. Bottleneck and pricing power should remain modest given competitive EMS margins of 7.0%–7.5%.",
+               "opportunity":  "If Sanmina converts pre-production validation on AMD\u0027s Helios platform into full-scale H2 FY2027 shipments while ramping its second compute platform, Cloud \u0026 AI Systems could hit its $7.5–$9.0 billion FY2027 goal. That diversification beyond AMD, paired with steady 36% non-AI revenue from industrial, medical, energy, defense, and automotive programs, gives the company a stronger foundation than pure-play server assemblers. Operating cash flow of $944 million in FY2026 also supports ongoing facility and component investments in its higher-margin CPS segment.",
+               "opportunityCheck":  "The AI revenue exposure sub-score looks too low because it still reflects FY2025\u0027s smaller mix; FY2026 Form 10-K sales jumped 79% to $14.53 billion, with Communications Networks, Cloud \u0026 AI Infrastructure reaching 64% (even noting legacy telecom is bundled inside that line) and FY2027 Cloud \u0026 AI Systems alone guided to $7.5–$9.0 billion. That score deserves an upward revision. Bottleneck and pricing power should remain modest given competitive rack-assembly economics and customer concentration, while optionality looks roughly fair pending second-half FY2027 platform ramps beyond AMD.",
                "pros":  [
-                            "Q4 FY2026 revenue jumped 84% YoY to $3.86B with $4.43 non-GAAP EPS, handily beating estimates on November 9, 2026.",
-                            "FY2027 guidance targets $17.5B–$19.5B in total revenue and $7.5B–$9.0B in Cloud \u0026 AI Infrastructure, with ZT Systems growing over 60%.",
-                            "Management is diversifying AI rack customers beyond AMD\u0027s Helios platform to additional hyperscalers and neoclouds.",
-                            "Healthy balance sheet with $1.68B ending cash and $393M in FY2026 share repurchases (~2.4M shares)."
+                            "FY2026 revenue surged 79% YoY to $14.53 billion, backed by $944 million in operating cash flow and $541 million in free cash flow.",
+                            "FY2027 guidance targets $17.5–$19.5 billion in total revenue, including $7.5–$9.0 billion from Cloud \u0026 AI Systems.",
+                            "Early Helios shipments for AMD are underway alongside customer wins on a second non-AMD compute platform and talks for a third.",
+                            "Short-term technical momentum has improved, with price above EMA 50 ($169.06) and MACD (+5.23) above its signal line (+2.87)."
                         ],
                "risks":  [
-                             "Execution or supply-chain delays in H2 FY2027 AI rack ramps (including AMD Helios).",
-                             "Customer concentration risk tied to AMD and a small pool of hyperscale data center buyers.",
-                             "Working-capital intensity and ~$450M FY2027 CapEx pressuring free cash flow conversion.",
-                             "Trade and Section 301 tariff uncertainty affecting global electronics manufacturing costs."
+                             "Execution delays or softer hyperscaler orders during the H2 FY2027 ramp of AMD\u0027s Helios and second compute platform.",
+                             "Margin normalization after Q4 FY2026\u0027s ~75 bps (~$30 million) one-off tariff-recovery tailwind fades.",
+                             "Customer concentration around AMD and major cloud buyers, plus competitive pricing in contract AI rack manufacturing.",
+                             "Heavy capital expenditures and working-capital swings weighing on free cash flow conversion during rapid scaling."
                          ],
-               "summary":  "Sanmina (SANM) delivered a blockbuster Q4 FY2026 on November 9, 2026—revenue rose 84% YoY to $3.86B and non-GAAP EPS hit $4.43—while guiding FY2027 revenue to $17.5B–$19.5B, led by $7.5B–$9.0B in Cloud \u0026 AI Infrastructure. Yet the stock trades at $156.67, down 45.7% from its $288.68 52-week high, pressured by a sequential Q1 margin dip to 7.0%–7.5%, an H2-weighted FY2027 ramp, and broader AI-hardware volatility. The long-term ZT Systems rack-scale moat remains intact, but technicals stay bearish.",
-               "technical":  "SANM\u0027s technical posture is bearish despite early signs of short-term stabilization. At $156.67 on December 10, 2026, price sits below all three exponential moving averages (EMAs, which track trend direction): EMA 50 ($166.80), EMA 100 ($179.09), and EMA 200 ($179.88), in a full bearish stack. Shares are down 45.7% from the $288.68 52-week high and sit in the lower quarter of the $118.10–$288.68 yearly range. Momentum is mixed: RSI 14 (a 0–100 momentum gauge; under 30 is oversold) reads a neutral 49.19, while MACD (12/26/9, a trend-momentum indicator) sits at -2.26 above its -4.17 signal line (+1.91 histogram), showing a rebound attempt still below zero. Within Bollinger Bands (20/2, a volatility channel from $137.66 to $170.19), price hovers just above the $153.92 middle band (immediate support), with heavy resistance around $166.80–$170.19. Volume of 1.36M shares—1.50x the 905K 20-day average—on a 1.71% decline confirms persistent selling pressure."
+               "summary":  "Sanmina (NASDAQ: SANM) closed at $175.01 on December 24, 2026, down 1.78% on thin holiday volume. December brought no major new contracts or guidance changes—only a December 1 UBS AI conference appearance, a December 11 Form 8-K detailing the FY2027 bonus plan, and routine insider filings. Fundamentals remain anchored by November\u0027s FY2026 results ($14.53 billion revenue, +79% YoY) and FY2027 guidance ($17.5–$19.5 billion) following the ZT Systems acquisition. Technically, short-term momentum is improving, but shares remain capped just below long-term resistance at $178.04–$179.18.",
+               "technical":  "SANM closed at $175.01 on December 24, 2026, trapped between rising short-term support and a tight long-term ceiling. Using exponential moving averages (EMAs, trend lines giving more weight to recent prices), shares sit 3.5% above EMA 50 ($169.06) but remain below both EMA 100 ($178.04) and EMA 200 ($179.18). Because EMA 50 \u003c EMA 100 \u003c EMA 200, the broader trend stack is still bearish. Momentum, however, leans constructive: MACD 12/26/9 (a trend-momentum oscillator) stands at +5.23, above its signal line at +2.87, leaving a positive histogram of +2.36. RSI 14 (a 0–100 gauge of buying vs. selling strength; under 30 is oversold, over 70 overbought) sits at 55.9, signaling modest bullish bias. Within Bollinger Bands 20/2 (a volatility envelope around the 20-day average), price occupies the upper half—above the middle band ($164.75) and below the upper band ($188.56, with lower at $140.93). On the 52-week range ($118.10–$288.68), shares sit 39.4% below the peak. Volume was just 168,200 shares versus the 20-day average of 731,200 (0.23x), reflecting Christmas Eve trading and weak conviction behind the 1.78% dip. Key support lies at $169.06 and $164.75; resistance sits at $178.04–$179.18, then $188.56."
            },
     "th":  {
-               "caution":  "ความเสี่ยงระยะสั้นอยู่ที่จังหวะการเร่งกำลังผลิตและการแปลงกำไรเป็นเงินสด ผู้บริหารคาดว่าอัตรากำไรจากการดำเนินงาน Non-GAAP ใน Q1 FY2027 จะลดลงจาก 9.0% เหลือ 7.0%–7.5% และ EPS ลดลงจาก $4.43 เหลือ $3.50–$3.85 หลังหมดปัจจัยบวกชั่วคราวจากการคืนภาษีศุลกากร ประกอบกับการเติบโตของ FY2027 ที่กระจุกตัวในครึ่งปีหลังและงบลงทุนราว $450M หากการส่งมอบแร็ค AMD Helios หรือลูกค้าคลาวด์ล่าช้า ราคาอาจอ่อนตัวหลุดแนวรับ $153.92 ได้",
+               "caution":  "ความเสี่ยงสำคัญระยะสั้นคือการดำเนินงานในการเร่งกำลังผลิตแพลตฟอร์ม AI ช่วงครึ่งหลังของ FY2027 หากลูกค้าเลื่อนรับมอบหรือเกิดปัญหาด้านผลผลิตอาจกดดันหุ้นได้ นอกจากนี้ ธุรกิจรับจ้างประกอบแร็คมีอำนาจกำหนดราคาต่ำและใช้เงินทุนหมุนเวียนสูง ควรสังเกตด้วยว่าอัตรากำไรจากการดำเนินงาน non-GAAP ที่ 9.0% ใน Q4 FY2026 มีรายการพิเศษจากการได้รับเงินคืนภาษีศุลกากรราว 75 bps (ประมาณ $30 ล้าน) จึงไม่ควรถือเป็นฐานกำไรปกติทุกไตรมาส รวมถึงการพึ่งพิงลูกค้าหลักอย่าง AMD และกลุ่ม Hyperscaler สูง",
                "cons":  [
-                            "ราคาหุ้นอยู่ที่ $156.67 ปรับลง 45.7% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $288.68 และยังต่ำกว่าเส้น EMA หลักทั้งสามเส้น",
-                            "คาดการณ์ Q1 FY2027 บ่งชี้ว่าอัตรากำไร Non-GAAP จะชะลอตัวลงเป็น 7.0%–7.5% จากระดับ 9.0% ใน Q4 FY2026",
-                            "การเติบโตของธุรกิจ Cloud \u0026 AI ใน FY2027 กระจุกตัวในช่วงครึ่งปีหลัง เพิ่มความเสี่ยงด้านความชัดเจนและจังหวะการส่งมอบ",
-                            "การขยายกำลังผลิตแร็ค AI ต้องใช้งบลงทุน FY2027 ราว $450M และเงินทุนหมุนเวียนสูง กดดันกระแสเงินสดอิสระ Q4 เหลือ $83M"
+                            "ราคายังอยู่ต่ำกว่า EMA 100 ($178.04) และ EMA 200 ($179.18) โดยเส้นค่าเฉลี่ยเรียงตัวขาลง และยังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($288.68) ถึง 39.4%",
+                            "อัตรากำไรจากการดำเนินงาน non-GAAP ที่ 9.0% ใน Q4 FY2026 ได้แรงหนุนพิเศษราว 75 bps (ประมาณ $30 ล้าน) จากการได้รับเงินคืนภาษีศุลกากร",
+                            "การเร่งกำลังผลิตแพลตฟอร์ม AI เช่น Helios กระจุกตัวในช่วงครึ่งหลังของ FY2027 ทำให้การเห็นรายได้และอัตรากำไรจริงยังต้องรอเวลา",
+                            "ธุรกิจรับจ้างผลิตมีอำนาจต่อรองราคาจำกัด ต้องใช้งบลงทุนและเงินทุนหมุนเวียนสูง และพึ่งพิงลูกค้าหลักอย่าง AMD กับกลุ่ม Hyperscaler"
                         ],
-               "fundamental":  "การเข้าซื้อโรงงานของ ZT Systems จาก AMD เมื่อตุลาคม 2025 พลิกโฉม Sanmina สู่ผู้รับจ้างผลิตแร็คเซิร์ฟเวอร์ AI ขนาดใหญ่ รายได้ทั้งปี FY2026 พุ่งขึ้น 79% เป็น $14.53B มี Non-GAAP EPS ที่ $13.28 และกระแสเงินสดอิสระ $541M กลุ่มเครือข่ายสื่อสารและโครงสร้างพื้นฐาน Cloud \u0026 AI ทำรายได้ $9.25B (64% ของรายได้รวม) โดยเป็นระบบ Cloud \u0026 AI โดยเฉพาะ $5.35B ในงานประชุม UBS วันที่ 1 ธันวาคม 2026 ผู้บริหารคาดว่า ZT จะโตเกิน 60% ใน FY2027 พร้อมขยายฐานลูกค้าเกินกว่าแพลตฟอร์ม Helios ของ AMD สู่ไฮเปอร์สเกลเลอร์และเนโอคลาวด์รายอื่น ตอกย้ำว่าความได้เปรียบด้านขนาดการผลิตระยะยาวยังแข็งแกร่ง",
-               "headline":  "งบ FY2026 โตแกร่งจาก AI สวนทางกราฟขาลงและแผนเร่งผลิตที่กระจุกครึ่งหลัง FY2027",
+               "fundamental":  "Sanmina เป็นผู้รับจ้างผลิตอุปกรณ์อิเล็กทรอนิกส์ความซับซ้อนสูง ซึ่งการเข้าซื้อโรงงานผลิตของ ZT Systems จาก AMD ในปลายเดือนตุลาคม 2025 ทำให้บริษัทก้าวขึ้นมาเป็นผู้ประกอบแร็ค AI รายใหญ่ สำหรับ FY2026 (สิ้นสุด 3 ตุลาคม 2026) รายได้พุ่งขึ้น 79% YoY แตะ $14.53 พันล้าน กำไรต่อหุ้นปรับลด non-GAAP อยู่ที่ $13.28 และกระแสเงินสดอิสระ $541 ล้าน โดย ZT Systems สร้างรายได้หลังควบรวมราว $4.91 พันล้าน ส่งผลให้กลุ่มเครือข่ายสื่อสาร คลาวด์ และโครงสร้างพื้นฐาน AI แตะ $9.25 พันล้าน (64% ของรายได้รวม) ขณะที่กลุ่มอุตสาหกรรม พลังงาน การแพทย์ กลาโหม และยานยนต์อยู่ที่ $5.27 พันล้าน (36%) ผู้บริหารคาดการณ์รายได้ FY2027 ที่ $17.5–$19.5 พันล้าน โดยเป็นส่วนของ Cloud \u0026 AI Systems $7.5–$9.0 พันล้าน พร้อมเริ่มส่งมอบแพลตฟอร์ม Helios ล็อตแรกและคว้างานแพลตฟอร์มที่สองนอกเหนือจาก AMD ได้แล้ว",
+               "headline":  "ยอดผลิตแร็ค AI ดันรายได้ FY2026 พุ่งแรง แต่หุ้นยังติดแนวต้านสำคัญ",
                "news":  [
-                            "วันที่ 9 พฤศจิกายน 2026 Sanmina รายงานรายได้ Q4 FY2026 ที่ $3.86B (+84% YoY) และ Non-GAAP EPS ที่ $4.43 สูงกว่าตลาดคาด พร้อมตั้งเป้ารายได้ FY2027 ที่ $17.5B–$19.5B (Cloud \u0026 AI $7.5B–$9.0B) แม้อัตรากำไร Q1 FY2027 จะชะลอลงเป็น 7.0%–7.5%",
-                            "วันที่ 10–11 พฤศจิกายน 2026 นักวิเคราะห์มีมุมมองผสมผสานต่อแนวโน้ม FY2027 ที่เน้นครึ่งปีหลัง โดย JPMorgan คงคำแนะนำ Hold และลดเป้าจาก $270 เหลือ $230, Susquehanna คงเป้า $210, Weiss ปรับลดเป็น Hold ขณะที่ Argus ย้ำ Buy เป้า $260",
-                            "วันที่ 17 พฤศจิกายน 2026 Sanmina ยื่นแบบรายงานประจำปี Form 10-K สำหรับ FY2026 ยืนยันรายได้สุทธิ $14.53B (กลุ่ม IMS $12.41B และ CPS $2.26B ก่อนหักรายการระหว่างกัน) โดยมีสัดส่วนจากเครือข่ายสื่อสารและ Cloud \u0026 AI สูงถึง $9.25B",
-                            "วันที่ 1 ธันวาคม 2026 ในงาน UBS Global Technology and AI Conference CFO Jon Faust เผยว่า ZT Systems ทำรายได้ราว $4.9B ใน 11 เดือนแรก คาดโตเกิน 60% ใน FY2027 และกำลังขยายลูกค้าเพิ่มเติมจาก AMD ไปยังไฮเปอร์สเกลเลอร์และเนโอคลาวด์รายอื่น"
+                            "1 ธันวาคม 2026: CFO Jonathan Faust ร่วมเสวนาในงาน 30th Annual UBS Global Technology and AI Conference โดยเน้นโอกาสตลาดโครงสร้างพื้นฐาน AI และความคืบหน้าการควบรวม ZT Systems แต่ไม่มีการปรับประมาณการทางการเงินใหม่",
+                            "11 ธันวาคม 2026: บริษัทแจ้งแบบฟอร์ม 8-K ต่อ SEC หลังคณะกรรมการพิจารณาค่าตอบแทนอนุมัติแผนโบนัส FY2027 (เมื่อ 7 ธันวาคม) ผูกเป้าหมายกับรายได้ อัตรากำไรจากการดำเนินงาน non-GAAP และกระแสเงินสดจากการดำเนินงาน โดยมีเป้าโบนัสผู้บริหาร 90%–187.5% ของเงินเดือนฐาน",
+                            "17–18 ธันวาคม 2026: มีการยื่นแบบฟอร์ม 4 และ 144 ตามปกติเกี่ยวกับรายการซื้อขายหุ้นของผู้บริหาร โดยไม่มีประกาศสัญญาใหม่หรือการเปลี่ยนแปลงการดำเนินงานที่มีนัยสำคัญตลอดเดือนธันวาคม",
+                            "9 และ 17 พฤศจิกายน 2026 (ปัจจัยหลักก่อนรอบ 30 วัน): งบ Q4/FY2026 (รายได้ทั้งปี $14.53 พันล้าน โต 79% YoY) และรายงาน 10-K ยังเป็นฐานสำคัญของประมาณการ FY2027 ที่ $17.5–$19.5 พันล้าน ขณะที่มุมมองนักวิเคราะห์ยังผสมระหว่าง Buy และ Hold หลังมีการปรับลดราคาเป้าหมายก่อนหน้านี้"
                         ],
-               "opportunity":  "ราคาหุ้นที่ปรับฐานลงมาถึง 45.7% จากจุดสูงสุด $288.68 สวนทางกับทิศทางธุรกิจที่ยังขยายตัวเร็ว หากบริษัทส่งมอบรายได้ FY2027 ได้ตามเป้า $17.5B–$19.5B และทำ Non-GAAP EPS ที่ $15.50–$17.50 เมื่อโครงการแร็ค AI เร่งตัวในครึ่งปีหลัง ความเชื่อมั่นของตลาดอาจฟื้นตัวได้ นอกจากนี้ การได้คำสั่งซื้อจากไฮเปอร์สเกลเลอร์และเนโอคลาวด์นอกเหนือจากแพลตฟอร์ม Helios ของ AMD จะช่วยลดความเสี่ยงการพึ่งพาลูกค้ารายเดียวในระยะยาว",
-               "opportunityCheck":  "คะแนนโอกาส AI บนหน้าเว็บยังประเมินสัดส่วนรายได้ AI และตำแหน่งการตลาดต่ำกว่าความเป็นจริงเล็กน้อย เพราะธุรกิจ Cloud \u0026 AI Systems ทำรายได้ถึง $5.35B (37% ของยอดขาย FY2026) ตั้งแต่ 11 เดือนแรกที่ควบรวม ZT Systems และตั้งเป้าเพิ่มเป็น $7.5B–$9.0B (~45% ของรายได้ FY2027) จึงควรปรับคะแนนสัดส่วนรายได้ AI ขึ้น ส่วนตำแหน่งในตลาดก็ควรขยับขึ้นเล็กน้อยจากการขยายลูกค้าเกินกว่าแพลตฟอร์ม Helios ของ AMD ขณะที่คะแนนอำนาจต่อรองราคายังควรอยู่ในระดับจำกัดตามธรรมชาติธุรกิจ EMS ที่อัตรากำไรราว 7.0%–7.5%",
+               "opportunity":  "หาก Sanmina สามารถเปลี่ยนผ่านจากขั้นทดสอบไปสู่การส่งมอบแพลตฟอร์ม Helios ของ AMD ในระดับเต็มกำลังช่วงครึ่งหลังของ FY2027 ควบคู่กับการขยายการผลิตแพลตฟอร์มที่สอง รายได้กลุ่ม Cloud \u0026 AI Systems ก็มีโอกาสแตะเป้า $7.5–$9.0 พันล้านได้ การขยายฐานลูกค้านอก AMD บวกกับรายได้กลุ่มที่ไม่ใช่ AI อีก 36% (อุตสาหกรรม การแพทย์ พลังงาน กลาโหม ยานยนต์) ช่วยลดความผันผวนได้ดีกว่าผู้ประกอบเซิร์ฟเวอร์เฉพาะทาง ขณะที่กระแสเงินสดจากการดำเนินงาน $944 ล้านในปี FY2026 ยังรองรับการลงทุนขยายกำลังผลิตชิ้นส่วนมาร์จิ้นสูงในกลุ่ม CPS ได้ต่อเนื่อง",
+               "opportunityCheck":  "คะแนนย่อยด้านสัดส่วนรายได้จาก AI ดูต่ำเกินไปเพราะยังอิงฐาน FY2025 เดิม ทั้งที่รายงาน Form 10-K ของ FY2026 แสดงรายได้พุ่ง 79% สู่ $14.53 พันล้าน โดยกลุ่มเครือข่ายสื่อสาร คลาวด์ และโครงสร้างพื้นฐาน AI ขยับขึ้นมาเป็น 64% (แม้จะรวมธุรกิจเครือข่ายสื่อสารเดิมอยู่ด้วย) และเป้า FY2027 เฉพาะ Cloud \u0026 AI Systems อยู่ที่ $7.5–$9.0 พันล้าน จึงควรปรับคะแนนด้านนี้ขึ้น ส่วนคะแนนคอขวดและอำนาจกำหนดราคาควรคงไว้ระดับต่ำถึงปานกลางเพราะธุรกิจรับจ้างประกอบแข่งขันสูงและพึ่งพิงลูกค้าหลัก ขณะที่คะแนนโอกาสต่อยอดถือว่าสมเหตุสมผลจนกว่าการผลิตแพลตฟอร์มใหม่นอก AMD จะเร่งตัวจริงในครึ่งหลัง FY2027",
                "pros":  [
-                            "รายได้ Q4 FY2026 พุ่ง 84% YoY แตะ $3.86B และ Non-GAAP EPS อยู่ที่ $4.43 สูงกว่าตลาดคาดเมื่อวันที่ 9 พฤศจิกายน 2026",
-                            "เป้า FY2027 ตั้งเป้ารายได้รวม $17.5B–$19.5B โดยกลุ่ม Cloud \u0026 AI อยู่ที่ $7.5B–$9.0B และ ZT Systems คาดโตเกิน 60%",
-                            "ผู้บริหารกำลังขยายฐานลูกค้าแร็ค AI จากแพลตฟอร์ม Helios ของ AMD ไปสู่ไฮเปอร์สเกลเลอร์และเนโอคลาวด์รายอื่นเพิ่มเติม",
-                            "ฐานะการเงินแข็งแกร่งด้วยเงินสดปลายงวด $1.68B และซื้อหุ้นคืนไปแล้ว $393M (~2.4 ล้านหุ้น) ในปี FY2026"
+                            "รายได้ FY2026 โต 79% YoY แตะ $14.53 พันล้าน พร้อมกระแสเงินสดจากการดำเนินงาน $944 ล้าน และกระแสเงินสดอิสระ $541 ล้าน",
+                            "คาดการณ์รายได้ FY2027 ที่ $17.5–$19.5 พันล้าน โดยเป็นส่วนของ Cloud \u0026 AI Systems ถึง $7.5–$9.0 พันล้าน",
+                            "เริ่มส่งมอบแพลตฟอร์ม Helios ให้ AMD ในจำนวนจำกัดแล้ว พร้อมคว้างานแพลตฟอร์มที่สองนอกเหนือจาก AMD และเจรจาแพลตฟอร์มที่สาม",
+                            "โมเมนตัมระยะสั้นฟื้นตัว ราคาอยู่เหนือ EMA 50 ($169.06) และ MACD (+5.23) อยู่เหนือเส้น signal (+2.87)"
                         ],
                "risks":  [
-                             "ความเสี่ยงด้านการส่งมอบหรือห่วงโซ่อุปทานล่าช้าในการเร่งผลิตแร็ค AI ครึ่งหลัง FY2027 (รวมถึง AMD Helios)",
-                             "การกระจุกตัวของรายได้กับ AMD และลูกค้าศูนย์ข้อมูลขนาดใหญ่เพียงไม่กี่ราย",
-                             "ภาระเงินทุนหมุนเวียนและงบลงทุน FY2027 ราว $450M ที่กดดันการแปลงกำไรเป็นกระแสเงินสดอิสระ",
-                             "ความไม่แน่นอนด้านภาษีศุลกากรและการค้าโลก (Section 301) ต่อต้นทุนการผลิตชิ้นส่วนอิเล็กทรอนิกส์"
+                             "ความล่าช้าในการดำเนินงานหรือคำสั่งซื้อกลุ่ม Hyperscaler ชะลอลงช่วงเร่งผลิต Helios และแพลตฟอร์มที่สองในครึ่งหลัง FY2027",
+                             "อัตรากำไรกลับสู่ระดับปกติเมื่อผลบวกพิเศษจากการคืนภาษีศุลกากรราว 75 bps (~$30 ล้าน) ใน Q4 FY2026 หมดลง",
+                             "การพึ่งพิงลูกค้าหลักอย่าง AMD และผู้ให้บริการคลาวด์รายใหญ่ รวมถึงการแข่งขันด้านราคาในธุรกิจรับจ้างประกอบแร็ค AI",
+                             "งบลงทุนสูงและความผันผวนของเงินทุนหมุนเวียนอาจกดดันการแปลงกำไรเป็นกระแสเงินสดอิสระในช่วงขยายกำลังผลิตเร็ว"
                          ],
-               "summary":  "Sanmina (SANM) รายงานงบ Q4 FY2026 เมื่อวันที่ 9 พฤศจิกายน 2026 อย่างโดดเด่นด้วยรายได้ $3.86B (+84% YoY) และ Non-GAAP EPS $4.43 พร้อมตั้งเป้ารายได้ FY2027 ที่ $17.5B–$19.5B นำโดยกลุ่ม Cloud \u0026 AI ที่ $7.5B–$9.0B แต่ราคาหุ้นที่ $156.67 ยังปรับลง 45.7% จากจุดสูงสุดรอบปี $288.68 จากความกังวลเรื่องอัตรากำไร Q1 ที่ชะลอลงเป็น 7.0%–7.5% การเติบโตที่เน้นครึ่งปีหลัง และแรงขายในกลุ่มฮาร์ดแวร์ AI โดยภาพรวมพื้นฐานระยะยาวยังมั่นคงแต่เทคนิคยังเป็นขาลง",
-               "technical":  "ภาพรวมทางเทคนิคของ SANM ยังเป็นขาลงแม้เริ่มมีสัญญาณทรงตัวระยะสั้น ณ วันที่ 10 ธันวาคม 2026 ราคาปิดที่ $156.67 ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA ซึ่งใช้ดูทิศทางแนวโน้ม) ทั้งสามเส้น ได้แก่ EMA 50 ($166.80), EMA 100 ($179.09) และ EMA 200 ($179.88) โดยเรียงตัวในรูปขาลงเต็มรูปแบบ ราคาปรับลง 45.7% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $288.68 และอยู่ในช่วงล่างของกรอบรอบปี ($118.10–$288.68) ด้านโมเมนตัมยังผสมผสาน RSI 14 (ตัววัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ระดับกลาง 49.19 ส่วน MACD (12/26/9 ตัววัดแนวโน้มและโมเมนตัม) อยู่ที่ -2.26 สูงกว่าเส้นสัญญาณ -4.17 (ฮิสโตแกรม +1.91) สะท้อนการรีบาวด์ระยะสั้นแต่ยังอยู่ต่ำกว่าศูนย์ ในกรอบ Bollinger Bands (20/2 ช่องความผันผวน $137.66–$170.19) ราคายืนเหนือเส้นกลาง $153.92 ซึ่งเป็นแนวรับใกล้สุด โดยมีแนวต้านสำคัญแถว $166.80–$170.19 ขณะที่ปริมาณซื้อขาย 1.36 ล้านหุ้น สูงกว่าค่าเฉลี่ย 20 วัน (905,210 หุ้น) ถึง 1.50 เท่าในวันที่ราคาลบ 1.71% ยืนยันแรงขายที่ยังมีต่อเนื่อง"
+               "summary":  "Sanmina (NASDAQ: SANM) ปิดที่ $175.01 เมื่อวันที่ 24 ธันวาคม 2026 ลดลง 1.78% บนปริมาณการซื้อขายที่เบาบางช่วงเทศกาล เดือนธันวาคมไม่มีสัญญาใหม่หรือการปรับประมาณการ มีเพียงการร่วมงาน UBS AI Conference (1 ธ.ค.) แบบฟอร์ม 8-K แผนโบนัส FY2027 (11 ธ.ค.) และรายการผู้บริหารตามปกติ พื้นฐานยังยึดโยงกับงบ FY2026 เดือนพฤศจิกายน (รายได้ $14.53 พันล้าน โต 79% YoY) และเป้า FY2027 ที่ $17.5–$19.5 พันล้าน หลังซื้อ ZT Systems ทางเทคนิคโมเมนตัมระยะสั้นดีขึ้น แต่ราคายังติดแนวต้านสำคัญบริเวณ $178.04–$179.18",
+               "technical":  "SANM ปิดที่ $175.01 ณ วันที่ 24 ธันวาคม 2026 เคลื่อนไหวแคบๆ ระหว่างแนวรับระยะสั้นและแนวต้านระยะยาว หากพิจารณาเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA — เส้นแนวโน้มที่ให้น้ำหนักราคาล่าสุดมากกว่า) ราคาอยู่สูงกว่า EMA 50 ($169.06) ราว 3.5% แต่ยังต่ำกว่า EMA 100 ($178.04) และ EMA 200 ($179.18) โดยเส้นเรียงตัวแบบ EMA 50 \u003c EMA 100 \u003c EMA 200 สะท้อนโครงสร้างแนวโน้มหลักที่ยังเป็นขาลง ด้านโมเมนตัมเริ่มดูดีขึ้น โดย MACD 12/26/9 (เครื่องมือวัดแรงเหวี่ยงของแนวโน้ม) อยู่ที่ +5.23 เหนือเส้น signal ที่ +2.87 ให้ค่า histogram เป็นบวก +2.36 ส่วน RSI 14 (ดัชนีวัดแรงซื้อขาย 0–100 ต่ำกว่า 30 คือขายมากเกินไป เกิน 70 คือซื้อมากเกินไป) อยู่ที่ 55.9 แสดงแรงซื้อค่อนไปทางบวกเล็กน้อย ในกรอบ Bollinger Bands 20/2 (กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่ครึ่งบน เหนือเส้นกลาง ($164.75) และต่ำกว่ากรอบบน ($188.56) ขณะที่กรอบล่างอยู่ที่ $140.93 เมื่อเทียบกรอบ 52 สัปดาห์ ($118.10–$288.68) ราคายังต่ำกว่าจุดสูงสุด 39.4% ปริมาณซื้อขายวันล่าสุดเพียง 168,200 หุ้น เทียบค่าเฉลี่ย 20 วัน 731,200 หุ้น (0.23 เท่า) สะท้อนภาวะตลาดบางช่วงคริสต์มาสอีฟ แรงยืนยันของการย่อตัวจึงต่ำ แนวรับสำคัญอยู่ที่ $169.06 และ $164.75 ส่วนแนวต้านอยู่ที่ $178.04–$179.18 ถัดไปคือ $188.56"
            },
     "sources":  [
                     {
-                        "date":  "2026-11-17",
-                        "publisher":  "U.S. SEC EDGAR",
-                        "title":  "Sanmina Corporation FY2026 Form 10-K (Ended October 3, 2026)",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/897723/000089772326000048/sanm-20261003.htm"
-                    },
-                    {
                         "date":  "2026-11-09",
                         "publisher":  "Sanmina Investor Relations",
-                        "title":  "Sanmina Reports Fourth Quarter and Fiscal 2026 Financial Results",
-                        "url":  "https://ir.sanmina.com/news/default.aspx"
+                        "title":  "Sanmina Reports Fourth Quarter and Fiscal Year 2026 Financial Results",
+                        "url":  "https://ir.sanmina.com/financials/quarterly-results/default.aspx"
                     },
                     {
-                        "date":  "2026-11-09",
+                        "date":  "2026-11-17",
                         "publisher":  "U.S. SEC EDGAR",
-                        "title":  "Sanmina Corporation SEC Filings (Form 8-K Q4 \u0026 FY2026 Results)",
-                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0000897723"
+                        "title":  "Sanmina Corporation Form 10-K (FY2026 ended October 3, 2026) and Form 8-K Filings (CIK 0000897723)",
+                        "url":  "https://www.sec.gov/edgar/browse/cik?CIK=0000897723"
                     },
                     {
                         "date":  "2026-12-01",
                         "publisher":  "Sanmina Investor Relations",
-                        "title":  "Sanmina Events \u0026 Presentations (UBS Global Technology and AI Conference)",
-                        "url":  "https://ir.sanmina.com/events-and-presentations/default.aspx"
-                    },
-                    {
-                        "date":  "2026-11-11",
-                        "publisher":  "Stock Analysis",
-                        "title":  "Sanmina (SANM) Stock Forecast \u0026 Analyst Ratings",
-                        "url":  "https://stockanalysis.com/stocks/sanm/forecast/"
-                    },
-                    {
-                        "date":  "2026-11-10",
-                        "publisher":  "MarketBeat",
-                        "title":  "Sanmina (NASDAQ:SANM) Analyst Ratings and News",
-                        "url":  "https://www.marketbeat.com/stocks/NASDAQ/SANM/"
+                        "title":  "Sanmina News Releases — UBS Global Technology and AI Conference Participation",
+                        "url":  "https://ir.sanmina.com/news/default.aspx"
                     }
                 ],
     "revenueMix":  {
@@ -754,23 +738,17 @@
                        "segments":  [
                                         {
                                             "ai":  "ai",
-                                            "name":  "Cloud \u0026 AI Systems",
-                                            "name_th":  "ระบบคลาวด์และโครงสร้างพื้นฐาน AI",
-                                            "pct":  37
+                                            "name":  "Communications Networks, Cloud \u0026 AI Infrastructure",
+                                            "name_th":  "เครือข่ายสื่อสาร คลาวด์ และโครงสร้างพื้นฐาน AI",
+                                            "pct":  64
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "Industrial, Energy, Medical, Defense \u0026 Automotive",
-                                            "name_th":  "อุตสาหกรรม พลังงาน การแพทย์ ป้องกันประเทศ และยานยนต์",
+                                            "name_th":  "อุตสาหกรรม พลังงาน การแพทย์ กลาโหม และยานยนต์",
                                             "pct":  36
-                                        },
-                                        {
-                                            "ai":  "partly",
-                                            "name":  "Communications Networks",
-                                            "name_th":  "เครือข่ายการสื่อสาร",
-                                            "pct":  27
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/897723/000089772326000048/sanm-20261003.htm"
+                       "source":  "https://www.sec.gov/edgar/browse/cik?CIK=0000897723"
                    }
 }

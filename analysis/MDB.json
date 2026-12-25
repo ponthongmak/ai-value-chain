@@ -2,85 +2,47 @@
     "ticker":  "MDB",
     "name":  "MongoDB",
     "symbol":  "NASDAQ:MDB",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:54:23Z",
+    "generatedAt":  "2026-12-25T14:42:30Z",
     "costUsd":  null,
+    "durationSec":  65,
+    "tokens":  null,
     "stance":  "bearish",
     "thesis":  "watch",
     "indicators":  {
                        "symbol":  "NASDAQ:MDB",
                        "yahoo":  "MDB",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:52:06Z",
-                       "price":  260,
-                       "open":  267.91,
-                       "high":  277.21,
-                       "low":  259.72,
-                       "volume":  1841700,
-                       "avgVolume20":  2042750,
-                       "changePct":  -3.93,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T14:41:29Z",
+                       "price":  282.11,
+                       "open":  283,
+                       "high":  286.54,
+                       "low":  281.64,
+                       "volume":  463000,
+                       "avgVolume20":  2207170,
+                       "changePct":  -0.02,
                        "historyDays":  501,
-                       "ema50":  323.63,
-                       "ema100":  338.85,
-                       "ema200":  336.99,
+                       "ema50":  306.09,
+                       "ema100":  326.34,
+                       "ema200":  330.29,
                        "bb":  {
-                                  "upper":  352.69,
-                                  "middle":  297.26,
-                                  "lower":  241.83
+                                  "upper":  323.38,
+                                  "middle":  276.17,
+                                  "lower":  228.96
                               },
                        "macd":  {
-                                    "macd":  -20.68,
-                                    "signal":  -17.91,
-                                    "hist":  -2.77
+                                    "macd":  -10.25,
+                                    "signal":  -15.11,
+                                    "hist":  4.85
                                 },
-                       "rsi14":  35.87,
+                       "rsi14":  47.69,
                        "high52w":  473.1,
                        "low52w":  215.68,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         320.97
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         302.44
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         294.1
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         314.01
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         338.18
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         335.9
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         359.38
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         354.88
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         357.91
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         361.32
-                                     ],
                                      [
                                          "2026-07-08",
                                          359.4
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          260
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         252.28
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         257.37
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         258.86
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         259.25
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         269.76
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         270.38
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         277.38
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         282.55
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         282.17
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         282.11
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          319.67,
-                                          318.99,
-                                          318.02,
-                                          317.86,
-                                          318.66,
-                                          319.33,
-                                          320.9,
-                                          322.24,
-                                          323.63,
-                                          325.11,
                                           326.46,
                                           327.88,
                                           328.44,
@@ -642,105 +634,131 @@
                                           330.94,
                                           328.5,
                                           326.23,
-                                          323.63
+                                          323.63,
+                                          320.83,
+                                          318.34,
+                                          316.01,
+                                          313.79,
+                                          312.06,
+                                          310.42,
+                                          309.13,
+                                          308.09,
+                                          307.07,
+                                          306.09
                                       ]
                    },
     "en":  {
-               "caution":  "Watch whether the Q3 FY2027 slowdown in net-new customer additions (~1,300 vs. 2,000+ previously) is a temporary SEO transition or a structural shift as AI coding tools default to competing databases like PostgreSQL. Investors should also monitor remaining performance obligations (RPO) growth, ongoing CEO succession after CJ Desai\u0027s September 28, 2026 departure, and whether shares hold support at $241.83 and $215.68.",
+               "caution":  "The drop to 1,300 net-new customers in Q3 FY27 is a yellow flag that deserves close monitoring in Q4, because weaker self-service sign-ups today can slow future Atlas consumption expansion. Implied Q4 revenue growth of roughly 17%–18% year-over-year also marks deceleration from Q3\u0027s 24% pace. Combined with the stock trading well below all three key EMAs and still operating under an interim CEO, sentiment could remain fragile until customer acquisition stabilizes and permanent leadership is named.",
                "cons":  [
-                            "Net-new customer additions slowed sharply to roughly 1,300 in Q3 FY2027 from 2,000+ in prior quarters as AI tools disrupted self-service discovery.",
-                            "Shares plunged 17%–19% after December 1, 2026 earnings and now trade 45% below the $473.10 52-week high.",
-                            "Top-line revenue growth moderated to 24% YoY alongside slower remaining performance obligations (RPO) expansion.",
-                            "Leadership uncertainty persists as former CEO Dev Ittycheria serves as interim chief following CJ Desai\u0027s September 28, 2026 resignation."
+                            "Net-new customer additions dropped to 1,300 in Q3 FY27 from 2,900 in Q2, the lowest pace in over two years.",
+                            "Implied Q4 FY27 revenue growth slows to roughly 17%–18% year-over-year despite the raised full-year outlook.",
+                            "Shares sit roughly 40% below their 52-week high and below the 50-, 100-, and 200-day EMAs in a bearish trend.",
+                            "Wall Street firms including Citi, Truist, and Mizuho cut price targets in December 2026 over slower customer growth and multiple compression.",
+                            "Leadership remains in transition after Dev Ittycheria returned as Interim CEO on September 28, 2026."
                         ],
-               "fundamental":  "MongoDB sits in the operational data layer of the AI value chain, pairing its Atlas cloud database with vector search and Voyage AI embeddings to power retrieval-augmented generation (RAG) and AI agents. Q3 FY2027 (reported December 1, 2026) confirmed resilient enterprise demand: revenue rose 24% YoY to $781.7 million, Atlas grew 29% YoY to $605.4 million (~77% of revenue), GAAP net income reached $61.0 million, and FY2027 guidance was raised to $3.055–$3.060 billion. Acquisitions like Firebolt ($164 million, November 16, 2026) and products like Atlas Agent Engine broaden its platform, but softer self-service developer sign-ups and an ongoing permanent CEO search put the \"developer-favored\" moat on watch.",
-               "headline":  "MDB slides 45% off highs as slower developer sign-ups overshadow Q3 beat",
+               "fundamental":  "MongoDB sells a developer-oriented document database, led by its Atlas cloud service, which reached $605.4 million in Q3 FY27 (77% of revenue, up 29% year-over-year). Total Q3 revenue rose 24% to $781.7 million, while GAAP net income turned positive at $61.0 million ($0.74 diluted EPS), marking four consecutive GAAP-profitable quarters, and free cash flow reached $169.2 million. Management raised full-year FY27 revenue guidance to $3.055–$3.060 billion. Strategically, MongoDB closed the roughly $164 million Firebolt acquisition in November 2026 to add low-latency analytics onto operational data, alongside MongoDB 9.0 and the Atlas Agent Engine preview, positioning Atlas for AI applications and agents even as traditional workloads still drive most revenue.",
+               "headline":  "Beat-and-raise quarter overshadowed by stalling customer additions and bearish chart",
                "news":  [
-                            "On December 1, 2026, MongoDB reported Q3 FY2027 revenue of $781.7 million (+24% YoY) and non-GAAP EPS of $1.68, beating estimates and raising full-year revenue guidance to $3.055–$3.060 billion, yet shares fell 17%–19% on slower net-new customer additions (~1,300).",
-                            "In early December 2026 following the Q3 report, Citi trimmed its price target from $525 to $490 and Needham lowered its target from $430 to $390, though both maintained Buy ratings citing resilient enterprise Atlas demand.",
-                            "On November 19, 2026, MongoDB Atlas for Government achieved FedRAMP Class D (High) certification with Microsoft Azure Government support, expanding eligibility for high-impact federal cloud workloads.",
-                            "On November 17, 2026, MongoDB announced the acquisition of cloud analytics startup Firebolt (closed November 16 for roughly $164 million net of cash) to integrate real-time operational analytics for modern apps and AI agents."
+                            "On December 1, 2026, MongoDB reported Q3 FY27 revenue of $781.7 million (+24% YoY) and non-GAAP EPS of $1.68, beating consensus and raising full-year FY27 revenue guidance to $3.055–$3.060 billion. Atlas revenue grew 29% YoY to 77% of total sales, with $169.2 million in free cash flow.",
+                            "Shares fell sharply around December 2, 2026 after net-new customer additions slowed to 1,300 from 2,900 in Q2, primarily in the self-service tier. Management attributed the slowdown to developers increasingly using AI answer engines instead of traditional search to discover tools.",
+                            "MongoDB closed its acquisition of real-time analytics firm Firebolt in mid-November 2026 for roughly $164 million net cash, aiming to run sub-second analytics directly on operational data inside Atlas. The company also highlighted MongoDB 9.0 general availability and public previews of Atlas Infinite and Atlas Agent Engine.",
+                            "In early December 2026, analysts largely kept Buy ratings but trimmed price targets—including Citi ($525 to $490), Truist ($475 to $425), and Mizuho ($460 to $400)—citing near-term customer acquisition uncertainty and lower valuation multiples.",
+                            "Dev Ittycheria continues to serve as Interim President and CEO after returning on September 28, 2026 following CJ Desai\u0027s departure to Meta Platforms, while the board conducts a permanent CEO search."
                         ],
-               "opportunity":  "The steep December 2026 drawdown has compressed MDB\u0027s valuation even though Atlas has sustained 29% YoY growth for six straight quarters and full-year FY2027 revenue guidance moved above $3.05 billion. If management repairs its developer funnel for AI answer engines and converts enterprise pilots of MongoDB 9.0, Voyage AI embeddings, Atlas Agent Engine, and Firebolt analytics into higher consumption, sentiment could stabilize as GAAP profitability scales.",
-               "opportunityCheck":  "Most of the page\u0027s AI-opportunity sub-scores look reasonable: AI revenue exposure is still modest relative to core operational workloads, bottleneck pricing power is rightly low given open-source and hyperscaler alternatives, and optionality is supported by Voyage AI, Atlas Agent Engine, and Firebolt. However, the market-position sub-score looks slightly generous and should be lowered slightly: Q3 FY2027\u0027s drop in self-service developer additions shows AI coding agents and answer engines are pressuring MongoDB\u0027s traditional developer-discovery funnel.",
+               "opportunity":  "Enterprise demand remains healthy, with Atlas growing 29% year-over-year, GAAP profitability firmly established, and roughly $2.4 billion in cash and investments supporting both buybacks and product expansion. Integrating Firebolt\u0027s analytics engine with MongoDB 9.0 and Atlas Agent Engine strengthens MongoDB\u0027s pitch as a unified data platform for AI applications and agents. If Q4 results confirm the self-service slowdown was a temporary discovery shift rather than structural share loss, steady enterprise expansion could underpin recovery from deeply discounted levels.",
+               "opportunityCheck":  "The page\u0027s sub-score profile looks broadly reasonable, with two nuances from recent news. First, optionality could be nudged slightly higher because the November 2026 Firebolt acquisition ($164 million), MongoDB 9.0, and the Atlas Agent Engine public preview meaningfully broaden MongoDB beyond a pure document database into real-time analytics and agentic AI workloads. Second, position warrants caution rather than an upgrade: net-new customer additions sliding to 1,300 in Q3 FY27 suggests AI-era developer discovery tools may challenge MongoDB\u0027s top-of-funnel advantage if self-service growth fails to rebound.",
                "pros":  [
-                            "Q3 FY2027 revenue rose 24% YoY to $781.7 million on December 1, 2026, beating consensus and prompting raised FY2027 guidance of $3.055–$3.060 billion.",
-                            "Atlas cloud revenue grew 29% YoY to $605.4 million (~77% of total revenue), marking six consecutive quarters of 29% growth.",
-                            "MongoDB delivered its fourth straight GAAP-profitable quarter ($61.0 million net income) and $169.2 million in free cash flow.",
-                            "Firebolt acquisition (November 16, 2026) and FedRAMP High certification (November 19, 2026) expand real-time analytics and federal cloud reach."
+                            "Q3 FY27 beat estimates with $781.7 million revenue (+24% YoY), $1.68 non-GAAP EPS, and raised FY27 guidance to $3.055–$3.060 billion.",
+                            "Atlas cloud revenue climbed 29% YoY to 77% of total sales, showing resilient enterprise consumption demand.",
+                            "Achieved a fourth consecutive GAAP-profitable quarter ($61.0 million net income) and $169.2 million in free cash flow.",
+                            "Completed the ~$164 million Firebolt acquisition in November 2026 and launched MongoDB 9.0 plus Atlas Agent Engine preview to expand AI capabilities."
                         ],
                "risks":  [
-                             "Structural erosion of self-service developer sign-ups if AI coding agents and search engines favor PostgreSQL or hyperscaler-native databases.",
-                             "Further Atlas consumption slowdown or RPO deceleration if enterprise IT budgets tighten in FY2028.",
-                             "Execution and governance risk during the permanent CEO search under Interim CEO Dev Ittycheria.",
-                             "Integration risk from recent acquisitions (Firebolt and Voyage AI) while defending margins against cloud hyperscalers."
+                             "Prolonged weakness in self-service customer additions could weigh on Atlas growth rates in FY28 and beyond.",
+                             "AI coding agents and answer engines could shift developer database defaults toward rival relational or cloud-native platforms.",
+                             "Uncertainty around the permanent CEO search could keep institutional investors cautious.",
+                             "Execution risk integrating Firebolt\u0027s real-time analytics engine cleanly into Atlas without diluting margins."
                          ],
-               "summary":  "MongoDB (MDB) sits in a clear downtrend at $260.00 as of December 10, 2026, down 45% from its $473.10 52-week high. Although Q3 FY2027 results on December 1, 2026 beat estimates—with revenue up 24% YoY to $781.7 million, Atlas up 29%, and full-year guidance raised to $3.055–$3.060 billion—shares fell 17%–19% after net-new customer additions slowed sharply to ~1,300. Enterprise Atlas demand and GAAP profitability ($61.0 million) remain solid, but AI-driven shifts in developer discovery put the long-term moat on watch.",
-               "technical":  "MDB is in a firm bearish trend at $260.00 (-3.93% on December 10, 2026), trading well below its Exponential Moving Averages (EMA — trendlines weighting recent prices): EMA 50 ($323.63), EMA 200 ($336.99), and EMA 100 ($338.85). Because the EMA 50 sits below the EMA 200, medium-term trend alignment is negative. Momentum remains weak: the MACD (Moving Average Convergence Divergence — a trend-momentum gauge) is at -20.68 below its -17.91 signal line, with a negative -2.77 histogram showing downward pressure is still active. RSI 14 (a 0–100 momentum gauge; under 30 is oversold) stands at 35.87, weak and nearing oversold territory without confirming a reversal. Price sits in the lower half of its Bollinger Bands (volatility envelope around the 20-day average: upper $352.69, middle $297.26, lower $241.83) and in the bottom 17% of its 52-week range ($215.68–$473.10). Daily volume (1.84 million) was 10% below the 20-day average (2.04 million), indicating steady selling rather than capitulation. Nearest support lies at $241.83 and $215.68; resistance sits at $297.26 and $323.63."
+               "summary":  "MongoDB delivered a beat-and-raise Q3 FY27 on December 1, 2026—revenue rose 24% year-over-year to $781.7 million, Atlas grew 29%, and full-year guidance climbed to $3.055–$3.060 billion—yet shares sold off sharply on December 2 after net-new customer additions dropped to 1,300 from 2,900. Management blamed shifting AI-era developer discovery habits. With the stock at $282.11, still below all three EMAs and 40% off its 52-week high, enterprise fundamentals remain solid, but customer acquisition and interim CEO uncertainty merit a watch stance.",
+               "technical":  "As of December 24, 2026, MDB closed at $282.11 (-0.02%), leaving the broader trend bearish. Price sits below all three exponential moving averages (EMA — a trend-following line giving more weight to recent prices), which are stacked bearishly: EMA 50 at $306.09, EMA 100 at $326.34, and EMA 200 at $330.29. That puts shares about 7.8% below the 50-day and 14.6% below the 200-day trend lines, which now act as overhead resistance. Short-term momentum shows early cooling of selling pressure: MACD (12/26/9 — a trend-momentum gauge) stays negative at -10.25 but sits above its signal line (-15.11), yielding a positive histogram of +4.85. RSI 14 (a 0–100 momentum gauge; below 30 is oversold, above 70 is overbought) is neutral at 47.69. On Bollinger Bands (20/2 — a volatility envelope around the 20-day average), price holds just above the middle band ($276.17, now near-term support), between $228.96 and $323.38. Shares sit roughly 26% up from the bottom of the $215.68–$473.10 52-week range (-40.4% from the high). Volume was 463,000 versus a 20-day average of 2.21 million, very thin due to the holiday-shortened Christmas Eve session and offering little directional confirmation."
            },
     "th":  {
-               "caution":  "ควรติดตามว่าการชะลอตัวของลูกค้าใหม่ในไตรมาส 3 ปีงบฯ 2027 (~1,300 ราย จากระดับกว่า 2,000 รายก่อนหน้า) เป็นเพียงช่วงปรับตัวด้าน SEO ชั่วคราว หรือเป็นการเปลี่ยนแปลงเชิงโครงสร้างที่เครื่องมือ AI ช่วยเขียนโค้ดหันไปแนะนำฐานข้อมูลคู่แข่งอย่าง PostgreSQL นอกจากนี้ควรจับตาการเติบโตของ RPO ความคืบหน้าการสรรหา CEO ถาวรหลัง CJ Desai ลาออกเมื่อ 28 ก.ย. 2026 และแนวรับสำคัญที่ $241.83 กับ $215.68",
+               "caution":  "จำนวนลูกค้าใหม่สุทธิที่ลดลงเหลือ 1,300 รายใน Q3 FY27 เป็นสัญญาณเตือนที่ต้องติดตามใกล้ชิดในไตรมาส 4 เพราะการสมัครใช้งานแบบ self-service ที่ชะลอตัววันนี้อาจกระทบต่อการขยายตัวของการใช้งาน Atlas ในอนาคต ขณะที่คาดการณ์รายได้ Q4 เติบโตชะลอลงเหลือราว 17%–18% YoY จาก 24% ใน Q3 เมื่อรวมกับราคาหุ้นที่ยังอยู่ต่ำกว่า EMA ทั้งสามเส้นและยังอยู่ภายใต้ซีอีโอรักษาการ บรรยากาศการลงทุนอาจยังเปราะบางจนกว่าการหาลูกค้าใหม่จะนิ่งขึ้นและได้ซีอีโอถาวร",
                "cons":  [
-                            "ยอดลูกค้าใหม่ชะลอลงแรงเหลือราว 1,300 รายใน Q3 FY2027 จากกว่า 2,000 รายในไตรมาสก่อน เพราะนักพัฒนาใช้เครื่องมือ AI เลือกฐานข้อมูลมากขึ้น",
-                            "ราคาหุ้นร่วง 17%–19% หลังประกาศงบ 1 ธ.ค. 2026 และปัจจุบันต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($473.10) ถึง 45%",
-                            "การเติบโตของรายได้รวมชะลอลงมาอยู่ที่ 24% YoY ควบคู่กับยอดสัญญาคงค้าง (RPO) ที่เติบโตช้าลง",
-                            "ยังมีความไม่แน่นอนด้านผู้บริหาร โดยอดีต CEO Dev Ittycheria กลับมารักษาการหลัง CJ Desai ลาออกกะทันหันเมื่อ 28 ก.ย. 2026"
+                            "ลูกค้าใหม่สุทธิ Q3 FY27 ลดฮวบเหลือ 1,300 ราย จาก 2,900 รายในไตรมาสก่อน นับเป็นระดับต่ำสุดในรอบกว่า 2 ปี",
+                            "คาดการณ์รายได้ Q4 FY27 ชะลอลงเหลือราว 17%–18% YoY แม้จะปรับเพิ่มคาดการณ์ทั้งปีก็ตาม",
+                            "ราคาหุ้นอยู่ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ราว 40% และอยู่ใต้เส้น EMA 50, 100 และ 200 ในแนวโน้มขาลง",
+                            "นักวิเคราะห์หลายแห่ง เช่น Citi, Truist และ Mizuho ปรับลดราคาเป้าหมายในเดือนธันวาคม 2026 จากความกังวลด้านการเพิ่มลูกค้าและการกดทับของ valuation",
+                            "บริษัทยังอยู่ช่วงเปลี่ยนผ่านผู้นำ หลัง Dev Ittycheria กลับมารับตำแหน่งซีอีโอรักษาการเมื่อวันที่ 28 กันยายน 2026"
                         ],
-               "fundamental":  "MongoDB อยู่ในชั้นฐานข้อมูลเชิงปฏิบัติการของห่วงโซ่คุณค่า AI โดยผสาน Atlas เข้ากับ vector search และโมเดล Voyage AI เพื่อรองรับงาน RAG และ AI agents งบ Q3 FY2027 (ประกาศ 1 ธ.ค. 2026) ยืนยันว่าความต้องการองค์กรขนาดใหญ่ยังแข็งแกร่ง รายได้โต 24% YoY ที่ $781.7 ล้าน โดย Atlas โต 29% YoY แตะ $605.4 ล้าน (~77% ของรายได้รวม) กำไรสุทธิ GAAP $61.0 ล้าน และปรับเพิ่มเป้ารายได้ทั้งปีเป็น $3.055–$3.060 พันล้าน การซื้อกิจการ Firebolt ($164 ล้าน เมื่อ 16 พ.ย. 2026) และเปิดตัว Atlas Agent Engine ช่วยขยายแพลตฟอร์ม แต่ยอดสมัครนักพัฒนาแบบบริการตนเองที่ชะลอตัวและช่วงสรรหา CEO ถาวรทำให้ความได้เปรียบด้าน \"ฐานข้อมูลขวัญใจนักพัฒนา\" ต้องเฝ้าติดตาม",
-               "headline":  "MDB ร่วง 45% จากจุดสูงสุด แม้งบ Q3 ดีกว่าคาด แต่ยอดลูกค้าใหม่ชะลอตัว",
+               "fundamental":  "MongoDB พัฒนาฐานข้อมูลแบบ document ที่นักพัฒนานิยม โดยมีบริการคลาวด์ Atlas เป็นแกนหลัก ซึ่งทำรายได้ $605.4 ล้านใน Q3 FY27 (คิดเป็น 77% ของรายได้รวม เติบโต 29% YoY) รายได้รวมไตรมาสนี้เพิ่มขึ้น 24% เป็น $781.7 ล้าน ขณะที่กำไรสุทธิตาม GAAP อยู่ที่ $61.0 ล้าน ($0.74/หุ้น) นับเป็นการมีกำไร GAAP ติดต่อกันเป็นไตรมาสที่ 4 และมีกระแสเงินสดอิสระ $169.2 ล้าน พร้อมปรับเพิ่มคาดการณ์รายได้ทั้งปี FY27 เป็น $3.055–$3.060 พันล้าน เชิงกลยุทธ์ MongoDB ปิดดีลซื้อ Firebolt มูลค่าราว $164 ล้านในเดือนพฤศจิกายน 2026 เพื่อเพิ่มความสามารถวิเคราะห์ข้อมูลแบบเรียลไทม์บนข้อมูลปฏิบัติการ ควบคู่กับการเปิดตัว MongoDB 9.0 และพรีวิว Atlas Agent Engine เพื่อรับกระแสแอปและเอเจนต์ AI แม้รายได้ส่วนใหญ่ยังมาจากเวิร์กโหลดองค์กรทั่วไปก็ตาม",
+               "headline":  "งบดีกว่าคาดและปรับเพิ่มเป้า แต่ถูกกดดันจากลูกค้าใหม่ชะลอและกราฟขาลง",
                "news":  [
-                            "วันที่ 1 ธ.ค. 2026 MongoDB รายงานงบ Q3 FY2027 รายได้ $781.7 ล้าน (+24% YoY) และกำไรต่อหุ้น Non-GAAP $1.68 ดีกว่าคาด พร้อมปรับเพิ่มเป้ารายได้ทั้งปีเป็น $3.055–$3.060 พันล้าน แต่หุ้นร่วง 17%–19% เพราะยอดลูกค้าใหม่ชะลอลงเหลือราว 1,300 ราย",
-                            "ช่วงต้นเดือน ธ.ค. 2026 หลังงบ Q3 นักวิเคราะห์ Citi ปรับลดราคาเป้าหมายจาก $525 เหลือ $490 และ Needham ปรับลดจาก $430 เหลือ $390 แต่ทั้งสองแห่งยังคงมุมมอง Buy จากความแข็งแกร่งของ Atlas ในกลุ่มองค์กร",
-                            "วันที่ 19 พ.ย. 2026 MongoDB Atlas for Government ได้รับการรับรองมาตรฐาน FedRAMP Class D (High) พร้อมรองรับ Microsoft Azure Government ช่วยขยายโอกาสรับงานภาครัฐสหรัฐฯ ระดับความมั่นคงสูง",
-                            "วันที่ 17 พ.ย. 2026 MongoDB ประกาศเข้าซื้อกิจการ Firebolt (ปิดดีล 16 พ.ย. มูลค่าราว $164 ล้านสุทธิหลังหักเงินสด) เพื่อเสริมระบบวิเคราะห์ข้อมูลแบบเรียลไทม์สำหรับแอปยุคใหม่และ AI agents"
+                            "วันที่ 1 ธันวาคม 2026 MongoDB รายงานรายได้ Q3 FY27 ที่ $781.7 ล้าน (+24% YoY) และ non-GAAP EPS $1.68 สูงกว่าคาดการณ์ตลาด พร้อมปรับเพิ่มเป้ารายได้ทั้งปี FY27 เป็น $3.055–$3.060 พันล้าน โดย Atlas เติบโต 29% YoY คิดเป็น 77% ของรายได้รวม และมีกระแสเงินสดอิสระ $169.2 ล้าน",
+                            "ราคาหุ้นร่วงแรงราววันที่ 2 ธันวาคม 2026 หลังจำนวนลูกค้าใหม่สุทธิลดลงเหลือ 1,300 ราย จาก 2,900 รายใน Q2 โดยเฉพาะกลุ่ม self-service โดยผู้บริหารระบุว่าเกิดจากนักพัฒนาหันไปค้นหาเครื่องมือผ่าน AI answer engines แทนการค้นหาแบบเดิม",
+                            "MongoDB ปิดดีลเข้าซื้อ Firebolt บริษัทวิเคราะห์ข้อมูลแบบเรียลไทม์ช่วงกลางเดือนพฤศจิกายน 2026 ด้วยเงินสดสุทธิราว $164 ล้าน เพื่อนำระบบวิเคราะห์ความหน่วงต่ำมารวมบน Atlas พร้อมชูการเปิดตัว MongoDB 9.0 รวมถึงพรีวิวสาธารณะของ Atlas Infinite และ Atlas Agent Engine",
+                            "ช่วงต้นเดือนธันวาคม 2026 นักวิเคราะห์ส่วนใหญ่ยังคงคำแนะนำซื้อ แต่ทยอยปรับลดราคาเป้าหมาย เช่น Citi ($525 เหลือ $490), Truist ($475 เหลือ $425) และ Mizuho ($460 เหลือ $400) จากความไม่แน่นอนของลูกค้าใหม่และค่า multiple ที่ลดลง",
+                            "Dev Ittycheria ยังคงดำรงตำแหน่งประธานและซีอีโอรักษาการ หลังกลับมารับหน้าที่เมื่อวันที่ 28 กันยายน 2026 แทน CJ Desai ที่ลาออกไปร่วมงานกับ Meta Platforms ขณะที่บอร์ดยังอยู่ระหว่างสรรหาซีอีโอถาวร"
                         ],
-               "opportunity":  "การปรับฐานแรงในเดือน ธ.ค. 2026 ทำให้มูลค่าหุ้น MDB ลดลงมาก ทั้งที่ธุรกิจหลัก Atlas ยังรักษาอัตราเติบโต 29% YoY ได้ถึง 6 ไตรมาสติดต่อกัน และเป้ารายได้ปีงบฯ 2027 ขยับขึ้นเหนือ $3.05 พันล้าน หากผู้บริหารสามารถปรับช่องทางดึงดูดนักพัฒนาให้รองรับเครื่องมือค้นหา AI ได้สำเร็จ และเปลี่ยนการใช้งาน MongoDB 9.0, Voyage AI, Atlas Agent Engine และ Firebolt ในกลุ่มองค์กรให้เป็นรายได้จริงมากขึ้น ความเชื่อมั่นตลาดก็มีโอกาสฟื้นตัวตามกำไร GAAP ที่ขยายตัว",
-               "opportunityCheck":  "คะแนนย่อยโอกาสด้าน AI บนหน้าเว็บส่วนใหญ่เหมาะสมดี สัดส่วนรายได้จาก AI ยังไม่สูงเมื่อเทียบกับงานฐานข้อมูลหลัก อำนาจต่อรองด้านราคาและภาวะคอขวดอยู่ในระดับต่ำตามความจริงเพราะมีคู่แข่งทั้งโอเพนซอร์สและคลาวด์ยักษ์ใหญ่ ส่วนโอกาสต่อยอดได้แรงหนุนจาก Voyage AI, Atlas Agent Engine และ Firebolt อย่างไรก็ตาม คะแนนด้านตำแหน่งทางการตลาดดูสูงไปเล็กน้อยและควรปรับลดลงบ้าง เพราะยอดลูกค้าใหม่แบบบริการตนเองที่ชะลอลงใน Q3 FY2027 สะท้อนว่า AI ช่วยเขียนโค้ดกำลังกดดันช่องทางดึงดูดนักพัฒนาแบบเดิมของ MongoDB",
+               "opportunity":  "ดีมานด์จากลูกค้าองค์กรยังแข็งแกร่ง เห็นได้จาก Atlas ที่โต 29% YoY การทำกำไร GAAP ต่อเนื่อง และเงินสดรวมเงินลงทุนราว $2.4 พันล้านที่รองรับทั้งการซื้อหุ้นคืนและการขยายผลิตภัณฑ์ การผสานระบบวิเคราะห์ของ Firebolt เข้ากับ MongoDB 9.0 และ Atlas Agent Engine ช่วยเสริมจุดขายในฐานะแพลตฟอร์มข้อมูลครบวงจรสำหรับแอปและเอเจนต์ AI หากงบ Q4 พิสูจน์ได้ว่าการชะลอตัวของกลุ่ม self-service เป็นเพียงการเปลี่ยนช่องทางค้นหาชั่วคราว หุ้นก็มีโอกาสฟื้นตัวจากระดับราคาที่ปรับลงมาลึก",
+               "opportunityCheck":  "ภาพรวมคะแนน AI-opportunity บนหน้าเว็บดูสมเหตุสมผลในระดับกว้าง แต่มีสองจุดที่ควรพิจารณาปรับจากข่าวล่าสุด ประการแรก ด้าน optionality อาจขยับขึ้นเล็กน้อยได้ เพราะดีลซื้อ Firebolt ($164 ล้าน) ในเดือนพฤศจิกายน 2026 การเปิดตัว MongoDB 9.0 และพรีวิว Atlas Agent Engine ช่วยขยายบทบาทจากฐานข้อมูล document ไปสู่งานวิเคราะห์เรียลไทม์และเอเจนต์ AI มากขึ้น ประการที่สอง ด้าน position ควรระมัดระวังมากกว่าปรับขึ้น เนื่องจากลูกค้าใหม่สุทธิที่ลดลงเหลือ 1,300 รายใน Q3 FY27 สะท้อนว่าเครื่องมือค้นพบซอฟต์แวร์ยุค AI อาจท้าทายความได้เปรียบด้านลูกค้าใหม่ของ MongoDB หากกลุ่ม self-service ยังไม่ฟื้นตัว",
                "pros":  [
-                            "งบ Q3 FY2027 (1 ธ.ค. 2026) รายได้โต 24% YoY แตะ $781.7 ล้าน ดีกว่าคาด พร้อมปรับเพิ่มเป้ารายได้ทั้งปี FY2027 เป็น $3.055–$3.060 พันล้าน",
-                            "รายได้คลาวด์ Atlas โต 29% YoY แตะ $605.4 ล้าน (~77% ของรายได้รวม) รักษาอัตราโต 29% ได้ถึง 6 ไตรมาสติดต่อกัน",
-                            "ทำกำไรสุทธิ GAAP ต่อเนื่องเป็นไตรมาสที่ 4 ที่ $61.0 ล้าน พร้อมกระแสเงินสดอิสระ $169.2 ล้าน",
-                            "การซื้อกิจการ Firebolt (16 พ.ย. 2026) และมาตรฐาน FedRAMP High (19 พ.ย. 2026) ช่วยขยายตลาดวิเคราะห์ข้อมูลเรียลไทม์และภาครัฐ"
+                            "งบ Q3 FY27 ดีกว่าคาด รายได้ $781.7 ล้าน (+24% YoY) non-GAAP EPS $1.68 และปรับเพิ่มเป้ารายได้ทั้งปีเป็น $3.055–$3.060 พันล้าน",
+                            "รายได้คลาวด์ Atlas เติบโต 29% YoY คิดเป็น 77% ของยอดขายรวม สะท้อนความต้องการใช้งานขององค์กรที่ยังแข็งแรง",
+                            "ทำกำไร GAAP ได้ติดต่อกันเป็นไตรมาสที่ 4 ($61.0 ล้าน) พร้อมสร้างกระแสเงินสดอิสระ $169.2 ล้าน",
+                            "ปิดดีลซื้อ Firebolt ราว $164 ล้านในเดือนพฤศจิกายน 2026 และเปิดตัว MongoDB 9.0 กับพรีวิว Atlas Agent Engine เพื่อเสริมขีดความสามารถด้าน AI"
                         ],
                "risks":  [
-                             "ความเสี่ยงเชิงโครงสร้างหากนักพัฒนาที่พึ่งพาเครื่องมือ AI ช่วยเขียนโค้ดหันไปเลือกใช้ PostgreSQL หรือฐานข้อมูลของคลาวด์ยักษ์ใหญ่มากขึ้น",
-                             "อัตราการใช้งาน Atlas หรือยอด RPO อาจชะลอตัวเพิ่มเติมหากงบไอทีองค์กรตึงตัวในปีงบฯ 2028",
-                             "ความเสี่ยงด้านการบริหารและความต่อเนื่องระหว่างสรรหา CEO ถาวรภายใต้การรักษาการของ Dev Ittycheria",
-                             "ความเสี่ยงในการผสานกิจการที่เพิ่งเข้าซื้อ (Firebolt และ Voyage AI) ท่ามกลางการแข่งขันด้านมาร์จิ้นกับผู้ให้บริการคลาวด์รายใหญ่"
+                             "หากยอดลูกค้าใหม่กลุ่ม self-service อ่อนแอต่อเนื่อง อาจกดดันอัตราการเติบโตของ Atlas ใน FY28 และระยะถัดไป",
+                             "AI coding agents และ answer engines อาจเปลี่ยนค่าเริ่มต้นที่นักพัฒนาเลือกใช้ไปสู่ฐานข้อมูลคู่แข่งทั้งแบบ relational หรือ cloud-native",
+                             "ความไม่แน่นอนจากการสรรหาซีอีโอถาวรอาจทำให้นักลงทุนสถาบันยังคงระมัดระวัง",
+                             "ความเสี่ยงในการผสานระบบวิเคราะห์เรียลไทม์ของ Firebolt เข้ากับ Atlas โดยไม่กระทบอัตรากำไร"
                          ],
-               "summary":  "หุ้น MongoDB (MDB) อยู่ในแนวโน้มขาลงชัดเจนที่ $260.00 ณ วันที่ 10 ธ.ค. 2026 ลดลง 45% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $473.10 แม้งบ Q3 FY2027 เมื่อ 1 ธ.ค. 2026 จะดีกว่าคาด โดยมีรายได้โต 24% YoY ที่ $781.7 ล้าน Atlas โต 29% และปรับเพิ่มเป้ารายได้ทั้งปีเป็น $3.055–$3.060 พันล้าน แต่หุ้นร่วง 17%–19% จากยอดลูกค้าใหม่ที่ชะลอลงเหลือราว 1,300 ราย ความต้องการองค์กรและกำไร GAAP ($61.0 ล้าน) ยังแกร่ง แต่พฤติกรรมนักพัฒนาที่เปลี่ยนไปเพราะ AI ทำให้ต้องเฝ้าติดตามความแข็งแกร่งของคูเมืองธุรกิจ",
-               "technical":  "MDB อยู่ในแนวโน้มขาลงชัดเจนที่ $260.00 (-3.93% ณ 10 ธ.ค. 2026) โดยราคาอยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่ EMA (เส้นแนวโน้มที่ให้น้ำหนักราคาล่าสุด) ทั้งสามเส้น ได้แก่ EMA 50 ($323.63), EMA 200 ($336.99) และ EMA 100 ($338.85) การที่ EMA 50 ตัดลงต่ำกว่า EMA 200 ยืนยันโครงสร้างขาลงระยะกลาง โมเมนตัมยังอ่อนแรง โดย MACD (ตัวชี้วัดแนวโน้มและแรงส่ง) อยู่ที่ -20.68 ต่ำกว่าเส้น signal (-17.91) และมี histogram ติดลบ -2.77 สะท้อนแรงขายที่ยังไม่แผ่ว ส่วน RSI 14 (มาตรวัดโมเมนตัม 0–100; ต่ำกว่า 30 คือเขตขายมากเกินไป) อยู่ที่ 35.87 ใกล้เขต oversold แต่ยังไม่เกิดสัญญาณกลับตัว ราคาเคลื่อนไหวในครึ่งล่างของ Bollinger Bands (กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน: บน $352.69, กลาง $297.26, ล่าง $241.83) และอยู่ช่วงล่าง 17% ของกรอบ 52 สัปดาห์ ($215.68–$473.10) ปริมาณซื้อขาย 1.84 ล้านหุ้น ต่ำกว่าค่าเฉลี่ย 20 วัน (2.04 ล้านหุ้น) ราว 10% สะท้อนแรงขายต่อเนื่องแต่ยังไม่ถึงขั้นเทขายล้างพอร์ต แนวรับถัดไปอยู่ที่ $241.83 และ $215.68 แนวต้านอยู่ที่ $297.26 และ $323.63"
+               "summary":  "MongoDB ประกาศงบ Q3 FY27 เมื่อวันที่ 1 ธันวาคม 2026 ดีกว่าคาดและปรับเพิ่มเป้าหมายทั้งปี รายได้โต 24% YoY เป็น $781.7 ล้าน Atlas โต 29% และปรับเป้ารายได้ FY27 เป็น $3.055–$3.060 พันล้าน แต่ราคาหุ้นร่วงแรงวันที่ 2 ธันวาคม หลังลูกค้าใหม่สุทธิลดเหลือ 1,300 รายจาก 2,900 ราย โดยผู้บริหารชี้ว่าเป็นผลจากพฤติกรรมการค้นหาเครื่องมือของนักพัฒนาที่เปลี่ยนไปใช้ AI ณ ราคา $282.11 หุ้นยังอยู่ใต้ EMA ทั้งสามเส้นและต่ำกว่าจุดสูงสุดรอบปี 40% พื้นฐานองค์กรยังแข็งแรง แต่ควรเฝ้าติดตามการหาลูกค้าใหม่และซีอีโอรักษาการ",
+               "technical":  "ณ วันที่ 24 ธันวาคม 2026 MDB ปิดที่ $282.11 (-0.02%) โครงสร้างหลักยังเป็นขาลง ราคาอยู่ต่ำกว่าเส้น EMA (เส้นค่าเฉลี่ยเคลื่อนที่ที่ให้น้ำหนักราคาล่าสุดมากกว่า) ทั้งสามเส้นซึ่งเรียงตัวในทิศทางขาลง ได้แก่ EMA 50 ที่ $306.09, EMA 100 ที่ $326.34 และ EMA 200 ที่ $330.29 คิดเป็นต่ำกว่า EMA 50 ราว 7.8% และต่ำกว่า EMA 200 ราว 14.6% ทำให้โซนดังกล่าวเป็นแนวต้านสำคัญ ด้านโมเมนตัมระยะสั้นเริ่มเห็นแรงขายชะลอลง โดย MACD (12/26/9 — ตัวชี้วัดโมเมนตัมแนวโน้ม) ยังติดลบที่ -10.25 แต่อยู่เหนือเส้น signal (-15.11) ทำให้ค่า histogram เป็นบวกที่ +4.85 ขณะที่ RSI 14 (มาตรวัดโมเมนตัม 0–100; ต่ำกว่า 30 คือขายมากเกินไป สูงกว่า 70 คือซื้อมากเกินไป) อยู่โซนกลางที่ 47.69 บน Bollinger Bands (20/2 — กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคายืนเหนือเส้นกลางเล็กน้อยที่ $276.17 (แนวรับระยะสั้น) ระหว่างกรอบ $228.96–$323.38 และอยู่ราว 26% จากจุดต่ำสุดของกรอบ 52 สัปดาห์ ($215.68–$473.10) ส่วนปริมาณซื้อขายอยู่ที่ 463,000 หุ้น เทียบค่าเฉลี่ย 20 วันที่ 2.21 ล้านหุ้น ซึ่งเบาบางมากจากช่วงครึ่งวันก่อนคริสต์มาส จึงยังไม่ยืนยันทิศทางชัดเจน"
            },
     "sources":  [
                     {
                         "date":  "2026-12-01",
-                        "publisher":  "Nasdaq (MongoDB Press Release)",
+                        "publisher":  "PR Newswire",
                         "title":  "MongoDB, Inc. Announces Third Quarter Fiscal 2027 Financial Results",
-                        "url":  "https://www.nasdaq.com/articles/mongodb-inc-announces-third-quarter-fiscal-2027-financial-results"
+                        "url":  "https://www.prnewswire.com/news-releases/mongodb-inc-announces-third-quarter-fiscal-2027-financial-results-302930501.html"
+                    },
+                    {
+                        "date":  "2026-03-11",
+                        "publisher":  "SEC EDGAR",
+                        "title":  "MongoDB, Inc. Form 10-K for Fiscal Year Ended January 31, 2026",
+                        "url":  "https://www.sec.gov/Archives/edgar/data/1441816/000162828026016799/mdb-20260131.htm"
                     },
                     {
                         "date":  "2026-12-01",
+                        "publisher":  "Nasdaq",
+                        "title":  "MDB Q3 Earnings Call Highlights: Raised Outlook and Firebolt Integration",
+                        "url":  "https://www.nasdaq.com/articles/mdb-q3-earnings-call-highlights-raised-outlook-and-firebolt-integration"
+                    },
+                    {
+                        "date":  "2026-12-02",
+                        "publisher":  "The Motley Fool",
+                        "title":  "Why MongoDB Stock Is Down Again",
+                        "url":  "https://www.fool.com/investing/2026/12/02/why-mongodb-stock-is-down-again/"
+                    },
+                    {
+                        "date":  "2026-09-28",
                         "publisher":  "MongoDB Investor Relations",
-                        "title":  "Quarterly Results — Q3 FY2027 Financial Results",
-                        "url":  "https://investors.mongodb.com/quarterly-results"
+                        "title":  "MongoDB Announces CEO Transition",
+                        "url":  "https://investors.mongodb.com/news-releases/news-release-details/mongodb-announces-ceo-transition"
                     },
                     {
-                        "date":  "2026-03-02",
-                        "publisher":  "MongoDB Investor Relations",
-                        "title":  "MongoDB, Inc. Announces Fourth Quarter and Full Year Fiscal 2026 Financial Results",
-                        "url":  "https://investors.mongodb.com/news-releases/news-release-details/mongodb-inc-announces-fourth-quarter-and-full-year-fiscal-2026"
+                        "date":  "2026-12-02",
+                        "publisher":  "Seeking Alpha",
+                        "title":  "MongoDB\u0027s steady Atlas growth draws analysts\u0027 praise, but customer additions raise concerns",
+                        "url":  "https://www.seekingalpha.com/news/4426543-mongodbs-steady-atlas-growth-draws-analysts-praise-but-customer-additions-raise-concerns"
                     },
                     {
-                        "date":  "2026-11-17",
-                        "publisher":  "MongoDB",
-                        "title":  "MongoDB Acquires Firebolt to Bring Lightning-Fast Real-Time Analytics Into Its Intelligent Data Platform",
-                        "url":  "https://www.mongodb.com/blog/post/mongodb-acquires-firebolt-to-bring-lightning-fast-real-time-analytics-into-its-intelligent-data-platform"
-                    },
-                    {
-                        "date":  "2026-11-19",
-                        "publisher":  "MongoDB",
-                        "title":  "Atlas for Government: The Only FedRAMP Class D Certified Cross-Cloud Operational Database",
-                        "url":  "https://www.mongodb.com/blog/post/atlas-for-government-the-only-fedramp-class-d-certified-cross-cloud-operational-database"
+                        "date":  "2026-12-02",
+                        "publisher":  "Stock Analysis",
+                        "title":  "MongoDB (MDB) Stock Forecast \u0026 Price Targets",
+                        "url":  "https://www.stockanalysis.com/stocks/mdb/forecast/"
                     }
                 ],
     "revenueMix":  {
@@ -748,23 +766,23 @@
                        "segments":  [
                                         {
                                             "ai":  "partly",
-                                            "name":  "MongoDB Atlas (cloud database)",
-                                            "name_th":  "MongoDB Atlas (ฐานข้อมูลบนคลาวด์)",
+                                            "name":  "Atlas cloud database",
+                                            "name_th":  "ฐานข้อมูลคลาวด์ Atlas",
                                             "pct":  73
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Enterprise Advanced \u0026 other subscriptions",
-                                            "name_th":  "Enterprise Advanced และสมาชิกอื่น ๆ",
+                                            "name":  "Other subscription (incl. Enterprise Advanced)",
+                                            "name_th":  "สมาชิกแบบอื่น (รวม Enterprise Advanced)",
                                             "pct":  24
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "Services",
-                                            "name_th":  "บริการให้คำปรึกษาและฝึกอบรม",
+                                            "name_th":  "บริการให้คำปรึกษาและอบรม",
                                             "pct":  3
                                         }
                                     ],
-                       "source":  "https://investors.mongodb.com/news-releases/news-release-details/mongodb-inc-announces-fourth-quarter-and-full-year-fiscal-2026"
+                       "source":  "https://www.sec.gov/Archives/edgar/data/1441816/000162828026016799/mdb-20260131.htm"
                    }
 }

@@ -1,234 +1,219 @@
 {
     "layer":  7,
     "name":  "AI Applications \u0026 Adjacent Technologies",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
-    "generatedAt":  "2026-12-14T07:33:51Z",
+    "generatedAt":  "2026-12-25T19:33:17Z",
     "period":  [
-                   "2026-11-30",
-                   "2026-12-14"
+                   "2026-12-12",
+                   "2026-12-26"
                ],
     "costUsd":  null,
-    "durationSec":  256,
+    "durationSec":  89,
     "tokens":  null,
     "brief":  {
-                  "en":  "Enterprise AI software diverged sharply in early December earnings, with UiPath delivering 12% revenue growth and steady GAAP profitability while C3.ai withdrew full-year guidance amid a 29% revenue drop and pivot to C3 Code. At the frontier, Google launched autonomous Gemini agents across Workspace while Anthropic, Microsoft, Alphabet, and Meta urged faster migration to post-quantum cryptography after frontier models surfaced encryption risks. Outside core software, Tesla and SpaceX ended merger talks, IonQ landed a multi-year 100-qubit Utah deal, and Tempus AI rolled out its Arc oncology data platform.",
-                  "th":  "ผลประกอบการซอฟต์แวร์ AI องค์กรต้นเดือนธันวาคมแยกทางกันชัดเจน โดย UiPath รายได้โต 12% และทำกำไรแบบ GAAP ต่อเนื่อง ขณะที่ C3.ai ยกเลิกคาดการณ์ทั้งปีหลังรายได้ร่วง 29% และปรับโมเดลธุรกิจสู่ C3 Code ด้านเทคโนโลยีขั้นสูง Google เปิดตัว Gemini agent ใน Workspace ส่วน Anthropic, Microsoft, Alphabet และ Meta ร่วมออกแถลงการณ์เร่งเปลี่ยนผ่านสู่การเข้ารหัสยุคหลังควอนตัมหลังโมเดล AI พบช่องโหว่การเข้ารหัสเดิม นอกจากนี้ Tesla กับ SpaceX ยุติการเจรจาควบรวมกิจการ IonQ คว้าดีลเครื่องควอนตัม 100-qubit ในรัฐยูทาห์ และ Tempus AI เปิดตัวแพลตฟอร์มข้อมูลมะเร็ง Arc"
+                  "en":  "Frontier AI labs accelerated model efficiency and agentic releases in mid-to-late December, led by Anthropic\u0027s Claude Opus 5.6 and Sonnet 5.6, Google\u0027s cost-cutting Gemini Helium, and Meta\u0027s local open-weight Muse Glimmer 1.5. Outside software, physical AI and defense applications posted major commercial milestones, with Tesla delivering its first private steering-wheel-free Cybercab, Ondas winning defense contracts worth up to $560M combined, and AppLovin tabling a $1.5B cash offer for Criteo.",
+                  "th":  "ช่วงกลางถึงปลายเดือนธันวาคม ผู้พัฒนา AI ชั้นนำเร่งปล่อยโมเดลที่เน้นประสิทธิภาพและงานแบบ agentic นำโดย Claude Opus 5.6 และ Sonnet 5.6 ของ Anthropic, Gemini Helium ที่ช่วยลดต้นทุนของ Google และโมเดล open-weight สำหรับรันบนเครื่องอย่าง Muse Glimmer 1.5 ของ Meta ด้านกลุ่มเทคโนโลยีประยุกต์และกลาโหมมีหมุดหมายเชิงพาณิชย์สำคัญ ทั้ง Tesla ที่ส่งมอบ Cybercab แบบไร้พวงมาลัยให้ลูกค้ารายแรก Ondas ที่คว้าสัญญากลาโหมรวมมูลค่าสูงสุด $560M และ AppLovin ที่ยื่นข้อเสนอซื้อ Criteo ด้วยเงินสดราว $1.5B"
               },
     "themes":  {
                    "en":  [
-                              "Agentic Enterprise Software Divergence",
-                              "Frontier AI \u0026 Cryptography Risks",
-                              "Quantum \u0026 Healthcare AI Deals",
-                              "M\u0026A \u0026 Major-Holder Overhangs"
+                              "Efficient Agentic Models",
+                              "Defense \u0026 Drone Contracts",
+                              "Commercial Autonomy Milestone",
+                              "Ad-Tech M\u0026A Consolidation"
                           ],
                    "th":  [
-                              "ซอฟต์แวร์ AI องค์กรแยกทางชัดเจน",
-                              "ความเสี่ยง AI ขั้นสูงและการเข้ารหัส",
-                              "ดีลควอนตัมและ AI การแพทย์เดินหน้า",
-                              "ดีลควบรวมสะดุดและแรงขายผู้ถือหุ้นใหญ่"
+                              "โมเดล Agentic ประสิทธิภาพสูง",
+                              "สัญญากลาโหมและโดรน",
+                              "หมุดหมายยานยนต์ไร้คนขับ",
+                              "ดีลควบรวมธุรกิจโฆษณา AI"
                           ]
                },
     "items":  [
                   {
-                      "date":  "2026-12-07",
-                      "impact":  "mixed",
-                      "publisher":  "Forbes",
-                      "tickers":  [
-                                      "TSLA"
-                                  ],
-                      "title_en":  "Tesla and SpaceX terminate merger talks over valuation disagreement",
-                      "title_th":  "Tesla และ SpaceX ยุติการเจรจาควบรวมกิจการหลังตกลงมูลค่าไม่ได้",
-                      "url":  "https://www.forbes.com/sites/siladityaray/2026/12/07/elon-musks-tesla-and-spacex-terminate-merger-talks-after-failing-to-agree-on-valuation/",
-                      "why_en":  "Ending the talks removes deal-structure and dilution uncertainty for Tesla shareholders, though it shelves potential AI compute and autonomy synergies with SpaceX.",
-                      "why_th":  "การยุติเจรจาช่วยลดความไม่แน่นอนด้านโครงสร้างดีลและสัดส่วนการถือหุ้นของ Tesla แต่ก็ปิดโอกาสการผสานพลังด้านโครงสร้างพื้นฐาน AI และระบบขับขี่อัตโนมัติร่วมกับ SpaceX ในระยะใกล้"
-                  },
-                  {
-                      "date":  "2026-12-02",
-                      "impact":  "mixed",
+                      "date":  "2026-12-21",
+                      "impact":  "positive",
                       "publisher":  "Anthropic",
                       "tickers":  [
                                       "ANT",
                                       "MSFT",
-                                      "GOOGL",
-                                      "META",
-                                      "IONQ"
+                                      "GOOGL"
                                   ],
-                      "title_en":  "Major AI labs and tech giants urge rapid post-quantum cryptography shift",
-                      "title_th":  "ยักษ์ใหญ่เทคและแล็บ AI ร่วมเรียกร้องเร่งเปลี่ยนผ่านสู่การเข้ารหัสหลังควอนตัม",
-                      "url":  "https://www.anthropic.com/news/joint-statement-on-transition-to-post-quantum-cryptography",
-                      "why_en":  "A rare coalition including Anthropic, Microsoft, Google, and Meta backed NIST post-quantum standards after frontier AI models revealed cryptography risks, raising security compliance work for platforms while spotlighting quantum-era security demand.",
-                      "why_th":  "แนวร่วมอย่าง Anthropic, Microsoft, Google และ Meta สนับสนุนมาตรฐานการเข้ารหัสหลังควอนตัมของ NIST หลังโมเดล AI รุ่นใหม่เผยความเสี่ยงด้านการเข้ารหัส ซึ่งเพิ่มภาระด้านความปลอดภัยไซเบอร์ให้แพลตฟอร์มแต่หนุนความสนใจในเทคโนโลยีความปลอดภัยยุคควอนตัม"
+                      "title_en":  "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 models",
+                      "title_th":  "Anthropic เปิดตัวโมเดล Claude Opus 5.6 และ Sonnet 5.6",
+                      "url":  "https://www.anthropic.com/news/introducing-claude-opus-5-6-and-claude-sonnet-5-6",
+                      "why_en":  "Both models keep 5.5-tier pricing ($4/$20 and $2/$10 per million tokens) with a 1M-token context window and roll out across AWS Bedrock, Google Cloud, and Microsoft Foundry, expanding enterprise coding and agentic demand.",
+                      "why_th":  "ทั้งสองโมเดลคงราคาเดิมระดับ 5.5 ($4/$20 และ $2/$10 ต่อล้าน token) พร้อม context window ขนาด 1M token และเปิดใช้งานบน AWS Bedrock, Google Cloud และ Microsoft Foundry ช่วยขยายการใช้งานด้านโค้ดดิ้งและ AI agent ในองค์กร"
                   },
                   {
-                      "date":  "2026-12-10",
+                      "date":  "2026-12-18",
+                      "impact":  "positive",
+                      "publisher":  "Google Blog",
+                      "tickers":  [
+                                      "GOOGL"
+                                  ],
+                      "title_en":  "Google DeepMind introduces Gemini Helium for efficient agentic workflows",
+                      "title_th":  "Google DeepMind เปิดตัว Gemini Helium สำหรับงาน agentic ที่คุ้มค่า",
+                      "url":  "https://blog.google/technology/google-deepmind/introducing-gemini-helium/",
+                      "why_en":  "Gemini Helium matches prior top-tier intelligence while using over 40% fewer output tokens and cutting live coding costs by 20%–30%, improving unit economics for Google Search AI Mode, Cloud APIs, and developer tools.",
+                      "why_th":  "Gemini Helium ให้ความฉลาดเทียบเท่ารุ่นก่อนหน้าแต่ใช้ output token ลดลงกว่า 40% และลดต้นทุนงานโค้ดดิ้งจริงได้ 20%–30% ช่วยเสริมความคุ้มค่าให้กับ AI Mode บน Google Search, Cloud API และเครื่องมือนักพัฒนา"
+                  },
+                  {
+                      "date":  "2026-12-18",
+                      "impact":  "positive",
+                      "publisher":  "Meta AI",
+                      "tickers":  [
+                                      "META"
+                                  ],
+                      "title_en":  "Meta releases open-weight Muse Glimmer 1.5 for local coding",
+                      "title_th":  "Meta ปล่อยโมเดล open-weight Muse Glimmer 1.5 สำหรับรันโค้ดดิ้งบนเครื่อง",
+                      "url":  "https://research.meta.ai/articles/muse-glimmer-1-5",
+                      "why_en":  "The 30B-parameter Apache 2.0 multimodal model expands context 8x to 1M+ tokens and runs on single consumer GPUs, strengthening Meta\u0027s developer ecosystem and reducing cloud inference dependency for agentic tasks.",
+                      "why_th":  "โมเดล multimodal ขนาด 30B พารามิเตอร์ภายใต้ไลเซนส์ Apache 2.0 นี้ขยาย context ขึ้น 8 เท่าเป็นกว่า 1M token และรันบน GPU ผู้บริโภคใบเดียวได้ ช่วยเสริมระบบนิเวศนักพัฒนาของ Meta และลดการพึ่งพาคลาวด์สำหรับงาน agentic"
+                  },
+                  {
+                      "date":  "2026-12-24",
+                      "impact":  "positive",
+                      "publisher":  "Ondas Investor Relations",
+                      "tickers":  [
+                                      "ONDS"
+                                  ],
+                      "title_en":  "Ondas unit wins up to $500M U.S. Army counter-drone contract",
+                      "title_th":  "บริษัทลูกของ Ondas คว้าสัญญาต่อต้านโดรนกองทัพบกสหรัฐฯ สูงสุด $500M",
+                      "url":  "https://ir.ondas.com/press-releases/detail/595/ondas-dzyne-technologies-awarded-u-s-army-counter-uas-idiq-contract-valued-at-up-to-500-million",
+                      "why_en":  "The 3-year IDIQ award ceiling for commercial counter-UAS systems under the Domestic Shield program significantly expands Ondas\u0027s defense revenue visibility through December 2029.",
+                      "why_th":  "สัญญาแบบ IDIQ ระยะเวลา 3 ปีสำหรับระบบต่อต้านโดรนเชิงพาณิชย์ภายใต้โครงการ Domestic Shield ช่วยเพิ่มความชัดเจนของรายได้กลุ่มกลาโหมของ Ondas ไปจนถึงเดือนธันวาคม 2029 อย่างมีนัยสำคัญ"
+                  },
+                  {
+                      "date":  "2026-12-23",
                       "impact":  "mixed",
+                      "publisher":  "The Straits Times",
+                      "tickers":  [
+                                      "TSLA"
+                                  ],
+                      "title_en":  "Tesla delivers first private Cybercab autonomously in Austin",
+                      "title_th":  "Tesla ส่งมอบ Cybercab ไร้คนขับให้ลูกค้ารายแรกใน Austin",
+                      "url":  "https://www.straitstimes.com/business/tesla-delivers-first-cybercab-to-private-customer-amid-us-scrutiny",
+                      "why_en":  "Delivering a steering-wheel-free Cybercab ($29,990 plus $299/month autonomy subscription) directly from Giga Texas marks a commercial autonomy milestone, though operations remain under active U.S. regulatory scrutiny.",
+                      "why_th":  "การส่งมอบ Cybercab แบบไร้พวงมาลัย ($29,990 บวกค่าสมาชิกซอฟต์แวร์ $299/เดือน) ออกจากโรงงาน Giga Texas ถึงบ้านลูกค้าถือเป็นหมุดหมายเชิงพาณิชย์สำคัญ แต่บริษัทยังคงเผชิญการตรวจสอบจากหน่วยงานกำกับดูแลของสหรัฐฯ"
+                  },
+                  {
+                      "date":  "2026-12-16",
+                      "impact":  "positive",
+                      "publisher":  "Business Wire",
+                      "tickers":  [
+                                      "APP"
+                                  ],
+                      "title_en":  "AppLovin makes binding $1.5B cash offer to acquire Criteo",
+                      "title_th":  "AppLovin ยื่นข้อเสนอเงินสดผูกพัน $1.5B เพื่อเข้าซื้อกิจการ Criteo",
+                      "url":  "https://www.businesswire.com/news/home/20261216900641/en/",
+                      "why_en":  "The $27.50-per-share all-cash bid, funded from cash on hand, would add roughly 17,000 performance advertisers and expand AppLovin\u0027s AI ad engine into retail media and Europe if completed in mid-2027.",
+                      "why_th":  "ข้อเสนอซื้อหุ้นละ $27.50 ด้วยเงินสดในมือทั้งหมดจะช่วยเพิ่มฐานผู้ลงโฆษณาราว 17,000 ราย และขยายระบบโฆษณา AI ของ AppLovin สู่ตลาด retail media และยุโรปหากปิดดีลได้ช่วงกลางปี 2027"
+                  },
+                  {
+                      "date":  "2026-12-23",
+                      "impact":  "positive",
+                      "publisher":  "Ondas Investor Relations",
+                      "tickers":  [
+                                      "ONDS"
+                                  ],
+                      "title_en":  "Ondas subsidiary BIRD Aerosystems wins $60M NATO defense contract",
+                      "title_th":  "BIRD Aerosystems บริษัทลูกของ Ondas คว้าสัญญากลาโหม NATO ราว $60M",
+                      "url":  "https://ir.ondas.com/press-releases/detail/346/ondas-secures-approximately-60-million-contract-from",
+                      "why_en":  "The approximately €55M (~$60M) European NATO award for special-mission ISR and airborne missile protection aircraft broadens Ondas\u0027s international defense backlog alongside its U.S. Army win.",
+                      "why_th":  "สัญญามูลค่าราว €55M ($60M) จากชาติสมาชิก NATO ในยุโรปสำหรับเครื่องบินภารกิจพิเศษ ISR และระบบป้องกันขีปนาวุธทางอากาศ ช่วยขยายแบ็กล็อกกลาโหมต่างประเทศของ Ondas เสริมจากสัญญากองทัพบกสหรัฐฯ"
+                  },
+                  {
+                      "date":  "2026-12-17",
+                      "impact":  "positive",
                       "publisher":  "Anthropic",
                       "tickers":  [
                                       "ANT"
                                   ],
-                      "title_en":  "Anthropic says unreleased Model 7 crossed automated AI R\u0026D threshold",
-                      "title_th":  "Anthropic เผย Model 7 ที่ยังไม่เปิดตัวข้ามเกณฑ์การวิจัยและพัฒนา AI อัตโนมัติ",
-                      "url":  "https://www.anthropic.com/news/updating-the-alignment-and-ai-r-d-risk-assessments-from-our-august-risk-report",
-                      "why_en":  "Crossing its Responsible Scaling Policy automated R\u0026D threshold highlights Anthropic\u0027s frontier capability lead, but moves catastrophic R\u0026D risk to uncertain and tightens governance before any public release.",
-                      "why_th":  "การที่ Model 7 ข้ามเกณฑ์ด้านการทำ R\u0026D อัตโนมัติสะท้อนความล้ำหน้าทางเทคโนโลยีของ Anthropic แต่ทำให้การประเมินความเสี่ยงขยับเป็นระดับไม่แน่นอนและต้องเพิ่มมาตรการกำกับดูแลเข้มงวดก่อนเปิดใช้งานจริง"
+                      "title_en":  "Anthropic launches Claude Conjectures with $100M in biology grants",
+                      "title_th":  "Anthropic เปิดตัว Claude Conjectures พร้อมทุนวิจัยชีววิทยา $100M",
+                      "url":  "https://www.anthropic.com/news/introducing-claude-conjectures",
+                      "why_en":  "Anthropic published 270 AI-generated biological hypotheses filtered from 2.3 million leads and committed up to $100M in grants, pushing Claude deeper into life sciences research and pharma workflows.",
+                      "why_th":  "Anthropic เผยแพร่สมมติฐานทางชีววิทยาที่ AI ค้นพบ 270 รายการจากการคัดกรองกว่า 2.3 ล้านเบาะแส พร้อมจัดสรรทุนสูงสุด $100M เพื่อผลักดัน Claude เข้าสู่งานวิจัยชีววิทยาศาสตร์และบริษัทยา"
                   },
                   {
-                      "date":  "2026-12-09",
+                      "date":  "2026-12-17",
                       "impact":  "positive",
-                      "publisher":  "Google Cloud Blog",
+                      "publisher":  "PR Newswire",
+                      "tickers":  [
+                                      "AXON"
+                                  ],
+                      "title_en":  "Axon Air drone responder programs cut response times up to 65%",
+                      "title_th":  "โปรแกรมโดรนตอบสนองเหตุฉุกเฉิน Axon Air ลดเวลารอได้สูงสุด 65%",
+                      "url":  "https://www.prnewswire.com/news-releases/first-on-scene-axon-air-drone-as-first-responder-programs-cutting-response-times-up-to-65-302969900.html",
+                      "why_en":  "Demonstrating up to 65% faster priority emergency response across hundreds of public safety agencies supports cross-selling of Axon\u0027s recurring cloud, AI, and counter-drone ecosystem.",
+                      "why_th":  "ผลการลดเวลาตอบสนองเหตุฉุกเฉินลงสูงสุด 65% ในหน่วยงานความปลอดภัยสาธารณะหลายร้อยแห่ง ช่วยสนับสนุนการขายพ่วงระบบคลาวด์ AI และโซลูชันต่อต้านโดรนแบบรายได้ประจำของ Axon"
+                  },
+                  {
+                      "date":  "2026-12-23",
+                      "impact":  "positive",
+                      "publisher":  "Google Cloud Press Corner",
                       "tickers":  [
                                       "GOOGL"
                                   ],
-                      "title_en":  "Google Workspace launches Gemini agent and specialized coworker minis globally",
-                      "title_th":  "Google Workspace เปิดตัว Gemini agent และ minis ผู้ช่วยเฉพาะทางทั่วโลก",
-                      "url":  "https://cloud.google.com/blog/products/workspace/welcome-to-the-agentic-workspace-introducing-the-gemini-agent-and-minis-in-google-workspace",
-                      "why_en":  "Powered by Gemini 4 Neon, the rollout shifts Workspace from simple sidebar assistants to autonomous multi-step agents across Gmail, Drive, Docs, and third-party enterprise apps via MCP.",
-                      "why_th":  "การเปิดตัวบนโมเดล Gemini 4 Neon ช่วยยกระดับ Workspace จากผู้ช่วยพื้นฐานสู่เอเจนต์ที่ทำงานหลายขั้นตอนอัตโนมัติข้าม Gmail, Drive, Docs และแอปองค์กรภายนอกผ่านมาตรฐาน MCP ช่วยเสริมความสามารถแข่งขันในตลาดองค์กร"
+                      "title_en":  "Google Cloud partners with Kuwait University on Gemini Enterprise",
+                      "title_th":  "Google Cloud จับมือ Kuwait University นำ Gemini Enterprise มาใช้ทั้งสถาบัน",
+                      "url":  "https://www.googlecloudpresscorner.com/2026-12-23-Kuwait-University-Modernizes-Academic-and-Research-Infrastructure-with-Google-Cloud-and-Gemini-Enterprise",
+                      "why_en":  "The university-wide rollout of Gemini Enterprise and cloud research infrastructure underscores growing international institutional adoption of Google\u0027s agentic AI platform.",
+                      "why_th":  "การนำ Gemini Enterprise และโครงสร้างพื้นฐานวิจัยบนคลาวด์ไปใช้ทั้งมหาวิทยาลัย สะท้อนการขยายตัวของแพลตฟอร์ม agentic AI ของ Google ในกลุ่มลูกค้าสถาบันต่างประเทศ"
                   },
                   {
-                      "date":  "2026-12-02",
-                      "impact":  "negative",
-                      "publisher":  "Business Wire",
-                      "tickers":  [
-                                      "AI"
-                                  ],
-                      "title_en":  "C3.ai Q2 revenue falls 29% to $53.2M as company pulls FY27 guidance",
-                      "title_th":  "C3.ai รายได้ไตรมาส 2 ร่วง 29% เหลือ 53.2 ล้านดอลลาร์ พร้อมยกเลิกเป้าปีงบ 2027",
-                      "url":  "https://www.businesswire.com/news/home/20261202861215/en/C3-AI-Announces-Fiscal-Second-Quarter-2027-Results",
-                      "why_en":  "Withdrawing full-year guidance while collapsing its catalog into the $1,000-per-month C3 Code builder signals steep near-term revenue disruption during its business-model overhaul.",
-                      "why_th":  "การยกเลิกคาดการณ์รายได้ทั้งปีควบคู่กับการยุบผลิตภัณฑ์เดิมทั้งหมดมารวมใน C3 Code ที่เริ่มต้นเดือนละ 1,000 ดอลลาร์ สะท้อนความผันผวนของรายได้ระยะสั้นอย่างรุนแรงระหว่างช่วงปรับโมเดลธุรกิจ"
-                  },
-                  {
-                      "date":  "2026-12-03",
-                      "impact":  "positive",
-                      "publisher":  "Nasdaq / Business Wire",
-                      "tickers":  [
-                                      "PATH"
-                                  ],
-                      "title_en":  "UiPath Q3 FY27 revenue rises 12% to $461M with ARR near $2B",
-                      "title_th":  "UiPath รายได้ไตรมาส 3 ปีงบ 2027 โต 12% แตะ 461 ล้านดอลลาร์ ARR ใกล้ 2 พันล้าน",
-                      "url":  "https://www.nasdaq.com/press-release/uipath-reports-third-quarter-fiscal-2027-financial-results-2026-12-03",
-                      "why_en":  "Reaching $1.998 billion in ARR with $133 million in non-GAAP operating income and a fifth consecutive GAAP-profitable quarter shows resilient enterprise demand for agentic automation.",
-                      "why_th":  "การที่ ARR แตะ 1.998 พันล้านดอลลาร์ มีกำไรจากการดำเนินงาน non-GAAP 133 ล้านดอลลาร์ และทำกำไรแบบ GAAP ต่อเนื่องเป็นไตรมาสที่ 5 ยืนยันความต้องการระบบอัตโนมัติด้วย AI ในองค์กรที่ยังแข็งแกร่ง"
-                  },
-                  {
-                      "date":  "2026-12-11",
-                      "impact":  "positive",
-                      "publisher":  "Investing.com",
-                      "tickers":  [
-                                      "APP"
-                                  ],
-                      "title_en":  "JPMorgan upgrades AppLovin to Overweight on AXON AI model rollout",
-                      "title_th":  "JPMorgan ปรับคำแนะนำ AppLovin ขึ้นเป็น Overweight รับการขยายโมเดล AXON AI",
-                      "url":  "https://www.investing.com/news/stock-market-news/applovin-stock-rating-upgraded-by-jpmorgan-on-axon-model-rollout-4325981",
-                      "why_en":  "The upgrade reinforces institutional confidence in AppLovin\u0027s next-generation AXON ad engine and non-gaming e-commerce monetization, helping the company look past a December 8 short-seller report.",
-                      "why_th":  "การปรับมุมมองของ JPMorgan สะท้อนความเชื่อมั่นต่อการขยายระบบโฆษณา AXON รุ่นใหม่และรายได้ฝั่งอีคอมเมิร์ซนอกกลุ่มเกม ช่วยพยุงภาพลักษณ์ธุรกิจหลังเผชิญรายงานจากฝั่งชอร์ตเซลเมื่อวันที่ 8 ธันวาคม"
-                  },
-                  {
-                      "date":  "2026-12-08",
-                      "impact":  "positive",
-                      "publisher":  "Business Wire",
-                      "tickers":  [
-                                      "TEM"
-                                  ],
-                      "title_en":  "Tempus AI launches Arc oncology data platform with AI survival predictions",
-                      "title_th":  "Tempus AI เปิดตัวแพลตฟอร์มข้อมูลมะเร็ง Arc พร้อมโมเดล AI ทำนายผลการรักษา",
-                      "url":  "https://www.businesswire.com/news/home/20261208229499/en/Tempus-Launches-Comprehensive-Oncology-Data-Offering-with-AI-Predictions-to-Enhance-Drug-Development-Decisions",
-                      "why_en":  "Pairing longitudinal clinical records with its Oncology Foundation Model expands Tempus\u0027s addressable pharma data market beyond sequenced patients, starting in breast and lung cancer with 8+ cancers planned for 2027.",
-                      "why_th":  "การผสานประวัติการรักษาระยะยาวเข้ากับ Oncology Foundation Model ช่วยขยายฐานข้อมูลขายให้บริษัทยาได้กว้างกว่ากลุ่มผู้ป่วยที่ตรวจจีโนม โดยเริ่มจากมะเร็งเต้านมและปอดก่อนขยายเพิ่มอีกกว่า 8 ชนิดในปี 2027"
-                  },
-                  {
-                      "date":  "2026-12-07",
+                      "date":  "2026-12-16",
                       "impact":  "positive",
                       "publisher":  "IonQ",
                       "tickers":  [
                                       "IONQ"
                                   ],
-                      "title_en":  "IonQ signs multi-year Utah deal with Notch Compute for 100-qubit Tempo system",
-                      "title_th":  "IonQ เซ็นสัญญาหลายปีกับ Notch Compute นำเครื่องควอนตัม 100-qubit Tempo สู่รัฐยูทาห์",
-                      "url":  "https://ionq.com/news/ionq-and-notch-compute-sign-a-multi-year-multi-product-agreement-to-bring-quantum-computing-networking-and-sensing-to-utah",
-                      "why_en":  "The multi-product agreement covering an on-premise 100-qubit quantum computer, networking, and sensing—followed days later by an expanded Honeywell Aerospace navigation MoU—shows growing commercial and defense traction.",
-                      "why_th":  "ข้อตกลงแบบหลายผลิตภัณฑ์ที่ครอบคลุมทั้งเครื่องควอนตัม 100-qubit ระบบเครือข่าย และเซนเซอร์ในพื้นที่ ตามด้วยความร่วมมือด้านระบบนำร่องควอนตัมกับ Honeywell Aerospace แสดงถึงแรงส่งเชิงพาณิชย์และกลาโหมที่เพิ่มขึ้น"
+                      "title_en":  "IonQ partners with Indian Institute of Science on quantum center",
+                      "title_th":  "IonQ ร่วมมือกับ Indian Institute of Science จัดตั้งศูนย์ควอนตัมในอินเดีย",
+                      "url":  "https://www.ionq.com/news/ionq-and-indian-institute-of-science-sign-memorandum-of-understanding-to-establish-quantum-center-of-excellence-in-india",
+                      "why_en":  "The MoU establishes a joint Quantum Centre of Excellence with cloud access via Amazon Braket, expanding IonQ\u0027s footprint inside India\u0027s National Quantum Mission hub.",
+                      "why_th":  "บันทึกความเข้าใจนี้จะจัดตั้งศูนย์ความเป็นเลิศด้านควอนตัมร่วมกันพร้อมสิทธิ์เข้าถึงคลาวด์ผ่าน Amazon Braket ช่วยขยายบทบาทของ IonQ ในศูนย์กลางโครงการ National Quantum Mission ของอินเดีย"
                   },
                   {
-                      "date":  "2026-12-11",
-                      "impact":  "negative",
-                      "publisher":  "SEC EDGAR",
-                      "tickers":  [
-                                      "SYM"
-                                  ],
-                      "title_en":  "SoftBank affiliates monetize Symbotic stake via $274.7M prepaid forward and block sale",
-                      "title_th":  "บริษัทในเครือ SoftBank แปลงหุ้น Symbotic เป็นเงินสดผ่านสัญญาฟอร์เวิร์ด 274.7 ล้านดอลลาร์และบิ๊กล็อต",
-                      "url":  "https://www.sec.gov/Archives/edgar/data/1837240/000149315226056398/primary_doc.html",
-                      "why_en":  "A SoftBank affiliate entered a $274.7 million variable prepaid forward covering up to 9.88 million SYM shares alongside an 8.5 million-share block sale at $33.45, creating substantial major-holder supply overhang.",
-                      "why_th":  "บริษัทในเครือ SoftBank ทำสัญญาฟอร์เวิร์ดรับเงินล่วงหน้า 274.7 ล้านดอลลาร์บนหุ้น SYM สูงสุด 9.88 ล้านหุ้น ควบคู่กับการขายบิ๊กล็อตอีก 8.5 ล้านหุ้นที่ราคา 33.45 ดอลลาร์ สร้างแรงกดดันด้านอุปทานหุ้นจากผู้ถือหุ้นใหญ่"
-                  },
-                  {
-                      "date":  "2026-12-01",
-                      "impact":  "positive",
-                      "publisher":  "Business Wire",
-                      "tickers":  [
-                                      "PLTR"
-                                  ],
-                      "title_en":  "Palantir signs five-year Foundry and AIP partnership with Italian pharma maker F.I.S.",
-                      "title_th":  "Palantir เซ็นสัญญา 5 ปีนำ Foundry และ AIP ใช้ในโรงงานผลิตยา F.I.S. ของอิตาลี",
-                      "url":  "https://www.businesswire.com/news/home/20261201012531/en/",
-                      "why_en":  "Converting an AIP bootcamp into a five-year manufacturing and supply-chain contract with Bain Capital-backed F.I.S. extends Palantir\u0027s European commercial momentum in regulated pharma production.",
-                      "why_th":  "การต่อยอดจาก AIP bootcamp สู่สัญญาระยะ 5 ปีด้านการผลิตและซัพพลายเชนกับ F.I.S. ที่มี Bain Capital หนุนหลัง ช่วยขยายฐานลูกค้าเอกชนยุโรปของ Palantir ในอุตสาหกรรมยาที่มีข้อกำหนดเข้มงวด"
-                  },
-                  {
-                      "date":  "2026-12-13",
-                      "impact":  "negative",
-                      "publisher":  "The Guardian",
-                      "tickers":  [
-                                      "ONDS"
-                                  ],
-                      "title_en":  "Aston Martin F1 terminates Ondas partnership weeks after launch over drone backlash",
-                      "title_th":  "ทีม Aston Martin F1 ยกเลิกสัญญาพาร์ตเนอร์กับ Ondas หลังเปิดตัวเพียงไม่กี่สัปดาห์",
-                      "url":  "https://www.theguardian.com/sport/2026/dec/13/aston-martin-terminate-deal-with-israeli-drone-maker-ondas-after-backlash",
-                      "why_en":  "The abrupt cancellation of the multi-year commercial and engineering deal highlights reputational and partner-retention risks tied to Ondas\u0027s defense drone contracts.",
-                      "why_th":  "การยกเลิกข้อตกลงเชิงพาณิชย์และวิศวกรรมระยะยาวอย่างกะทันหันสะท้อนความเสี่ยงด้านภาพลักษณ์และการรักษาพันธมิตรเอกชนของ Ondas จากประเด็นสัญญาโดรนทางทหาร"
-                  },
-                  {
-                      "date":  "2026-12-11",
-                      "impact":  "positive",
-                      "publisher":  "Investing.com",
-                      "tickers":  [
-                                      "DUOL"
-                                  ],
-                      "title_en":  "JPMorgan upgrades Duolingo to Overweight as chess course reaches 11M daily learners",
-                      "title_th":  "JPMorgan ปรับคำแนะนำ Duolingo ขึ้นเป็น Overweight หลังคอร์สหมากรุกแตะ 11 ล้านผู้ใช้ต่อวัน",
-                      "url":  "https://www.investing.com/news/stock-market-news/duolingo-stock-rating-upgraded-by-jpmorgan-on-dau-growth-price-target-raised-to-200-4325515",
-                      "why_en":  "JPMorgan cited resilient daily active user growth and platform fundamentals following Duolingo\u0027s December 9 review showing its new chess course grew to 11 million daily active learners.",
-                      "why_th":  "JPMorgan มองเห็นการเติบโตของผู้ใช้งานรายวันและพื้นฐานแพลตฟอร์มที่แข็งแกร่ง สอดคล้องกับรายงานประจำปีของ Duolingo เมื่อวันที่ 9 ธันวาคมที่เผยว่าคอร์สหมากรุกใหม่มีผู้เรียนมากถึง 11 ล้านคนต่อวัน"
-                  },
-                  {
-                      "date":  "2026-12-07",
+                      "date":  "2026-12-18",
                       "impact":  "mixed",
-                      "publisher":  "Reddit",
+                      "publisher":  "U.S. SEC (Form 8-K)",
                       "tickers":  [
-                                      "RDDT"
+                                      "APP"
                                   ],
-                      "title_en":  "Reddit expands global teen safety defaults limiting mature content and chat",
-                      "title_th":  "Reddit ขยายมาตรการป้องกันวัยรุ่นทั่วโลก จำกัดเนื้อหาผู้ใหญ่และการแชทเป็นค่าเริ่มต้น",
-                      "url":  "https://redditinc.com/news/expanding-safeguards-for-teens-on-reddit",
-                      "why_en":  "Default protective settings for accounts predicted to belong to ages 13–17 help mitigate global youth-safety regulatory risks, though stricter limits on profiles and chats could modestly trim teen engagement.",
-                      "why_th":  "การตั้งค่าความปลอดภัยเริ่มต้นสำหรับบัญชีที่คาดว่าเป็นวัยรุ่นอายุ 13–17 ปีช่วยลดความเสี่ยงด้านกฎระเบียบคุ้มครองเยาวชนทั่วโลก แม้ข้อจำกัดด้านโปรไฟล์และแชทอาจลดการมีส่วนร่วมของกลุ่มวัยรุ่นลงบ้าง"
+                      "title_en":  "AppLovin completes corporate reincorporation from Delaware to Nevada",
+                      "title_th":  "AppLovin ย้ายการจดทะเบียนบริษัทจากรัฐ Delaware ไปยังรัฐ Nevada เสร็จสิ้น",
+                      "url":  "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000082/app-20261218.htm",
+                      "why_en":  "The governance shift to Nevada law takes effect with no operational changes or share dilution, though corporate-governance investors closely track such moves for shareholder-litigation impacts.",
+                      "why_th":  "การเปลี่ยนกรอบกฎหมายกำกับดูแลไปอยู่ภายใต้รัฐ Nevada มีผลบังคับใช้โดยไม่กระทบการดำเนินงานหรือสัดส่วนหุ้น แต่นักลงทุนด้านบรรษัทภิบาลยังจับตาผลต่อสิทธิการฟ้องร้องของผู้ถือหุ้น"
                   },
                   {
-                      "date":  "2026-12-08",
+                      "date":  "2026-12-14",
                       "impact":  "mixed",
-                      "publisher":  "Microsoft On the Issues",
+                      "publisher":  "Microsoft Learn",
                       "tickers":  [
                                       "MSFT"
                                   ],
-                      "title_en":  "Microsoft President Brad Smith urges bold public AI safety regulation now",
-                      "title_th":  "ประธาน Microsoft เรียกร้องเร่งออกกรอบกำกับดูแลความปลอดภัย AI ทันที",
-                      "url":  "https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-safety-cant-wait-we-need-bold-action-now-to-protect-the-public/",
-                      "why_en":  "Microsoft\u0027s call for stronger public safety guardrails signals rising compliance and oversight expectations across frontier AI providers, even as larger incumbents are best positioned to absorb regulatory costs.",
-                      "why_th":  "ข้อเรียกร้องของ Microsoft ให้เร่งวางกรอบความปลอดภัย AI สะท้อนแรงกดดันด้านกฎระเบียบและการตรวจสอบที่เพิ่มขึ้นสำหรับผู้พัฒนาโมเดลขั้นสูง แม้บริษัทยักษ์ใหญ่จะมีความพร้อมรับต้นทุนการปฏิบัติตามกฎได้ดีกว่าคู่แข่งรายเล็ก"
+                      "title_en":  "Microsoft issues Azure AI fraud guidance for cloud partners",
+                      "title_th":  "Microsoft ออกแนวทางป้องกันการฉ้อโกง Azure AI สำหรับพาร์ทเนอร์คลาวด์",
+                      "url":  "https://learn.microsoft.com/en-us/partner-center/announcements/december-2026-announcements",
+                      "why_en":  "New partner requirements to verify tenants and monitor anomalous consumption on Azure OpenAI and Microsoft Foundry aim to curb abuse risks as metered AI usage scales.",
+                      "why_th":  "ข้อกำหนดใหม่ให้พาร์ทเนอร์ตรวจสอบผู้เช่าระบบและเฝ้าระวังการใช้งานผิดปกติบน Azure OpenAI และ Microsoft Foundry ช่วยลดความเสี่ยงด้านความปลอดภัยขณะที่การใช้งาน AI แบบคิดตามปริมาณขยายตัว"
+                  },
+                  {
+                      "date":  "2026-12-15",
+                      "impact":  "mixed",
+                      "publisher":  "Recursion Investor Relations",
+                      "tickers":  [
+                                      "RXRX"
+                                  ],
+                      "title_en":  "Recursion grants 2.35M inducement RSUs to 30 new hires",
+                      "title_th":  "Recursion อนุมัติหุ้น RSU จูงใจ 2.35M หุ้นให้พนักงานใหม่ 30 ราย",
+                      "url":  "https://ir.recursion.com/news-releases/news-release-details/recursion-reports-grant-inducement-awards-permitted-nasdaq-0",
+                      "why_en":  "The routine Nasdaq-rule inducement grant of 2,350,948 Class A RSUs signals continued hiring ahead of late-stage trials while modestly adding to share-based dilution.",
+                      "why_th":  "การให้สิทธิ์หุ้น RSU จำนวน 2,350,948 หุ้นตามเกณฑ์ Nasdaq สะท้อนการขยายทีมต่อเนื่องก่อนการทดลองทางคลินิกระยะปลาย แม้จะเพิ่มผลกระทบด้านการลดสัดส่วนผู้ถือหุ้นเล็กน้อย"
                   }
               ]
 }

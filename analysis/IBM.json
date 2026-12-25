@@ -2,85 +2,47 @@
     "ticker":  "IBM",
     "name":  "IBM",
     "symbol":  "NYSE:IBM",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:56:47Z",
+    "generatedAt":  "2026-12-25T14:44:13Z",
     "costUsd":  null,
+    "durationSec":  91,
+    "tokens":  null,
     "stance":  "bullish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NYSE:IBM",
                        "yahoo":  "IBM",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:54:42Z",
-                       "price":  278.38,
-                       "open":  286.09,
-                       "high":  289.74,
-                       "low":  273.38,
-                       "volume":  9052300,
-                       "avgVolume20":  5852645,
-                       "changePct":  -1.84,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T14:42:45Z",
+                       "price":  284.53,
+                       "open":  281.59,
+                       "high":  285.78,
+                       "low":  280.99,
+                       "volume":  1722500,
+                       "avgVolume20":  7096740,
+                       "changePct":  1.59,
                        "historyDays":  501,
-                       "ema50":  248.35,
-                       "ema100":  245.48,
-                       "ema200":  248.72,
+                       "ema50":  257.44,
+                       "ema100":  250.95,
+                       "ema200":  251.26,
                        "bb":  {
-                                  "upper":  288.97,
-                                  "middle":  250.42,
-                                  "lower":  211.87
+                                  "upper":  295.45,
+                                  "middle":  270.39,
+                                  "lower":  245.32
                               },
                        "macd":  {
-                                    "macd":  10.1,
-                                    "signal":  5.76,
-                                    "hist":  4.34
+                                    "macd":  8.84,
+                                    "signal":  8.33,
+                                    "hist":  0.51
                                 },
-                       "rsi14":  66.14,
+                       "rsi14":  66.02,
                        "high52w":  332.46,
                        "low52w":  199.19,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         264.94
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         262.96
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         258.27
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         271.63
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         278
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         281.21
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         286.25
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         289.52
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         299.52
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         306.13
-                                     ],
                                      [
                                          "2026-07-08",
                                          302.05
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          278.38
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         275.3
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         270.75
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         265.64
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         267.77
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         270.82
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         276.58
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         281.44
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         280.76
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         280.08
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         284.53
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          259.27,
-                                          259.42,
-                                          259.37,
-                                          259.85,
-                                          260.56,
-                                          261.37,
-                                          262.35,
-                                          263.41,
-                                          264.83,
-                                          266.45,
                                           267.85,
                                           268.92,
                                           269.65,
@@ -642,74 +634,90 @@
                                           243.98,
                                           245.63,
                                           247.12,
-                                          248.35
+                                          248.35,
+                                          249.4,
+                                          250.24,
+                                          250.85,
+                                          251.51,
+                                          252.27,
+                                          253.22,
+                                          254.33,
+                                          255.36,
+                                          256.33,
+                                          257.44
                                       ]
                    },
     "en":  {
-               "caution":  "IBM\u0027s early-December rally was fueled more by post-quantum security headlines and 10-year quantum projections than by an immediate jump in earnings. Near-term revenue growth remains modest at 4%–5% constant currency for FY2026, while Consulting is flat and IBM Z mainframe sales fell 20% in Q3 2026. After briefly touching the $288.97 upper Bollinger Band on heavy volume, shares are vulnerable to further digestion if quantum enthusiasm cools.",
+               "caution":  "The December 2026 rally of over 20% leaves IBM near short-term resistance at $295.45 and approaching several Wall Street targets around $300, with RSI 14 at 66.02 close to overbought territory. Moreover, the quantum forecasts announced on December 10 are long-range projections extending to 2030 and beyond, not near-term revenue, while IBM Z mainframe cycles naturally create volatile comparisons, as seen in Q3 2026\u0027s 20% drop. Light holiday volume also means breakout conviction still awaits normal trading sessions.",
                "cons":  [
-                            "IBM\u0027s $30 billion quantum revenue potential is a 10-year outlook, offering little near-term earnings lift.",
-                            "Consulting revenue stayed flat year-over-year at $5.3 billion in Q3 2026 amid cautious enterprise IT spending.",
-                            "IBM Z mainframe revenue declined 20% in Q3 2026 as the z17 hardware cycle normalized.",
-                            "Overall FY2026 constant-currency revenue growth guidance of 4%–5% lags faster-growing hyperscale AI peers."
+                            "Long-range quantum targets ($5 billion by 2030, $30 billion within a decade) will not materially lift near-term earnings.",
+                            "Mainframe IBM Z revenue fell 20% year-over-year in Q3 2026 as the z17 cycle hit tougher comparisons.",
+                            "Consulting revenue was essentially flat (+2% constant currency) in Q3 2026, reflecting cautious enterprise IT spending.",
+                            "A roughly 20% rally in December 2026 has pushed shares near $300 analyst targets, leaving less short-term valuation cushion.",
+                            "IBM still faces intense competition from cloud hyperscalers in enterprise AI tools and hybrid-cloud software."
                         ],
-               "fundamental":  "IBM occupies the enterprise integration and governance layer of the AI value chain rather than supplying AI compute hardware or frontier models. In Q3 2026 (reported October 21, 2026), revenue rose 5% year-over-year (6% constant currency) to $17.1 billion and operating EPS grew 11% to $2.95. Software led at $7.8 billion (+8%), powered by Red Hat (+11%) and Data (+19%), where the $11 billion Confluent acquisition (closed March 2026) adds real-time data streaming for AI agents. Consulting was flat at $5.3 billion, while Infrastructure grew 4% to $3.7 billion despite a 20% mainframe dip. Management kept 4%–5% FY2026 constant-currency revenue guidance but raised full-year free cash flow growth expectations to over $1 billion. Post-quantum cryptography embedded in z17 mainframes and Red Hat reinforces its enterprise moat.",
-               "headline":  "Quantum security rally lifts IBM, though Quantum Day sparks profit-taking",
+               "fundamental":  "IBM operates a high-margin enterprise technology stack centered on hybrid-cloud software (Red Hat, watsonx, automation, data, and transaction processing), consulting, and mainframe infrastructure. In FY2025, total revenue reached $67.5 billion (+8% reported, +6% constant currency) with $14.7 billion in free cash flow and a cumulative generative AI book of business exceeding $12.5 billion. In Q3 2026 (reported October 21, 2026), revenue rose 5% year-over-year to $17.1 billion, led by Software at $7.8 billion (+8% reported; Red Hat +11%, Data +19%) and Infrastructure at $3.7 billion (+4% reported), while Consulting held flat at $5.3 billion. Software annual recurring revenue reached $24.9 billion, and management raised full-year 2026 free cash flow guidance to more than $1 billion above 2025. IBM\u0027s mainframe and enterprise-governance moat remains intact and is reinforced by post-quantum security readiness embedded in z17, Red Hat OpenShift, and HashiCorp Vault.",
+               "headline":  "Post-quantum catalyst drives 20% rally above key EMAs",
                "news":  [
-                            "On December 10, 2026, IBM hosted Quantum Day at Yorktown Heights, projecting nearly $5 billion in annual quantum book of business by 2030 and $30 billion in annual revenue potential within a decade. Shares slipped 1.84% that day as traders locked in gains after a roughly 16% pre-event run-up.",
-                            "On December 7, 2026, following U.S. NSA and UK NCSC advisories urging faster migration to quantum-resistant encryption, IBM highlighted NIST-standardized post-quantum cryptography already built into its z17 mainframes, Red Hat OpenShift, and HashiCorp Vault.",
-                            "In early December 2026 ahead of Quantum Day, both RBC Capital (raising from $270 to $300, Outperform) and Bank of America ($300, Buy) lifted IBM price targets, citing post-quantum security demand and the 2027–2029 quantum roadmap.",
-                            "On November 10, 2026, IBM and Microsoft launched Imagine Enterprise, a joint agentic AI platform designed to help large enterprises build and govern industry-specific AI agents."
+                            "On December 2–3, 2026, the U.S. NSA issued post-quantum cryptography advisory PP-26-4956 urging faster migration against AI-accelerated attacks; IBM CEO Arvind Krishna backed immediate action, sparking a nearly 9% single-day jump on December 3.",
+                            "On December 7, 2026, IBM launched a new enterprise and government event series to accelerate post-quantum cryptography adoption, highlighting built-in protections across z17, LinuxONE 5, Power11, Red Hat OpenShift, and HashiCorp Vault.",
+                            "On December 9, 2026, IBM and AWS unveiled the IBM AWS Transformation Group to deploy forward-engineered teams, certified AI agents via AWS Marketplace, and Quantum Safe Transformation Services for core enterprise systems.",
+                            "On December 10, 2026, at its Quantum Day investor event, IBM projected nearly a $5 billion annual quantum book of business by 2030 and $30 billion in annual revenue potential within a decade.",
+                            "In December 2026, RBC Capital raised its target to $300 and Bank of America maintained a Buy rating with a $300 target, while Wedbush kept an Outperform rating with a $276 target."
                         ],
-               "opportunity":  "For long-term AI-infrastructure investors, IBM offers a lower-beta, cash-generative enterprise software and security angle. Mandatory government and banking migrations toward NIST post-quantum cryptography could drive sticky software, Red Hat, and HashiCorp upgrades over the next several years, while Confluent strengthens IBM\u0027s real-time data pipeline for agentic AI. If IBM executes on its 2027–2029 quantum milestones, its commercial quantum roadmap adds meaningful long-term upside on top of growing free cash flow.",
-               "opportunityCheck":  "The page\u0027s sub-scores are broadly sensible, with two adjustments warranted. AI revenue exposure looks slightly low now that the $11 billion Confluent acquisition is driving 19% Data growth alongside watsonx and the Microsoft Imagine Enterprise agentic platform, so nudging exposure up modestly fits better. Optionality also looks slightly conservative given IBM\u0027s December 2026 quantum commercialization roadmap ($5 billion book of business target by 2030) and early lead in NIST post-quantum encryption. Bottleneck power rightly stays low because IBM does not control scarce AI compute silicon.",
+               "opportunity":  "If the December 2026 NSA advisory triggers mandatory enterprise and government upgrades ahead of 2029–2031 deadlines, IBM\u0027s combined hardware, software, and consulting stack positions it to capture durable, high-switching-cost security spending. Meanwhile, pairing IBM Consulting with AWS to govern certified AI agents on mainframe and SAP data expands its addressable market without requiring massive hyperscaler capital expenditure. Sustained double-digit software growth and long-term quantum commercialization provide meaningful multi-year upside to IBM\u0027s recurring cash-flow profile.",
+               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores mostly reflect IBM\u0027s mature enterprise profile, though two warrant adjustment. Optionality deserves a higher rating after the December 2 NSA post-quantum directive and IBM\u0027s December 10 forecast of a nearly $5 billion annual quantum book of business by 2030 and $30 billion potential within a decade—a credible call option beyond classical AI. AI revenue exposure also leans slightly conservative given the over $12.5 billion cumulative generative AI book of business (FY2025) and growing AI-agent demand across Software and Consulting. Keeping bottleneck and pricing power restrained remains appropriate given fierce hyperscaler competition.",
                "pros":  [
-                            "Post-quantum cryptography built into IBM z17, Red Hat, and HashiCorp positions IBM directly for U.S. NSA encryption-upgrade mandates.",
-                            "High-margin Software grew 8% year-over-year to $7.8 billion in Q3 2026, led by 19% Data growth boosted by Confluent.",
-                            "Management raised FY2026 free cash flow guidance to grow by more than $1 billion year-over-year after generating $7.8 billion year-to-date.",
-                            "Quantum Day on December 10, 2026 outlined a $5 billion annual quantum book-of-business target by 2030 and $30 billion decade potential."
+                            "Software revenue grew 8% year-over-year to $7.8 billion in Q3 2026, lifting annual recurring revenue to $24.9 billion.",
+                            "IBM backed the December 2, 2026 NSA post-quantum directive, positioning z17, Red Hat, and Quantum Safe tools for regulated enterprise upgrades.",
+                            "The December 9, 2026 IBM–AWS Transformation Group embeds certified AI agents and post-quantum security directly into core enterprise systems.",
+                            "Management raised full-year 2026 free cash flow guidance on October 21, 2026 to more than $1 billion above FY2025\u0027s $14.7 billion.",
+                            "IBM\u0027s December 10, 2026 Quantum Day projected nearly a $5 billion annual quantum book of business by 2030."
                         ],
                "risks":  [
-                             "Execution risk on fault-tolerant quantum computing milestones slated for 2027–2029 could disappoint investors who priced in early optimism.",
-                             "Prolonged softness in enterprise discretionary IT budgets could keep Consulting ($5.3 billion in Q3 2026) stagnant and weigh on total growth.",
-                             "Intense competition from hyperscalers (AWS, Microsoft Azure, Google Cloud) and pure-play data and cybersecurity vendors limits pricing power.",
-                             "Integrating large acquisitions like HashiCorp and Confluent carries margin and cross-selling execution risks."
+                             "Execution or timeline delays in achieving fault-tolerant quantum systems could push back IBM\u0027s 2030 commercialization goals.",
+                             "Enterprise IT budget slowdowns may keep Consulting growth muted and elongate AI-agent adoption cycles.",
+                             "Cyclical dips in IBM Z mainframe sales (down 20% YoY in Q3 2026) can weigh on Infrastructure revenue until the next refresh cycle.",
+                             "Post-rally pullback risk if shares fail to clear resistance near $295–$300 once normal trading volume returns."
                          ],
-               "summary":  "IBM shares closed at $278.38 on December 10, 2026, pulling back 1.84% after an early-December surge fueled by U.S. NSA post-quantum encryption directives and $300 target hikes from RBC Capital and Bank of America. At Quantum Day on December 10, IBM projected nearly $5 billion in annual quantum bookings by 2030 and $30 billion within a decade, triggering classic profit-taking. Fundamentals remain steady after Q3 2026 revenue grew 5% to $17.1 billion with 8% Software growth, keeping IBM\u0027s enterprise moat intact despite flat Consulting.",
-               "technical":  "IBM\u0027s technical posture is bullish, though stretched in the short term. At $278.38 on December 10, 2026, price sits well above its three exponential moving averages (EMA — trend lines weighting recent prices): EMA 50 ($248.35), EMA 100 ($245.48), and EMA 200 ($248.72). All three EMAs remain tightly clustered around $245–$249 after months of sideways trading, forming a major structural support zone as EMA 50 nears a bullish crossover above EMA 200. Momentum is firmly positive: MACD (12/26/9 — a trend-momentum gauge) stands at 10.10 above its 5.76 signal line with a +4.34 histogram, while RSI 14 (a 0–100 momentum gauge; over 70 is overbought) reads 66.14. Volatility is elevated: intraday price hit $289.74, briefly piercing the $288.97 upper Bollinger Band (20/2 — a volatility envelope around the $250.42 middle line), before reversing to $278.38 on 9.05 million shares versus the 5.85 million 20-day average. That 1.55x volume reversal marks near-term resistance around $289–$290, with IBM sitting at 59% of its $199.19–$332.46 52-week range."
+               "summary":  "IBM surged roughly 20% in December 2026 to close at $284.53 on December 24, propelled by a U.S. NSA post-quantum cryptography advisory on December 2, a new IBM–AWS Transformation Group on December 9, and long-range quantum projections on December 10. Technically the posture is bullish, with price well above its 50-, 100-, and 200-day exponential moving averages (EMAs). While Q3 2026 software growth (+8%) and raised free cash flow guidance keep the enterprise moat intact, rapid gains near $300 analyst targets temper near-term headroom.",
+               "technical":  "IBM\u0027s technical structure as of December 24, 2026 is bullish. At $284.53 (+1.59% on the day), shares trade well above all three exponential moving averages (EMAs, which weight recent prices more heavily): 10.5% above EMA 50 ($257.44), 13.4% above EMA 100 ($250.95), and 13.2% above EMA 200 ($251.26). EMA 50 has crossed above EMA 200, signaling an uptrend, though EMA 100 sits $0.31 below EMA 200 as the medium-term recovery completes. Momentum confirms the move: MACD 12/26/9 (a trend-following gauge comparing fast and slow averages) sits at 8.84 above its 8.33 signal line with a positive +0.51 histogram. RSI 14 (a 0–100 momentum gauge; above 70 is overbought) is 66.02, firm but nearing stretched territory. Within the Bollinger Bands 20/2 (a volatility envelope around the 20-day average), price sits in the upper half between the middle band ($270.39) and upper band ($295.45). Shares sit 64% up the 52-week range ($199.19–$332.46). Volume of 1.72 million shares was 24% of the 20-day average (7.10 million), reflecting light Christmas Eve trading rather than broad selling. Key support lies at $270.39 and $257.44; resistance sits at $295.45, $300, and $332.46."
            },
     "th":  {
-               "caution":  "การปรับขึ้นของ IBM ช่วงต้นธันวาคมได้แรงหนุนจากข่าวความปลอดภัยยุคควอนตัมและเป้าควอนตัมระยะ 10 ปี มากกว่าการโตของกำไรระยะสั้น การเติบโตรายได้รวมปี FY2026 ยังอยู่ในกรอบปานกลางที่ 4%–5% (ไม่รวมอัตราแลกเปลี่ยน) ขณะที่ธุรกิจ Consulting ทรงตัวและรายได้เมนเฟรม IBM Z ลดลง 20% ใน Q3 2026 หลังราคาชนกรอบบน Bollinger Band ที่ $288.97 ด้วยวอลุ่มสูง หุ้นจึงมีโอกาสพักฐานหากกระแสควอนตัมซาลง",
+               "caution":  "การปรับตัวขึ้นกว่า 20% ในเดือนธันวาคม 2026 ทำให้ราคาเข้าใกล้แนวต้านระยะสั้นที่ $295.45 และใกล้ราคาเป้าหมายของนักวิเคราะห์หลายสำนักแถว $300 ขณะที่ RSI 14 ที่ 66.02 เริ่มขยับเข้าใกล้โซนซื้อมากเกินไป นอกจากนี้ เป้าหมายรายได้ควอนตัมที่ประกาศเมื่อวันที่ 10 ธันวาคมเป็นภาพระยะยาวถึงปี 2030 และหลังจากนั้น ไม่ใช่รายได้ระยะสั้น ส่วนรอบผลิตภัณฑ์เมนเฟรม IBM Z ก็มักทำให้ฐานเปรียบเทียบผันผวน ดังที่เห็นจากรายได้ลดลง 20% ใน Q3 2026 ขณะที่วอลุ่มเบาบางช่วงวันหยุดยังรอการยืนยันในวันซื้อขายปกติ",
                "cons":  [
-                            "เป้ารายได้ควอนตัม $30 พันล้านเป็นมุมมองระยะ 10 ปี จึงยังไม่ช่วยหนุนกำไรในระยะใกล้",
-                            "รายได้ Consulting ใน Q3 2026 ทรงตัวเมื่อเทียบปีก่อนที่ $5.3 พันล้าน ท่ามกลางงบไอทีองค์กรที่ยังระมัดระวัง",
-                            "รายได้เมนเฟรม IBM Z ลดลง 20% ใน Q3 2026 ตามรอบวัฏจักรฮาร์ดแวร์ z17 ที่เริ่มเข้าสู่ภาวะปกติ",
-                            "เป้าหมายการเติบโตของรายได้ปี FY2026 ที่ 4%–5% ยังช้ากว่ากลุ่มคลาวด์และ AI ขนาดใหญ่รายอื่น"
+                            "เป้าหมายธุรกิจควอนตัม ($5 พันล้านในปี 2030 และ $30 พันล้านในหนึ่งทศวรรษ) เป็นภาพระยะยาวที่ยังไม่หนุนกำไรระยะสั้น",
+                            "รายได้เมนเฟรม IBM Z ลดลง 20% YoY ใน Q3 2026 จากฐานเปรียบเทียบที่สูงของรอบผลิตภัณฑ์ z17",
+                            "รายได้กลุ่ม Consulting แทบไม่โต (+2% แบบคงที่ค่าเงิน) ใน Q3 2026 สะท้อนความระมัดระวังในการใช้จ่ายไอทีขององค์กร",
+                            "ราคาหุ้นที่พุ่งราว 20% ในเดือนธันวาคม 2026 ขยับเข้าใกล้เป้าหมาย $300 ของนักวิเคราะห์ ทำให้ส่วนเผื่อด้านมูลค่าระยะสั้นลดลง",
+                            "IBM ยังเผชิญการแข่งขันรุนแรงจากผู้ให้บริการคลาวด์รายใหญ่ (hyperscalers) ในตลาดซอฟต์แวร์ไฮบริดและเครื่องมือ AI องค์กร"
                         ],
-               "fundamental":  "IBM วางตำแหน่งในห่วงโซ่คุณค่า AI ในฐานะผู้วางระบบ ธรรมาภิบาล และซอฟต์แวร์องค์กร มากกว่าผู้ผลิตชิปหรือโมเดล AI ใน Q3 2026 (ประกาศ 21 ตุลาคม 2026) รายได้รวมโต 5% เมื่อเทียบปีก่อน (6% ไม่รวมอัตราแลกเปลี่ยน) แตะ $17.1 พันล้าน และกำไรต่อหุ้นปรับปรุงโต 11% เป็น $2.95 กลุ่ม Software นำทัพที่ $7.8 พันล้าน (+8%) จาก Red Hat (+11%) และ Data (+19%) ที่ได้แรงหนุนจากการเข้าซื้อ Confluent มูลค่า $11 พันล้าน (ปิดดีลมีนาคม 2026) เพื่อเสริมระบบสตรีมข้อมูลเรียลไทม์สำหรับ AI Agent ขณะที่ Consulting ทรงตัวที่ $5.3 พันล้าน และ Infrastructure โต 4% เป็น $3.7 พันล้าน แม้เมนเฟรมลดลง 20% ผู้บริหารคงเป้ารายได้ปี FY2026 โต 4%–5% แต่ปรับเพิ่มเป้ากระแสเงินสดอิสระให้โตเกิน $1 พันล้าน การฝังระบบเข้ารหัสต้านควอนตัมใน z17 และ Red Hat ยิ่งตอกย้ำจุดแข็งด้านลูกค้าองค์กร",
-               "headline":  "กระแสความปลอดภัยควอนตัมดัน IBM พุ่ง ก่อนเผชิญแรงขายทำกำไรหลัง Quantum Day",
+               "fundamental":  "IBM มีโครงสร้างธุรกิจมาร์จิ้นสูงที่เน้นซอฟต์แวร์ไฮบริดคลาวด์ (Red Hat, watsonx, ระบบอัตโนมัติ, ข้อมูล และระบบประมวลผลธุรกรรม) งานที่ปรึกษา และโครงสร้างพื้นฐานเมนเฟรม ในปี FY2025 มีรายได้รวม $67.5 พันล้าน (+8% ตามรายงาน, +6% แบบคงที่ค่าเงิน) กระแสเงินสดอิสระ $14.7 พันล้าน และยอดสั่งจองงาน Generative AI สะสมเกิน $12.5 พันล้าน ล่าสุดใน Q3 2026 (ประกาศ 21 ตุลาคม 2026) รายได้โต 5% YoY เป็น $17.1 พันล้าน นำโดยกลุ่ม Software ที่ $7.8 พันล้าน (+8%; Red Hat +11%, Data +19%) และ Infrastructure $3.7 พันล้าน (+4%) ส่วน Consulting ทรงตัวที่ $5.3 พันล้าน รายได้ซอฟต์แวร์แบบต่อเนื่อง (ARR) แตะ $24.9 พันล้าน และผู้บริหารปรับเพิ่มคาดการณ์กระแสเงินสดอิสระปี 2026 ว่าจะสูงกว่าปี 2025 มากกว่า $1 พันล้าน คูเมืองด้านเมนเฟรมและความสัมพันธ์องค์กรขนาดใหญ่ยังคงแข็งแกร่งและได้แรงเสริมจากการฝังความปลอดภัยหลังควอนตัมใน z17, Red Hat OpenShift และ HashiCorp Vault",
+               "headline":  "กระแสความปลอดภัยหลังควอนตัมดันหุ้นพุ่ง 20% เหนือเส้น EMA หลัก",
                "news":  [
-                            "วันที่ 10 ธันวาคม 2026 IBM จัดงาน Quantum Day ที่ Yorktown Heights โดยตั้งเป้ายอดจองธุรกิจควอนตัมเกือบ $5 พันล้านต่อปีภายในปี 2030 และศักยภาพรายได้ $30 พันล้านต่อปีภายในหนึ่งทศวรรษ แต่หุ้นย่อตัว 1.84% จากแรงขายทำกำไรหลังวิ่งขึ้นมาก่อนหน้างานราว 16%",
-                            "วันที่ 7 ธันวาคม 2026 หลังหน่วยงาน NSA สหรัฐฯ และ NCSC อังกฤษเร่งรัดการย้ายสู่ระบบเข้ารหัสต้านควอนตัม IBM ได้ชูความพร้อมของมาตรฐาน NIST Post-Quantum Cryptography ที่ฝังอยู่แล้วในเมนเฟรม z17, Red Hat OpenShift และ HashiCorp Vault",
-                            "ช่วงต้นธันวาคม 2026 ก่อนงาน Quantum Day ทั้ง RBC Capital (ปรับเป้าจาก $270 เป็น $300 แนะนำ Outperform) และ Bank of America (เป้า $300 แนะนำ Buy) ต่างปรับเพิ่มราคาเป้าหมายจากแนวโน้มซอฟต์แวร์ความปลอดภัยควอนตัมและแผนงานปี 2027–2029",
-                            "วันที่ 10 พฤศจิกายน 2026 IBM และ Microsoft เปิดตัว Imagine Enterprise แพลตฟอร์ม Agentic AI ร่วมกันเพื่อช่วยให้องค์กรขนาดใหญ่สร้างและกำกับดูแล AI Agent เฉพาะอุตสาหกรรม"
+                            "วันที่ 2–3 ธันวาคม 2026 หน่วยงาน NSA ของสหรัฐฯ ออกคำแนะนำ PP-26-4956 เร่งให้องค์กรเปลี่ยนสู่การเข้ารหัสหลังควอนตัมเพื่อรับมือการโจมตีด้วย AI โดยซีอีโอ IBM ออกมาสนับสนุนให้ลงมือทันที หนุนหุ้นพุ่งเกือบ 9% ในวันเดียวเมื่อวันที่ 3 ธันวาคม",
+                            "วันที่ 7 ธันวาคม 2026 IBM เปิดตัวชุดกิจกรรมให้คำปรึกษาองค์กรและภาครัฐเพื่อเร่งเปลี่ยนผ่านสู่มาตรฐานความปลอดภัยหลังควอนตัม พร้อมชูความพร้อมบน z17, LinuxONE 5, Power11, Red Hat OpenShift และ HashiCorp Vault",
+                            "วันที่ 9 ธันวาคม 2026 IBM และ AWS เปิดตัว IBM AWS Transformation Group เพื่อส่งทีมวิศวกรร่วมพัฒนาและนำเสนอ AI agents ที่ผ่านการรับรองบน AWS Marketplace พร้อมบริการความปลอดภัยหลังควอนตัมสำหรับระบบหลักขององค์กร",
+                            "วันที่ 10 ธันวาคม 2026 ในงาน Quantum Day IBM คาดการณ์ว่าจะมีฐานธุรกิจควอนตัมต่อปีเกือบ $5 พันล้านภายในปี 2030 และมีศักยภาพรายได้ถึง $30 พันล้านต่อปีภายในหนึ่งทศวรรษ",
+                            "ในเดือนธันวาคม 2026 RBC Capital ปรับเพิ่มราคาเป้าหมายเป็น $300 และ Bank of America คงคำแนะนำ Buy ที่เป้าหมาย $300 ขณะที่ Wedbush คงคำแนะนำ Outperform ที่เป้าหมาย $276"
                         ],
-               "opportunity":  "สำหรับนักลงทุนระยะยาวในโครงสร้างพื้นฐาน AI หุ้น IBM ให้มุมมองด้านซอฟต์แวร์องค์กรและความปลอดภัยที่มีความผันผวนต่ำกว่าและสร้างกระแสเงินสดสม่ำเสมอ กฎเกณฑ์จากภาครัฐและธนาคารในการย้ายสู่ระบบเข้ารหัสต้านควอนตัมมาตรฐาน NIST อาจหนุนการอัปเกรดซอฟต์แวร์ Red Hat และ HashiCorp ต่อเนื่องหลายปี ขณะที่ Confluent ช่วยเสริมฐานข้อมูลเรียลไทม์สำหรับ Agentic AI หาก IBM ทำได้ตามหมุดหมายควอนตัมปี 2027–2029 จะเป็นอัพไซด์ระยะยาวเพิ่มเติมจากกระแสเงินสดอิสระที่เติบโต",
-               "opportunityCheck":  "คะแนนโอกาส AI บนหน้าเว็บโดยรวมถือว่าสมเหตุสมผล แต่อาจปรับเพิ่มได้สองจุด คือคะแนนสัดส่วนรายได้ AI ที่ดูต่ำไปเล็กน้อยหลังดีล Confluent มูลค่า $11 พันล้านช่วยดันกลุ่ม Data โต 19% ควบคู่กับ watsonx และแพลตฟอร์ม Imagine Enterprise ร่วมกับ Microsoft รวมถึงคะแนนทางเลือกการเติบโตในอนาคตที่ดูระมัดระวังไปเล็กน้อยเมื่อเทียบกับแผนธุรกิจควอนตัม ($5 พันล้านภายในปี 2030) และความได้เปรียบด้านระบบเข้ารหัสต้านควอนตัมมาตรฐาน NIST ส่วนคะแนนอำนาจต่อรองด้านคอขวดเหมาะสมแล้วที่อยู่ระดับต่ำเพราะ IBM ไม่ได้คุมชิป AI หายาก",
+               "opportunity":  "หากคำแนะนำของ NSA ในเดือนธันวาคม 2026 กระตุ้นให้องค์กรและภาครัฐต้องเร่งอัปเกรดความปลอดภัยก่อนเส้นตายปี 2029–2031 โครงสร้างครบวงจรทั้งฮาร์ดแวร์ ซอฟต์แวร์ และที่ปรึกษาของ IBM จะอยู่ในจุดที่ดีในการรับรายได้ที่ต้นทุนการย้ายระบบสูง ขณะเดียวกัน ความร่วมมือกับ AWS ในการกำกับดูแล AI agents บนข้อมูลเมนเฟรมและ SAP ช่วยขยายตลาดได้โดยไม่ต้องทุ่มงบลงทุนโครงสร้างพื้นฐานระดับเดียวกับ hyperscalers การเติบโตของซอฟต์แวร์และโอกาสเชิงพาณิชย์ของควอนตัมจึงช่วยเพิ่มมิติให้กระแสเงินสดระยะยาว",
+               "opportunityCheck":  "คะแนนย่อยโอกาส AI บนหน้าเว็บโดยรวมสะท้อนภาพองค์กรที่เติบโตเต็มที่ของ IBM ได้ดี แต่มีสองด้านที่ควรปรับ มุมมองที่ควรขยับขึ้นชัดเจนที่สุดคือ Optionality หลังคำแนะนำด้านการเข้ารหัสหลังควอนตัมของ NSA เมื่อ 2 ธันวาคม และคาดการณ์ของ IBM เมื่อ 10 ธันวาคมที่มองฐานธุรกิจควอนตัมเกือบ $5 พันล้านในปี 2030 และศักยภาพ $30 พันล้านภายในทศวรรษ ซึ่งถือเป็นทางเลือกการเติบโตระยะยาวที่จับต้องได้มากขึ้น ส่วน AI revenue exposure ก็ดูอนุรักษนิยมไปเล็กน้อยเมื่อเทียบกับยอดสั่งจองงาน Generative AI สะสมเกิน $12.5 พันล้าน (FY2025) ขณะที่คะแนนด้านคอขวดและอำนาจตั้งราคายังควรอยู่ในระดับต่ำต่อไปเพราะการแข่งขันจาก hyperscalers ยังรุนแรง",
                "pros":  [
-                            "ระบบเข้ารหัสต้านควอนตัมที่ฝังใน IBM z17, Red Hat และ HashiCorp ทำให้ IBM รับอานิสงส์โดยตรงจากคำสั่งเร่งอัปเกรดของ NSA สหรัฐฯ",
-                            "กลุ่มซอฟต์แวร์มาร์จิ้นสูงโต 8% ใน Q3 2026 แตะ $7.8 พันล้าน นำโดยกลุ่ม Data ที่โต 19% จากแรงหนุนของ Confluent",
-                            "ผู้บริหารปรับเพิ่มเป้ากระแสเงินสดอิสระปี FY2026 ให้โตมากกว่า $1 พันล้านเมื่อเทียบปีก่อน หลังทำได้แล้ว $7.8 พันล้านตั้งแต่ต้นปี",
-                            "งาน Quantum Day วันที่ 10 ธันวาคม 2026 เปิดเป้ายอดจองควอนตัม $5 พันล้านต่อปีภายในปี 2030 และศักยภาพรายได้ $30 พันล้านในหนึ่งทศวรรษ"
+                            "รายได้กลุ่ม Software โต 8% YoY เป็น $7.8 พันล้านใน Q3 2026 ดันรายได้ต่อเนื่อง (ARR) ขึ้นแตะ $24.9 พันล้าน",
+                            "IBM ขานรับคำแนะนำด้านการเข้ารหัสหลังควอนตัมของ NSA เมื่อ 2 ธันวาคม 2026 หนุนความต้องการอัปเกรด z17, Red Hat และเครื่องมือ Quantum Safe",
+                            "ความร่วมมือ IBM–AWS Transformation Group (9 ธันวาคม 2026) ช่วยนำ AI agents ที่ผ่านการรับรองและความปลอดภัยหลังควอนตัมเข้าสู่ระบบหลักองค์กร",
+                            "ผู้บริหารปรับเพิ่มคาดการณ์กระแสเงินสดอิสระปี 2026 เมื่อ 21 ตุลาคม 2026 ว่าจะสูงกว่าปี FY2025 ($14.7 พันล้าน) มากกว่า $1 พันล้าน",
+                            "งาน Quantum Day เมื่อ 10 ธันวาคม 2026 คาดฐานธุรกิจควอนตัมต่อปีจะแตะเกือบ $5 พันล้านภายในปี 2030"
                         ],
                "risks":  [
-                             "ความเสี่ยงด้านการพัฒนาเทคโนโลยีควอนตัมแบบไร้ข้อผิดพลาดตามแผนปี 2027–2029 หากล่าช้าอาจทำให้นักลงทุนผิดหวัง",
-                             "งบลงทุนไอทีองค์กรที่ยังชะลอตัวอาจทำให้กลุ่ม Consulting ($5.3 พันล้านใน Q3 2026) โตช้าต่อเนื่องและฉุดภาพรวมรายได้",
-                             "การแข่งขันรุนแรงจากคลาวด์ยักษ์ใหญ่ (AWS, Microsoft Azure, Google Cloud) และผู้เล่นด้านข้อมูลและความปลอดภัยเฉพาะทางจำกัดอำนาจตั้งราคา",
-                             "การควบรวมกิจการขนาดใหญ่อย่าง HashiCorp และ Confluent มีความเสี่ยงด้านอัตรากำไรและการขายพ่วงข้ามผลิตภัณฑ์"
+                             "ความล่าช้าด้านเทคนิคหรือกรอบเวลาในการพัฒนาระบบควอนตัมแบบทนทานต่อข้อผิดพลาด อาจกระทบเป้าหมายเชิงพาณิชย์ปี 2030",
+                             "หากองค์กรชะลองบไอที อาจทำให้รายได้กลุ่ม Consulting เติบโตช้าและยืดระยะเวลาการนำ AI agents ไปใช้งานจริง",
+                             "ความผันผวนตามรอบผลิตภัณฑ์เมนเฟรม IBM Z (ลดลง 20% YoY ใน Q3 2026) อาจกดดันรายได้กลุ่ม Infrastructure จนกว่าจะถึงรอบอัปเกรดถัดไป",
+                             "ความเสี่ยงในการย่อตัวหลังแรลลี่ หากราคาไม่สามารถผ่านแนวต้าน $295–$300 ได้เมื่อปริมาณการซื้อขายกลับสู่ระดับปกติ"
                          ],
-               "summary":  "หุ้น IBM ปิดที่ $278.38 ในวันที่ 10 ธันวาคม 2026 ลดลง 1.84% หลังพุ่งแรงช่วงต้นเดือนจากคำแนะนำของ NSA สหรัฐฯ เรื่องการเร่งเปลี่ยนสู่ระบบเข้ารหัสต้านควอนตัม และการปรับเป้าขึ้นเป็น $300 จาก RBC Capital และ Bank of America ในงาน Quantum Day วันที่ 10 ธันวาคม IBM ตั้งเป้ายอดจองควอนตัมเกือบ $5 พันล้านในปี 2030 และ $30 พันล้านภายในหนึ่งทศวรรษ กระตุ้นแรงขายทำกำไรระยะสั้น ด้านพื้นฐานยังมั่นคงหลัง Q3 2026 รายได้โต 5% แตะ $17.1 พันล้าน นำโดยซอฟต์แวร์โต 8% คูเมืองด้านลูกค้าองค์กรยังคงแข็งแกร่งแม้ Consulting ทรงตัว",
-               "technical":  "ภาพรวมทางเทคนิคของ IBM อยู่ในทิศทางขาขึ้น (bullish) แม้ระยะสั้นจะเริ่มตึงตัว ที่ราคา $278.38 ณ วันที่ 10 ธันวาคม 2026 หุ้นยืนเหนือเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA — เส้นแนวโน้มที่ให้น้ำหนักราคาล่าสุดมากกว่า) ทั้งสามเส้น ได้แก่ EMA 50 ($248.35), EMA 100 ($245.48) และ EMA 200 ($248.72) ซึ่งทั้งสามเส้นเกาะกลุ่มกันแน่นแถว $245–$249 หลังแกว่งตัวออกข้างมาหลายเดือน กลายเป็นแนวรับสำคัญ โดย EMA 50 กำลังจ่อตัดขึ้นเหนือ EMA 200 ด้านโมเมนตัมยังแข็งแกร่ง ค่า MACD (12/26/9 — เครื่องมือวัดแรงส่งแนวโน้ม) อยู่ที่ 10.10 เหนือเส้น Signal ที่ 5.76 โดยมีค่า Histogram เป็นบวกที่ +4.34 ขณะที่ RSI 14 (มาตรวัดโมเมนตัม 0–100 หากเกิน 70 ถือว่าซื้อมากเกินไป) อยู่ที่ 66.14 ความผันผวนสูงขึ้นหลังราคาในวันพุ่งแตะ $289.74 ทะลุกรอบบน Bollinger Band (20/2 — กรอบความผันผวนรอบเส้นกลาง $250.42) ที่ $288.97 ก่อนถอยมาปิด $278.38 ด้วยวอลุ่ม 9.05 ล้านหุ้น สูงกว่าค่าเฉลี่ย 20 วันที่ 5.85 ล้านหุ้นถึง 1.55 เท่า สะท้อนแนวต้านระยะสั้นแถว $289–$290 ขณะที่ราคาอยู่ราว 59% ของกรอบ 52 สัปดาห์ ($199.19–$332.46)"
+               "summary":  "หุ้น IBM พุ่งขึ้นราว 20% ในเดือนธันวาคม 2026 ปิดที่ $284.53 ณ วันที่ 24 ธันวาคม จากแรงหนุนคำแนะนำด้านการเข้ารหัสหลังควอนตัมของ NSA (2 ธ.ค.) ความร่วมมือ IBM–AWS Transformation Group (9 ธ.ค.) และเป้าหมายระยะยาวธุรกิจควอนตัม (10 ธ.ค.) ทางเทคนิคอยู่ในโทนกระทิง โดยราคายืนเหนือเส้นค่าเฉลี่ยเคลื่อนที่ EMA 50, 100 และ 200 วันอย่างชัดเจน แม้รายได้ซอฟต์แวร์ Q3 2026 (+8%) และเป้ากระแสเงินสดอิสระที่ปรับขึ้นจะช่วยยืนยันความแข็งแกร่งของคูเมืองธุรกิจ แต่ราคาที่เข้าใกล้เป้าหมายนักวิเคราะห์แถว $300 ทำให้กรอบปรับขึ้นระยะสั้นเริ่มจำกัด",
+               "technical":  "โครงสร้างเทคนิคของ IBM ณ วันที่ 24 ธันวาคม 2026 อยู่ในโทนขาขึ้นชัดเจน ราคาปิด $284.53 (+1.59%) ยืนเหนือเส้นค่าเฉลี่ยเคลื่อนที่ EMA (เส้นค่าเฉลี่ยที่ให้น้ำหนักราคาล่าสุดมากกว่า) ทั้ง 3 เส้น ได้แก่ สูงกว่า EMA 50 ($257.44) อยู่ 10.5%, สูงกว่า EMA 100 ($250.95) อยู่ 13.4% และสูงกว่า EMA 200 ($251.26) อยู่ 13.2% โดย EMA 50 ตัดขึ้นเหนือ EMA 200 แล้ว สะท้อนแนวโน้มขาขึ้นแม้ EMA 100 ยังอยู่ต่ำกว่า EMA 200 เล็กน้อยราว $0.31 ฝั่งโมเมนตัม MACD 12/26/9 (เครื่องมือวัดแรงเหวี่ยงจากผลต่างค่าเฉลี่ยระยะสั้นและยาว) อยู่ที่ 8.84 เหนือเส้น signal ที่ 8.33 พร้อมฮิสโตแกรมบวก +0.51 ส่วน RSI 14 (มาตรวัดแรงซื้อขาย 0–100; เกิน 70 คือซื้อมากเกินไป) อยู่ที่ 66.02 แข็งแกร่งแต่เริ่มเข้าใกล้โซนร้อนแรง ในกรอบ Bollinger Bands 20/2 (แถบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่ครึ่งบนระหว่างเส้นกลาง ($270.39) และกรอบบน ($295.45) และอยู่ที่ระดับ 64% ของกรอบราคา 52 สัปดาห์ ($199.19–$332.46) ปริมาณซื้อขาย 1.72 ล้านหุ้น คิดเป็นเพียง 24% ของค่าเฉลี่ย 20 วัน (7.10 ล้านหุ้น) ซึ่งเกิดจากภาวะวันหยุดก่อนคริสต์มาสมากกว่าแรงขาย แนวรับสำคัญอยู่ที่ $270.39 และ $257.44 ส่วนแนวต้านอยู่ที่ $295.45, $300 และ $332.46"
            },
     "sources":  [
                     {
@@ -719,34 +727,40 @@
                         "url":  "https://newsroom.ibm.com/2026-12-10-ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade"
                     },
                     {
+                        "date":  "2026-12-09",
+                        "publisher":  "IBM Newsroom",
+                        "title":  "IBM and AWS Launch New Transformation Group to Help Enterprises Scale Certified AI Agents and Prepare for Quantum Risks",
+                        "url":  "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks"
+                    },
+                    {
                         "date":  "2026-12-07",
                         "publisher":  "IBM Newsroom",
                         "title":  "IBM Accelerates Efforts to Help Businesses and Governments Transition to Post-Quantum Cryptography",
-                        "url":  "https://newsroom.ibm.com/2026-12-07-IBM-Accelerates-Efforts-to-Help-Businesses-and-Governments-Transition-to-Post-Quantum-Cryptography"
+                        "url":  "https://newsroom.ibm.com/IBM-Accelerates-Efforts-to-Help-Businesses-and-Governments-Transition-to-Post-Quantum-Cryptography"
                     },
                     {
-                        "date":  "",
-                        "publisher":  "Investing.com",
-                        "title":  "RBC Capital raises IBM stock price target to $300 on quantum outlook",
-                        "url":  "https://www.investing.com/news/stock-market-news/rbc-capital-raises-ibm-stock-price-target-to-300-on-quantum-outlook-432SI-957134"
-                    },
-                    {
-                        "date":  "2026-11-10",
+                        "date":  "2026-12-03",
                         "publisher":  "IBM Newsroom",
-                        "title":  "IBM and Microsoft Announce a New AI Agent Platform Designed for Industry-Specific Transformation",
-                        "url":  "https://newsroom.ibm.com/2026-11-10-IBM-and-Microsoft-Announce-a-New-AI-Agent-Platform-Designed-for-Industry-Specific-Transformation"
+                        "title":  "IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today",
+                        "url":  "https://newsroom.ibm.com/IBM-CEO-Urges-Immediate-Action-on-Post-Quantum-Security-Points-to-Technology-and-Expertise-Available-Today"
+                    },
+                    {
+                        "date":  "2026-12-20",
+                        "publisher":  "The Motley Fool",
+                        "title":  "IBM Stock Is Up About 21% in a Month. Here\u0027s My Take on It Now.",
+                        "url":  "https://www.fool.com/investing/2026/12/20/ibm-stock-is-up-about-21-in-a-month-heres-my-take-o/"
                     },
                     {
                         "date":  "2026-10-21",
                         "publisher":  "IBM Newsroom",
-                        "title":  "IBM Releases Third-Quarter 2026 Results",
+                        "title":  "IBM Releases Third-Quarter Results",
                         "url":  "https://newsroom.ibm.com/2026-10-21-IBM-RELEASES-THIRD-QUARTER-RESULTS"
                     },
                     {
                         "date":  "2026-02-24",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "IBM Form 10-K for Fiscal Year Ended December 31, 2025",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/51143/000005114326000010/0000051143-26-000010-index.html"
+                        "publisher":  "U.S. SEC (Form 10-K)",
+                        "title":  "International Business Machines Corporation FY2025 Annual Report (Form 10-K)",
+                        "url":  "https://www.sec.gov/edgar/data/51143/000005114326000010/ibm-20251231.htm"
                     }
                 ],
     "revenueMix":  {
@@ -754,29 +768,29 @@
                        "segments":  [
                                         {
                                             "ai":  "partly",
-                                            "name":  "Software (Red Hat, Automation, Data, watsonx, Transaction Processing)",
-                                            "name_th":  "ซอฟต์แวร์ (Red Hat, Automation, Data, watsonx และ Transaction Processing)",
-                                            "pct":  44
+                                            "name":  "Software (incl. Red Hat \u0026 watsonx)",
+                                            "name_th":  "ซอฟต์แวร์ (รวม Red Hat และ watsonx)",
+                                            "pct":  44.4
                                         },
                                         {
                                             "ai":  "partly",
                                             "name":  "Consulting",
-                                            "name_th":  "ที่ปรึกษาด้านไอทีและธุรกิจ (Consulting)",
-                                            "pct":  31
+                                            "name_th":  "บริการที่ปรึกษา (Consulting)",
+                                            "pct":  31.2
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Infrastructure (Mainframes, Distributed Systems, Support)",
-                                            "name_th":  "โครงสร้างพื้นฐาน (เมนเฟรม ระบบเซิร์ฟเวอร์ และบริการสนับสนุน)",
-                                            "pct":  23
+                                            "name":  "Infrastructure (incl. IBM Z)",
+                                            "name_th":  "โครงสร้างพื้นฐาน (รวม IBM Z)",
+                                            "pct":  23.3
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Financing \u0026 Other",
-                                            "name_th":  "บริการทางการเงินและอื่นๆ",
-                                            "pct":  2
+                                            "name":  "Financing",
+                                            "name_th":  "สินเชื่อและบริการทางการเงิน (Financing)",
+                                            "pct":  1.1
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/51143/000005114326000010/0000051143-26-000010-index.html"
+                       "source":  "https://www.sec.gov/edgar/data/51143/000005114326000010/ibm-20251231.htm"
                    }
 }

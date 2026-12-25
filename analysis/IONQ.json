@@ -2,85 +2,47 @@
     "ticker":  "IONQ",
     "name":  "IonQ",
     "symbol":  "NYSE:IONQ",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:32:53Z",
+    "generatedAt":  "2026-12-25T14:57:08Z",
     "costUsd":  null,
+    "durationSec":  317,
+    "tokens":  null,
     "stance":  "neutral",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NYSE:IONQ",
                        "yahoo":  "IONQ",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:29:57Z",
-                       "price":  30.02,
-                       "open":  31.25,
-                       "high":  32.76,
-                       "low":  30,
-                       "volume":  25553000,
-                       "avgVolume20":  31015020,
-                       "changePct":  -6.68,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T14:52:15Z",
+                       "price":  31.02,
+                       "open":  31.28,
+                       "high":  31.75,
+                       "low":  30.53,
+                       "volume":  11198300,
+                       "avgVolume20":  31246650,
+                       "changePct":  -0.61,
                        "historyDays":  501,
-                       "ema50":  31.39,
-                       "ema100":  35.14,
-                       "ema200":  38.73,
+                       "ema50":  31.58,
+                       "ema100":  34.55,
+                       "ema200":  37.99,
                        "bb":  {
-                                  "upper":  34.9,
-                                  "middle":  27.26,
-                                  "lower":  19.62
+                                  "upper":  36.61,
+                                  "middle":  30.8,
+                                  "lower":  24.99
                               },
                        "macd":  {
-                                    "macd":  0.13,
-                                    "signal":  -0.8,
-                                    "hist":  0.93
+                                    "macd":  0.9,
+                                    "signal":  0.64,
+                                    "hist":  0.26
                                 },
-                       "rsi14":  51.21,
+                       "rsi14":  50.46,
                        "high52w":  73.65,
                        "low52w":  20.28,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         57.85
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         53.6
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         50.56
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         49.31
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         53.88
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         53.26
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         51.4
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         49.12
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         48.87
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         45.36
-                                     ],
                                      [
                                          "2026-07-08",
                                          45.08
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          30.02
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         29
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         28.4
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         29.76
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         29.97
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         33.05
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         36.72
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         36.23
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         32.7
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         31.21
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         31.02
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          53.88,
-                                          53.87,
-                                          53.74,
-                                          53.57,
-                                          53.58,
-                                          53.57,
-                                          53.48,
-                                          53.31,
-                                          53.14,
-                                          52.83,
                                           52.53,
                                           52.22,
                                           51.86,
@@ -642,121 +634,125 @@
                                           31.43,
                                           31.42,
                                           31.45,
-                                          31.39
+                                          31.39,
+                                          31.3,
+                                          31.19,
+                                          31.13,
+                                          31.08,
+                                          31.16,
+                                          31.38,
+                                          31.57,
+                                          31.61,
+                                          31.6,
+                                          31.58
                                       ]
                    },
     "en":  {
-               "caution":  "Rapid roll-up acquisitions — SkyWater Foundry in July 2026 and the $1.15 billion all-stock Elisity deal on November 4, 2026 — bring real integration and equity-dilution risk. While Q3 2026 GAAP net income was $564.0 million due to non-cash fair-value adjustments, Adjusted EBITDA was a $133.6 million loss. Shares remain volatile, down 59% from their $73.65 52-week high, and direct AI data-center revenue is still negligible.",
+               "caution":  "Near-term caution is warranted on both valuation and operating losses. Even after pulling back to USD 31.02, IonQ still trades at a rich multiple of FY2026 guided sales (USD 505–515 million) while carrying heavy operating expenses, reporting roughly USD 433 million in Q3 operating losses despite non-cash warrant gains lifting GAAP net income. The Dec 22 resale filing for 3.45 million shares and Dec 15 BIS export rules add supply overhang and compliance friction, keeping volatility elevated into early 2027.",
                "cons":  [
-                            "Adjusted EBITDA loss reached $133.6 million in Q3 2026 despite $173.8 million in revenue, showing heavy ongoing cash burn.",
-                            "Aggressive M\u0026A (SkyWater foundry and the $1.15 billion all-stock Elisity deal) adds integration complexity and shareholder dilution.",
-                            "Shares sit 59% below their $73.65 52-week high and remain below the 50-, 100-, and 200-day EMAs.",
-                            "Near-term AI data-center revenue contribution is minimal, with nearly half of Q3 2026 sales coming from legacy semiconductor foundry services."
+                            "Heavy cash burn persisted in Q3 2026 with an operating loss of roughly USD 433 million despite non-cash warrant gains.",
+                            "A Dec 22 Form 424B7 resale filing for 3.45 million shares spooked traders, sparking a pullback from USD 36.23 on Dec 21.",
+                            "New Dec 15 U.S. BIS export controls add worldwide licensing friction for quantum and advanced semiconductor supply chains.",
+                            "Price remains in a bearish moving-average stack, 57.9% below its 52-week high of USD 73.65.",
+                            "Several analysts trimmed price targets in November–December 2026 (e.g., BofA to USD 42, Cantor to USD 60) amid sector repricing."
                         ],
-               "fundamental":  "IonQ has transformed from a pure-play cloud quantum developer into a vertically integrated quantum computing, networking, security, and U.S. foundry platform. In Q3 2026 (reported November 5), revenue surged 336% year-over-year to $173.8 million — $90.3 million from the IonQ Platform (+127% YoY) and $83.5 million from SkyWater Foundry Services after closing that deal on July 31. Full-year 2026 guidance rose to $505–$515 million, backlog reached $1.2 billion, and pro-forma cash stands at $3.7 billion. In the AI value chain, IonQ is a long-dated frontier option rather than a current data-center supplier, though deploying a 256-qubit Superion system at NVIDIA\u0027s Accelerated Quantum Research Center positions it for future hybrid AI-quantum workloads.",
-               "headline":  "Contract wins and $1.2B backlog meet heavy burn and technical resistance",
+               "fundamental":  "IonQ is rapidly outgrowing its \"pre-commercial\" label following the July 31, 2026 acquisition of SkyWater Technology (USD 1.8 billion). On Nov 5, 2026, IonQ reported record Q3 revenue of USD 173.8 million (+336% YoY), split between USD 90.3 million from the IonQ Platform (+127% YoY) and USD 83.5 million from SkyWater Foundry Services. Management raised FY2026 revenue guidance to USD 505–515 million, while remaining performance obligations (backlog) reached USD 1.2 billion and pro-forma cash stood near USD 3.7 billion. AI-value-chain link remains indirect—its Superion 256 deployment with NVIDIA targets hybrid quantum-classical research rather than mainstream AI data-center compute—while December wins emphasize defense, sovereign programs, and quantum networking. Deep operating losses (~USD 433 million in Q3) and SkyWater integration remain key execution tests.",
+               "headline":  "Contract wins lift thesis; export rules and resale filing weigh on price",
                "news":  [
-                            "December 9, 2026: IonQ and Honeywell Aerospace expanded their partnership via an MOU to develop quantum inertial navigation sensors for aircraft operating in GPS-denied environments.",
-                            "December 9, 2026: Canaccord Genuity initiated coverage of IONQ with a Buy rating and a $50 price target, highlighting hybrid AI-quantum workflows and upcoming NVIDIA deployments.",
-                            "December 7, 2026: IonQ signed a multi-year, multi-product deal with Utah neocloud Notch Compute for an on-premise 100-qubit Tempo system (H2 2027 delivery), QKD cybersecurity hardware, and an optical atomic clock.",
-                            "December 5, 2026: The UK government selected IonQ for a £12.9 million Phase 1 ProQure contract to build a 256-qubit OCTET trapped-ion computer at its Oxford site for the National Quantum Computing Centre.",
-                            "December 3, 2026: IonQ signed an MOU with India\u0027s C-DAC to integrate trapped-ion hardware into India\u0027s Qniverse platform, coinciding with a roughly 20% single-day stock surge amid U.S. agency post-quantum cryptography alerts.",
-                            "November 4–5, 2026: IonQ completed its $1.15 billion all-stock acquisition of Zero Trust security firm Elisity and reported record Q3 2026 revenue of $173.8 million, raising FY2026 guidance to $505–$515 million."
+                            "On Dec 22, 2026, IonQ filed a Form 424B7 prospectus supplement registering the potential secondary resale of 3,450,179 shares by an existing selling stockholder; IonQ receives no proceeds and it is under 1% of shares, though it pressured sentiment after the Dec 21 close of USD 36.23.",
+                            "On Dec 15, 2026, the U.S. Commerce Department\u0027s BIS enacted an interim final rule imposing worldwide licensing requirements on large-scale helium refrigeration, Cryo-ECAD software, ultra-stable resonator cavities, and backside power delivery technology, weighing on quantum equities alongside broader U.S. chip export legislation.",
+                            "On Dec 7, 2026, IonQ announced selection for a GBP 12.9 million Phase 1 contract under the UK\u0027s ProQure program to build a 256-qubit OCTET system, making it uniquely validated across both UK and U.S. DARPA Stage C quantum initiatives.",
+                            "On Dec 7, 2026, IonQ signed a multi-year, multi-product agreement with Utah-based Notch Compute covering an on-premise 100-qubit Tempo system (expected 2H 2027), a QKD cybersecurity network, and an Evergreen-30 optical atomic clock.",
+                            "On Dec 9, 2026, IonQ and Honeywell Aerospace expanded their partnership via an MOU to develop next-generation quantum inertial navigation for aircraft operating in GPS-denied environments.",
+                            "On Dec 5 and Dec 16, 2026, IonQ signed MOUs with India\u0027s C-DAC and the Indian Institute of Science to integrate trapped-ion systems into India\u0027s Qniverse platform and establish a quantum center of excellence.",
+                            "During Nov–Dec 2026, analyst targets diverged downward even as Buy ratings held: Bank of America trimmed its target to USD 42 from USD 50 and Needham adjusted to USD 48, while Canaccord Genuity initiated with a Buy and USD 50 target."
                         ],
-               "opportunity":  "IonQ is no longer purely pre-commercial: 2027 Superion 256-qubit capacity is sold out, backlog has climbed to $1.2 billion, and $3.7 billion in pro-forma cash gives it multi-year runway. Dual government validation from U.S. DARPA Stage C and the UK ProQure program, alongside an on-premise NVIDIA deployment and Elisity\u0027s post-quantum enterprise security stack, creates strong long-term upside if hybrid AI-quantum computing scales commercially.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity profile is broadly fair on low current AI revenue exposure and high long-term optionality, since SkyWater foundry work and government quantum contracts dominate revenue today rather than AI data centers. However, the market position and bottleneck scores look understated. IonQ is now the only vendor backed by both U.S. DARPA and UK ProQure national programs, its 2027 Superion 256 capacity is sold out, and owning SkyWater\u0027s U.S. foundry strengthens vertical supply-chain control. Both scores deserve an upward revision.",
+               "opportunity":  "Long-term optionality stays compelling. Owning SkyWater\u0027s U.S. trusted foundries gives IonQ vertical control over wafer fabrication and defense-grade packaging, accelerating 256-qubit processor throughput while serving outside quantum customers. Coupled with a USD 1.2 billion backlog, roughly USD 3.7 billion pro-forma cash, and dual validation under U.S. DARPA and UK ProQure, IonQ has a longer commercial runway than most quantum peers. Reclaiming the EMA 50 (USD 31.58) and EMA 100 (USD 34.55) on strong volume would help confirm technical stabilization.",
+               "opportunityCheck":  "The page\u0027s sub-scores capture the big picture accurately in one sense: AI revenue exposure rightly stays very low because current sales come mostly from sovereign, defense, research, and specialty foundry contracts rather than AI data-center capex, while long-term optionality belongs high. However, market position and bottleneck power look understated after the July 31, 2026 SkyWater acquisition, which vertically integrated DMEA Category 1A trusted U.S. foundry capacity and paired with a USD 1.2 billion backlog plus dual U.S. DARPA and UK ProQure validation. Those two scores merit an upward review.",
                "pros":  [
-                            "Backlog doubled year-over-year to $1.2 billion, and 2027 Superion 256-qubit production capacity is completely sold out.",
-                            "Q3 2026 revenue jumped 336% year-over-year to $173.8 million, prompting management to raise FY2026 guidance to $505–$515 million.",
-                            "Won a £12.9 million UK ProQure contract (Dec 5) and Utah\u0027s Notch Compute Tempo deal (Dec 7), adding to DARPA Stage C and NVIDIA AQRC validation.",
-                            "Pro-forma cash and investments of $3.7 billion provide a deep balance-sheet cushion for R\u0026D and commercialization."
+                            "Record Q3 2026 revenue of USD 173.8 million (+336% YoY) drove a raised FY2026 guidance range of USD 505–515 million.",
+                            "Backlog jumped to USD 1.2 billion with roughly USD 3.7 billion in pro-forma cash, funding multi-year execution without near-term financing stress.",
+                            "December 2026 wins spanned the UK ProQure GBP 12.9 million contract, Notch Compute in Utah, Honeywell Aerospace, and India\u0027s C-DAC and IISc.",
+                            "Vertical integration of SkyWater\u0027s U.S. trusted foundry (closed July 31, 2026) cuts quantum chip fabrication cycle times and diversifies revenue.",
+                            "Short-term momentum indicators (MACD above signal, positive histogram) remain constructive despite the recent pullback."
                         ],
                "risks":  [
-                             "Sustained operating cash burn (-$133.6 million Q3 2026 Adjusted EBITDA) could pressure valuation if commercial quantum adoption slips.",
-                             "Integrating major acquisitions (SkyWater foundry and Elisity cybersecurity) simultaneously creates execution and margin-dilution risks.",
-                             "Equity offerings and all-stock acquisitions dilute existing shareholders.",
-                             "Competing quantum modalities (superconducting, neutral-atom, photonic) from well-funded rivals could erode trapped-ion differentiation."
+                             "Execution and margin integration risk from absorbing SkyWater Technology\u0027s foundry operations into a quantum systems business.",
+                             "Regulatory risk from December 2026 U.S. BIS worldwide export licensing requirements and broader chip-export legislation affecting global deployments.",
+                             "Dilution and secondary-supply overhang sensitivity, highlighted by the Dec 22 resale registration and historical warrant accounting swings.",
+                             "Commercial timeline risk if fault-tolerant quantum advantage arrives slower than current valuation and backlog expectations assume."
                          ],
-               "summary":  "IonQ (NYSE:IONQ) closed at $30.02 on December 10, 2026, down 6.68% on the day after giving back part of an early-December rally fueled by U.S. post-quantum security alerts and a flurry of contract wins. Commercial traction is accelerating: Q3 2026 revenue hit $173.8 million, FY2026 guidance rose to $505–$515 million, and December brought UK ProQure (£12.9M), Notch Compute, and Honeywell Aerospace deals. Still, heavy Adjusted EBITDA losses (-$133.6M), M\u0026A integration risk, and a primary technical downtrend keep the near-term setup balanced.",
-               "technical":  "At $30.02 on December 10, 2026, IONQ\u0027s technical picture is mixed, pairing a broader downtrend with stabilizing short-term momentum. Price sits below all three exponential moving averages — EMA 50 ($31.39), EMA 100 ($35.14), and EMA 200 ($38.73) — which are stacked in bearish order (short below long). After briefly reclaiming EMA 50 intraday ($32.76 high), shares dropped 6.68% to close near the session low ($30.00), flagging $31.39 as immediate resistance, followed by $34.90–$35.14 and $38.73. Even so, short-term momentum has improved: MACD (12/26/9 — a trend-momentum gauge) stands at +0.13 above its -0.80 signal line with a +0.93 positive histogram, while RSI 14 (a 0–100 momentum oscillator; under 30 is oversold, over 70 overbought) is neutral at 51.21. Within Bollinger Bands (20/2 — a volatility channel), price holds above the $27.26 middle band (first support, ahead of the $20.28 52-week low and $19.62 lower band), though it remains in the bottom quarter of its $20.28–$73.65 52-week range. Dec 10 volume of 25.55 million trailed the 31.02 million 20-day average, suggesting pullback pressure without panic selling."
+               "summary":  "IonQ enters late December 2026 in a tug-of-war between stronger fundamentals and renewed regulatory and supply overhangs. Following November\u0027s record Q3 2026 revenue of USD 173.8 million (+336% YoY) and raised FY2026 guidance of USD 505–515 million, December brought major wins across the UK\u0027s ProQure program (GBP 12.9 million), Notch Compute, and Honeywell Aerospace. However, shares slid from USD 36.23 on Dec 21 to USD 31.02 on Dec 24 after a Dec 22 resale filing for 3.45 million shares and Dec 15 U.S. BIS quantum export controls.",
+               "technical":  "As of Dec 24, 2026, IonQ trades at USD 31.02 (-0.61% on the day) with 501 trading days of history. The broader trend remains bearish: price sits below all three exponential moving averages (EMA — a trend-following line giving more weight to recent prices), aligned in a bearish stack with EMA 50 at USD 31.58, EMA 100 at USD 34.55, and EMA 200 at USD 37.99. Short-term momentum, however, has stabilized: MACD (a momentum gauge comparing fast and slow moving averages) sits at 0.90 above its 0.64 signal line, yielding a positive histogram of 0.26. RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 overbought) reads a dead-neutral 50.46. Within Bollinger Bands 20/2 (a volatility envelope around the 20-day average), price rests just above the middle band (USD 30.80), well below the upper band (USD 36.61) and above lower support (USD 24.99). At 20% above its 52-week low (USD 20.28) and 57.9% below its high (USD 73.65), volume of 11.2 million shares was 64% below the 20-day average (31.2 million), reflecting light holiday-thinned trading. Key support sits at USD 30.80 and USD 24.99, while resistance clusters at USD 31.58, USD 34.55, and USD 36.61."
            },
     "th":  {
-               "caution":  "การเร่งซื้อกิจการขนาดใหญ่ต่อเนื่อง ทั้งโรงงานชิป SkyWater ในเดือน ก.ค. 2026 และดีลแลกหุ้น Elisity มูลค่า $1.15 พันล้าน เมื่อ 4 พ.ย. 2026 สร้างความเสี่ยงด้านการผสานธุรกิจและ Dilution ต่อผู้ถือหุ้น แม้กำไรสุทธิ GAAP ไตรมาส 3/2026 จะอยู่ที่ $564.0 ล้าน จากรายการปรับมูลค่ายุติธรรมที่ไม่ใช่เงินสด แต่ Adjusted EBITDA ยังขาดทุนสูงถึง $133.6 ล้าน อีกทั้งราคายังผันผวนหนัก ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ถึง 59% และรายได้จากศูนย์ข้อมูล AI โดยตรงยังมีน้อยมาก",
+               "caution":  "นักลงทุนระยะยาวควรระมัดระวังทั้งเรื่องมูลค่าหุ้นและขาดทุนจากการดำเนินงาน แม้ราคาจะย่อลงมาที่ USD 31.02 แต่ IONQ ยังซื้อขายในระดับสูงเมื่อเทียบกับเป้ารายได้ FY2026 (USD 505–515 ล้าน) และยังมีขาดทุนจากการดำเนินงานไตรมาส 3 ราว USD 433 ล้าน แม้กำไรสุทธิ GAAP จะดูดีจากรายการ warrant ที่ไม่ใช่เงินสด นอกจากนี้ เอกสารขายหุ้นเดิม 3.45 ล้านหุ้นเมื่อ 22 ธ.ค. และมาตรการควบคุมส่งออก BIS เมื่อ 15 ธ.ค. จะทำให้ความผันผวนสูงต่อเนื่องเข้าสู่ต้นปี 2027",
                "cons":  [
-                            "Adjusted EBITDA ไตรมาส 3/2026 ขาดทุนถึง $133.6 ล้าน แม้ว่ารายได้จะทำสถิติ $173.8 ล้าน สะท้อนอัตราการเผาเงินสดที่ยังสูง",
-                            "การซื้อกิจการเชิงรุก (SkyWater และดีลแลกหุ้น Elisity มูลค่า $1.15 พันล้าน) เพิ่มความเสี่ยงด้านการผสานระบบและการเพิ่มจำนวนหุ้น (Dilution)",
-                            "ราคาหุ้นยังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($73.65) ถึง 59% และเคลื่อนไหวต่ำกว่าเส้น EMA 50, 100 และ 200 วันทั้งหมด",
-                            "รายได้โดยตรงจากโครงสร้างพื้นฐาน AI Data Center ยังน้อยมาก โดยเกือบครึ่งหนึ่งของรายได้ไตรมาส 3/2026 มาจากธุรกิจโรงงานผลิตชิปดั้งเดิมของ SkyWater"
+                            "ขาดทุนจากการดำเนินงาน Q3 2026 ยังสูงราว USD 433 ล้าน แม้กำไรสุทธิ GAAP จะได้แรงหนุนจากรายการ warrant ที่ไม่ใช่เงินสด",
+                            "เอกสาร Form 424B7 เมื่อ 22 ธ.ค. สำหรับขายหุ้นเดิม 3.45 ล้านหุ้นสร้างแรงกดดัน ทำให้ราคาร่วงจาก USD 36.23 เมื่อ 21 ธ.ค.",
+                            "มาตรการควบคุมส่งออกทั่วโลกของ BIS สหรัฐฯ เมื่อ 15 ธ.ค. เพิ่มต้นทุนและข้อจำกัดด้านใบอนุญาตในซัพพลายเชนควอนตัม",
+                            "โครงสร้างแนวโน้มระยะกลาง-ยาวยังเป็นขาลง และราคาอยู่ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ (USD 73.65) ถึง 57.9%",
+                            "นักวิเคราะห์หลายแห่งปรับลดราคาเป้าหมายในช่วง พ.ย.–ธ.ค. 2026 (เช่น BofA เหลือ USD 42, Cantor เหลือ USD 60) ท่ามกลางการปรับมูลค่ากลุ่มเทคโนโลยี"
                         ],
-               "fundamental":  "IonQ ขยายตัวจากผู้พัฒนาควอนตัมคอมพิวติ้งบนคลาวด์ สู่แพลตฟอร์มครบวงจรทั้งคอมพิวเตอร์ควอนตัม เครือข่าย ความปลอดภัยไซเบอร์ และโรงงานผลิตชิปในสหรัฐฯ ในไตรมาส 3/2026 (ประกาศ 5 พ.ย.) รายได้พุ่ง 336% YoY แตะ $173.8 ล้าน แบ่งเป็น IonQ Platform $90.3 ล้าน (+127% YoY) และ SkyWater Foundry Services $83.5 ล้าน หลังปิดดีลวันที่ 31 ก.ค. พร้อมปรับเพิ่มเป้ารายได้ปี 2026 เป็น $505–$515 ล้าน มี Backlog $1.2 พันล้าน และเงินสด pro-forma $3.7 พันล้าน ในห่วงโซ่ AI หุ้นนี้ยังเป็นตัวเลือกเชิงอนาคตมากกว่าซัพพลายเออร์ดาต้าเซ็นเตอร์วันนี้ แต่การติดตั้งเครื่อง Superion 256-qubit ที่ศูนย์วิจัยของ NVIDIA ช่วยวางตำแหน่งรับเวิร์กโหลดไฮบริด AI-ควอนตัมในระยะยาว",
-               "headline":  "งานใหญ่หนุน Backlog แตะ $1.2 พันล้าน แต่ยังขาดทุนหนักและติดแนวต้านเทคนิค",
+               "fundamental":  "IonQ กำลังก้าวข้ามภาพลักษณ์บริษัท \"pre-commercial\" อย่างชัดเจนหลังเข้าซื้อ SkyWater Technology มูลค่า USD 1.8 พันล้าน (ปิดดีล 31 ก.ค. 2026) โดยเมื่อ 5 พ.ย. 2026 บริษัทรายงานรายได้ Q3 สูงสุดเป็นประวัติการณ์ที่ USD 173.8 ล้าน (+336% YoY) แบ่งเป็นแพลตฟอร์ม IonQ จำนวน USD 90.3 ล้าน (+127% YoY) และธุรกิจโรงหล่อชิป SkyWater จำนวน USD 83.5 ล้าน พร้อมปรับเพิ่มเป้ารายได้ FY2026 เป็น USD 505–515 ล้าน Backlog แตะ USD 1.2 พันล้าน และเงินสดเสมือน (pro-forma) ราว USD 3.7 พันล้าน ความเชื่อมโยงกับห่วงโซ่คุณค่า AI ยังเป็นทางอ้อม โดยการติดตั้ง Superion 256 ให้ NVIDIA เน้นงานวิจัยควอนตัม-คลาสสิกแบบผสมมากกว่างาน AI Data Center กระแสหลัก ส่วนดีลเดือนธันวาคมเน้นด้านกลาโหม รัฐบาล และเครือข่ายควอนตัม ขณะที่ขาดทุนจากการดำเนินงานและการผสานธุรกิจ SkyWater ยังเป็นบททดสอบสำคัญ",
+               "headline":  "ดีลใหญ่หนุนฐานธุรกิจ แต่นโยบายส่งออกและข่าวขายหุ้นกดดันราคา",
                "news":  [
-                            "9 ธ.ค. 2026: IonQ และ Honeywell Aerospace ขยายความร่วมมือผ่าน MOU เพื่อพัฒนาเซ็นเซอร์นำทางควอนตัม (quantum inertial navigation) สำหรับอากาศยานในพื้นที่ที่สัญญาณ GPS ถูกรบกวน",
-                            "9 ธ.ค. 2026: Canaccord Genuity เริ่มวิเคราะห์หุ้น IONQ ด้วยคำแนะนำ Buy และราคาเป้าหมาย $50 โดยชี้จุดแข็งด้านเวิร์กโหลดไฮบริด AI-ควอนตัมและการติดตั้งระบบร่วมกับ NVIDIA",
-                            "7 ธ.ค. 2026: IonQ ลงนามสัญญาหลายปีกับ Notch Compute ในรัฐยูทาห์ เพื่อส่งมอบเครื่อง Tempo 100-qubit แบบ on-premise (ครึ่งหลังปี 2027) ระบบความปลอดภัย QKD และนาฬิกาอะตอมแบบแสง",
-                            "5 ธ.ค. 2026: รัฐบาลสหราชอาณาจักรคัดเลือก IonQ เข้าโครงการ ProQure ระยะที่ 1 มูลค่า £12.9 ล้าน เพื่อสร้างคอมพิวเตอร์ควอนตัม OCTET ขนาด 256-qubit ส่งมอบให้ศูนย์ NQCC",
-                            "3 ธ.ค. 2026: IonQ ลงนาม MOU กับ C-DAC ของอินเดียเพื่อเชื่อมฮาร์ดแวร์เข้าสู่แพลตฟอร์ม Qniverse ประกอบกับคำเตือนเรื่องการเข้ารหัสยุคหลังควอนตัมจากหน่วยงานสหรัฐฯ ทำให้หุ้นพุ่งราว 20% ในวันเดียว",
-                            "4–5 พ.ย. 2026: IonQ ปิดดีลซื้อกิจการด้านความปลอดภัย Zero Trust อย่าง Elisity มูลค่า $1.15 พันล้าน (แลกหุ้นทั้งหมด) และรายงานรายได้ไตรมาส 3/2026 สูงสุดเป็นประวัติการณ์ที่ $173.8 ล้าน พร้อมปรับเพิ่มเป้ารายได้ทั้งปีเป็น $505–$515 ล้าน"
+                            "เมื่อ 22 ธ.ค. 2026 IonQ ยื่นเอกสาร Form 424B7 เพื่อเปิดทางให้ผู้ถือหุ้นเดิมนำหุ้นจำนวน 3,450,179 หุ้นออกขายในตลาดรอง โดยบริษัทไม่ได้รับเงินสดและคิดเป็นไม่ถึง 1% ของหุ้นทั้งหมด แต่สร้างความกังวลด้านอุปทานหลังราคาปิด 21 ธ.ค. ที่ USD 36.23",
+                            "เมื่อ 15 ธ.ค. 2026 สำนัก BIS กระทรวงพาณิชย์สหรัฐฯ บังคับใช้กฎควบคุมส่งออกทั่วโลกสำหรับระบบทำความเย็นฮีเลียมขนาดใหญ่ ซอฟต์แวร์ Cryo-ECAD เรโซเนเตอร์ความเสถียรสูง และเทคโนโลยี backside power delivery ส่งผลกดดันหุ้นกลุ่มควอนตัมทั้งกระดาน",
+                            "เมื่อ 7 ธ.ค. 2026 IonQ ได้รับเลือกในโครงการ ProQure ระยะที่ 1 ของรัฐบาลสหราชอาณาจักร มูลค่า GBP 12.9 ล้าน เพื่อสร้างระบบ OCTET ขนาด 256 คิวบิต ทำให้เป็นบริษัทเดียวที่ผ่านการรับรองจากโครงการระดับชาติทั้งในสหรัฐฯ (DARPA Stage C) และอังกฤษ",
+                            "เมื่อ 7 ธ.ค. 2026 IonQ ลงนามสัญญาหลายปีกับ Notch Compute ในรัฐยูทาห์ ครอบคลุมเครื่อง Tempo ขนาด 100 คิวบิต (คาดติดตั้งครึ่งหลังปี 2027) เครือข่ายความปลอดภัย QKD และนาฬิกาอะตอม Evergreen-30",
+                            "เมื่อ 9 ธ.ค. 2026 IonQ และ Honeywell Aerospace ขยายความร่วมมือผ่าน MOU เพื่อพัฒนาระบบนำทางควอนตัมรุ่นใหม่สำหรับอากาศยานในพื้นที่ที่ไม่มีสัญญาณ GPS",
+                            "เมื่อ 5 และ 16 ธ.ค. 2026 IonQ ลงนาม MOU กับ C-DAC และสถาบันวิทยาศาสตร์อินเดีย (IISc) เพื่อเชื่อมระบบ trapped-ion กับแพลตฟอร์ม Qniverse และตั้งศูนย์ความเป็นเลิศด้านควอนตัมในอินเดีย",
+                            "ช่วง พ.ย.–ธ.ค. 2026 นักวิเคราะห์ยังคงคำแนะนำ Buy เป็นหลักแต่ปรับเป้าลงบ้าง เช่น BofA ลดจาก USD 50 เหลือ USD 42 และ Needham ปรับเป็น USD 48 ขณะที่ Canaccord Genuity เริ่มวิเคราะห์ด้วยคำแนะนำ Buy เป้า USD 50"
                         ],
-               "opportunity":  "IonQ ก้าวข้ามระยะก่อนเชิงพาณิชย์ไปอีกขั้น โดยกำลังการผลิตเครื่อง Superion 256-qubit ปี 2027 ขายหมดแล้ว Backlog พุ่งสู่ $1.2 พันล้าน และมีเงินสด pro-forma $3.7 พันล้านรองรับการเติบโตหลายปี การได้รับการรับรองจากทั้งรัฐบาลสหรัฐฯ (DARPA Stage C) และอังกฤษ (ProQure) ควบคู่การติดตั้งระบบให้ NVIDIA และโซลูชันความปลอดภัยยุคหลังควอนตัมจาก Elisity สร้างโอกาสเติบโตระยะยาวหากงานไฮบริด AI-ควอนตัมขยายสู่เชิงพาณิชย์จริง",
-               "opportunityCheck":  "คะแนนโอกาสด้าน AI บนหน้าเว็บสะท้อนความจริงได้ดีในส่วนสัดส่วนรายได้จาก AI ที่ยังต่ำและศักยภาพทางเลือก (optionality) ที่สูง เพราะรายได้วันนี้ยังมาจากโรงงานชิป SkyWater และสัญญาควอนตัมภาครัฐมากกว่า AI Data Center อย่างไรก็ตาม คะแนนด้านตำแหน่งในตลาดและอำนาจต่อรอง/คอขวดดูต่ำเกินไป IonQ เป็นรายเดียวที่ได้รับคัดเลือกทั้งโครงการระดับชาติของสหรัฐฯ (DARPA) และอังกฤษ (ProQure) กำลังการผลิต Superion 256 ปี 2027 ถูกจองเต็มแล้ว และการมีโรงงาน SkyWater ช่วยคุมห่วงโซ่อุปทานได้ดีขึ้น จึงควรปรับสองด้านนี้ขึ้น",
+               "opportunity":  "ทางเลือกระยะยาว (optionality) ของ IonQ ยังน่าสนใจมาก การเป็นเจ้าของโรงหล่อชิปสหรัฐฯ ที่ได้รับการรับรองอย่าง SkyWater ช่วยให้บริษัทควบคุมการผลิตเวเฟอร์และการประกอบระดับกลาโหมได้เอง เร่งรอบการผลิตชิป 256 คิวบิต และสร้างรายได้จากลูกค้ารายอื่นควบคู่กัน เมื่อรวมกับ Backlog USD 1.2 พันล้าน เงินสดราว USD 3.7 พันล้าน และการรับรองจากทั้ง DARPA และ UK ProQure ทำให้มีสายป่านยาวกว่าคู่แข่งหลายราย หากราคากลับไปยืนเหนือ EMA 50 (USD 31.58) และ EMA 100 (USD 34.55) พร้อมวอลุ่มที่หนาแน่น จะช่วยยืนยันสัญญาณการฟื้นตัวทางเทคนิคได้ดีขึ้น",
+               "opportunityCheck":  "คะแนนย่อยบนหน้าเพจสะท้อนภาพรวมได้ถูกต้องในแง่ที่ว่าสัดส่วนรายได้จาก AI ในปัจจุบันยังต่ำมาก เพราะรายได้หลักมาจากภาครัฐ กลาโหม งานวิจัย และโรงหล่อชิปเฉพาะทาง มากกว่างบลงทุน AI Data Center ขณะที่ศักยภาพระยะยาวสูง อย่างไรก็ตาม คะแนนด้านตำแหน่งในตลาดและอำนาจคอขวด/การตั้งราคาดูต่ำเกินไปหลังปิดดีลซื้อ SkyWater เมื่อ 31 ก.ค. 2026 ซึ่งผสานโรงหล่อระดับ DMEA Category 1A ของสหรัฐฯ เข้ามาในมือ พร้อม Backlog ระดับ USD 1.2 พันล้าน และการรับรองจากทั้ง DARPA และ UK ProQure จึงควรทบทวนปรับเพิ่มสองหัวข้อนี้",
                "pros":  [
-                            "Backlog เติบโตกว่าเท่าตัว YoY แตะ $1.2 พันล้าน และกำลังการผลิตเครื่อง Superion 256-qubit สำหรับปี 2027 ถูกจองเต็มแล้ว",
-                            "รายได้ไตรมาส 3/2026 พุ่ง 336% YoY สู่ $173.8 ล้าน ทำให้บริษัทปรับเพิ่มเป้ารายได้ทั้งปี 2026 เป็น $505–$515 ล้าน",
-                            "คว้าสัญญาโครงการ ProQure ของอังกฤษมูลค่า £12.9 ล้าน (5 ธ.ค.) และดีล Notch Compute (7 ธ.ค.) ต่อยอดจากการผ่าน DARPA Stage C และดีล NVIDIA",
-                            "ฐานะการเงินแข็งแกร่งด้วยเงินสดและเงินลงทุน pro-forma $3.7 พันล้าน รองรับการลงทุน R\u0026D และขยายธุรกิจได้หลายปี"
+                            "รายได้ Q3 2026 ทำสถิติใหม่ที่ USD 173.8 ล้าน (+336% YoY) พร้อมปรับเพิ่มเป้ารายได้ทั้งปี 2026 เป็น USD 505–515 ล้าน",
+                            "Backlog พุ่งแตะ USD 1.2 พันล้าน และมีเงินสดเสมือนราว USD 3.7 พันล้าน ช่วยรองรับการขยายธุรกิจได้อีกหลายปีโดยไม่กดดันการระดมทุนระยะใกล้",
+                            "เดือนธันวาคม 2026 คว้าดีลสำคัญทั้งโครงการ ProQure อังกฤษ (GBP 12.9 ล้าน), Notch Compute, Honeywell Aerospace และความร่วมมือในอินเดีย",
+                            "การรวมโรงหล่อ SkyWater (ปิดดีล 31 ก.ค. 2026) ช่วยลดระยะเวลาผลิตชิปควอนตัมและกระจายแหล่งรายได้ให้กว้างขึ้น",
+                            "โมเมนตัมระยะสั้น (MACD เหนือ signal และฮิสโตแกรมเป็นบวก) ยังประคองตัวได้แม้ราคาปรับฐานลงมา"
                         ],
                "risks":  [
-                             "อัตราการเผาเงินสดจากการดำเนินงานยังสูง (Adjusted EBITDA ไตรมาส 3/2026 ขาดทุน $133.6 ล้าน) ซึ่งอาจกดดันมูลค่าหุ้นหากการใช้งานเชิงพาณิชย์ล่าช้า",
-                             "การควบรวมกิจการใหญ่พร้อมกันทั้ง SkyWater และ Elisity มีความเสี่ยงด้านการบริหารจัดการและกดดันอัตรากำไร",
-                             "การออกหุ้นเพิ่มทุนและดีลซื้อกิจการแบบแลกหุ้นส่งผลให้เกิด Dilution ต่อผู้ถือหุ้นเดิมอย่างต่อเนื่อง",
-                             "เทคโนโลยีควอนตัมคู่แข่ง (เช่น superconducting, neutral-atom หรือ photonic) จากคู่แข่งทุนหนาอาจลดความได้เปรียบของ trapped-ion"
+                             "ความเสี่ยงด้านการดำเนินงานและอัตรากำไรจากการผสานธุรกิจโรงหล่อ SkyWater เข้ากับธุรกิจระบบควอนตัม",
+                             "ความเสี่ยงด้านกฎระเบียบจากข้อกำหนดใบอนุญาตส่งออกทั่วโลกของ BIS สหรัฐฯ เมื่อ ธ.ค. 2026 และกฎหมายส่งออกชิปที่เข้มงวดขึ้น",
+                             "ความอ่อนไหวต่อแรงขายหุ้นเดิม (overhang) และความผันผวนของมูลค่าทางบัญชีจาก warrant ดังเห็นจากเอกสาร Form 424B7 เมื่อ 22 ธ.ค.",
+                             "ความเสี่ยงด้านระยะเวลาเชิงพาณิชย์ หากเทคโนโลยีควอนตัมแบบทนต่อความผิดพลาด (fault-tolerant) เกิดช้ากว่าที่มูลค่าหุ้นคาดหวัง"
                          ],
-               "summary":  "IonQ (NYSE:IONQ) ปิดที่ $30.02 เมื่อ 10 ธ.ค. 2026 ลดลง 6.68% ในวันเดียว หลังย่อตัวจากแรงพุ่งต้นเดือนธันวาคมที่ได้รับแรงหนุนจากคำเตือนด้านการเข้ารหัสยุคควอนตัมของสหรัฐฯ และข่าวดีลต่อเนื่อง ภาพธุรกิจเชิงพาณิชย์เร่งตัวชัด รายได้ไตรมาส 3/2026 แตะ $173.8 ล้าน เป้ารายได้ทั้งปีถูกปรับขึ้นเป็น $505–$515 ล้าน พร้อมดีล UK ProQure (£12.9 ล้าน), Notch Compute และ Honeywell Aerospace ในเดือน ธ.ค. อย่างไรก็ดี ผลขาดทุน Adjusted EBITDA (-$133.6 ล้าน) ความเสี่ยงจากการควบรวมกิจการ และแนวโน้มเทคนิคหลักที่ยังเป็นขาลง ทำให้ภาพรวมระยะสั้นยังก้ำกึ่ง",
-               "technical":  "ที่ราคาปิด $30.02 วันที่ 10 ธ.ค. 2026 ภาพเทคนิคของ IONQ ออกมาก้ำกึ่งระหว่างแนวโน้มหลักขาลงกับโมเมนตัมระยะสั้นที่เริ่มฟื้นตัว ราคาหุ้นยังอยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่ EMA (เส้นค่าเฉลี่ยที่ให้น้ำหนักราคาล่าสุด) ทั้ง 3 เส้น ได้แก่ EMA 50 ($31.39), EMA 100 ($35.14) และ EMA 200 ($38.73) ซึ่งเรียงตัวแบบขาลง หลังดีดขึ้นแตะ $32.76 ระหว่างวันแล้วถอยลง 6.68% มาปิดใกล้จุดต่ำสุดของวัน ($30.00) ทำให้ $31.39 เป็นแนวต้านแรก ถัดไปคือ $34.90–$35.14 และ $38.73 อย่างไรก็ตาม สัญญาณระยะสั้นเริ่มดีขึ้น โดย MACD 12/26/9 (ตัววัดโมเมนตัมแนวโน้ม) อยู่ที่ +0.13 สูงกว่าเส้นสัญญาณ -0.80 (histogram +0.93) และ RSI 14 (มาตรวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป) เป็นกลางที่ 51.21 ในกรอบความผันผวน Bollinger Bands (20/2) ราคายังยืนเหนือเส้นกลาง $27.26 ซึ่งเป็นแนวรับแรก (ถัดไปคือจุดต่ำสุดรอบ 52 สัปดาห์ $20.28 และกรอบล่าง $19.62) แต่ยังอยู่ในโซนล่างของกรอบ 52 สัปดาห์ ($20.28–$73.65) โดยปริมาณซื้อขาย 25.55 ล้านหุ้นต่ำกว่าค่าเฉลี่ย 20 วัน (31.02 ล้านหุ้น) สะท้อนแรงขายย่อตัวที่ไม่ใช่การเทขายตื่นตระหนก"
+               "summary":  "ปลายเดือนธันวาคม 2026 หุ้น IonQ เผชิญแรงดึงดูดสองด้านระหว่างพื้นฐานที่แข็งแกร่งขึ้นกับปัจจัยกดดันด้านกฎระเบียบและอุปทานหุ้น หลังประกาศรายได้ Q3 2026 สูงเป็นประวัติการณ์ USD 173.8 ล้าน (+336% YoY) และปรับเพิ่มเป้าทั้งปีเป็น USD 505–515 ล้าน เดือนธันวาคมยังมีดีลสำคัญทั้งโครงการ ProQure อังกฤษ (GBP 12.9 ล้าน), Notch Compute และ Honeywell Aerospace อย่างไรก็ตาม ราคาร่วงจาก USD 36.23 เมื่อ 21 ธ.ค. เหลือ USD 31.02 เมื่อ 24 ธ.ค. หลังยื่นขายหุ้นเดิม 3.45 ล้านหุ้น (22 ธ.ค.) และกฎควบคุมส่งออกควอนตัมของสหรัฐฯ (15 ธ.ค.)",
+               "technical":  "ณ วันที่ 24 ธ.ค. 2026 หุ้น IonQ ปิดที่ USD 31.02 (-0.61%) โดยมีประวัติการซื้อขาย 501 วันทำการ แนวโน้มหลักยังคงเป็นขาลง เพราะราคาอยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โพเนนเชียล (EMA — เส้นบอกแนวโน้มที่ให้น้ำหนักราคาล่าสุดมากกว่า) ทั้งสามเส้น และเรียงตัวแบบขาลง คือ EMA 50 ที่ USD 31.58, EMA 100 ที่ USD 34.55 และ EMA 200 ที่ USD 37.99 อย่างไรก็ตาม โมเมนตัมระยะสั้นเริ่มทรงตัวได้ โดย MACD (ตัวชี้วัดโมเมนตัมที่เปรียบเทียบเส้นค่าเฉลี่ยเร็วและช้า) อยู่ที่ 0.90 เหนือเส้น signal ที่ 0.64 ทำให้ฮิสโตแกรมเป็นบวกที่ 0.26 ขณะที่ RSI 14 (มาตรวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป เกิน 70 คือซื้อมากเกินไป) อยู่ในโซนกลางพอดีที่ 50.46 ในกรอบ Bollinger Bands 20/2 (กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่เหนือเส้นกลางเล็กน้อย (USD 30.80) ห่างจากกรอบบน (USD 36.61) และกรอบล่าง (USD 24.99) เทียบกับกรอบ 52 สัปดาห์ ราคาอยู่สูงกว่าจุดต่ำสุด (USD 20.28) ราว 20% แต่ต่ำกว่าจุดสูงสุด (USD 73.65) ถึง 57.9% ปริมาณซื้อขาย 11.2 ล้านหุ้นต่ำกว่าค่าเฉลี่ย 20 วัน (31.2 ล้านหุ้น) ถึง 64% สะท้อนบรรยากาศเบาบางช่วงวันหยุด แนวรับสำคัญอยู่ที่ USD 30.80 และ USD 24.99 ส่วนแนวต้านอยู่ที่ USD 31.58, USD 34.55 และ USD 36.61"
            },
     "sources":  [
                     {
                         "date":  "2026-11-05",
-                        "publisher":  "U.S. SEC EDGAR",
-                        "title":  "IonQ, Inc. (CIK 0001824920) Form 10-Q (Q3 2026) and Form 10-K (FY2025)",
-                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0001824920"
-                    },
-                    {
-                        "date":  "2026-11-05",
-                        "publisher":  "IonQ",
+                        "publisher":  "IonQ Investor Relations",
                         "title":  "IonQ Announces Record 3Q26 Revenues and Raises FY2026 Guidance to $505 - $515 Million as Backlog Grows to $1.2 Billion",
-                        "url":  "https://ionq.com/news/ionq-announces-record-3q26-revenues-and-raises-fy2026-guidance-to-505—515-million-as-backlog-grows-to-1-2-billion"
+                        "url":  "https://investors.ionq.com/news/news-details/2026/IonQ-Announces-Record-3Q26-Revenues-and-Raises-FY2026-Guidance-to-505---515-Million-as-Backlog-Grows-to-1.2-Billion/default.aspx"
                     },
                     {
-                        "date":  "2026-11-04",
+                        "date":  "2026-12-16",
                         "publisher":  "IonQ Investor Relations",
-                        "title":  "IonQ Completes Acquisition of Elisity, Extending Quantum Security for Enterprises and Government",
-                        "url":  "https://investors.ionq.com/news/news-details/2026/IonQ-Completes-Acquisition-of-Elisity-Extending-Quantum-Security-for-Enterprises-and-Government/default.aspx"
+                        "title":  "IonQ Investor Newsroom (December 2026 Releases: ProQure, Notch Compute, Honeywell Aerospace, C-DAC, IISc)",
+                        "url":  "https://investors.ionq.com/news"
                     },
                     {
-                        "date":  "2026-12-03",
-                        "publisher":  "IonQ Investor Relations",
-                        "title":  "IonQ and C-DAC Sign Memorandum of Understanding to Advance Quantum Technologies in India",
-                        "url":  "https://investors.ionq.com/news/news-details/2026/IonQ-and-C-DAC-Sign-Memorandum-of-Understanding-to-Advance-Quantum-Technologies-in-India/default.aspx"
+                        "date":  "2026-12-15",
+                        "publisher":  "Federal Register / BIS",
+                        "title":  "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+                        "url":  "https://www.federalregister.gov/d/2026-25447"
                     },
                     {
-                        "date":  "2026-12-05",
-                        "publisher":  "IonQ Investor Relations",
-                        "title":  "IonQ Selected for UK\u0027s ProQure National Quantum Computing Program",
-                        "url":  "https://investors.ionq.com/news/news-details/2026/IonQ-Selected-for-UKs-ProQure-National-Quantum-Computing-Program-Becomes-Only-Company-with-Validation-from-Multiple-UK-and-U.S.-National-Quantum-Programs/default.aspx"
+                        "date":  "2026-12-22",
+                        "publisher":  "U.S. SEC EDGAR",
+                        "title":  "IonQ Form 424B7 Prospectus Supplement (3,450,179 Shares Secondary Resale)",
+                        "url":  "https://www.sec.gov/Archives/edgar/data/1824920/000119312526506084/ionq-20261222.htm"
                     },
                     {
-                        "date":  "2026-12-07",
-                        "publisher":  "IonQ",
-                        "title":  "IonQ and Notch Compute Sign a Multi-Year, Multi-Product Agreement to Bring Quantum Computing, Networking, and Sensing to Utah",
-                        "url":  "https://ionq.com/news/ionq-and-notch-compute-sign-a-multi-year-multi-product-agreement-to-bring-quantum-computing-networking-and-sensing-to-utah"
-                    },
-                    {
-                        "date":  "2026-12-09",
-                        "publisher":  "IonQ",
-                        "title":  "IonQ and Honeywell Aerospace expand partnership to advance next-generation quantum navigation for national security",
-                        "url":  "https://ionq.com/news/ionq-and-honeywell-aerospace-expand-partnership-to-advance-next-generation-quantum-navigation-for-national-security"
+                        "date":  "2026-12-24",
+                        "publisher":  "StockAnalysis",
+                        "title":  "IonQ (IONQ) Analyst Forecast \u0026 Price Targets",
+                        "url":  "https://stockanalysis.com/stocks/ionq/forecast/"
                     }
                 ],
     "revenueMix":  {
@@ -764,17 +760,17 @@
                        "segments":  [
                                         {
                                             "ai":  "none",
-                                            "name":  "IonQ Platform (Quantum Computing, Networking \u0026 Security)",
-                                            "name_th":  "แพลตฟอร์ม IonQ (ควอนตัมคอมพิวติ้ง เครือข่าย และความปลอดภัย)",
+                                            "name":  "IonQ Platform (quantum computing, networking \u0026 sensing)",
+                                            "name_th":  "แพลตฟอร์ม IonQ (ควอนตัมคอมพิวติง เครือข่าย และเซนเซอร์)",
                                             "pct":  78
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "SkyWater Foundry Services",
-                                            "name_th":  "ธุรกิจโรงงานผลิตชิป SkyWater Foundry",
+                                            "name_th":  "บริการโรงหล่อชิป SkyWater",
                                             "pct":  22
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/edgar/browse/?CIK=0001824920"
+                       "source":  "https://investors.ionq.com/news/news-details/2026/IonQ-Announces-Record-3Q26-Revenues-and-Raises-FY2026-Guidance-to-505---515-Million-as-Backlog-Grows-to-1.2-Billion/default.aspx"
                    }
 }

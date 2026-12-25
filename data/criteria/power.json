@@ -1,0 +1,149 @@
+{
+    "sector":  "power",
+    "name":  "Power \u0026 electrical",
+    "industries":  "Damodaran US (Jan 2026) blend: Electrical Equipment (ETN, GEV, HUBB, NVT, VRT, BE, FPS, GNRC), Machinery (CAT, CMI, BWXT), Building Materials (CARR, JCI, TT, MOD), Engineering/Construction (EME, FIX, PWR), Power / Utility (General) (NEE, CEG, VST, NRG, TLN; also OKLO, SMR), Metals \u0026 Mining (FCX, CCJ)",
+    "provider":  "claude",
+    "model":  "claude-opus-5-5",
+    "account":  "Claude",
+    "generatedAt":  "2026-12-15T14:14:20Z",
+    "durationSec":  109,
+    "costUsd":  0.3495397,
+    "metrics":  {
+                    "g_rev":  {
+                                  "lo":  0.05,
+                                  "hi":  0.15,
+                                  "anchor":  "Revenue CAGR, last 5 yrs (Jan 2026): Electrical Equipment 19.2%, Machinery 10.4%, Power 6.7%, Engineering/Construction 11.7%, Metals \u0026 Mining 8.7%, Building Materials 4.1%; blend ≈10%",
+                                  "method":  "from-average",
+                                  "why_en":  "A blended 5-year revenue CAGR of about 10% across the sector\u0027s Damodaran groups gives cut-offs of A − 5 points = 5% and A + 5 points = 15%.",
+                                  "why_th":  "อัตราเติบโตรายได้เฉลี่ยทบต้น 5 ปีของกลุ่มอุตสาหกรรมตาม Damodaran ที่ผสมกันอยู่ที่ราว 10% จึงได้เกณฑ์ A − 5 จุด = 5% และ A + 5 จุด = 15%",
+                                  "sources":  [
+                                                  {
+                                                      "title":  "Historical Growth Rates in Earnings and Revenues by Industry (US)",
+                                                      "publisher":  "Aswath Damodaran, NYU Stern",
+                                                      "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histgr.html",
+                                                      "date":  "January 2026"
+                                                  }
+                                              ]
+                              },
+                    "g_gp":  {
+                                 "lo":  0.05,
+                                 "hi":  0.15,
+                                 "anchor":  "No gross-profit growth series is published; proxy = revenue CAGR, last 5 yrs (Jan 2026), blend ≈10% (Electrical Equipment 19.2%, Machinery 10.4%, Power 6.7%, E\u0026C 11.7%, Mining 8.7%, Building Materials 4.1%)",
+                                 "method":  "from-average",
+                                 "why_en":  "No source publishes gross-profit growth by industry, so the blended ~10% revenue CAGR stands in for it (assuming roughly stable gross margins), giving 10% ± 5 points.",
+                                 "why_th":  "ไม่มีแหล่งข้อมูลใดเผยแพร่อัตราเติบโตของกำไรขั้นต้นรายอุตสาหกรรม จึงใช้อัตราเติบโตรายได้เฉลี่ยทบต้นแบบผสมราว 10% แทน (โดยสมมติว่าอัตรากำไรขั้นต้นค่อนข้างคงที่) และได้เกณฑ์ 10% ± 5 จุด",
+                                 "sources":  [
+                                                 {
+                                                     "title":  "Historical Growth Rates in Earnings and Revenues by Industry (US)",
+                                                     "publisher":  "Aswath Damodaran, NYU Stern",
+                                                     "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histgr.html",
+                                                     "date":  "January 2026"
+                                                 }
+                                             ]
+                             },
+                    "q_gpa":  {
+                                  "lo":  0.15,
+                                  "hi":  0.4,
+                                  "anchor":  "Novy-Marx (2013) GP/A as the quality measure; cross-check from Damodaran Jan 2026: gross margin × sales/invested capital = Electrical Equipment 0.65, Machinery 0.73, E\u0026C 0.67, Building Materials 0.64, Mining 0.41, Power 0.16. Total assets exceed invested capital, so the blended GP/A is ≈0.3",
+                                  "method":  "academic",
+                                  "why_en":  "GP/A is Novy-Marx\u0027s profitability measure, and the sector level of about 0.3 is an estimate from Damodaran\u0027s gross margin × sales-to-capital, so lo 0.15 and hi 0.40 bracket it (the paper\u0027s quintile table could not be opened to confirm exact breakpoints).",
+                                  "why_th":  "GP/A คือตัวชี้วัดความสามารถทำกำไรของ Novy-Marx ส่วนระดับของภาคราว 0.3 ประมาณจากอัตรากำไรขั้นต้น × ยอดขายต่อเงินลงทุนของ Damodaran จึงตั้ง lo 0.15 และ hi 0.40 ครอบไว้ (เปิดตารางควินไทล์ในงานวิจัยเพื่อยืนยันจุดแบ่งที่แน่นอนไม่ได้)",
+                                  "sources":  [
+                                                  {
+                                                      "title":  "The other side of value: The gross profitability premium (Journal of Financial Economics 108(1), 1–28)",
+                                                      "publisher":  "Robert Novy-Marx / Journal of Financial Economics",
+                                                      "url":  "https://www.nber.org/papers/w15940",
+                                                      "date":  "2013"
+                                                  },
+                                                  {
+                                                      "title":  "Margins by Sector (US)",
+                                                      "publisher":  "Aswath Damodaran, NYU Stern",
+                                                      "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html",
+                                                      "date":  "January 2026"
+                                                  },
+                                                  {
+                                                      "title":  "Capital Expenditures by Sector (US)",
+                                                      "publisher":  "Aswath Damodaran, NYU Stern",
+                                                      "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/capex.html",
+                                                      "date":  "January 2026"
+                                                  }
+                                              ]
+                              },
+                    "q_om":  {
+                                 "lo":  0.07,
+                                 "hi":  0.21,
+                                 "anchor":  "Pre-tax operating margin (Jan 2026): Electrical Equipment 9.5% (112 firms), Machinery 15.9% (105), Power 21.5% (46), E\u0026C 6.5% (48), Metals \u0026 Mining 23.9% (73), Building Materials 12.6% (41); blend ≈14%",
+                                 "method":  "from-average",
+                                 "why_en":  "A blended operating margin of about 14% gives 0.5 × A ≈ 7% and 1.5 × A ≈ 21%.",
+                                 "why_th":  "อัตรากำไรจากการดำเนินงานแบบผสมราว 14% ให้เกณฑ์ 0.5 × A ≈ 7% และ 1.5 × A ≈ 21%",
+                                 "sources":  [
+                                                 {
+                                                     "title":  "Margins by Sector (US)",
+                                                     "publisher":  "Aswath Damodaran, NYU Stern",
+                                                     "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html",
+                                                     "date":  "January 2026"
+                                                 }
+                                             ]
+                             },
+                    "q_fcfm":  {
+                                   "lo":  0.03,
+                                   "hi":  0.09,
+                                   "anchor":  "After-tax operating margin minus net capex/sales (Jan 2026): Electrical Equipment 9.1−3.1=6.0%, Machinery 13.7−4.1=9.6%, Building Materials 10.4−2.8=7.6%, E\u0026C 5.6−4.9=0.7%, Mining 23.3−4.6=18.6%, Power 18.7−24.4=−5.6%; blend ≈6%",
+                                   "method":  "from-average",
+                                   "why_en":  "Damodaran does not publish an FCF margin, so it is estimated as after-tax operating margin minus net capex/sales (a blend of about 6%), giving 0.5 × A = 3% and 1.5 × A = 9%.",
+                                   "why_th":  "Damodaran ไม่ได้เผยแพร่อัตรากระแสเงินสดอิสระ จึงประมาณจากอัตรากำไรจากการดำเนินงานหลังภาษีลบรายจ่ายลงทุนสุทธิต่อยอดขาย (ค่าผสมราว 6%) และได้เกณฑ์ 0.5 × A = 3% และ 1.5 × A = 9%",
+                                   "sources":  [
+                                                   {
+                                                       "title":  "Margins by Sector (US)",
+                                                       "publisher":  "Aswath Damodaran, NYU Stern",
+                                                       "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html",
+                                                       "date":  "January 2026"
+                                                   },
+                                                   {
+                                                       "title":  "Capital Expenditures by Sector (US)",
+                                                       "publisher":  "Aswath Damodaran, NYU Stern",
+                                                       "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/capex.html",
+                                                       "date":  "January 2026"
+                                                   }
+                                               ]
+                               },
+                    "q_roa":  {
+                                  "lo":  0.03,
+                                  "hi":  0.09,
+                                  "anchor":  "ROE (Jan 2026): Machinery 16.4%, Power 12.4%, Utility 10.4%, E\u0026C 26.1%, Mining 17.8%, Building Materials 16.0%, Electrical Equipment 1.5%; ROE ÷ (1 + book D/E) gives ≈8% blended, which is an upper bound, so ROA ≈6%",
+                                  "method":  "from-average",
+                                  "why_en":  "ROA is not published, so it is estimated from Damodaran\u0027s ROE and book D/E at about 6% for the sector, giving 0.5 × A = 3% and 1.5 × A = 9%.",
+                                  "why_th":  "ไม่มีการเผยแพร่ ROA โดยตรง จึงประมาณจาก ROE และ D/E ตามบัญชีของ Damodaran ได้ราว 6% สำหรับภาคนี้ และได้เกณฑ์ 0.5 × A = 3% และ 1.5 × A = 9%",
+                                  "sources":  [
+                                                  {
+                                                      "title":  "Return on Equity by Sector (US)",
+                                                      "publisher":  "Aswath Damodaran, NYU Stern",
+                                                      "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html",
+                                                      "date":  "January 2026"
+                                                  },
+                                                  {
+                                                      "title":  "Debt Fundamentals by Sector (US)",
+                                                      "publisher":  "Aswath Damodaran, NYU Stern",
+                                                      "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html",
+                                                      "date":  "January 2026"
+                                                  }
+                                              ]
+                              },
+                    "q_de":  {
+                                 "lo":  0.5,
+                                 "hi":  1.4,
+                                 "anchor":  "Book D/E derived from book debt/capital (Jan 2026): Electrical Equipment 0.76×, Machinery 0.65×, Power 1.68×, Utility 1.37×, E\u0026C 0.78×, Mining 0.44×, Building Materials 0.87×; blend ≈0.9×",
+                                 "method":  "from-average",
+                                 "why_en":  "A blended book D/E of about 0.9× gives 0.5 × A ≈ 0.5× and 1.5 × A ≈ 1.4×, so regulated utilities and IPPs will usually sit near or above hi.",
+                                 "why_th":  "D/E ตามบัญชีแบบผสมราว 0.9 เท่า ให้เกณฑ์ 0.5 × A ≈ 0.5 เท่า และ 1.5 × A ≈ 1.4 เท่า ดังนั้นสาธารณูปโภคที่อยู่ภายใต้การกำกับและผู้ผลิตไฟฟ้าอิสระมักอยู่ใกล้หรือสูงกว่า hi",
+                                 "sources":  [
+                                                 {
+                                                     "title":  "Debt Fundamentals by Sector (US)",
+                                                     "publisher":  "Aswath Damodaran, NYU Stern",
+                                                     "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html",
+                                                     "date":  "January 2026"
+                                                 }
+                                             ]
+                             }
+                }
+}

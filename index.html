@@ -491,6 +491,18 @@ table.peer tr.me td{background:var(--accent-soft);font-weight:600}
 table.peer tr.med td{font-weight:650;border-top:2px solid var(--border);color:var(--muted)}
 table.peer .bt{color:var(--pass)} table.peer .wr{color:var(--fail)}
 table.peer .tk{font-size:11.5px;padding:1px 6px}
+#peerBox table.peer td:first-child,#peerBox table.peer th:first-child{position:sticky;left:0;z-index:1;background:var(--surface)}
+#peerBox table.peer tr.me td:first-child{background:linear-gradient(var(--accent-soft),var(--accent-soft)),var(--surface)}
+table.peer .pcell{display:inline-flex;align-items:center;gap:6px;vertical-align:middle}
+table.peer .pv{display:inline-block;min-width:52px;line-height:1.25}
+table.peer .pv em{display:block;font-style:normal;font-size:10.5px;font-weight:500;color:var(--muted)}
+.bd{display:inline-block;padding:1px 6px;border-radius:5px;font-style:normal;font-weight:650}
+.bd.b0{background:var(--fail-soft);color:var(--fail)} .bd.b1{background:var(--warn-soft);color:var(--warn)} .bd.b2{background:var(--pass-soft);color:var(--pass)}
+.critfoot{margin-top:10px;padding-top:10px;border-top:1px solid var(--border)}
+.critfoot p{margin:0 0 6px;color:var(--muted)} .critfoot p b{color:var(--text)}
+ol.crit{margin:0 0 8px;padding-left:18px;font-size:11.5px;color:var(--text)}
+ol.crit li{margin:0 0 6px} ol.crit li > div{color:var(--muted);margin-top:2px;line-height:1.4}
+ol.crit .bd{font-weight:600;padding:0 5px;margin-left:4px;font-size:11px}
 .dgo{display:flex;gap:8px;flex-wrap:wrap}
 
 /* news */
@@ -601,6 +613,8 @@ html[lang="th"] .help-b h4{letter-spacing:0}
 .trow{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0}
 .trow > span{min-width:96px;font-size:13px;color:var(--muted)}
 .trow select,.trow input{flex:1;min-width:120px}
+.trow.pick{margin:4px 0} .trow.pick label{display:flex;gap:6px;align-items:center;min-width:150px;font-size:13px;cursor:pointer}
+.trow.pick input[type=checkbox]{flex:none;min-width:0} .trow.pick select{min-width:170px} .trow.pick.off select{opacity:.55} .trow.pick .pst{flex-basis:100%;min-width:0;padding-left:22px;font-size:12px}
 .uprev{margin:14px 0 10px;font-size:13.5px;background:var(--surface-2);border-radius:8px;padding:9px 12px}
 #side .chip{font-family:inherit}
 @media (max-width:560px){
@@ -789,6 +803,7 @@ html[lang="th"] .help-b h4{letter-spacing:0}
 <script src="glossary.js"></script>
 <script src="judgments.js"></script>
 <script src="profiles.js"></script>
+<script src="criteria.js"></script>
 
 <script>
 /* =====================================================================
@@ -1809,19 +1824,38 @@ const SERIES = {
    w = points (each pillar sums to 100). calc: cagr = log-linear growth %/yr · ofrev = slope ÷ average revenue (pp/yr)
    · ratio = slope (pp/yr) + average · stab = standard deviation. hi:0 = lower is better. */
 const SUB = [
-  {k:'g_rev', p:'growth', w:35, s:'rev', calc:'cagr', f:'usd', sf:'pctyr', n:'Revenue trend', th:'แนวโน้มรายได้'},
-  {k:'g_gp', p:'growth', w:25, s:'gp', calc:'cagr', f:'usd', sf:'pctyr', n:'Gross-profit trend', th:'แนวโน้มกำไรขั้นต้น'},
+  {k:'g_rev', p:'growth', w:35, s:'rev', calc:'cagr', f:'usd', sf:'pctyr', band:[0.05, 0.15], n:'Revenue trend', th:'แนวโน้มรายได้'},
+  {k:'g_gp', p:'growth', w:25, s:'gp', calc:'cagr', f:'usd', sf:'pctyr', band:[0.05, 0.15], n:'Gross-profit trend', th:'แนวโน้มกำไรขั้นต้น'},
   {k:'g_oi', p:'growth', w:20, s:'oi', calc:'ofrev', f:'usd', sf:'ppyr', n:'Operating-income trend', th:'แนวโน้มกำไรจากการดำเนินงาน'},
   {k:'g_fcf', p:'growth', w:20, s:'fcf', calc:'ofrev', f:'usd', sf:'ppyr', n:'Free-cash-flow trend', th:'แนวโน้มกระแสเงินสดอิสระ'},
-  {k:'q_gpa', p:'quality', w:20, s:'gpa', calc:'ratio', f:'pct', sf:'ppyr', n:'Gross profit / assets', th:'กำไรขั้นต้น / สินทรัพย์'},
-  {k:'q_om', p:'quality', w:15, s:'om', calc:'ratio', f:'pct', sf:'ppyr', n:'Operating margin', th:'อัตรากำไรจากการดำเนินงาน'},
-  {k:'q_fcfm', p:'quality', w:15, s:'fcfm', calc:'ratio', f:'pct', sf:'ppyr', n:'FCF margin', th:'อัตรากระแสเงินสดอิสระ'},
-  {k:'q_roa', p:'quality', w:10, s:'roa', calc:'ratio', f:'pct', sf:'ppyr', n:'Return on assets', th:'ผลตอบแทนต่อสินทรัพย์ (ROA)'},
-  {k:'q_de', p:'quality', w:15, s:'de', calc:'ratio', f:'x', sf:'xyr', hi:0, n:'Debt / equity', th:'หนี้ต่อทุน'},
-  {k:'q_netcash', p:'quality', w:10, s:'netcash', calc:'ratio', f:'pct', sf:'ppyr', n:'Net cash / market cap', th:'เงินสดสุทธิ / มูลค่าตลาด'},
+  {k:'q_gpa', p:'quality', w:20, s:'gpa', calc:'ratio', f:'pct', sf:'ppyr', band:[0.15, 0.40], n:'Gross profit / assets', th:'กำไรขั้นต้น / สินทรัพย์'},
+  {k:'q_om', p:'quality', w:15, s:'om', calc:'ratio', f:'pct', sf:'ppyr', band:[0.10, 0.25], n:'Operating margin', th:'อัตรากำไรจากการดำเนินงาน'},
+  {k:'q_fcfm', p:'quality', w:15, s:'fcfm', calc:'ratio', f:'pct', sf:'ppyr', band:[0, 0.20], n:'FCF margin', th:'อัตรากระแสเงินสดอิสระ'},
+  {k:'q_roa', p:'quality', w:10, s:'roa', calc:'ratio', f:'pct', sf:'ppyr', band:[0.05, 0.15], n:'Return on assets', th:'ผลตอบแทนต่อสินทรัพย์ (ROA)'},
+  {k:'q_de', p:'quality', w:15, s:'de', calc:'ratio', f:'x', sf:'xyr', hi:0, band:[0.5, 1.5], n:'Debt / equity', th:'หนี้ต่อทุน'},
+  {k:'q_netcash', p:'quality', w:10, s:'netcash', calc:'ratio', f:'pct', sf:'ppyr', band:[0, 0.10], n:'Net cash / market cap', th:'เงินสดสุทธิ / มูลค่าตลาด'},
   {k:'q_stab', p:'quality', w:15, s:'om', calc:'stab', mode:'level', f:'pct', hi:0, n:'Earnings stability', th:'ความสม่ำเสมอของกำไร'}
 ];
 const SUBK = Object.fromEntries(SUB.map(m => [m.k, m]));
+/* Fixed rule-of-thumb bands (band:[lo, hi]) so a value reads on its own: 0 = weak, 1 = middle, 2 = strong.
+   Below lo = weak, lo..hi = middle, above hi = strong; reversed when lower is better (hi:0, e.g. debt / equity). */
+/* Per-sector bands: what counts as weak / normal / strong differs by business model (utilities carry debt,
+   equipment makers earn high margins, GPU clouds are early and capital-heavy). Missing entries fall back to m.band. */
+const SECTOR_BANDS = {
+  power:{g_rev:[0.04, 0.12], g_gp:[0.04, 0.12], q_gpa:[0.10, 0.25], q_om:[0.08, 0.18], q_fcfm:[0.03, 0.12], q_roa:[0.03, 0.08], q_de:[0.7, 1.5], q_netcash:[-0.20, 0]},
+  semi:{g_rev:[0.05, 0.20], g_gp:[0.05, 0.20], q_gpa:[0.15, 0.40], q_om:[0.10, 0.30], q_fcfm:[0.05, 0.25], q_roa:[0.05, 0.15], q_de:[0.3, 1.0], q_netcash:[-0.05, 0.05]},
+  equip:{g_rev:[0.05, 0.12], g_gp:[0.05, 0.12], q_gpa:[0.20, 0.40], q_om:[0.15, 0.30], q_fcfm:[0.10, 0.25], q_roa:[0.08, 0.20], q_de:[0.3, 0.8], q_netcash:[-0.05, 0.05]},
+  net:{g_rev:[0.07, 0.20], g_gp:[0.07, 0.20], q_gpa:[0.15, 0.30], q_om:[0.08, 0.20], q_fcfm:[0.03, 0.15], q_roa:[0.04, 0.12], q_de:[0.4, 1.0], q_netcash:[-0.05, 0.05]},
+  gpu:{g_rev:[0.15, 0.50], g_gp:[0.15, 0.50], q_gpa:[0.03, 0.08], q_om:[0, 0.20], q_fcfm:[-0.25, 0.05], q_roa:[0, 0.04], q_de:[1.5, 4.0], q_netcash:[-1.0, -0.3]},
+  soft:{g_rev:[0.10, 0.25], g_gp:[0.10, 0.25], q_gpa:[0.20, 0.45], q_om:[0.05, 0.25], q_fcfm:[0.10, 0.25], q_roa:[0.03, 0.12], q_de:[0.3, 1.0], q_netcash:[-0.05, 0.05]},
+  fm:{g_rev:[0.15, 0.50], g_gp:[0.15, 0.50], q_gpa:[0.10, 0.30], q_om:[0, 0.20], q_fcfm:[-0.20, 0.10], q_roa:[0, 0.08], q_de:[0.3, 1.0], q_netcash:[-0.10, 0.05]}
+};
+/* Sourced criteria (criteria.js from tools/criteria.ps1, cited published data) win over the hand-set SECTOR_BANDS. */
+const critOf = (m, lens) => { const c = window.CRITERIA && window.CRITERIA[lens]; return c && c.metrics && c.metrics[m.k] || null; };
+const bandFor = (m, lens) => { const c = critOf(m, lens); return c ? [c.lo, c.hi] : (SECTOR_BANDS[lens] || {})[m.k] || m.band; };
+const bandOf = (m, v, lens) => { const bd = m && bandFor(m, lens); if (!bd || v == null || !isFinite(v)) return null;
+  const r = v < bd[0] ? 0 : v > bd[1] ? 2 : 1; return m.hi === 0 ? 2 - r : r; };
+const bandNum = (m, x) => m.f === 'x' ? `${+x.toFixed(2)}×` : `${+(x * 100).toFixed(1)}%`;
 /* Peer table columns (sector comparison), all from SUB. */
 const PEER_COLS = ['g_rev', 'q_gpa', 'q_om', 'q_fcfm', 'q_roa', 'q_de'];
 
@@ -1912,7 +1946,13 @@ const UI = {
     pts:'pts', data:'Data', copy:'Copy CSV', copied:'Copied', trendsH:'Growth & profitability', annual:'Annual', quarterly:'Quarterly',
     revenue:'Revenue', netIncome:'Net income', netMargin:'Net margin',
     usdNote:(cur, r, d) => `All money in USD at today’s rate${cur && cur !== 'USD' ? ` (1 ${cur} = ${(+r).toPrecision(4)} USD)` : ''} · Yahoo Finance, ${d}`,
-    peerNote:'Each cell: multi-year average and trend direction (↑ improving, ↓ worsening); growth shows the yearly trend. Green or red = better or worse points than the sector median.',
+    bandKeyH:'Red = weak, amber = normal, green = strong for this kind of business.',
+    critH:'Colour criteria.',
+    critFrom:(d, m, ind) => `Researched from published data on ${d} by ${m}${ind ? ` (industry groups: ${ind})` : ''}. The AI reads the sources; check the linked figures before relying on them.`,
+    critNone:'Not yet researched from published sources: these cut-offs are set by hand as rough norms for this sector.',
+    critHand:'set by hand, no source yet', critNoSrc:'no trustworthy source found; reasoned estimate',
+    critBtn:'Update criteria from sources', critBusy:'Researching criteria…',
+    peerNote:'Each cell: a small chart of the last 4 fiscal years + TTM (dashed line = trend; hover a point for its year and value), the latest value coloured by the criteria below, and under it how fast the trend moves per year. Revenue trend shows the yearly growth rate.',
     help:'Help', helpFor:'What is this?', helpSearch:'Search metrics…', helpHome:'Help center', helpMissing:'No article yet.', helpNone:'No match.',
     panelH:n => `AI panel (${n} model${n > 1 ? 's' : ''}):`, panelWhy:'Each model’s reasoning', panelNone:'Hand-set score: the AI judging panel has not scored this stock yet (Update → AI judgment).',
     where:'Where:', interp:'How to read it', onPage:'How this page uses it', takeaway:'Key takeaway:', related:'Related'
@@ -1959,7 +1999,13 @@ const UI = {
     pts:'คะแนน', data:'ข้อมูล', copy:'คัดลอก CSV', copied:'คัดลอกแล้ว', trendsH:'การเติบโตและความสามารถทำกำไร', annual:'รายปี', quarterly:'รายไตรมาส',
     revenue:'รายได้', netIncome:'กำไรสุทธิ', netMargin:'อัตรากำไรสุทธิ',
     usdNote:(cur, r, d) => `ตัวเลขเงินทั้งหมดเป็น USD ตามอัตราแลกเปลี่ยนวันนี้${cur && cur !== 'USD' ? ` (1 ${cur} = ${(+r).toPrecision(4)} USD)` : ''} · Yahoo Finance, ${d}`,
-    peerNote:'แต่ละช่อง: ค่าเฉลี่ยหลายปีและทิศทางแนวโน้ม (↑ ดีขึ้น, ↓ แย่ลง) ส่วนการเติบโตแสดงแนวโน้มต่อปี สีเขียวหรือแดง = คะแนนดีกว่าหรือแย่กว่าค่ากลางของกลุ่ม',
+    bandKeyH:'แดง = อ่อน, เหลือง = ปกติ, เขียว = แข็งแรง สำหรับธุรกิจประเภทนี้',
+    critH:'เกณฑ์สี',
+    critFrom:(d, m, ind) => `ค้นจากข้อมูลที่เผยแพร่เมื่อ ${d} โดย ${m}${ind ? ` (กลุ่มอุตสาหกรรม: ${ind})` : ''} AI เป็นผู้อ่านแหล่งข้อมูล ควรตรวจตัวเลขตามลิงก์ก่อนนำไปใช้`,
+    critNone:'ยังไม่ได้ค้นจากแหล่งข้อมูลที่เผยแพร่: เกณฑ์เหล่านี้ตั้งด้วยมือเป็นค่าปกติคร่าว ๆ ของกลุ่มนี้',
+    critHand:'ตั้งด้วยมือ ยังไม่มีแหล่งอ้างอิง', critNoSrc:'ไม่พบแหล่งที่น่าเชื่อถือ เป็นค่าประมาณที่มีเหตุผล',
+    critBtn:'อัปเดตเกณฑ์จากแหล่งข้อมูล', critBusy:'กำลังค้นเกณฑ์…',
+    peerNote:'แต่ละช่อง: กราฟเล็กของ 4 ปีบัญชี + TTM (เส้นประ = เส้นแนวโน้ม ชี้ที่จุดเพื่อดูปีและค่า) ค่าล่าสุดที่ใส่สีตามเกณฑ์ด้านล่าง และด้านล่างค่าคือแนวโน้มเปลี่ยนเร็วแค่ไหนต่อปี ส่วนแนวโน้มรายได้แสดงอัตราเติบโตต่อปี',
     help:'ช่วยเหลือ', helpFor:'นี่คืออะไร?', helpSearch:'ค้นหาตัวชี้วัด…', helpHome:'ศูนย์ช่วยเหลือ', helpMissing:'ยังไม่มีบทความ', helpNone:'ไม่พบ',
     panelH:n => `คณะกรรมการ AI (${n} โมเดล):`, panelWhy:'เหตุผลของแต่ละโมเดล', panelNone:'คะแนนที่ตั้งด้วยมือ: คณะกรรมการ AI ยังไม่ได้ให้คะแนนหุ้นตัวนี้ (อัปเดต → การประเมินโดย AI)',
     where:'โดยที่:', interp:'วิธีอ่านค่า', onPage:'หน้านี้ใช้อย่างไร', takeaway:'สรุปสำคัญ:', related:'เกี่ยวข้อง'
@@ -2537,10 +2583,10 @@ function renderFin(t){
     <div class="dsec dgo"><button class="btn primary" data-gotab="ai">${ui('goAI')}</button><button class="btn" data-gotab="ov">← ${esc(STATIC.tab_ov[LANG === 'th' ? 1 : 0])}</button></div>`;
 }
 /* ----- Charts: minimal inline SVG. data-tip on any mark shows the shared tooltip. ----- */
-function spark(ser, labels, f, down){
+function spark(ser, labels, f, down, W = 96, H = 26){
   const pts = (ser || []).map((v, i) => v == null ? null : [i, v]).filter(Boolean);
   if (pts.length < 2) return '<span class="spk-empty">—</span>';
-  const W = 96, H = 26, pad = 3, n = ser.length, vs = pts.map(p => p[1]), lo = Math.min(...vs), hi = Math.max(...vs), sp = hi - lo || 1;
+  const pad = 3, n = ser.length, vs = pts.map(p => p[1]), lo = Math.min(...vs), hi = Math.max(...vs), sp = hi - lo || 1;
   const X = i => (pad + i * (W - 2 * pad) / Math.max(1, n - 1)).toFixed(1), Y = v => (H - pad - (v - lo) / sp * (H - 2 * pad)).toFixed(1);
   const f2 = fit(pts.map(p => p[0]), vs), a = pts[0][0], b = pts[pts.length - 1][0];
   return `<svg class="spk${down ? ' down' : ''}" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" aria-hidden="true">
@@ -2625,7 +2671,7 @@ function peerVal(k, x){
   if (k === 'moat') return score(x);
   if (k === 'overall') return sVal(x, 'overall');
   const r = MV[x] && MV[x][k]; if (!r) return null;
-  const v = peerMode(k) === 'slope' ? r.slope : r.avg;
+  const v = peerMode(k) === 'slope' ? r.slope : r.last;
   return v == null || !isFinite(v) ? null : v;
 }
 function peerTable(t){
@@ -2640,18 +2686,44 @@ function peerInner(t){
     if (va == null || vb == null) return va == null && vb == null ? 0 : va == null ? 1 : -1;   // empty values always last
     return (typeof va === 'string' ? va.localeCompare(vb) : va - vb) * dir;
   });
-  const cell = (k, x) => { const m = SUBK[k], r = MV[x] && MV[x][k]; if (!r) return '—';
-    return peerMode(k) === 'slope' ? (fmtSlope(m, r.slope) || '—') : `${fmtV(m.f, r.avg)} <span class="${(m.hi === 0 ? r.slope > 0 : r.slope < 0) ? 'wr' : 'bt'}">${r.slope == null ? '' : (r.slope >= 0 ? '↑' : '↓')}</span>`; };
-  const ptsOf = (k, x) => SC[x] && SC[x].pts ? SC[x].pts[k] : null;
-  const med = {}; PEER_COLS.forEach(k => { const v = peers.map(x => ptsOf(k, x)).filter(v => v != null).sort((a, b) => a - b), n = v.length; med[k] = n ? (n % 2 ? v[(n - 1) / 2] : (v[n / 2 - 1] + v[n / 2]) / 2) : null; });
+  /* Each cell: a small trend chart (dashed = fitted trend line, hover a point for its year and value),
+     then the latest value (growth: the yearly trend) and, under it, how steep the trend is. */
+  const labsOf = x => pointLabels(FSTOCKS()[x]);
+  /* The value's colour comes from fixed criteria (bandOf), not from the trend: the chart shows the trend. */
+  const cell = (k, x) => { const m = SUBK[k], r = MV[x] && MV[x][k]; if (!r || !r.ser) return '—';
+    const isSlope = peerMode(k) === 'slope', v = isSlope ? r.slope : r.last, b = bandOf(m, v, lens);
+    const main = isSlope ? (fmtSlope(m, r.slope) || '—') : fmtV(m.f, r.last);
+    const sub = isSlope ? '' : fmtSlope(m, r.slope);
+    return `<span class="pcell">${spark(r.ser, labsOf(x), m.f, false, 58, 22)}<span class="pv"><b class="bd${b == null ? '' : ' b' + b}">${main}</b>${sub ? `<em>${sub}</em>` : ''}</span></span>`; };
+  const foot = critFoot(lens);
   const th = (k, label, hk) => `<th class="sortable" data-psort="${k}" ${sk === k ? `aria-sort="${dir < 0 ? 'descending' : 'ascending'}"` : ''}>${esc(label)}${hk ? help(hk) : ''}${sk === k ? (dir < 0 ? ' ▼' : ' ▲') : ''}</th>`;
   const moatCell = x => { const id = tierOf(x); return `<span style="color:${tierVar(id)};font-weight:650" title="${esc(tierName(id))}">${score(x)}</span>`; };
   const ov = x => { const v = sVal(x, 'overall'); return v == null ? '—' : v; };
   return `<h4>${ui('peersH', peers.length - 1)} · ${esc(L(sec, 's'))}</h4>
     <div class="peerwrap"><table class="peer"><thead><tr>${th('ticker', ui('stockCol'))}${th('mcap', ui('mcapCol'))}${th('moat', ui('moatCol'), 'moat')}${th('overall', pShort(COMPOSITES[0]), 'overall')}${PEER_COLS.map(k => th(k, mName(k), k)).join('')}</tr></thead><tbody>
-      ${peers.map(x => `<tr class="${x === t ? 'me' : ''}"><td>${x === t ? `<b>${lab(x)}</b>` : tkBtn(x)}</td><td>${money(peerVal('mcap', x))}</td><td>${moatCell(x)}</td><td>${ov(x)}</td>${PEER_COLS.map(k => { const pp = ptsOf(k, x); const c = x === t && pp != null && med[k] != null && pp !== med[k] ? (pp > med[k] ? 'bt' : 'wr') : ''; return `<td class="${c}">${cell(k, x)}</td>`; }).join('')}</tr>`).join('')}
+      ${peers.map(x => `<tr class="${x === t ? 'me' : ''}"><td>${x === t ? `<b>${lab(x)}</b>` : tkBtn(x)}</td><td>${money(peerVal('mcap', x))}</td><td>${moatCell(x)}</td><td>${ov(x)}</td>${PEER_COLS.map(k => `<td>${cell(k, x)}</td>`).join('')}</tr>`).join('')}
     </tbody></table></div>
-    <p class="small muted" style="margin-top:8px">${ui('peerSortNote')} ${ui('peerNote')} ${esc(L(sec, 'also'))}</p>`;
+    <p class="small muted" style="margin-top:8px">${ui('peerSortNote')} ${ui('peerNote')} ${esc(L(sec, 'also'))}</p>${foot}`;
+}
+/* Footnote under the peer table: each column's cut-offs, where they come from (cited source, or hand-set),
+   and a button to research them again from published data (needs the local AI bridge). */
+function critFoot(lens){
+  const C = window.CRITERIA && window.CRITERIA[lens], job = JOBS['C-' + lens], busy = job && isActive(job);
+  const can = typeof BACKEND !== 'undefined' && BACKEND && BACKEND.ok;
+  const rows = PEER_COLS.map(k => {
+    const m = SUBK[k], bd = bandFor(m, lens); if (!bd) return '';
+    const [lo, hi] = bd.map(x => bandNum(m, x)), lowGood = m.hi === 0, c = critOf(m, lens);
+    const chips = `<i class="bd b${lowGood ? 2 : 0}">&lt; ${lo}</i><i class="bd b1">${lo}–${hi}</i><i class="bd b${lowGood ? 0 : 2}">&gt; ${hi}</i>`;
+    const src = c && c.sources && c.sources.length
+      ? c.sources.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.publisher || s.title || s.url)}${s.date ? ' · ' + esc(s.date) : ''}</a>`).join(', ')
+      : `<span class="muted">${ui(c ? 'critNoSrc' : 'critHand')}</span>`;
+    const why = c ? esc(LANG === 'th' && c.why_th ? c.why_th : c.why_en || '') + (c.anchor ? ` <span class="muted">(${esc(c.anchor)})</span>` : '') : '';
+    return `<li><b>${esc(mName(k))}</b> ${chips}<div>${why ? why + ' · ' : ''}${src}</div></li>`;
+  }).join('');
+  const status = C ? ui('critFrom', fmtDate(C.generatedAt), modelName(C.model), C.industries || '') : ui('critNone');
+  const btn = can ? `<button class="btn" data-critupd="${lens}" ${busy ? 'disabled' : ''}>${busy ? ui('critBusy') : ui('critBtn')}</button>` : '';
+  const err = job && job.state === 'error' ? `<div class="ai-err" style="margin:6px 0 0">${esc(job.message || '')}</div>` : '';
+  return `<div class="critfoot"><p class="small"><b>${ui('critH')}</b> ${ui('bandKeyH')} ${status}</p><ol class="crit">${rows}</ol>${btn}${err}</div>`;
 }
 /* Revenue mix: a sourced revenueMix from the AI analysis wins over the hand estimate in MIX. */
 function mixOf(t){
@@ -2930,6 +3002,7 @@ document.addEventListener('click', e => {
   const ps = e.target.closest('th[data-psort]'); if (ps && openTicker){ const k = ps.dataset.psort; if (peerSort.k === k) peerSort.dir *= -1; else peerSort = {k, dir: k === 'ticker' ? 1 : -1}; const box = $('#peerBox'); if (box) box.innerHTML = peerInner(openTicker); return; }
   const tr = e.target.closest('[data-trend]'); if (tr && openTicker){ trendMode = tr.dataset.trend; $$('#trendSeg button').forEach(b => b.setAttribute('aria-pressed', b === tr)); $('#trendBox').innerHTML = trendCharts(openTicker); return; }
   if (e.target.id === 'helpBtn' || e.target.closest('#helpBtn')){ helpCat(''); return; }
+  const cu = e.target.closest('[data-critupd]'); if (cu){ startCriteria(cu.dataset.critupd); return; }
   const g = e.target.closest('[data-gotab]'); if (g){ setTab(g.dataset.gotab); return; }
   const l = e.target.closest('[data-layer]'); if (l){ closeDrawer(); setView('chain', true); showLayer(+l.dataset.layer); $('#ldetail').scrollIntoView({block:'start'}); return; }
   const nr = e.target.closest('[data-news-run]'); if (nr){ startNews(nr.dataset.newsRun); return; }
@@ -2962,7 +3035,11 @@ const AIUI = {
     updH:'Update', uScope:'What to update', sc_all:'All', sc_layer:'By layer', sc_sector:'By sector', sc_stock:'By stock', sc_figures:'Financial data only',
     uTarget:'Choose', uTargetOpt:'Choose stocks (none = all)', uParts:'Parts', p_figures:'Financial figures', p_news:'News', p_analysis:'AI analysis', p_judge:'AI judgment (moat & opportunity panel)', p_profile:'Company profiles (plain-language descriptions)', uAi:'AI account and model',
     uPreview:(f, n, a, who) => `Will run: ${f} figure updates · ${n} news layer(s) · ${a} analyses${who && (n || a) ? ' with ' + who : ''}.`,
-    uJudge:(n, m) => `Plus ${n} judging run(s) by the AI panel (${m}).`, judgesH:'AI judging panel (moat & AI opportunity)', judgesNote:'Each signed-in model scores the moat and opportunity sub-scores; the page uses their weighted average. Models that are not signed in are skipped. Weights are in ai-accounts.json (judges).', weight:'weight',
+    uJudge:(n, m) => `Plus ${n} judging run(s) by the AI panel (${m}).`, judgesH:'AI judging panel (moat & AI opportunity)', judgesNote:'Tick 1, 2 or 3 models. Each one scores the moat and opportunity sub-scores and the page averages them. A model you switch off, or one that is out of usage, gives no new scores; its earlier scores still count.',
+    stepsH:'Company profile models', stepsNote:'Tick 1, 2 or 3 models. If the drafting model is off or out of usage, the next one drafts. Without the fact-check step, profiles are marked as not checked.',
+    roleDraft:'Draft', roleRevise:'Revise', roleCheck:'Fact-check', pkModel:a => `Model version for ${a}`, pkOne:'At least one model stays on',
+    pkRun:(r, n) => r === n ? `Runs with ${r} model${r === 1 ? '' : 's'}.` : `Runs with ${r} of the ${n} chosen models; the others are skipped.`, pkNone:'None of the chosen models can run now. Switch another one on.',
+    pkLimit:t => `Out of usage until ${t}: skipped`, pkOut:'Not signed in: skipped', pkOld:'The local server is an older version. Close it, run start.cmd again, then change this.', weight:'weight',
     uRun:'Run update', uNote:'Runs 3 AI jobs at a time; figures use Yahoo Finance and no AI. If an AI account runs out of usage, the work moves to your other signed-in accounts; it stops only when all of them are out (never into paid extra usage).',
     uActive:'In progress', qd:'queued', uQueued:n => `Queued ${n} job(s). Progress also shows in each tab.`,
     uForce:'Rerun AI results that are still fresh (uses more tokens)', uSkipped:n => ` Skipped ${n} AI job(s) whose results are still fresh.`,
@@ -3029,7 +3106,11 @@ const AIUI = {
     updH:'อัปเดต', uScope:'อัปเดตอะไร', sc_all:'ทั้งหมด', sc_layer:'ตามชั้น', sc_sector:'ตามกลุ่มอุตสาหกรรม', sc_stock:'ตามหุ้น', sc_figures:'ข้อมูลการเงินเท่านั้น',
     uTarget:'เลือก', uTargetOpt:'เลือกหุ้น (ไม่เลือก = ทั้งหมด)', uParts:'ส่วนที่อัปเดต', p_figures:'ตัวเลขการเงิน', p_news:'ข่าว', p_analysis:'บทวิเคราะห์ AI', p_judge:'การประเมินโดย AI (คณะกรรมการคูเมืองและโอกาส)', p_profile:'โปรไฟล์บริษัท (คำอธิบายภาษาง่าย)', uAi:'บัญชีและโมเดล AI',
     uPreview:(f, n, a, who) => `จะรัน: อัปเดตตัวเลข ${f} หุ้น · ข่าว ${n} ชั้น · บทวิเคราะห์ ${a} ตัว${who && (n || a) ? ' ด้วย ' + who : ''}`,
-    uJudge:(n, m) => `และการให้คะแนนโดยคณะกรรมการ AI ${n} งาน (${m})`, judgesH:'คณะกรรมการ AI (คูเมืองและโอกาสจาก AI)', judgesNote:'แต่ละโมเดลที่ลงชื่อเข้าใช้จะให้คะแนนย่อยของคูเมืองและโอกาส หน้าเว็บใช้ค่าเฉลี่ยถ่วงน้ำหนัก โมเดลที่ไม่ได้ลงชื่อเข้าใช้จะถูกข้าม น้ำหนักตั้งได้ใน ai-accounts.json (judges)', weight:'น้ำหนัก',
+    uJudge:(n, m) => `และการให้คะแนนโดยคณะกรรมการ AI ${n} งาน (${m})`, judgesH:'คณะกรรมการ AI (คูเมืองและโอกาสจาก AI)', judgesNote:'เลือกได้ 1, 2 หรือ 3 โมเดล แต่ละโมเดลให้คะแนนย่อยของคูเมืองและโอกาส แล้วหน้าเว็บนำมาเฉลี่ย โมเดลที่ปิดไว้หรือใช้ครบโควตาจะไม่ให้คะแนนใหม่ แต่คะแนนเดิมยังนับอยู่',
+    stepsH:'โมเดลสำหรับโปรไฟล์บริษัท', stepsNote:'เลือกได้ 1, 2 หรือ 3 โมเดล ถ้าโมเดลที่ร่างถูกปิดหรือใช้ครบโควตา โมเดลถัดไปจะร่างแทน ถ้าไม่มีขั้นตรวจข้อเท็จจริง โปรไฟล์จะระบุว่ายังไม่ได้ตรวจ',
+    roleDraft:'ร่าง', roleRevise:'ปรับแก้', roleCheck:'ตรวจข้อเท็จจริง', pkModel:a => `รุ่นโมเดลของ ${a}`, pkOne:'ต้องเปิดไว้อย่างน้อย 1 โมเดล',
+    pkRun:(r, n) => r === n ? `จะรันด้วย ${r} โมเดล` : `จะรันด้วย ${r} จาก ${n} โมเดลที่เลือก ที่เหลือจะถูกข้าม`, pkNone:'ตอนนี้ไม่มีโมเดลที่เลือกไว้ตัวไหนรันได้ เปิดโมเดลอื่นเพิ่ม',
+    pkLimit:t => `ครบโควตาถึง ${t}: ข้าม`, pkOut:'ยังไม่ได้ลงชื่อเข้าใช้: ข้าม', pkOld:'เซิร์ฟเวอร์บนเครื่องเป็นเวอร์ชันเก่า ปิดแล้วเปิด start.cmd ใหม่ จากนั้นลองอีกครั้ง', weight:'น้ำหนัก',
     uRun:'เริ่มอัปเดต', uNote:'รันงาน AI ครั้งละ 3 งาน ตัวเลขการเงินมาจาก Yahoo Finance ไม่ใช้ AI หากบัญชี AI ใดใช้งานครบโควตา งานจะย้ายไปใช้บัญชีอื่นที่ลงชื่อเข้าใช้ไว้ และจะหยุดก็ต่อเมื่อทุกบัญชีครบโควตาแล้ว (ไม่ใช้โควตาเสริมแบบเสียเงิน)',
     uActive:'กำลังทำงาน', qd:'รอคิว', uQueued:n => `เข้าคิวแล้ว ${n} งาน ดูความคืบหน้าได้ในแต่ละแท็บด้วย`,
     uForce:'รันผล AI ที่ยังใหม่อยู่ซ้ำ (ใช้โทเคนมากขึ้น)', uSkipped:n => ` ข้าม ${n} งาน AI ที่ผลยังใหม่อยู่`,
@@ -3270,7 +3351,9 @@ async function pollJobs(){
     const prev = JOBS; JOBS = await (await api('/api/jobs')).json();
     const changed = Object.keys({...prev, ...JOBS}).filter(k => JSON.stringify(prev[k]) !== JSON.stringify(JOBS[k]));
     const finished = Object.keys(prev).filter(k => isActive(prev[k]) && JOBS[k] && !isActive(JOBS[k]));
-    const fin = {news:finished.filter(isNewsKey), fund:finished.includes('FUND'), judge:finished.filter(k => /^J-/.test(k)), prof:finished.filter(k => /^P-/.test(k)), ai:finished.filter(k => !isNewsKey(k) && k !== 'FUND' && !/^[JP]-/.test(k))};
+    const fin = {news:finished.filter(isNewsKey), fund:finished.includes('FUND'), judge:finished.filter(k => /^J-/.test(k)), prof:finished.filter(k => /^P-/.test(k)), crit:finished.filter(k => /^C-/.test(k)), ai:finished.filter(k => !isNewsKey(k) && k !== 'FUND' && !/^[JPC]-/.test(k))};
+    if (fin.crit.length) await reloadScript('criteria.js');
+    if (changed.some(k => /^C-/.test(k)) && openTicker && activeTab === 'ov') refreshPeers();
     if (fin.judge.length){ await reloadScript('judgments.js'); rescore(); renderKPIs(); }
     if (fin.prof.length){ await reloadScript('profiles.js'); if (openTicker && activeTab === 'ov') renderOverview(openTicker); }
     if (fin.ai.length){ await reloadAnalysis(); fin.ai.forEach(rerenderAIIfOpen); renderKPIs(); }
@@ -3307,6 +3390,9 @@ const jobErr = (k, e) => { JOBS[k] = {ticker:k, state:'error', message:String(e.
 const startNews = n => runUpdate(n === 'all' ? {scope:'all', parts:['news'], force:true} : {scope:'layer', target:[String(n)], parts:['news'], force:true}).catch(e => { jobErr(n === 'all' ? 'L1' : 'L' + n, e); renderNewsAll(); });
 const startFund = () => runUpdate({scope:'figures'}).catch(e => { jobErr('FUND', e); $('#fundMeta').innerHTML = fundMetaHTML() + `<span class="ai-err" style="margin:0">${esc(JOBS.FUND.message)}</span>`; });
 const startAnalysis = t => runUpdate({scope:'stock', target:[t], parts:['analysis']}).catch(e => { jobErr(t, e); rerenderAIIfOpen(t); });
+const refreshPeers = () => { const box = $('#peerBox'); if (box && openTicker) box.innerHTML = peerInner(openTicker); };
+const startCriteria = lens => { JOBS['C-' + lens] = {ticker:'C-' + lens, state:'queued'}; refreshPeers();
+  runUpdate({scope:'sector', target:[lens], parts:['criteria']}).then(() => pollJobs()).catch(e => { jobErr('C-' + lens, e); refreshPeers(); }); };
 
 /* ----- Side panel shared by AI accounts and Update ----- */
 let ACC = null, sideKind = null;
@@ -3328,6 +3414,38 @@ const provOf = id => ((ACC.profiles.find(p => p.id === id) || {}).provider);
 const modelOpts = (prov, cur) => (ACC.models[prov] || ['']).map(m => `<option value="${esc(m)}" ${m === cur ? 'selected' : ''}>${m ? esc(m) : esc(aiT('defModel'))}</option>`).join('');
 const profOpts = cur => ACC.profiles.map(p => `<option value="${p.id}" ${p.id === cur ? 'selected' : ''}>${esc(p.label)}</option>`).join('');
 
+/* Multi-model parts (judging panel, profile steps): a checkbox to use 1, 2 or 3 models and a model version each.
+   A model that is out of usage or signed out is skipped by the bridge; the rest of the chosen ones run. */
+const isOn = x => x.on !== false;
+const limitOf = id => { const l = {...((ACC || {}).limits || {}), ...((UINFO || {}).limits || {})}[id], d = l ? new Date(l) : null; return d && d > new Date() ? d : null; };
+const signedInto = id => !!((((ACC || {}).status || []).find(s => s.id === id) || {}).signedIn);
+const canRun = x => isOn(x) && signedInto(x.profile) && !limitOf(x.profile);
+const untilTxt = d => d.toLocaleString(LANG === 'th' ? 'th-TH' : 'en-GB', d.toDateString() === new Date().toDateString() ? {hour:'2-digit', minute:'2-digit'} : {day:'numeric', month:'short', hour:'2-digit', minute:'2-digit'});
+function panelPick(set){
+  const rows = (ACC && ACC[set]) || []; if (!rows.length) return '';
+  const nOn = rows.filter(isOn).length, nRun = rows.filter(canRun).length, roles = {draft:'roleDraft', revise:'roleRevise', check:'roleCheck'};
+  return rows.map((x, i) => {
+    const on = isOn(x), lim = limitOf(x.profile), prov = provOf(x.profile), ms = (ACC.models[prov] || []).filter(Boolean);
+    const list = ms.includes(x.model) ? ms : [x.model, ...ms], acc = (ACC.profiles.find(p => p.id === x.profile) || {}).label || x.profile;
+    const note = !on ? '' : lim ? `<span class="pst" style="color:var(--warn)">${aiT('pkLimit', untilTxt(lim))}</span>` : !signedInto(x.profile) ? `<span class="pst down">${aiT('pkOut')}</span>` : '';
+    return `<div class="trow pick ${on ? '' : 'off'}"><label><input type="checkbox" data-pk="${set}" data-i="${i}" data-f="on" ${on ? 'checked' : ''} ${on && nOn === 1 ? `disabled title="${esc(aiT('pkOne'))}"` : ''}> ${x.role ? aiT(roles[x.role]) + ' · ' : ''}${esc(acc)}</label>
+      <select data-pk="${set}" data-i="${i}" data-f="model" aria-label="${esc(aiT('pkModel', acc))}">${list.map(m => `<option value="${esc(m)}" ${m === x.model ? 'selected' : ''}>${esc(m)}</option>`).join('')}</select>${note}</div>`;
+  }).join('') + `<p class="small muted" style="margin:2px 0 10px">${nRun ? aiT('pkRun', nRun, nOn) : `<span class="down">${aiT('pkNone')}</span>`}</p>`;
+}
+async function savePanel(el){
+  const set = el.dataset.pk, x = ACC[set][+el.dataset.i];
+  if (el.dataset.f === 'on') x.on = el.checked; else x.model = el.value;
+  let err = '';
+  try {
+    const r = await api('/api/accounts', {action:'savePanel', [set]:ACC[set].map(y => ({profile:y.profile, role:y.role, model:y.model, on:isOn(y)}))}), j = await r.json();
+    if (!r.ok) err = j.error === 'Unknown action' ? aiT('pkOld') : j.error || r.status;
+  } catch(e){ err = e.message; }
+  try { await loadAccounts(); } catch(e){}
+  if (sideKind === 'acc') await openAccounts(false);
+  if (sideKind === 'upd') await loadUpdateInfo();
+  if (err && sideKind) sideErr(err);
+}
+
 async function openAccounts(refresh){
   const box = sidePanel('acc', aiT('accH'));
   if (!SERVED || !BACKEND){ box.innerHTML = `<div class="chat-off">${aiT('offline')}</div>`; return; }
@@ -3341,7 +3459,8 @@ async function openAccounts(refresh){
     <button class="linkbtn" data-acc="refresh">${aiT('refresh')}</button>
     <h4>${aiT('useFor')}</h4>
     ${['analysis', 'news', 'chat'].map(k => { const c = ACC.tasks[k]; return `<div class="trow"><span>${aiT('task_' + k)}</span><select data-task="${k}" data-f="profile">${profOpts(c.profile)}</select><select data-task="${k}" data-f="model">${modelOpts(provOf(c.profile), c.model)}</select></div>`; }).join('')}
-    <h4>${aiT('judgesH')}</h4>${(ACC.judges || []).map(j => { const s = st(j.profile); return `<div class="trow"><span class="${s.signedIn ? 'up' : 'down'}">${s.signedIn ? '●' : '○'} ${esc(prettyModel(j.model))}</span><span class="small muted">${esc((ACC.profiles.find(p => p.id === j.profile) || {}).label || j.profile)} · effort ${esc(j.effort || '')} · ${aiT('weight')} ${j.weight}</span></div>`; }).join('')}<p class="small muted">${aiT('judgesNote')}</p>
+    <h4>${aiT('judgesH')}</h4>${panelPick('judges')}<p class="small muted">${aiT('judgesNote')}</p>
+    ${ACC.profileSteps ? `<h4>${aiT('stepsH')}</h4>${panelPick('profileSteps')}<p class="small muted">${aiT('stepsNote')}</p>` : ''}
     <h4>${aiT('addAcc')}</h4>
     <div class="trow"><select id="newProv"><option value="claude">Claude</option><option value="codex">Codex</option></select><input id="newLabel" class="search" maxlength="40" placeholder="${esc(aiT('accName'))}"><button class="btn" data-acc="add">${aiT('add')}</button></div>
     <p class="small muted">${aiT('addNote')}</p>`;
@@ -3381,7 +3500,7 @@ function updPlan(){   // same expansion rules as the server (/api/update) and to
   if (s === 'stock') tick = T.filter(t => CO[t] && ok(t));
   if (s === 'figures') tick = T.length ? T.filter(t => CO[t] && ok(t)) : UT;
   const P = s === 'figures' ? ['figures'] : uSt.parts;
-  const activeJ = ACC && ACC.judges ? ACC.judges.filter(j => ((ACC.status || []).find(s => s.id === j.profile) || {}).signedIn) : [];
+  const activeJ = ACC && ACC.judges ? ACC.judges.filter(canRun) : [];
   const lens = [...new Set(tick.map(t => CO[t].lens))];
   return {fig:P.includes('figures') ? tick.length : 0, news:P.includes('news') ? lays : [], ana:P.includes('analysis') ? tick : [],
     jud:P.includes('judge') && s !== 'figures' ? lens.length * activeJ.length : 0, judges:activeJ.map(j => prettyModel(j.model))};
@@ -3405,7 +3524,7 @@ const quickTxt = q => {
   return parts.join(' · ') + (q.totalMinutes ? ' · ' + fmtMin(q.totalMinutes) : '');
 };
 function updCostlyHTML(){
-  const I = UINFO, jm = I ? I.jobMinutes : {analysis:8, judge:8}, at = I ? I.jobsAtOnce : 3, nJ = I ? Math.max(1, I.judges.length) : 3;
+  const I = UINFO, jm = I ? I.jobMinutes : {analysis:8, judge:8}, at = I ? I.jobsAtOnce : 3, nJ = I ? I.judges.length : 3;
   const est = (n, per) => fmtMin(Math.ceil(n / at) * per);
   const pickChip = (attr, v, label, on) => `<button class="chip" ${attr}="${v}" aria-pressed="${on}">${esc(label)}</button>`;
   const stocks = [...updTickers()].sort((a, b) => lab(a).localeCompare(lab(b))).map(t => pickChip('data-upk', t, lab(t), uPick.stocks.includes(t))).join('');
@@ -3416,7 +3535,8 @@ function updCostlyHTML(){
   const profEst = secs => { const per = jm.profileStock || 2.5, n = secs.map(k => (I && I.sectorSizes && I.sectorSizes[k]) || TICKERS.filter(t => CO[t].lens === k).length);
     return fmtMin(Math.max(n.reduce((a, b) => a + b, 0) * per / at, Math.max(0, ...n) * per)); };
   const stepWord = {draft:'stepDraft', revise:'stepRevise', check:'stepCheck'};
-  const profSteps = (I && I.profileSteps ? I.profileSteps : [{role:'draft', model:'gpt-6.2-astra'}, {role:'revise', model:'claude-opus-5-5'}, {role:'check', model:'gemini-4-neon-high'}])
+  const noProf = !!(ACC && ACC.profileSteps && !ACC.profileSteps.some(canRun));
+  const profSteps = (I && I.profileSteps ? I.profileSteps : [{role:'draft', model:'gpt-6.2-astra'}, {role:'revise', model:'claude-opus-5-5'}, {role:'check', model:'gemini-4-neon-high'}]).filter(isOn)
     .map(s => aiT(stepWord[s.role] || 'stepDraft', prettyModel(s.model))).join(' → ');
   return `
     <div class="ucard">
@@ -3435,11 +3555,12 @@ function updCostlyHTML(){
       <p class="small muted" style="margin:4px 0">${aiT('judSched')}</p>
       <p class="small" style="margin:4px 0">${aiT('judNote', ageTxt(F.judge), I ? I.freshDays.judge : 30)}</p>
       <p class="small" style="margin:4px 0">${aiT('profNote', ageTxt(F.profile), I && I.freshDays.profile ? I.freshDays.profile : 90, profSteps)}</p>
-      <p class="small"><b>${aiT('recommended')}</b> ${aiT('judRec', est(nJ, jm.judge))}</p>
+      ${ACC ? `<h4>${aiT('judgesH')}</h4>${panelPick('judges')}${ACC.profileSteps ? `<h4>${aiT('stepsH')}</h4>${panelPick('profileSteps')}` : ''}` : ''}
+      <p class="small"><b>${aiT('recommended')}</b> ${aiT('judRec', est(nJ || 1, jm.judge))}</p>
       <div class="chips">${sectors}</div>
       <div class="ubtns">
-        <button class="btn primary" data-ujud="pick" ${nSec ? '' : 'disabled'}>${aiT('judPick', nSec)}${nSec ? ' · ' + est(nSec * nJ, jm.judge) : ''}</button>
-        <button class="btn" data-uprof="pick" ${nSec ? '' : 'disabled'}>${aiT('profPick', nSec)}${nSec ? ' · ' + profEst(uPick.sectors) : ''}</button>
+        <button class="btn primary" data-ujud="pick" ${nSec && nJ ? '' : 'disabled'}>${aiT('judPick', nSec)}${nSec ? ' · ' + est(nSec * nJ, jm.judge) : ''}</button>
+        <button class="btn" data-uprof="pick" ${nSec && !noProf ? '' : 'disabled'}>${aiT('profPick', nSec)}${nSec ? ' · ' + profEst(uPick.sectors) : ''}</button>
       </div>
       <div class="ubtns">
         ${jall && jall.judge.length ? `<button class="linkbtn" data-ujud="all">${aiT('judAll', jall.judge.length)} · ${fmtMin(jall.totalMinutes)}…</button>` : ''}
@@ -3524,6 +3645,7 @@ document.addEventListener('click', e => {
 });
 document.addEventListener('change', e => {
   if (e.target.matches('[data-task]')) saveTask(e.target);
+  else if (e.target.matches('[data-pk]')) savePanel(e.target);
   else if (e.target.matches('[data-uforce]')){ uSt.force = e.target.checked; }
   else if (e.target.matches('[data-up]')){ const p = e.target.dataset.up; uSt.parts = e.target.checked ? [...new Set([...uSt.parts, p])] : uSt.parts.filter(x => x !== p); renderUpdatePanel(); }
   else if (e.target.id === 'uAcc'){ uSt.account = e.target.value; uSt.model = (ACC.models[provOf(uSt.account)] || [''])[0]; renderUpdatePanel(); }
@@ -3700,7 +3822,7 @@ function renderConn(){
       const r = await fetch(BRIDGE_URL + '/api/status', {signal:AbortSignal.timeout(2500)});
       if (r.ok){
         BRIDGE = BRIDGE_URL; SERVED = true;
-        await Promise.all(['ai-analysis.js', 'ai-news.js', 'fundamentals.js', 'judgments.js', 'profiles.js'].map(reloadScript));   // the visitor's own, newer data
+        await Promise.all(['ai-analysis.js', 'ai-news.js', 'fundamentals.js', 'judgments.js', 'profiles.js', 'criteria.js'].map(reloadScript));   // the visitor's own, newer data
         renderAll();
       }
     } catch(e){ /* no bridge: read-only */ }

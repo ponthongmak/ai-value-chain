@@ -2,85 +2,47 @@
     "ticker":  "AAOI",
     "name":  "Applied Optoelectronics",
     "symbol":  "NASDAQ:AAOI",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:10:33Z",
+    "generatedAt":  "2026-12-25T15:32:54Z",
     "costUsd":  null,
+    "durationSec":  72,
+    "tokens":  null,
     "stance":  "bearish",
     "thesis":  "watch",
     "indicators":  {
                        "symbol":  "NASDAQ:AAOI",
                        "yahoo":  "AAOI",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:07:57Z",
-                       "price":  34.46,
-                       "open":  36.12,
-                       "high":  38.12,
-                       "low":  34.41,
-                       "volume":  7478100,
-                       "avgVolume20":  11722280,
-                       "changePct":  -6.92,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:31:45Z",
+                       "price":  32.19,
+                       "open":  31.81,
+                       "high":  33.12,
+                       "low":  31.57,
+                       "volume":  4271400,
+                       "avgVolume20":  9086355,
+                       "changePct":  -0.46,
                        "historyDays":  501,
-                       "ema50":  60.57,
-                       "ema100":  79.93,
-                       "ema200":  88.26,
+                       "ema50":  51.66,
+                       "ema100":  71.53,
+                       "ema200":  83.02,
                        "bb":  {
-                                  "upper":  50.72,
-                                  "middle":  40.77,
-                                  "lower":  30.81
+                                  "upper":  44.64,
+                                  "middle":  36.55,
+                                  "lower":  28.47
                               },
                        "macd":  {
-                                    "macd":  -7.39,
-                                    "signal":  -8.45,
-                                    "hist":  1.06
+                                    "macd":  -5.12,
+                                    "signal":  -6.01,
+                                    "hist":  0.89
                                 },
-                       "rsi14":  33.99,
+                       "rsi14":  36.66,
                        "high52w":  233.67,
-                       "low52w":  26.8,
+                       "low52w":  30.06,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         147.44
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         146.97
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         138.54
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         135.69
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         150.1
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         148.16
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         139
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         120.95
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         123.36
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         114.41
-                                     ],
                                      [
                                          "2026-07-08",
                                          114.44
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          34.46
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         34.99
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         32.97
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         31.72
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         33.25
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         37.24
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         35.4
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         34.4
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         31.65
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         32.34
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         32.19
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          161.7,
-                                          161.12,
-                                          160.23,
-                                          159.27,
-                                          158.91,
-                                          158.49,
-                                          157.73,
-                                          156.28,
-                                          154.99,
-                                          153.4,
                                           151.87,
                                           150.71,
                                           149.5,
@@ -642,133 +634,141 @@
                                           63.76,
                                           62.64,
                                           61.63,
-                                          60.57
+                                          60.57,
+                                          59.57,
+                                          58.52,
+                                          57.47,
+                                          56.52,
+                                          55.77,
+                                          54.97,
+                                          54.16,
+                                          53.28,
+                                          52.46,
+                                          51.66
                                       ]
                    },
     "en":  {
-               "caution":  "Repeated share issuance is the biggest immediate overhang: AAOI raised roughly $588 million via an ATM offering in October 2026 and immediately filed another $550 million program on November 17. Because the $2.2 billion hyperscaler deal includes no customer capital funding, AAOI must finance heavy factory and inventory build-outs itself while gross margins sit near 28.7%. Any further U.S. power-hookup delays or customer qualification slips could force more dilution.",
+               "caution":  "Dilution and cash burn remain the biggest risks for long-term holders. Heavy capital spending—$702.1 million across the first nine months of 2026, including $501 million in Q3 alone—keeps free cash flow negative and drove the November 17 $550 million ATM offering. Margin execution is another watchpoint, as Q3 non-GAAP gross margin of 28.7% missed prior 29%–30.5% guidance. Finally, U.S. plant expansion faces power and construction timing risks, and losing or delaying shipments under the Tier-1 hyperscaler contract would weigh heavily on sentiment.",
                "cons":  [
-                            "Filed a $550 million at-the-market (ATM) stock offering on November 17, 2026, right after raising $588 million in October, fueling severe dilution.",
-                            "Stock sits at $34.46, down 85.3% from its $233.67 52-week high, in a steep technical downtrend below all major moving averages.",
-                            "U.S. manufacturing expansion faces power-procurement delays, while Q3 non-GAAP gross margin slipped to 28.7% from 29.8%.",
-                            "The $2.2 billion hyperscaler contract includes no customer CapEx funding, keeping cash burn and inventory ($378 million) elevated.",
-                            "Multiple Wall Street firms slashed price targets on November 6, 2026 (including Rosenblatt from $220 to $115 and Needham from $170 to $100)."
+                            "AAOI filed a $550 million ATM equity offering on November 17, 2026, deepening shareholder dilution concerns.",
+                            "Capital expenditures surged to $702.1 million in the first nine months of 2026, keeping free cash flow negative.",
+                            "Q3 2026 non-GAAP gross margin of 28.7% missed prior guidance of 29%–30.5% due to a heavier 400G product mix.",
+                            "U.S. manufacturing expansion faces electrical power and construction delays while shares sit 86.2% below their 52-week high."
                         ],
-               "fundamental":  "Applied Optoelectronics is rapidly shifting from a cable-TV supplier into an AI optical-connectivity manufacturer, leveraging in-house laser production for 400G, 800G, and upcoming 1.6T transceivers. Q3 2026 revenue surged 127.5% year-over-year to $269.9 million, led by Data Center sales jumping 254% to $155.6 million, lifting TTM Data Center share to 56% versus 42% for CATV. GAAP net income turned positive at $6.3 million, and Q4 revenue guidance rose to $385–$420 million. However, the stock\u0027s collapse reflects a clash between booming demand—anchored by the November 24 $2.2 billion take-or-pay deal—and heavy capital intensity. Funding $50.1 million in quarterly CapEx, $142.8 million in equipment prepayments, and $378 million in inventory through recurring ATM offerings has overwhelmed per-share sentiment, putting the long-term moat thesis on watch.",
-               "headline":  "AAOI plunges 85% off highs as dilution clashes with $2.2B AI deal",
+               "fundamental":  "Applied Optoelectronics makes vertically integrated lasers, optical transceivers for data centers, and cable-TV network gear. In FY2025, CATV still led revenue at 53.8% ($245.1 million), while data center represented 42.9% ($195.7 million). That mix flipped sharply in Q3 2026 (ended September 30, 2026): total revenue hit a record $269.9 million (up 127.5% year-over-year), with data center surging 254.2% to $155.6 million (57.6% of sales) and CATV rising 57% to $110.9 million. AAOI also returned to GAAP profitability at $6.3 million ($0.07 diluted EPS) and guided Q4 2026 revenue to $385 million–$420 million. Yet rapid expansion requires heavy spending—$702.1 million in 9M 2026 capex and $621.5 million in cash and restricted cash—forcing repeated equity raises alongside its multi-year $2.2 billion Tier-1 hyperscale agreement.",
+               "headline":  "Record AI orders clash with dilution fears and deep downtrend",
                "news":  [
-                            "On November 5, 2026, AAOI reported record Q3 revenue of $269.9 million (+127.5% YoY) and returned to GAAP profitability ($6.3 million), guiding Q4 revenue to $385–$420 million while flagging U.S. power delays for capacity expansion.",
-                            "On November 6, 2026, several analysts sharply cut price targets despite mostly keeping Buy ratings—including Rosenblatt ($220 to $115), Needham ($170 to $100), B. Riley ($92 to $45), and Raymond James ($178 to $165)—citing valuation compression and capital intensity.",
-                            "On November 17, 2026, AAOI filed an 8-K for a new $550 million ATM equity offering via Raymond James and Needham, triggering an 8–10% drop on dilution fears just weeks after completing a $588 million ATM raise in October.",
-                            "On November 24, 2026, AAOI announced a four-year, $2.2 billion minimum-commitment supply deal (Dec 2026–Dec 2030) with a Tier-1 hyperscaler covering $1.5 billion in 2027 800G transceivers and $0.7 billion in 2028–2029 laser diodes.",
-                            "On December 9, 2026, CFO Stefan Murry confirmed at the Raymond James TMT Conference that both major hyperscaler contracts carry take-or-pay clauses, strengthening baseline revenue visibility amid a broader tech sell-off."
+                            "On November 24, 2026, AAOI signed a four-year supply agreement (December 2026–December 2030) with an existing Tier-1 hyperscale data center customer carrying $2.2 billion in minimum commitments, including $1.5 billion in 800G transceivers for 2027 and $700 million in laser diodes for 2028–2029. Management noted potential demand could exceed $10 billion depending on capacity expansion and future orders.",
+                            "On November 17, 2026, AAOI filed a Form 8-K for a new $550 million at-the-market (ATM) common stock offering program with Raymond James and Needham as sales agents. It marked the company\u0027s fourth major equity program of the year and sent shares down roughly 8%–10% on renewed dilution worries.",
+                            "On November 5, 2026, AAOI reported record Q3 2026 revenue of $269.9 million (+127.5% YoY) and returned to GAAP net income of $6.3 million, while guiding Q4 2026 revenue to $385 million–$420 million and non-GAAP EPS to $0.48–$0.63. However, non-GAAP gross margin of 28.7% fell short of prior guidance (29%–30.5%) and capex jumped to $501 million for the quarter.",
+                            "On December 9, 2026, CFO/CSO Stefan Murry presented at the Raymond James TMT \u0026 Consumer Conference to update investors on manufacturing scaling and operational progress, while broader December tech-sector weakness continued pressuring shares into the low-$30s."
                         ],
-               "opportunity":  "If AAOI executes its Texas and Asia capacity ramp—targeting over 500,000 monthly 800G/1.6T units by end-2026 and 1 million by end-2027—its $2.2 billion take-or-pay floor provides rare multi-year demand visibility. The $0.7 billion laser-diode commitment for 2028–2029 also validates AAOI\u0027s vertical integration for future co-packaged optics (CPO) architectures. With $621.5 million in Q3 cash plus $588 million from October\u0027s raise, stabilizing share issuance and lifting margins as 800G scales could narrow the gap between price and fundamentals.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores are mostly reasonable, with two adjustments warranted. AI revenue exposure looks slightly too high because the page assumed three-quarters data center revenue, whereas actual trailing-twelve-month sales through September 2026 are 56% Data Center and 42% Cable TV—still transitioning. Conversely, market position deserves a modest upward bump after AAOI locked in a $2.2 billion four-year take-or-pay Tier-1 hyperscaler contract spanning 800G transceivers and laser diodes. Bottleneck and pricing power should remain restrained given 28.7% gross margins, zero customer CapEx support, and heavy equity dilution.",
+               "opportunity":  "If AAOI executes on its Texas and overseas capacity ramp, the $2.2 billion minimum-commitment contract provides rare multi-year revenue visibility into both 800G transceivers and higher-margin laser diodes for future co-packaged optics. Management targets over 500,000 monthly units of 800G and 1.6T products by year-end 2026 and 1 million by end-2027. Successfully ramping Q4 2026 guidance ($385 million–$420 million) while lifting non-GAAP gross margins toward 29.5%–31% would ease funding pressure over time.",
+               "opportunityCheck":  "Two sub-scores look miscalibrated. First, AI revenue exposure should move down slightly: the page assumed 75% data center in FY2025, whereas the Form 10-K shows CATV was 53.8% and data center only 42.9% (though Q3 2026 jumped to 57.6%). Second, competitive position deserves a modest nudge upward after winning a four-year $2.2 billion minimum-commitment contract from a Tier-1 hyperscaler covering 800G transceivers and laser diodes. Market growth, bottleneck power, and optionality look broadly reasonable given execution and dilution risks.",
                "pros":  [
-                            "Signed a four-year, $2.2 billion minimum-commitment deal on November 24, 2026 ($1.5B in 2027 800G transceivers; $0.7B in 2028–2029 laser diodes).",
-                            "CFO Stefan Murry confirmed on December 9, 2026 that both major hyperscaler agreements include take-or-pay provisions, strengthening revenue visibility.",
-                            "Q3 2026 revenue hit a record $269.9 million (+127.5% YoY) with GAAP net income of $6.3 million and Q4 guidance of $385–$420 million.",
-                            "Data Center revenue jumped 254% YoY to $155.6 million in Q3 2026, while liquidity rose to $621.5 million before October\u0027s $588 million raise."
+                            "AAOI signed a four-year $2.2 billion minimum-commitment supply deal with a Tier-1 hyperscaler on November 24, 2026.",
+                            "Q3 2026 revenue hit a record $269.9 million (+127.5% YoY), returning AAOI to GAAP profitability at $6.3 million.",
+                            "Q4 2026 guidance projects sharp acceleration to $385 million–$420 million in revenue and $0.48–$0.63 non-GAAP EPS.",
+                            "Data center revenue jumped 254.2% YoY to $155.6 million in Q3 2026, driven by 400G and 800G AI optics demand."
                         ],
                "risks":  [
-                             "Ongoing shareholder dilution from the active $550 million ATM equity program.",
-                             "Execution and electrical-power delays at U.S. manufacturing facilities in Texas.",
-                             "High customer concentration in a few Tier-1 hyperscalers with no customer CapEx backing.",
-                             "Margin pressure (28.7% non-GAAP gross margin) and negative free cash flow from heavy inventory and equipment spending."
+                             "Ongoing equity dilution from the November 17 $550 million ATM program and prior 2026 offerings.",
+                             "Negative operating and free cash flow driven by $702.1 million in 9M 2026 capital expenditures.",
+                             "Gross margin compression if 400G mix persists or 800G/1.6T yields ramp slower than planned.",
+                             "Heavy customer concentration, including Tier-1 hyperscaler execution risk and Digicomm at 41.9% of 9M 2026 revenue.",
+                             "U.S. manufacturing electrical power and construction timeline delays in Texas."
                          ],
-               "summary":  "Applied Optoelectronics (AAOI) closed at $34.46 on December 10, 2026, down 85.3% from its $233.67 52-week high despite record Q3 revenue of $269.9 million (+127.5% YoY) and a November 24 four-year, $2.2 billion take-or-pay hyperscaler deal for 800G transceivers and laser diodes. The severe sell-off reflects investor fatigue over heavy dilution—following a $588 million stock raise in October and a new $550 million ATM filing on November 17—alongside U.S. power delays and high cash burn. Technicals remain firmly bearish, putting the moat thesis on watch.",
-               "technical":  "AAOI\u0027s technical posture is firmly bearish after falling 6.92% on December 10 to $34.46, closing near its $34.41 session low. The trend is steeply downward: price sits far below all three exponential moving averages (EMAs — trend-following price averages), which are bearishly stacked with EMA 50 ($60.57) below EMA 100 ($79.93) and EMA 200 ($88.26). Price has shed 85.3% from its $233.67 52-week high and hovers near the bottom of its $26.80–$233.67 yearly range. In the Bollinger Bands (20-day volatility channels), AAOI trades in the lower half between the middle band resistance at $40.77 and lower band support at $30.81, with major support at the $26.80 52-week low. Momentum shows weak pressure with only tentative stabilization: RSI 14 (a 0–100 momentum gauge; under 30 is oversold) sits at 33.99, nearing oversold territory. MACD (12/26/9, a trend-momentum indicator) remains deeply negative at -7.39, though slightly above its -8.45 signal line (histogram +1.06), hinting at slower downside speed rather than reversal. Volume of 7.48 million shares was 36% below the 20-day average (11.72 million), showing persistent selling without capitulation."
+               "summary":  "Applied Optoelectronics (AAOI) closed at $32.19 on December 24, 2026—down 86.2% from its 52-week high of $233.67—despite strong AI optics momentum. On November 5, Q3 2026 revenue hit a record $269.9 million (+127.5% YoY) with a return to GAAP profit ($6.3 million), followed on November 24 by a four-year $2.2 billion Tier-1 hyperscale supply deal. However, a $550 million ATM equity offering on November 17, heavy capital spending ($702.1 million in nine months), and margin pressure keep the stock in a steep downtrend.",
+               "technical":  "AAOI remains in a firm bearish trend as of December 24, 2026 (501 trading days of history). The $32.19 close sits below all three exponential moving averages in strict bearish order—EMA 50 (50-day average) at $51.66, EMA 100 at $71.53, and EMA 200 at $83.02—leaving the stock 37.7% below its EMA 50 and 61.2% below its EMA 200. On momentum, MACD (12/26/9, a trend-following gauge) stands at -5.12 above its -6.01 signal line, creating a positive +0.89 histogram that signals fading downward momentum rather than a confirmed reversal. RSI 14 (a 0–100 momentum gauge; under 30 is oversold) reads 36.66—weak, approaching oversold, yet not washed out. Inside the Bollinger Bands (20/2, a volatility envelope), price sits in the lower half between the $28.47 lower band and $36.55 midline, well below the $44.64 upper band. Price is also just $2.13 above its $30.06 52-week low and 86.2% below its $233.67 high. Volume was 4.27 million shares versus a 9.09 million 20-day average (47%), showing light conviction on the -0.46% dip. Key support lies at $30.06 and $28.47; resistance sits at $36.55, $44.64, and $51.66."
            },
     "th":  {
-               "caution":  "ความเสี่ยงเฉพาะหน้าที่กดดันมากที่สุดคือการเพิ่มทุนต่อเนื่อง หลัง AAOI ระดมทุนผ่าน ATM ไปแล้วราว $588 ล้านในเดือนตุลาคม 2026 และยื่นโครงการใหม่อีก $550 ล้านในวันที่ 17 พฤศจิกายน เนื่องจากสัญญา $2.2 พันล้านไม่ได้มีเงินลงทุน CapEx จากลูกค้าช่วยหนุน บริษัทจึงต้องแบกรับต้นทุนขยายโรงงานและสต็อกเองท่ามกลางอัตรากำไรขั้นต้นเพียง 28.7% หากการจัดหาไฟฟ้าในสหรัฐฯ หรือการผ่านรับรองสินค้าล่าช้าอีก อาจนำไปสู่การเพิ่มทุนเพิ่มเติมได้",
+               "caution":  "ความเสี่ยงหลักสำหรับผู้ถือระยะยาวยังอยู่ที่การเพิ่มทุนที่ทำให้หุ้นเจือจางและอัตราการใช้เงินสดสูง งบลงทุนที่พุ่งถึง $702.1 ล้านในช่วง 9 เดือนแรกของปี 2026 (เฉพาะ Q3 ถึง $501 ล้าน) ทำให้กระแสเงินสดอิสระยังติดลบ และนำไปสู่โครงการขายหุ้น ATM มูลค่า $550 ล้านเมื่อวันที่ 17 พ.ย. 2026 ด้านอัตรากำไรขั้นต้น Non-GAAP ใน Q3 ที่ 28.7% ก็ต่ำกว่าคาดการณ์เดิม 29%–30.5% อีกทั้งการขยายโรงงานในสหรัฐฯ ยังเผชิญความล่าช้าด้านระบบไฟฟ้าและการก่อสร้าง หากส่งมอบตามสัญญาลูกค้าระดับไฮเปอร์สเกลล่าช้าจะกดดันความเชื่อมั่นอย่างหนัก",
                "cons":  [
-                            "ยื่นขายหุ้นเพิ่มทุนแบบ ATM วงเงิน $550 ล้านเมื่อ 17 พ.ย. 2026 ต่อเนื่องจากที่เพิ่งระดมทุน $588 ล้านในเดือน ต.ค. สร้างแรงกดดัน Dilution รุนแรง",
-                            "ราคาหุ้นอยู่ที่ $34.46 ร่วงลง 85.3% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $233.67 และยังอยู่ในแนวโน้มขาลงเต็มตัวต่ำกว่าเส้นค่าเฉลี่ยหลักทั้งหมด",
-                            "การขยายกำลังผลิตในสหรัฐฯ ล่าช้าจากปัญหาการจัดหาไฟฟ้า ขณะที่อัตรากำไรขั้นต้น non-GAAP ไตรมาส 3 ลดลงจาก 29.8% เหลือ 28.7%",
-                            "สัญญา $2.2 พันล้านไม่มีเงินสนับสนุน CapEx จากลูกค้า ทำให้การใช้เงินสดและสินค้าคงคลัง ($378 ล้าน) ยังสูงมาก",
-                            "นักวิเคราะห์หลายรายหั่นราคาเป้าหมายเมื่อ 6 พ.ย. 2026 เช่น Rosenblatt ($220 เหลือ $115) และ Needham ($170 เหลือ $100)"
+                            "เมื่อวันที่ 17 พ.ย. 2026 บริษัทยื่นเปิดโครงการขายหุ้นเพิ่มทุนแบบ ATM มูลค่า $550 ล้าน กดดันความกังวลเรื่อง Dilution ของผู้ถือหุ้น",
+                            "งบลงทุน (Capex) พุ่งสูงถึง $702.1 ล้านในช่วง 9 เดือนแรกของปี 2026 ทำให้กระแสเงินสดอิสระยังติดลบหนัก",
+                            "อัตรากำไรขั้นต้น Non-GAAP ใน Q3 2026 อยู่ที่ 28.7% ต่ำกว่าคาดการณ์เดิมที่ 29%–30.5% จากสัดส่วนสินค้า 400G ที่สูงขึ้น",
+                            "การขยายกำลังผลิตในสหรัฐฯ เผชิญความล่าช้าด้านไฟฟ้าและการก่อสร้าง ขณะที่ราคาหุ้นร่วงลง 86.2% จากจุดสูงสุดในรอบ 52 สัปดาห์"
                         ],
-               "fundamental":  "Applied Optoelectronics กำลังเปลี่ยนผ่านจากผู้ผลิตอุปกรณ์เคเบิลทีวีไปสู่ผู้ผลิตอุปกรณ์เชื่อมต่อแสงสำหรับศูนย์ข้อมูล AI โดยอาศัยจุดแข็งด้านการผลิตเลเซอร์เองสำหรับตัวรับส่งแสง 400G, 800G และ 1.6T รายได้ไตรมาส 3/2026 พุ่ง 127.5% YoY แตะ $269.9 ล้าน นำโดยกลุ่ม Data Center ที่โต 254% สู่ $155.6 ล้าน ดันสัดส่วนรายได้ TTM ของ Data Center ขึ้นเป็น 56% เทียบกับ CATV ที่ 42% พร้อมพลิกมีกำไรสุทธิ GAAP $6.3 ล้าน และคาดการณ์รายได้ไตรมาส 4 ที่ $385–$420 ล้าน อย่างไรก็ตาม ราคาหุ้นที่ทรุดหนักสะท้อนความขัดแย้งระหว่างอุปสงค์ที่แข็งแกร่งจากสัญญา take-or-pay $2.2 พันล้าน กับภาระใช้เงินลงทุนสูงทั้ง CapEx ไตรมาสละ $50.1 ล้าน เงินจ่ายล่วงหน้าเครื่องจักร $142.8 ล้าน และสินค้าคงคลัง $378 ล้าน ซึ่งบริษัทเลือกแก้ด้วยการออกหุ้น ATM ซ้ำหลายรอบ จึงจัดสถานะ Moat ไว้ที่ต้องเฝ้าติดตาม",
-               "headline":  "AAOI ดิ่ง 85% จากจุดสูงสุด แรงกดดันเพิ่มทุนกลบข่าวดีดีล AI $2.2 พันล้าน",
+               "fundamental":  "Applied Optoelectronics ผลิตเลเซอร์และโมดูลรับส่งสัญญาณแสง (optical transceivers) แบบบูรณาการแนวดิ่งสำหรับศูนย์ข้อมูล รวมถึงอุปกรณ์เครือข่ายเคเบิลทีวี (CATV) ในปีงบประมาณ FY2025 รายได้หลักยังมาจาก CATV ที่ 53.8% ($245.1 ล้าน) ส่วน Data Center อยู่ที่ 42.9% ($195.7 ล้าน) แต่สัดส่วนพลิกกลับอย่างรวดเร็วใน Q3 2026 (สิ้นสุด 30 ก.ย. 2026) โดยรายได้รวมทำสถิติสูงสุด $269.9 ล้าน (+127.5% YoY) แบ่งเป็น Data Center พุ่ง 254.2% สู่ $155.6 ล้าน (57.6% ของยอดขาย) และ CATV โต 57% สู่ $110.9 ล้าน บริษัทพลิกกลับมามีกำไรสุทธิ GAAP $6.3 ล้าน ($0.07 ต่อหุ้นปรับลด) และให้แนวทางรายได้ Q4 2026 ที่ $385 ล้าน–$420 ล้าน อย่างไรก็ดี การขยายกำลังการผลิตต้องใช้งบลงทุนมหาศาลถึง $702.1 ล้านใน 9 เดือนแรกปี 2026 และถือเงินสดรวมเงินสดติดภาระ $621.5 ล้าน ทำให้ต้องพึ่งพาการขายหุ้นเพิ่มทุนควบคู่ไปกับสัญญา $2.2 พันล้านกับลูกค้าระดับ Tier-1",
+               "headline":  "ออเดอร์ AI ทำสถิติใหม่ แต่ถูกกดดันจากการเพิ่มทุนและขาลงลึก",
                "news":  [
-                            "วันที่ 5 พ.ย. 2026 AAOI รายงานรายได้ไตรมาส 3 สูงสุดเป็นประวัติการณ์ที่ $269.9 ล้าน (+127.5% YoY) พลิกมีกำไร GAAP $6.3 ล้าน และให้กรอบรายได้ไตรมาส 4 ที่ $385–$420 ล้าน แต่ยอมรับว่าการขยายโรงงานในสหรัฐฯ ล่าช้าจากเรื่องระบบไฟฟ้า",
-                            "วันที่ 6 พ.ย. 2026 นักวิเคราะห์หลายสำนักหั่นราคาเป้าหมายลงแรงแม้ส่วนใหญ่ยังให้คำแนะนำ Buy เช่น Rosenblatt ($220 เป็น $115), Needham ($170 เป็น $100), B. Riley ($92 เป็น $45) และ Raymond James ($178 เป็น $165) จากความกังวลด้านภาระเงินทุนและการหดตัวของมูลค่าหุ้น",
-                            "วันที่ 17 พ.ย. 2026 บริษัทยื่นแบบ 8-K เปิดโครงการขายหุ้นเพิ่มทุนแบบ ATM วงเงิน $550 ล้านผ่าน Raymond James และ Needham กดดันหุ้นร่วง 8–10% หลังเพิ่งปิดการขายหุ้น ATM $588 ล้านไปเมื่อเดือน ต.ค.",
-                            "วันที่ 24 พ.ย. 2026 AAOI ประกาศสัญญาระยะยาว 4 ปี (ธ.ค. 2026–ธ.ค. 2030) มูลค่าขั้นต่ำ $2.2 พันล้านกับลูกค้ารายใหญ่ระดับ Tier-1 hyperscaler แบ่งเป็นตัวรับส่งแสง 800G มูลค่า $1.5 พันล้านในปี 2027 และเลเซอร์ไดโอด $0.7 พันล้านในปี 2028–2029",
-                            "วันที่ 9 ธ.ค. 2026 CFO Stefan Murry ยืนยันบนเวที Raymond James TMT Conference ว่าสัญญาหลักทั้งสองฉบับกับ hyperscaler มีเงื่อนไข take-or-pay ช่วยเพิ่มความชัดเจนของรายได้ขั้นต่ำ แม้หุ้นยังอ่อนตัวตามแรงขายหุ้นเทคฯ ภาพรวม"
+                            "เมื่อวันที่ 24 พ.ย. 2026 AAOI ลงนามสัญญาจัดส่งสินค้าระยะเวลา 4 ปี (ธ.ค. 2026–ธ.ค. 2030) กับลูกค้า Data Center ระดับ Tier-1 โดยมีคำสั่งซื้อขั้นต่ำ $2.2 พันล้าน แบ่งเป็นโมดูล 800G มูลค่า $1.5 พันล้านในปี 2027 และเลเซอร์ไดโอด $700 ล้านในปี 2028–2029 โดยผู้บริหารระบุว่าความต้องการรวมอาจสูงเกิน $10 พันล้านขึ้นกับกำลังการผลิตในอนาคต",
+                            "เมื่อวันที่ 17 พ.ย. 2026 บริษัทยื่นแบบ Form 8-K เปิดโครงการขายหุ้นสามัญแบบ At-The-Market (ATM) มูลค่าไม่เกิน $550 ล้าน ผ่าน Raymond James และ Needham ซึ่งเป็นโครงการเพิ่มทุนรายใหญ่รอบที่ 4 ของปี และส่งให้ราคาหุ้นร่วงราว 8%–10% จากความกังวลเรื่อง Dilution",
+                            "เมื่อวันที่ 5 พ.ย. 2026 AAOI รายงานรายได้ Q3 2026 สูงสุดเป็นประวัติการณ์ที่ $269.9 ล้าน (+127.5% YoY) และพลิกกลับมามีกำไรสุทธิ GAAP $6.3 ล้าน พร้อมให้แนวทาง Q4 2026 ที่รายได้ $385 ล้าน–$420 ล้าน และ Non-GAAP EPS $0.48–$0.63 แต่อัตรากำไรขั้นต้น Non-GAAP ที่ 28.7% ต่ำกว่าคาดการณ์เดิม (29%–30.5%) และงบลงทุนไตรมาสเดียวพุ่งถึง $501 ล้าน",
+                            "เมื่อวันที่ 9 ธ.ค. 2026 CFO/CSO Stefan Murry เข้าร่วมงาน Raymond James TMT \u0026 Consumer Conference เพื่ออัปเดตความคืบหน้าการขยายกำลังการผลิต ท่ามกลางแรงเทขายในหุ้นกลุ่มเทคโนโลยีเดือนธันวาคมที่กดดันราคาหุ้นลงมาเคลื่อนไหวบริเวณ $30 ต้นๆ"
                         ],
-               "opportunity":  "หาก AAOI ขยายกำลังผลิตในเท็กซัสและเอเชียได้ตามแผน—ตั้งเป้า 800G/1.6T เกิน 500,000 ชิ้นต่อเดือนภายในสิ้นปี 2026 และแตะ 1 ล้านชิ้นภายในสิ้นปี 2027—ฐานสัญญา take-or-pay $2.2 พันล้านจะช่วยให้เห็นภาพรายได้ระยะยาวชัดเจนขึ้นมาก ขณะที่ดีลเลเซอร์ไดโอด $0.7 พันล้านสำหรับปี 2028–2029 ยังตอกย้ำจุดแข็งการผลิตเลเซอร์เองเพื่อรองรับเทคโนโลยี co-packaged optics (CPO) ด้วยเงินสดไตรมาส 3 ที่ $621.5 ล้านบวกเงินเพิ่มทุนเดือน ต.ค. อีก $588 ล้าน หากชะลอการขายหุ้นเพิ่มทุนและดันมาร์จิ้นขึ้นได้ ช่องว่างระหว่างราคาหุ้นกับพื้นฐานอาจแคบลง",
-               "opportunityCheck":  "คะแนนย่อยด้านโอกาส AI บนหน้าเว็บส่วนใหญ่สมเหตุสมผล แต่ควรปรับสองจุด จุดแรกคือสัดส่วนรายได้ AI ที่ดูสูงไปเล็กน้อย เพราะหน้าเว็บประเมิน Data Center ไว้ถึงสามในสี่ ทั้งที่ตัวเลขจริงรอบ 12 เดือนถึง ก.ย. 2026 อยู่ที่ Data Center 56% และเคเบิลทีวี 42% ซึ่งยังอยู่ระหว่างเปลี่ยนผ่าน ส่วนคะแนนด้านตำแหน่งการแข่งขันควรถูกขยับขึ้นเล็กน้อยหลังคว้าสัญญา take-or-pay มูลค่า $2.2 พันล้านจาก hyperscaler ระดับ Tier-1 ขณะที่อำนาจต่อรองราคายังควรอยู่ในระดับจำกัดจากมาร์จิ้น 28.7% ไม่มีลูกค้าช่วยออก CapEx และต้องพึ่งพาการเพิ่มทุนสูง",
+               "opportunity":  "หาก AAOI สามารถขยายกำลังการผลิตในรัฐเท็กซัสและต่างประเทศได้ตามแผน สัญญาระยะยาวขั้นต่ำ $2.2 พันล้านจะช่วยสร้างความชัดเจนด้านรายได้หลายปีทั้งจากโมดูล 800G และเลเซอร์ไดโอดที่มีมาร์จิ้นสูงกว่าสำหรับเทคโนโลยี co-packaged optics ในอนาคต บริษัทตั้งเป้ากำลังผลิตสินค้า 800G และ 1.6T เกิน 500,000 ชิ้นต่อเดือนภายในสิ้นปี 2026 และ 1 ล้านชิ้นภายในสิ้นปี 2027 หากทำรายได้ Q4 2026 ได้ตามเป้า $385 ล้าน–$420 ล้าน พร้อมยกระดับมาร์จิ้นสู่ 29.5%–31% จะช่วยบรรเทาแรงกดดันด้านเงินทุนได้ในระยะต่อไป",
+               "opportunityCheck":  "มีคะแนนย่อยสองด้านที่ควรปรับครับ ด้านแรกคือสัดส่วนรายได้ AI (exposure) ซึ่งควรปรับลดลงเล็กน้อย เพราะหน้าเว็บเคยประเมินว่า FY2025 มาจาก Data Center ถึง 75% แต่แบบ Form 10-K ระบุว่ามาจาก CATV 53.8% และ Data Center เพียง 42.9% (แม้ใน Q3 2026 จะพุ่งขึ้นเป็น 57.6% แล้วก็ตาม) ด้านที่สองคือตำแหน่งการแข่งขัน (position) ซึ่งควรปรับขึ้นเล็กน้อย หลังบริษัทคว้าสัญญาระยะเวลา 4 ปีขั้นต่ำ $2.2 พันล้านจากลูกค้าระดับ Tier-1 ส่วนด้านการเติบโตของตลาด อำนาจต่อรองคอขวด และโอกาสต่อยอดถือว่าอยู่ในระดับเหมาะสมแล้วเมื่อคำนึงถึงความเสี่ยงด้านการดำเนินงานและการเพิ่มทุน",
                "pros":  [
-                            "คว้าสัญญาระยะยาว 4 ปี มูลค่าขั้นต่ำ $2.2 พันล้านเมื่อ 24 พ.ย. 2026 (ตัวรับส่งแสง 800G ปี 2027 มูลค่า $1.5 พันล้าน และเลเซอร์ไดโอดปี 2028–2029 มูลค่า $0.7 พันล้าน)",
-                            "CFO Stefan Murry ยืนยันเมื่อ 9 ธ.ค. 2026 ว่าสัญญากับ hyperscaler รายใหญ่ทั้งสองฉบับเป็นแบบ take-or-pay ช่วยล็อกความชัดเจนของรายได้ขั้นต่ำ",
-                            "รายได้ไตรมาส 3/2026 ทำสถิติสูงสุด $269.9 ล้าน (+127.5% YoY) พลิกมีกำไร GAAP $6.3 ล้าน พร้อมคาดการณ์รายได้ไตรมาส 4 พุ่งสู่ $385–$420 ล้าน",
-                            "รายได้กลุ่ม Data Center ไตรมาส 3 โต 254% YoY แตะ $155.6 ล้าน และมีเงินสดสิ้นไตรมาส $621.5 ล้านก่อนรับเงินเพิ่มทุนอีก $588 ล้านในเดือน ต.ค."
+                            "ลงนามสัญญาระยะยาว 4 ปี ขั้นต่ำ $2.2 พันล้าน กับลูกค้า Hyperscaler ระดับ Tier-1 เมื่อวันที่ 24 พ.ย. 2026",
+                            "รายได้ Q3 2026 ทำสถิติใหม่ที่ $269.9 ล้าน (+127.5% YoY) และพลิกกลับมามีกำไรสุทธิ GAAP $6.3 ล้าน",
+                            "แนวทางผลประกอบการ Q4 2026 คาดรายได้เร่งตัวสู่ $385 ล้าน–$420 ล้าน และ Non-GAAP EPS $0.48–$0.63",
+                            "รายได้ Data Center ไตรมาส 3 พุ่ง 254.2% YoY แตะ $155.6 ล้าน จากความต้องการอุปกรณ์ AI 400G และ 800G"
                         ],
                "risks":  [
-                             "ความเสี่ยง Dilution ต่อเนื่องจากโครงการขายหุ้นเพิ่มทุน ATM วงเงิน $550 ล้านที่ยังเปิดอยู่",
-                             "ความล่าช้าในการขยายโรงงานและระบบไฟฟ้าในรัฐเท็กซัส สหรัฐอเมริกา",
-                             "การพึ่งพาลูกค้า hyperscaler รายใหญ่ไม่กี่รายโดยไม่มีเงินสนับสนุน CapEx จากลูกค้า",
-                             "แรงกดดันต่ออัตรากำไรขั้นต้น (non-GAAP 28.7%) และกระแสเงินสดอิสระติดลบจากการลงทุนเครื่องจักรและสต็อกสินค้าจำนวนมาก"
+                             "ความเสี่ยงจากการเจือจางหุ้น (Dilution) จากโครงการ ATM มูลค่า $550 ล้านเมื่อวันที่ 17 พ.ย. และรอบก่อนหน้าในปี 2026",
+                             "กระแสเงินสดจากการดำเนินงานและกระแสเงินสดอิสระติดลบจากงบลงทุน $702.1 ล้านในช่วง 9 เดือนแรกปี 2026",
+                             "แรงกดดันต่ออัตรากำไรขั้นต้นหากสัดส่วนสินค้า 400G ยังสูง หรือผลผลิตการผลิต 800G/1.6T ขยายตัวช้ากว่าแผน",
+                             "การกระจุกตัวของลูกค้าสูง ทั้งลูกค้าระดับ Tier-1 และ Digicomm ซึ่งคิดเป็น 41.9% ของรายได้ 9 เดือนแรกปี 2026",
+                             "ความล่าช้าด้านระบบไฟฟ้าและการก่อสร้างโรงงานผลิตในรัฐเท็กซัส สหรัฐอเมริกา"
                          ],
-               "summary":  "Applied Optoelectronics (AAOI) ปิดที่ $34.46 เมื่อ 10 ธ.ค. 2026 ร่วงลงถึง 85.3% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $233.67 แม้รายได้ไตรมาส 3/2026 ทำสถิติใหม่ $269.9 ล้าน (+127.5% YoY) และเพิ่งประกาศสัญญา take-or-pay 4 ปีมูลค่า $2.2 พันล้านเมื่อ 24 พ.ย. แรงขายหนักมาจากความกังวลเรื่อง Dilution หลังเพิ่มทุน $588 ล้านในเดือน ต.ค. และยื่นขายหุ้น ATM อีก $550 ล้านเมื่อ 17 พ.ย. ประกอบกับปัญหาไฟฟ้าล่าช้าในสหรัฐฯ ภาพเทคนิคยังเป็นขาลงชัดเจน และต้องเฝ้าติดตามความแข็งแกร่งของ Moat ต่อไป",
-               "technical":  "ภาพรวมทางเทคนิคของ AAOI ยังเป็นขาลงชัดเจน หลังร่วง 6.92% เมื่อวันที่ 10 ธ.ค. ปิดที่ $34.46 ใกล้จุดต่ำสุดระหว่างวันที่ $34.41 โครงสร้างแนวโน้มอ่อนแอมาก โดยราคาอยู่ต่ำกว่าเส้น EMA (เส้นค่าเฉลี่ยเคลื่อนที่แบบถ่วงน้ำหนักเพื่อดูแนวโน้ม) ทั้งสามเส้นซึ่งเรียงตัวแบบขาลงเต็มรูป ได้แก่ EMA 50 ($60.57) ต่ำกว่า EMA 100 ($79.93) และ EMA 200 ($88.26) ราคาดิ่งลงแล้ว 85.3% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $233.67 และอยู่ใกล้ขอบล่างของกรอบปี $26.80–$233.67 ด้านความผันผวนในกรอบ Bollinger Bands (กรอบราคา 20 วันเพื่อดูความผันผวน) ราคาเคลื่อนไหวในโซนล่างระหว่างแนวต้านเส้นกลางที่ $40.77 และแนวรับกรอบล่างที่ $30.81 โดยมีแนวรับสำคัญถัดไปที่จุดต่ำสุด 52 สัปดาห์ $26.80 โมเมนตัมยังอ่อนแรงแต่เริ่มชะลอความเร็วขาลงเล็กน้อย ค่า RSI 14 (ดัชนีวัดแรงซื้อขาย 0–100 ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 33.99 ใกล้เขตขายมากเกินไป ส่วน MACD (12/26/9 ตัวชี้วัดแรงส่งของแนวโน้ม) ยังติดลบลึกที่ -7.39 แม้ขยับเหนือเส้น Signal ที่ -8.45 (histogram +1.06) ซึ่งสะท้อนแค่แรงลงชะลอตัวไม่ใช่การกลับตัว ปริมาณซื้อขาย 7.48 ล้านหุ้น ต่ำกว่าค่าเฉลี่ย 20 วัน (11.72 ล้านหุ้น) ราว 36% บ่งชี้แรงขายยังมีต่อเนื่องแต่ยังไม่เกิดสัญญาณเทขายล้างพอร์ต"
+               "summary":  "หุ้น Applied Optoelectronics (AAOI) ปิดที่ $32.19 เมื่อวันที่ 24 ธ.ค. 2026 ร่วงลง 86.2% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $233.67 แม้ธุรกิจออปติกสำหรับ AI จะเติบโตแรง โดยวันที่ 5 พ.ย. รายงานรายได้ Q3 2026 สูงสุดเป็นประวัติการณ์ $269.9 ล้าน (+127.5% YoY) และพลิกมีกำไร GAAP $6.3 ล้าน ตามด้วยสัญญาจัดส่งขั้นต่ำ $2.2 พันล้านเมื่อวันที่ 24 พ.ย. แต่โครงการขายหุ้น ATM มูลค่า $550 ล้านเมื่อวันที่ 17 พ.ย. งบลงทุนที่สูงถึง $702.1 ล้านใน 9 เดือน และแรงกดดันต่อมาร์จิ้นยังกดหุ้นอยู่ในขาลงลึก",
+               "technical":  "ภาพเทคนิคของ AAOI ณ วันที่ 24 ธ.ค. 2026 (ข้อมูลย้อนหลัง 501 วันทำการ) ยังคงอยู่ในแนวโน้มขาลงชัดเจน ราคาปิด $32.19 อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียลทั้งสามเส้นตามลำดับขาลง ได้แก่ EMA 50 (เส้นเฉลี่ย 50 วัน) ที่ $51.66, EMA 100 ที่ $71.53 และ EMA 200 ที่ $83.02 โดยต่ำกว่า EMA 50 อยู่ 37.7% และต่ำกว่า EMA 200 ถึง 61.2% ด้านโมเมนตัม MACD (12/26/9 เครื่องมือวัดแนวโน้ม) อยู่ที่ -5.12 เหนือเส้น Signal ที่ -6.01 ทำให้ Histogram เป็นบวก +0.89 สะท้อนว่าแรงขายเริ่มชะลอตัวลงแต่ยังไม่ยืนยันการกลับตัว ส่วน RSI 14 (มาตรวัดโมเมนตัม 0–100 ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 36.66 อ่อนแอและเข้าใกล้เขตขายมากเกินไปแต่ยังไม่ถึงขั้นสุดโต่ง ในกรอบ Bollinger Bands (20/2 กรอบความผันผวน) ราคาอยู่ในครึ่งล่างระหว่างขอบล่าง $28.47 และเส้นกลาง $36.55 ห่างจากขอบบน $44.64 และอยู่เหนือจุดต่ำสุด 52 สัปดาห์ที่ $30.06 เพียง $2.13 (ต่ำกว่าจุดสูงสุด $233.67 อยู่ 86.2%) ปริมาณซื้อขายอยู่ที่ 4.27 ล้านหุ้น เทียบค่าเฉลี่ย 20 วันที่ 9.09 ล้านหุ้น (47%) จึงยืนยันแรงขายได้ไม่มาก แนวรับสำคัญอยู่ที่ $30.06 และ $28.47 ส่วนแนวต้านอยู่ที่ $36.55, $44.64 และ $51.66"
            },
     "sources":  [
                     {
-                        "date":  "2026-11-05",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "Applied Optoelectronics, Inc. Form 10-Q (Q3 2026)",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1158114/000143774926035282/0001437749-26-035282-index.htm"
-                    },
-                    {
-                        "date":  "2026-11-05",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "Applied Optoelectronics, Inc. Form 8-K (Q3 2026 Financial Results)",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1158114/000168316826008351/0001683168-26-008351-index.htm"
-                    },
-                    {
-                        "date":  "2026-11-17",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "Applied Optoelectronics, Inc. Form 8-K ($550M ATM Equity Distribution Agreement)",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1158114/000110465926129055/0001104659-26-129055-index.htm"
-                    },
-                    {
-                        "date":  "2026-11-24",
-                        "publisher":  "Applied Optoelectronics Investor Relations",
-                        "title":  "AOI Announces Multi-Year Long-Term Agreement with Tier-1 Hyperscale Datacenter Customer \u0026 Conference Releases",
-                        "url":  "https://investors.ao-inc.com/news-releases"
+                        "date":  "2026-02-26",
+                        "publisher":  "U.S. SEC EDGAR",
+                        "title":  "Applied Optoelectronics, Inc. Form 10-K for Fiscal Year Ended December 31, 2025",
+                        "url":  "https://www.sec.gov/Archives/edgar/data/1158114/000143774926005875/aaoi20251231_10k.htm"
                     },
                     {
                         "date":  "2026-02-26",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "Applied Optoelectronics, Inc. Form 10-K (FY2025 Annual Report)",
+                        "publisher":  "U.S. SEC EDGAR",
+                        "title":  "Form 10-K Filing Index — Applied Optoelectronics, Inc. (CIK 0001158114)",
                         "url":  "https://www.sec.gov/Archives/edgar/data/1158114/000143774926005875/0001437749-26-005875-index.htm"
+                    },
+                    {
+                        "date":  "2026-11-05",
+                        "publisher":  "U.S. SEC EDGAR",
+                        "title":  "Applied Optoelectronics, Inc. Form 10-Q for Quarterly Period Ended September 30, 2026",
+                        "url":  "https://www.sec.gov/Archives/edgar/data/1158114/000110465926117769/aaoi20260930_10q.htm"
+                    },
+                    {
+                        "date":  "2026-11-17",
+                        "publisher":  "U.S. SEC EDGAR",
+                        "title":  "Applied Optoelectronics, Inc. EDGAR Filings (Q3 2026 Results 8-K \u0026 $550M ATM Agreement 8-K)",
+                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0001158114"
                     }
                 ],
     "revenueMix":  {
-                       "fiscalYear":  "TTM Sep 2026",
+                       "fiscalYear":  "FY2025",
                        "segments":  [
+                                        {
+                                            "ai":  "none",
+                                            "name":  "Cable TV (CATV)",
+                                            "name_th":  "อุปกรณ์เครือข่ายเคเบิลทีวี (CATV)",
+                                            "pct":  53.8
+                                        },
                                         {
                                             "ai":  "ai",
                                             "name":  "Data Center",
                                             "name_th":  "ศูนย์ข้อมูล (Data Center)",
-                                            "pct":  56
+                                            "pct":  42.9
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Cable TV (CATV)",
-                                            "name_th":  "เคเบิลทีวี (CATV)",
-                                            "pct":  42
+                                            "name":  "Telecom",
+                                            "name_th":  "โทรคมนาคม (Telecom)",
+                                            "pct":  3
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Other (Telecom \u0026 FTTH)",
-                                            "name_th":  "อื่นๆ (โทรคมนาคมและ FTTH)",
-                                            "pct":  2
+                                            "name":  "FTTH \u0026 Other",
+                                            "name_th":  "ไฟเบอร์ถึงบ้านและอื่นๆ (FTTH \u0026 Other)",
+                                            "pct":  0.3
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/1158114/000143774926035282/0001437749-26-035282-index.htm"
+                       "source":  "https://www.sec.gov/Archives/edgar/data/1158114/000143774926005875/aaoi20251231_10k.htm"
                    }
 }

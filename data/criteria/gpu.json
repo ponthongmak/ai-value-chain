@@ -1,0 +1,132 @@
+{
+    "sector":  "gpu",
+    "name":  "Data centers \u0026 GPU cloud",
+    "industries":  "Damodaran US (Jan 2026): R.E.I.T. (190 firms; DLR, EQIX, IRM and leased-campus builders APLD/CIFR/CORZ/WULF/IREN) blended with Computer Services (64 firms; GPU clouds CRWV, NBIS)",
+    "provider":  "claude",
+    "model":  "claude-opus-5-5",
+    "account":  "Claude",
+    "generatedAt":  "2026-12-15T14:17:47Z",
+    "durationSec":  66,
+    "costUsd":  0.1845136,
+    "metrics":  {
+                    "g_rev":  {
+                                  "lo":  0.1,
+                                  "hi":  0.3,
+                                  "anchor":  "5-yr revenue CAGR: R.E.I.T. 12.59%, Computer Services 27.10% (Damodaran, Jan 2026)",
+                                  "method":  "from-average",
+                                  "why_en":  "The range runs from about the REIT CAGR minus 3 points to the Computer Services CAGR plus 3 points, so the blend of landlords and GPU clouds fits inside it.",
+                                  "why_th":  "ช่วงนี้เริ่มจาก CAGR ของกลุ่ม REIT ลบราว 3 จุด ไปถึง CAGR ของกลุ่ม Computer Services บวกราว 3 จุด เพื่อให้ครอบคลุมทั้งผู้ให้เช่าอาคารและผู้ให้บริการคลาวด์ GPU",
+                                  "sources":  [
+                                                  {
+                                                      "title":  "Historical Growth Rates in Earnings and Revenues by Industry (US)",
+                                                      "publisher":  "Aswath Damodaran, NYU Stern",
+                                                      "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histgr.html",
+                                                      "date":  "January 2026"
+                                                  }
+                                              ]
+                              },
+                    "g_gp":  {
+                                 "lo":  0.1,
+                                 "hi":  0.3,
+                                 "anchor":  "No gross-profit growth series; proxy = 5-yr revenue CAGR R.E.I.T. 12.59%, Computer Services 27.10% (Damodaran, Jan 2026)",
+                                 "method":  "from-average",
+                                 "why_en":  "No source gives gross-profit growth by industry, so this uses the same revenue-CAGR band, assuming gross margins stay roughly stable.",
+                                 "why_th":  "ไม่มีแหล่งข้อมูลที่ให้อัตราการเติบโตของกำไรขั้นต้นรายอุตสาหกรรม จึงใช้ช่วงเดียวกับ CAGR ของรายได้ โดยสมมติว่าอัตรากำไรขั้นต้นค่อนข้างคงที่",
+                                 "sources":  [
+                                                 {
+                                                     "title":  "Historical Growth Rates in Earnings and Revenues by Industry (US)",
+                                                     "publisher":  "Aswath Damodaran, NYU Stern",
+                                                     "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histgr.html",
+                                                     "date":  "January 2026"
+                                                 }
+                                             ]
+                             },
+                    "q_gpa":  {
+                                  "lo":  0.05,
+                                  "hi":  0.13,
+                                  "anchor":  "R.E.I.T. gross margin 58.08% × sales/invested capital 0.15 ≈ 0.09 gross profit/capital (Damodaran, Jan 2026)",
+                                  "method":  "from-average",
+                                  "why_en":  "Gross profit to capital for asset-heavy data-center owners works out to about 0.09 (58% gross margin × 0.15 sales/capital), and the band is about 0.5× and 1.5× that figure; this is a derived proxy, not a published GP/assets figure.",
+                                  "why_th":  "กำไรขั้นต้นต่อเงินทุนของเจ้าของศูนย์ข้อมูลซึ่งใช้สินทรัพย์มาก คำนวณได้ราว 0.09 (อัตรากำไรขั้นต้น 58% × ยอดขายต่อเงินทุน 0.15) และช่วงนี้คือราว 0.5 และ 1.5 เท่าของค่านั้น ค่านี้เป็นตัวแทนที่คำนวณเอง ไม่ใช่ตัวเลขกำไรขั้นต้นต่อสินทรัพย์ที่มีการเผยแพร่",
+                                  "sources":  [
+                                                  {
+                                                      "title":  "Operating and Net Margins by Industry Sector (US)",
+                                                      "publisher":  "Aswath Damodaran, NYU Stern",
+                                                      "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html",
+                                                      "date":  "January 2026"
+                                                  },
+                                                  {
+                                                      "title":  "Capital Expenditures by Sector (US)",
+                                                      "publisher":  "Aswath Damodaran, NYU Stern",
+                                                      "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/capex.html",
+                                                      "date":  "January 2026"
+                                                  }
+                                              ]
+                              },
+                    "q_om":  {
+                                 "lo":  0.08,
+                                 "hi":  0.24,
+                                 "anchor":  "Pre-tax operating margin: R.E.I.T. 24.64%, Computer Services 7.41% (Damodaran, Jan 2026); simple blend ≈16%",
+                                 "method":  "from-average",
+                                 "why_en":  "The two groups average about 16%, and the band is 0.5× and 1.5× that average.",
+                                 "why_th":  "ค่าเฉลี่ยของสองกลุ่มอยู่ที่ราว 16% และช่วงนี้คือ 0.5 และ 1.5 เท่าของค่าเฉลี่ยนั้น",
+                                 "sources":  [
+                                                 {
+                                                     "title":  "Operating and Net Margins by Industry Sector (US)",
+                                                     "publisher":  "Aswath Damodaran, NYU Stern",
+                                                     "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html",
+                                                     "date":  "January 2026"
+                                                 }
+                                             ]
+                             },
+                    "q_fcfm":  {
+                                   "lo":  -0.25,
+                                   "hi":  0.05,
+                                   "anchor":  "No reliable industry FCF-margin figure; Damodaran R.E.I.T. net capex/sales −12.71% (Jan 2026) understates development spending",
+                                   "method":  "none",
+                                   "why_en":  "No trustworthy published FCF margin exists for build-out-phase data centers, so these are reasoned cut-offs: heavy build-out pushes FCF negative, so below −25% is weak and above +5% is strong.",
+                                   "why_th":  "ไม่มีตัวเลขอัตรากระแสเงินสดอิสระที่เผยแพร่อย่างน่าเชื่อถือสำหรับศูนย์ข้อมูลที่อยู่ในช่วงก่อสร้างขยาย จึงใช้เกณฑ์ที่ประเมินเอง: การก่อสร้างขยายจำนวนมากทำให้กระแสเงินสดอิสระติดลบ ต่ำกว่า −25% ถือว่าอ่อน และสูงกว่า +5% ถือว่าแข็งแกร่ง",
+                                   "sources":  [
+
+                                               ]
+                               },
+                    "q_roa":  {
+                                  "lo":  0.01,
+                                  "hi":  0.05,
+                                  "anchor":  "ROE × equity share of capital: R.E.I.T. 5.04% × (1−0.632) ≈ 1.9%; Computer Services 18.25% × (1−0.541) ≈ 8.4% (Damodaran, Jan 2026); blend ≈ 3–4%",
+                                  "method":  "from-average",
+                                  "why_en":  "Return on assets, estimated as ROE × equity share of capital, blends to about 3%, and the band is about 0.5× and 1.5× that figure, so loss-makers are weak and firms clearly earning over 5% are strong.",
+                                  "why_th":  "ผลตอบแทนต่อสินทรัพย์ซึ่งประมาณจาก ROE × สัดส่วนทุนในเงินทุนทั้งหมด เฉลี่ยรวมได้ราว 3% และช่วงนี้คือราว 0.5 และ 1.5 เท่าของค่านั้น บริษัทที่ขาดทุนจึงถือว่าอ่อน และบริษัทที่ทำได้เกิน 5% อย่างชัดเจนถือว่าแข็งแกร่ง",
+                                  "sources":  [
+                                                  {
+                                                      "title":  "Return on Equity by Sector (US)",
+                                                      "publisher":  "Aswath Damodaran, NYU Stern",
+                                                      "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/roe.html",
+                                                      "date":  "January 2026"
+                                                  },
+                                                  {
+                                                      "title":  "Debt Fundamentals by Sector (US)",
+                                                      "publisher":  "Aswath Damodaran, NYU Stern",
+                                                      "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html",
+                                                      "date":  "January 2026"
+                                                  }
+                                              ]
+                              },
+                    "q_de":  {
+                                 "lo":  0.7,
+                                 "hi":  2.1,
+                                 "anchor":  "Book debt/capital: R.E.I.T. 63.18% (≈1.72× D/E), Computer Services 54.06% (≈1.18× D/E) (Damodaran, Jan 2026); blend ≈1.4×",
+                                 "method":  "from-average",
+                                 "why_en":  "Converting book debt/capital to D/E gives a blend of about 1.4×, and the band is 0.5× and 1.5× that, so a D/E below 0.7× is strong and above 2.1× is weak.",
+                                 "why_th":  "เมื่อแปลงหนี้ต่อเงินทุนตามบัญชีเป็นหนี้ต่อทุน ค่าเฉลี่ยรวมอยู่ที่ราว 1.4 เท่า และช่วงนี้คือ 0.5 และ 1.5 เท่าของค่านั้น หนี้ต่อทุนต่ำกว่า 0.7 เท่าจึงถือว่าแข็งแกร่ง และสูงกว่า 2.1 เท่าถือว่าอ่อน",
+                                 "sources":  [
+                                                 {
+                                                     "title":  "Debt Fundamentals by Sector (US)",
+                                                     "publisher":  "Aswath Damodaran, NYU Stern",
+                                                     "url":  "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/dbtfund.html",
+                                                     "date":  "January 2026"
+                                                 }
+                                             ]
+                             }
+                }
+}

@@ -2,85 +2,47 @@
     "ticker":  "CRM",
     "name":  "Salesforce",
     "symbol":  "NYSE:CRM",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:51:58Z",
+    "generatedAt":  "2026-12-25T14:42:30Z",
     "costUsd":  null,
+    "durationSec":  93,
+    "tokens":  null,
     "stance":  "bearish",
     "thesis":  "watch",
     "indicators":  {
                        "symbol":  "NYSE:CRM",
                        "yahoo":  "CRM",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:49:27Z",
-                       "price":  169.42,
-                       "open":  172.4,
-                       "high":  174.43,
-                       "low":  166.85,
-                       "volume":  11502700,
-                       "avgVolume20":  8995955,
-                       "changePct":  -3.06,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T14:41:01Z",
+                       "price":  156.67,
+                       "open":  154.57,
+                       "high":  157.03,
+                       "low":  154.45,
+                       "volume":  3993800,
+                       "avgVolume20":  10216595,
+                       "changePct":  1.87,
                        "historyDays":  501,
-                       "ema50":  206.45,
-                       "ema100":  209.35,
-                       "ema200":  211.24,
+                       "ema50":  190.5,
+                       "ema100":  200.09,
+                       "ema200":  206.13,
                        "bb":  {
-                                  "upper":  217.32,
-                                  "middle":  191.23,
-                                  "lower":  165.13
+                                  "upper":  201.5,
+                                  "middle":  171.69,
+                                  "lower":  141.89
                               },
                        "macd":  {
-                                    "macd":  -11.54,
-                                    "signal":  -10.65,
-                                    "hist":  -0.88
+                                    "macd":  -13.25,
+                                    "signal":  -13.27,
+                                    "hist":  0.02
                                 },
-                       "rsi14":  26.31,
+                       "rsi14":  26.92,
                        "high52w":  269.11,
                        "low52w":  146.32,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         153.42
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         152.76
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         150.19
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         158.37
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         157.93
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         156.66
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         163.23
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         166.11
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         165.65
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         169.52
-                                     ],
                                      [
                                          "2026-07-08",
                                          166.58
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          169.42
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         164.55
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         164.5
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         161.1
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         156.77
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         159.24
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         157.66
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         155.35
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         154.69
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         153.8
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         156.67
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          177.2,
-                                          176.24,
-                                          175.22,
-                                          174.56,
-                                          173.91,
-                                          173.23,
-                                          172.84,
-                                          172.58,
-                                          172.31,
-                                          172.2,
                                           171.98,
                                           171.6,
                                           171.28,
@@ -642,111 +634,127 @@
                                           210.38,
                                           209.32,
                                           207.96,
-                                          206.45
+                                          206.45,
+                                          204.81,
+                                          203.23,
+                                          201.58,
+                                          199.82,
+                                          198.23,
+                                          196.64,
+                                          195.02,
+                                          193.44,
+                                          191.88,
+                                          190.5
                                       ]
                    },
     "en":  {
-               "caution":  "Near-term risk centers on visibility into AI monetization. Dropping standalone Agentforce ARR disclosure in Q3 FY27 while guiding Q4 cRPO growth down to 9%–10% fuels investor skepticism that consumption-based AI credits are cannibalizing traditional seat licenses rather than expanding net spending. Free cash flow also fell 33% year-over-year to $1.5 billion in Q3, and integrating Informatica alongside the pending $5.66 billion Braze acquisition adds execution risk while the stock remains in a steep technical downtrend.",
+               "caution":  "The core risk is structural rather than cyclical: if autonomous AI agents reduce human logins, Salesforce\u0027s traditional per-seat pricing could erode faster than consumption-based Flex Credits ramp up. Management\u0027s decision to stop breaking out standalone Agentforce and Data 360 ARR in Q3 FY2027 also lowers visibility just as organic cRPO growth slows toward 9%–10% and free cash flow dips 33% year-over-year. Heavy reliance on acquisitions like Informatica adds integration risk while legal probes linger.",
                "cons":  [
-                            "Q4 FY27 cRPO growth guidance slowed sharply to 9%–10% from 14% in Q3, triggering a post-earnings sell-off.",
-                            "Management stopped disclosing standalone Agentforce ARR in Q3 FY27, reducing transparency into direct AI monetization.",
-                            "Q3 FY27 free cash flow dropped 33% year-over-year to $1.5 billion amid heavy M\u0026A integration and tax timing.",
-                            "Stock trades at $169.42, nearly 20% below its EMA 200 ($211.24) with bearish momentum and multiple December analyst target cuts."
+                            "Q4 FY2027 revenue guidance ($12.14B–$12.29B) missed consensus (~$12.34B) and implies growth slowing to 8%–10%.",
+                            "KeyBanc downgraded CRM to Underweight ($145 target) on Dec 16, citing CIOs cutting SaaS spend to fund AI.",
+                            "Free cash flow fell 33% year-over-year to $1.5B in Q3 FY2027 while operating cash flow dropped 29%.",
+                            "Management stopped disclosing standalone Agentforce/Data 360 ARR in Q3 FY2027, reducing AI monetization visibility.",
+                            "Pomerantz LLP opened a shareholder investigation following the Dec 2 guidance miss and Dec 3 sell-off."
                         ],
-               "fundamental":  "Salesforce sits at the application layer of the AI value chain, aiming to monetize enterprise customer data through Agentforce autonomous agents and Data 360. In Q3 FY27 (ended October 31, 2026), revenue rose 13% year-over-year to $11.63 billion (including $470 million from Informatica), with non-GAAP operating margin reaching 36.4% and non-GAAP EPS climbing 27% to $4.14. Full-year FY27 revenue guidance was raised slightly to $46.25–$46.40 billion. However, Q4 cRPO deceleration to 9%–10% and the absence of standalone Agentforce ARR highlight the friction of shifting from predictable seat-based subscriptions to usage-based AI pricing. The moat thesis of high CRM switching costs moves to watch until consumption growth visibly offsets seat pressure.",
-               "headline":  "Salesforce slides on soft Q4 cRPO outlook despite Q3 FY27 beat",
+               "fundamental":  "Salesforce runs the dominant enterprise CRM suite across Service, Sales, Platform, Slack, Integration/Analytics, and Marketing, anchored by high switching costs from deeply embedded customer data and workflows. In Q3 FY2027 (ended Oct 31, 2026), revenue grew 13% year-over-year to $11.6B (including $470M from Informatica, acquired for ~$8B in Nov 2025), non-GAAP operating margin hit 36.4%, and non-GAAP EPS rose 27% to $4.14. While Salesforce positions Agentforce and Data 360 as the application layer for enterprise AI—delivering 7.2B Agentic Work Units in Q3 and ingesting 177T records—the key debate is whether usage-based AI monetization can offset slowing traditional seat growth and IT budget reallocation toward AI infrastructure.",
+               "headline":  "Salesforce hits oversold lows as weak guidance fuels AI fears",
                "news":  [
-                            "On December 2, 2026, Salesforce reported Q3 FY27 revenue of $11.63 billion (+13% YoY) and non-GAAP EPS of $4.14, beating consensus, but shares tumbled roughly 5%–10% after Q4 revenue guidance ($12.14–$12.29 billion) and Q4 cRPO growth (9%–10%) disappointed investors.",
-                            "Also on December 2, 2026, Salesforce and OpenAI announced an expanded partnership launching \"ChatGPTforce,\" embedding Salesforce sales and marketing workflows directly into ChatGPT and deploying OpenAI models deeper across Salesforce\u0027s platform.",
-                            "Salesforce reported Agentic Work Units surging to 7.2 billion in Q3 FY27 (up from 3.2 billion in Q2) and rolled out updated Flex Credits pricing, yet notably omitted standalone Agentforce ARR after reporting $1.5 billion in Q2.",
-                            "Between December 3 and December 9, 2026, several Wall Street firms cut targets—including Piper Sandler ($280 to $230), Macquarie ($225 to $185), Bernstein ($195 to $174), and a Zacks downgrade to Hold—while Phillip Securities upgraded CRM to Buy ($251 target)."
+                            "Dec 2, 2026 — Q3 FY2027 earnings beat estimates ($11.6B revenue, $4.14 non-GAAP EPS), but Q4 revenue guidance of $12.14B–$12.29B and cRPO growth of ~9%–10% disappointed investors, triggering a 4.9% drop on Dec 3.",
+                            "Dec 16, 2026 — KeyBanc analyst Jackson Ader downgraded CRM from Sector Weight to Underweight with a $145 price target, citing a CIO survey showing 38% of enterprises expect AI to cut traditional software spend in 2H 2026.",
+                            "Dec 2, 2026 — Salesforce finalized its $25B accelerated share repurchase program, reducing diluted shares outstanding by 14%, while paying $366M in quarterly dividends.",
+                            "Dec 9–24, 2026 — Law firm Pomerantz LLP issued investor alerts announcing an investigation into Salesforce\u0027s disclosures following the Dec 2 guidance shortfall and subsequent stock slide."
                         ],
-               "opportunity":  "If Salesforce successfully transitions its massive installed base from pure seat licenses to hybrid Flex Credits and higher-tier editions, its deep customer records could turn Agentforce and the expanded OpenAI partnership into durable, high-margin expansion. Non-GAAP operating margins already stand at 36.4%, and completing the $25 billion accelerated share repurchase cut share count by 14%. With RSI 14 oversold at 26.31 near lower Bollinger Band support ($165.13), any stabilization in cRPO growth could reset sentiment.",
-               "opportunityCheck":  "The page\u0027s sub-scores rightly reflect Salesforce\u0027s modest direct AI revenue share and limited pricing-power bottleneck, since enterprise software buyers resist seat inflation and can test competing agents. However, the market-position score looks slightly generous after Q3 FY27. Decelerating Q4 cRPO guidance (9%–10%), the removal of standalone Agentforce ARR reporting, and reliance on OpenAI integration and M\u0026A (Informatica, pending Braze) suggest Salesforce\u0027s leadership in the agentic AI layer is contested rather than assured, warranting a modest trim to position.",
+               "opportunity":  "High enterprise switching costs remain intact, evidenced by $65.3B in total remaining performance obligation and top-10 deals jumping 175% year-over-year to $1.6B. If Agentforce Flex Credit refills—already half of Agentforce bookings—scale alongside Data 360 and Informatica\u0027s data governance layer, Salesforce could re-accelerate organic growth from a deeply compressed valuation base after finalizing a $25B buyback that shrank share count by 14%. Stabilizing above $146.32 would test whether pessimism has already priced in a slower software cycle.",
+               "opportunityCheck":  "The page\u0027s cautious overall posture looks broadly fair, as AI remains a minor share of Salesforce\u0027s $41.5B revenue base and faces real per-seat disruption risk. However, I would nudge the AI revenue exposure score slightly higher: combined Agentforce, Data 360, and Informatica Cloud ARR had already reached nearly $3.9B in Q2 FY2027. Conversely, I would keep bottleneck and pricing power capped—or lean lower—until management proves Agentforce Flex Credits can protect margins as CIOs shift budgets toward AI infrastructure and security.",
                "pros":  [
-                            "Q3 FY27 revenue rose 13% YoY to $11.63 billion and non-GAAP EPS jumped 27% to $4.14 on a 36.4% non-GAAP operating margin.",
-                            "Agentic Work Units more than doubled sequentially to 7.2 billion in Q3, supported by an expanded December 2 OpenAI partnership.",
-                            "Completed its $25 billion accelerated share repurchase program, retiring 133 million shares (14% of shares outstanding).",
-                            "Full-year FY27 revenue guidance was nudged up to $46.25–$46.40 billion, while RSI 14 at 26.31 signals oversold conditions."
+                            "Q3 FY2027 non-GAAP EPS jumped 27% to $4.14 on a record 36.4% non-GAAP operating margin.",
+                            "Top-10 deals surged 175% year-over-year to $1.6B, with Slack included in all ten contracts.",
+                            "Half of Agentforce bookings came from existing customers refilling consumption-based Flex Credits.",
+                            "Salesforce completed its $25B accelerated share repurchase program, cutting shares outstanding by 14%.",
+                            "RSI 14 at 26.92 signals deeply oversold conditions just 7% above the 52-week low of $146.32."
                         ],
                "risks":  [
-                             "AI agents reducing the number of human CRM seats required by enterprise customers faster than consumption credits replace lost revenue.",
-                             "Execution and integration risks from Informatica and the pending $5.66 billion Braze acquisition.",
-                             "Intensifying competition from foundation-model providers and AI-native CRM/workflow rivals eroding application-layer pricing power.",
-                             "Further slowdown in cRPO or free cash flow prompting additional institutional multiple compression."
+                             "Per-seat pricing erosion if AI agents replace human CRM users faster than Flex Credits grow.",
+                             "Corporate IT budget reallocation toward AI infrastructure, security, and hardware at the expense of SaaS vendors.",
+                             "Slowing organic revenue and cRPO growth potentially forcing greater reliance on M\u0026A to meet long-term targets.",
+                             "Integration execution risk from the ~$8B Informatica acquisition alongside reduced AI ARR disclosure transparency.",
+                             "Legal overhang from Pomerantz LLP\u0027s shareholder investigation following the December 2, 2026 guidance shortfall."
                          ],
-               "summary":  "Salesforce (CRM) closed at $169.42 on December 10, 2026, extending its slide after Q3 FY27 earnings on December 2. Although Q3 revenue ($11.63 billion, +13% YoY) and non-GAAP EPS ($4.14) topped expectations, soft Q4 cRPO growth guidance (9%–10% vs. 14% in Q3) and the omission of standalone Agentforce ARR triggered sell-offs and analyst target cuts. Technically, CRM is in a firm bearish downtrend below all major moving averages, though deeply oversold. The long-term switching-cost moat now warrants a watch stance.",
-               "technical":  "CRM\u0027s technical posture is firmly bearish as of December 10, 2026. At $169.42 (-3.06%), the stock trades well below its three exponential moving averages (EMAs — trend-following averages that weight recent prices more heavily), which are stacked bearishly: EMA 50 at $206.45, EMA 100 at $209.35, and EMA 200 at $211.24. Momentum remains negative: MACD (12/26/9 — a trend-and-momentum indicator comparing fast and slow averages) sits at -11.54 below its -10.65 signal line, with a -0.88 histogram. However, RSI 14 (a 0–100 momentum gauge where under 30 is oversold) reads 26.31, signaling stretched short-term selling. Price hugs the lower Bollinger Band (20/2 — volatility bands around a 20-day average) at $165.13, far beneath the $191.23 middle band and $217.32 upper band, and sits in the bottom 19% of its $146.32–$269.11 52-week range. Daily volume of 11.50 million shares ran 28% above its 9.00 million 20-day average, confirming active distribution. Immediate support lies near $165.13 and the $146.32 52-week low, while overhead resistance sits at $191.23 and the $206.45–$211.24 EMA zone."
+               "summary":  "Salesforce (CRM) closed at $156.67 on Dec 24, 2026, down sharply from its $269.11 52-week high after disappointing Q4 FY2027 guidance on Dec 2 and a KeyBanc downgrade on Dec 16. Although Q3 FY2027 revenue rose 13% to $11.6B and non-GAAP EPS jumped 27% to $4.14, investors worry AI agents and shifting IT budgets will erode Salesforce\u0027s per-seat model. Technicals are firmly bearish and deeply oversold, while the long-term switching-cost moat moves to watch.",
+               "technical":  "Salesforce sits in a firmly established downtrend. At $156.67 as of Dec 24, 2026, shares trade well below all three exponential moving averages (EMA — trend-following price averages): EMA 50 at $190.50, EMA 100 at $200.09, and EMA 200 at $206.13, stacked in bearish order. Momentum is deeply washed out: RSI 14 (a 0–100 momentum gauge; under 30 is oversold) reads 26.92, while MACD 12/26/9 (a trend-momentum oscillator) stands at -13.25 just above its signal line at -13.27, giving a barely positive histogram of +0.02 that hints at slowing downside speed rather than a confirmed reversal. On Bollinger Bands (20/2 volatility bands around a 20-day average), price sits in the lower half between the $141.89 lower band and $171.69 middle band, and near the bottom of its $146.32–$269.11 52-week range. Key support sits at $146.32 and $141.89, with resistance at $171.69 and $190.50. Note that Dec 24\u0027s +1.87% bounce came on just 3.99M shares versus a 10.22M 20-day average—partly Christmas Eve shortened trading—so buyers have not yet confirmed a floor."
            },
     "th":  {
-               "caution":  "ความเสี่ยงระยะสั้นอยู่ที่ความชัดเจนของการทำเงินจาก AI การที่ Salesforce หยุดเปิดเผยตัวเลข ARR ของ Agentforce แยกต่างหากใน Q3 FY27 พร้อมให้คาดการณ์การเติบโตของ cRPO ไตรมาส 4 ชะลอลงเหลือ 9%–10% ยิ่งเพิ่มความกังวลว่าโมเดลคิดเงินตามการใช้งาน AI อาจมากินส่วนแบ่งค่าสมาชิกแบบนับจำนวนผู้ใช้เดิม ขณะที่กระแสเงินสดอิสระ Q3 ลดลง 33% YoY เหลือ $1.5 พันล้าน และการควบรวม Informatica รวมถึงดีลซื้อ Braze มูลค่า $5.66 พันล้าน ยังเพิ่มความเสี่ยงด้านการบริหารท่ามกลางแนวโน้มราคาที่เป็นขาลงชัด",
+               "caution":  "ความเสี่ยงหลักเป็นเชิงโครงสร้างมากกว่าระยะสั้น หากเอเจนต์ AI อัตโนมัติลดจำนวนผู้ใช้ที่เป็นมนุษย์ โมเดลคิดค่าบริการตามจำนวนที่นั่ง (per-seat) ของ Salesforce อาจถูกกัดกร่อนเร็วกว่าการเติบโตของ Flex Credits แบบคิดตามการใช้งาน นอกจากนี้ การที่ผู้บริหารหยุดเปิดเผย ARR แบบแยกเดี่ยวของ Agentforce และ Data 360 ใน Q3 FY2027 ทำให้ความโปร่งใสด้านรายได้ AI ลดลงในช่วงที่ cRPO ชะลอสู่ 9%–10% และกระแสเงินสดอิสระลดลง 33% ขณะที่การพึ่งพาดีลควบรวมอย่าง Informatica เพิ่มความเสี่ยงด้านการรวมระบบท่ามกลางคดีตรวจสอบทางกฎหมาย",
                "cons":  [
-                            "คาดการณ์การเติบโตของ cRPO ไตรมาส 4 FY27 ชะลอลงแรงเหลือ 9%–10% จาก 14% ในไตรมาส 3 กดดันราคาหุ้นร่วงหลังงบออก",
-                            "ผู้บริหารหยุดรายงานตัวเลข Agentforce ARR แยกต่างหากใน Q3 FY27 ทำให้ตลาดประเมินรายได้ AI โดยตรงได้ยากขึ้น",
-                            "กระแสเงินสดอิสระ (Free Cash Flow) ไตรมาส 3 ลดลง 33% YoY เหลือ $1.5 พันล้าน ท่ามกลางภาระควบรวมกิจการ",
-                            "ราคาหุ้นที่ $169.42 อยู่ต่ำกว่า EMA 200 ($211.24) เกือบ 20% โมเมนตัมยังเป็นลบ และหลายโบรกเกอร์ปรับลดราคาเป้าหมายในเดือน ธ.ค."
+                            "คาดการณ์รายได้ Q4 FY2027 ($12.14B–$12.29B) ต่ำกว่าตลาดคาด (~$12.34B) และชะลอเหลือโต 8%–10%",
+                            "KeyBanc ปรับลดคำแนะนำเป็น Underweight (เป้า $145) เมื่อ 16 ธ.ค. จากผลสำรวจ CIO ที่ลดงบซอฟต์แวร์เพื่อไปลง AI",
+                            "กระแสเงินสดอิสระ Q3 FY2027 ลดลง 33% YoY เหลือ $1.5B และกระแสเงินสดจากการดำเนินงานลดลง 29%",
+                            "ผู้บริหารไม่เปิดเผย ARR แบบแยกเดี่ยวของ Agentforce/Data 360 ใน Q3 FY2027 ทำให้ติดตามการสร้างรายได้ AI ยากขึ้น",
+                            "สำนักงานกฎหมาย Pomerantz LLP เปิดการสอบสวนผู้ถือหุ้นหลังการปรับลดคาดการณ์วันที่ 2 ธ.ค. และหุ้นร่วงวันที่ 3 ธ.ค."
                         ],
-               "fundamental":  "Salesforce อยู่ชั้นแอปพลิเคชันของห่วงโซ่มูลค่า AI โดยมุ่งต่อยอดฐานข้อมูลลูกค้าองค์กรผ่านระบบเอเจนต์อัตโนมัติ Agentforce และ Data 360 ในไตรมาส 3 FY27 (สิ้นสุด 31 ต.ค. 2026) รายได้โต 13% YoY แตะ $11.63 พันล้าน (รวมรายได้จาก Informatica $470 ล้าน) อัตรากำไรจากการดำเนินงาน Non-GAAP สูงถึง 36.4% และกำไรต่อหุ้น Non-GAAP โต 27% เป็น $4.14 พร้อมขยับเป้ารายได้ทั้งปี FY27 ขึ้นเล็กน้อยเป็น $46.25–$46.40 พันล้าน อย่างไรก็ดี การที่เป้ายอดสัญญารอรับรู้ระยะสั้น (cRPO) ไตรมาส 4 ชะลอเหลือ 9%–10% และการไม่เปิดเผย Agentforce ARR สะท้อนแรงเสียดทานช่วงเปลี่ยนผ่านจากค่าสมาชิกแบบนับที่นั่งสู่การคิดเงินตามการใช้งาน AI จึงปรับสถานะคูเมืองธุรกิจเป็น \"ต้องติดตามใกล้ชิด\"",
-               "headline":  "CRM ร่วงรับเป้า cRPO ไตรมาส 4 ชะลอตัว แม้งบ Q3 FY27 ดีกว่าคาด",
+               "fundamental":  "Salesforce เป็นผู้นำซอฟต์แวร์ CRM ระดับองค์กรทั้ง Service, Sales, Platform, Slack, Integration/Analytics และ Marketing โดยมีคูเมืองจากต้นทุนการเปลี่ยนระบบสูงเพราะข้อมูลและเวิร์กโฟลว์ลูกค้าฝังตัวลึก ใน Q3 FY2027 (สิ้นสุด 31 ต.ค. 2026) รายได้โต 13% YoY แตะ $11.6B (รวมรายได้จาก Informatica $470M หลังปิดดีล ~$8B ใน พ.ย. 2025) อัตรากำไรจากการดำเนินงาน non-GAAP ทำสถิติที่ 36.4% และ non-GAAP EPS โต 27% แตะ $4.14 แม้บริษัทจะวาง Agentforce และ Data 360 เป็นชั้นแอปพลิเคชัน AI องค์กร (ส่งมอบ 7.2B Agentic Work Units ใน Q3 และดึงข้อมูล 177T รายการ) แต่ประเด็นสำคัญคือรายได้ AI แบบคิดตามการใช้งานจะชดเชยการชะลอตัวของการขายไลเซนส์แบบเดิมได้ทันหรือไม่",
+               "headline":  "หุ้น Salesforce ดิ่งสู่โซนขายมากเกินไป หลังคาดการณ์อ่อนแอกดดันความเชื่อมั่น AI",
                "news":  [
-                            "วันที่ 2 ธ.ค. 2026 Salesforce รายงานรายได้ Q3 FY27 ที่ $11.63 พันล้าน (+13% YoY) และกำไรต่อหุ้น Non-GAAP ที่ $4.14 สูงกว่าคาด แต่หุ้นร่วงราว 5%–10% หลังเป้ารายได้ Q4 ($12.14–$12.29 พันล้าน) และคาดการณ์ cRPO โตเพียง 9%–10% ต่ำกว่าที่ตลาดหวังไว้",
-                            "วันเดียวกัน (2 ธ.ค. 2026) Salesforce และ OpenAI ประกาศขยายความร่วมมือเปิดตัว \"ChatGPTforce\" เชื่อมเวิร์กโฟลว์งานขายและการตลาดของ Salesforce เข้ากับ ChatGPT พร้อมฝังโมเดล OpenAI ลึกขึ้นในแพลตฟอร์มของบริษัท",
-                            "ยอดการใช้งาน Agentic Work Units พุ่งเป็น 7.2 พันล้านหน่วยใน Q3 FY27 (จาก 3.2 พันล้านใน Q2) พร้อมปรับโครงสร้างราคา Flex Credits ใหม่ แต่บริษัทไม่ได้เปิดเผยตัวเลข Agentforce ARR แยกต่างหากเหมือนไตรมาสก่อนที่รายงานไว้ $1.5 พันล้าน",
-                            "ช่วงวันที่ 3–9 ธ.ค. 2026 โบรกเกอร์หลายแห่งหั่นราคาเป้าหมายลง เช่น Piper Sandler ($280 เหลือ $230), Macquarie ($225 เหลือ $185), Bernstein ($195 เหลือ $174) และ Zacks ปรับลดคำแนะนำเป็น Hold ขณะที่ Phillip Securities สวนทางปรับขึ้นเป็น Buy (เป้า $251)"
+                            "2 ธ.ค. 2026 — ผลประกอบการ Q3 FY2027 ดีกว่าคาด (รายได้ $11.6B, non-GAAP EPS $4.14) แต่คาดการณ์รายได้ Q4 ที่ $12.14B–$12.29B และการเติบโต cRPO ราว 9%–10% ต่ำกว่าคาด ส่งผลให้หุ้นร่วง 4.9% ในวันที่ 3 ธ.ค.",
+                            "16 ธ.ค. 2026 — Jackson Ader นักวิเคราะห์จาก KeyBanc ปรับลดคำแนะนำ CRM จาก Sector Weight เป็น Underweight เป้า $145 โดยอ้างผลสำรวจ CIO ที่ระบุว่า 38% ขององค์กรคาดว่า AI จะทำให้งบซอฟต์แวร์ดั้งเดิมลดลงในครึ่งหลังปี 2026",
+                            "2 ธ.ค. 2026 — Salesforce ปิดโครงการซื้อหุ้นคืนแบบเร่งรัด (ASR) มูลค่า $25B ลดจำนวนหุ้นลง 14% พร้อมจ่ายเงินปันผลรายไตรส $366M",
+                            "9–24 ธ.ค. 2026 — สำนักงานกฎหมาย Pomerantz LLP ออกประกาศแจ้งเตือนผู้ลงทุนเกี่ยวกับการสอบสวนการเปิดเผยข้อมูลของ Salesforce หลังตัวเลขคาดการณ์วันที่ 2 ธ.ค. ผิดหวังและราคาหุ้นปรับตัวลง"
                         ],
-               "opportunity":  "หาก Salesforce สามารถย้ายฐานลูกค้าองค์กรขนาดใหญ่จากระบบนับจำนวนผู้ใช้ไปสู่โมเดลไฮบริด Flex Credits และแพ็กเกจระดับสูงได้สำเร็จ ข้อมูลลูกค้าที่ฝังรากลึกจะช่วยให้ Agentforce และความร่วมมือกับ OpenAI สร้างการเติบโตที่มีอัตรากำไรสูงได้ต่อเนื่อง ปัจจุบันอัตรากำไรจากการดำเนินงาน Non-GAAP อยู่ที่ 36.4% และการซื้อหุ้นคืนวงเงิน $25 พันล้านช่วยลดจำนวนหุ้นลงแล้ว 14% ประกอบกับ RSI 14 ที่เข้าเขตขายมากเกินไป (26.31) ใกล้แนวรับ $165.13 หาก cRPO เริ่มทรงตัวได้ ความเชื่อมั่นตลาดมีโอกาสฟื้นตัว",
-               "opportunityCheck":  "คะแนนย่อยบนหน้าเพจสะท้อนภาพรวมได้ดีในด้านสัดส่วนรายได้ AI ที่ยังจำกัดและอำนาจตั้งราคาที่ไม่ได้เป็นคอขวด เพราะลูกค้าองค์กรยังต่อรองค่าสมาชิกและมีทางเลือกเอเจนต์จากค่ายอื่น แต่คะแนนด้านตำแหน่งทางการตลาดดูสูงไปเล็กน้อยหลังงบ Q3 FY27 การที่เป้า cRPO ไตรมาส 4 ชะลอลงเหลือ 9%–10% การหยุดรายงาน Agentforce ARR และการต้องพึ่งพาความร่วมมือ OpenAI รวมถึงดีลซื้อกิจการ (Informatica และ Braze) ชี้ว่าความเป็นผู้นำในชั้น Agentic AI ยังถูกท้าทาย ควรปรับลดคะแนนด้านตำแหน่งตลาดลงเล็กน้อย",
+               "opportunity":  "ต้นทุนการเปลี่ยนระบบขององค์กรยังคงแข็งแกร่ง เห็นได้จากยอดภาระผูกพันคงเหลือรวม (total RPO) $65.3B และมูลค่าดีลใหญ่ 10 อันดับแรกที่พุ่งขึ้น 175% YoY แตะ $1.6B หากการเติมเครดิต Agentforce Flex Credits (ซึ่งคิดเป็นครึ่งหนึ่งของการจอง Agentforce แล้ว) ขยายตัวควบคู่กับ Data 360 และชั้นจัดการข้อมูลของ Informatica ได้ต่อเนื่อง Salesforce อาจเร่งการเติบโตแบบออร์แกนิกกลับมาได้จากฐานมูลค่าที่หดตัวลงมาก หลังซื้อหุ้นคืน $25B จนจำนวนหุ้นลดลง 14% การยืนเหนือระดับ $146.32 ได้จะเป็นสัญญาณทดสอบว่าความกังวลถูกสะท้อนในราคาไปมากแล้วหรือไม่",
+               "opportunityCheck":  "มุมมองเชิงระมัดระวังของหน้าเพจถือว่าสมเหตุสมผลโดยรวม เพราะ AI ยังเป็นสัดส่วนเล็กเมื่อเทียบกับรายได้รวม $41.5B และเผชิญความเสี่ยงจากการลดจำนวนที่นั่งผู้ใช้ อย่างไรก็ตาม คะแนนด้านสัดส่วนรายได้ AI อาจปรับขึ้นได้เล็กน้อย เนื่องจาก ARR รวมของ Agentforce, Data 360 และ Informatica Cloud เคยแตะเกือบ $3.9B แล้วใน Q2 FY2027 ในทางกลับกัน คะแนนด้านคอขวดและอำนาจตั้งราคาควรระมัดระวังไว้ก่อนจนกว่าจะเห็นชัดว่า Flex Credits รักษาอัตรากำไรได้ท่ามกลางการโยกงบ CIO ไปยังโครงสร้างพื้นฐาน AI และความปลอดภัย",
                "pros":  [
-                            "รายได้ Q3 FY27 โต 13% YoY แตะ $11.63 พันล้าน กำไรต่อหุ้น Non-GAAP พุ่ง 27% เป็น $4.14 บนอัตรากำไรดำเนินงาน 36.4%",
-                            "ยอด Agentic Work Units โตกว่าเท่าตัวจากไตรมาสก่อนแตะ 7.2 พันล้านหน่วย พร้อมขยายพันธมิตรกับ OpenAI เมื่อวันที่ 2 ธ.ค. 2026",
-                            "ปิดโครงการซื้อหุ้นคืนแบบเร่งรัด (ASR) มูลค่า $25 พันล้าน ช่วยลดจำนวนหุ้นลง 133 ล้านหุ้น หรือ 14% ของหุ้นทั้งหมด",
-                            "ปรับเพิ่มเป้ารายได้ทั้งปี FY27 เป็น $46.25–$46.40 พันล้าน ขณะที่ RSI 14 ที่ 26.31 บ่งชี้ภาวะขายมากเกินไปในระยะสั้น"
+                            "Q3 FY2027 non-GAAP EPS พุ่ง 27% แตะ $4.14 บนอัตรากำไรจากการดำเนินงาน non-GAAP สูงเป็นประวัติการณ์ที่ 36.4%",
+                            "ดีลใหญ่ 10 อันดับแรกโต 175% YoY มูลค่ารวม $1.6B โดยมี Slack อยู่ในทุกดีลทั้ง 10 สัญญา",
+                            "ครึ่งหนึ่งของยอดจอง Agentforce มาจากลูกค้าเดิมที่เติม Flex Credits แบบคิดตามการใช้งาน",
+                            "ปิดโครงการซื้อหุ้นคืนเร่งรัด $25B ลดจำนวนหุ้นทั้งหมดลง 14% ช่วยหนุนกำไรต่อหุ้น",
+                            "RSI 14 ที่ 26.92 บ่งชี้ภาวะขายมากเกินไป ห่างจากจุดต่ำสุดรอบ 52 สัปดาห์ ($146.32) เพียงราว 7%"
                         ],
                "risks":  [
-                             "AI Agents อาจทำให้องค์กรลดจำนวนสิทธิ์ผู้ใช้ CRM ลงเร็วกว่าที่รายได้แบบคิดตามการใช้งานจะเข้ามาชดเชย",
-                             "ความเสี่ยงด้านการควบรวมระบบและต้นทุนจากดีล Informatica และดีลซื้อ Braze มูลค่า $5.66 พันล้านที่รอปิดรายการ",
-                             "การแข่งขันจากผู้พัฒนาโมเดล AI และซอฟต์แวร์ยุคใหม่ที่กดดันอำนาจการตั้งราคาในชั้นแอปพลิเคชัน",
-                             "หาก cRPO หรือกระแสเงินสดอิสระชะลอตัวต่อ อาจกดดันให้ตลาดปรับลดระดับมูลค่าหุ้น (P/E) ลงอีก"
+                             "แรงกดดันต่อโมเดลคิดเงินตามจำนวนที่นั่ง หากเอเจนต์ AI เข้ามาแทนที่ผู้ใช้ CRM เร็วกว่าการเติบโตของ Flex Credits",
+                             "การโยกงบประมาณไอทีขององค์กรไปยังโครงสร้างพื้นฐาน AI ความปลอดภัย และฮาร์ดแวร์แทนซอฟต์แวร์ SaaS ดั้งเดิม",
+                             "การชะลอตัวของการเติบโตแบบออร์แกนิกและ cRPO ซึ่งอาจกดดันให้ต้องพึ่งพาการควบรวมกิจการเพื่อทำตามเป้าระยะยาว",
+                             "ความเสี่ยงด้านการรวมระบบจากดีล Informatica มูลค่าราว $8B ควบคู่กับความโปร่งใสด้านตัวเลข AI ARR ที่ลดลง",
+                             "แรงกดดันด้านกฎหมายจากการสอบสวนผู้ถือหุ้นโดย Pomerantz LLP หลังคาดการณ์วันที่ 2 ธ.ค. 2026 ต่ำกว่าคาด"
                          ],
-               "summary":  "หุ้น Salesforce (CRM) ปิดที่ $169.42 เมื่อวันที่ 10 ธ.ค. 2026 ปรับตัวลงต่อเนื่องหลังประกาศงบ Q3 FY27 เมื่อวันที่ 2 ธ.ค. แม้รายได้ ($11.63 พันล้าน, +13% YoY) และกำไรต่อหุ้น Non-GAAP ($4.14) จะดีกว่าคาด แต่เป้ายอดสัญญารอรับรู้ระยะสั้น (cRPO) ไตรมาส 4 ที่ชะลอเหลือ 9%–10% และการไม่เปิดเผย Agentforce ARR กดดันให้หลายโบรกเกอร์ลดเป้า ด้านเทคนิคยังเป็นขาลงชัดเจนต่ำกว่าเส้นค่าเฉลี่ยหลักทั้งหมด แม้จะเข้าเขตขายมากเกินไป จึงปรับสถานะคูเมืองธุรกิจเป็นต้องติดตามใกล้ชิด",
-               "technical":  "ภาพรวมทางเทคนิคของ CRM ณ วันที่ 10 ธ.ค. 2026 อยู่ในแนวโน้มขาลงชัดเจน ราคาปิด $169.42 (-3.06%) เคลื่อนไหวต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA — เส้นค่าเฉลี่ยแนวโน้มที่ให้น้ำหนักราคาล่าสุดมากกว่าราคาเก่า) ทั้ง 3 เส้นซึ่งเรียงตัวเป็นขาลง ได้แก่ EMA 50 ($206.45), EMA 100 ($209.35) และ EMA 200 ($211.24) ด้านโมเมนตัมยังคงอ่อนแรง โดย MACD (12/26/9 — เครื่องมือวัดแนวโน้มและแรงส่งจากส่วนต่างเส้นค่าเฉลี่ย) อยู่ที่ -11.54 ต่ำกว่าเส้น Signal (-10.65) และมีค่า Histogram เป็นลบที่ -0.88 อย่างไรก็ตาม RSI 14 (มาตรวัดแรงซื้อขาย 0–100 หากต่ำกว่า 30 คือเขตขายมากเกินไป) ลดลงมาที่ 26.31 สะท้อนแรงขายระยะสั้นที่ตึงตัว ราคาเกาะขอบล่างของ Bollinger Bands (20/2 — กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ที่ $165.13 ห่างจากเส้นกลาง $191.23 และขอบบน $217.32 โดยอยู่ในโซนล่าง 19% ของกรอบ 52 สัปดาห์ ($146.32–$269.11) ปริมาณซื้อขาย 11.50 ล้านหุ้น สูงกว่าค่าเฉลี่ย 20 วัน (9.00 ล้านหุ้น) ถึง 28% ยืนยันแรงขายจริง แนวรับสำคัญอยู่แถว $165.13 และจุดต่ำสุดรอบปี $146.32 ส่วนแนวต้านอยู่ที่ $191.23 และโซน EMA $206.45–$211.24"
+               "summary":  "หุ้น Salesforce (CRM) ปิดที่ $156.67 ณ วันที่ 24 ธ.ค. 2026 ปรับตัวลงแรงจากจุดสูงสุดรอบ 52 สัปดาห์ที่ $269.11 หลังคาดการณ์รายได้ Q4 FY2027 วันที่ 2 ธ.ค. ต่ำกว่าคาด และ KeyBanc ปรับลดคำแนะนำเมื่อ 16 ธ.ค. แม้รายได้ Q3 FY2027 โต 13% แตะ $11.6B และ non-GAAP EPS พุ่ง 27% เป็น $4.14 แต่นักลงทุนกังวลว่าเอเจนต์ AI และการโยกงบไอทีจะกระทบโมเดลคิดเงินตามที่นั่ง เทคนิคยังคงเป็นขาลงและขายมากเกินไป ขณะที่คูเมืองระยะยาวอยู่ในสถานะต้องเฝ้าติดตาม",
+               "technical":  "กราฟเทคนิคของ Salesforce อยู่ในแนวโน้มขาลงชัดเจน ณ ราคาปิด $156.67 วันที่ 24 ธ.ค. 2026 ราคาซื้อขายต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โพเนนเชียล (EMA — เส้นค่าเฉลี่ยราคาที่ใช้ดูแนวโน้ม) ทั้งสามเส้น โดยเรียงลำดับเชิงลบคือ EMA 50 ที่ $190.50, EMA 100 ที่ $200.09 และ EMA 200 ที่ $206.13 ด้านโมเมนตัม RSI 14 (ดัชนีวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 26.92 ขณะที่ MACD 12/26/9 (เครื่องมือวัดแรงส่งแนวโน้ม) อยู่ที่ -13.25 เหนือเส้นสัญญาณ -13.27 เล็กน้อย ทำให้ฮิสโตแกรมเป็น +0.02 บ่งชี้ว่าแรงขายเริ่มชะลอแต่ยังไม่กลับตัว ในกรอบ Bollinger Bands (20/2) ราคาอยู่ครึ่งล่างระหว่างขอบล่าง $141.89 และเส้นกลาง $171.69 และอยู่ใกล้ก้นกรอบ 52 สัปดาห์ ($146.32–$269.11) แนวรับสำคัญอยู่ที่ $146.32 และ $141.89 ส่วนแนวต้านอยู่ที่ $171.69 และ $190.50 ทั้งนี้ การดีด +1.87% วันที่ 24 ธ.ค. เกิดบนวอลุ่มเพียง 3.99M หุ้น เทียบค่าเฉลี่ย 20 วันที่ 10.22M หุ้น (ส่วนหนึ่งเพราะเปิดซื้อขายครึ่งวันช่วงคริสต์มาสอีฟ) จึงยังไม่ยืนยันฐานราคา"
            },
     "sources":  [
                     {
                         "date":  "2026-12-02",
-                        "publisher":  "Salesforce Newsroom",
+                        "publisher":  "Salesforce Investor Relations",
                         "title":  "Salesforce Announces Strong Third Quarter Fiscal 2027 Results",
-                        "url":  "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/"
+                        "url":  "https://investor.salesforce.com/financials/"
+                    },
+                    {
+                        "date":  "2026-03-04",
+                        "publisher":  "U.S. SEC EDGAR",
+                        "title":  "Salesforce, Inc. FY2026 Form 10-K (Fiscal Year Ended January 31, 2026)",
+                        "url":  "https://www.sec.gov/edgar/search/"
+                    },
+                    {
+                        "date":  "2026-12-16",
+                        "publisher":  "TradingView",
+                        "title":  "KeyBanc Downgrades Salesforce to Underweight With $145 Price Target",
+                        "url":  "https://www.tradingview.com"
+                    },
+                    {
+                        "date":  "2026-12-16",
+                        "publisher":  "GuruFocus",
+                        "title":  "Salesforce (CRM) Downgraded by KeyBanc Amid AI Budget Pressure",
+                        "url":  "https://www.gurufocus.com"
+                    },
+                    {
+                        "date":  "2026-12-10",
+                        "publisher":  "PR Newswire",
+                        "title":  "Pomerantz Law Firm Announces Investigation of Claims on Behalf of Investors of Salesforce, Inc.",
+                        "url":  "https://www.prnewswire.com"
                     },
                     {
                         "date":  "2026-12-02",
-                        "publisher":  "Salesforce Newsroom",
-                        "title":  "Salesforce Quarterly Highlights: FY27 Q3 Product Releases and Corporate Announcements",
-                        "url":  "https://www.salesforce.com/news/stories/fy27-q3-product-releases-corporate-announcements/"
-                    },
-                    {
-                        "date":  "2026-12-02",
-                        "publisher":  "OpenAI",
-                        "title":  "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT",
-                        "url":  "https://openai.com/index/openai-and-salesforce-expand-partnership/"
-                    },
-                    {
-                        "date":  "2026-12-02",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "Salesforce, Inc. Form 10-Q for the Quarterly Period Ended October 31, 2026",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm"
-                    },
-                    {
-                        "date":  "2026-03-02",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "Salesforce, Inc. Form 10-K for the Fiscal Year Ended January 31, 2026",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/crm-20260131.htm"
-                    },
-                    {
-                        "date":  "2026-12-09",
-                        "publisher":  "MarketBeat",
-                        "title":  "Salesforce (NYSE:CRM) Stock Forecast and Analyst Price Targets",
-                        "url":  "https://www.marketbeat.com/stocks/NYSE/CRM/forecast/"
+                        "publisher":  "Nasdaq",
+                        "title":  "Salesforce Q3 FY2027 Earnings and Guidance Coverage",
+                        "url":  "https://www.nasdaq.com"
                     }
                 ],
     "revenueMix":  {
@@ -754,35 +762,35 @@
                        "segments":  [
                                         {
                                             "ai":  "partly",
-                                            "name":  "Service Cloud (Agentforce Service)",
-                                            "name_th":  "Service Cloud (ระบบบริการลูกค้าและ Agentforce Service)",
+                                            "name":  "Service Cloud",
+                                            "name_th":  "เซอร์วิสคลาวด์ (Service Cloud)",
                                             "pct":  24
                                         },
                                         {
-                                            "ai":  "none",
-                                            "name":  "Sales Cloud (Agentforce Sales)",
-                                            "name_th":  "Sales Cloud (ระบบบริหารงานขาย)",
+                                            "ai":  "partly",
+                                            "name":  "Sales Cloud",
+                                            "name_th":  "เซลส์คลาวด์ (Sales Cloud)",
                                             "pct":  22
                                         },
                                         {
                                             "ai":  "partly",
-                                            "name":  "Platform \u0026 Other (Agentforce 360, Data Cloud, Slack)",
-                                            "name_th":  "Platform \u0026 Other (Agentforce 360, Data Cloud และ Slack)",
+                                            "name":  "Platform, Slack \u0026 Other",
+                                            "name_th":  "แพลตฟอร์ม, Slack และอื่นๆ",
                                             "pct":  21
                                         },
                                         {
                                             "ai":  "partly",
-                                            "name":  "Integration \u0026 Analytics (MuleSoft, Tableau)",
-                                            "name_th":  "Integration \u0026 Analytics (MuleSoft และ Tableau)",
+                                            "name":  "Integration \u0026 Analytics",
+                                            "name_th":  "การเชื่อมต่อระบบและวิเคราะห์ข้อมูล",
                                             "pct":  15
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Marketing, Commerce \u0026 Professional Services",
-                                            "name_th":  "Marketing, Commerce และบริการที่ปรึกษา",
+                                            "name":  "Marketing, Commerce \u0026 Services",
+                                            "name_th":  "การตลาด อีคอมเมิร์ซ และบริการวิชาชีพ",
                                             "pct":  18
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/crm-20260131.htm"
+                       "source":  "https://investor.salesforce.com/financials/"
                    }
 }

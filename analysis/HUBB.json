@@ -2,85 +2,47 @@
     "ticker":  "HUBB",
     "name":  "Hubbell",
     "symbol":  "NYSE:HUBB",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:28:34Z",
+    "generatedAt":  "2026-12-25T14:30:22Z",
     "costUsd":  null,
-    "stance":  "bearish",
+    "durationSec":  73,
+    "tokens":  null,
+    "stance":  "neutral",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NYSE:HUBB",
                        "yahoo":  "HUBB",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:25:44Z",
-                       "price":  418.48,
-                       "open":  434.52,
-                       "high":  437.58,
-                       "low":  418.01,
-                       "volume":  513677,
-                       "avgVolume20":  507058,
-                       "changePct":  -5.42,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T14:29:13Z",
+                       "price":  444.82,
+                       "open":  443.32,
+                       "high":  447.36,
+                       "low":  442.14,
+                       "volume":  106628,
+                       "avgVolume20":  469135,
+                       "changePct":  0.4,
                        "historyDays":  501,
-                       "ema50":  443.49,
-                       "ema100":  455.17,
-                       "ema200":  462.48,
+                       "ema50":  439.64,
+                       "ema100":  450.86,
+                       "ema200":  459.36,
                        "bb":  {
-                                  "upper":  456.88,
-                                  "middle":  432.92,
-                                  "lower":  408.95
+                                  "upper":  457.11,
+                                  "middle":  435.45,
+                                  "lower":  413.78
                               },
                        "macd":  {
-                                    "macd":  -1.65,
-                                    "signal":  -1.86,
-                                    "hist":  0.21
+                                    "macd":  0.07,
+                                    "signal":  -1.96,
+                                    "hist":  2.03
                                 },
-                       "rsi14":  42.13,
+                       "rsi14":  54.61,
                        "high52w":  565.5,
                        "low52w":  401.54,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         509.96
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         518.18
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         536.04
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         517.02
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         514.71
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         523.2
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         490.12
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         487.1
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         495.6
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         478.89
-                                     ],
                                      [
                                          "2026-07-08",
                                          480.5
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          418.48
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         429.44
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         423.76
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         411.92
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         420.43
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         428.01
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         435.4
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         440.11
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         432.31
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         443.03
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         444.82
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          494.89,
-                                          495.81,
-                                          497.38,
-                                          498.15,
-                                          498.8,
-                                          499.76,
-                                          499.38,
-                                          498.9,
-                                          498.77,
-                                          497.99,
                                           497.31,
                                           496.84,
                                           496.61,
@@ -642,95 +634,113 @@
                                           445.06,
                                           444.59,
                                           444.51,
-                                          443.49
+                                          443.49,
+                                          442.94,
+                                          442.18,
+                                          441,
+                                          440.19,
+                                          439.71,
+                                          439.54,
+                                          439.57,
+                                          439.28,
+                                          439.43,
+                                          439.64
                                       ]
                    },
     "en":  {
-               "caution":  "Hubbell\u0027s $3.0 billion cash acquisition of NSI Industries in June 2026 adds integration and balance-sheet leverage risks, while investors are watching whether organic growth holds up once M\u0026A boosts fade. Grid Automation sales fell roughly 4% in Q3 2026 due to a temporary component shortage, showing execution vulnerability. Technically, a break below $408.95 or the $401.54 52-week low could trigger further downside momentum.",
+               "caution":  "Hubbell trades 21.3% below its 52-week high ($565.50) with the price still under both EMA 100 ($450.86) and EMA 200 ($459.36), showing overhead supply from earlier 2026 buyers. Valuation sensitivity drove December target cuts at Wells Fargo ($463) and Morgan Stanley ($545). Additionally, the $3.0 billion debt-funded NSI Industries acquisition raises leverage and integration execution risk if industrial or data center spending slows.",
                "cons":  [
-                            "Shares sit in a confirmed downtrend at $418.48, 9.5% below the 200-day EMA and near the $401.54 52-week low.",
-                            "Grid Automation revenue slipped about 4% in Q3 2026 due to a temporary component availability bottleneck.",
-                            "The $3.0 billion all-cash NSI Industries acquisition increases debt leverage and raises M\u0026A integration risk.",
-                            "Morgan Stanley trimmed its price target from $600 to $545 on December 2, 2026 amid industrial sector caution."
+                            "Price ($444.82) remains below both EMA 100 ($450.86) and EMA 200 ($459.36) in a bearish long-term stack, 21.3% off its 52-week high.",
+                            "Wells Fargo cut its target to $463 (Dec 15) and Morgan Stanley lowered its target to $545 (Dec 2), flagging valuation sensitivity.",
+                            "The $3.0 billion cash acquisition of NSI Industries (closed June 2026) adds debt-financing and integration risk.",
+                            "Meter-component bottlenecks and grid-automation softness weighed on Utility Solutions organic growth versus Electrical Solutions."
                         ],
-               "fundamental":  "Hubbell supplies mission-critical \"grid-to-chip\" power hardware: front-of-the-meter transmission, substation, and distribution gear in Utility Solutions (63% of FY2025 sales) plus wiring devices, high-amperage power distribution units, and enclosures in Electrical Solutions (37% of FY2025 sales). In Q3 2026 (reported October 27), sales jumped 25% year-over-year to $1.87 billion (+11% organic, +13% M\u0026A following the June 9, 2026 $3.0 billion NSI Industries acquisition), while adjusted operating margin expanded 160 basis points to 25.5% and adjusted EPS rose 14% to $5.91. Electrical Solutions grew 22% organically as data center sales surged over 80%, tracking toward roughly 15% of segment revenue exiting 2026. Management raised FY2026 adjusted EPS guidance to $20.40–$20.60, confirming that Hubbell\u0027s utility-specification moat remains intact.",
-               "headline":  "Hubbell drops 5.4% near 52-week low despite raised guidance and AI data-center boom",
+               "fundamental":  "Hubbell operates two reportable segments: Utility Solutions (in-front-of-the-meter grid transmission, distribution, substation, and automation gear) and Electrical Solutions (behind-the-meter wiring, fittings, and power components for industrial, commercial, and data center facilities). In FY2025, consolidated sales reached $5,844.6 million (+3.8% YoY): Utility Solutions contributed $3,672.3 million (63%) and Electrical Solutions $2,172.3 million (37%). Momentum accelerated sharply in Q3 2026 (reported Oct 27, 2026), with sales surging 25% YoY to $1,872.5 million, adjusted EPS rising 14% to $5.91, and adjusted operating margin expanding 160 bps to 25.5%. Electrical Solutions grew 51% YoY (22% organic, over 80% organic in data centers) boosted by the $3.0 billion NSI Industries acquisition closed in June 2026, shifting the Q3 2026 run-rate mix toward 55% Utility / 45% Electrical. Management raised FY2026 adjusted EPS guidance to $20.40–$20.60.",
+               "headline":  "Neutral technical bounce as data center boom drives grid-and-power growth",
                "news":  [
-                            "December 10, 2026: HUBB fell 5.42% to $418.48 without any negative company-specific release, extending a broader industrial-sector pullback toward its $401.54 52-week low.",
-                            "December 7, 2026: JPMorgan upgraded Hubbell to Overweight and raised its price target to $542, days after Morgan Stanley kept an Equal-Weight rating and cut its target from $600 to $545 on December 2.",
-                            "December 3, 2026: Hubbell promoted Utility Solutions President Greg Gumbs to President and COO effective January 1, 2027, naming 30-year veteran Neil Vandermeulen to lead Utility Solutions.",
-                            "November 30, 2026: Shares traded ex-dividend for Hubbell\u0027s 7% higher quarterly payout of $1.52 per share ($6.08 annualized), scheduled for payment on December 15, 2026."
+                            "Dec 3, 2026: Hubbell promoted Greg Gumbs (former President of Utility Solutions) to President and COO effective Jan 1, 2027, supporting CEO Gerben Bakker; Neil Vandermeulen succeeds him at Utility Solutions.",
+                            "Dec 7, 2026: JPMorgan upgraded HUBB from Neutral to Overweight and raised its price target from $470 to $542.",
+                            "Dec 15, 2026: Wells Fargo kept a Hold rating while cutting its price target from $525 to $463, following Morgan Stanley cutting its target from $600 to $545 on Dec 2 and Baird lowering to $488 in late November.",
+                            "Dec 15, 2026: Hubbell paid its increased quarterly dividend of $1.52 per share (up 7% from $1.42, announced Oct 23, 2026) to shareholders of record as of Nov 30, 2026."
                         ],
-               "opportunity":  "The sharp December pullback has decoupled Hubbell\u0027s share price from accelerating fundamentals, including raised FY2026 adjusted EPS guidance of $20.40–$20.60 and $280 million in Q3 free cash flow. AI data center power density is driving over 80% organic data-center growth inside Electrical Solutions, while multi-year utility grid hardening supports steady transmission and substation demand. If support near $401.54–$408.95 holds, long-term investors gain exposure to both AI power build-outs and regulated grid modernization.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores look too conservative on AI revenue exposure and slightly low on bottleneck pricing power. Exposure should move higher because Electrical Solutions—previously tagged as having no AI link—saw data center sales surge over 80% organically in Q3 2026 and reach roughly 15% of segment revenue exiting 2026, while AI power load is lifting Grid Infrastructure growth to 13%. Bottleneck pricing power also deserves a modest bump given Hubbell\u0027s 25.5% adjusted operating margin (+160 bps YoY). Market growth, competitive position, and optionality look appropriately calibrated.",
+               "opportunity":  "Long-term demand is anchored by U.S. grid hardening, 550–765 kV transmission expansion, and surging AI data center electrical build-outs—where organic sales topped 80% YoY in Q3 2026. Utility backlog grew by more than $500 million year-to-date, and capacity expansion spending is set to double into 2027. If HUBB clears resistance at $450.86–$459.36 on normal volume, the technical recovery could gain traction toward prior 2026 highs.",
+               "opportunityCheck":  "The AI-opportunity sub-scores are slightly too conservative on AI revenue exposure and market growth. The page previously assumed Electrical Solutions had zero AI link, yet Q3 2026 proved it is Hubbell\u0027s fastest-growing AI engine—over 80% organic data center growth—while the $3.0 billion NSI Industries acquisition expands its electrical rough-in and connector footprint for data centers. I would raise exposure modestly to reflect real behind-the-meter data center traction alongside utility grid load growth, and keep position and bottleneck near mid-high levels given utility specification moats but some meter-component supply friction.",
                "pros":  [
-                            "Q3 2026 revenue surged 25% to $1.87 billion, with Electrical Solutions data center sales jumping over 80% organically.",
-                            "Management raised full-year 2026 adjusted EPS guidance to $20.40–$20.60 and expanded adjusted operating margin to 25.5%.",
-                            "June 2026 acquisition NSI Industries is tracking ahead of integration plans, lifting Electrical Solutions to 45% of Q3 sales.",
-                            "Utility Grid Infrastructure grew 13% in Q3 2026 on multi-year transmission and substation modernization demand.",
-                            "Hubbell raised its quarterly dividend 7% to $1.52 per share (payable December 15, 2026) backed by $280 million in Q3 free cash flow."
+                            "Q3 2026 data center organic sales jumped over 80% YoY, driving 25% total sales growth and raised FY2026 adjusted EPS guidance ($20.40–$20.60).",
+                            "JPMorgan upgraded HUBB to Overweight on Dec 7, 2026, citing grid modernization and data center tailwinds.",
+                            "Internal promotion of Utility Solutions head Greg Gumbs to President and COO (announced Dec 3, 2026) ensures leadership continuity.",
+                            "Utility backlog expanded by more than $500 million year-to-date in 2026, reinforcing long-term visibility.",
+                            "Quarterly dividend rose 7% to $1.52 per share, paid Dec 15, 2026."
                         ],
                "risks":  [
-                             "Slower hyperscaler data center capex or delayed utility grid-interconnection projects could cool organic growth.",
-                             "Elevated debt and integration execution following the $3.0 billion NSI Industries buyout in June 2026.",
-                             "Recurring supply-chain component shortages in Grid Automation weighing on Utility Solutions margins.",
-                             "Further industrial-sector multiple compression if interest rates remain elevated or manufacturing demand softens."
+                             "Utility capex deferrals or regulatory rate-case delays could slow Grid Infrastructure orders.",
+                             "Data center construction slowdowns would cool Electrical Solutions\u0027 high-margin organic growth.",
+                             "Higher debt load and integration risk from the $3.0 billion NSI Industries acquisition completed in June 2026.",
+                             "Continued component bottlenecks in smart meters and Grid Automation softness.",
+                             "Industrial cyclicality and premium-valuation compression during higher-rate periods."
                          ],
-               "summary":  "Hubbell (NYSE: HUBB) dropped 5.42% on December 10, 2026 to $418.48, nearing its $401.54 52-week low despite no negative company news. Operationally, Hubbell is firing on both cylinders: Q3 2026 sales jumped 25% to $1.87 billion, data center revenue soared over 80% organically, and management raised FY2026 adjusted EPS guidance to $20.40–$20.60. With orderly COO succession announced December 3 and JPMorgan upgrading the stock to Overweight on December 7, the long-term utility-grid moat remains intact even though technicals stay bearish.",
-               "technical":  "Hubbell\u0027s technical posture is bearish as of December 10, 2026. Shares fell 5.42% to $418.48, closing near the $418.01 intraday low on volume of 513,677 shares—essentially in line with the 20-day average of 507,058, signaling steady distribution rather than panic capitulation. Price sits below all three exponential moving averages (EMA — trend-following averages that weight recent prices more heavily): EMA 50 ($443.49), EMA 100 ($455.17), and EMA 200 ($462.48), which are stacked in a bearish downward order. Momentum remains soft: RSI 14 (a 0–100 momentum gauge; under 30 is oversold) stands at 42.13, showing weakness without reaching oversold territory. MACD (12/26/9, a trend-momentum oscillator) is negative at -1.65, though slightly above its -1.86 signal line (+0.21 histogram), suggesting prior stabilization attempts are now under threat. Within Bollinger Bands (20/2, a volatility channel around the 20-day average), price broke below the $432.92 middle band toward the $408.95 lower band. Sitting 26% off its $565.50 high, key support lies at $408.95 and the $401.54 52-week low, while $432.92 and $443.49 act as resistance."
+               "summary":  "As of Dec 24, 2026, Hubbell (HUBB) trades at $444.82, stabilizing above its 50-day EMA ($439.64) after pulling back 21.3% from its 52-week high ($565.50). December brought mixed analyst actions—a JPMorgan upgrade to Overweight on Dec 7 offset by target cuts at Wells Fargo ($463) and Morgan Stanley ($545)—plus the promotion of Greg Gumbs to President and COO (Dec 3) and a 7% higher dividend payout (Dec 15). Fundamentals remain intact following Q3 2026\u0027s 25% sales jump and \u003e80% organic data center growth, though thin holiday volume keeps the technical stance neutral.",
+               "technical":  "With 501 trading days of history, HUBB shows a neutral short-term recovery inside a weaker medium-to-long-term trend. At $444.82 (+0.4% on Dec 24), the stock sits 1.2% above its EMA 50 — the 50-day exponential moving average ($439.64) — but remains 1.3% below EMA 100 ($450.86) and 3.2% below EMA 200 ($459.36), leaving a bearish moving-average stack (50 \u003c 100 \u003c 200). Momentum is improving: MACD (12/26/9 — a trend-following gauge) stands at +0.07 above its signal line (-1.96), giving a positive histogram (+2.03), while RSI 14 (a 0–100 momentum gauge; below 30 is oversold, above 70 overbought) sits neutrally at 54.61. Price trades in the upper half of Bollinger Bands (20/2 — volatility envelopes around the $435.45 20-day average; upper $457.11, lower $413.78) but in the lower third of its 52-week range ($401.54–$565.50, 26% up from the low). Volume of 106,628 shares was just 23% of the 20-day average (469,135), typical of a shortened Christmas Eve session, so the bounce lacks conviction. Support lies near $435–$440 and $414; resistance sits at $451–$459."
            },
     "th":  {
-               "caution":  "การซื้อกิจการ NSI Industries ด้วยเงินสด 3.0 พันล้านดอลลาร์ในเดือนมิถุนายน 2026 เพิ่มภาระหนี้สินและความเสี่ยงด้านการควบรวม ขณะที่ตลาดจับตาว่าการเติบโตแบบออร์แกนิกจะยืนระยะได้หรือไม่เมื่อผลบวกจาก M\u0026A เริ่มจางลง นอกจากนี้ รายได้กลุ่ม Grid Automation ใน Q3 2026 ลดลงราว 4% จากปัญหาขาดแคลนชิ้นส่วนชั่วคราว ทางเทคนิคหากราคาหลุดแนวรับ $408.95 หรือจุดต่ำสุดรอบ 52 สัปดาห์ที่ $401.54 อาจเปิดความเสี่ยงขาลงเพิ่มเติม",
+               "caution":  "ราคาหุ้น HUBB ยังอยู่ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($565.50) ถึง 21.3% และยังยืนใต้ EMA 100 ($450.86) กับ EMA 200 ($459.36) สะท้อนแรงขายตกค้างจากผู้ที่เข้าซื้อช่วงก่อนหน้า ความกังวลเรื่องมูลค่าหุ้นเป็นสาเหตุให้ Wells Fargo ปรับลดราคาเป้าหมายเหลือ $463 และ Morgan Stanley ปรับลงเป็น $545 ในเดือนธันวาคม นอกจากนี้ ดีลซื้อกิจการ NSI Industries มูลค่า $3.0 พันล้านด้วยเงินกู้ยืม ยังเพิ่มภาระหนี้และความเสี่ยงในการควบรวมหากงบลงทุนภาคอุตสาหกรรมหรือดาต้าเซ็นเตอร์ชะลอตัว",
                "cons":  [
-                            "ราคาหุ้นอยู่ในแนวโน้มขาลงชัดเจนที่ $418.48 ต่ำกว่า EMA 200 อยู่ 9.5% และเข้าใกล้จุดต่ำสุดรอบ 52 สัปดาห์ที่ $401.54",
-                            "รายได้กลุ่ม Grid Automation ลดลงราว 4% ใน Q3 2026 จากปัญหาชิ้นส่วนขาดแคลนชั่วคราว",
-                            "การซื้อกิจการ NSI Industries มูลค่า 3.0 พันล้านดอลลาร์ด้วยเงินสดเพิ่มภาระหนี้และความเสี่ยงจากการควบรวมกิจการ",
-                            "Morgan Stanley ปรับลดราคาเป้าหมายจาก $600 เหลือ $545 เมื่อ 2 ธันวาคม 2026 ท่ามกลางมุมมองระมัดระวังต่อกลุ่มอุตสาหกรรม"
+                            "ราคาหุ้น ($444.82) ยังอยู่ต่ำกว่าทั้ง EMA 100 ($450.86) และ EMA 200 ($459.36) ในโครงสร้างขาลงระยะยาว และต่ำกว่าจุดสูงสุด 52 สัปดาห์ 21.3%",
+                            "Wells Fargo ปรับลดเป้าหมายเหลือ $463 (15 ธ.ค.) และ Morgan Stanley ลดเป็น $545 (2 ธ.ค.) จากความกังวลด้านมูลค่าหุ้น",
+                            "การเข้าซื้อกิจการ NSI Industries ด้วยเงินสด $3.0 พันล้าน (ปิดดีล มิ.ย. 2026) เพิ่มภาระหนี้สินและความเสี่ยงในการควบรวมกิจการ",
+                            "ปัญหาชิ้นส่วนขาดแคลนในธุรกิจมิเตอร์และความอ่อนแอของกลุ่ม Grid Automation กดดันการเติบโตแบบออร์แกนิกของ Utility Solutions"
                         ],
-               "fundamental":  "Hubbell เป็นผู้ผลิตอุปกรณ์ไฟฟ้าสำคัญตั้งแต่โครงข่ายไฟฟ้าไปจนถึงดาต้าเซ็นเตอร์ แบ่งเป็น Utility Solutions (63% ของรายได้ FY2025) และ Electrical Solutions (37% ของรายได้ FY2025) ในงบ Q3 2026 (ประกาศ 27 ตุลาคม) รายได้พุ่ง 25% YoY เป็น 1.87 พันล้านดอลลาร์ (ออร์แกนิก +11%, M\u0026A +13% จากการปิดดีล NSI Industries มูลค่า 3.0 พันล้านดอลลาร์เมื่อ 9 มิถุนายน 2026) อัตรากำไรจากการดำเนินงานปรับปรุงแล้วขยายตัว 160 bps เป็น 25.5% และ Adjusted EPS โต 14% เป็น $5.91 กลุ่ม Electrical Solutions โตออร์แกนิก 22% นำโดยยอดขายดาต้าเซ็นเตอร์ที่พุ่งกว่า 80% และคาดว่าจะคิดเป็นราว 15% ของรายได้กลุ่มนี้เมื่อสิ้นปี 2026 พร้อมปรับเพิ่มเป้า Adjusted EPS ทั้งปี 2026 เป็น $20.40–$20.60 สะท้อนว่าป้อมปราการด้านความสัมพันธ์กับบริษัทไฟฟ้ายังคงแข็งแกร่ง",
-               "headline":  "HUBB ร่วง 5.4% ใกล้จุดต่ำสุดรอบปี สวนทางงบแกร่งและยอดขายดาต้าเซ็นเตอร์พุ่ง",
+               "fundamental":  "Hubbell แบ่งธุรกิจออกเป็น 2 กลุ่มหลัก ได้แก่ Utility Solutions (อุปกรณ์โครงข่ายไฟฟ้าหน้ามิเตอร์ เช่น สายส่ง สถานีไฟฟ้าย่อย และระบบอัตโนมัติ) และ Electrical Solutions (อุปกรณ์เดินสายไฟ ตัวเชื่อมต่อ และจัดการพลังงานหลังมิเตอร์สำหรับโรงงาน อาคาร และดาต้าเซ็นเตอร์) ในปี FY2025 ยอดขายรวมอยู่ที่ $5,844.6 ล้าน (+3.8% YoY) มาจาก Utility Solutions $3,672.3 ล้าน (63%) และ Electrical Solutions $2,172.3 ล้าน (37%) ต่อมาใน Q3 2026 (ประกาศ 27 ต.ค. 2026) โมเมนตัมเร่งตัวแรง ยอดขายพุ่ง 25% YoY เป็น $1,872.5 ล้าน กำไรปรับปรุงต่อหุ้น (Adjusted EPS) เพิ่ม 14% เป็น $5.91 และอัตรากำไรจากการดำเนินงานปรับปรุงขยาย 160 bps เป็น 25.5% โดยกลุ่ม Electrical Solutions โต 51% YoY (ออร์แกนิก 22% และยอดขายดาต้าเซ็นเตอร์โตออร์แกนิกเกิน 80%) จากแรงหนุนของดีลซื้อ NSI Industries มูลค่า $3.0 พันล้านในเดือน มิ.ย. 2026 ทำให้สัดส่วนรายได้ Q3 2026 ขยับเข้าใกล้ Utility 55% / Electrical 45% และผู้บริหารปรับเพิ่มคาดการณ์ Adjusted EPS ปี 2026 เป็น $20.40–$20.60",
+               "headline":  "สัญญาณเทคนิคเป็นกลางฟื้นตัวระยะสั้น ขณะที่ธุรกิจดาต้าเซ็นเตอร์เร่งตัวแรง",
                "news":  [
-                            "10 ธันวาคม 2026: หุ้น HUBB ร่วง 5.42% ปิดที่ $418.48 โดยไม่มีข่าวลบเฉพาะตัว เป็นการปรับฐานต่อเนื่องตามกลุ่มอุตสาหกรรมจนเข้าใกล้จุดต่ำสุดรอบ 52 สัปดาห์ที่ $401.54",
-                            "7 ธันวาคม 2026: JPMorgan ปรับเพิ่มคำแนะนำเป็น Overweight พร้อมเพิ่มราคาเป้าหมายเป็น $542 หลังจากเมื่อ 2 ธันวาคม Morgan Stanley คงคำแนะนำ Equal-Weight แต่ลดราคาเป้าหมายจาก $600 เหลือ $545",
-                            "3 ธันวาคม 2026: Hubbell แต่งตั้ง Greg Gumbs (ประธานกลุ่ม Utility Solutions) ขึ้นเป็น President และ COO มีผล 1 มกราคม 2027 และดัน Neil Vandermeulen ที่ทำงานกับบริษัทกว่า 30 ปีขึ้นดูแลกลุ่ม Utility Solutions แทน",
-                            "30 พฤศจิกายน 2026: หุ้นขึ้นเครื่องหมาย XD สำหรับเงินปันผลรายไตรมาสที่ปรับเพิ่ม 7% เป็น $1.52 ต่อหุ้น ($6.08 ต่อปี) โดยมีกำหนดจ่ายเงินวันที่ 15 ธันวาคม 2026"
+                            "3 ธ.ค. 2026: Hubbell แต่งตั้ง Greg Gumbs (อดีตประธานกลุ่ม Utility Solutions) ขึ้นเป็น President และ COO มีผล 1 ม.ค. 2027 เพื่อทำงานร่วมกับ CEO Gerben Bakker โดย Neil Vandermeulen จะขึ้นรับตำแหน่งประธาน Utility Solutions แทน",
+                            "7 ธ.ค. 2026: JPMorgan ปรับเพิ่มคำแนะนำหุ้น HUBB จาก Neutral เป็น Overweight พร้อมปรับขึ้นราคาเป้าหมายจาก $470 เป็น $542",
+                            "15 ธ.ค. 2026: Wells Fargo คงคำแนะนำ Hold แต่ปรับลดราคาเป้าหมายจาก $525 เหลือ $463 ตามหลัง Morgan Stanley ที่ลดเป้าหมายจาก $600 เป็น $545 เมื่อ 2 ธ.ค. และ Baird ที่ลดเป็น $488 ช่วงปลายเดือน พ.ย.",
+                            "15 ธ.ค. 2026: Hubbell จ่ายเงินปันผลรายไตรมาสอัตราใหม่ $1.52 ต่อหุ้น (เพิ่มขึ้น 7% จาก $1.42 ตามมติวันที่ 23 ต.ค. 2026) ให้แก่ผู้ถือหุ้นที่มีรายชื่อ ณ วันที่ 30 พ.ย. 2026"
                         ],
-               "opportunity":  "การปรับฐานแรงในเดือนธันวาคมทำให้ราคาหุ้นสวนทางกับปัจจัยพื้นฐานที่เร่งตัวขึ้น ทั้งการปรับเพิ่มเป้า Adjusted EPS ปี 2026 เป็น $20.40–$20.60 และกระแสเงินสดอิสระ Q3 ที่ 280 ล้านดอลลาร์ ความต้องการใช้ไฟหนาแน่นสูงของ AI ดาต้าเซ็นเตอร์กำลังดันยอดขายดาต้าเซ็นเตอร์โตกว่า 80% ขณะที่การอัปเกรดโครงข่ายไฟฟ้าระยะยาวช่วยสร้างฐานรายได้ที่มั่นคง หากแนวรับโซน $401.54–$408.95 รับอยู่ หุ้นตัวนี้ถือเป็นช่องทางเกาะธีมโครงสร้างพื้นฐานพลังงาน AI และกริดไฟฟ้าในระยะยาว",
-               "opportunityCheck":  "คะแนนโอกาส AI บนหน้าเว็บยังประเมินต่ำเกินไปในด้านสัดส่วนรายได้ AI และค่อนข้างอนุรักษนิยมในด้านอำนาจการตั้งราคา ควรปรับคะแนนสัดส่วนรายได้ AI ขึ้น เนื่องจากกลุ่ม Electrical Solutions ซึ่งเดิมถูกมองว่าไม่เชื่อมโยงกับ AI มียอดขายดาต้าเซ็นเตอร์โตออร์แกนิกกว่า 80% ใน Q3 2026 และกำลังขยับสู่ราว 15% ของรายได้กลุ่มนี้ช่วงสิ้นปี 2026 ขณะที่ภาระไฟฟ้าจาก AI ก็หนุนกลุ่ม Grid Infrastructure โต 13% ด้านอำนาจการตั้งราคาควรขยับขึ้นเล็กน้อยตามอัตรากำไรจากการดำเนินงานที่แตะ 25.5% (+160 bps YoY) ส่วนคะแนนด้านการเติบโตของตลาด ตำแหน่งทางการตลาด และทางเลือกต่อยอดถือว่าเหมาะสมแล้ว",
+               "opportunity":  "ปัจจัยหนุนระยะยาวมาจากการเสริมความแข็งแกร่งโครงข่ายไฟฟ้าสหรัฐฯ การขยายสายส่งแรงดันสูง 550–765 kV และการก่อสร้างดาต้าเซ็นเตอร์ AI ที่ดันยอดขายกลุ่มดาต้าเซ็นเตอร์โตออร์แกนิกเกิน 80% YoY ใน Q3 2026 มูลค่างานในมือ (backlog) ฝั่ง Utility เพิ่มขึ้นมากกว่า $500 ล้านตั้งแต่ต้นปี และบริษัทเตรียมเพิ่มงบลงทุนขยายกำลังการผลิตเป็นสองเท่าในปี 2027 หากราคาหุ้นผ่านแนวต้าน $450.86–$459.36 ได้พร้อมวอลุ่มปกติ การฟื้นตัวทางเทคนิคอาจมีน้ำหนักมากขึ้น",
+               "opportunityCheck":  "คะแนนย่อยโอกาสจาก AI บนหน้าเว็บดูระมัดระวังเกินไปเล็กน้อยในด้านสัดส่วนรายได้ AI และการเติบโตของตลาด เดิมหน้าเว็บมองว่ากลุ่ม Electrical Solutions ไม่มีความเชื่อมโยงกับ AI เลย แต่ผลประกอบการ Q3 2026 พิสูจน์แล้วว่าเป็นเครื่องจักรเติบโตด้าน AI ที่เร็วที่สุดของบริษัท (ยอดขายดาต้าเซ็นเตอร์โตออร์แกนิกเกิน 80%) อีกทั้งดีล NSI Industries มูลค่า $3.0 พันล้านยังขยายฐานอุปกรณ์ไฟฟ้าในดาต้าเซ็นเตอร์เพิ่มขึ้น ควรปรับคะแนนด้านการเปิดรับรายได้ AI ขึ้นเล็กน้อย ส่วนตำแหน่งทางการตลาดและอำนาจตั้งราคาถือว่าเหมาะสมแล้วจากข้อได้เปรียบด้านสเปกสินค้าโครงข่ายไฟฟ้า แม้ยังมีข้อจำกัดด้านชิ้นส่วนมิเตอร์บางส่วน",
                "pros":  [
-                            "รายได้ Q3 2026 พุ่ง 25% เป็น 1.87 พันล้านดอลลาร์ โดยยอดขายดาต้าเซ็นเตอร์ในกลุ่ม Electrical Solutions โตออร์แกนิกกว่า 80%",
-                            "ผู้บริหารปรับเพิ่มเป้า Adjusted EPS ปี 2026 เป็น $20.40–$20.60 พร้อมอัตรากำไรจากการดำเนินงานปรับปรุงแล้วแตะ 25.5%",
-                            "กิจการ NSI Industries ที่ปิดดีลเดือนมิถุนายน 2026 ทำผลงานเร็วกว่าแผน ดันสัดส่วนรายได้ Electrical Solutions ขึ้นเป็น 45% ใน Q3",
-                            "กลุ่ม Grid Infrastructure โต 13% ใน Q3 2026 รับกระแสการลงทุนสายส่งและสถานีไฟฟ้าระยะยาวของสหรัฐฯ",
-                            "บริษัทปรับเพิ่มเงินปันผลรายไตรมาส 7% เป็น $1.52 ต่อหุ้น (จ่าย 15 ธันวาคม 2026) หนุนด้วยกระแสเงินสดอิสระ Q3 ที่ 280 ล้านดอลลาร์"
+                            "ยอดขายดาต้าเซ็นเตอร์ใน Q3 2026 โตออร์แกนิกเกิน 80% YoY หนุนยอดขายรวมโต 25% และปรับเพิ่มคาดการณ์ Adjusted EPS ปี 2026 เป็น $20.40–$20.60",
+                            "JPMorgan ปรับเพิ่มคำแนะนำเป็น Overweight เมื่อ 7 ธ.ค. 2026 จากแรงหนุนด้านการปรับปรุงโครงข่ายไฟฟ้าและดาต้าเซ็นเตอร์",
+                            "การเลื่อนตำแหน่ง Greg Gumbs ขึ้นเป็น President และ COO (ประกาศ 3 ธ.ค. 2026) ช่วยรักษาความต่อเนื่องในการบริหารงาน",
+                            "มูลค่างานในมือ (backlog) ฝั่ง Utility เพิ่มขึ้นมากกว่า $500 ล้านตั้งแต่ต้นปี 2026 ช่วยเพิ่มความชัดเจนของรายได้ระยะยาว",
+                            "ปรับขึ้นเงินปันผลรายไตรมาส 7% เป็น $1.52 ต่อหุ้น โดยจ่ายเมื่อวันที่ 15 ธ.ค. 2026"
                         ],
                "risks":  [
-                             "หากผู้ให้บริการคลาวด์ชะลอการลงทุนดาต้าเซ็นเตอร์ หรือโครงการเชื่อมต่อโครงข่ายไฟฟ้าล่าช้า อาจกดดันการเติบโตออร์แกนิก",
-                             "ภาระหนี้ที่สูงขึ้นและความเสี่ยงด้านการควบรวมกิจการหลังซื้อ NSI Industries มูลค่า 3.0 พันล้านดอลลาร์ในเดือนมิถุนายน 2026",
-                             "ปัญหาขาดแคลนชิ้นส่วนในกลุ่ม Grid Automation หากยืดเยื้ออาจกดดันอัตรากำไรของ Utility Solutions",
-                             "การปรับลดมูลค่าหุ้นกลุ่มอุตสาหกรรม (Multiple Compression) หากดอกเบี้ยยืนสูงนานหรือภาคการผลิตชะลอตัว"
+                             "การเลื่อนงบลงทุนของการไฟฟ้าหรือความล่าช้าในการอนุมัติค่าไฟฟ้า อาจชะลอคำสั่งซื้อกลุ่ม Grid Infrastructure",
+                             "หากการก่อสร้างดาต้าเซ็นเตอร์ชะลอตัว จะกระทบอัตราการเติบโตระดับสูงของกลุ่ม Electrical Solutions",
+                             "ภาระหนี้ที่เพิ่มขึ้นและความเสี่ยงจากการควบรวมกิจการ NSI Industries มูลค่า $3.0 พันล้านที่ปิดดีลในเดือน มิ.ย. 2026",
+                             "ปัญหาชิ้นส่วนมิเตอร์อัจฉริยะขาดแคลนและความซบเซาในกลุ่ม Grid Automation อาจยืดเยื้อ",
+                             "ความผันผวนตามวัฏจักรอุตสาหกรรมและแรงกดดันด้านมูลค่าหุ้นในช่วงดอกเบี้ยทรงตัวสูง"
                          ],
-               "summary":  "Hubbell (NYSE: HUBB) ร่วง 5.42% เมื่อ 10 ธันวาคม 2026 ปิดที่ $418.48 ใกล้จุดต่ำสุดรอบ 52 สัปดาห์ที่ $401.54 โดยไม่มีข่าวลบเฉพาะตัว ในเชิงพื้นฐานบริษัทยังแข็งแกร่งมาก งบ Q3 2026 รายได้พุ่ง 25% เป็น 1.87 พันล้านดอลลาร์ ยอดขายดาต้าเซ็นเตอร์โตออร์แกนิกกว่า 80% และผู้บริหารปรับเพิ่มเป้า Adjusted EPS ปี 2026 เป็น $20.40–$20.60 แม้กราฟเทคนิคยังเป็นขาลงชัดเจน แต่การแต่งตั้ง COO อย่างเป็นระบบเมื่อ 3 ธันวาคม และ JPMorgan ปรับคำแนะนำขึ้นเมื่อ 7 ธันวาคม ยืนยันว่าป้อมปราการระยะยาวยังคงเดิม",
-               "technical":  "ภาพรวมทางเทคนิคของ HUBB ณ วันที่ 10 ธันวาคม 2026 อยู่ในภาวะขาลง (Bearish) ราคาปรับตัวลงแรง 5.42% มาปิดที่ $418.48 ใกล้จุดต่ำสุดระหว่างวันที่ $418.01 ด้วยปริมาณซื้อขาย 513,677 หุ้น ใกล้เคียงค่าเฉลี่ย 20 วันที่ 507,058 หุ้น สะท้อนแรงขายต่อเนื่องมากกว่าการเทขายตื่นตระหนก ราคาอยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA — เส้นค่าเฉลี่ยราคาที่ให้น้ำหนักราคาล่าสุดมากกว่า) ทั้ง 3 เส้น ได้แก่ EMA 50 ($443.49), EMA 100 ($455.17) และ EMA 200 ($462.48) ซึ่งเรียงตัวแบบขาลงสมบูรณ์ ด้านโมเมนตัม RSI 14 (ดัชนีวัดแรงซื้อขาย 0–100 หากต่ำกว่า 30 ถือว่าขายมากเกินไป) อยู่ที่ 42.13 แสดงถึงภาวะอ่อนแรงแต่ยังไม่เข้าเขตขายมากเกินไป ส่วน MACD (12/26/9 เครื่องมือวัดทิศทางและแรงส่ง) ยังติดลบที่ -1.65 แม้จะอยู่เหนือเส้น Signal (-1.86) เล็กน้อย (Histogram +0.21) แต่แรงขายล่าสุดกำลังกดดันความพยายามทรงตัว ในกรอบ Bollinger Bands (20/2 กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาหลุดเส้นกลาง ($432.92) ลงเข้าใกล้ขอบล่าง ($408.95) และอยู่ต่ำกว่าจุดสูงสุดรอบปี ($565.50) ถึง 26% โดยมีแนวรับสำคัญที่ $408.95 และจุดต่ำสุดรอบปีที่ $401.54 ส่วนแนวต้านอยู่ที่ $432.92 และ $443.49"
+               "summary":  "ณ วันที่ 24 ธ.ค. 2026 หุ้น Hubbell (HUBB) ปิดที่ $444.82 เริ่มทรงตัวเหนือเส้นค่าเฉลี่ย EMA 50 ($439.64) หลังปรับฐานลง 21.3% จากจุดสูงสุดรอบ 52 สัปดาห์ ($565.50) เดือนธันวาคมมีมุมมองนักวิเคราะห์ผสมผสาน โดย JPMorgan ปรับคำแนะนำเป็น Overweight (7 ธ.ค.) ขณะที่ Wells Fargo ลดเป้าหมายเหลือ $463 และ Morgan Stanley ลดเป็น $545 พร้อมข่าวแต่งตั้ง Greg Gumbs เป็น President และ COO (3 ธ.ค.) และการจ่ายปันผลที่เพิ่มขึ้น 7% (15 ธ.ค.) พื้นฐานระยะยาวยังแข็งแกร่งจากยอดขาย Q3 2026 ที่โต 25% และดาต้าเซ็นเตอร์ที่โตเกิน 80% แต่ปริมาณการซื้อขายช่วงวันหยุดที่บางมากทำให้มุมมองเทคนิคยังเป็นกลาง",
+               "technical":  "จากข้อมูลย้อนหลัง 501 วันทำการ HUBB แสดงภาพการฟื้นตัวระยะสั้นแบบเป็นกลางภายในแนวโน้มระยะกลางถึงยาวที่ยังอ่อนแอ ที่ราคา $444.82 (+0.4% ณ 24 ธ.ค.) หุ้นยืนเหนือ EMA 50 — เส้นค่าเฉลี่ยเคลื่อนที่แบบเอกซ์โพเนนเชียล 50 วัน ($439.64) ราว 1.2% แต่ยังต่ำกว่า EMA 100 ($450.86) 1.3% และต่ำกว่า EMA 200 ($459.36) 3.2% เรียงตัวแบบขาลง (50 \u003c 100 \u003c 200) ด้านโมเมนตัมเริ่มดีขึ้น โดย MACD (12/26/9 — เครื่องมือวัดโมเมนตัมตามแนวโน้ม) อยู่ที่ +0.07 เหนือเส้น Signal (-1.96) ทำให้ฮิสโตแกรมเป็นบวก (+2.03) ขณะที่ RSI 14 (ดัชนีวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป สูงกว่า 70 คือซื้อมากเกินไป) อยู่ที่ระดับกลาง 54.61 ราคาซื้อขายอยู่ในครึ่งบนของ Bollinger Bands (20/2 — กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน $435.45; กรอบบน $457.11 กรอบล่าง $413.78) แต่อยู่ในโซนล่างของกรอบ 52 สัปดาห์ ($401.54–$565.50 หรือสูงกว่าจุดต่ำสุด 26% ของกรอบ) ปริมาณซื้อขาย 106,628 หุ้นคิดเป็นเพียง 23% ของค่าเฉลี่ย 20 วัน (469,135 หุ้น) ตามลักษณะการซื้อขายช่วงคริสต์มาสอีฟที่สั้นกว่าปกติ ทำให้การดีดตัวยังขาดแรงยืนยัน แนวรับอยู่ที่ $435–$440 และ $414 แนวต้านอยู่ที่ $451–$459"
            },
     "sources":  [
                     {
                         "date":  "2026-12-03",
                         "publisher":  "Hubbell Investor Relations",
-                        "title":  "Hubbell Press Releases (Greg Gumbs COO Appointment, Q3 2026 Results \u0026 Dividend Increase)",
-                        "url":  "https://hubbell.gcs-web.com/press-releases"
+                        "title":  "Hubbell Announces Appointment of Greg Gumbs as President and Chief Operating Officer",
+                        "url":  "https://hubbell.gcs-web.com/news-releases"
+                    },
+                    {
+                        "date":  "2026-10-27",
+                        "publisher":  "Hubbell Investor Relations",
+                        "title":  "Hubbell Reports Third Quarter 2026 Results",
+                        "url":  "https://hubbell.gcs-web.com/news-releases"
+                    },
+                    {
+                        "date":  "2026-12-15",
+                        "publisher":  "Stock Analysis",
+                        "title":  "Hubbell (HUBB) Analyst Ratings \u0026 Price Targets (JPMorgan, Wells Fargo, Morgan Stanley)",
+                        "url":  "https://stockanalysis.com/stocks/hubb/forecast/"
                     },
                     {
                         "date":  "2026-02-12",
                         "publisher":  "U.S. SEC EDGAR",
-                        "title":  "Hubbell Incorporated Filings (FY2025 Form 10-K, Q3 2026 Form 10-Q \u0026 Dec 2026 Form 8-K)",
+                        "title":  "Hubbell Incorporated Form 10-K (FY2025) - CIK 0000048898",
                         "url":  "https://www.sec.gov/edgar/browse/?CIK=0000048898"
-                    },
-                    {
-                        "date":  "2026-12-07",
-                        "publisher":  "StockAnalysis",
-                        "title":  "Hubbell (HUBB) Analyst Ratings \u0026 Price Target Forecast",
-                        "url":  "https://stockanalysis.com/stocks/hubb/forecast/"
                     }
                 ],
     "revenueMix":  {
@@ -738,26 +748,26 @@
                        "segments":  [
                                         {
                                             "ai":  "partly",
-                                            "name":  "Utility Solutions — Grid Infrastructure",
-                                            "name_th":  "อุปกรณ์โครงสร้างพื้นฐานโครงข่ายไฟฟ้า (Grid Infrastructure)",
+                                            "name":  "Grid Infrastructure",
+                                            "name_th":  "โครงสร้างพื้นฐานโครงข่ายไฟฟ้า",
                                             "pct":  47
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Utility Solutions — Grid Automation",
-                                            "name_th":  "ระบบอัตโนมัติและมิเตอร์โครงข่ายไฟฟ้า (Grid Automation)",
+                                            "name":  "Grid Automation",
+                                            "name_th":  "ระบบอัตโนมัติโครงข่ายไฟฟ้า",
                                             "pct":  16
                                         },
                                         {
                                             "ai":  "partly",
-                                            "name":  "Electrical Solutions — Industrial",
-                                            "name_th":  "อุปกรณ์ไฟฟ้าอุตสาหกรรมและดาต้าเซ็นเตอร์ (Industrial)",
+                                            "name":  "Industrial (Electrical Solutions)",
+                                            "name_th":  "ผลิตภัณฑ์อุตสาหกรรม (Electrical Solutions)",
                                             "pct":  22
                                         },
                                         {
                                             "ai":  "partly",
-                                            "name":  "Electrical Solutions — Electrical Products",
-                                            "name_th":  "ผลิตภัณฑ์ไฟฟ้าอาคารและสายส่ง (Electrical Products)",
+                                            "name":  "Electrical Products (Electrical Solutions)",
+                                            "name_th":  "ผลิตภัณฑ์ไฟฟ้าอาคารและดาต้าเซ็นเตอร์ (Electrical Solutions)",
                                             "pct":  15
                                         }
                                     ],

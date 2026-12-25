@@ -2,85 +2,47 @@
     "ticker":  "COHR",
     "name":  "Coherent",
     "symbol":  "NYSE:COHR",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:44:10Z",
+    "generatedAt":  "2026-12-25T15:25:42Z",
     "costUsd":  null,
+    "durationSec":  68,
+    "tokens":  null,
     "stance":  "neutral",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NYSE:COHR",
                        "yahoo":  "COHR",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:41:33Z",
-                       "price":  239.19,
-                       "open":  239.85,
-                       "high":  253.57,
-                       "low":  236.67,
-                       "volume":  6444400,
-                       "avgVolume20":  8734375,
-                       "changePct":  -0.65,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:24:37Z",
+                       "price":  257.4,
+                       "open":  257.05,
+                       "high":  262.27,
+                       "low":  254.06,
+                       "volume":  2890400,
+                       "avgVolume20":  7429905,
+                       "changePct":  -1.65,
                        "historyDays":  501,
-                       "ema50":  241.93,
-                       "ema100":  260.82,
-                       "ema200":  261.96,
+                       "ema50":  249.65,
+                       "ema100":  261.63,
+                       "ema200":  262.17,
                        "bb":  {
-                                  "upper":  272.85,
-                                  "middle":  227.22,
-                                  "lower":  181.59
+                                  "upper":  291.3,
+                                  "middle":  255.39,
+                                  "lower":  219.48
                               },
                        "macd":  {
-                                    "macd":  3.79,
-                                    "signal":  1.03,
-                                    "hist":  2.76
+                                    "macd":  9.52,
+                                    "signal":  9.07,
+                                    "hist":  0.45
                                 },
-                       "rsi14":  51.76,
+                       "rsi14":  52.16,
                        "high52w":  440,
                        "low52w":  160.23,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         381.22
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         392.5
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         407.25
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         380.56
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         391.22
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         394.47
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         368.65
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         333.36
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         335.7
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         314.13
-                                     ],
                                      [
                                          "2026-07-08",
                                          317.05
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          239.19
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         255.83
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         252.12
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         251.19
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         258.98
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         287.37
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         293.34
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         284.54
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         248.63
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         261.73
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         257.4
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          356.82,
-                                          358.22,
-                                          360.14,
-                                          360.94,
-                                          362.13,
-                                          363.4,
-                                          363.61,
-                                          362.42,
-                                          361.37,
-                                          359.52,
                                           357.85,
                                           356.65,
                                           355.39,
@@ -642,107 +634,127 @@
                                           242.57,
                                           242.09,
                                           242.04,
-                                          241.93
+                                          241.93,
+                                          242.47,
+                                          242.85,
+                                          243.18,
+                                          243.8,
+                                          245.51,
+                                          247.38,
+                                          248.84,
+                                          248.83,
+                                          249.34,
+                                          249.65
                                       ]
                    },
     "en":  {
-               "caution":  "The biggest near-term watch item is cash burn during Coherent\u0027s capacity build-out: Q1 FY2027 capital expenditures jumped to $775.5 million, pushing free cash flow to roughly -$868 million. With the stock still trading below its EMA 50 ($241.93) and EMA 200 ($261.96), any further AI hardware selloff or hyperscaler spending scare could trigger sharp swings toward the $227.22 Bollinger midline or $181.59 lower band.",
+               "caution":  "The Dec 22, 2026 U.S. House export-control vote highlights how quickly policy headlines can hit optical suppliers; Senate progress and any retaliatory restrictions from China remain key overhangs. Shares also sit below clustered long-term resistance at USD 261.63–262.17 on light year-end volume, keeping downside risk alive toward EMA 50 (USD 249.65) or the lower Bollinger Band (USD 219.48). Rapid capacity expansion for AI transceivers requires heavy capital spending, which can weigh on free cash flow if hyperscaler orders pause.",
                "cons":  [
-                            "Q1 FY2027 CapEx surged to $775.5 million, driving negative free cash flow of roughly -$868 million.",
-                            "Shares sit 45.6% below the $440.00 52-week high and remain below all three key EMAs ($241.93 to $261.96).",
-                            "High AI concentration (82% of Q1 revenue) creates sharp swings during broader tech or hyperscaler spending selloffs.",
-                            "Chinese rivals such as Innolight and Eoptolink still command roughly two-thirds of the global optical transceiver market."
+                            "Dec 22, 2026 U.S. House chip-export bill (331–0 vote) triggered a sharp 12–14% single-day sell-off on China and supply-chain fears.",
+                            "Price remains below both EMA 100 (USD 261.63) and EMA 200 (USD 262.17), with moving averages still in bearish order.",
+                            "Heavy capital expenditure to expand transceiver and PhotonLink capacity weighs on near-term free cash flow.",
+                            "Industrial revenue declined 10% YoY in FY2026 amid soft end-markets and portfolio divestitures, increasing reliance on AI data centers.",
+                            "Customer and sector concentration is high, leaving COHR vulnerable to any pause in hyperscaler AI spending."
                         ],
-               "fundamental":  "Coherent has reshaped itself into a pure-play AI optical infrastructure leader. After reorganizing into two segments in FY2026 ($7.12 billion revenue; 74% Datacenter \u0026 Communications, 26% Industrial), Q1 FY2027 revenue (reported November 4, 2026) jumped 50% year-over-year to $2.37 billion, with Datacenter \u0026 Communications surging 79% to $1.95 billion (82% of total) and non-GAAP EPS reaching $2.09. Management guided Q2 FY2027 revenue to $2.55–$2.75 billion and pro forma FY2027 growth above 60%. Scaling 6-inch indium phosphide (InP) wafers for 800G and 1.6T lasers strengthens its vertical-integration moat, while PhotonLink is projected to top $100 million in the March quarter. The trade-off is heavy upfront CapEx ($775.5 million in Q1), leaving near-term free cash flow negative even as gross margins target above 45% by late 2028.",
-               "headline":  "AI optics demand surges as COHR stabilizes below key moving averages",
+               "fundamental":  "Coherent\u0027s vertically integrated lasers, optical materials, and high-speed transceivers place it at a critical bottleneck as AI clusters shift from copper to optics. Effective July 1, 2025, it realigned from three legacy segments (Networking, Materials, Lasers) into two: Datacenter \u0026 Communications and Industrial. In FY2026 (ended June 30, 2026), total revenue reached USD 7,118 million (+23% YoY), led by Datacenter \u0026 Communications at USD 5,274.6 million (74% of sales, +40% YoY), while Industrial fell 10% to USD 1,843.4 million after divesting Aerospace \u0026 Defense (Sep 2, 2025) and its Munich unit (Jan 30, 2026). Momentum accelerated in Q1 FY2027 (reported Nov 4, 2026): revenue hit USD 2.37 billion (+50% YoY), Datacenter \u0026 Communications jumped 79% to USD 1.95 billion (82% of sales), non-GAAP gross margin reached 40.6% (targeting above 45%), and non-GAAP diluted EPS was USD 2.09.",
+               "headline":  "AI optics surge intact, but export-control shock keeps chart neutral",
                "news":  [
-                            "On December 9, 2026, at the Barclays Global Technology Conference, management reiterated bookings stretching through 2027 into 2028, a \u003e45% non-GAAP gross margin target by calendar year-end 2028, and PhotonLink exceeding $100 million in the March quarter.",
-                            "In early December 2026, COHR pulled back roughly 9.5% amid a broader AI hardware selloff and sector jitters over Nvidia reporting headlines and neocloud capex forecasts before stabilizing near $239.",
-                            "On November 18, 2026 (Form 8-K filed November 19), Coherent\u0027s board authorized a $2.0 billion open-ended share repurchase program, signaling balance-sheet confidence after strong Q1 results.",
-                            "In mid-November 2026, Wedbush noted that proposed U.S. restrictions on Chinese optical transceivers could boost pricing power and market share for U.S. suppliers like Coherent and Lumentum, despite hyperscaler pushback.",
-                            "On November 4, 2026, Coherent reported Q1 FY2027 revenue of $2.37 billion (+50% YoY) and non-GAAP EPS of $2.09, guiding Q2 revenue to $2.55–$2.75 billion while CapEx rose to $775.5 million."
+                            "Dec 22, 2026: Shares plunged roughly 12–14% in a single session (closing near USD 248.63) alongside optical peers after the U.S. House passed a bipartisan chip-export bill 331–0, raising supply-chain and China retaliation concerns before recovering toward USD 257.40 on Dec 24.",
+                            "Dec 14–15, 2026: Bank of America upgraded COHR to Buy with a USD 325 target citing booked-out FY2027 optical capacity, while Piper Sandler initiated coverage at Overweight (USD 330 target) and J.P. Morgan added COHR to its Analyst Focus List (USD 385 target).",
+                            "Nov 20–25, 2026: Board director Stephen Pagliuca bought roughly USD 50–52 million of COHR shares on the open market, shortly after the board authorized a USD 2.0 billion share repurchase program on Nov 18, 2026.",
+                            "Nov 4, 2026 (earnings context): Coherent reported record Q1 FY2027 revenue of USD 2.37 billion (+50% YoY) and disclosed a five-year, roughly USD 20 billion PhotonLink supply agreement with a major unnamed AI customer separate from Nvidia, with LTA revenue ramping in early calendar 2028."
                         ],
-               "opportunity":  "Coherent\u0027s 6-inch indium phosphide wafer ramp addresses the industry\u0027s core laser bottleneck, supporting rapid 800G and 1.6T transceiver scaling and multi-year bookings into 2028. If non-GAAP gross margins climb from 40.6% toward management\u0027s \u003e45% late-2028 goal while CapEx normalizes, free cash flow inflection could be substantial. Potential U.S. curbs on Chinese transceivers and the $2.0 billion buyback add further structural tailwinds for long-term holders.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores look broadly reasonable but understate Coherent\u0027s current AI tilt. I would raise AI revenue exposure, since divestitures and explosive transceiver growth lifted Datacenter \u0026 Communications to 74% of FY2026 revenue and 82% in Q1 FY2027. I would also nudge bottleneck and pricing power higher: Coherent\u0027s 6-inch indium phosphide wafer ramp eases laser supply constraints, bookings extend into 2028, and potential U.S. curbs on Chinese transceivers strengthen pricing leverage toward its \u003e45% gross margin target. The remaining sub-scores look fair given heavy CapEx and intense Chinese competition.",
+               "opportunity":  "Multi-year demand visibility is unusually strong for an optical hardware supplier. Management guided Q2 FY2027 revenue to USD 2.55–2.75 billion, eyeing a USD 3 billion quarterly run-rate before fiscal year-end while pushing non-GAAP gross margins above 45%. Beyond core 800G and 1.6T transceivers, the PhotonLink integrated-optics platform targets over USD 100 million in the March 2027 quarter and over USD 250 million quarterly by late calendar 2027, ahead of the USD 20 billion five-year contract ramp in early 2028.",
+               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores are mostly reasonable, but AI revenue exposure looks meaningfully understated. The page still reflects the legacy FY2025 estimate where AI datacom was half of sales, yet Datacenter \u0026 Communications reached about three-quarters of FY2026 revenue and over four-fifths in Q1 FY2027. I would raise exposure to reflect that shift. I would also nudge optionality higher given the new five-year, USD 20 billion PhotonLink platform contract separate from Nvidia, opening an integrated-optics ramp from 2028. Market growth, position, and bottleneck look broadly fair, though export-control risk tempers pricing-power upside.",
                "pros":  [
-                            "Q1 FY2027 revenue jumped 50% YoY to $2.37B, with Datacenter \u0026 Communications up 79% to 82% of sales.",
-                            "Bookings extend through 2027 into 2028, backed by Q2 FY2027 revenue guidance of $2.55B–$2.75B.",
-                            "Vertical integration in 6-inch indium phosphide wafers supports a \u003e45% non-GAAP gross margin target by late 2028.",
-                            "Board authorized a $2.0 billion share buyback on November 18, 2026, alongside potential U.S. curbs on Chinese rivals."
+                            "Q1 FY2027 Datacenter \u0026 Communications revenue surged 79% YoY to USD 1.95 billion (82% of sales), lifting total revenue 50% to USD 2.37 billion.",
+                            "Disclosed a five-year, roughly USD 20 billion PhotonLink optical supply agreement separate from Nvidia, with LTA ramp starting early 2028.",
+                            "FY2027 optical capacity is effectively booked out, backing Q2 FY2027 revenue guidance of USD 2.55–2.75 billion and a non-GAAP gross margin target above 45%.",
+                            "Director Stephen Pagliuca bought USD 50–52 million of stock (Nov 20–25, 2026) alongside a USD 2.0 billion buyback authorization (Nov 18, 2026).",
+                            "Bank of America upgraded COHR to Buy on Dec 14, 2026, followed by a Piper Sandler Overweight initiation and J.P. Morgan Focus List addition."
                         ],
                "risks":  [
-                             "Sustained elevated capital expenditures keeping free cash flow negative longer than investors expect.",
-                             "Any slowdown in hyperscaler or neocloud AI data center capital spending hitting an 82% Datacenter \u0026 Communications revenue base.",
-                             "Execution or yield setbacks in ramping 6-inch indium phosphide wafer capacity and 1.6T optical transceivers.",
-                             "Aggressive pricing or supply-chain workarounds from dominant Chinese optical transceiver competitors."
+                             "U.S. export-control legislation advancing through Congress or retaliatory measures from China affecting optical supply chains and end-demand.",
+                             "High capital intensity and execution risk scaling manufacturing for 800G/1.6T transceivers and the PhotonLink platform.",
+                             "Cyclical slowdown or digestion in hyperscaler AI data center capex after rapid multi-quarter growth.",
+                             "Elevated concentration in Datacenter \u0026 Communications (82% of Q1 FY2027 revenue) leaving limited cushion from Industrial.",
+                             "Continued technical failure at the EMA 100/200 resistance zone (USD 261.63–262.17) triggering renewed volatility."
                          ],
-               "summary":  "Coherent (COHR) trades at $239.19, down 45.6% from its $440.00 52-week high, even as fundamentals accelerate. On November 4, 2026, Q1 FY2027 revenue rose 50% year-over-year to $2.37 billion—82% from Datacenter \u0026 Communications—with Q2 guided to $2.55–$2.75 billion. On December 9, management reaffirmed bookings into 2028 and a \u003e45% gross margin goal by late 2028. The pullback reflects AI-sector volatility and -$868 million Q1 free cash flow from heavy $775.5 million CapEx, leaving the long-term moat intact while technicals stabilize in neutral territory.",
-               "technical":  "At $239.19 (as of December 10, 2026), COHR sits in a neutral stabilization phase where a bearish medium-term trend meets improving short-term momentum. Price remains below all three exponential moving averages (EMAs, which track smoothed price trends)—EMA 50 at $241.93, EMA 100 at $260.82, and EMA 200 at $261.96—stacked bearishly overhead. Clearing $241.93 is the first hurdle, with heavier resistance clustered near $260.82–$261.96. Momentum has turned constructive: MACD (a trend-momentum gauge) stands at 3.79 above its 1.03 signal line with a positive 2.76 histogram, while RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 overbought) sits squarely neutral at 51.76. Within Bollinger Bands (a 20-day volatility channel), price holds above the $227.22 midline—now immediate support—well below the $272.85 upper band and above the $181.59 lower band, sitting in the lower third of its $160.23–$440.00 52-week range. Daily volume of 6.44 million shares ran 26% below the 8.73 million 20-day average, showing neither panic selling nor strong breakout conviction yet."
+               "summary":  "Coherent (NYSE:COHR) closed at USD 257.40 on Dec 24, 2026 (-1.65%), rebounding partially after a sharp Dec 22 sell-off tied to a U.S. House chip-export bill. Fundamentally, the AI optics moat thesis remains intact: Q1 FY2027 revenue jumped 50% YoY to USD 2.37 billion, Datacenter \u0026 Communications reached 82% of sales, and management disclosed a five-year, USD 20 billion PhotonLink agreement. Technically, the posture is neutral: price is wedged between EMA 50 support (USD 249.65) and EMA 100/200 resistance (USD 261.63–262.17), with RSI 14 near neutral and light holiday-eve volume.",
+               "technical":  "As of Dec 24, 2026 (501 trading days of history), COHR trades at USD 257.40, down 1.65% on the day inside a USD 254.06–262.27 range. The trend remains mixed and technically neutral: price sits 3.1% above EMA 50 (USD 249.65 — a 50-day exponential moving average tracking medium-term trend) but just below clustered resistance at EMA 100 (USD 261.63) and EMA 200 (USD 262.17). Because EMA 50 remains below EMA 100 and EMA 200, the longer-term moving-average order is still bearish. Momentum is balanced: MACD 12/26/9 (a trend-momentum gauge comparing short and long averages) sits slightly bullish at 9.52 versus a 9.07 signal line (histogram +0.45), while RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 overbought) is dead-center at 52.16. On volatility and position, COHR sits just above the Bollinger Band 20/2 middle line (USD 255.39; upper USD 291.30, lower USD 219.48), reflecting wide recent swings. In its 52-week range (USD 160.23–440.00), shares sit 35% off the low and 41.5% below the high. Volume of 2.89 million shares was only 39% of the 20-day average (7.43 million), showing light holiday-eve conviction."
            },
     "th":  {
-               "caution":  "ประเด็นที่ต้องจับตาในระยะสั้นคือการใช้เงินสดระหว่างเร่งขยายกำลังการผลิต โดยงบลงทุน Q1 FY2027 พุ่งขึ้นเป็น 775.5 ล้านดอลลาร์ ทำให้กระแสเงินสดอิสระติดลบราว -868 ล้านดอลลาร์ ขณะที่ราคาหุ้นยังอยู่ใต้ EMA 50 ($241.93) และ EMA 200 ($261.96) หากหุ้นกลุ่มฮาร์ดแวร์ AI ถูกเทขายอีกหรือตลาดกังวลงบลงทุน Hyperscaler ราคาอาจแกว่งลงทดสอบแนวรับแถว $227.22 หรือกรอบล่าง $181.59 ได้ง่าย",
+               "caution":  "แรงขายเมื่อ 22 ธ.ค. 2026 จากร่างกฎหมายควบคุมการส่งออกชิปของสภาผู้แทนฯ สหรัฐฯ สะท้อนว่าข่าวเชิงนโยบายกดดันกลุ่มอุปกรณ์ออปติคัลได้รวดเร็ว ความคืบหน้าในวุฒิสภาและการตอบโต้จากจีนยังเป็นความเสี่ยงหลัก ด้านกราฟราคายังติดแนวต้านสำคัญแถว USD 261.63–262.17 ท่ามกลางปริมาณซื้อขายเบาบางช่วงสิ้นปี หากหลุด EMA 50 (USD 249.65) อาจอ่อนตัวหาขอบล่าง Bollinger Band (USD 219.48) ขณะที่การเร่งขยายกำลังการผลิตยังต้องใช้งบลงทุนสูง ซึ่งอาจกดดันกระแสเงินสดอิสระหากคำสั่งซื้อชะลอตัว",
                "cons":  [
-                            "งบลงทุน Q1 FY2027 พุ่งเป็น $775.5 ล้าน ทำให้กระแสเงินสดอิสระติดลบราว -$868 ล้าน",
-                            "ราคายังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($440.00) ถึง 45.6% และอยู่ใต้ EMA ทั้งสามเส้น ($241.93–$261.96)",
-                            "รายได้พึ่งพา AI สูงถึง 82% ใน Q1 ทำให้หุ้นผันผวนแรงตามแรงขายกลุ่มเทคและข่าวการลงทุนคลาวด์",
-                            "คู่แข่งจีนอย่าง Innolight และ Eoptolink ยังครองส่วนแบ่งตลาดทรานส์ซีฟเวอร์ออปติคัลโลกราวสองในสาม"
+                            "ร่างกฎหมายควบคุมการส่งออกชิปของสภาผู้แทนฯ สหรัฐฯ (มติ 331–0 วันที่ 22 ธ.ค. 2026) กดหุ้นร่วงแรงราว 12–14% ในวันเดียวจากความกังวลด้านซัพพลายเชนและจีน",
+                            "ราคายังอยู่ต่ำกว่าทั้ง EMA 100 (USD 261.63) และ EMA 200 (USD 262.17) โดยเส้นค่าเฉลี่ยยังเรียงตัวในทิศทางขาลง",
+                            "งบลงทุน (capex) สูงเพื่อขยายกำลังการผลิตตัวรับส่งสัญญาณและ PhotonLink อาจกดดันกระแสเงินสดอิสระระยะสั้น",
+                            "รายได้กลุ่ม Industrial หดตัว 10% YoY ในปีบัญชี 2026 จากตลาดที่ซบเซาและการขายธุรกิจ ทำให้บริษัทพึ่งพา AI data center มากขึ้น",
+                            "การกระจุกตัวของรายได้และลูกค้าอยู่ในระดับสูง ทำให้หุ้นอ่อนไหวหากผู้ให้บริการคลาวด์ชะลอการใช้จ่าย AI"
                         ],
-               "fundamental":  "Coherent ปรับโครงสร้างสู่ผู้นำโครงสร้างพื้นฐานออปติคัลสำหรับ AI อย่างเต็มตัว หลังจัดกลุ่มธุรกิจใหม่เหลือ 2 กลุ่มในปีงบฯ FY2026 (รายได้รวม $7.12 พันล้าน โดย Datacenter \u0026 Communications คิดเป็น 74% และ Industrial 26%) ล่าสุดในงบ Q1 FY2027 (ประกาศ 4 พ.ย. 2026) รายได้พุ่ง 50% YoY เป็น $2.37 พันล้าน โดยกลุ่ม Datacenter \u0026 Communications โต 79% แตะ $1.95 พันล้าน (82% ของรายได้รวม) และกำไรต่อหุ้น Non-GAAP อยู่ที่ $2.09 พร้อมคาดการณ์รายได้ Q2 ที่ $2.55–$2.75 พันล้าน และยอดขายทั้งปี FY2027 โตเกิน 60% จุดแข็งคือการขยายเวเฟอร์อินเดียมฟอสไฟด์ (InP) ขนาด 6 นิ้วเองสำหรับเลเซอร์ 800G และ 1.6T รวมถึงผลิตภัณฑ์ PhotonLink ที่คาดว่าจะทำรายได้ทะลุ $100 ล้านในไตรมาสมีนาคม อย่างไรก็ตาม การเร่งลงทุน CapEx สูงถึง $775.5 ล้านใน Q1 กดดันกระแสเงินสดอิสระระยะสั้น แม้บริษัทตั้งเป้าอัตรากำไรขั้นต้นเกิน 45% ภายในสิ้นปี 2028",
-               "headline":  "ดีมานด์ออปติคัล AI โตแรง ขณะที่ราคาหุ้น COHR กำลังตั้งฐานใต้เส้นค่าเฉลี่ยหลัก",
+               "fundamental":  "ความเชี่ยวชาญแบบครบวงจรตั้งแต่เลเซอร์ วัสดุเชิงแสง ไปจนถึงตัวรับส่งสัญญาณความเร็วสูงทำให้ Coherent เป็นคอขวดสำคัญเมื่อศูนย์ข้อมูล AI เปลี่ยนจากสายทองแดงสู่ระบบแสง ตั้งแต่วันที่ 1 ก.ค. 2025 บริษัทปรับโครงสร้างจาก 3 กลุ่มเดิม (Networking, Materials, Lasers) เหลือ 2 กลุ่ม คือ Datacenter \u0026 Communications และ Industrial ในปีบัญชี 2026 (สิ้นสุด 30 มิ.ย. 2026) รายได้รวมอยู่ที่ USD 7,118 ล้าน (+23% YoY) นำโดย Datacenter \u0026 Communications ที่ USD 5,274.6 ล้าน (74% ของรายได้, +40% YoY) ส่วน Industrial ลดลง 10% เหลือ USD 1,843.4 ล้าน หลังขายธุรกิจ Aerospace \u0026 Defense (2 ก.ย. 2025) และธุรกิจในมิวนิก (30 ม.ค. 2026) โมเมนตัมเร่งขึ้นอีกในไตรมาส 1 ปีบัญชี 2027 (ประกาศ 4 พ.ย. 2026) โดยรายได้พุ่ง 50% YoY เป็น USD 2.37 พันล้าน กลุ่ม Datacenter \u0026 Communications โต 79% เป็น USD 1.95 พันล้าน (82% ของรายได้) อัตรากำไรขั้นต้น non-GAAP อยู่ที่ 40.6% (ตั้งเป้าเกิน 45%) และ EPS แบบ non-GAAP อยู่ที่ USD 2.09",
+               "headline":  "ธุรกิจออปติคัล AI แกร่ง แต่ข่าวคุมส่งออกกดกราฟทรงตัว",
                "news":  [
-                            "วันที่ 9 ธ.ค. 2026 ในงาน Barclays Global Technology Conference ผู้บริหารย้ำว่ายอดสั่งซื้อยาวข้ามปี 2027 ไปถึง 2028 พร้อมตั้งเป้าอัตรากำไรขั้นต้น Non-GAAP เกิน 45% ภายในสิ้นปี 2028 และคาดว่า PhotonLink จะทำรายได้ทะลุ $100 ล้านในไตรมาสมีนาคม",
-                            "ต้นเดือน ธ.ค. 2026 หุ้น COHR ปรับลงราว 9.5% ตามแรงขายกลุ่มฮาร์ดแวร์ AI และความกังวลข่าวการรายงานงบของ Nvidia รวมถึงมุมมองการลงทุนของ Neocloud ก่อนจะเริ่มทรงตัวแถว $239",
-                            "วันที่ 18 พ.ย. 2026 (ยื่นแบบ Form 8-K วันที่ 19 พ.ย.) บอร์ด Coherent อนุมัติโครงการซื้อหุ้นคืนวงเงินสูงสุด $2.0 พันล้านแบบไม่กำหนดวันหมดอายุ สะท้อนความเชื่อมั่นหลังงบ Q1 ออกมาแข็งแกร่ง",
-                            "กลางเดือน พ.ย. 2026 นักวิเคราะห์ Wedbush ระบุว่ามาตรการสหรัฐฯ ที่อาจจำกัดทรานส์ซีฟเวอร์ออปติคัลจากจีนจะช่วยเพิ่มอำนาจต่อรองราคาและส่วนแบ่งตลาดให้ผู้ผลิตสหรัฐฯ อย่าง Coherent และ Lumentum แม้กลุ่ม Hyperscaler จะคัดค้าน",
-                            "วันที่ 4 พ.ย. 2026 Coherent รายงานรายได้ Q1 FY2027 ที่ $2.37 พันล้าน (+50% YoY) กำไรต่อหุ้น Non-GAAP $2.09 และให้คาดการณ์รายได้ Q2 สูงถึง $2.55–$2.75 พันล้าน ขณะที่งบลงทุน CapEx เพิ่มเป็น $775.5 ล้าน"
+                            "22 ธ.ค. 2026: หุ้นร่วงแรงราว 12–14% ในวันเดียว (ปิดแถว USD 248.63) ตามกลุ่มออปติคัล หลังสภาผู้แทนฯ สหรัฐฯ ผ่านร่างกฎหมายควบคุมการส่งออกชิปแบบสองพรรคด้วยมติ 331–0 ทำให้ตลาดกังวลเรื่องซัพพลายเชนและการตอบโต้จากจีน ก่อนรีบาวด์กลับมาแถว USD 257.40 ในวันที่ 24 ธ.ค.",
+                            "14–15 ธ.ค. 2026: Bank of America ปรับคำแนะนำ COHR เป็น Buy (ราคาเป้าหมาย USD 325) โดยชี้ว่ากำลังการผลิตออปติคัลปีบัญชี 2027 ถูกจองเกือบเต็มแล้ว ขณะที่ Piper Sandler เริ่มวิเคราะห์ด้วยมุมมอง Overweight (เป้าหมาย USD 330) และ J.P. Morgan เพิ่มเข้า Analyst Focus List (เป้าหมาย USD 385)",
+                            "20–25 พ.ย. 2026: Stephen Pagliuca กรรมการบริษัท เข้าซื้อหุ้น COHR ในตลาดเปิดมูลค่าราว USD 50–52 ล้าน ต่อเนื่องจากที่บอร์ดอนุมัติโครงการซื้อหุ้นคืนวงเงิน USD 2.0 พันล้านเมื่อวันที่ 18 พ.ย. 2026",
+                            "4 พ.ย. 2026 (บริบทงบการเงิน): บริษัทประกาศรายได้ไตรมาส 1 ปีบัญชี 2027 สูงสุดเป็นประวัติการณ์ที่ USD 2.37 พันล้าน (+50% YoY) พร้อมเปิดเผยสัญญาระยะ 5 ปี มูลค่าราว USD 20 พันล้าน สำหรับแพลตฟอร์ม PhotonLink กับลูกค้ารายใหญ่ด้าน AI (แยกจากความร่วมมือกับ Nvidia) ซึ่งจะเริ่มรับรู้รายได้ต้นปีปฏิทิน 2028"
                         ],
-               "opportunity":  "การขยายกำลังการผลิตเวเฟอร์อินเดียมฟอสไฟด์ขนาด 6 นิ้วของ Coherent ช่วยแก้คอขวดด้านเลเซอร์ของทั้งอุตสาหกรรม หนุนการส่งมอบทรานส์ซีฟเวอร์ 800G และ 1.6T พร้อมยอดจองยาวถึงปี 2028 หากอัตรากำไรขั้นต้น Non-GAAP ไต่จาก 40.6% สู่เป้าเกิน 45% ภายในสิ้นปี 2028 ขณะที่งบลงทุนเริ่มชะลอตัว กระแสเงินสดอิสระมีโอกาสพลิกกลับมาเร่งตัวแรง โดยมีแรงหนุนเสริมจากมาตรการจำกัดสินค้าจีนของสหรัฐฯ และโครงการซื้อหุ้นคืน $2.0 พันล้าน",
-               "opportunityCheck":  "คะแนนย่อยด้านโอกาส AI บนหน้าเว็บดูสมเหตุสมผลโดยรวม แต่ยังประเมินสัดส่วน AI ของ Coherent ต่ำเกินไป ควรปรับคะแนนด้านการเปิดรับรายได้ AI ขึ้น เพราะหลังขายธุรกิจรองและออปติคัลโตแรง กลุ่ม Datacenter \u0026 Communications เพิ่มเป็น 74% ในปีงบฯ FY2026 และพุ่งถึง 82% ใน Q1 FY2027 นอกจากนี้ควรขยับคะแนนด้านคอขวดและอำนาจตั้งราคาขึ้นเล็กน้อย จากการเร่งผลิตเวเฟอร์ InP ขนาด 6 นิ้ว ยอดจองยาวถึงปี 2028 และโอกาสจากมาตรการสหรัฐฯ ต่อผู้ผลิตจีน ส่วนคะแนนด้านอื่นเหมาะสมดีแล้วเมื่อเทียบกับภาระ CapEx และการแข่งขันจากจีน",
+               "opportunity":  "ความชัดเจนของรายได้ล่วงหน้าอยู่ในระดับสูงมากสำหรับผู้ผลิตฮาร์ดแวร์ออปติคัล โดยผู้บริหารคาดการณ์รายได้ไตรมาส 2 ปีบัญชี 2027 ที่ USD 2.55–2.75 พันล้าน และเล็งแตะระดับ USD 3 พันล้านต่อไตรมาสก่อนสิ้นปีบัญชี พร้อมเป้าหมายอัตรากำไรขั้นต้น non-GAAP เกิน 45% นอกเหนือจากตัวรับส่งสัญญาณ 800G และ 1.6T แพลตฟอร์ม PhotonLink ยังตั้งเป้ารายได้เกิน USD 100 ล้านในไตรมาส มี.ค. 2027 และเกิน USD 250 ล้านต่อไตรมาสภายในปลายปี 2027 ก่อนสัญญา USD 20 พันล้านจะเริ่มเร่งตัวในปี 2028",
+               "opportunityCheck":  "คะแนนย่อยด้านโอกาส AI บนหน้าเว็บส่วนใหญ่ดูสมเหตุสมผล แต่คะแนนด้านสัดส่วนรายได้ AI (exposure) ดูต่ำกว่าความเป็นจริงค่อนข้างมาก เพราะหน้าเว็บยังอิงประมาณการเดิมของปีบัญชี 2025 ที่มองว่า AI datacom มีสัดส่วนเพียงครึ่งเดียว ทั้งที่กลุ่ม Datacenter \u0026 Communications ขยับขึ้นมาถึงราว 3 ใน 4 ของรายได้ปีบัญชี 2026 และเกิน 4 ใน 5 ในไตรมาส 1 ปีบัญชี 2027 จึงควรปรับคะแนนส่วนนี้ขึ้น นอกจากนี้ควรขยับคะแนนด้านโอกาสต่อยอด (optionality) ขึ้นเล็กน้อยจากสัญญา PhotonLink ระยะ 5 ปีมูลค่า USD 20 พันล้านที่แยกจาก Nvidia ส่วนคะแนนการเติบโตของตลาด ตำแหน่งการแข่งขัน และความเป็นคอขวดถือว่าเหมาะสมดีแล้ว แม้ความเสี่ยงควบคุมการส่งออกจะกดเพดานอำนาจตั้งราคาบ้างก็ตาม",
                "pros":  [
-                            "รายได้ Q1 FY2027 พุ่ง 50% YoY แตะ $2.37 พันล้าน โดยกลุ่ม Datacenter \u0026 Communications โต 79% คิดเป็น 82% ของรายได้รวม",
-                            "ยอดสั่งซื้อยาวข้ามปี 2027 ถึง 2028 พร้อมคาดการณ์รายได้ Q2 FY2027 สูงถึง $2.55–$2.75 พันล้าน",
-                            "การผลิตเวเฟอร์อินเดียมฟอสไฟด์ 6 นิ้วเองช่วยหนุนเป้าอัตรากำไรขั้นต้น Non-GAAP เกิน 45% ภายในสิ้นปี 2028",
-                            "บอร์ดอนุมัติซื้อหุ้นคืน $2.0 พันล้านเมื่อ 18 พ.ย. 2026 ควบคู่โอกาสได้ประโยชน์หากสหรัฐฯ จำกัดทรานส์ซีฟเวอร์จากจีน"
+                            "รายได้กลุ่ม Datacenter \u0026 Communications ไตรมาส 1 ปีบัญชี 2027 พุ่ง 79% YoY เป็น USD 1.95 พันล้าน (82% ของรายได้รวม) ดันรายได้รวมโต 50% เป็น USD 2.37 พันล้าน",
+                            "เปิดเผยสัญญาจัดหา PhotonLink ระยะ 5 ปี มูลค่าราว USD 20 พันล้าน แยกจาก Nvidia โดยจะเริ่มรับรู้รายได้ตามสัญญาต้นปี 2028",
+                            "กำลังการผลิตออปติคัลปีบัญชี 2027 ถูกจองเกือบเต็ม หนุนคาดการณ์รายได้ไตรมาส 2 ที่ USD 2.55–2.75 พันล้าน และเป้าอัตรากำไรขั้นต้น non-GAAP เกิน 45%",
+                            "กรรมการบริษัท Stephen Pagliuca ซื้อหุ้นในตลาดเปิดมูลค่า USD 50–52 ล้าน (20–25 พ.ย. 2026) คู่กับโครงการซื้อหุ้นคืน USD 2.0 พันล้าน (18 พ.ย. 2026)",
+                            "Bank of America ปรับขึ้นเป็น Buy เมื่อ 14 ธ.ค. 2026 ตามด้วย Piper Sandler ให้มุมมอง Overweight และ J.P. Morgan เพิ่มเข้า Focus List"
                         ],
                "risks":  [
-                             "งบลงทุนขยายโรงงานที่สูงต่อเนื่องอาจกดดันให้กระแสเงินสดอิสระติดลบนานกว่าที่ตลาดคาด",
-                             "หากกลุ่ม Hyperscaler หรือ Neocloud ชะลอการลงทุน AI จะกระทบแรงเพราะรายได้ 82% มาจาก Datacenter \u0026 Communications",
-                             "ความเสี่ยงด้านการผลิตและอัตราผลผลิต (yield) ในการเร่งขยายเวเฟอร์ InP ขนาด 6 นิ้วและทรานส์ซีฟเวอร์ 1.6T",
-                             "การแข่งขันด้านราคาและการปรับห่วงโซ่อุปทานของคู่แข่งออปติคัลรายใหญ่จากจีน"
+                             "ความคืบหน้าของกฎหมายควบคุมการส่งออกสหรัฐฯ ในสภาคองเกรส หรือมาตรการตอบโต้จากจีนที่กระทบซัพพลายเชนและอุปสงค์ออปติคัล",
+                             "การใช้งบลงทุนสูงและความเสี่ยงด้านการดำเนินงานในการขยายกำลังการผลิต 800G/1.6T และ PhotonLink",
+                             "ภาวะชะลอตัวเชิงวัฏจักรของการลงทุนศูนย์ข้อมูล AI จากกลุ่มไฮเปอร์สเกลเลอร์หลังโตเร็วต่อเนื่องหลายไตรมาส",
+                             "การพึ่งพากลุ่ม Datacenter \u0026 Communications สูงถึง 82% ในไตรมาส 1 ปีบัญชี 2027 ทำให้มีกันชนจากธุรกิจ Industrial จำกัด",
+                             "หากราคายังไม่ผ่านแนวต้าน EMA 100/200 (USD 261.63–262.17) อาจกระตุ้นแรงขายและความผันผวนรอบใหม่"
                          ],
-               "summary":  "หุ้น Coherent (COHR) ซื้อขายที่ $239.19 ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($440.00) ถึง 45.6% ทั้งที่พื้นฐานเร่งตัวแรง งบ Q1 FY2027 เมื่อ 4 พ.ย. 2026 รายได้โต 50% YoY แตะ $2.37 พันล้าน (82% มาจาก Datacenter \u0026 Communications) พร้อมคาดการณ์ Q2 ที่ $2.55–$2.75 พันล้าน และวันที่ 9 ธ.ค. ผู้บริหารย้ำยอดจองยาวถึงปี 2028 กับเป้าอัตรากำไรขั้นต้นเกิน 45% การปรับฐานเกิดจากความผันผวนของกลุ่ม AI และกระแสเงินสดอิสระ Q1 ติดลบ -$868 ล้านจากงบลงทุน $775.5 ล้าน คูเมืองระยะยาวยังแข็งแกร่ง ขณะที่กราฟกำลังตั้งฐานเป็นกลาง",
-               "technical":  "ณ วันที่ 10 ธ.ค. 2026 ราคาหุ้น COHR อยู่ที่ $239.19 อยู่ในภาวะตั้งฐานแบบเป็นกลาง (neutral) โดยแนวโน้มระยะกลางยังเป็นขาลงแต่โมเมนตัมระยะสั้นเริ่มฟื้นตัว ราคาอยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA ซึ่งสะท้อนแนวโน้มราคา) ทั้งสามเส้น ได้แก่ EMA 50 ที่ $241.93, EMA 100 ที่ $260.82 และ EMA 200 ที่ $261.96 เรียงตัวกดเป็นแนวต้านอยู่ด้านบน โดย $241.93 เป็นด่านแรกและโซน $260.82–$261.96 เป็นแนวต้านหลัก ด้านโมเมนตัมเริ่มดูดีขึ้น MACD (ตัววัดแรงส่งของแนวโน้ม) อยู่ที่ 3.79 เหนือเส้นสัญญาณ 1.03 พร้อมฮิสโตแกรมบวก 2.76 ขณะที่ RSI 14 (มาตรวัดโมเมนตัม 0–100 ต่ำกว่า 30 คือขายมากเกินไป เกิน 70 คือซื้อมากเกินไป) อยู่ที่ 51.76 ซึ่งเป็นกลางพอดี ในกรอบ Bollinger Bands (ช่องความผันผวนรอบ 20 วัน) ราคายืนเหนือเส้นกลาง $227.22 ซึ่งเป็นแนวรับระยะสั้น อยู่ใต้กรอบบน $272.85 และเหนือกรอบล่าง $181.59 โดยรวมยังอยู่ช่วงล่างของกรอบ 52 สัปดาห์ ($160.23–$440.00) ปริมาณซื้อขาย 6.44 ล้านหุ้นต่ำกว่าค่าเฉลี่ย 20 วัน (8.73 ล้านหุ้น) ราว 26% สะท้อนว่าแรงขายเบาลงแต่ยังไม่เห็นแรงซื้อทะลุแนวต้านชัดเจน"
+               "summary":  "Coherent (NYSE:COHR) ปิดที่ USD 257.40 เมื่อวันที่ 24 ธ.ค. 2026 (-1.65%) ฟื้นตัวบางส่วนหลังร่วงแรงเมื่อวันที่ 22 ธ.ค. จากข่าวร่างกฎหมายควบคุมการส่งออกชิปของสภาผู้แทนฯ สหรัฐฯ ด้านพื้นฐานจุดแข็งด้านออปติคัล AI ยังคงเดิม โดยรายได้ไตรมาส 1 ปีบัญชี 2027 พุ่ง 50% YoY เป็น USD 2.37 พันล้าน กลุ่ม Datacenter \u0026 Communications คิดเป็น 82% ของรายได้ และมีสัญญา PhotonLink ระยะ 5 ปีมูลค่า USD 20 พันล้าน ส่วนเทคนิคยังอยู่ในโหมดเป็นกลาง ราคาบีบตัวระหว่างแนวรับ EMA 50 (USD 249.65) และแนวต้าน EMA 100/200 (USD 261.63–262.17) ท่ามกลาง RSI 14 แถวระดับกลางและปริมาณซื้อขายเบาบางช่วงสิ้นปี",
+               "technical":  "ณ วันที่ 24 ธ.ค. 2026 (มีข้อมูลซื้อขาย 501 วัน) COHR ปิดที่ USD 257.40 ลดลง 1.65% เคลื่อนไหวในกรอบ USD 254.06–262.27 ภาพรวมแนวโน้มยังผสมผสานและเป็นกลาง ราคาอยู่สูงกว่า EMA 50 (USD 249.65 — ค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล 50 วัน ใช้ดูแนวโน้มระยะกลาง) ราว 3.1% แต่อยู่ต่ำกว่ากลุ่มแนวต้าน EMA 100 (USD 261.63) และ EMA 200 (USD 262.17) โดยที่ EMA 50 ยังต่ำกว่า EMA 100 และ 200 สะท้อนการเรียงตัวระยะยาวยังเป็นขาลง ด้านโมเมนตัมค่อนข้างสมดุล: MACD 12/26/9 (เครื่องมือวัดแรงส่งแนวโน้มจากส่วนต่างค่าเฉลี่ยระยะสั้นและยาว) อยู่ที่ 9.52 เหนือเส้น signal 9.07 เล็กน้อย (histogram +0.45) ขณะที่ RSI 14 (ดัชนีวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป สูงกว่า 70 คือซื้อมากเกินไป) อยู่ที่ 52.16 กลางกรอบพอดี ด้านความผันผวน ราคาอยู่เหนือเส้นกลางของ Bollinger Bands 20/2 (USD 255.39; กรอบบน USD 291.30 ล่าง USD 219.48) เล็กน้อย และอยู่ในช่วง 35% เหนือจุดต่ำสุดรอบ 52 สัปดาห์ (USD 160.23) แต่ยังต่ำกว่าจุดสูงสุด (USD 440.00) ราว 41.5% ปริมาณซื้อขาย 2.89 ล้านหุ้น คิดเป็นเพียง 39% ของค่าเฉลี่ย 20 วัน (7.43 ล้านหุ้น) บ่งชี้แรงยืนยันยังไม่สูงนักช่วงก่อนวันหยุด"
            },
     "sources":  [
+                    {
+                        "date":  "2026-08-14",
+                        "publisher":  "U.S. SEC EDGAR (Coherent Corp. CIK 0000820318)",
+                        "title":  "Coherent Corp. FY2026 Form 10-K and Q1 FY2027 Filings",
+                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0000820318"
+                    },
                     {
                         "date":  "2026-11-04",
                         "publisher":  "Coherent Corp.",
                         "title":  "Coherent Corp. Reports First Quarter Fiscal 2027 Results",
-                        "url":  "https://www.coherent.com/news/press-releases/coherent-corp-reports-first-quarter-fiscal-2027-results"
+                        "url":  "https://www.coherent.com/news"
                     },
                     {
-                        "date":  "2026-08-12",
-                        "publisher":  "Coherent Corp.",
-                        "title":  "Coherent Corp. Reports Fourth Quarter and Full Year Fiscal 2026 Results",
-                        "url":  "https://investor.coherent.com/news-releases/news-release-details/coherent-corp-reports-fourth-quarter-and-full-year-fiscal-2026"
+                        "date":  "2026-12-14",
+                        "publisher":  "TheStreet",
+                        "title":  "Bank of America flips bullish on a fallen tech stock for 2027",
+                        "url":  "https://www.thestreet.com"
                     },
                     {
-                        "date":  "2026-11-19",
-                        "publisher":  "U.S. SEC (Form 8-K)",
-                        "title":  "Coherent Corp. Form 8-K ($2.0 Billion Share Repurchase Program)",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/820318/000082031826000052/cohr-20261118.htm"
+                        "date":  "2026-12-15",
+                        "publisher":  "Stock Analysis",
+                        "title":  "Coherent (COHR) Stock Forecast \u0026 Analyst Ratings",
+                        "url":  "https://stockanalysis.com/stocks/cohr/ratings/"
                     },
                     {
-                        "date":  "2026-12-09",
+                        "date":  "2026-12-22",
+                        "publisher":  "Admiral Markets",
+                        "title":  "Coherent (COHR) Stock Sell-Off and Q1 FY2027 Coverage",
+                        "url":  "https://admiralmarkets.com"
+                    },
+                    {
+                        "date":  "2026-12-22",
                         "publisher":  "Investing.com",
-                        "title":  "Coherent at Barclays tech conference: demand stays strong as margins rise",
-                        "url":  "https://www.investing.com/news/stock-market-news/coherent-at-barclays-tech-conference-demand-stays-strong-as-margins-rise-432-943232"
-                    },
-                    {
-                        "date":  "",
-                        "publisher":  "Seeking Alpha",
-                        "title":  "Lumentum, Coherent may benefit from US banning Chinese optical transceivers: Wedbush",
-                        "url":  "https://www.seekingalpha.com/news/3138865-lumentum-coherent-may-benefit-from-us-banning-chinese-optical-transceivers-wedbush"
+                        "title":  "Optical and AI Hardware Stocks Pull Back on U.S. House Export Control Bill",
+                        "url":  "https://www.investing.com"
                     }
                 ],
     "revenueMix":  {
@@ -751,7 +763,7 @@
                                         {
                                             "ai":  "ai",
                                             "name":  "Datacenter \u0026 Communications",
-                                            "name_th":  "ดาต้าเซ็นเตอร์และการสื่อสาร",
+                                            "name_th":  "ศูนย์ข้อมูลและการสื่อสาร",
                                             "pct":  74
                                         },
                                         {
@@ -761,6 +773,6 @@
                                             "pct":  26
                                         }
                                     ],
-                       "source":  "https://investor.coherent.com/news-releases/news-release-details/coherent-corp-reports-fourth-quarter-and-full-year-fiscal-2026"
+                       "source":  "https://www.sec.gov/edgar/browse/?CIK=0000820318"
                    }
 }

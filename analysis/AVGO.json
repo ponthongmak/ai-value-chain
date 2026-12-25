@@ -2,85 +2,47 @@
     "ticker":  "AVGO",
     "name":  "Broadcom",
     "symbol":  "NASDAQ:AVGO",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:04:23Z",
+    "generatedAt":  "2026-12-25T15:17:39Z",
     "costUsd":  null,
-    "stance":  "bearish",
+    "durationSec":  98,
+    "tokens":  null,
+    "stance":  "bullish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NASDAQ:AVGO",
                        "yahoo":  "AVGO",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:01:48Z",
-                       "price":  322.66,
-                       "open":  323.92,
-                       "high":  345.7,
-                       "low":  322.03,
-                       "volume":  56953700,
-                       "avgVolume20":  31526375,
-                       "changePct":  1.99,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:16:04Z",
+                       "price":  398.38,
+                       "open":  400.01,
+                       "high":  401.18,
+                       "low":  396.32,
+                       "volume":  9754900,
+                       "avgVolume20":  33783090,
+                       "changePct":  -0.32,
                        "historyDays":  501,
-                       "ema50":  334.22,
-                       "ema100":  347.14,
-                       "ema200":  351.26,
+                       "ema50":  349.25,
+                       "ema100":  352.87,
+                       "ema200":  353.67,
                        "bb":  {
-                                  "upper":  364.45,
-                                  "middle":  327.42,
-                                  "lower":  290.38
+                                  "upper":  414.71,
+                                  "middle":  350.89,
+                                  "lower":  287.07
                               },
                        "macd":  {
-                                    "macd":  -4.17,
-                                    "signal":  -4.02,
-                                    "hist":  -0.15
+                                    "macd":  17.92,
+                                    "signal":  10.86,
+                                    "hist":  7.07
                                 },
-                       "rsi14":  48.54,
+                       "rsi14":  66.31,
                        "high52w":  495,
                        "low52w":  278,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         380.15
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         382.07
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         378.91
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         365.02
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         372.45
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         377.75
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         369.34
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         360.45
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         373.9
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         370.78
-                                     ],
                                      [
                                          "2026-07-08",
                                          388.69
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          322.66
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         350.8
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         348.12
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         349.95
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         360.68
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         389.05
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         391.05
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         399.79
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         388.94
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         399.65
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         398.38
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          398.93,
-                                          398.27,
-                                          397.51,
-                                          396.23,
-                                          395.3,
-                                          394.61,
-                                          393.62,
-                                          392.32,
-                                          391.6,
-                                          390.78,
                                           390.7,
                                           391.11,
                                           391.46,
@@ -642,117 +634,115 @@
                                           336.39,
                                           335.44,
                                           334.69,
-                                          334.22
+                                          334.22,
+                                          334.87,
+                                          335.39,
+                                          335.96,
+                                          336.93,
+                                          338.97,
+                                          341.02,
+                                          343.32,
+                                          345.11,
+                                          347.25,
+                                          349.25
                                       ]
                    },
     "en":  {
-               "caution":  "Even with triple-digit AI chip growth, investors face near-term pressure from gross margin dilution toward 71% in Q1 FY2027 as memory-heavy custom XPUs dominate sales. Revenue also relies heavily on just five U.S. hyperscalers and AI labs, leaving Broadcom exposed if cloud capital spending pauses or customers bring more chip design in-house. Meanwhile, European antitrust scrutiny over VMware licensing changes adds regulatory overhang, and AVGO\u0027s chart shows heavy overhead resistance between $334 and $351.",
+               "caution":  "Three risks deserve close tracking through FY2027. First, Broadcom\u0027s projected $50 billion in residual-value guarantees ties its balance sheet to lease values for custom AI racks at frontier labs. Second, heavy memory packaging in custom chips is diluting non-GAAP gross margin toward 71% in Q1 FY2027. Third, S. 6088 export controls and potential Chinese countermeasures could disrupt overseas pipelines and compliance costs, even though core demand remains U.S.-anchored.",
                "cons":  [
-                            "Non-GAAP gross margin fell to 75.0% in FY2026 (from 78.6%) and is guided to ~71% in Q1 FY2027 due to memory-heavy custom XPU mix.",
-                            "AI demand is heavily concentrated in five major U.S. model builders, creating customer and capex-cycle concentration risk.",
-                            "Several Wall Street firms trimmed price targets after the December 9 earnings release amid macro caution and margin dilution.",
-                            "EU antitrust scrutiny over VMware licensing and partner cuts remains an active legal overhang after a late-2026 EU court setback.",
-                            "Shares trade 34.8% below their $495 52-week high and failed to hold a post-earnings rally above the $334–$347 moving-average zone."
+                            "Projected residual-value guarantees for AI rack leases are set to jump from $1.5 billion to roughly $50 billion by end-FY2027.",
+                            "Non-GAAP gross margin eased to 72.6% in Q4 FY2026 and is guided down to ~71% in Q1 FY2027 on custom-chip mix.",
+                            "Congress passed the Export Controls Modernization Act (S. 6088) in late December 2026, adding licensing and China retaliation risks.",
+                            "Revenue growth relies heavily on a concentrated group of top hyperscalers and frontier AI model labs."
                         ],
-               "fundamental":  "Broadcom\u0027s Q4 and full-year FY2026 report on December 9, 2026 confirms its core role as the leading custom-silicon (ASIC/XPU) and Ethernet networking partner for U.S. frontier AI builders. Full-year revenue crossed $106.5 billion (+67% YoY), propelled by $58 billion in AI semiconductor sales (+188% YoY) across five major U.S. model developers including Google, Meta, OpenAI, and Anthropic. Q4 free cash flow hit $13.34 billion (38% of revenue), funding an 11% dividend hike to $0.72 and a $20 billion buyback through 2027. However, the stock\u0027s faded rally reflects real trade-offs: rising high-bandwidth memory content in XPUs compressed FY2026 non-GAAP gross margin to 75.0% (from 78.6%) and Q1 FY2027 guidance to ~71%, alongside several analyst price-target trims. Because non-GAAP operating margin still holds at 66%, this looks like a mix-driven valuation reset rather than moat erosion.",
-               "headline":  "Blowout AI earnings meet heavy chart resistance and margin jitters",
+               "fundamental":  "Broadcom is the primary custom-silicon (XPU) and Ethernet networking partner for AI infrastructure, paired with its high-margin VMware infrastructure software business. In FY2026 (ended Nov 1, 2026), revenue jumped 67% YoY to $106.53 billion, led by Semiconductor Solutions at $74.90 billion (+103%) while Infrastructure Software grew 17% to $31.63 billion. AI semiconductors hit roughly $58 billion for the full year and surged to $22.3 billion in Q4 (+245% YoY), with custom XPUs accounting for ~75% of AI sales. Non-GAAP operating margin stayed remarkably firm at 66.4% in Q4, generating $45.3 billion in full-year free cash flow (+68% YoY). Management raised its quarterly dividend 11% to $0.72, authorized $20 billion in buybacks through 2027, and lifted FY2027 AI revenue guidance to $125 billion.",
+               "headline":  "Blowout FY2026 AI growth meets $50B lease-guarantee and export-rule scrutiny",
                "news":  [
-                            "On December 9, 2026, Broadcom reported Q4 FY2026 revenue of $35.44 billion (+97% YoY) and non-GAAP EPS of $3.91 (+101% YoY), beating estimates as AI semiconductor revenue surged 245% YoY to $22.3 billion.",
-                            "Management guided Q1 FY2027 revenue to ~$38.7 billion (including $26.0 billion in AI chips) and raised its full-year FY2027 AI semiconductor revenue outlook from $115 billion to $125 billion.",
-                            "Broadcom raised its quarterly dividend by 11% to $0.72 per share (payable December 31, 2026) and authorized a new $20 billion share repurchase program through the end of 2027.",
-                            "On December 10, 2026, AVGO faded from an intraday high of $345.70 to close at $322.66 (+1.99%) as a 3.03% Nasdaq drop, Q1 gross margin guidance (~71%), and several analyst price-target trims weighed on sentiment.",
-                            "In late 2026, Broadcom faced continued EU antitrust scrutiny over VMware licensing and partner program changes after the EU General Court rejected its attempt to block document requests using U.S. legal privilege."
+                            "Dec 9, 2026 — Q4 FY2026 earnings beat: Revenue doubled nearly 97% YoY to $35.44 billion with AI chip sales at $22.3 billion (+245% YoY) and non-GAAP EPS at $3.91. Management guided Q1 FY2027 revenue to $38.7 billion ($26.0 billion AI), raised full-year FY2027 AI revenue guidance to $125 billion, boosted the dividend 11% to $0.72, and authorized a $20 billion buyback.",
+                            "Dec 9, 2026 — Residual-value guarantees disclosure: CFO Amie Thuener disclosed that contingent lease guarantees backing custom AI hardware deployments (linked to frontier labs such as Anthropic and OpenAI) stand at $1.5 billion but are projected to rise to roughly $50 billion by end-FY2027, sparking debate over balance-sheet risk.",
+                            "Dec 20–25, 2026 — U.S. export-control bill: Congress unanimously passed the Export Controls Modernization Act of 2026 (S. 6088), which President Trump announced he will sign, tightening licensing on advanced AI chips and remote cloud access while prompting Chinese warnings of countermeasures.",
+                            "Late Dec 2026 — Investor \u0026 analyst rotation: Michael Burry disclosed a new long stake in AVGO stock and long-dated call options via Cassandra Unchained after exiting Nvidia calls, calling Broadcom a natural custom-silicon winner; JPMorgan, Citi, Jefferies, and Bernstein also highlighted AVGO as a top 2027 chip pick."
                         ],
-               "opportunity":  "Broadcom\u0027s raised FY2027 AI revenue forecast of $125 billion—backed by $26 billion guided for Q1 FY2027 alone—gives rare multi-year visibility in AI infrastructure. As hyperscalers seek lower-cost, power-efficient alternatives to general-purpose GPUs, Broadcom\u0027s combination of custom XPUs and Tomahawk Ethernet switches deepens customer lock-in. With shares trading roughly 35% below their $495 52-week high while generating $13.34 billion in quarterly free cash flow and expanding a $20 billion buyback, long-term holders can watch for technical stabilization above key support near $290–$300.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores mostly fit Broadcom\u0027s dominant custom-silicon role, but two adjustments make sense after FY2026 results. First, AI revenue exposure deserves an upward revision: AI chips jumped to 54% of FY2026 revenue ($58 billion) and 63% in Q4, with FY2027 AI sales guided to $125 billion—well beyond the page\u0027s outdated 31% FY2025 figure. Second, bottleneck and pricing power warrants a modest trim, as higher memory content in custom accelerators pushed guided Q1 FY2027 gross margin down toward 71%, even though 66% operating margins remain resilient.",
+               "opportunity":  "Broadcom\u0027s moat thesis is reinforced as hyperscalers and all five major U.S. frontier AI model builders diversify beyond general-purpose GPUs toward custom XPUs and Ethernet networking. With FY2026 AI revenue already around $58 billion and FY2027 guided to $125 billion, multi-year design lock-ins offer rare visibility. Meanwhile, VMware\u0027s $31.6 billion software base provides resilient cash generation ($45.3 billion FY2026 free cash flow) to fund R\u0026D, dividends, and $20 billion in buybacks.",
+               "opportunityCheck":  "Overall, the page\u0027s AI-opportunity profile is close on market growth and competitive position, but two sub-scores need adjustment. AI revenue exposure should be raised meaningfully: AI semiconductors jumped from about a third of revenue in FY2025 to roughly 54% of FY2026\u0027s $106.5 billion total—and 63% of Q4—with FY2027 AI revenue guided to $125 billion. Conversely, bottleneck and pricing power deserves slightly more caution, as custom XPU mix is pulling gross margin toward 71% and ~$50 billion in contingent lease guarantees are being used to scale frontier-lab deployments.",
                "pros":  [
-                            "Q4 FY2026 AI semiconductor revenue jumped 245% YoY to $22.3 billion, pushing full-year FY2026 revenue past $106.5 billion (+67% YoY).",
-                            "Management raised its FY2027 AI semiconductor revenue outlook from $115 billion to $125 billion, with $26.0 billion guided for Q1 FY2027 alone.",
-                            "Custom XPU programs now span five major U.S. frontier AI developers, including Google, Meta, OpenAI, and Anthropic, reinforcing multi-year lock-in.",
-                            "Q4 free cash flow reached $13.34 billion (38% of revenue), supporting an 11% dividend hike to $0.72 and a new $20 billion buyback through 2027.",
-                            "Non-GAAP operating margin remains resilient at roughly 66% despite hardware mix shifts, demonstrating disciplined operating leverage."
+                            "Q4 FY2026 revenue surged 97% YoY to $35.44 billion, powered by $22.3 billion in AI semiconductor sales (+245% YoY).",
+                            "Management raised FY2027 AI revenue guidance to $125 billion from $115 billion and engaged all five major U.S. frontier AI labs.",
+                            "FY2026 free cash flow reached $45.3 billion (+68% YoY), backing an 11% dividend hike to $0.72 and a $20 billion buyback plan.",
+                            "Non-GAAP operating margin held at 66.4% in Q4 despite heavier custom-silicon mix, showing tight cost discipline."
                         ],
                "risks":  [
-                             "Sustained gross margin compression from rising HBM and advanced-packaging costs in custom AI accelerators.",
-                             "High customer concentration among five U.S. hyperscalers and frontier AI labs, plus potential in-house chip design shifts.",
-                             "A slowdown or digestion phase in hyperscaler AI data-center capital expenditure after rapid 2025–2026 expansion.",
-                             "European Union antitrust remedies or customer churn stemming from VMware licensing and partner-network changes."
+                             "Contingent residual-value guarantees for AI rack leases projected to expand from $1.5 billion to ~$50 billion by end-FY2027.",
+                             "Gross margin dilution as memory-heavy custom AI chip packages push guided Q1 FY2027 non-GAAP gross margin toward ~71%.",
+                             "New U.S. Export Controls Modernization Act (S. 6088) licensing mandates and potential Chinese retaliatory measures.",
+                             "High customer concentration among a small number of hyperscalers and frontier AI model labs."
                          ],
-               "summary":  "Broadcom (AVGO) delivered blowout Q4 FY2026 results on December 9, 2026, with revenue jumping 97% year-over-year to $35.44 billion and AI chip sales surging 245% to $22.3 billion. Management also raised its FY2027 AI revenue forecast to $125 billion. Yet on December 10, shares faded from an intraday high of $345.70 to close at $322.66 (+1.99%) amid a broader tech selloff and concerns over Q1 FY2027 gross margin dipping to roughly 71%. The custom-silicon moat remains intact, though technicals stay bearish below all key moving averages.",
-               "technical":  "AVGO remains in a bearish technical structure as of December 10, 2026. At $322.66, the stock trades below all three exponential moving averages (EMAs, which smooth recent price trends): EMA 50 ($334.22), EMA 100 ($347.14), and EMA 200 ($351.26), arranged in bearish order. On December 10, post-earnings buying pushed shares to $345.70—testing EMA 100 resistance—before sellers drove the close back near the session low of $322.03 on 56.95 million shares, 1.81 times the 20-day average of 31.53 million, signaling heavy overhead supply. Within the Bollinger Bands (a 20-day volatility channel), price sits just below the $327.42 midline and well above the $290.38 lower band, while sitting 34.8% off its $495.00 52-week high and 16.1% above its $278.00 low. Momentum is weak but stabilizing: MACD (a trend-momentum gauge comparing 12- and 26-day EMAs) reads -4.17 below its -4.02 signal line, yet its -0.15 histogram is nearly flat, and RSI 14 (a 0–100 momentum gauge; under 30 is oversold) sits neutral at 48.54. Immediate support sits near $290–$300, with resistance at $334–$351."
+               "summary":  "Broadcom closed FY2026 with $106.53 billion in revenue (+67% YoY) after a blowout Dec 9 Q4 report showing $22.3 billion in AI chip sales (+245% YoY) and raised FY2027 AI guidance to $125 billion. Shares trade at $398.38 (Dec 24), solidly above key moving averages, though momentum slowed near $400 on thin holiday volume. Bulls point to $45.3 billion in annual free cash flow and deepening custom-silicon lock-in, while bears weigh $50 billion in projected FY2027 lease guarantees, lower gross margins (~71% guided), and the newly passed S. 6088 export-control bill.",
+               "technical":  "As of December 24, 2026, AVGO closed at $398.38 (-0.32%), sitting 12.6%–14.1% above its three exponential moving averages (EMA 50 at $349.25, EMA 100 at $352.87, EMA 200 at $353.67). However, those EMAs remain slightly inverted (50 below 100 and 200), reflecting recovery from an earlier pullback rather than a completed long-term bullish stack. Momentum indicators are constructive: MACD (12/26/9 — a trend-following momentum line) sits at 17.92, well above its 10.86 signal line with a +7.07 positive histogram. RSI 14 (a 0–100 momentum gauge where over 70 signals overbought conditions) reads 66.31, showing firm buying pressure without yet crossing into overbought territory. Within Bollinger Bands (20/2 — a volatility envelope around the 20-day mean), price sits near the upper band of $414.71 versus the $350.89 middle and $287.07 lower bands. Across the 52-week range ($278.00–$495.00), AVGO sits about 19.5% below its peak. Daily volume of 9.75 million was ~71% below the 33.78 million 20-day average due to Christmas Eve trading, so the slight dip lacks conviction. Key support sits near $349–$354 (EMA cluster), with resistance at $414.71 and $495.00."
            },
     "th":  {
-               "caution":  "แม้ชิป AI จะโตระดับสามหลัก แต่นักลงทุนยังต้องระวังแรงกดดันระยะสั้นจากอัตรากำไรขั้นต้นที่ลดลงสู่ราว 71% ใน Q1 FY2027 ตามสัดส่วน XPU ที่มีต้นทุนหน่วยความจำสูง อีกทั้งรายได้ AI ยังกระจุกตัวในลูกค้ารายใหญ่ของสหรัฐฯ เพียง 5 ราย หากงบลงทุนคลาวด์ชะลอหรือลูกค้าหันไปออกแบบชิปเองมากขึ้นย่อมกระทบได้ นอกจากนี้ คดีตรวจสอบการผูกขาด VMware ในยุโรปยังเป็นปัจจัยกดดัน ขณะที่กราฟยังมีแนวต้านหนาแน่นช่วง $334–$351",
+               "caution":  "มี 3 ประเด็นสำคัญที่ควรติดตามในปีงบประมาณ 2027 อย่างใกล้ชิด ประการแรก ภาระค้ำประกันมูลค่าซากอุปกรณ์ AI ที่คาดว่าจะพุ่งแตะราว $50,000 ล้านดอลลาร์ ทำให้ความเสี่ยงงบดุลผูกกับมูลค่าเช่าชิปของแล็บ AI ชั้นนำมากขึ้น ประการที่สอง สัดส่วนชิปสั่งทำที่ใช้หน่วยความจำสูงกำลังกดดันอัตรากำไรขั้นต้น Non-GAAP ลงสู่ระดับ ~71% ใน Q1 FY2027 ประการที่สาม กฎหมายควบคุมการส่งออก S. 6088 และท่าทีตอบโต้จากจีนอาจกระทบห่วงโซ่อุปทานและต้นทุนการปฏิบัติตามกฎระเบียบในต่างประเทศ",
                "cons":  [
-                            "อัตรากำไรขั้นต้น non-GAAP ลดลงเหลือ 75.0% ใน FY2026 (จาก 78.6%) และคาดว่าจะลงต่อราว 71% ใน Q1 FY2027 จากต้นทุนหน่วยความจำในชิป XPU",
-                            "รายได้ AI กระจุกตัวสูงในผู้พัฒนาโมเดลรายใหญ่ของสหรัฐฯ 5 ราย ทำให้มีความเสี่ยงหากงบลงทุนศูนย์ข้อมูลชะลอตัว",
-                            "โบรกเกอร์หลายแห่งปรับลดราคาเป้าหมายหลังงบวันที่ 9 ธ.ค. 2026 จากความกังวลด้านอัตรากำไรและภาพเศรษฐกิจมหภาค",
-                            "การตรวจสอบการผูกขาดจากสหภาพยุโรปต่อนโยบายไลเซนส์ VMware ยังเป็นความเสี่ยงด้านกฎระเบียบหลังแพ้คำร้องในศาลยุโรปช่วงปลายปี 2026",
-                            "ราคาหุ้นยังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ที่ $495 ถึง 34.8% และยังไม่สามารถยืนเหนือแนวต้านเส้นค่าเฉลี่ย $334–$347 ได้"
+                            "ภาระค้ำประกันมูลค่าซาก (residual-value guarantees) สำหรับสัญญาเช่าตู้แร็ก AI คาดว่าจะพุ่งจาก $1,500 ล้าน เป็นราว $50,000 ล้านดอลลาร์ภายในสิ้น FY2027",
+                            "อัตรากำไรขั้นต้น Non-GAAP ลดลงมาอยู่ที่ 72.6% ใน Q4 FY2026 และคาดว่าจะอ่อนตัวเหลือ ~71% ใน Q1 FY2027 จากสัดส่วนชิปสั่งทำที่สูงขึ้น",
+                            "สภาคองเกรสผ่านกฎหมาย Export Controls Modernization Act (S. 6088) เมื่อปลายเดือนธันวาคม 2026 เพิ่มความเสี่ยงด้านใบอนุญาตและการตอบโต้จากจีน",
+                            "การเติบโตของรายได้ยังคงพึ่งพากลุ่มผู้ให้บริการคลาวด์รายใหญ่และแล็บโมเดล AI เพียงไม่กี่ราย"
                         ],
-               "fundamental":  "งบ Q4 และทั้งปี FY2026 ที่ประกาศเมื่อ 9 ธ.ค. 2026 ตอกย้ำบทบาทของ Broadcom ในฐานะพันธมิตรหลักด้านชิป AI เฉพาะทาง (ASIC/XPU) และชิปเครือข่าย Ethernet ของผู้พัฒนา AI ชั้นนำในสหรัฐฯ รายได้ทั้งปีทะลุ $106.5 พันล้าน (+67% YoY) นำโดยชิป AI ที่พุ่งขึ้น 188% แตะ $58 พันล้าน ครอบคลุมลูกค้ารายใหญ่ 5 ราย อาทิ Google, Meta, OpenAI และ Anthropic ขณะที่กระแสเงินสดอิสระ Q4 สูงถึง $13.34 พันล้าน (38% ของรายได้) หนุนการขึ้นปันผล 11% เป็น $0.72 และการซื้อหุ้นคืน $20 พันล้าน อย่างไรก็ดี การที่ราคาหุ้นย่อลงจากจุดสูงสุดระหว่างวันสะท้อนความกังวลเรื่องต้นทุนหน่วยความจำ HBM ที่กดอัตรากำไรขั้นต้น non-GAAP ปี FY2026 เหลือ 75.0% และ Q1 FY2027 ราว 71% แต่เมื่ออัตรากำไรจากการดำเนินงานยังยืนได้ 66% ภาพนี้จึงเป็นการปรับมูลค่าหุ้นตามโครงสร้างกำไรมากกว่าความอ่อนแอของความได้เปรียบเชิงแข่งขัน",
-               "headline":  "งบ AI โตแรงเกินคาด แต่หุ้นยังติดแนวต้านและแรงกังวลมาร์จิน",
+               "fundamental":  "Broadcom คือผู้ร่วมออกแบบชิป AI เฉพาะทาง (XPU) และชิปสวิตช์เครือข่าย Ethernet หลักของโครงสร้างพื้นฐาน AI ควบคู่กับธุรกิจซอฟต์แวร์องค์กรอัตรากำไรสูงอย่าง VMware ในปีงบประมาณ 2026 (สิ้นสุด 1 พ.ย. 2026) รายได้รวมโต 67% YoY แตะ $106,530 ล้านดอลลาร์ โดยกลุ่ม Semiconductor Solutions พุ่ง 103% สู่ $74,900 ล้านดอลลาร์ ขณะที่ Infrastructure Software โต 17% สู่ $31,630 ล้านดอลลาร์ รายได้ชิป AI ทั้งปีอยู่ที่ราว $58,000 ล้านดอลลาร์ และเร่งตัวแตะ $22,300 ล้านดอลลาร์ใน Q4 (+245% YoY) ซึ่งราว 75% มาจาก XPU บริษัทคงอัตรากำไรจากการดำเนินงาน Non-GAAP ใน Q4 ได้สูงถึง 66.4% สร้างกระแสเงินสดอิสระทั้งปี $45,300 ล้านดอลลาร์ (+68% YoY) พร้อมขึ้นปันผล 11% เป็น $0.72 ต่อหุ้น อนุมัติวงเงินซื้อหุ้นคืน $20,000 ล้านดอลลาร์ และปรับเพิ่มเป้า AI ปี FY2027 เป็น $125,000 ล้านดอลลาร์",
+               "headline":  "งบ AI ปี FY2026 โตระเบิด ท่ามกลางแรงจับตาค้ำประกันเช่า $50B และกฎส่งออกใหม่",
                "news":  [
-                            "วันที่ 9 ธ.ค. 2026 Broadcom รายงานรายได้ Q4 FY2026 ที่ $35.44 พันล้าน (+97% YoY) และกำไรต่อหุ้น non-GAAP ที่ $3.91 (+101% YoY) สูงกว่าคาด โดยรายได้ชิป AI พุ่ง 245% YoY แตะ $22.3 พันล้าน",
-                            "ผู้บริหารคาดการณ์รายได้ Q1 FY2027 ราว $38.7 พันล้าน (เป็นชิป AI $26.0 พันล้าน) และปรับเพิ่มเป้ารายได้ชิป AI ทั้งปี FY2027 จาก $115 พันล้านเป็น $125 พันล้าน",
-                            "Broadcom ปรับเพิ่มเงินปันผลรายไตรมาส 11% เป็น $0.72 ต่อหุ้น (จ่ายวันที่ 31 ธ.ค. 2026) พร้อมอนุมัติโครงการซื้อหุ้นคืนวงเงินใหม่ $20 พันล้านถึงสิ้นปี 2027",
-                            "วันที่ 10 ธ.ค. 2026 หุ้น AVGO ย่อตัวจากจุดสูงสุดระหว่างวัน $345.70 มาปิดที่ $322.66 (+1.99%) ท่ามกลางดัชนี Nasdaq ที่ร่วง 3.03% ความกังวลอัตรากำไรขั้นต้น Q1 (~71%) และการปรับลดราคาเป้าหมายของนักวิเคราะห์หลายราย",
-                            "ช่วงปลายปี 2026 Broadcom ยังเผชิญแรงกดดันด้านกฎหมายผูกขาดในยุโรปเกี่ยวกับการปรับเงื่อนไขไลเซนส์ VMware หลังศาลสหภาพยุโรปปฏิเสธคำร้องขอระงับการส่งเอกสารของบริษัท"
+                            "9 ธ.ค. 2026 — งบ Q4 FY2026 ดีกว่าคาด: รายได้รวมโตเกือบเท่าตัว (+97% YoY) สู่ $35,440 ล้านดอลลาร์ โดยรายได้ชิป AI แตะ $22,300 ล้านดอลลาร์ (+245% YoY) และ EPS Non-GAAP อยู่ที่ $3.91 บริษัทคาดรายได้ Q1 FY2027 ที่ $38,700 ล้านดอลลาร์ (AI $26,000 ล้าน) เพิ่มเป้า AI ทั้งปี FY2027 เป็น $125,000 ล้านดอลลาร์ ขึ้นปันผล 11% เป็น $0.72 และอนุมัติซื้อหุ้นคืน $20,000 ล้านดอลลาร์",
+                            "9 ธ.ค. 2026 — เปิดเผยภาระค้ำประกันมูลค่าซาก: CFO Amie Thuener ระบุว่าภาระค้ำประกันเช่าอุปกรณ์ชิป AI (เชื่อมโยงกับแล็บ AI อย่าง Anthropic และ OpenAI) ปัจจุบันอยู่ที่ $1,500 ล้านดอลลาร์ แต่คาดว่าจะขยายตัวเป็นราว $50,000 ล้านดอลลาร์ภายในสิ้น FY2027 จุดประเด็นถกเถียงเรื่องความเสี่ยงงบดุลในตลาด",
+                            "20–25 ธ.ค. 2026 — กฎหมายควบคุมการส่งออกสหรัฐฯ: สภาคองเกรสผ่านกฎหมาย Export Controls Modernization Act of 2026 (S. 6088) อย่างเป็นเอกฉันท์ และประธานาธิบดีทรัมป์ประกาศเตรียมลงนาม กฎหมายดังกล่าวคุมเข้มใบอนุญาตชิป AI ขั้นสูงและการเข้าถึงคลาวด์ข้ามพรมแดน ทำให้จีนออกมาเตือนถึงมาตรการตอบโต้",
+                            "ปลาย ธ.ค. 2026 — การเคลื่อนไหวของนักลงทุนและนักวิเคราะห์: Michael Burry เปิดเผยสถานะถือหุ้น AVGO และคอลออปชันระยะยาวผ่าน Cassandra Unchained หลังปิดสถานะคอลออปชัน Nvidia โดยมอง Broadcom เป็นผู้ชนะด้านชิปสั่งทำ ขณะที่ JPMorgan, Citi, Jefferies และ Bernstein ต่างยกให้ AVGO เป็นหุ้นชิปเด่นประจำปี 2027"
                         ],
-               "opportunity":  "การปรับเพิ่มเป้ารายได้ชิป AI ปี FY2027 เป็น $125 พันล้าน โดยมี Q1 FY2027 นำร่องถึง $26 พันล้าน ช่วยให้เห็นภาพการเติบโตระยะหลายปีได้ชัดเจนมาก ในขณะที่กลุ่ม hyperscaler เร่งหาชิปที่ประหยัดไฟและคุ้มค่ากว่า GPU ทั่วไป การผสานชิป XPU กับสวิตช์ Ethernet ตระกูล Tomahawk ยิ่งสร้างความผูกพันกับลูกค้า เมื่อราคาหุ้นยังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ราว 35% ท่ามกลางกระแสเงินสดอิสระ $13.34 พันล้านต่อไตรมาสและงบซื้อหุ้นคืน $20 พันล้าน นักลงทุนระยะยาวสามารถติดตามการสร้างฐานเหนือแนวรับสำคัญบริเวณ $290–$300",
-               "opportunityCheck":  "คะแนนโอกาส AI บนหน้าเว็บส่วนใหญ่สะท้อนความเป็นผู้นำด้านชิปเฉพาะทางของ Broadcom ได้ดีแล้ว แต่หลังงบ FY2026 ควรปรับสองด้าน ด้านแรกคือสัดส่วนรายได้ AI ที่ควรปรับเพิ่ม เพราะชิป AI พุ่งขึ้นเป็น 54% ของรายได้ทั้งปี FY2026 ($58 พันล้าน) และ 63% ใน Q4 พร้อมเป้าปี FY2027 ที่ $125 พันล้าน สูงกว่าตัวเลขปี FY2025 เดิมที่ 31% มาก ส่วนด้านอำนาจกำหนดราคาควรปรับลดลงเล็กน้อย เนื่องจากต้นทุนหน่วยความจำในชิป XPU กดอัตรากำไรขั้นต้น Q1 FY2027 ลงแถว 71% แม้จะยังคุมอัตรากำไรจากการดำเนินงานไว้ได้ที่ 66%",
+               "opportunity":  "จุดแข็งระยะยาวของ Broadcom ยิ่งชัดขึ้นเมื่อผู้ให้บริการคลาวด์ยักษ์ใหญ่และแล็บ AI ชั้นนำทั้ง 5 แห่งของสหรัฐฯ หันมาใช้ชิป XPU สั่งทำและเครือข่าย Ethernet มากขึ้นเพื่อลดการพึ่งพา GPU ทั่วไป ด้วยฐานรายได้ AI ปี FY2026 ราว $58,000 ล้านดอลลาร์และเป้าปี FY2027 ที่ $125,000 ล้านดอลลาร์ ทำให้เห็นภาพการเติบโตระยะหลายปีได้ชัดเจน อีกทั้งฐานซอฟต์แวร์ VMware กว่า $31,600 ล้านดอลลาร์ยังสร้างกระแสเงินสดแข็งแกร่ง ($45,300 ล้านดอลลาร์ในปี FY2026) รองรับ R\u0026D ปันผล และโครงการซื้อหุ้นคืน $20,000 ล้านดอลลาร์",
+               "opportunityCheck":  "ภาพรวมคะแนนโอกาส AI ของหน้าวิจัยใกล้เคียงความจริงในด้านการเติบโตของตลาดและตำแหน่งทางการแข่งขัน แต่มีสองด้านที่ควรปรับ คะแนนสัดส่วนรายได้ AI ควรถูกปรับขึ้นอย่างชัดเจน เพราะชิป AI ขยับจากราวหนึ่งในสามในปี FY2025 ขึ้นมาอยู่ที่ประมาณ 54% ของรายได้รวม $106,530 ล้านดอลลาร์ในปี FY2026 (และสูงถึง 63% ใน Q4) พร้อมเป้าปี FY2027 ที่ $125,000 ล้านดอลลาร์ ในทางกลับกัน คะแนนคอขวดและอำนาจกำหนดราคาควรระมัดระวังขึ้นเล็กน้อย เนื่องจากสัดส่วนชิปสั่งทำกดดันอัตรากำไรขั้นต้นลงสู่ราว 71% และต้องใช้ภาระค้ำประกันเช่าสูงถึงราว $50,000 ล้านดอลลาร์เพื่อรองรับการขยายตัว",
                "pros":  [
-                            "รายได้ชิป AI ไตรมาส Q4 FY2026 พุ่ง 245% YoY แตะ $22.3 พันล้าน ดันรายได้ทั้งปี FY2026 ทะลุ $106.5 พันล้าน (+67% YoY)",
-                            "ผู้บริหารปรับเพิ่มเป้ารายได้ชิป AI ปี FY2027 จาก $115 พันล้านเป็น $125 พันล้าน โดยคาด Q1 FY2027 อยู่ที่ $26.0 พันล้าน",
-                            "โครงการชิปเฉพาะทาง XPU ขยายครอบคลุมผู้พัฒนา AI รายใหญ่ของสหรัฐฯ 5 ราย ทั้ง Google, Meta, OpenAI และ Anthropic ช่วยยึดฐานลูกค้าระยะยาว",
-                            "กระแสเงินสดอิสระ Q4 สูงถึง $13.34 พันล้าน (38% ของรายได้) หนุนการขึ้นปันผล 11% เป็น $0.72 และโครงการซื้อหุ้นคืนใหม่ $20 พันล้านถึงปี 2027",
-                            "อัตรากำไรจากการดำเนินงาน non-GAAP ยังแข็งแกร่งราว 66% แม้สัดส่วนฮาร์ดแวร์จะเพิ่มขึ้นมาก สะท้อนการคุมค่าใช้จ่ายได้อย่างมีวินัย"
+                            "รายได้ Q4 FY2026 โต 97% YoY สู่ $35,440 ล้านดอลลาร์ หนุนจากยอดขายชิป AI ที่พุ่ง 245% YoY แตะ $22,300 ล้านดอลลาร์",
+                            "บริษัทปรับเพิ่มเป้า AI ปี FY2027 จาก $115,000 ล้าน เป็น $125,000 ล้านดอลลาร์ และร่วมงานกับแล็บ AI ชั้นนำครบทั้ง 5 แห่งของสหรัฐฯ",
+                            "กระแสเงินสดอิสระปี FY2026 แตะ $45,300 ล้านดอลลาร์ (+68% YoY) รองรับการขึ้นปันผล 11% เป็น $0.72 และวงเงินซื้อหุ้นคืน $20,000 ล้านดอลลาร์",
+                            "อัตรากำไรจากการดำเนินงาน Non-GAAP ใน Q4 ยังทรงตัวสูงที่ 66.4% แม้สัดส่วนชิปสั่งทำจะเพิ่มขึ้นมาก"
                         ],
                "risks":  [
-                             "อัตรากำไรขั้นต้นที่อาจถูกกดดันต่อเนื่องจากต้นทุนหน่วยความจำ HBM และการแพ็กเกจจิ้งขั้นสูงในชิป AI เฉพาะทาง",
-                             "การพึ่งพาลูกค้ารายใหญ่เพียง 5 รายในสหรัฐฯ และความเสี่ยงที่ลูกค้าบางรายอาจพัฒนาชิปเองมากขึ้นในอนาคต",
-                             "ความเสี่ยงหากงบลงทุนศูนย์ข้อมูล AI ของกลุ่ม hyperscaler เข้าสู่ช่วงชะลอตัวหลังเร่งลงทุนหนักในปี 2025–2026",
-                             "มาตรการกำกับดูแลด้านการผูกขาดในยุโรปหรือการย้ายค่ายของลูกค้าองค์กรจากการปรับเงื่อนไขไลเซนส์ VMware"
+                             "ภาระค้ำประกันมูลค่าซากอุปกรณ์ AI ที่อาจขยายตัวจาก $1,500 ล้าน เป็นราว $50,000 ล้านดอลลาร์ภายในสิ้น FY2027",
+                             "แรงกดดันต่ออัตรากำไรขั้นต้น โดยคาดว่า Non-GAAP gross margin Q1 FY2027 จะลดลงสู่ระดับ ~71% จากต้นทุนหน่วยความจำในชิปสั่งทำ",
+                             "ข้อกำหนดใบอนุญาตภายใต้กฎหมาย Export Controls Modernization Act (S. 6088) และความเสี่ยงมาตรการตอบโต้จากจีน",
+                             "การกระจุกตัวของลูกค้ารายใหญ่ในกลุ่มคลาวด์ไฮเปอร์สเกลเลอร์และแล็บ AI ชั้นนำไม่กี่ราย"
                          ],
-               "summary":  "Broadcom (AVGO) ประกาศงบ Q4 FY2026 วันที่ 9 ธ.ค. 2026 ออกมาโดดเด่นเกินคาด รายได้โต 97% YoY แตะ $35.44 พันล้าน และชิป AI พุ่ง 245% เป็น $22.3 พันล้าน พร้อมปรับเพิ่มเป้ารายได้ AI ปี FY2027 เป็น $125 พันล้าน อย่างไรก็ตาม วันที่ 10 ธ.ค. ราคาหุ้นกลับย่อตัวจากจุดสูงสุดระหว่างวัน $345.70 มาปิดที่ $322.66 (+1.99%) ตามแรงขายกลุ่มเทคและความกังวลอัตรากำไรขั้นต้น Q1 FY2027 ที่ลดลงราว 71% ปัจจัยพื้นฐานด้านชิปเฉพาะทางยังแข็งแกร่ง แต่กราฟเทคนิคยังคงอยู่ในขาลงใต้เส้นค่าเฉลี่ยสำคัญทั้งหมด",
-               "technical":  "ณ วันที่ 10 ธ.ค. 2026 โครงสร้างทางเทคนิคของ AVGO ยังอยู่ในแนวโน้มขาลง ราคาปิดที่ $322.66 อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA ซึ่งใช้ดูแนวโน้มราคาเฉลี่ย) ทั้งสามเส้น ได้แก่ EMA 50 ($334.22), EMA 100 ($347.14) และ EMA 200 ($351.26) โดยเรียงตัวในลักษณะขาลง แม้แรงซื้อหลังงบวันที่ 10 ธ.ค. จะดันราคาขึ้นไปทดสอบแนวต้าน EMA 100 แถว $345.70 แต่มีแรงขายกดกลับลงมาปิดใกล้จุดต่ำสุดของวันที่ $322.03 ด้วยปริมาณซื้อขาย 56.95 ล้านหุ้น หรือ 1.81 เท่าของค่าเฉลี่ย 20 วัน (31.53 ล้านหุ้น) สะท้อนแรงขายหนาแน่นด้านบน ในกรอบ Bollinger Bands (แถบวัดความผันผวน 20 วัน) ราคาอยู่ต่ำกว่าเส้นกลาง $327.42 เล็กน้อยและเหนือกรอบล่าง $290.38 ขณะที่อยู่ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($495.00) ราว 34.8% และสูงกว่าจุดต่ำสุด ($278.00) 16.1% ด้านโมเมนตัม MACD (ตัวชี้วัดแรงส่งจากเส้น EMA 12 และ 26 วัน) อยู่ที่ -4.17 ต่ำกว่าเส้น signal (-4.02) แต่ค่า histogram (-0.15) เริ่มแคบลง ส่วน RSI 14 (มาตรวัดโมเมนตัม 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 48.54 เป็นกลาง แนวรับสำคัญอยู่บริเวณ $290–$300 และแนวต้านอยู่ที่ $334–$351"
+               "summary":  "Broadcom ปิดปีงบประมาณ 2026 ด้วยรายได้รวม $106,530 ล้านดอลลาร์ (+67% YoY) หลังรายงานงบ Q4 เมื่อ 9 ธ.ค. ที่มียอดขายชิป AI สูงถึง $22,300 ล้านดอลลาร์ (+245% YoY) พร้อมขยับเป้ารายได้ AI ปี FY2027 เป็น $125,000 ล้านดอลลาร์ หุ้นปิดที่ $398.38 (24 ธ.ค.) ยืนเหนือเส้นค่าเฉลี่ยสำคัญทั้งหมด แต่ชะลอตัวใกล้ระดับ $400 ท่ามกลางวอลุ่มช่วงวันหยุดที่เบาบาง ฝั่งบวกมองเห็นกระแสเงินสดอิสระ $45,300 ล้านดอลลาร์และความเหนียวแน่นของสัญญาชิปสั่งทำ ส่วนฝั่งลบจับตาภาระค้ำประกันเช่าที่อาจพุ่งถึง $50,000 ล้านดอลลาร์ อัตรากำไรขั้นต้นที่ลดลงสู่ ~71% และกฎหมายควบคุมการส่งออก S. 6088",
+               "technical":  "ณ วันที่ 24 ธ.ค. 2026 หุ้น AVGO ปิดที่ $398.38 (-0.32%) อยู่เหนือเส้นค่าเฉลี่ยเคลื่อนที่ทั้ง 3 เส้นราว 12.6%–14.1% (EMA 50 ที่ $349.25, EMA 100 ที่ $352.87 และ EMA 200 ที่ $353.67) อย่างไรก็ตาม เส้น EMA ระยะสั้นยังอยู่ต่ำกว่าเส้นระยะยาวเล็กน้อย สะท้อนว่าหุ้นกำลังฟื้นตัวจากการพักฐานรอบก่อนหน้ามากกว่าการเรียงตัวขาขึ้นเต็มรูปแบบ ด้านโมเมนตัมยังแข็งแกร่ง โดย MACD (12/26/9 — เส้นวัดแรงส่งแนวโน้ม) อยู่ที่ 17.92 สูงกว่าเส้น signal ที่ 10.86 พร้อม histogram บวกที่ +7.07 ขณะที่ RSI 14 (ดัชนีวัดแรงส่ง 0–100 หากเกิน 70 ถือว่าซื้อมากเกินไป) อยู่ที่ 66.31 แสดงแรงซื้อแน่นแต่ยังไม่ถึงโซน overbought เมื่อเทียบกรอบ Bollinger Bands (20/2 — กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่ใกล้ขอบบนที่ $414.71 (กลาง $350.89 / ล่าง $287.07) และอยู่ในกรอบ 52 สัปดาห์ ($278.00–$495.00) โดยต่ำกว่าจุดสูงสุดราว 19.5% ปริมาณซื้อขายอยู่ที่ 9.75 ล้านหุ้น ต่ำกว่าค่าเฉลี่ย 20 วัน (33.78 ล้านหุ้น) ราว 71% ตามภาวะการซื้อขายวันคริสต์มาสอีฟ ทำให้แรงขายเล็กน้อยยังไม่ยืนยันการกลับตัว แนวรับสำคัญอยู่บริเวณ $349–$354 และแนวต้านอยู่ที่ $414.71 และ $495.00"
            },
     "sources":  [
                     {
                         "date":  "2026-12-09",
                         "publisher":  "Broadcom Investor Relations",
-                        "title":  "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend",
-                        "url":  "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026"
+                        "title":  "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results",
+                        "url":  "https://investors.broadcom.com/news-releases"
                     },
                     {
                         "date":  "2026-12-09",
-                        "publisher":  "PR Newswire",
-                        "title":  "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend",
-                        "url":  "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302327771.html"
+                        "publisher":  "SEC EDGAR",
+                        "title":  "Broadcom Inc. Form 10-K for Fiscal Year Ended November 1, 2026",
+                        "url":  "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
                     },
                     {
                         "date":  "2026-12-09",
-                        "publisher":  "TheStreet",
-                        "title":  "Broadcom Inc. Q4 2026 Earnings Call Recap: AVGO Earnings \u0026 Stock Forecast",
-                        "url":  "https://www.thestreet.com/investing/earnings/broadcom-inc-q4-2026-earnings-call-recap-avgo-earnings-stock-forecast-12-09-26"
+                        "publisher":  "Morningstar",
+                        "title":  "Broadcom Earnings: Raised $125 Billion FY2027 AI Guidance Driven by Custom Silicon",
+                        "url":  "https://www.morningstar.com"
                     },
                     {
-                        "date":  "2026-12-10",
-                        "publisher":  "Quartz",
-                        "title":  "Broadcom\u0027s AI chip revenue more than tripled as it beat earnings",
-                        "url":  "https://qz.com/broadcoms-ai-chip-revenue-more-than-tripled-as-it-beat-ea-1851996726"
+                        "date":  "2026-12-09",
+                        "publisher":  "Nasdaq",
+                        "title":  "Broadcom Q4 FY2026 Results and Residual-Value Guarantee Disclosures",
+                        "url":  "https://www.nasdaq.com"
                     },
                     {
-                        "date":  "2026-12-10",
-                        "publisher":  "The Motley Fool",
-                        "title":  "Broadcom Stock Just Took a 15% Price Target Cut After Earnings, but One Analyst Still Sees 50% Upside. Is It a Buy?",
-                        "url":  "https://www.fool.com/investing/2026/12/10/broadcom-stock-just-took-a-15-price-target-cut-aft/"
-                    },
-                    {
-                        "date":  "",
-                        "publisher":  "SDxCentral",
-                        "title":  "Broadcom escalates EU VMware dispute in sovereignty acid test",
-                        "url":  "https://www.sdxcentral.com/news/broadcom-escalates-eu-vmware-dispute-in-sovereignty-acid-test"
+                        "date":  "2026-12-22",
+                        "publisher":  "Seeking Alpha",
+                        "title":  "Michael Burry Discloses Broadcom Stake via Cassandra Unchained and Export-Control Context",
+                        "url":  "https://seekingalpha.com"
                     }
                 ],
     "revenueMix":  {
@@ -761,13 +751,13 @@
                                         {
                                             "ai":  "ai",
                                             "name":  "AI semiconductors",
-                                            "name_th":  "เซมิคอนดักเตอร์สำหรับ AI",
+                                            "name_th":  "ชิปและเครือข่าย AI",
                                             "pct":  54
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "Other semiconductors",
-                                            "name_th":  "เซมิคอนดักเตอร์อื่นๆ",
+                                            "name_th":  "ชิปที่ไม่ใช่ AI",
                                             "pct":  16
                                         },
                                         {
@@ -777,6 +767,6 @@
                                             "pct":  30
                                         }
                                     ],
-                       "source":  "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026"
+                       "source":  "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
                    }
 }

@@ -2,85 +2,47 @@
     "ticker":  "TSM",
     "name":  "Taiwan Semiconductor Manufacturing",
     "symbol":  "NYSE:TSM",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T07:08:26Z",
+    "generatedAt":  "2026-12-25T15:17:40Z",
     "costUsd":  null,
+    "durationSec":  74,
+    "tokens":  null,
     "stance":  "bearish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NYSE:TSM",
                        "yahoo":  "TSM",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T07:05:22Z",
-                       "price":  324.26,
-                       "open":  334.5,
-                       "high":  340.58,
-                       "low":  323.66,
-                       "volume":  21856400,
-                       "avgVolume20":  17541705,
-                       "changePct":  -5.03,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:16:29Z",
+                       "price":  348.11,
+                       "open":  349.85,
+                       "high":  352.81,
+                       "low":  346.88,
+                       "volume":  4008900,
+                       "avgVolume20":  12816440,
+                       "changePct":  -0.5,
                        "historyDays":  501,
-                       "ema50":  385.48,
-                       "ema100":  398.72,
-                       "ema200":  387.89,
+                       "ema50":  371.51,
+                       "ema100":  388.54,
+                       "ema200":  383.38,
                        "bb":  {
-                                  "upper":  401.5,
-                                  "middle":  358.61,
-                                  "lower":  315.71
+                                  "upper":  382.12,
+                                  "middle":  348.32,
+                                  "lower":  314.53
                               },
                        "macd":  {
-                                    "macd":  -15.83,
-                                    "signal":  -14.82,
-                                    "hist":  -1.02
+                                    "macd":  -7.63,
+                                    "signal":  -11.29,
+                                    "hist":  3.66
                                 },
-                       "rsi14":  36.87,
+                       "rsi14":  47.24,
                        "high52w":  487.47,
-                       "low52w":  275.08,
+                       "low52w":  296.23,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         436.39
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         440.83
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         434.99
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         432.35
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         455.1
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         477.57
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         444.23
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         434.16
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         451.79
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         432.57
-                                     ],
                                      [
                                          "2026-07-08",
                                          436.98
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          324.26
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         330.97
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         323.2
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         317.41
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         333.4
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         357.07
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         355.06
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         358.04
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         347.09
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         349.85
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         348.11
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          409.84,
-                                          411.05,
-                                          411.99,
-                                          412.79,
-                                          414.45,
-                                          416.92,
-                                          417.99,
-                                          418.63,
-                                          419.93,
-                                          420.42,
                                           421.07,
                                           421.7,
                                           422.18,
@@ -642,141 +634,159 @@
                                           392.01,
                                           389.88,
                                           387.98,
-                                          385.48
+                                          385.48,
+                                          383.34,
+                                          380.98,
+                                          378.49,
+                                          376.72,
+                                          375.95,
+                                          375.13,
+                                          374.46,
+                                          373.39,
+                                          372.47,
+                                          371.51
                                       ]
                    },
     "en":  {
-               "caution":  "Near-term risk remains elevated while the stock trades in a confirmed downtrend below all major moving averages. The November 19, 2026 U.S. BIS rule halting advanced-node shipments to unlicensed Chinese designers, combined with proposed Section 301 tariffs and hawkish U.S. interest rates, could keep valuation multiples compressed. Meanwhile, rapid overseas expansion in Arizona and ongoing 2nm ramp costs may temper gross margins from Q3 2026\u0027s 66.4% peak if AI server demand slows even modestly.",
+               "caution":  "Policy and macro risks are driving volatility even while earnings accelerate. The Export Controls Modernization Act of 2026 (S. 6088), passed by Congress on December 20–21, 2026, heightens compliance scrutiny and anti-diversion checks on advanced AI chips. Potential U.S. excess-capacity tariffs on Taiwan (reportedly up to 15%) and rising borrowing costs add further pressure. Technically, TSM trades below all three EMAs, and losing the lower Bollinger Band near $314.53 would reopen the 52-week low at $296.23. Heavy overseas fab expansion can also weigh on margins if utilization dips.",
                "cons":  [
-                            "Shares fell 5.03% on December 10, 2026 and sit 33.5% below their $487.47 52-week high, below all key EMAs.",
-                            "New U.S. BIS rules effective November 19, 2026 forced TSMC to suspend 16/14nm-and-below orders for unlicensed Chinese chipmakers.",
-                            "November 2026 revenue dipped 4.3% month-over-month from October\u0027s record, feeding short-term fears of a demand plateau.",
-                            "Hawkish U.S. interest rates, AI data-center financing worries, and proposed Section 301 tariffs weigh on semiconductor valuations."
+                            "Export Controls Modernization Act of 2026 passed Congress on Dec 20–21, raising compliance and China-diversion scrutiny.",
+                            "Proposed U.S. excess-capacity tariffs on Taiwan and higher interest rates pressured sentiment across late November and December.",
+                            "Price ($348.11) sits below EMA 50 ($371.51), EMA 200 ($383.38) and EMA 100 ($388.54), roughly 28.6% off the 52-week high.",
+                            "CoWoS equipment lead times and rapid 2nm and U.S. fab expansion create near-term gross-margin dilution and execution risk."
                         ],
-               "fundamental":  "Operationally, TSMC\u0027s AI-foundry moat continues to widen. In Q3 2026 (reported October 15, 2026), revenue jumped 50.9% year-over-year to NT$1,494.24 billion ($46.72 billion), net income rose 68.7% to NT$763.06 billion, and gross margin reached 66.4% despite early 2nm ramp dilution. Advanced nodes (7nm and below) generated 79% of wafer revenue, with 3nm at 33% and 2nm already reaching 8%. High-Performance Computing climbed to 68% of Q3 revenue (63% over TTM Sep 2026), while Q4 2026 guidance of $52.3–$54.3 billion and 65%–67% gross margin points to sustained AI accelerator and CoWoS packaging dominance.",
-               "headline":  "TSM slides on macro and export curbs despite 63.5% November revenue surge",
+               "fundamental":  "TSMC manufactures leading-edge logic chips and CoWoS advanced packaging for NVIDIA, Apple, AMD, Broadcom and Qualcomm, making it the physical bottleneck of AI data centers. Fundamentals remain exceptionally strong: FY2025 revenue reached NT$3,809,054 million (57.6% HPC, 29.2% Smartphone). Momentum accelerated in Q3 2026, with revenue jumping 50.9% YoY to NT$1,494.24 billion (US$46.72 billion), gross margin at 66.4%, operating margin at 58.7%, and diluted EPS of NT$29.43 (US$4.60 per ADR). Advanced nodes (7nm and below) made up 79% of wafer revenue, with 2nm already at 8%, while HPC climbed to 68% of total sales. Management guided Q4 2026 revenue to US$52.3–54.3 billion (65%–67% gross margin). November 2026 revenue of NT$561.91 billion (+63.5% YoY) lifted 11-month sales past NT$5.05 trillion (+45.3% YoY).",
+               "headline":  "Record AI revenue clashes with U.S. export-control selloff below key EMAs",
                "news":  [
-                            "On December 10, 2026, TSMC reported November 2026 net revenue of NT$561.91 billion, up 63.5% year-over-year but down 4.3% from October\u0027s record NT$586.89 billion. Cumulative January–November 2026 revenue reached NT$5.05 trillion (+45.3% year-over-year), crossing NT$5 trillion for the first time.",
-                            "On December 4, 2026, TSMC broke ground on its fifth Arizona fab and dedicated its expanded South Campus in Phoenix, with executives from Apple, AMD, Broadcom, and Qualcomm attending. The 2,000-acre hub is planned to scale 4nm, 3nm, 2nm, and future A14 nodes alongside on-site advanced packaging.",
-                            "Effective November 19, 2026, the U.S. Bureau of Industry and Security (BIS) implemented an interim final rule tightening remote access and foundry verification for advanced chips. TSMC subsequently suspended 16/14nm-and-below wafer orders for Chinese chip designers lacking individual U.S. export licenses.",
-                            "On December 10, 2026, TSM ADRs dropped 5.03% to $324.26 amid a broader semiconductor sell-off triggered by a 25-basis-point Federal Reserve rate hike, 3.7% U.S. November CPI inflation, and investor scrutiny over AI data-center financing."
+                            "On December 10, 2026, TSMC reported November 2026 consolidated revenue of NT$561.91 billion, down 4.3% MoM from October\u0027s record NT$586.89 billion but up 63.5% YoY; cumulative Jan–Nov revenue crossed NT$5,047.52 billion (+45.3% YoY).",
+                            "On December 20–21, 2026, the U.S. Congress passed the Export Controls Modernization Act of 2026 (S. 6088), tightening AI chip export licensing and anti-diversion rules; TSM shares fell about 3.7% on the news amid broader chip volatility.",
+                            "In early December 2026, TSMC broke ground on its fifth Phoenix, Arizona fab and dedicated its expanded South Campus alongside top customers including Apple, AMD, Qualcomm and Broadcom, following plans for a US$22.6 billion 2nm complex in Brazos County, Texas.",
+                            "Industry reports in December 2026 cited near-97% capacity utilization at TSMC, planned 5%–10% price hikes on advanced nodes starting in early 2027, and potential CoWoS packaging markups of up to 20% due to tight AI demand.",
+                            "On December 10, 2026, TSMC traded ex-dividend for its Q2 2026 payout of NT$7.00 per share (payable January 7, 2027), while the board previously approved a NT$9.00 per share dividend for Q3 2026 on November 10."
                         ],
-               "opportunity":  "The sharp disconnect between a 33.5% share-price drawdown and 45.3% year-to-date revenue growth highlights how macro and regulatory fears are overshadowing core execution. With 2nm already contributing 8% of Q3 2026 wafer revenue, Q4 revenue guided to $52.3–$54.3 billion, and Arizona Phase 5 deepening U.S. customer alignment across Apple, AMD, Broadcom, and Qualcomm, TSMC\u0027s long-term manufacturing bottleneck remains intact. Long-term investors can monitor whether support near $315.71 holds and momentum stabilizes.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity profile is mostly well-calibrated, though the AI revenue exposure rating looks slightly conservative and merits an upward nudge. High-Performance Computing expanded from 58% of FY2025 revenue to 63% over TTM Sep 2026 and 68% in Q3 2026, driving 45.3% year-to-date sales growth through November 2026. Market position and bottleneck pricing power remain rightly near the top given 66.4% gross margins and tight CoWoS capacity, while optionality stays moderate due to capital-intensive overseas fabs and export curbs.",
+               "opportunity":  "Structural AI demand gives TSMC rare pricing power. With utilization near 97%, 2nm already generating 8% of Q3 2026 wafer revenue, and reported 5%–10% node price hikes for 2027 plus tight CoWoS packaging supply, revenue and earnings visibility remain strong heading into Q4 2026 (guided US$52.3–54.3 billion). Expanded U.S. capacity in Arizona and Texas deepens ties with hyperscalers and fabless leaders seeking supply-chain resilience. On the chart, holding the $348 middle Bollinger Band while reclaiming EMA 50 ($371.51) would signal stabilizing sentiment.",
+               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores largely match reality, especially for market position, bottleneck/pricing power, and market growth—backed by near-97% utilization, CoWoS constraints, planned 2027 wafer price hikes, and 63.5% YoY November sales growth. However, AI revenue exposure looks slightly conservative: FY2025 HPC was 58%, but Q3 2026 HPC jumped to 68% of total revenue while Smartphone fell to 21%, so I would nudge AI revenue exposure upward. Optionality looks fair for now, balancing 2nm and U.S. fab expansion against tighter China export-control limits.",
                "pros":  [
-                            "November 2026 revenue surged 63.5% year-over-year to NT$561.91 billion, pushing Jan–Nov sales past NT$5 trillion (+45.3% YoY).",
-                            "Q3 2026 gross margin hit 66.4% with 2nm already at 8% of wafer revenue and Q4 revenue guided to $52.3–$54.3 billion.",
-                            "High-Performance Computing reached 68% of Q3 2026 revenue, cementing TSMC\u0027s core role in AI accelerators and CoWoS packaging.",
-                            "December 4, 2026 Arizona Phase 5 groundbreaking with Apple, AMD, Broadcom, and Qualcomm CEOs reinforces U.S. customer lock-in."
+                            "November 2026 revenue surged 63.5% YoY to NT$561.91 billion, keeping TSMC on track for Q4 guidance of US$52.3–54.3 billion.",
+                            "Q3 2026 gross margin hit 66.4% as HPC climbed to 68% of revenue and 2nm reached 8% of wafer sales.",
+                            "Capacity utilization near 97% supports reported 5%–10% advanced-node price hikes for 2027 and tighter CoWoS pricing.",
+                            "Phase 5 Arizona groundbreaking and a planned US$22.6 billion Texas 2nm fab strengthen U.S. customer lock-in."
                         ],
                "risks":  [
-                             "Tightening U.S. BIS export controls restricting advanced-node shipments to Chinese fabless customers.",
-                             "Potential U.S. Section 301 tariffs on Taiwan-linked semiconductor exports and cross-strait geopolitical risk.",
-                             "Higher operating costs and margin dilution from overseas fab buildouts in Arizona and the 2nm node ramp.",
-                             "Cyclical pullback or financing delays in hyperscaler AI data-center capital expenditures."
+                             "Tighter U.S. export controls and anti-diversion mandates (S. 6088) increasing compliance costs or restricting AI chip shipments.",
+                             "Proposed U.S. tariffs on Taiwanese semiconductor capacity and broader geopolitical risk around Taiwan.",
+                             "Potential slowdown in hyperscaler AI capital expenditure or data-center financing pauses.",
+                             "Margin dilution from overseas fab construction costs and the steep 2nm ramp."
                          ],
-               "summary":  "TSM closed at $324.26 on December 10, 2026, falling 5.03% despite reporting November 2026 revenue of NT$561.91 billion (+63.5% year-over-year). The sell-off reflects macro pressure from a hawkish U.S. Federal Reserve, AI capex financing jitters, and new November 19, 2026 U.S. BIS export rules halting advanced-node shipments to unlicensed Chinese designers. Technically, the stock is in a clear downtrend below all major moving averages, yet TSMC\u0027s core foundry moat, 66.4% Q3 gross margin, and 2nm ramp remain firmly intact.",
-               "technical":  "TSM\u0027s technical posture is decisively bearish as of December 10, 2026. At $324.26, shares trade 15.9% to 18.7% below all three exponential moving averages (EMAs—weighted trend averages): EMA 50 ($385.48), EMA 200 ($387.89), and EMA 100 ($398.72). EMA 50 sits below EMA 200, confirming a medium-to-long-term downtrend. Momentum remains weak: MACD (12/26/9, a trend-momentum gauge) is deeply negative at -15.83, below its -14.82 signal line with a -1.02 histogram, while RSI 14 (a 0–100 momentum gauge; under 30 is oversold) sits at 36.87—weak but not yet washed out. Within Bollinger Bands (20-day volatility channels), price hovers near the $315.71 lower band and well under the $358.61 middle line, sitting in the bottom quarter of its $275.08–$487.47 52-week range. Volume of 21.86 million shares ran 24.6% above the 17.54 million 20-day average, confirming active selling pressure. Immediate support lies near $315.71 and $275.08; resistance sits at $358.61 and $385.48–$398.72."
+               "summary":  "TSMC\u0027s business momentum is stronger than ever, with November 2026 revenue jumping 63.5% YoY to NT$561.91 billion and Q3 2026 gross margin reaching 66.4% as HPC hit 68% of sales. Yet NYSE:TSM closed December 24, 2026 at $348.11—down 28.6% from its $487.47 52-week high—weighed down by the Export Controls Modernization Act of 2026 (passed December 20–21), tariff worries, and AI-financing jitters. The technical posture is bearish below all key moving averages, though selling pressure is cooling near $348. The long-term foundry moat thesis remains intact.",
+               "technical":  "As of December 24, 2026 (501 trading days of history), NYSE:TSM trades at $348.11 (-0.5%), firmly in a bearish trend structure. Price sits below all three exponential moving averages—EMA 50 ($371.51), EMA 200 ($383.38) and EMA 100 ($388.54)—with the short-term EMA 50 well under both longer-term lines, confirming downward pressure since peaking at the 52-week high of $487.47. Relative to its 52-week range ($296.23–$487.47), the stock sits about 27% above the bottom. Still, momentum shows early signs of stabilizing. MACD (12/26/9, a trend-momentum indicator) sits at -7.63—still negative—but stands above its signal line (-11.29), creating a positive histogram (+3.66) that reflects fading downside speed. RSI 14 (a 0–100 momentum gauge; under 30 is oversold) is neutral at 47.24. On Bollinger Bands (20/2, volatility bands around a 20-day average), price hugs the middle band ($348.32) well inside the upper ($382.12) and lower ($314.53) bounds. Volume was only 4.01 million shares versus a 20-day average of 12.82 million (~31%), reflecting light holiday-eve trading that offers weak confirmation for the dip. Key support lies at $314.53 and $296.23; resistance sits at $371.51, then $382.12–$388.54."
            },
     "th":  {
-               "caution":  "ความเสี่ยงระยะสั้นยังสูงตราบใดที่ราคาหุ้นยังอยู่ในแนวโน้มขาลงใต้เส้นค่าเฉลี่ยสำคัญทั้งหมด กฎควบคุมการส่งออกของ U.S. BIS ที่มีผล 19 พ.ย. 2026 ซึ่งสั่งระงับชิปโหนดขั้นสูงไปยังลูกค้าจีนที่ไม่มีใบอนุญาต รวมถึงข้อเสนอภาษี Section 301 และดอกเบี้ยสหรัฐฯ ที่ตึงตัว อาจกดดันมูลค่าหุ้นต่อได้ ขณะเดียวกัน การขยายโรงงานในแอริโซนาและต้นทุนช่วงเร่งผลิต 2nm อาจทำให้อัตรากำไรขั้นต้นอ่อนตัวจากระดับสูง 66.4% ในไตรมาส 3/2026 หากดีมานด์เซิร์ฟเวอร์ AI ชะลอลงแม้เพียงเล็กน้อย",
+               "caution":  "ความเสี่ยงเชิงนโยบายและมหภาคยังคงกดดันราคาหุ้นแม้กำไรเร่งตัวขึ้น กฎหมาย Export Controls Modernization Act of 2026 (S. 6088) ที่สภาคองเกรสผ่านเมื่อวันที่ 20–21 ธันวาคม 2026 เพิ่มความเข้มงวดในการตรวจสอบการส่งออกและการป้องกันการลักลอบส่งชิป AI ขั้นสูง นอกจากนี้ ความเสี่ยงเรื่องภาษีนำเข้าส่วนเกินของสหรัฐฯ ต่อไต้หวัน (มีรายงานอาจสูงถึง 15%) และดอกเบี้ยที่สูงขึ้นยังกดดันบรรยากาศการลงทุน ในทางเทคนิค ราคาอยู่ต่ำกว่า EMA ทั้ง 3 เส้น หากหลุดกรอบล่าง Bollinger Band แถว $314.53 อาจกลับไปทดสอบจุดต่ำสุดรอบ 52 สัปดาห์ที่ $296.23 และต้นทุนโรงงานต่างประเทศอาจกดดันมาร์จิ้นหากอัตราการใช้กำลังการผลิตชะลอตัว",
                "cons":  [
-                            "หุ้นร่วง 5.03% วันที่ 10 ธ.ค. 2026 และอยู่ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ที่ $487.47 ถึง 33.5% ใต้เส้น EMA สำคัญทั้งหมด",
-                            "กฎ U.S. BIS ที่มีผล 19 พ.ย. 2026 ทำให้ TSMC ต้องระงับคำสั่งซื้อชิปขนาด 16/14nm ลงมาสำหรับลูกค้าจีนที่ไม่มีใบอนุญาต",
-                            "รายได้เดือน พ.ย. 2026 ลดลง 4.3% จากสถิติสูงสุดในเดือน ต.ค. กระตุ้นความกังวลระยะสั้นว่าแรงซื้ออาจเริ่มชะลอตัว",
-                            "ดอกเบี้ยสหรัฐฯ ที่ตึงตัว ความกังวลด้านเงินทุนดาต้าเซ็นเตอร์ AI และความเสี่ยงภาษี Section 301 กดดันหุ้นกลุ่มชิปทั้งตลาด"
+                            "สภาคองเกรสผ่านกฎหมาย Export Controls Modernization Act of 2026 เมื่อ 20–21 ธ.ค. เพิ่มความเข้มงวดในการกำกับส่งออกชิป AI",
+                            "กระแสข่าวภาษีนำเข้าสหรัฐฯ ต่อไต้หวันและอัตราดอกเบี้ยที่สูงขึ้นกดดันแรงขายตลอดช่วงปลาย พ.ย.–ธ.ค.",
+                            "ราคาหุ้น ($348.11) อยู่ต่ำกว่า EMA 50 ($371.51), EMA 200 ($383.38) และ EMA 100 ($388.54) ลดลงราว 28.6% จากจุดสูงสุด 52 สัปดาห์",
+                            "ระยะเวลารอเครื่องจักร CoWoS และการเร่งขยายโรงงาน 2nm และโรงงานในสหรัฐฯ เสี่ยงกดดันอัตรากำไรขั้นต้นระยะสั้น"
                         ],
-               "fundamental":  "ในเชิงพื้นฐาน ความได้เปรียบด้านโรงหล่อชิป AI ของ TSMC ยังแข็งแกร่งขึ้นต่อเนื่อง ไตรมาส 3/2026 (ประกาศ 15 ต.ค. 2026) บริษัททำรายได้พุ่ง 50.9% YoY แตะ NT$1,494.24 พันล้าน ($46.72 พันล้าน) กำไรสุทธิโต 68.7% สู่ NT$763.06 พันล้าน และอัตรากำไรขั้นต้นสูงถึง 66.4% แม้เริ่มมีต้นทุนช่วงเร่งผลิต 2nm ชิปเทคโนโลยีขั้นสูง (7nm ลงมา) คิดเป็น 79% ของรายได้เวเฟอร์ โดย 3nm อยู่ที่ 33% และ 2nm ขึ้นมาถึง 8% แล้ว กลุ่ม HPC ขยายสัดส่วนเป็น 68% ในไตรมาส 3 (63% ในรอบ TTM ก.ย. 2026) ขณะที่แนวโน้มไตรมาส 4/2026 ที่ $52.3–$54.3 พันล้านและอัตรากำไรขั้นต้น 65%–67% ยืนยันความเป็นผู้นำด้านชิป AI และแพ็กเกจจิง CoWoS",
-               "headline":  "TSM ร่วงจากแรงกดดันมหภาคและคุมส่งออก แม้รายได้ พ.ย. พุ่ง 63.5% YoY",
+               "fundamental":  "TSMC คือผู้ผลิตชิปขั้นสูงและบรรจุภัณฑ์ CoWoS รายใหญ่ที่สุดของโลกให้กับ NVIDIA, Apple, AMD, Broadcom และ Qualcomm จึงเป็นคอขวดหลักของโครงสร้างพื้นฐาน AI ปัจจัยพื้นฐานยังแข็งแกร่งมาก รายได้ปี FY2025 อยู่ที่ NT$3,809,054 ล้าน (HPC 57.6%, สมาร์ทโฟน 29.2%) และเร่งตัวต่อใน Q3 2026 ด้วยรายได้ NT$1,494.24 พันล้าน (US$46.72 พันล้าน, +50.9% YoY) อัตรากำไรขั้นต้น 66.4% อัตรากำไรจากการดำเนินงาน 58.7% และ EPS NT$29.43 (US$4.60/ADR) โหนดขั้นสูง (7nm ลงไป) คิดเป็น 79% ของรายได้เวเฟอร์ โดย 2nm แตะ 8% แล้ว ขณะที่สัดส่วน HPC พุ่งเป็น 68% บริษัทคาดการณ์รายได้ Q4 2026 ที่ US$52.3–54.3 พันล้าน และยอดขายเดือน พ.ย. 2026 อยู่ที่ NT$561.91 พันล้าน (+63.5% YoY) ดันยอดสะสม 11 เดือนทะลุ NT$5.05 ล้านล้าน (+45.3% YoY)",
+               "headline":  "รายได้ AI ทำสถิติใหม่สวนทางแรงขายจากกฎหมายคุมส่งออกสหรัฐฯ",
                "news":  [
-                            "วันที่ 10 ธ.ค. 2026 TSMC รายงานรายได้สุทธิเดือน พ.ย. 2026 ที่ NT$561.91 พันล้าน เพิ่มขึ้น 63.5% YoY แต่ลดลง 4.3% จากสถิติสูงสุดในเดือน ต.ค. ที่ NT$586.89 พันล้าน ส่งผลให้รายได้สะสม 11 เดือนแรกปี 2026 แตะ NT$5.05 ล้านล้าน (+45.3% YoY) ทะลุ NT$5 ล้านล้านเป็นครั้งแรก",
-                            "วันที่ 4 ธ.ค. 2026 TSMC ทำพิธีวางศิลาฤกษ์โรงงานแห่งที่ 5 และเปิดโซน South Campus ในรัฐแอริโซนา โดยมีผู้บริหารจาก Apple, AMD, Broadcom และ Qualcomm เข้าร่วม โครงการขนาด 2,000 เอเคอร์นี้วางแผนผลิตโหนด 4nm, 3nm, 2nm ไปจนถึง A14 พร้อมแพ็กเกจจิงขั้นสูงในพื้นที่",
-                            "วันที่ 19 พ.ย. 2026 สำนักงาน BIS กระทรวงพาณิชย์สหรัฐฯ บังคับใช้กฎชั่วคราวเข้มงวดเรื่องการเข้าถึงชิปขั้นสูงและการตรวจสอบของโรงหล่อ ทำให้ TSMC ต้องระงับการรับผลิตและส่งมอบชิประดับ 16/14nm ลงมาให้กับบริษัทออกแบบชิปจีนที่ไม่มีใบอนุญาตส่งออกรายกรณี",
-                            "วันที่ 10 ธ.ค. 2026 หุ้น TSM ADR ปรับตัวลง 5.03% ปิดที่ $324.26 ท่ามกลางแรงเทขายหุ้นเซมิคอนดักเตอร์ทั้งกลุ่ม หลังธนาคารกลางสหรัฐฯ ขึ้นดอกเบี้ย 0.25% เงินเฟ้อ CPI เดือน พ.ย. สหรัฐฯ อยู่ที่ 3.7% และตลาดกังวลเรื่องเงินทุนก่อสร้างดาต้าเซ็นเตอร์ AI"
+                            "เมื่อ 10 ธ.ค. 2026 TSMC รายงานรายได้เดือน พ.ย. 2026 ที่ NT$561.91 พันล้าน ลดลง 4.3% MoM จากสถิติสูงสุดเดือน ต.ค. (NT$586.89 พันล้าน) แต่พุ่งขึ้น 63.5% YoY ส่งผลให้ยอดขาย 11 เดือนแรกแตะ NT$5,047.52 พันล้าน (+45.3% YoY)",
+                            "เมื่อ 20–21 ธ.ค. 2026 สภาคองเกรสสหรัฐฯ ผ่านกฎหมาย Export Controls Modernization Act of 2026 (S. 6088) เพื่อคุมเข้มการส่งออกชิป AI และการตรวจสอบปลายทาง ทำให้หุ้น TSM ร่วงลงราว 3.7% ท่ามกลางแรงขายกลุ่มชิป",
+                            "ช่วงต้น ธ.ค. 2026 TSMC ทำพิธีวางศิลาฤกษ์โรงงานเฟส 5 ที่แอริโซนาและเปิดส่วนขยาย South Campus โดยมีซีอีโอของ Apple, AMD, Qualcomm และ Broadcom เข้าร่วม ต่อเนื่องจากแผนลงทุนโรงงาน 2nm มูลค่า US$22.6 พันล้านในรัฐเท็กซัส",
+                            "รายงานอุตสาหกรรมเดือน ธ.ค. 2026 ระบุอัตราการใช้กำลังการผลิตของ TSMC อยู่ใกล้ 97% และมีแผนปรับขึ้นราคาโหนดขั้นสูง 5%–10% ต้นปี 2027 พร้อมพิจารณาปรับขึ้นค่าบริการ CoWoS สูงสุด 20% จากดีมานด์ AI ที่ตึงตัว",
+                            "หุ้น TSMC ขึ้นเครื่องหมาย XD เมื่อ 10 ธ.ค. 2026 สำหรับเงินปันผลงวด Q2 2026 ที่ NT$7.00 ต่อหุ้น (จ่าย 7 ม.ค. 2027) โดยบอร์ดได้อนุมัติปันผลงวด Q3 2026 ที่ NT$9.00 ต่อหุ้นไว้ก่อนหน้านี้เมื่อ 10 พ.ย."
                         ],
-               "opportunity":  "ช่องว่างที่ชัดเจนระหว่างราคาหุ้นที่ปรับฐานลง 33.5% กับรายได้สะสม 11 เดือนที่เติบโตถึง 45.3% สะท้อนว่าความกังวลด้านมหภาคและกฎระเบียบกำลังบดบังผลการดำเนินงานจริง ด้วยโหนด 2nm ที่เริ่มสร้างรายได้ 8% ในไตรมาส 3/2026 แนวโน้มรายได้ไตรมาส 4 ที่ $52.3–$54.3 พันล้าน และการขยายโรงงานแอริโซนาเฟส 5 ที่ยึดฐานลูกค้ายักษ์ใหญ่อย่าง Apple, AMD, Broadcom และ Qualcomm คอขวดการผลิตระยะยาวของ TSMC ยังคงเดิม นักลงทุนระยะยาวสามารถติดตามดูว่าแนวรับแถว $315.71 จะยืนอยู่และโมเมนตัมเริ่มนิ่งได้หรือไม่",
-               "opportunityCheck":  "โครงสร้างคะแนนโอกาส AI บนหน้าเพจถือว่าใกล้เคียงความจริง แต่ด้านสัดส่วนรายได้จาก AI ยังดูอนุรักษ์นิยมไปเล็กน้อยและควรขยับขึ้นได้ เพราะกลุ่ม HPC เพิ่มจาก 58% ในปี FY2025 เป็น 63% ในรอบ TTM ก.ย. 2026 และพุ่งถึง 68% ในไตรมาส 3/2026 ดันรายได้ 11 เดือนโต 45.3% YoY ส่วนคะแนนตำแหน่งทางการตลาดและอำนาจต่อรองจากคอขวดเหมาะสมแล้วที่อยู่ใกล้เพดานจากอัตรากำไรขั้นต้น 66.4% และกำลังผลิต CoWoS ที่ยังตึงตัว ขณะที่ด้านโอกาสต่อยอดใหม่ควรอยู่ระดับกลางจากภาระลงทุนโรงงานต่างประเทศและข้อจำกัดส่งออก",
+               "opportunity":  "ความต้องการ AI เชิงโครงสร้างทำให้ TSMC มีอำนาจกำหนดราคาสูง ด้วยอัตราการใช้กำลังการผลิตใกล้ 97% โหนด 2nm ที่เริ่มสร้างรายได้ 8% ใน Q3 2026 รวมถึงแผนขึ้นราคาเวเฟอร์ปี 2027 ราว 5%–10% และกำลังการผลิต CoWoS ที่ยังตึงตัว ทำให้รายได้ Q4 2026 (คาด US$52.3–54.3 พันล้าน) มีแนวโน้มชัดเจน การขยายโรงงานในแอริโซนาและเท็กซัสยังช่วยผูกมัดลูกค้ารายใหญ่ของสหรัฐฯ ในระยะยาว ด้านกราฟ หากยืนเหนือเส้นกลาง Bollinger Band ที่ $348 และกลับไปทะลุ EMA 50 ($371.51) ได้ จะเป็นสัญญาณฟื้นตัวของโมเมนตัม",
+               "opportunityCheck":  "คะแนนย่อยโอกาสด้าน AI บนหน้าเว็บส่วนใหญ่สมเหตุสมผลแล้ว โดยเฉพาะด้านตำแหน่งผู้นำตลาด คอขวดและอำนาจกำหนดราคา รวมถึงการเติบโตของตลาด ซึ่งสอดคล้องกับอัตราการใช้กำลังการผลิตใกล้ 97% ข้อจำกัดด้าน CoWoS แผนขึ้นราคาปี 2027 และยอดขาย พ.ย. ที่โต 63.5% YoY อย่างไรก็ตาม คะแนนสัดส่วนรายได้จาก AI ดูจะประเมินต่ำไปเล็กน้อย เพราะ HPC เพิ่มจาก 58% ในปี FY2025 เป็น 68% ใน Q3 2026 ขณะที่สมาร์ทโฟนลดเหลือ 21% จึงควรปรับขึ้นเล็กน้อย ส่วนด้านโอกาสต่อยอดอยู่ในระดับเหมาะสมเมื่อชั่งน้ำหนักระหว่าง 2nm กับข้อจำกัดการส่งออกไปจีน",
                "pros":  [
-                            "รายได้เดือน พ.ย. 2026 พุ่ง 63.5% YoY แตะ NT$561.91 พันล้าน ดันยอดสะสม 11 เดือนทะลุ NT$5 ล้านล้าน (+45.3% YoY)",
-                            "อัตรากำไรขั้นต้นไตรมาส 3/2026 สูงถึง 66.4% โหนด 2nm ทำรายได้แล้ว 8% และคาดการณ์รายได้ไตรมาส 4 ที่ $52.3–$54.3 พันล้าน",
-                            "สัดส่วนรายได้ HPC แตะ 68% ในไตรมาส 3/2026 ตอกย้ำบทบาทแกนหลักในการผลิตชิป AI และแพ็กเกจจิง CoWoS",
-                            "พิธีวางศิลาฤกษ์โรงงานแอริโซนาเฟส 5 วันที่ 4 ธ.ค. 2026 ที่มีซีอีโอ Apple, AMD, Broadcom และ Qualcomm ร่วมงาน ช่วยตอกย้ำความสัมพันธ์ลูกค้าสหรัฐฯ"
+                            "รายได้เดือน พ.ย. 2026 พุ่ง 63.5% YoY แตะ NT$561.91 พันล้าน หนุนให้ยอดขาย Q4 มีโอกาสเข้าเป้า US$52.3–54.3 พันล้าน",
+                            "อัตรากำไรขั้นต้น Q3 2026 อยู่ที่ 66.4% โดยสัดส่วน HPC เพิ่มเป็น 68% และโหนด 2nm ทำรายได้แตะ 8% ของยอดขายเวเฟอร์",
+                            "อัตราการใช้กำลังการผลิตใกล้ 97% สนับสนุนแผนขึ้นราคาโหนดขั้นสูง 5%–10% ในปี 2027 และค่าบริการ CoWoS",
+                            "การขยายโรงงานเฟส 5 ในแอริโซนาและแผนลงทุน 2nm มูลค่า US$22.6 พันล้านในเท็กซัสช่วยยึดฐานลูกค้าสหรัฐฯ"
                         ],
                "risks":  [
-                             "การคุมส่งออกของ U.S. BIS ที่เข้มงวดขึ้น จำกัดการรับผลิตชิปโหนดขั้นสูงให้ลูกค้าออกแบบชิปในจีน",
-                             "ความเสี่ยงจากข้อเสนอภาษี Section 301 ของสหรัฐฯ ต่อชิปที่เชื่อมโยงกับไต้หวัน และความตึงเครียดภูมิรัฐศาสตร์ช่องแคบไต้หวัน",
-                             "ต้นทุนการดำเนินงานที่สูงขึ้นและแรงกดดันต่ออัตรากำไรจากการขยายโรงงานในแอริโซนาและการเร่งผลิตโหนด 2nm",
-                             "ความเสี่ยงที่การลงทุนดาต้าเซ็นเตอร์ AI ของกลุ่มไฮเปอร์สเกลเลอร์อาจชะลอตัวหรือติดขัดด้านเงินทุนเป็นรอบๆ"
+                             "กฎหมายคุมส่งออกสหรัฐฯ (S. 6088) เพิ่มต้นทุนการปฏิบัติตามกฎระเบียบและจำกัดการส่งมอบชิป AI บางส่วน",
+                             "ความเสี่ยงจากภาษีนำเข้าสหรัฐฯ ต่อไต้หวันและความตึงเครียดด้านภูมิรัฐศาสตร์ในช่องแคบไต้หวัน",
+                             "ความเป็นไปได้ที่ผู้ให้บริการคลาวด์รายใหญ่จะชะลอเม็ดเงินลงทุน AI หรือปัญหาการจัดหาเงินทุนดาต้าเซ็นเตอร์",
+                             "แรงกดดันต่ออัตรากำไรขั้นต้นจากต้นทุนก่อสร้างโรงงานต่างประเทศและการเร่งผลิตโหนด 2nm"
                          ],
-               "summary":  "TSM ปิดที่ $324.26 ในวันที่ 10 ธ.ค. 2026 ลดลง 5.03% แม้วันเดียวกันจะรายงานรายได้เดือน พ.ย. 2026 พุ่ง 63.5% YoY แตะ NT$561.91 พันล้าน แรงขายมาจากปัจจัยมหภาคหลังเฟดขึ้นดอกเบี้ย ความกังวลเรื่องเงินทุนดาต้าเซ็นเตอร์ AI และกฎคุมส่งออกใหม่ของ U.S. BIS ที่มีผล 19 พ.ย. 2026 ซึ่งระงับชิปโหนดขั้นสูงให้ลูกค้าจีนที่ไม่มีใบอนุญาต ในเชิงเทคนิคหุ้นยังอยู่ในขาลงชัดเจนใต้เส้นค่าเฉลี่ยหลักทั้งหมด แต่ปราการธุรกิจ อัตรากำไรขั้นต้น 66.4% และการเดินเครื่อง 2nm ยังแข็งแกร่งเหมือนเดิม",
-               "technical":  "ภาพรวมทางเทคนิคของ TSM ณ วันที่ 10 ธ.ค. 2026 อยู่ในทิศทางขาลงชัดเจน ราคาปิดที่ $324.26 อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA—เส้นแนวโน้มที่ให้น้ำหนักราคาล่าสุดมากกว่า) ทั้งสามเส้นราว 15.9% ถึง 18.7% ได้แก่ EMA 50 ($385.48), EMA 200 ($387.89) และ EMA 100 ($398.72) โดย EMA 50 ตัดลงต่ำกว่า EMA 200 ยืนยันแนวโน้มขาลงระยะกลางถึงยาว ด้านโมเมนตัมยังอ่อนแอ MACD (12/26/9 ตัววัดแรงส่งและแนวโน้ม) ติดลบหนักที่ -15.83 ต่ำกว่าเส้น signal ที่ -14.82 โดยมี histogram -1.02 ขณะที่ RSI 14 (ดัชนีวัดแรงซื้อขายช่วง 0–100 ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 36.87 อ่อนแรงแต่ยังไม่ถึงเขตขายมากเกินไป ในกรอบ Bollinger Bands (แถบความผันผวนรอบ 20 วัน) ราคาเกาะใกล้ขอบล่างที่ $315.71 และห่างเส้นกลาง $358.61 โดยอยู่ในช่วงล่างของกรอบ 52 สัปดาห์ ($275.08–$487.47) ปริมาณซื้อขาย 21.86 ล้านหุ้น สูงกว่าค่าเฉลี่ย 20 วัน (17.54 ล้านหุ้น) ถึง 24.6% ยืนยันแรงขายจริงจัง แนวรับใกล้อยู่ที่ $315.71 และ $275.08 ส่วนแนวต้านอยู่ที่ $358.61 และโซน $385.48–$398.72"
+               "summary":  "ธุรกิจของ TSMC ยังเติบโตทำสถิติใหม่ โดยรายได้เดือน พ.ย. 2026 พุ่ง 63.5% YoY แตะ NT$561.91 พันล้าน และอัตรากำไรขั้นต้น Q3 2026 อยู่ที่ 66.4% จากแรงหนุน HPC ที่เพิ่มเป็น 68% ของรายได้ แต่ราคาหุ้น NYSE:TSM ปิดวันที่ 24 ธ.ค. 2026 ที่ $348.11 ลดลง 28.6% จากจุดสูงสุด 52 สัปดาห์ ($487.47) หลังเผชิญแรงขายจากกฎหมาย Export Controls Modernization Act of 2026 (20–21 ธ.ค.) ความกังวลด้านภาษี และข่าวชะลอเงินทุนดาต้าเซ็นเตอร์ ภาพเทคนิคยังเป็นขาลงใต้เส้น EMA หลัก แต่แรงขายเริ่มชะลอแถว $348 ส่วนปัจจัยความได้เปรียบเชิงโครงสร้างระยะยาวยังคงเดิม",
+               "technical":  "ข้อมูล ณ วันที่ 24 ธ.ค. 2026 (ประวัติราคา 501 วันทำการ) หุ้น NYSE:TSM ปิดที่ $348.11 (-0.5%) ยังอยู่ในโครงสร้างขาลง ราคาซื้อขายต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่ทั้งสามเส้น ได้แก่ EMA 50 ($371.51), EMA 200 ($383.38) และ EMA 100 ($388.54) โดย EMA 50 อยู่ต่ำกว่าทั้งสองเส้นระยะยาว ยืนยันแรงกดดันขาลงนับตั้งแต่ทำจุดสูงสุด 52 สัปดาห์ที่ $487.47 หากเทียบกรอบ 52 สัปดาห์ ($296.23–$487.47) ราคาอยู่ราว 27% จากจุดต่ำสุด อย่างไรก็ดี โมเมนตัมเริ่มชะลอการลง MACD (12/26/9 ตัวชี้วัดแนวโน้มและโมเมนตัม) อยู่ที่ -7.63 ซึ่งยังติดลบ แต่อยู่เหนือเส้น Signal (-11.29) ทำให้ฮิสโตแกรมเป็นบวก (+3.66) สะท้อนแรงขายที่แผ่วลง ขณะที่ RSI 14 (มาตรวัดโมเมนตัม 0–100 ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 47.24 ในโซนกลาง ด้าน Bollinger Bands (20/2 กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาเกาะเส้นกลาง ($348.32) ห่างจากกรอบบน ($382.12) และกรอบล่าง ($314.53) ปริมาณการซื้อขายวันก่อนคริสต์มาสเบาบางเพียง 4.01 ล้านหุ้น เทียบค่าเฉลี่ย 20 วัน 12.82 ล้านหุ้น (ราว 31%) จึงยังไม่ยืนยันทิศทางการปรับลง แนวรับสำคัญอยู่ที่ $314.53 และ $296.23 แนวต้านอยู่ที่ $371.51 และโซน $382.12–$388.54"
            },
     "sources":  [
                     {
                         "date":  "2026-12-10",
-                        "publisher":  "TSMC",
-                        "title":  "TSMC November 2026 Revenue Report",
-                        "url":  "https://pr.tsmc.com/english/news/3361"
-                    },
-                    {
-                        "date":  "2026-12-10",
-                        "publisher":  "SEC / TSMC",
-                        "title":  "Form 6-K: TSMC Monthly Revenue Report for November 2026",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/"
-                    },
-                    {
-                        "date":  "2026-12-04",
-                        "publisher":  "TSMC",
-                        "title":  "TSMC Celebrates Continued U.S. Expansion",
-                        "url":  "https://pr.tsmc.com/english/news/3358"
-                    },
-                    {
-                        "date":  "2026-11-19",
-                        "publisher":  "Federal Register / U.S. Bureau of Industry and Security",
-                        "title":  "Addressing Remote Access to Advanced Semiconductors",
-                        "url":  "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors"
+                        "publisher":  "U.S. SEC / TSMC (Form 6-K)",
+                        "title":  "TSMC Reports November 2026 Revenue",
+                        "url":  "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany\u0026CIK=0001046179\u0026type=6-K"
                     },
                     {
                         "date":  "2026-10-15",
-                        "publisher":  "SEC / TSMC",
-                        "title":  "Form 6-K: TSMC Third Quarter 2026 Financial Results",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/0001046179-26-000726-index.html"
+                        "publisher":  "TSMC Press Release",
+                        "title":  "TSMC Reports Third Quarter 2026 Results",
+                        "url":  "https://pr.tsmc.com/english/news"
+                    },
+                    {
+                        "date":  "2026-04-01",
+                        "publisher":  "TSMC Investor Relations",
+                        "title":  "TSMC 2025 Annual Report \u0026 Form 20-F",
+                        "url":  "https://investor.tsmc.com/english/annual-reports"
+                    },
+                    {
+                        "date":  "2026-12-22",
+                        "publisher":  "Baker McKenzie",
+                        "title":  "U.S. Congress Passes Export Controls Modernization Act of 2026 (S. 6088)",
+                        "url":  "https://www.bakermckenzie.com/en/insight"
+                    },
+                    {
+                        "date":  "2026-12-15",
+                        "publisher":  "TrendForce",
+                        "title":  "TSMC CoWoS Capacity Tightness and 2027 Pricing Outlook",
+                        "url":  "https://www.trendforce.com/news/"
+                    },
+                    {
+                        "date":  "2026-12-10",
+                        "publisher":  "Manufacturing Dive",
+                        "title":  "Congress Export Control Legislation Impact on Semiconductor Supply Chain",
+                        "url":  "https://www.manufacturingdive.com/"
                     }
                 ],
     "revenueMix":  {
-                       "fiscalYear":  "TTM Sep 2026",
+                       "fiscalYear":  "FY2025",
                        "segments":  [
                                         {
                                             "ai":  "ai",
-                                            "name":  "HPC (AI \u0026 Data Center)",
+                                            "name":  "HPC (AI \u0026 data center)",
                                             "name_th":  "HPC (AI และดาต้าเซ็นเตอร์)",
-                                            "pct":  63
+                                            "pct":  58
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "Smartphone",
-                                            "name_th":  "สมาร์ตโฟน",
-                                            "pct":  25
+                                            "name_th":  "สมาร์ทโฟน",
+                                            "pct":  29
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "IoT",
-                                            "name_th":  "อุปกรณ์ IoT",
+                                            "name_th":  "IoT (อินเทอร์เน็ตของสรรพสิ่ง)",
                                             "pct":  5
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "Automotive",
                                             "name_th":  "ยานยนต์",
-                                            "pct":  4
+                                            "pct":  5
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Other (DCE \u0026 Others)",
-                                            "name_th":  "อื่นๆ (DCE และอื่นๆ)",
+                                            "name":  "Other (incl. DCE)",
+                                            "name_th":  "อื่นๆ (รวม DCE)",
                                             "pct":  3
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/0001046179-26-000726-index.html"
+                       "source":  "https://investor.tsmc.com/english/annual-reports"
                    }
 }

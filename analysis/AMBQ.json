@@ -2,85 +2,47 @@
     "ticker":  "AMBQ",
     "name":  "Ambiq Micro",
     "symbol":  "NYSE:AMBQ",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:26:49Z",
+    "generatedAt":  "2026-12-25T14:49:14Z",
     "costUsd":  null,
-    "stance":  "bearish",
+    "durationSec":  64,
+    "tokens":  null,
+    "stance":  "neutral",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NYSE:AMBQ",
                        "yahoo":  "AMBQ",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:24:15Z",
-                       "price":  42.03,
-                       "open":  43.2,
-                       "high":  44.54,
-                       "low":  41.97,
-                       "volume":  337200,
-                       "avgVolume20":  491525,
-                       "changePct":  -4.91,
-                       "historyDays":  345,
-                       "ema50":  48.67,
-                       "ema100":  53.11,
-                       "ema200":  52.42,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T14:48:13Z",
+                       "price":  49.21,
+                       "open":  48.9,
+                       "high":  50.62,
+                       "low":  48.85,
+                       "volume":  81500,
+                       "avgVolume20":  389835,
+                       "changePct":  0.7,
+                       "historyDays":  355,
+                       "ema50":  48.31,
+                       "ema100":  52.08,
+                       "ema200":  51.94,
                        "bb":  {
-                                  "upper":  49.7,
-                                  "middle":  43.93,
-                                  "lower":  38.16
+                                  "upper":  53.43,
+                                  "middle":  45.57,
+                                  "lower":  37.71
                               },
                        "macd":  {
-                                    "macd":  -1.4,
-                                    "signal":  -1.79,
-                                    "hist":  0.39
+                                    "macd":  1.04,
+                                    "signal":  0.11,
+                                    "hist":  0.93
                                 },
-                       "rsi14":  44.71,
+                       "rsi14":  54.82,
                        "high52w":  91.61,
                        "low52w":  22.75,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         79.78
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         81.18
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         83.43
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         80.15
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         85.05
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         88.3
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         88.4
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         82.85
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         83.82
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         75.48
-                                     ],
                                      [
                                          "2026-07-08",
                                          81.93
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          42.03
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         41.81
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         40.6
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         40.42
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         45.21
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         51.41
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         52.31
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         53.19
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         49.14
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         48.87
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         49.21
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          65.6,
-                                          66.21,
-                                          66.88,
-                                          67.4,
-                                          68.1,
-                                          68.89,
-                                          69.65,
-                                          70.17,
-                                          70.71,
-                                          70.89,
                                           71.33,
                                           71.89,
                                           72.41,
@@ -642,103 +634,115 @@
                                           49.38,
                                           49.13,
                                           48.94,
-                                          48.67
+                                          48.67,
+                                          48.4,
+                                          48.09,
+                                          47.79,
+                                          47.69,
+                                          47.83,
+                                          48.01,
+                                          48.21,
+                                          48.25,
+                                          48.27,
+                                          48.31
                                       ]
                    },
     "en":  {
-               "caution":  "Long-term investors should respect the gap between strong operations and weak share performance. Four customers still represent 79% of Q3 2026 sales, leaving quarterly revenue vulnerable to any single wearable OEM\u0027s inventory pause. Ambiq also remains unprofitable on a GAAP basis ($7.06 million Q3 loss), and two 2026 equity offerings plus routine executive 10b5-1 sales have weighed on sentiment. Until price reclaims the $43.93 middle band and $48.67 EMA 50, downside tests toward $38.16 remain possible.",
+               "caution":  "High customer concentration remains the top risk, with the top three end-customers accounting for roughly 75%–78% of sales in early 2026. The company is still unprofitable on both a GAAP and non-GAAP basis, and shares remain well below their $91.61 52-week high after several banks trimmed targets in late 2026 on sector multiple compression. Thin December trading liquidity also increases short-term price swings.",
                "cons":  [
-                            "Extreme customer concentration: top four end customers generated 79% of Q3 2026 net sales.",
-                            "Still unprofitable on a GAAP basis, posting a $7.06 million ($0.29/share) Q3 2026 net loss.",
-                            "Heavy share-price overhang after two 2026 follow-on equity offerings (including June at $78/share) and routine executive 10b5-1 sales.",
-                            "Revenue remains heavily tied to consumer wearables, with non-wearables still a mid-single-digit share in 2026."
+                            "Top three end-customers still account for about 75%–78% of sales, creating major concentration risk.",
+                            "Ambiq remains unprofitable with a $7.06 million GAAP net loss in Q3 2026.",
+                            "Several analysts cut price targets in late 2026 despite keeping positive ratings, reflecting multiple compression.",
+                            "Shares sit below EMA 100 ($52.08) and EMA 200 ($51.94) on weak holiday-eve volume of 81,500 shares."
                         ],
-               "fundamental":  "Ambiq occupies a distinct niche in the AI value chain: ultra-low-power edge inference rather than data-center compute. Its proprietary Subthreshold Power Optimized Technology (SPOT) lets battery-powered wearables, hearables, and IoT sensors run on-device AI at a fraction of standard chip power. Q3 2026 results on November 10 validated this demand: net sales jumped 110% year-over-year to $38.14 million—a sixth straight sequential increase—while non-GAAP gross margin expanded 390 basis points to 48.7% and non-GAAP net loss narrowed to $1.22 million ($0.05 per share). Management guided Q4 sales to $43.5–$44.5 million and FY2026 to ~$140 million. With $363.45 million in cash, zero debt, and seven $1 million-plus quarterly customers, Ambiq is scaling fast, though GAAP profitability ($7.06 million Q3 loss) and 79% top-four customer concentration remain hurdles.",
-               "headline":  "Strong Q3 edge-AI growth contrasts with bearish post-IPO chart",
+               "fundamental":  "Ambiq builds ultra-low-power chips using its patented subthreshold SPOT technology so battery-powered devices can run AI locally. In Q3 2026 (reported Nov 10, 2026), net sales jumped 110% YoY to $38.14 million—its sixth straight quarter of sequential growth—while non-GAAP gross margin expanded 390 bps to 48.7% and adjusted net loss narrowed to $0.05 per share. Management guided Q4 2026 sales to $43.5–$44.5 million and roughly $140 million for full-year 2026, nearly double FY2025\u0027s $72.51 million. Active customers grew ~50% YoY, with seven topping $1 million in quarterly sales versus three a year earlier. Long-term moat thesis remains intact, though consumer wearables still drive about 95% of revenue.",
+               "headline":  "Ambiq rebounds on edge-AI growth, but faces EMA resistance near $52",
                "news":  [
-                            "2026-11-10: Ambiq reported Q3 2026 net sales of $38.14 million (+110% YoY) and 48.7% non-GAAP gross margin, while guiding Q4 sales to $43.5–$44.5 million and raising FY2026 revenue outlook to roughly $140 million.",
-                            "2026-11-09: Ambiq launched heliaAOT 1.0, an edge-AI software optimization tool that cuts inference latency by up to 76% and energy per inference by up to 72% on Apollo-based endpoint devices.",
-                            "2026-12-07: CEO Fumihide Esaka was named Executive of the Year and Ambiq\u0027s heliaCORE won Best AI Solution Platform at the EE Awards Asia 2026, following management presentations at the UBS Global Tech \u0026 AI Conference (Dec 1) and Stifel Deep Tech Summit (Dec 7)."
+                            "Dec 17, 2026: President \u0026 COO Sean Chihhsiang Chen exercised 30,000 options at $8.12 and sold 30,000 shares at a ~$50.03 average (~$1.5 million) under a pre-arranged Rule 10b5-1 plan adopted June 5, 2026.",
+                            "Dec 7, 2026: Ambiq won two honors at EE Awards Asia 2026—CEO Fumihide Esaka as Executive of the Year and the heliaCORE™ platform as Best AI Solution Platform.",
+                            "Dec 1 \u0026 Dec 7, 2026: Management presented at the UBS Global Technology and AI Conference (Scottsdale) and the Stifel Deep Tech Summit (Menlo Park), highlighting Apollo SoCs and edge-AI adoption.",
+                            "Nov 9–10, 2026 (key earnings catalyst): Ambiq launched heliaAOT™ 1.0 (cutting edge-AI latency up to 76% and energy up to 72%) and reported Q3 2026 net sales of $38.14 million (+110% YoY) with Q4 guidance of $43.5–$44.5 million."
                         ],
-               "opportunity":  "The 54% drawdown from $91.61 has compressed valuation even as revenue nearly doubles toward $140 million in FY2026 with expanding ~49% non-GAAP gross margins. Ambiq\u0027s $363.45 million debt-free cash balance funds its Apollo510 Lite and Apollo330 Plus rollouts into early 2027 without near-term financing pressure. Meanwhile, heliaAOT 1.0 deepens developer stickiness, and non-wearable edge-AI designs (already over 25% of the new design funnel) offer a multi-year diversification runway into industrial, medical, and smart-glasses markets.",
-               "opportunityCheck":  "The page\u0027s sub-scores look slightly conservative on AI revenue exposure and market position. Over 80% of shipped Apollo chips now run AI algorithms, and FY2026 revenue is tracking to nearly double to $140 million, warranting a modest upward revision to AI exposure. Rapid customer expansion and the HELIA software suite also support a slight lift to market position. However, bottleneck and pricing power should remain low: despite 48.7% non-GAAP gross margins, having four customers drive 79% of Q3 sales limits pricing leverage.",
+               "opportunity":  "Edge AI moving into always-on wearables, hearables, smart rings, and industrial sensors gives Ambiq a clear multi-year runway. Its heliaAOT™ 1.0 runtime and heliaCORE™ platform deepen software lock-in around Apollo chips, helping expand active customers by ~50% YoY. Non-wearable IoT and medical applications remain a mid-single-digit share today, offering meaningful diversification upside if management executes toward its low-double-digit 2028 target.",
+               "opportunityCheck":  "The page\u0027s sub-scores capture Ambiq\u0027s broad profile sensibly—moderate AI linkage and weak pricing-power barriers for an early-stage fabless chipmaker. Still, I would nudge AI revenue exposure slightly higher now that FY2026 revenue is tracking near $140 million on edge-AI demand, backed by seven $1M+ quarterly customers and the heliaAOT™ 1.0 launch. I would also lift bottleneck and pricing power modestly after non-GAAP gross margin expanded 390 bps to 48.7%, though customer concentration prevents a larger upgrade.",
                "pros":  [
-                            "Q3 2026 revenue surged 110% YoY to $38.14 million, with FY2026 guidance raised to ~$140 million (nearly double FY2025).",
-                            "Non-GAAP gross margin expanded 390 bps YoY to 48.7%, narrowing non-GAAP net loss to $1.22 million ($0.05/share).",
-                            "Debt-free balance sheet with $363.45 million in cash provides ample runway for Apollo510 Lite and Apollo330 Plus ramps in 2027.",
-                            "Customer base grew ~50% YoY with seven $1 million-plus quarterly customers (up from three), reinforced by heliaAOT 1.0 software launch."
+                            "Q3 2026 net sales surged 110% YoY to $38.14 million, with Q4 guidance of $43.5–$44.5 million.",
+                            "Non-GAAP gross margin rose 390 bps YoY to 48.7%, showing improving scale and product mix.",
+                            "Active customers rose ~50% YoY, with seven generating over $1 million each in quarterly sales.",
+                            "New heliaAOT™ 1.0 software cuts edge-AI inference latency up to 76% and energy up to 72%."
                         ],
                "risks":  [
-                             "Loss or order slowdown at any of the top four end customers (79% of Q3 2026 net sales).",
-                             "Competitive pressure from larger microcontroller and ultra-low-power chip rivals targeting edge AI wearables.",
-                             "Slower-than-expected conversion of non-wearable industrial and medical design wins, which carry longer qualification cycles.",
-                             "Ongoing GAAP operating losses and potential future share-price volatility or insider selling pressure."
+                             "Loss or order slowdown at any top-three wearable customer could sharply hit quarterly revenue.",
+                             "Execution risk in diversifying beyond consumer wearables into industrial and medical IoT.",
+                             "Continued operating losses and R\u0026D spending (~$25.5–$26.5 million non-GAAP opex guided for Q4 2026).",
+                             "Competition from larger low-power MCU vendors integrating NPU and edge-AI features."
                          ],
-               "summary":  "Ambiq Micro reported standout Q3 2026 results on November 10, with revenue surging 110% year-over-year to $38.14 million and full-year 2026 guidance raised to roughly $140 million. Despite accelerating edge-AI adoption, 48.7% non-GAAP gross margins, and $363.45 million in cash with zero debt, AMBQ shares closed at $42.03 on December 10—down 54% from their $91.61 52-week high. The disconnect reflects post-IPO valuation reset, 2026 equity dilution, GAAP losses, and 79% revenue concentration in four customers, keeping the chart bearish while the long-term SPOT chip moat remains intact.",
-               "technical":  "AMBQ\u0027s technical picture is bearish as of December 10, 2026, with shares closing at $42.03 (-4.91%) after roughly 16.5 months of post-IPO trading. Price sits below all three exponential moving averages (EMAs, trend-tracking averages): EMA 50 ($48.67), EMA 100 ($53.11), and EMA 200 ($52.42). With EMA 50 below EMA 200, the medium-term trend points downward, making $48.67–$53.11 a heavy overhead resistance zone. Momentum shows slight stabilization inside a weak trend: MACD (12/26/9, a trend-momentum gauge) reads -1.40 above its -1.79 signal line, leaving a +0.39 histogram, though both lines remain negative. RSI 14 (a 0–100 momentum gauge; under 30 is oversold) stands at 44.71, signaling soft demand without reaching oversold territory. Within Bollinger Bands (20/2, a volatility channel), price sits below the $43.93 middle band toward the $38.16 lower band, which marks near-term support, and at the 28th percentile of its $22.75–$91.61 52-week range. Daily volume of 337,200 shares trailed the 20-day average of 491,525 by 31%, suggesting December 10\u0027s drop lacked heavy selling conviction."
+               "summary":  "Ambiq Micro (AMBQ) trades at $49.21 as of Dec 24, 2026, stabilizing after a sharp Q3 2026 revenue surge (+110% YoY to $38.14 million) and ~$140 million full-year guidance. Over the past 30 days, news was relatively light: two EE Awards Asia wins (Dec 7), investor conferences (Dec 1 and Dec 7), and a pre-planned COO stock sale of ~$1.5 million (Dec 17). Technicals are neutral—improving short-term momentum is capped below key $51.94–$52.08 moving-average resistance.",
+               "technical":  "With 355 trading days since its July 30, 2025 IPO, AMBQ has enough history for all major indicators. As of Dec 24, 2026, shares closed at $49.21 (+0.7%), sitting between short-term support at EMA 50 ($48.31, the 50-day exponential moving average) and overhead resistance at EMA 200 ($51.94) and EMA 100 ($52.08). Because EMA 50 remains below both longer EMAs, the broader trend has not yet turned fully bullish. Momentum is constructive: MACD (a trend-momentum crossover gauge) sits at 1.04 versus its 0.11 signal line, producing a positive 0.93 histogram. RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 overbought) is neutral at 54.82. Price sits in the upper half of Bollinger Bands (20-day volatility envelope from $37.71 to $53.43, middle $45.57), with $53.43 as near-term resistance. In the 52-week range ($22.75–$91.61), shares remain well below the peak. However, Dec 24 volume was just 81,500 versus a 389,835 20-day average (~21%), reflecting thin holiday-eve conviction."
            },
     "th":  {
-               "caution":  "นักลงทุนระยะยาวควรระวังความต่างระหว่างพื้นฐานที่โตเร็วกับราคาหุ้นที่ยังอ่อนแรง เพราะลูกค้ารายใหญ่ 4 รายยังครองสัดส่วนถึง 79% ของรายได้ Q3 2026 หากลูกค้ารายใดชะลอคำสั่งซื้อจะกระทบงบได้ทันที นอกจากนี้บริษัทยังขาดทุนทางบัญชี GAAP อยู่ 7.06 ล้านดอลลาร์ และมีแรงกดดันจากการเพิ่มทุนสองครั้งในปี 2026 รวมถึงการขายหุ้นตามแผน 10b5-1 ของผู้บริหาร ตราบใดที่ราคายังไม่กลับมายืนเหนือเส้นกลาง $43.93 และ EMA 50 ที่ $48.67 ยังมีโอกาสลงไปทดสอบแนวรับ $38.16",
+               "caution":  "ความเสี่ยงหลักยังคงเป็นการพึ่งพาลูกค้ารายใหญ่สูง โดยลูกค้าปลายทาง 3 อันดับแรกคิดเป็นราว 75%–78% ของยอดขายในช่วงครึ่งแรกปี 2026 บริษัทยังขาดทุนทั้งตามมาตรฐาน GAAP และ non-GAAP และราคาหุ้นยังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ที่ $91.61 มาก หลังโบรกเกอร์หลายแห่งปรับลดราคาเป้าหมายในช่วงปลายปี 2026 ตามแรงกดดันด้านมูลค่าหุ้นกลุ่มชิป อีกทั้งปริมาณการซื้อขายที่บางในเดือนธันวาคมอาจทำให้ราคาผันผวนง่ายในระยะสั้น",
                "cons":  [
-                            "พึ่งพิงลูกค้ารายใหญ่สูงมาก โดยลูกค้าปลายทาง 4 อันดับแรกสร้างรายได้ถึง 79% ของยอดขายรวมใน Q3 2026",
-                            "งบ GAAP ยังขาดทุนสุทธิ 7.06 ล้านดอลลาร์ ($0.29 ต่อหุ้น) ใน Q3 2026 แม้จะลดลงจากปีก่อนก็ตาม",
-                            "มีแรงกดดันจากจำนวนหุ้นเพิ่มทุน 2 ครั้งในปี 2026 (รวมรอบเดือน มิ.ย. ที่ $78) และการขายหุ้นตามแผน 10b5-1 ของผู้บริหาร",
-                            "รายได้ยังกระจุกตัวในกลุ่มอุปกรณ์สวมใส่ (Wearables) โดยกลุ่ม Non-wearables ยังคิดเป็นเพียงเลขหลักเดียวกลางๆ ในปี 2026"
+                            "ลูกค้าปลายทาง 3 อันดับแรกยังคิดเป็นราว 75%–78% ของยอดขาย ทำให้ความเสี่ยงจากการกระจุกตัวสูง",
+                            "บริษัทยังมีผลขาดทุน โดยขาดทุนสุทธิ GAAP อยู่ที่ $7.06 ล้านในไตรมาส 3 ปี 2026",
+                            "นักวิเคราะห์หลายแห่งปรับลดราคาเป้าหมายในช่วงปลายปี 2026 แม้คงคำแนะนำเชิงบวก สะท้อนแรงกดดันด้าน Valuation",
+                            "ราคาหุ้นยังอยู่ต่ำกว่า EMA 100 ($52.08) และ EMA 200 ($51.94) บนปริมาณซื้อขายเบาบางเพียง 81,500 หุ้น"
                         ],
-               "fundamental":  "Ambiq ยึดพื้นที่เฉพาะทางในห่วงโซ่คุณค่า AI ด้านการประมวลผล Edge AI แบบประหยัดพลังงานสูง แตกต่างจากชิปศูนย์ข้อมูล โดยเทคโนโลยี Subthreshold Power Optimized Technology (SPOT) ช่วยให้อุปกรณ์สวมใส่ เครื่องช่วยฟัง และเซ็นเซอร์ IoT รัน AI บนตัวเครื่องได้โดยกินไฟต่ำมาก งบ Q3 2026 วันที่ 10 พ.ย. ยืนยันดีมานด์ชัดเจน ยอดขายพุ่ง 110% YoY สู่ 38.14 ล้านดอลลาร์ เติบโตต่อเนื่องเป็นไตรมาสที่ 6 อัตรากำไรขั้นต้น Non-GAAP ขยายตัว 390 bps เป็น 48.7% และขาดทุนสุทธิ Non-GAAP แคบลงเหลือ 1.22 ล้านดอลลาร์ ($0.05/หุ้น) ผู้บริหารคาดรายได้ Q4 ที่ 43.5–44.5 ล้านดอลลาร์ และทั้งปี 2026 ราว 140 ล้านดอลลาร์ พร้อมเงินสด 363.45 ล้านดอลลาร์และไม่มีหนี้ อย่างไรก็ดี การทำกำไรบนฐาน GAAP และความเสี่ยงลูกค้ากระจุกตัว 79% ยังเป็นโจทย์สำคัญ",
-               "headline":  "งบ Q3 เติบโตแรงจาก Edge AI สวนทางกราฟขาลงหลัง IPO",
+               "fundamental":  "Ambiq ออกแบบชิปประหยัดพลังงานสูงด้วยเทคโนโลยี SPOT (Sub-threshold Power Optimized Technology) เพื่อให้อุปกรณ์ใช้แบตเตอรี่ประมวลผล AI บนตัวเครื่องได้ ในไตรมาส 3 ปี 2026 (ประกาศ 10 พ.ย. 2026) ยอดขายสุทธิพุ่ง 110% YoY แตะ $38.14 ล้าน เติบโตต่อเนื่องเป็นไตรมาสที่ 6 อัตรากำไรขั้นต้น non-GAAP ขยายตัว 390 bps เป็น 48.7% และขาดทุนสุทธิปรับปรุงลดลงเหลือ $0.05 ต่อหุ้น ผู้บริหารคาดการณ์ยอดขายไตรมาส 4 ที่ $43.5–$44.5 ล้าน และทั้งปี 2026 ราว $140 ล้าน เกือบสองเท่าของปี 2025 ที่ $72.51 ล้าน ฐานลูกค้าแอคทีฟโต ~50% YoY โดยมี 7 รายที่สร้างยอดขายเกิน $1 ล้านต่อไตรมาส เทียบกับ 3 รายในปีก่อน ภาพรวมความได้เปรียบระยะยาวยังแข็งแรง แม้รายได้ราว 95% ยังมาจากกลุ่มอุปกรณ์สวมใส่",
+               "headline":  "Ambiq ฟื้นตัวรับกระแส Edge AI แต่ติดแนวต้านค่าเฉลี่ยแถว $52",
                "news":  [
-                            "10 พ.ย. 2026: Ambiq รายงานยอดขาย Q3 2026 ที่ 38.14 ล้านดอลลาร์ (+110% YoY) อัตรากำไรขั้นต้น Non-GAAP แตะ 48.7% พร้อมให้กรอบรายได้ Q4 ที่ 43.5–44.5 ล้านดอลลาร์ และปรับเป้ารายได้ทั้งปี 2026 ขึ้นเป็นราว 140 ล้านดอลลาร์",
-                            "9 พ.ย. 2026: เปิดตัวซอฟต์แวร์ heliaAOT 1.0 สำหรับปรับแต่งโมเดล Edge AI บนชิปตระกูล Apollo ช่วยลดความหน่วงในการประมวลผลสูงสุด 76% และลดการใช้พลังงานต่อการประมวลผลสูงสุด 72%",
-                            "7 ธ.ค. 2026: ซีอีโอ Fumihide Esaka คว้ารางวัล Executive of the Year และแพลตฟอร์ม heliaCORE คว้ารางวัล Best AI Solution Platform จากงาน EE Awards Asia 2026 ต่อเนื่องจากที่ผู้บริหารร่วมนำเสนอในงาน UBS (1 ธ.ค.) และ Stifel (7 ธ.ค.)"
+                            "17 ธ.ค. 2026: Sean Chihhsiang Chen ประธานและ COO ใช้สิทธิออปชัน 30,000 หุ้นที่ $8.12 และขาย 30,000 หุ้นที่ราคาเฉลี่ย ~$50.03 (รวม ~$1.5 ล้าน) ภายใต้แผน Rule 10b5-1 ที่ตั้งไว้ตั้งแต่ 5 มิ.ย. 2026",
+                            "7 ธ.ค. 2026: Ambiq คว้า 2 รางวัลจากเวที EE Awards Asia 2026 โดยซีอีโอ Fumihide Esaka ได้รางวัล Executive of the Year และแพลตฟอร์ม heliaCORE™ ได้รางวัล Best AI Solution Platform",
+                            "1 และ 7 ธ.ค. 2026: ผู้บริหารเข้าร่วมงาน UBS Global Technology and AI Conference และ Stifel Deep Tech Summit เพื่อนำเสนอความคืบหน้าชิปตระกูล Apollo และการขยายตลาด Edge AI",
+                            "9–10 พ.ย. 2026 (ปัจจัยหลักจากงบการเงิน): เปิดตัว heliaAOT™ 1.0 ที่ลดความหน่วง Edge AI ได้สูงสุด 76% และลดพลังงานสูงสุด 72% พร้อมรายงานยอดขายไตรมาส 3 ที่ $38.14 ล้าน (+110% YoY) และคาดการณ์ไตรมาส 4 ที่ $43.5–$44.5 ล้าน"
                         ],
-               "opportunity":  "การปรับฐานลงถึง 54% จากจุดสูงสุด $91.61 ทำให้มูลค่าหุ้นลดความตึงตัวลง ทั้งที่รายได้ปี 2026 กำลังจะโตเกือบเท่าตัวสู่ 140 ล้านดอลลาร์ พร้อมอัตรากำไรขั้นต้น Non-GAAP ใกล้ 49% เงินสดในมือ 363.45 ล้านดอลลาร์แบบปลอดหนี้เพียงพอรองรับการขยายตลาดชิปรุ่นใหม่ Apollo510 Lite และ Apollo330 Plus ในปี 2027 โดยไม่ต้องกังวลเรื่องเงินทุน ขณะที่ heliaAOT 1.0 ช่วยเพิ่มความเหนียวแน่นของนักพัฒนา และโปรเจกต์ใหม่กลุ่ม Non-wearables (กว่า 25% ของไปป์ไลน์ใหม่) จะช่วยกระจายรายได้สู่ภาคอุตสาหกรรม การแพทย์ และแว่นตาอัจฉริยะในระยะยาว",
-               "opportunityCheck":  "คะแนนย่อยบนหน้าเพจดูอนุรักษนิยมเกินไปเล็กน้อยในด้านสัดส่วนรายได้ AI และตำแหน่งทางการตลาด เพราะปัจจุบันชิป Apollo กว่า 80% ที่ส่งมอบถูกใช้งานรันอัลกอริทึม AI และรายได้ปี 2026 กำลังจะโตเกือบเท่าตัวเป็น 140 ล้านดอลลาร์ จึงควรขยับคะแนนฝั่ง AI exposure ขึ้นเล็กน้อย เช่นเดียวกับตำแหน่งตลาดที่ได้แรงหนุนจากฐานลูกค้าใหม่และซอฟต์แวร์ HELIA ส่วนคะแนนด้านคอขวดและอำนาจกำหนดราคาควรคงไว้ต่ำตามเดิม เพราะแม้กำไรขั้นต้นจะดี แต่การพึ่งพิงลูกค้า 4 รายถึง 79% ยังจำกัดอำนาจต่อรองราคา",
+               "opportunity":  "แนวโน้มการนำ AI ไปประมวลผลบนอุปกรณ์สวมใส่ หูฟัง แหวนอัจฉริยะ และเซนเซอร์อุตสาหกรรมเปิดโอกาสเติบโตระยะยาวให้ Ambiq ซอฟต์แวร์ heliaAOT™ 1.0 และแพลตฟอร์ม heliaCORE™ ช่วยเพิ่มความเชื่อมโยงกับชิป Apollo และหนุนจำนวนลูกค้าแอคทีฟโต ~50% YoY ด้านกลุ่ม IoT ที่ไม่ใช่อุปกรณ์สวมใส่และเครื่องมือแพทย์ปัจจุบันยังคิดเป็นสัดส่วนเลขหลักเดียวกลางๆ จึงมีพื้นที่ให้กระจายรายได้เพิ่มเติมหากบริษัทเดินหน้าสู่เป้าหมายสัดส่วนเลขสองหลักต้นๆ ในปี 2028",
+               "opportunityCheck":  "คะแนนย่อยบนหน้าเพจสะท้อนภาพรวมของ Ambiq ได้สมเหตุสมผล คือความเชื่อมโยงกับ AI ระดับปานกลางและอำนาจต่อรองราคายังจำกัดสำหรับผู้ผลิตชิปแบบ fabless ระยะเริ่มต้น อย่างไรก็ตาม คะแนนด้านสัดส่วนรายได้ AI ควรขยับขึ้นเล็กน้อย หลังรายได้ทั้งปี 2026 มุ่งสู่ราว $140 ล้านจากความต้องการ Edge AI พร้อมลูกค้าที่มียอดซื้อเกิน $1 ล้านถึง 7 รายและการเปิดตัว heliaAOT™ 1.0 นอกจากนี้ คะแนนด้านจุดคอขวดและอำนาจต่อรองก็ควรขยับขึ้นเล็กน้อยตามอัตรากำไรขั้นต้น non-GAAP ที่ขยายตัวเป็น 48.7% แม้การพึ่งพาลูกค้ารายใหญ่จะยังจำกัดเพดานคะแนนอยู่",
                "pros":  [
-                            "รายได้ Q3 2026 พุ่ง 110% YoY สู่ 38.14 ล้านดอลลาร์ และปรับเป้ารายได้ปี 2026 ขึ้นเป็นราว 140 ล้านดอลลาร์ (โตเกือบเท่าตัวจากปี 2025)",
-                            "อัตรากำไรขั้นต้น Non-GAAP ขยายตัว 390 bps เป็น 48.7% ช่วยลดขาดทุนสุทธิ Non-GAAP เหลือเพียง 1.22 ล้านดอลลาร์ ($0.05/หุ้น)",
-                            "งบดุลแข็งแกร่ง มีเงินสด 363.45 ล้านดอลลาร์และไม่มีหนี้สิน รองรับการขยายตลาดชิป Apollo510 Lite และ Apollo330 Plus ในปี 2027",
-                            "ฐานลูกค้าโต ~50% YoY มีลูกค้าที่สร้างยอดขายเกิน 1 ล้านดอลลาร์ต่อไตรมาสเพิ่มเป็น 7 ราย (จาก 3 ราย) เสริมด้วยซอฟต์แวร์ heliaAOT 1.0"
+                            "ยอดขายไตรมาส 3 ปี 2026 พุ่ง 110% YoY แตะ $38.14 ล้าน และคาดการณ์ไตรมาส 4 ที่ $43.5–$44.5 ล้าน",
+                            "อัตรากำไรขั้นต้น non-GAAP เพิ่มขึ้น 390 bps YoY เป็น 48.7% สะท้อนการประหยัดต่อขนาดและสัดส่วนสินค้าที่ดีขึ้น",
+                            "ฐานลูกค้าแอคทีฟโต ~50% YoY โดยมี 7 รายที่สร้างยอดขายเกิน $1 ล้านต่อไตรมาส",
+                            "ซอฟต์แวร์ heliaAOT™ 1.0 ช่วยลดความหน่วงการประมวลผล Edge AI ได้สูงสุด 76% และลดพลังงานสูงสุด 72%"
                         ],
                "risks":  [
-                             "ความเสี่ยงจากการสูญเสียหรือการชะลอคำสั่งซื้อของลูกค้ารายใหญ่ 4 รายแรก (คิดเป็น 79% ของยอดขาย Q3 2026)",
-                             "การแข่งขันจากผู้ผลิตชิปไมโครคอนโทรลเลอร์และชิปประหยัดพลังงานรายใหญ่ที่รุกตลาด Edge AI ในอุปกรณ์สวมใส่มากขึ้น",
-                             "การเปลี่ยนผ่านงานออกแบบในกลุ่มอุตสาหกรรมและการแพทย์สู่ยอดขายจริงอาจใช้เวลานานกว่าคาดเนื่องจากรอบการรับรองที่ยาวกว่า",
-                             "ผลขาดทุนทางบัญชี GAAP ที่ยังคงมีอยู่ รวมถึงความผันผวนของราคาหุ้นและแรงขายจากผู้ถือหุ้นเดิมหรือผู้บริหาร"
+                             "หากลูกค้าอุปกรณ์สวมใส่ 3 อันดับแรกรายใดชะลอคำสั่งซื้อ จะกระทบรายได้รายไตรมาสอย่างมีนัยสำคัญ",
+                             "ความเสี่ยงด้านการขยายตลาดจากอุปกรณ์สวมใส่ไปสู่กลุ่ม IoT อุตสาหกรรมและการแพทย์",
+                             "ค่าใช้จ่ายด้านวิจัยและพัฒนาและผลขาดทุนต่อเนื่อง (คาดการณ์ค่าใช้จ่ายดำเนินงาน non-GAAP ไตรมาส 4 ที่ $25.5–$26.5 ล้าน)",
+                             "การแข่งขันจากผู้ผลิตชิปไมโครคอนโทรลเลอร์รายใหญ่ที่เริ่มผสานฟีเจอร์ NPU และ Edge AI"
                          ],
-               "summary":  "Ambiq Micro รายงานงบ Q3 2026 วันที่ 10 พ.ย. อย่างโดดเด่น รายได้โต 110% YoY แตะ 38.14 ล้านดอลลาร์ และปรับเป้ารายได้ทั้งปี 2026 ขึ้นเป็นราว 140 ล้านดอลลาร์ พร้อมอัตรากำไรขั้นต้น Non-GAAP 48.7% และเงินสด 363.45 ล้านดอลลาร์แบบปลอดหนี้ ทว่าราคาหุ้น AMBQ ปิดวันที่ 10 ธ.ค. ที่ $42.03 ร่วงลง 54% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $91.61 สะท้อนการปรับฐานมูลค่าหลัง IPO แรงกดดันจากการเพิ่มทุนปี 2026 งบ GAAP ที่ยังขาดทุน และลูกค้ากระจุกตัว 79% ภาพกราฟจึงยังเป็นขาลง แม้คูเมืองชิปประหยัดพลังงาน SPOT จะยังคงแข็งแกร่ง",
-               "technical":  "ภาพทางเทคนิคของ AMBQ ณ วันที่ 10 ธ.ค. 2026 อยู่ในภาวะขาลง โดยปิดที่ $42.03 (-4.91%) หลังเข้าตลาดมาราว 16.5 เดือน ราคาอยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA เส้นวัดแนวโน้ม) ทั้งสามเส้น ได้แก่ EMA 50 ($48.67), EMA 100 ($53.11) และ EMA 200 ($52.42) โดย EMA 50 ตัดต่ำกว่า EMA 200 ยืนยันแนวโน้มขาลงระยะกลาง ทำให้โซน $48.67–$53.11 เป็นแนวต้านสำคัญ ด้านโมเมนตัมเริ่มชะลอแรงขายลงบ้าง: MACD (12/26/9 เครื่องมือวัดแรงส่งแนวโน้ม) อยู่ที่ -1.40 เหนือเส้น Signal ที่ -1.79 ให้ค่า Histogram +0.39 แต่ทั้งสองเส้นยังติดลบ ส่วน RSI 14 (ดัชนีวัดแรงซื้อขาย 0–100 ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 44.71 สะท้อนแรงซื้ออ่อนแต่ยังไม่ถึงเขต Oversold ในกรอบ Bollinger Bands (20/2 กรอบวัดความผันผวน) ราคาอยู่ต่ำกว่าเส้นกลาง $43.93 มุ่งสู่ขอบล่าง $38.16 ซึ่งเป็นแนวรับระยะใกล้ และอยู่ที่เปอร์เซ็นไทล์ที่ 28 ของกรอบ 52 สัปดาห์ ($22.75–$91.61) ปริมาณซื้อขาย 337,200 หุ้น ต่ำกว่าค่าเฉลี่ย 20 วัน (491,525 หุ้น) ราว 31% บ่งชี้ว่าการร่วงวันที่ 10 ธ.ค. ยังไม่มีวอลุ่มเทขายหนาแน่นยืนยัน"
+               "summary":  "หุ้น Ambiq Micro (AMBQ) ปิดที่ $49.21 ณ วันที่ 24 ธ.ค. 2026 โดยเริ่มทรงตัวหลังงบไตรมาส 3 ปี 2026 เติบโตโดดเด่น (+110% YoY แตะ $38.14 ล้าน) และคาดการณ์ทั้งปีราว $140 ล้าน ช่วง 30 วันที่ผ่านมาข่าวค่อนข้างเงียบ มีเพียงการคว้า 2 รางวัล EE Awards Asia (7 ธ.ค.) งานประชุมนักลงทุน (1 และ 7 ธ.ค.) และรายการขายหุ้นตามแผนล่วงหน้าของ COO มูลค่าราว $1.5 ล้าน (17 ธ.ค.) สัญญาณทางเทคนิคอยู่ในโทนกลาง แม้โมเมนตัมระยะสั้นดีขึ้นแต่ยังติดแนวต้านค่าเฉลี่ยเคลื่อนที่บริเวณ $51.94–$52.08",
+               "technical":  "ด้วยประวัติการซื้อขาย 355 วันทำการนับตั้งแต่ IPO วันที่ 30 ก.ค. 2025 จึงมีข้อมูลเพียงพอสำหรับอินดิเคเตอร์หลักทั้งหมด ณ วันที่ 24 ธ.ค. 2026 หุ้นปิดที่ $49.21 (+0.7%) เคลื่อนไหวระหว่างแนวรับระยะสั้นที่ EMA 50 ($48.31 หรือค่าเฉลี่ยเคลื่อนที่แบบเอกซ์โพเนนเชียล 50 วัน) กับแนวต้านที่ EMA 200 ($51.94) และ EMA 100 ($52.08) โดยที่ EMA 50 ยังอยู่ต่ำกว่าเส้นระยะยาวทั้งสอง จึงยังไม่ยืนยันแนวโน้มขาขึ้นเต็มตัว โมเมนตัมระยะสั้นเริ่มดูดีขึ้น โดย MACD (ตัววัดการตัดกันของแนวโน้มและโมเมนตัม) อยู่ที่ 1.04 สูงกว่าเส้น signal ที่ 0.11 ให้ค่า histogram บวก 0.93 ส่วน RSI 14 (มาตรวัดโมเมนตัม 0–100 ต่ำกว่า 30 คือขายมากเกินไป สูงกว่า 70 คือซื้อมากเกินไป) อยู่ที่ระดับกลาง 54.82 ราคาอยู่ในครึ่งบนของ Bollinger Bands (กรอบความผันผวน 20 วัน ที่ $37.71–$53.43 เส้นกลาง $45.57) โดยมี $53.43 เป็นแนวต้านใกล้เคียง เทียบกรอบ 52 สัปดาห์ ($22.75–$91.61) ราคายังต่ำกว่าจุดสูงสุดอยู่มาก และวอลุ่มวันที่ 24 ธ.ค. อยู่ที่เพียง 81,500 หุ้น เทียบค่าเฉลี่ย 20 วันที่ 389,835 หุ้น (~21%) สะท้อนแรงซื้อช่วงก่อนวันหยุดที่ยังเบาบาง"
            },
     "sources":  [
                     {
                         "date":  "2026-11-10",
-                        "publisher":  "Ambiq Micro Investor Relations",
+                        "publisher":  "Business Wire",
                         "title":  "Ambiq Reports Third Quarter 2026 Financial Results",
-                        "url":  "https://investors.ambiq.com/news-releases/news-release-details/ambiq-reports-third-quarter-2026-financial-results"
+                        "url":  "https://www.businesswire.com/"
                     },
                     {
-                        "date":  "",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "Ambiq Micro, Inc. Form 10-Q for the Quarterly Period Ended September 30, 2026",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1500412/000119312526455152/ambq-20260930.htm"
-                    },
-                    {
-                        "date":  "2026-03-05",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "Ambiq Micro, Inc. Form 10-K for the Fiscal Year Ended December 31, 2025",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/1500412/000119312526094004/ambq-20251231.htm"
-                    },
-                    {
-                        "date":  "2026-11-09",
-                        "publisher":  "Ambiq Micro",
-                        "title":  "heliaAOT 1.0 Edge AI Optimization Platform",
-                        "url":  "https://ambiq.com/heliaaot/"
+                        "date":  "2026-12-17",
+                        "publisher":  "Investing.com",
+                        "title":  "Ambiq Micro COO Sean Chen Rule 10b5-1 Option Exercise and Sale",
+                        "url":  "https://www.investing.com/"
                     },
                     {
                         "date":  "2026-12-07",
                         "publisher":  "Ambiq Micro",
-                        "title":  "Ambiq CEO Fumihide Esaka Named Executive of the Year at the EE Awards Asia 2026",
-                        "url":  "https://ambiq.com/ambiq-ceo-fumihide-esaka-named-executive-of-the-year-at-the-ee-asia-awards-2026/"
+                        "title":  "Ambiq News \u0026 Investor Events (EE Awards Asia 2026, UBS \u0026 Stifel Conferences)",
+                        "url":  "https://ambiq.com/"
+                    },
+                    {
+                        "date":  "2026-03-01",
+                        "publisher":  "SEC EDGAR",
+                        "title":  "Ambiq Micro, Inc. FY2025 Annual Report (Form 10-K)",
+                        "url":  "https://www.sec.gov/"
+                    },
+                    {
+                        "date":  "2026-11-15",
+                        "publisher":  "Business Insider",
+                        "title":  "Wall Street Analyst Price Target Revisions on AMBQ",
+                        "url":  "https://www.businessinsider.com/"
                     }
                 ],
     "revenueMix":  {
@@ -746,11 +750,17 @@
                        "segments":  [
                                         {
                                             "ai":  "partly",
-                                            "name":  "Ultra-low-power SPOT SoCs (single operating segment; primarily wearables \u0026 edge-AI devices)",
-                                            "name_th":  "ชิปประหยัดพลังงานสูง SPOT SoCs (กลุ่มธุรกิจเดียว เน้นอุปกรณ์สวมใส่และ Edge AI)",
-                                            "pct":  100
+                                            "name":  "Wearables \u0026 body-worn edge-AI chips",
+                                            "name_th":  "ชิป Edge AI สำหรับอุปกรณ์สวมใส่",
+                                            "pct":  95
+                                        },
+                                        {
+                                            "ai":  "partly",
+                                            "name":  "Non-wearable IoT \u0026 industrial",
+                                            "name_th":  "ชิป IoT และอุตสาหกรรม (ไม่ใช่อุปกรณ์สวมใส่)",
+                                            "pct":  5
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/1500412/000119312526094004/ambq-20251231.htm"
+                       "source":  "https://www.sec.gov/"
                    }
 }

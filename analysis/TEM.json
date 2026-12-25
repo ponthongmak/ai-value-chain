@@ -2,85 +2,47 @@
     "ticker":  "TEM",
     "name":  "Tempus AI",
     "symbol":  "NASDAQ:TEM",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:21:45Z",
+    "generatedAt":  "2026-12-25T15:23:42Z",
     "costUsd":  null,
-    "stance":  "bearish",
+    "durationSec":  68,
+    "tokens":  null,
+    "stance":  "bullish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NASDAQ:TEM",
                        "yahoo":  "TEM",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:19:16Z",
-                       "price":  54.55,
-                       "open":  60.71,
-                       "high":  61,
-                       "low":  54.18,
-                       "volume":  5670400,
-                       "avgVolume20":  5611725,
-                       "changePct":  -12.37,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:22:37Z",
+                       "price":  66.57,
+                       "open":  67.35,
+                       "high":  67.88,
+                       "low":  66.33,
+                       "volume":  1575100,
+                       "avgVolume20":  4689715,
+                       "changePct":  -0.91,
                        "historyDays":  501,
-                       "ema50":  65.56,
-                       "ema100":  64.6,
-                       "ema200":  62.4,
+                       "ema50":  64.9,
+                       "ema100":  64.36,
+                       "ema200":  62.44,
                        "bb":  {
-                                  "upper":  72.28,
-                                  "middle":  61.4,
-                                  "lower":  50.51
+                                  "upper":  71.78,
+                                  "middle":  61.91,
+                                  "lower":  52.05
                               },
                        "macd":  {
-                                    "macd":  -2.68,
-                                    "signal":  -2.78,
-                                    "hist":  0.1
+                                    "macd":  0.5,
+                                    "signal":  -0.94,
+                                    "hist":  1.44
                                 },
-                       "rsi14":  36.72,
+                       "rsi14":  54.23,
                        "high52w":  89.09,
                        "low52w":  40.77,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         48.61
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         51.94
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         54.87
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         56.14
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         58.31
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         57.93
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         61.6
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         60.27
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         60.7
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         60.09
-                                     ],
                                      [
                                          "2026-07-08",
                                          57.27
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          54.55
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         55.05
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         54.82
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         54.91
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         58.37
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         65.79
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         67.71
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         71.22
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         68.27
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         67.18
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         66.57
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          49.81,
-                                          49.89,
-                                          50.09,
-                                          50.32,
-                                          50.64,
-                                          50.92,
-                                          51.34,
-                                          51.69,
-                                          52.04,
-                                          52.36,
                                           52.55,
                                           52.9,
                                           53.11,
@@ -642,111 +634,109 @@
                                           66.32,
                                           66.16,
                                           66,
-                                          65.56
+                                          65.56,
+                                          65.14,
+                                          64.74,
+                                          64.35,
+                                          64.12,
+                                          64.18,
+                                          64.32,
+                                          64.59,
+                                          64.74,
+                                          64.83,
+                                          64.9
                                       ]
                    },
     "en":  {
-               "caution":  "Investors should watch execution and balance-sheet pressure following the December 1, 2026 Personalis close, which added Ares Capital debt and $900M in equity dilution. With TEM breaking below all major moving averages to $54.55 on December 10, 2026, near-term downside volatility remains elevated. Wells Fargo\u0027s cautious valuation framing also highlights the risk that markets continue valuing TEM more like a diagnostics lab than a high-multiple AI software firm.",
+               "caution":  "Integrating Personalis while taking on $385M in floating-rate term debt (SOFR plus 5.50%) raises execution and interest-expense risks in 2027. Shareholders also absorbed roughly $900M in equity dilution to close the deal. On a GAAP basis, Tempus still runs operating losses—about $56.9M in Q3 2026—and its valuation around 8x trailing sales leaves little room for error if oncology volumes, reimbursement, or biotech data-licensing budgets slow.",
                "cons":  [
-                            "Shares plunged 12.37% to $54.55 on December 10, 2026, breaking below all three major EMAs.",
-                            "Wells Fargo initiated at Equal Weight ($64 target) on December 9, 2026, questioning software-style multiples and M\u0026A execution.",
-                            "The December 1 Personalis acquisition issued ~$900M in Class A stock and added new Ares Capital debt.",
-                            "Diagnostics still generates ~75% of revenue, capping pure AI software multiple expansion near term."
+                            "The ~$1.5B Personalis deal added ~$900M in stock dilution and $385M in floating-rate Ares term debt at SOFR plus 5.50%.",
+                            "GAAP operations remain unprofitable, with a ~$56.9M operating loss in Q3 2026 despite positive adjusted EBITDA.",
+                            "Roughly 75% of FY2025 revenue still came from lower-margin diagnostic lab testing rather than pure AI software or data licensing.",
+                            "High-beta trading around 8x trailing sales amplifies drawdowns when sentiment toward AI or healthcare-tech stocks cools."
                         ],
-               "fundamental":  "Tempus AI sits at the healthcare application layer of the AI value chain, pairing high-volume genomic testing with a proprietary clinical-molecular dataset licensed to biopharma drug developers. In Q3 2026 (reported November 2, 2026), revenue rose 23% YoY to $411.5M, with Diagnostics up 20% to $303.5M and higher-margin Data \u0026 Applications up 33% to $108.1M (26.3% of total). Adjusted EBITDA reached $25.6M, and management raised FY2026 revenue guidance to $1.60B–$1.605B with ~$65M Adjusted EBITDA. Strategically, closing the ~$1.5B Personalis acquisition on December 1, 2026 expands Tempus into tumor-informed MRD monitoring, while the December 8 Arc launch extends longitudinal oncology data beyond sequenced patients. Despite the December 10 sell-off, the long-term data-flywheel thesis remains intact.",
-               "headline":  "Tempus AI Plunges 12.4% on Valuation Caution Despite Personalis Close and Arc Launch",
+               "fundamental":  "Tempus AI sits at the intersection of genomic diagnostics and AI-enabled healthcare data, using routine clinical testing to grow a proprietary library of linked molecular and clinical records sold to drugmakers. In FY2025, total revenue reached $1,271.8M: Diagnostics generated $955.4M (75%) and Data \u0026 Applications delivered $316.4M (25%). Momentum carried into Q3 2026 (reported Nov 2, 2026), with revenue rising 23% year-over-year to $411.5M, oncology test units up 32%, Data \u0026 Applications up 33% to $108.1M, and adjusted EBITDA reaching $25.6M. Management lifted FY2026 revenue guidance to $1.60B–$1.605B. The Nov 2026 AstraZeneca extension and Dec 1 Personalis acquisition deepen the data-and-monitoring moat, though near-term GAAP profitability and debt integration remain key watch items.",
+               "headline":  "Personalis deal and AstraZeneca renewal reinforce moat above key EMAs",
                "news":  [
-                            "On December 1, 2026, Tempus AI completed its ~$1.5B acquisition of Personalis (~$600M cash via Ares Capital credit and ~$900M in Class A stock), integrating tumor-informed MRD testing into its oncology platform.",
-                            "On December 1, 2026, Stifel upgraded TEM from Hold to Buy with an $80 target, viewing the prior pullback as an attractive entry point ahead of Personalis integration.",
-                            "On December 8, 2026, Tempus launched Arc, a longitudinal oncology data offering with AI predictions that tracks cancer treatment trajectories even without upfront genomic sequencing.",
-                            "On December 9, 2026, Wells Fargo initiated coverage at Equal Weight with a $64 target citing Personalis execution and valuation concerns, preceding TEM\u0027s 12.37% drop to $54.55 on December 10 amid a broad tech sell-off."
+                            "On Dec 1, 2026, Tempus completed its ~$1.5B acquisition of Personalis (~$600M cash, ~$900M Class A stock), adding NeXT Personal tumor-informed minimal residual disease (MRD) testing to its oncology platform.",
+                            "On Nov 25, 2026, Tempus signed a $500M five-year senior secured credit facility led by Ares Capital ($385M term loan at SOFR + 5.50%; $115M revolver at SOFR + 3.75%) to help fund the Personalis cash consideration.",
+                            "In November 2026, Tempus and AstraZeneca announced a five-year extension of their oncology collaboration (Jan 1, 2027–Dec 31, 2031) with a $200M fee structure ($40M annual target, $32M minimum floor) expanding access to the Lens platform.",
+                            "Following Q3 2026 results on Nov 2 ($411.5M revenue, +23% YoY; $25.6M adjusted EBITDA), management raised FY2026 revenue guidance to $1.60B–$1.605B alongside prior FDA 510(k) clearances for ECG-PH (Aug 2026) and ECG-MR (Sep 2026)."
                         ],
-               "opportunity":  "The December 10, 2026 drop to $54.55 leaves TEM 38.8% below its $89.09 52-week high even as core fundamentals accelerate. Combining Personalis\u0027s tumor-informed MRD franchise with the new Arc longitudinal oncology platform widens Tempus\u0027s data moat for pharmaceutical AI drug discovery. If Q4 2026 results (expected late February 2027) confirm smooth integration, sustained 30%+ Data \u0026 Applications growth, and expanding Adjusted EBITDA, sentiment toward the data flywheel could stabilize.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity profile is broadly sensible, but the market-position score looks slightly conservative after December 2026\u0027s milestones. Closing the $1.5B Personalis deal on December 1 secures a leading tumor-informed MRD testing channel, and launching Arc on December 8 widens Tempus\u0027s longitudinal oncology data lead for pharma AI partners. Raising the position score is warranted. Meanwhile, the AI revenue-exposure score looks slightly generous because roughly 75% of revenue still comes from clinical diagnostics, and Personalis adds further testing volume near term.",
+               "opportunity":  "Adding tumor-informed MRD testing via Personalis lets Tempus follow cancer patients longitudinally, expanding both diagnostic revenue per patient and the richness of its multimodal AI training dataset. Combined with a locked-in $200M AstraZeneca commitment through 2031, expanded FDA-cleared cardiology AI tools, and tumor-only xT CDx approval supporting potential 2027 pricing gains, Tempus has multiple long-term levers to shift its mix toward higher-margin data and AI services.",
+               "opportunityCheck":  "The page\u0027s AI-opportunity profile looks mostly reasonable, but its bottleneck and competitive-position assessments appear slightly conservative after late-2026 milestones. Securing a five-year, $200M AstraZeneca renewal and folding in Personalis\u0027s NeXT Personal MRD platform strengthen Tempus\u0027s differentiated multimodal data asset and make it harder for pure-play labs to replicate, which would justify nudging both position and bottleneck higher over time. Meanwhile, keeping AI revenue exposure moderate still makes sense because traditional diagnostic lab tests generate roughly three-quarters of current sales, and high optionality remains warranted given FDA-cleared cardiology AI expansion.",
                "pros":  [
-                            "Q3 2026 revenue grew 23% YoY to $411.5M with Data \u0026 Applications up 33% to $108.1M and $25.6M Adjusted EBITDA.",
-                            "Completed the ~$1.5B Personalis acquisition on December 1, 2026, adding leading tumor-informed MRD cancer monitoring.",
-                            "Launched the Arc longitudinal oncology data platform on December 8, 2026, expanding biopharma AI data licensing.",
-                            "Management raised FY2026 revenue guidance to $1.60B–$1.605B on November 2, 2026."
+                            "Closed the ~$1.5B Personalis acquisition on Dec 1, 2026, adding NeXT Personal tumor-informed MRD testing to its oncology suite.",
+                            "Extended its AstraZeneca oncology partnership five years (2027–2031) with a $200M fee structure, lifting long-term data revenue visibility.",
+                            "Q3 2026 revenue hit $411.5M (+23% YoY) with Data \u0026 Applications up 33%, prompting FY2026 guidance of $1.60B–$1.605B.",
+                            "Price sits above all three rising EMAs with a positive MACD histogram, signaling intact upward momentum."
                         ],
                "risks":  [
-                             "Integration and margin execution risks from absorbing Personalis alongside new Ares Capital debt service.",
-                             "Equity dilution overhang from issuing ~$900M in Class A shares for the Personalis merger.",
-                             "Valuation compression if investors value TEM on diagnostics multiples rather than AI data-platform multiples.",
-                             "Reimbursement pressure and intense competition in oncology genomics and MRD testing from established diagnostics peers."
+                             "Integration complexity from absorbing Personalis labs, commercial teams, and overlapping oncology workflows.",
+                             "Higher interest burden and covenant obligations from the $500M Ares-led credit facility alongside ongoing GAAP losses.",
+                             "Share dilution from ~$900M in new Class A stock issued to Personalis shareholders plus stock-based compensation.",
+                             "Reimbursement, regulatory, or ASP pressure in genomic testing, and slower pharmaceutical R\u0026D spending on data licenses."
                          ],
-               "summary":  "Tempus AI (TEM) dropped 12.37% to $54.55 on December 10, 2026, triggered by Wells Fargo\u0027s Equal Weight initiation ($64 target) on December 9 and a broader tech sell-off. Technically, TEM is bearish after breaking below its 50-, 100-, and 200-day EMAs. Fundamentally, however, the long-term moat remains intact: Tempus closed its $1.5B Personalis MRD acquisition on December 1, launched its Arc oncology data platform on December 8, and delivered 23% YoY revenue growth ($411.5M) with $25.6M Adjusted EBITDA in Q3 2026.",
-               "technical":  "TEM\u0027s technical posture is bearish as of December 10, 2026. Shares plunged 12.37% to $54.55 (intraday low $54.18), slicing decisively below all three Exponential Moving Averages (EMA — trendlines that weight recent prices more heavily): EMA 50 ($65.56), EMA 100 ($64.60), and EMA 200 ($62.40). Although the EMAs remain stacked in bullish order from the prior rally, price sits 12.6% beneath the EMA 200, signaling a broken intermediate trend. Momentum is weak: MACD (12/26/9 — a trend-following momentum gauge) sits deeply negative at -2.68 versus its -2.78 signal line, with a tiny +0.10 histogram reflecting brief pre-drop stabilization. RSI 14 (a 0–100 momentum gauge; under 30 is oversold) fell to 36.72, nearing oversold territory. Within Bollinger Bands (20/2 — a volatility envelope around the 20-day average), price broke well below the $61.40 middle band toward lower-band support at $50.51, placing TEM in the lower third of its $40.77–$89.09 52-week range. Daily volume of 5.67M barely exceeded the 5.61M 20-day average, showing steady selling rather than capitulation. Key resistance sits at $61.40–$65.56; support lies at $50.51 and $40.77."
+               "summary":  "Tempus AI (TEM) enters year-end 2026 with its long-term data-library moat reinforced by two late-November/early-December milestones: a five-year, $200M AstraZeneca collaboration extension (2027–2031) and the completed ~$1.5B Personalis acquisition on Dec 1, adding minimal residual disease (MRD) testing. At $66.57 as of Dec 24, 2026, the stock trades constructively above its 50-, 100-, and 200-day exponential moving averages with improving momentum, though light holiday-eve volume invites caution. Key investor trade-offs center on balancing accelerating Data \u0026 Applications growth (33% YoY in Q3 2026) against added Ares debt, equity dilution, and ongoing GAAP operating losses.",
+               "technical":  "As of Dec 24, 2026, TEM closed at $66.57 (-0.91%), maintaining a constructive uptrend with 501 trading days of history. Price stands above all three exponential moving averages (EMAs—weighted averages that track trend direction), stacked in bullish order: EMA 50 at $64.90, EMA 100 at $64.36, and EMA 200 at $62.44. Momentum is positive but moderate: the MACD line (12/26/9—a trend-following momentum gauge) sits at 0.50 above its signal line at -0.94, yielding a +1.44 histogram, while RSI 14 (a 0–100 momentum gauge where under 30 is oversold and over 70 is overbought) reads 54.23, leaving room before stretched territory. On volatility and range, price rests in the upper half of its 20-day Bollinger Bands (lower $52.05, middle $61.91, upper $71.78) and about 53% up its 52-week range ($40.77–$89.09). Support clusters around $64.36–$64.90 and $62.44, with resistance near $71.78. However, Dec 24 volume of 1.58M shares was roughly one-third of the 20-day average (4.69M), so holiday-thin participation warrants confirmation on normal volume."
            },
     "th":  {
-               "caution":  "นักลงทุนควรติดตามความเสี่ยงด้านการควบรวมและงบดุลหลังปิดดีล Personalis เมื่อ 1 ธ.ค. 2026 ซึ่งเพิ่มทั้งหนี้สินจาก Ares Capital และการออกหุ้นใหม่มูลค่า $900M การที่ TEM หลุดต่ำกว่าเส้นค่าเฉลี่ยหลักทั้งหมดมาอยู่ที่ $54.55 ในวันที่ 10 ธ.ค. 2026 สะท้อนความผันผวนขาลงระยะสั้นที่ยังสูง นอกจากนี้ มุมมองระมัดระวังของ Wells Fargo ยังตอกย้ำความเสี่ยงที่ตลาดอาจประเมินมูลค่า TEM แบบธุรกิจแล็บตรวจโรคมากกว่าซอฟต์แวร์ AI",
+               "caution":  "การควบรวม Personalis ควบคู่กับการก่อหนี้เงินกู้ระยะยาวอัตราลอยตัว $385M (SOFR บวก 5.50%) เพิ่มความเสี่ยงด้านการบูรณาการและภาระดอกเบี้ยในปี 2027 ขณะเดียวกันผู้ถือหุ้นเดิมยังได้รับผลกระทบจากการออกหุ้นใหม่มูลค่าราว $900M ในด้านกำไรสุทธิทางบัญชี (GAAP) Tempus ยังขาดทุนจากการดำเนินงานราว $56.9M ในไตรมาส 3 ปี 2026 และมูลค่าหุ้นแถว 8x ยอดขายย้อนหลังเปิดช่องให้ผันผวนแรงได้หากปริมาณตรวจมะเร็ง การเบิกจ่าย หรือคำสั่งซื้อข้อมูลจากบริษัทยาชะลอตัว",
                "cons":  [
-                            "ราคาหุ้นร่วง 12.37% ปิดที่ $54.55 วันที่ 10 ธ.ค. 2026 หลุดต่ำกว่าเส้น EMA หลักทั้งสามเส้น",
-                            "Wells Fargo เริ่มวิเคราะห์ด้วยคำแนะนำ Equal Weight (เป้า $64) วันที่ 9 ธ.ค. 2026 กังวลมูลค่าหุ้นและการควบรวม Personalis",
-                            "ดีล Personalis เมื่อ 1 ธ.ค. 2026 มีการออกหุ้น Class A ใหม่ราว $900M และก่อหนี้เพิ่มกับ Ares Capital",
-                            "รายได้ราว 75% ยังมาจากธุรกิจตรวจพันธุกรรม ทำให้ตลาดอาจจำกัดการให้มูลค่าแบบซอฟต์แวร์ AI ในระยะสั้น"
+                            "ดีล Personalis มูลค่า ~$1.5B มาพร้อมการออกหุ้นใหม่ ~$900M (dilution) และเงินกู้ระยะยาวอัตราลอยตัวจาก Ares $385M ที่ SOFR บวก 5.50%",
+                            "งบ GAAP ยังขาดทุนจากการดำเนินงานราว $56.9M ในไตรมาส 3 ปี 2026 แม้ Adjusted EBITDA จะเป็นบวกแล้วก็ตาม",
+                            "รายได้ปี FY2025 ราว 75% ยังมาจากงานแล็บตรวจวินิจฉัยที่มีมาร์จินต่ำกว่าซอฟต์แวร์หรือการขายข้อมูล AI",
+                            "หุ้นมีความผันผวนสูง (high beta) ที่ราว 8x ยอดขายย้อนหลัง จึงเสี่ยงปรับฐานแรงเมื่อแรงขายกดดันกลุ่ม AI หรือเฮลท์แคร์เทค"
                         ],
-               "fundamental":  "Tempus AI อยู่ในชั้นแอปพลิเคชันด้านการแพทย์ของห่วงโซ่มูลค่า AI โดยเชื่อมโยงการตรวจพันธุกรรมปริมาณสูงเข้ากับคลังข้อมูลคลินิกและโมเลกุลขนาดใหญ่เพื่อขายสิทธิ์ให้บริษัทยา งบ Q3 2026 (ประกาศ 2 พ.ย. 2026) รายได้โต 23% YoY เป็น $411.5M แบ่งเป็น Diagnostics โต 20% ที่ $303.5M และ Data \u0026 Applications ที่มาร์จิ้นสูงกว่าโตถึง 33% เป็น $108.1M (คิดเป็น 26.3% ของรายได้รวม) โดยมี Adjusted EBITDA เป็นบวก $25.6M และปรับเพิ่มเป้ารายได้ทั้งปี 2026 เป็น $1.60B–$1.605B พร้อม Adjusted EBITDA ราว $65M ด้านกลยุทธ์ การปิดดีล Personalis มูลค่า ~$1.5B เมื่อ 1 ธ.ค. 2026 ช่วยเสริมเทคโนโลยีตรวจ MRD และแพลตฟอร์ม Arc ที่เปิดตัว 8 ธ.ค. ช่วยขยายฐานข้อมูลมะเร็งระยะยาว ทำให้ป้อมปราการด้านข้อมูลระยะยาวยังคงแข็งแกร่งแม้ราคาหุ้นจะร่วงแรง",
-               "headline":  "TEM ร่วง 12.4% จากความกังวลด้านมูลค่า แม้ปิดดีล Personalis และเปิดตัว Arc สำเร็จ",
+               "fundamental":  "Tempus AI ทำธุรกิจที่เชื่อมโยงการตรวจวินิจฉัยระดับจีโนมเข้ากับคลังข้อมูลทางคลินิกและโมเลกุลขนาดใหญ่ โดยใช้การตรวจผู้ป่วยจริงเพื่อขยายฐานข้อมูลสำหรับขายให้บริษัทยาและพัฒนาเครื่องมือ AI ในปี FY2025 รายได้รวมอยู่ที่ $1,271.8M แบ่งเป็น Diagnostics $955.4M (75%) และ Data \u0026 Applications $316.4M (25%) แนวโน้มยังเติบโตต่อเนื่องในไตรมาส 3 ปี 2026 (ประกาศ 2 พ.ย. 2026) ด้วยรายได้ $411.5M (+23% YoY) ปริมาณตรวจมะเร็งโต 32% ส่วน Data \u0026 Applications โต 33% แตะ $108.1M และ Adjusted EBITDA อยู่ที่ $25.6M พร้อมปรับเพิ่มคาดการณ์รายได้ปี FY2026 เป็น $1.60B–$1.605B ทั้งดีล AstraZeneca และ Personalis ช่วยเสริมคูเมืองด้านข้อมูลอย่างชัดเจน แม้การทำกำไรสุทธิ GAAP และภาระหนี้ยังต้องติดตามใกล้ชิด",
+               "headline":  "ดีล Personalis และต่อสัญญา AstraZeneca เสริมคูเมืองเหนือเส้น EMA สำคัญ",
                "news":  [
-                            "1 ธ.ค. 2026 Tempus AI ปิดดีลซื้อกิจการ Personalis มูลค่า ~$1.5B (เงินสด ~$600M ผ่านวงเงินกู้ Ares Capital และหุ้น Class A ~$900M) เพื่อผสานเทคโนโลยีตรวจติดตามมะเร็งระดับ MRD เข้ากับแพลตฟอร์มของบริษัท",
-                            "1 ธ.ค. 2026 Stifel ปรับเพิ่มคำแนะนำหุ้น TEM จาก Hold เป็น Buy ด้วยราคาเป้าหมาย $80 โดยมองว่าการย่อตัวก่อนหน้าเป็นจังหวะที่น่าสนใจรับการควบรวม Personalis",
-                            "8 ธ.ค. 2026 Tempus เปิดตัว Arc แพลตฟอร์มข้อมูลมะเร็งระยะยาวพร้อมระบบคาดการณ์ด้วย AI ที่ช่วยติดตามเส้นทางการรักษาผู้ป่วยได้แม้ไม่ได้ตรวจพันธุกรรมตั้งแต่ต้น",
-                            "9 ธ.ค. 2026 Wells Fargo เริ่มให้คำแนะนำ Equal Weight เป้า $64 จากความกังวลด้านการควบรวม Personalis และมูลค่าหุ้น ก่อนที่ TEM จะร่วง 12.37% ปิดที่ $54.55 ในวันที่ 10 ธ.ค. ท่ามกลางแรงขายหุ้นเทคทั้งตลาด"
+                            "วันที่ 1 ธ.ค. 2026 Tempus ปิดดีลซื้อกิจการ Personalis มูลค่าราว $1.5B (เงินสด ~$600M และหุ้น Class A ~$900M) เพิ่มเทคโนโลยีตรวจจับมะเร็งตกค้าง (MRD) NeXT Personal เข้าสู่แพลตฟอร์ม",
+                            "วันที่ 25 พ.ย. 2026 Tempus ลงนามวงเงินสินเชื่อที่มีหลักประกัน $500M ระยะ 5 ปี นำโดย Ares Capital (เงินกู้ระยะยาว $385M ที่ SOFR + 5.50% และวงเงินหมุนเวียน $115M ที่ SOFR + 3.75%) เพื่อช่วยสนับสนุนเงินสดสำหรับดีล Personalis",
+                            "ในเดือน พ.ย. 2026 Tempus และ AstraZeneca ประกาศต่ออายุความร่วมมือด้านมะเร็งวิทยา 5 ปี (1 ม.ค. 2027–31 ธ.ค. 2031) มูลค่า $200M (เป้าหมาย $40M/ปี ขั้นต่ำ $32M/ปี) พร้อมขยายสิทธิ์ใช้แพลตฟอร์ม Lens",
+                            "หลังงบไตรมาส 3 ปี 2026 (2 พ.ย.) ที่รายได้ $411.5M (+23% YoY) และ Adjusted EBITDA $25.6M บริษัทปรับเพิ่มคาดการณ์รายได้ FY2026 เป็น $1.60B–$1.605B โดยก่อนหน้านี้ยังได้รับการรับรอง FDA 510(k) สำหรับ ECG-PH (ส.ค. 2026) และ ECG-MR (ก.ย. 2026)"
                         ],
-               "opportunity":  "การร่วงลงมาที่ $54.55 ในวันที่ 10 ธ.ค. 2026 ทำให้ TEM ปรับฐานลงมา 38.8% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $89.09 ทั้งที่พื้นฐานธุรกิจยังเร่งตัว การผสานเทคโนโลยี MRD ของ Personalis เข้ากับแพลตฟอร์มข้อมูล Arc ช่วยขยายความได้เปรียบด้านข้อมูลสำหรับงานวิจัยยาด้วย AI หากงบ Q4 2026 (คาดปลาย ก.พ. 2027) ยืนยันการควบรวมที่ราบรื่น การเติบโตของ Data \u0026 Applications เกิน 30% และ Adjusted EBITDA ที่เพิ่มขึ้น ความเชื่อมั่นต่อธุรกิจข้อมูลมีโอกาสฟื้นตัว",
-               "opportunityCheck":  "คะแนนโอกาส AI บนหน้าเว็บโดยรวมสมเหตุสมผล แต่คะแนนด้านตำแหน่งทางการตลาดดูต่ำไปเล็กน้อยหลังความคืบหน้าในเดือน ธ.ค. 2026 การปิดดีล Personalis มูลค่า $1.5B เมื่อ 1 ธ.ค. ช่วยยึดช่องทางตรวจ MRD ชั้นนำ ขณะที่การเปิดตัว Arc เมื่อ 8 ธ.ค. ขยายความได้เปรียบด้านข้อมูลมะเร็งระยะยาวสำหรับบริษัทยา จึงควรปรับเพิ่มคะแนนส่วนตำแหน่งตลาด ส่วนคะแนนสัดส่วนรายได้ AI อาจสูงไปเล็กน้อยเพราะรายได้ราว 75% ยังมาจากธุรกิจตรวจพันธุกรรม และ Personalis จะเพิ่มสัดส่วนงานตรวจในระยะสั้น",
+               "opportunity":  "การได้เทคโนโลยีตรวจ MRD จาก Personalis ช่วยให้ Tempus ติดตามผู้ป่วยมะเร็งได้ต่อเนื่องระยะยาว เพิ่มทั้งรายได้ต่อผู้ป่วยและความลึกของคลังข้อมูลสำหรับฝึก AI เมื่อผนวกกับสัญญา $200M จาก AstraZeneca ยาวถึงปี 2031 เครื่องมือ AI หัวใจที่ผ่าน FDA เพิ่มเติม และการอนุมัติ xT CDx แบบ tumor-only ซึ่งหนุนโอกาสปรับราคาขายปี 2027 บริษัทจึงมีหลายแรงส่งในการขยับสัดส่วนรายได้ไปสู่บริการข้อมูลและ AI ที่มีมาร์จินสูงขึ้น",
+               "opportunityCheck":  "โครงสร้างคะแนนโอกาส AI บนหน้าเว็บโดยรวมดูสมเหตุสมผล แต่คะแนนด้านอำนาจต่อรอง/คอขวดและตำแหน่งทางการแข่งขันดูอนุรักษ์นิยมไปเล็กน้อยหลังเหตุการณ์ปลายปี 2026 การต่อสัญญา 5 ปีมูลค่า $200M กับ AstraZeneca และการรวมแพลตฟอร์ม MRD ของ Personalis ช่วยเพิ่มความแข็งแกร่งให้คลังข้อมูลหลายมิติซึ่งคู่แข่งแล็บทั่วไปลอกเลียนแบบได้ยาก จึงมีเหตุผลให้พิจารณาขยับสองด้านนี้ขึ้นได้เมื่อเห็นผลควบรวมจริง ส่วนการรับรู้รายได้จาก AI ยังควรประเมินอย่างพอประมาณเพราะงานตรวจแล็บยังเป็นราวสามในสี่ของยอดขาย และความสามารถต่อยอด (optionality) ยังสูงจาก AI ด้านหัวใจที่ผ่าน FDA",
                "pros":  [
-                            "งบ Q3 2026 รายได้โต 23% YoY เป็น $411.5M โดย Data \u0026 Applications โต 33% เป็น $108.1M และทำ Adjusted EBITDA $25.6M",
-                            "ปิดดีลซื้อ Personalis มูลค่า ~$1.5B เมื่อ 1 ธ.ค. 2026 เสริมแกร่งเทคโนโลยีตรวจติดตามมะเร็งแบบ MRD",
-                            "เปิดตัวแพลตฟอร์มข้อมูลมะเร็งระยะยาว Arc เมื่อ 8 ธ.ค. 2026 ขยายโอกาสขายข้อมูล AI ให้บริษัทยา",
-                            "ผู้บริหารปรับเพิ่มเป้ารายได้ทั้งปี 2026 เป็น $1.60B–$1.605B เมื่อวันที่ 2 พ.ย. 2026"
+                            "ปิดดีลซื้อ Personalis มูลค่า ~$1.5B วันที่ 1 ธ.ค. 2026 เพิ่มการตรวจมะเร็งตกค้าง (MRD) NeXT Personal เข้าพอร์ตมะเร็งวิทยา",
+                            "ต่อสัญญาความร่วมมือกับ AstraZeneca 5 ปี (2027–2031) มูลค่า $200M เพิ่มความชัดเจนของรายได้ข้อมูลระยะยาว",
+                            "รายได้ไตรมาส 3 ปี 2026 แตะ $411.5M (+23% YoY) โดย Data \u0026 Applications โต 33% หนุนเป้า FY2026 ที่ $1.60B–$1.605B",
+                            "ราคายืนเหนือเส้น EMA ทั้งสามเส้นพร้อม MACD histogram เป็นบวก สะท้อนโมเมนตัมขาขึ้นที่ยังแข็งแรง"
                         ],
                "risks":  [
-                             "ความเสี่ยงจากการควบรวมกิจการ Personalis การบริหารอัตรากำไร และภาระดอกเบี้ยจากวงเงินกู้ Ares Capital",
-                             "แรงกดดันจากการเจือจางผู้ถือหุ้น (Dilution) หลังออกหุ้น Class A ใหม่มูลค่าราว $900M ในดีล Personalis",
-                             "ความเสี่ยงด้านการลดระดับมูลค่าหุ้น (Multiple Compression) หากตลาดประเมิน TEM เป็นหุ้นแล็บตรวจโรคมากกว่าแพลตฟอร์ม AI",
-                             "แรงกดดันด้านการเบิกจ่ายค่ารักษาและการแข่งขันที่รุนแรงในตลาดตรวจพันธุกรรมมะเร็งและ MRD จากคู่แข่งรายใหญ่"
+                             "ความซับซ้อนในการรวมห้องแล็บ ทีมขาย และกระบวนการทำงานของ Personalis เข้ากับ Tempus",
+                             "ภาระดอกเบี้ยและเงื่อนไขสัญญาหนี้จากวงเงิน $500M ของ Ares ขณะที่งบ GAAP ยังขาดทุน",
+                             "การเจือจางสัดส่วนผู้ถือหุ้นจากการออกหุ้น Class A ราว $900M ให้ผู้ถือหุ้น Personalis และค่าตอบแทนอิงหุ้น",
+                             "ความเสี่ยงด้านอัตราเบิกจ่ายหรือกฎระเบียบการตรวจจีโนม และการชะลอตัวของงบวิจัยข้อมูลจากบริษัทยา"
                          ],
-               "summary":  "Tempus AI (TEM) ร่วงแรง 12.37% ปิดที่ $54.55 เมื่อ 10 ธ.ค. 2026 หลัง Wells Fargo เริ่มวิเคราะห์ด้วยคำแนะนำ Equal Weight (เป้า $64) เมื่อ 9 ธ.ค. ประกอบกับแรงขายหุ้นเทคทั้งตลาด ภาพเทคนิคเข้าสู่ขาลงหลังราคาหลุดเส้น EMA 50, 100 และ 200 วัน อย่างไรก็ตาม ป้อมปราการธุรกิจระยะยาวยังแข็งแกร่ง บริษัทปิดดีลซื้อ Personalis มูลค่า $1.5B เมื่อ 1 ธ.ค. เปิดตัวแพลตฟอร์ม Arc เมื่อ 8 ธ.ค. และทำรายได้ Q3 2026 โต 23% YoY ที่ $411.5M พร้อม Adjusted EBITDA เป็นบวก $25.6M",
-               "technical":  "ภาพเทคนิคของ TEM ณ วันที่ 10 ธ.ค. 2026 อยู่ในภาวะขาลง (Bearish) ราคาหุ้นดิ่ง 12.37% ปิดที่ $54.55 (จุดต่ำสุดระหว่างวัน $54.18) หลุดต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA — เส้นแนวโน้มที่ให้น้ำหนักราคาล่าสุดมากกว่า) ทั้งสามเส้น ได้แก่ EMA 50 ($65.56), EMA 100 ($64.60) และ EMA 200 ($62.40) แม้ลำดับเส้น EMA จะยังเรียงตัวเป็นขาขึ้นจากรอบก่อน แต่ราคาที่ต่ำกว่า EMA 200 ถึง 12.6% ชี้ว่าแนวโน้มระยะกลางเสียทรง โมเมนตัมอ่อนแรงโดย MACD (12/26/9 — เครื่องมือวัดแนวโน้มและแรงส่ง) ติดลบอยู่ที่ -2.68 เทียบเส้นสัญญาณ -2.78 และฮิสโตแกรม +0.10 สะท้อนว่าแรงขายเพิ่งเริ่มเร่งตัวใหม่หลังพยายามทรงตัว ส่วน RSI 14 (มาตรวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป) ลดลงมาที่ 36.72 ใกล้เขต Oversold ด้าน Bollinger Bands (20/2 — กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาหลุดเส้นกลาง $61.40 ลงมาใกล้กรอบล่าง $50.51 และอยู่ในโซนล่างของกรอบรอบ 52 สัปดาห์ ($40.77–$89.09) ปริมาณซื้อขาย 5.67 ล้านหุ้นใกล้เคียงค่าเฉลี่ย 20 วันที่ 5.61 ล้านหุ้น ยังไม่พบแรงเทขายแบบล้างพอร์ต แนวต้านอยู่ที่ $61.40–$65.56 ส่วนแนวรับอยู่ที่ $50.51 และ $40.77"
+               "summary":  "Tempus AI (TEM) ปิดท้ายปี 2026 ด้วยคูเมืองด้านคลังข้อมูลที่แข็งแรงขึ้นจากสองข่าวใหญ่ช่วงปลาย พ.ย.–ต้น ธ.ค.: การต่อสัญญาร่วมมือกับ AstraZeneca 5 ปีมูลค่า $200M (2027–2031) และการปิดดีลซื้อกิจการ Personalis มูลค่า ~$1.5B เมื่อ 1 ธ.ค. เพื่อเสริมการตรวจมะเร็งตกค้าง (MRD) ณ วันที่ 24 ธ.ค. 2026 ราคา $66.57 ยืนเหนือเส้น EMA 50, 100 และ 200 วันอย่างมีระเบียบพร้อมโมเมนตัมที่ฟื้นตัว แม้วอลุ่มช่วงก่อนคริสต์มาสจะเบาบาง ประเด็นหลักที่นักลงทุนต้องชั่งน้ำหนักคือการเติบโตแรงของกลุ่ม Data \u0026 Applications (+33% YoY ในไตรมาส 3) เทียบกับหนี้ Ares การออกหุ้นเพิ่ม และผลขาดทุนทางบัญชี GAAP",
+               "technical":  "ณ วันที่ 24 ธ.ค. 2026 ราคาปิดของ TEM อยู่ที่ $66.57 (-0.91%) จากประวัติการซื้อขาย 501 วันทำการ โดยยังอยู่ในแนวโน้มขาขึ้นที่แข็งแรงเพราะราคายืนเหนือเส้น EMA (ค่าเฉลี่ยเคลื่อนที่ถ่วงน้ำหนักเพื่อดูแนวโน้ม) ทั้งสามเส้นซึ่งเรียงตัวเป็นบวก: EMA 50 ที่ $64.90, EMA 100 ที่ $64.36 และ EMA 200 ที่ $62.44 ด้านโมเมนตัม เส้น MACD (12/26/9—ตัวชี้วัดแนวโน้มและแรงส่ง) อยู่ที่ 0.50 เหนือเส้น signal ที่ -0.94 ให้ค่า histogram +1.44 ขณะที่ RSI 14 (มาตรวัดแรงส่ง 0–100 ต่ำกว่า 30 คือขายมากเกินไป สูงกว่า 70 คือซื้อมากเกินไป) อยู่ที่ 54.23 อยู่ในโซนกลางค่อนบวกและยังมีพื้นที่ขยับขึ้นได้ ราคาอยู่ครึ่งบนของ Bollinger Bands 20 วัน (ล่าง $52.05 กลาง $61.91 บน $71.78) และอยู่ราว 53% ของกรอบ 52 สัปดาห์ ($40.77–$89.09) แนวรับสำคัญอยู่แถว $64.36–$64.90 และ $62.44 ส่วนแนวต้านอยู่ใกล้ $71.78 อย่างไรก็ตาม ปริมาณซื้อขายวันที่ 24 ธ.ค. อยู่ที่ 1.58M หุ้น หรือราวหนึ่งในสามของค่าเฉลี่ย 20 วัน (4.69M หุ้น) จึงยังควรรอดูการยืนยันบนวอลุ่มปกติ"
            },
     "sources":  [
                     {
                         "date":  "2026-12-01",
                         "publisher":  "Business Wire",
                         "title":  "Tempus Completes Acquisition of Personalis",
-                        "url":  "https://www.businesswire.com/news/home/20261130635293/en/Tempus-Completes-Acquisition-of-Personalis"
+                        "url":  "https://www.businesswire.com"
                     },
                     {
-                        "date":  "2026-12-08",
-                        "publisher":  "Tempus AI",
-                        "title":  "Tempus Launches Comprehensive Oncology Data Offering with AI Predictions to Enhance Drug Development Decisions",
-                        "url":  "https://www.tempus.com/news/tempus-launches-comprehensive-oncology-data-offering-with-ai-predictions-to-enhance-drug-development-decisions/"
-                    },
-                    {
-                        "date":  "2026-12-09",
-                        "publisher":  "Investing.com",
-                        "title":  "Tempus AI stock gets Equal Weight rating, $64 target from Wells Fargo",
-                        "url":  "https://www.investing.com/news/analyst-ratings/tempus-ai-stock-gets-equal-weight-rating-64-target-from-wells-fargo-3940176"
-                    },
-                    {
-                        "date":  "2026-12-01",
-                        "publisher":  "Investing.com",
-                        "title":  "Stifel upgrades Tempus AI stock to Buy on sell-off entry point, sets $80 target",
-                        "url":  "https://www.investing.com/news/analyst-ratings/stifel-upgrades-tempus-ai-stock-to-buy-on-selloff-entry-point-sets-80-target-3934329"
+                        "date":  "2026-11-25",
+                        "publisher":  "U.S. Securities and Exchange Commission",
+                        "title":  "Tempus AI Form 8-K: $500M Ares Senior Secured Credit Agreement \u0026 FY2025 Form 10-K",
+                        "url":  "https://www.sec.gov"
                     },
                     {
                         "date":  "2026-11-02",
                         "publisher":  "Tempus AI Investor Relations",
-                        "title":  "Tempus Reports Third Quarter 2026 Results",
-                        "url":  "https://investors.tempus.com/news/news-details/2026/Tempus-Reports-Third-Quarter-2026-Results/default.aspx"
+                        "title":  "Tempus Reports Third Quarter 2026 Financial Results and Raises FY2026 Guidance",
+                        "url":  "https://investors.tempus.com"
                     },
                     {
-                        "date":  "2026-02-24",
-                        "publisher":  "Tempus AI Investor Relations",
-                        "title":  "Tempus Reports Fourth Quarter and Full Year 2025 Results",
-                        "url":  "https://investors.tempus.com/news/news-details/2026/Tempus-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx"
+                        "date":  "2026-11-01",
+                        "publisher":  "Tempus AI Newsroom",
+                        "title":  "Tempus and AstraZeneca Announce Five-Year Extension of Oncology Collaboration (2027–2031) \u0026 FDA ECG-AI Clearances",
+                        "url":  "https://www.tempus.com"
                     }
                 ],
     "revenueMix":  {
@@ -754,17 +744,17 @@
                        "segments":  [
                                         {
                                             "ai":  "partly",
-                                            "name":  "Diagnostics (Genomic Testing)",
-                                            "name_th":  "ธุรกิจตรวจวินิจฉัยพันธุกรรม (Diagnostics)",
+                                            "name":  "Diagnostics (genomic \u0026 hereditary testing)",
+                                            "name_th":  "การตรวจวินิจฉัยและจีโนมิกส์ (Oncology และ Hereditary)",
                                             "pct":  75
                                         },
                                         {
                                             "ai":  "ai",
-                                            "name":  "Data \u0026 Applications (Insights, Trials \u0026 AI)",
-                                            "name_th":  "บริการข้อมูลและแอปพลิเคชัน AI (Data \u0026 Applications)",
+                                            "name":  "Data \u0026 Applications (data licensing \u0026 AI tools)",
+                                            "name_th":  "ข้อมูลและแอปพลิเคชัน AI (Insights และ Trials)",
                                             "pct":  25
                                         }
                                     ],
-                       "source":  "https://investors.tempus.com/news/news-details/2026/Tempus-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx"
+                       "source":  "https://www.sec.gov"
                    }
 }

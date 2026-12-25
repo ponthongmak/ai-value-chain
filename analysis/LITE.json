@@ -2,85 +2,47 @@
     "ticker":  "LITE",
     "name":  "Lumentum",
     "symbol":  "NASDAQ:LITE",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:45:17Z",
+    "generatedAt":  "2026-12-25T15:25:22Z",
     "costUsd":  null,
-    "stance":  "bearish",
+    "durationSec":  91,
+    "tokens":  null,
+    "stance":  "neutral",
     "thesis":  "watch",
     "indicators":  {
                        "symbol":  "NASDAQ:LITE",
                        "yahoo":  "LITE",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:42:28Z",
-                       "price":  552.6,
-                       "open":  577,
-                       "high":  598.84,
-                       "low":  552,
-                       "volume":  3576000,
-                       "avgVolume20":  4324450,
-                       "changePct":  -5.15,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:23:55Z",
+                       "price":  632.33,
+                       "open":  636,
+                       "high":  646.01,
+                       "low":  628.6,
+                       "volume":  1679500,
+                       "avgVolume20":  3733660,
+                       "changePct":  -1.81,
                        "historyDays":  501,
-                       "ema50":  674.08,
-                       "ema100":  740.78,
-                       "ema200":  716.61,
+                       "ema50":  662.2,
+                       "ema100":  721.93,
+                       "ema200":  708.8,
                        "bb":  {
-                                  "upper":  635.86,
-                                  "middle":  552.52,
-                                  "lower":  469.18
+                                  "upper":  701.21,
+                                  "middle":  601.12,
+                                  "lower":  501.03
                               },
                        "macd":  {
-                                    "macd":  -36.01,
-                                    "signal":  -51.08,
-                                    "hist":  15.07
+                                    "macd":  7.2,
+                                    "signal":  -5.86,
+                                    "hist":  13.06
                                 },
-                       "rsi14":  44.19,
+                       "rsi14":  51.31,
                        "high52w":  1143,
-                       "low52w":  309.07,
+                       "low52w":  317.44,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         827.92
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         842.53
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         861.97
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         816.98
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         851.4
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         858.06
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         801.16
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         728.32
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         731.25
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         698.91
-                                     ],
                                      [
                                          "2026-07-08",
                                          707.1
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          552.6
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         574.78
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         575.05
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         585.28
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         630.44
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         699.42
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         691.19
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         688.78
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         632.87
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         643.99
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         632.33
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          869.28,
-                                          868.23,
-                                          867.99,
-                                          865.99,
-                                          865.42,
-                                          865.13,
-                                          862.62,
-                                          857.35,
-                                          852.41,
-                                          846.39,
                                           840.93,
                                           838.76,
                                           837.32,
@@ -642,117 +634,137 @@
                                           688.11,
                                           682.98,
                                           679.04,
-                                          674.08
+                                          674.08,
+                                          670.19,
+                                          666.46,
+                                          663.27,
+                                          661.99,
+                                          663.45,
+                                          664.54,
+                                          665.49,
+                                          664.21,
+                                          663.42,
+                                          662.2
                                       ]
                    },
     "en":  {
-               "caution":  "The fixed 4.5-to-1 all-stock ratio means LITE now moves largely with Marvell\u0027s share price rather than its own earnings beats. A long 12–18 month closing window extending into H1 2028 exposes holders to antitrust scrutiny—especially in China, where both firms supply optical module makers—alongside Marvell dilution concerns, broader AI CapEx volatility, and potential deal-break swings if regulators block or delay the combination.",
+               "caution":  "Because the proposed Marvell merger is an all-stock swap at 4.5 shares per LITE share, Lumentum no longer trades purely on its own earnings. A prolonged FTC Second Request, potential China SAMR delays amid U.S.–China chip export legislation, or Chinese export controls on indium phosphide substrates could widen the merger discount or derail the deal. Meanwhile, share price sits below all three key EMAs, so downward swings in Marvell stock would drag LITE lower too.",
                "cons":  [
-                            "LITE trades as a proxy for Marvell\u0027s falling stock under the fixed 4.5-share exchange ratio, dragging it 51.7% below its 52-week high.",
-                            "The $115 billion merger faces a lengthy 12–18 month review into H1 2028 with significant China antitrust risk across optical supply chains.",
-                            "Shareholders face loss of pure-play laser-chip exposure, converting into roughly 33% pro forma ownership of a larger combined company.",
-                            "Technical structure is firmly bearish, with price ($552.60) well below the EMA 50 ($674.08), EMA 200 ($716.61), and EMA 100 ($740.78)."
+                            "Pending $115B all-stock Marvell merger faces a Dec 21, 2026 FTC Second Request and tough China SAMR review.",
+                            "Share price at $632.33 trades below the 50-, 100-, and 200-day EMAs, 44.7% off its 52-week high.",
+                            "All-stock 4.5x ratio ties LITE closely to Marvell swings, with a ~13% discount reflecting deal-close uncertainty into late 2027 or 2028.",
+                            "U.S.–China chip export friction and indium phosphide substrate controls create regulatory and supply-chain risk.",
+                            "Wall Street trimmed targets in Nov–Dec 2026 (e.g., B. Riley to $659 on Dec 23), alongside shareholder fiduciary investigations."
                         ],
-               "fundamental":  "Operationally, Lumentum\u0027s AI laser-chip moat is stronger than ever. After reorganizing into a single enterprise in FY2026, total revenue climbed 83.2% to $3,014.0 million—split 66.5% Components ($2,005.6 million) and 33.5% Systems ($1,008.4 million). Momentum accelerated in Q1 FY2027 (ended September 26, 2026): revenue hit $1,262.6 million (+136.5% YoY) with Systems rising to 40.3% ($508.4 million) as cloud transceivers and optical circuit switches (over $108 million) scaled rapidly. Non-GAAP gross margin reached 53.2%, and Q2 FY2027 guidance calls for $1.575–$1.625 billion in revenue and 45%–46% non-GAAP operating margin. However, Marvell\u0027s pending all-stock buyout (filed on Form S-4 on December 1, 2026) puts the long-term thesis on watch, converting pure-play optics ownership into a 33% pro forma stake in a broader silicon-and-optics company.",
-               "headline":  "Record AI optics growth overshadowed by Marvell all-stock merger drag",
+               "fundamental":  "Lumentum\u0027s operating momentum has accelerated sharply: FY2026 (ended June 27, 2026) revenue grew 83.2% to $3.014 billion, while Q1 FY2027 (ended Sept 26, 2026) surged 136.5% year-over-year to $1.26 billion with a 53.2% non-GAAP gross margin and 42.3% non-GAAP operating margin. Q2 FY2027 guidance calls for $1.575–$1.625 billion in revenue and $5.90–$6.20 non-GAAP EPS. In FY2026, Lumentum dropped its old Cloud \u0026 Networking and Industrial Tech segments, reporting solely Components ($2.01B, 66.5%) and Systems ($1.01B, 33.5%). Breakthrough optical circuit switch revenue (over $108 million in Q1) and \u003e$5 billion in NPO/CPO commitments reinforce its laser-chip moat, though the pending all-stock Marvell acquisition makes long-term ownership hinge on merger approval and combined execution.",
+               "headline":  "Explosive AI optics growth meets Marvell merger regulatory overhang",
                "news":  [
-                            "On December 9, 2026, Marvell CEO Matt Murphy and Lumentum CEO Michael Hurlston jointly defended their $115 billion all-stock merger at the Barclays Global Technology Conference, citing $11 billion in projected revenue synergies and heavy customer demand for optical circuit switches.",
-                            "On December 1, 2026, Marvell filed its Form S-4 registration statement (File No. 333-300349) with the SEC for the two-step acquisition of Lumentum at a fixed exchange ratio of 4.500 Marvell shares per LITE share, targeting a close in late 2027 to H1 2028.",
-                            "On December 10, 2026, LITE fell 5.15% to $552.60 alongside Marvell\u0027s 4.34% drop to $147.20, leaving LITE at a ~16.6% discount to the $662.40 implied deal value as investors priced in regulatory risk and AI sector volatility.",
-                            "Earlier on November 2, 2026, Lumentum posted record Q1 FY2027 revenue of $1.26 billion (+136.5% YoY), guided Q2 FY2027 revenue to $1.575–$1.625 billion, and announced a second major NPO/CPO customer win backed by over $5 billion in purchase commitments."
+                            "On Dec 21, 2026, the U.S. FTC issued a Second Request for information on Marvell\u0027s pending $115 billion all-stock acquisition of Lumentum (4.5 MRVL shares per LITE share), extending the antitrust review timeline.",
+                            "Investor focus in December 2026 centered on China\u0027s SAMR antitrust clearance and fresh U.S. chip export legislation, contributing to a roughly 13% merger spread versus MRVL\u0027s $160.61 close on Dec 24; Lumentum\u0027s shareholder vote is set for Feb 9, 2027.",
+                            "On Dec 23, 2026, B. Riley Securities kept a Hold rating and cut its target from $770 to $659; earlier in Nov–Dec, Bernstein ($700), UBS ($686), and TD Cowen ($685) also adjusted targets amid sector repricing and shareholder law-firm inquiries into the merger.",
+                            "For context from Nov 2, 2026, Lumentum posted Q1 FY2027 revenue of $1.26 billion (+136.5% YoY), guided Q2 to $1.575–$1.625 billion, surpassed $108 million in optical circuit switch revenue, and secured a second major NPO/CPO win pushing commitments past $5 billion."
                         ],
-               "opportunity":  "Despite the steep share-price pullback, Lumentum\u0027s underlying AI optics franchise is compounding rapidly, backed by Q2 FY2027 revenue guidance near $1.6 billion, over $5 billion in new co-packaged optics purchase commitments, and surging optical circuit switch demand. At $552.60 versus the $662.40 implied value of 4.5 Marvell shares on December 10, 2026, the wide ~16.6% merger discount could narrow if regulatory milestones clear and Marvell stabilizes.",
-               "opportunityCheck":  "The page\u0027s sub-scores understate Lumentum\u0027s current AI momentum. I would raise AI revenue exposure and bottleneck pricing power: FY2026 revenue jumped 83.2% to $3.01 billion, Q1 FY2027 surged 136.5% to $1.26 billion, and non-GAAP gross margin hit 53.2% with demand outstripping capacity. Operational optionality also strengthened as optical circuit switches exceeded $108 million in Q1 FY2027 and a second co-packaged optics customer committed over $5 billion, though the pending all-stock Marvell merger caps standalone upside.",
+               "opportunity":  "If the merger clears regulatory hurdles, Lumentum holders gain a roughly 33% stake in a combined electrical-and-optical AI connectivity leader targeting a $550 billion market, with over $1 billion in expected annual cost synergies and an immediate ~13% spread to implied deal value ($722.75 based on MRVL\u0027s $160.61 close on Dec 24). Even standalone, Q2 FY2027 revenue guidance of $1.575–$1.625 billion, booming OCS adoption, and a $3.2 billion reverse break fee offer meaningful fundamental cushioning.",
+               "opportunityCheck":  "Several AI-opportunity sub-scores look slightly conservative after Q1 FY2027 results. I would raise **AI revenue exposure**, since the page\u0027s old FY2025 60% estimate is outdated after FY2026 revenue jumped 83% to $3.014 billion and Q1 FY2027 climbed 136.5% YoY on AI optics. I would also lift **market position** and **bottleneck \u0026 pricing power**, as 53.2% non-GAAP gross margin, \u003e$108 million quarterly OCS sales, \u003e$5 billion in NPO/CPO commitments, and Marvell\u0027s $115 billion bid validate scarce laser-chip leadership. That said, regulatory risk on the deal warrants keeping the moat thesis on watch.",
                "pros":  [
-                            "Q1 FY2027 revenue surged 136.5% YoY to $1.26 billion, with Q2 FY2027 guided higher to $1.575–$1.625 billion and 45%–46% non-GAAP operating margin.",
-                            "Optical circuit switches (OCS) surpassed $108 million in Q1 FY2027, and a second NPO/CPO customer win brought over $5 billion in purchase commitments.",
-                            "Non-GAAP gross margin expanded to 53.2% in Q1 FY2027, confirming tight supply and strong pricing power in AI laser chips.",
-                            "At $552.60 on December 10, 2026, LITE trades at a ~16.6% discount to the $662.40 implied value of 4.5 Marvell shares ($147.20)."
+                            "Q1 FY2027 revenue jumped 136.5% YoY to $1.26B, with Q2 guidance raised to $1.575–$1.625B and 45–46% non-GAAP operating margin.",
+                            "Optical circuit switch revenue topped $108M in Q1 FY2027, turning a second major AI product line into a scale driver.",
+                            "A second major NPO/CPO design win lifted multi-year purchase commitments past $5 billion, locking in laser-chip demand.",
+                            "Marvell\u0027s 4.5-share offer implies $722.75 at MRVL\u0027s $160.61 Dec 24 close, plus a $3.2B reverse termination fee protects downside.",
+                            "Non-GAAP gross margin reached 53.2% in Q1 FY2027, proving strong pricing power amid tight optical supply."
                         ],
                "risks":  [
-                             "Antitrust rejection or prolonged delays in China or the U.S. given overlapping optical supply-chain ties with Marvell.",
-                             "Continued weakness in Marvell\u0027s stock price directly eroding the value of the fixed 4.5-share all-stock consideration.",
-                             "Potential moderation in hyperscaler AI data-center CapEx in 2027–2028 after rapid optical buildouts.",
-                             "Execution and customer-concentration risks while scaling manufacturing capacity for laser chips, transceivers, and OCS."
+                             "Antitrust blocks or lengthy delays from the U.S. FTC Second Request (Dec 21, 2026) or China\u0027s SAMR.",
+                             "Share-price correlation with Marvell (MRVL) under the fixed 4.5x all-stock exchange ratio.",
+                             "Chinese export restrictions on indium phosphide (InP) substrates and escalating U.S. chip export legislation.",
+                             "Cyclical pullback in hyperscaler AI capital spending or delays in NPO/CPO deployment ramps."
                          ],
-               "summary":  "Lumentum (LITE) closed at $552.60 on December 10, 2026, down 51.7% from its $1,143.00 52-week high despite explosive AI demand. On November 2, 2026, Q1 FY2027 revenue surged 136.5% year-over-year to $1.26 billion alongside a $115 billion all-stock acquisition agreement by Marvell Technology (4.5 MRVL shares per LITE). Because of that fixed ratio, LITE now tracks Marvell\u0027s sell-off and trades at a ~16.6% discount to the $662.40 implied deal value ($147.20 MRVL close), reflecting regulatory hurdles and a 2028 closing timeline.",
-               "technical":  "LITE\u0027s chart is decisively bearish. At $552.60 on December 10, 2026, price sits well below its three exponential moving averages (EMAs, which track average price trends): EMA 50 ($674.08), EMA 200 ($716.61), and EMA 100 ($740.78), with EMA 50 already below EMA 200 and EMA 100 in a bearish alignment. Momentum shows early stabilization within a downtrend: MACD (12/26/9, a trend-momentum gauge) remains deeply negative at -36.01, yet sits above its -51.08 signal line with a positive +15.07 histogram. RSI 14 (a 0–100 momentum gauge; under 30 is oversold) reads 44.19, neutral-bearish and not oversold. Price rests on the Bollinger Bands (20/2, a volatility envelope) middle line ($552.52) and in the bottom third of its $309.07–$1,143.00 52-week range. December 10\u0027s 5.15% drop occurred on 3.58 million shares, 17.3% below the 20-day average (4.32 million), signaling no panic capitulation. Support sits near $552.50 and $469.18 (lower band); resistance stands at $635.86 (upper band) and $674.08."
+               "summary":  "Lumentum (LITE) closed at $632.33 on Dec 24, 2026, down 1.81% on light volume and 44.7% below its $1,143 52-week high. Business fundamentals are booming: Q1 FY2027 revenue surged 136.5% YoY to $1.26 billion, driven by laser chips, optical circuit switches (\u003e $108 million), and \u003e$5 billion in NPO/CPO commitments. However, the stock now trades largely on regulatory risk surrounding Marvell\u0027s $115 billion all-stock takeover (4.5 MRVL shares per LITE), after the U.S. FTC issued a Second Request on Dec 21, 2026 and China SAMR approval looms.",
+               "technical":  "Trend structure remains cautious. At $632.33, LITE sits below all three exponential moving averages (EMAs, trend averages that weight recent prices more heavily): EMA 50 at $662.20, EMA 200 at $708.80, and EMA 100 at $721.93. The EMA 50 trading below the EMA 200 signals a bearish medium-term shift after the autumn pullback, though EMA 100 remains slightly above EMA 200. Near-term momentum shows early stabilization: MACD (12/26/9, a trend-momentum gauge) stands at 7.2 above its -5.86 signal line, producing a positive +13.06 histogram, while RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 is overbought) is neutral at 51.31. Volatility bands (Bollinger Bands 20/2, tracking typical 20-day price ranges) span $501.03 to $701.21, placing price just above the $601.12 middle band—near-term support sits around $601, with resistance at $662 and $701. Across the 52-week range ($317.44–$1,143.00), LITE sits about 38% off the low. Volume of 1.68 million shares was 45% of the 20-day average (3.73 million), offering weak conviction during the holiday session."
            },
     "th":  {
-               "caution":  "อัตราแลกหุ้นแบบคงที่ 4.5 ต่อ 1 ทำให้ราคา LITE เคลื่อนไหวตามหุ้น Marvell มากกว่าผลประกอบการที่เติบโตแรงของตัวเอง นอกจากนี้ ระยะเวลารอปิดดีลที่ยาวถึง 12–18 เดือน (ถึงครึ่งแรกปี 2028) ยังเปิดความเสี่ยงด้านการตรวจสอบผูกขาด โดยเฉพาะในจีนที่ทั้งสองบริษัทเป็นผู้จัดหาชิ้นส่วนหลักให้ผู้ผลิตโมดูลออปติคัล รวมถึงความกังวลเรื่อง dilution ของ Marvell และความผันผวนของงบลงทุน AI หากดีลล่าช้าหรือถูกสกัดกั้น",
+               "caution":  "เนื่องจากดีลควบรวมกับ Marvell เป็นการแลกหุ้นแบบคงที่ 4.5 หุ้น MRVL ต่อ 1 หุ้น LITE ราคาหุ้นจึงไม่ได้สะท้อนแค่ผลประกอบการของ Lumentum เท่านั้น ความเสี่ยงจาก FTC Second Request ที่ยืดเยื้อ การตรวจสอบจาก SAMR ของจีนท่ามกลางกฎหมายควบคุมการส่งออกชิปสหรัฐฯ รวมถึงข้อจำกัดส่งออกวัตถุดิบอินเดียมฟอสไฟด์ (InP) ของจีน อาจทำให้ส่วนต่างราคาดีลกว้างขึ้นหรือดีลล่าช้า ขณะเดียวกันราคาหุ้นยังต่ำกว่า EMA ทั้งสามเส้น หากหุ้น Marvell ปรับตัวลงก็มักจะกดดัน LITE ตามไปด้วย",
                "cons":  [
-                            "LITE เคลื่อนไหวตามราคาหุ้น Marvell ที่ปรับลงภายใต้เงื่อนไขแลกหุ้นคงที่ 4.5 หุ้น จนราคาต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ถึง 51.7%",
-                            "ดีลมูลค่า $115 พันล้านต้องใช้เวลาตรวจสอบ 12–18 เดือนถึงครึ่งแรกปี 2028 และมีความเสี่ยงด้านกฎหมายแข่งขันทางการค้าในจีนสูง",
-                            "ผู้ถือหุ้นจะสูญเสียสถานะการถือหุ้นชิปเลเซอร์แบบ pure-play โดยจะแปลงเป็นสัดส่วนราว 33% ในบริษัทควบรวมขนาดใหญ่ขึ้น",
-                            "โครงสร้างกราฟเป็นขาลงชัดเจน โดยราคา $552.60 อยู่ต่ำกว่า EMA 50 ($674.08), EMA 200 ($716.61) และ EMA 100 ($740.78) ทั้งหมด"
+                            "ดีลควบรวมกับ Marvell มูลค่า 1.15 แสนล้านดอลลาร์เผชิญคำขอข้อมูลรอบสอง (Second Request) จาก FTC เมื่อ 21 ธ.ค. 2026 และการตรวจสอบเข้มงวดจากจีน (SAMR)",
+                            "ราคาปิด $632.33 ต่ำกว่าเส้น EMA 50, 100 และ 200 วัน และปรับลง 44.7% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $1,143.00",
+                            "อัตราแลกหุ้นคงที่ 4.5 เท่าทำให้ LITE ผูกกับความผันผวนของ MRVL โดยยังมีส่วนลดราว 13% สะท้อนความไม่แน่นอนของการปิดดีลในปี 2027–2028",
+                            "ความตึงเครียดด้านกฎหมายส่งออกชิปสหรัฐฯ–จีน และการควบคุมการส่งออกอินเดียมฟอสไฟด์ (InP) เพิ่มความเสี่ยงด้านกฎระเบียบและซัพพลายเชน",
+                            "นักวิเคราะห์หลายแห่งปรับลดราคาเป้าหมายช่วง พ.ย.–ธ.ค. 2026 (เช่น B. Riley เหลือ $659 เมื่อ 23 ธ.ค.) และมีสำนักงานกฎหมายตรวจสอบหน้าที่คณะกรรมการต่อดีลควบรวม"
                         ],
-               "fundamental":  "ในเชิงธุรกิจ คูเมืองด้านชิปเลเซอร์ AI ของ Lumentum แข็งแกร่งกว่าเดิมมาก หลังปรับโครงสร้างเป็นองค์กรเดียวในปีงบ FY2026 รายได้รวมโต 83.2% แตะ $3,014.0 ล้าน แบ่งเป็นกลุ่ม Components 66.5% ($2,005.6 ล้าน) และ Systems 33.5% ($1,008.4 ล้าน) โมเมนตัมยังเร่งตัวต่อใน Q1 FY2027 (สิ้นสุด 26 ก.ย. 2026) ด้วยรายได้ $1,262.6 ล้าน (+136.5% YoY) โดยสัดส่วน Systems ขยับขึ้นเป็น 40.3% ($508.4 ล้าน) จากแรงหนุนทรานซีฟเวอร์คลาวด์และ OCS ที่ทำได้กว่า $108 ล้าน อัตรากำไรขั้นต้น Non-GAAP อยู่ที่ 53.2% และผู้บริหารคาดรายได้ Q2 FY2027 ที่ $1.575–$1.625 พันล้าน พร้อมอัตรากำไรจากการดำเนินงาน Non-GAAP 45%–46% อย่างไรก็ดี ดีลควบรวมแบบแลกหุ้นกับ Marvell (ยื่นแบบ Form S-4 วันที่ 1 ธ.ค. 2026) ทำให้ต้องปรับสถานะมุมมองระยะยาวเป็นเฝ้าติดตาม เพราะจะเปลี่ยนจากการถือหุ้นออปติคัลล้วนเป็นสัดส่วน 33% ในบริษัทรวมชิปและออปติคัล",
-               "headline":  "ธุรกิจออปติคัล AI โตทำสถิติ แต่ราคาถูกดีลควบรวม Marvell กดดัน",
+               "fundamental":  "ผลการดำเนินงานของ Lumentum เร่งตัวโดดเด่น โดยรายได้ FY2026 (สิ้นสุด 27 มิ.ย. 2026) เติบโต 83.2% สู่ระดับ 3.014 พันล้านดอลลาร์ และไตรมาส 1 ปี FY2027 (สิ้นสุด 26 ก.ย. 2026) พุ่งขึ้น 136.5% YoY เป็น 1.26 พันล้านดอลลาร์ พร้อมอัตรากำไรขั้นต้น Non-GAAP ที่ 53.2% และอัตรากำไรจากการดำเนินงาน Non-GAAP ที่ 42.3% ด้านแนวโน้มไตรมาส 2 คาดรายได้ 1.575–1.625 พันล้านดอลลาร์ และ EPS Non-GAAP ที่ $5.90–$6.20 ทั้งนี้ ตั้งแต่ FY2026 บริษัทเลิกแบ่งกลุ่ม Cloud \u0026 Networking และ Industrial Tech เดิม เปลี่ยนมาแสดงเพียง Components (2.01 พันล้านดอลลาร์ หรือ 66.5%) และ Systems (1.01 พันล้านดอลลาร์ หรือ 33.5%) ยอดขาย OCS ที่เกิน 108 ล้านดอลลาร์ในไตรมาสเดียว และคำสั่งซื้อ NPO/CPO เกิน 5 พันล้านดอลลาร์ ตอกย้ำคูเมืองชิปเลเซอร์ แม้ระยะยาวจะต้องติดตามผลการควบรวมกับ Marvell",
+               "headline":  "ธุรกิจออปติก AI โตแรง แต่เผชิญแรงกดดันกฎระเบียบดีล Marvell",
                "news":  [
-                            "วันที่ 9 ธ.ค. 2026 ซีอีโอ Marvell (Matt Murphy) และซีอีโอ Lumentum (Michael Hurlston) ขึ้นเวทีร่วมกันในงาน Barclays Global Technology Conference เพื่อชี้แจงดีลควบรวมมูลค่า $115 พันล้าน โดยชูเป้ารายได้ผสานพลัง $11 พันล้านและความต้องการ OCS ที่ล้นตลาด",
-                            "วันที่ 1 ธ.ค. 2026 Marvell ยื่นเอกสารจดทะเบียน Form S-4 (เลขที่ 333-300349) ต่อ SEC สำหรับการเข้าซื้อ Lumentum ในอัตราแลกหุ้นคงที่ 4.500 หุ้น MRVL ต่อ 1 หุ้น LITE โดยคาดว่าจะปิดดีลได้ช่วงปลายปี 2027 ถึงครึ่งแรกปี 2028",
-                            "วันที่ 10 ธ.ค. 2026 หุ้น LITE ปรับลง 5.15% ปิดที่ $552.60 ตามหุ้น MRVL ที่ร่วง 4.34% เหลือ $147.20 ส่งผลให้ LITE ซื้อขายต่ำกว่ามูลค่าดีลแฝง ($662.40) ราว 16.6% สะท้อนความเสี่ยงด้านหน่วยงานกำกับและความผันผวนของกลุ่ม AI",
-                            "ก่อนหน้านี้เมื่อ 2 พ.ย. 2026 Lumentum รายงานรายได้ Q1 FY2027 พุ่ง 136.5% YoY แตะ $1.26 พันล้าน คาดการณ์รายได้ Q2 FY2027 ที่ $1.575–$1.625 พันล้าน และประกาศคว้าลูกค้ารายใหญ่ลำดับที่ 2 ในกลุ่ม NPO/CPO ด้วยคำสั่งซื้อมูลค่ากว่า $5 พันล้าน"
+                            "เมื่อวันที่ 21 ธ.ค. 2026 หน่วยงาน FTC ของสหรัฐฯ ออกคำขอข้อมูลรอบสอง (Second Request) ต่อดีลที่ Marvell จะเข้าซื้อ Lumentum แบบแลกหุ้นทั้งหมดมูลค่า 1.15 แสนล้านดอลลาร์ (4.5 หุ้น MRVL ต่อ 1 หุ้น LITE) ส่งผลให้ระยะเวลาตรวจสอบการผูกขาดยืดออกไป",
+                            "ตลอดเดือน ธ.ค. 2026 ตลาดจับตาการอนุมัติจากหน่วยงาน SAMR ของจีนควบคู่กับกฎหมายควบคุมการส่งออกชิปฉบับใหม่ของสหรัฐฯ ทำให้ LITE ซื้อขายต่ำกว่ามูลค่าตามอัตราแลกหุ้นราว 13% เทียบกับราคาปิด MRVL ที่ $160.61 เมื่อ 24 ธ.ค. ทั้งนี้กำหนดประชุมผู้ถือหุ้นลงมติคือวันที่ 9 ก.พ. 2027",
+                            "เมื่อ 23 ธ.ค. 2026 B. Riley คงคำแนะนำ Hold และปรับลดราคาเป้าหมายจาก $770 เป็น $659 ขณะที่ช่วง พ.ย.–ธ.ค. Bernstein ($700), UBS ($686) และ TD Cowen ($685) ก็ปรับลดเป้าหมายลงท่ามกลางการปรับฐานหุ้นกลุ่มชิปและข่าวตรวจสอบข้อกำหนดดีลควบรวม",
+                            "ย้อนไปเมื่อ 2 พ.ย. 2026 Lumentum รายงานรายได้ Q1 FY2027 ที่ 1.26 พันล้านดอลลาร์ (+136.5% YoY) คาดการณ์ Q2 ที่ 1.575–1.625 พันล้านดอลลาร์ มียอดขาย Optical Circuit Switch เกิน 108 ล้านดอลลาร์ และคว้าดีล NPO/CPO รายใหญ่ที่สองดันคำสั่งซื้อสะสมทะลุ 5 พันล้านดอลลาร์"
                         ],
-               "opportunity":  "แม้ราคาหุ้นจะปรับฐานหนัก แต่ธุรกิจออปติคัล AI ของ Lumentum ยังเติบโตแบบก้าวกระโดด โดยมีเป้ารายได้ Q2 FY2027 ใกล้ $1.6 พันล้าน คำสั่งซื้อกลุ่ม co-packaged optics ใหม่กว่า $5 พันล้าน และยอดขาย OCS ที่ขยายตัวเร็ว ที่ราคา $552.60 เทียบมูลค่าแฝง $662.40 จากหุ้น Marvell 4.5 หุ้น ณ วันที่ 10 ธ.ค. 2026 ส่วนลดดีลที่กว้างราว 16.6% อาจแคบลงได้หากกระบวนการอนุมัติคืบหน้าและหุ้น Marvell กลับมามีเสถียรภาพ",
-               "opportunityCheck":  "คะแนนย่อยบนหน้าเว็บประเมินแรงส่ง AI ของ Lumentum ต่ำไปเล็กน้อย ควรปรับเพิ่มทั้งสัดส่วนรายได้ AI และอำนาจกำหนดราคาจากภาวะคอขวด เพราะรายได้ FY2026 โต 83.2% แตะ $3.01 พันล้าน และ Q1 FY2027 พุ่ง 136.5% สู่ $1.26 พันล้าน พร้อมอัตรากำไรขั้นต้น Non-GAAP สูงถึง 53.2% ท่ามกลางอุปสงค์ล้นกำลังผลิต ส่วนโอกาสต่อยอดทางธุรกิจก็แข็งแกร่งขึ้นจาก OCS ที่ทะลุ $108 ล้านและดีล NPO/CPO กว่า $5 พันล้าน แม้ดีลแลกหุ้นกับ Marvell จะจำกัดโอกาสเติบโตในฐานะบริษัทเดี่ยวก็ตาม",
+               "opportunity":  "หากดีลควบรวมผ่านด่านกฎระเบียบ ผู้ถือหุ้น Lumentum จะได้ถือหุ้นราว 33% ในบริษัทผู้นำโครงสร้างพื้นฐาน AI ทั้งระบบไฟฟ้าและออปติกที่รองรับตลาดขนาด 5.5 แสนล้านดอลลาร์ พร้อมคาดหวังการลดต้นทุนซ้ำซ้อนกว่า 1 พันล้านดอลลาร์ต่อปี และยังมีส่วนต่างราว 13% เทียบมูลค่าตามดีล ($722.75 คำนวณจาก MRVL ที่ $160.61 เมื่อ 24 ธ.ค.) แม้หากดีลล่ม แนวโน้มรายได้ Q2 FY2027 ที่ 1.575–1.625 พันล้านดอลลาร์ การเติบโตของ OCS และค่าปรับเลิกสัญญา 3.2 พันล้านดอลลาร์ ก็ช่วยรองรับปัจจัยพื้นฐานได้อย่างมีนัยสำคัญ",
+               "opportunityCheck":  "คะแนนโอกาส AI บางด้านบนหน้าเว็บดูต่ำกว่าความเป็นจริงเล็กน้อยหลังงบ Q1 FY2027 โดยควรปรับเพิ่มด้าน **สัดส่วนรายได้ AI** เพราะประมาณการเดิมปี FY2025 ที่ 60% ล้าสมัยแล้ว หลังรายได้ FY2026 โต 83% แตะ 3.014 พันล้านดอลลาร์ และ Q1 FY2027 โต 136.5% YoY จากออปติก AI นอกจากนี้ควรปรับเพิ่ม **ตำแหน่งในตลาด** และ **ความเป็นคอขวดกับอำนาจกำหนดราคา** เนื่องจากอัตรากำไรขั้นต้น Non-GAAP แตะ 53.2% ยอดขาย OCS เกิน 108 ล้านดอลลาร์/ไตรมาส คำสั่งซื้อ NPO/CPO เกิน 5 พันล้านดอลลาร์ และดีล Marvell สะท้อนความหายากของเทคโนโลยีชิปเลเซอร์ อย่างไรก็ตาม ความเสี่ยงกฎระเบียบทำให้ควรคงสถานะคูเมืองไว้ที่ระดับเฝ้าระวัง",
                "pros":  [
-                            "รายได้ Q1 FY2027 พุ่ง 136.5% YoY แตะ $1.26 พันล้าน และคาดรายได้ Q2 FY2027 เร่งสู่ $1.575–$1.625 พันล้าน พร้อมมาร์จิ้นดำเนินงาน Non-GAAP 45%–46%",
-                            "ยอดขายสวิตช์วงจรแสง (OCS) ทะลุ $108 ล้านใน Q1 FY2027 และคว้าลูกค้า NPO/CPO รายใหญ่ลำดับที่ 2 พร้อมข้อผูกพันสั่งซื้อกว่า $5 พันล้าน",
-                            "อัตรากำไรขั้นต้น Non-GAAP ขยายตัวสู่ 53.2% ใน Q1 FY2027 ยืนยันภาวะอุปทานตึงตัวและอำนาจตั้งราคาชิปเลเซอร์ AI",
-                            "ที่ราคา $552.60 ณ วันที่ 10 ธ.ค. 2026 หุ้น LITE มีส่วนลดราว 16.6% เทียบมูลค่าแฝง $662.40 ของหุ้น Marvell 4.5 หุ้น ($147.20)"
+                            "รายได้ Q1 FY2027 พุ่ง 136.5% YoY แตะ 1.26 พันล้านดอลลาร์ พร้อมคาดการณ์ Q2 ที่ 1.575–1.625 พันล้านดอลลาร์ และอัตรากำไรดำเนินงาน Non-GAAP 45–46%",
+                            "รายได้จาก Optical Circuit Switch (OCS) ทะลุ 108 ล้านดอลลาร์ใน Q1 FY2027 กลายเป็นเครื่องยนต์เติบโตหลักอีกตัวของ AI",
+                            "คว้าดีล NPO/CPO รายใหญ่ที่สอง ดันคำสั่งซื้อผูกพันระยะยาวทะลุ 5 พันล้านดอลลาร์ ช่วยล็อกความต้องการชิปเลเซอร์ล่วงหน้า",
+                            "ข้อเสนอแลกหุ้น 4.5 เท่าของ Marvell คิดเป็นมูลค่า $722.75 ที่ราคาปิด MRVL $160.61 (24 ธ.ค.) พร้อมค่าปรับเลิกสัญญา 3.2 พันล้านดอลลาร์ช่วยรองรับความเสี่ยง",
+                            "อัตรากำไรขั้นต้น Non-GAAP ขึ้นถึง 53.2% สะท้อนอำนาจกำหนดราคาสูงท่ามกลางอุปทานชิ้นส่วนออปติกตึงตัว"
                         ],
                "risks":  [
-                             "ความเสี่ยงถูกหน่วยงานกำกับในจีนหรือสหรัฐฯ ปฏิเสธหรือยื้อเวลาการอนุมัติควบรวม เนื่องจากห่วงโซ่อุปทานออปติคัลทับซ้อนกับ Marvell",
-                             "หากราคาหุ้น Marvell อ่อนตัวต่อ จะกดดันมูลค่าตอบแทนแบบแลกหุ้นคงที่ 4.5 หุ้นของ LITE โดยตรง",
-                             "ความเป็นไปได้ที่งบลงทุนดาต้าเซ็นเตอร์ AI ของกลุ่มไฮเปอร์สเกลเลอร์จะชะลอลงในปี 2027–2028 หลังเร่งติดตั้งหนัก",
-                             "ความเสี่ยงด้านการขยายกำลังการผลิตและการพึ่งพิงลูกค้ารายใหญ่ในกลุ่มชิปเลเซอร์ ทรานซีฟเวอร์ และ OCS"
+                             "การถูกคัดค้านหรือความล่าช้ายืดเยื้อจากคำขอข้อมูลรอบสองของ FTC (21 ธ.ค. 2026) และหน่วยงาน SAMR ของจีน",
+                             "ราคาหุ้นผูกติดกับความผันผวนของหุ้น Marvell (MRVL) ตามอัตราแลกหุ้นคงที่ 4.5 เท่า",
+                             "ข้อจำกัดส่งออกวัตถุดิบอินเดียมฟอสไฟด์ (InP) ของจีน และกฎหมายควบคุมการส่งออกชิปของสหรัฐฯ ที่เข้มงวดขึ้น",
+                             "ความเสี่ยงวงจรงบลงทุน AI ของผู้ให้บริการคลาวด์ชะลอตัว หรือการขยายกำลังผลิต NPO/CPO ล่าช้ากว่าคาด"
                          ],
-               "summary":  "Lumentum (LITE) ปิดที่ $552.60 ณ วันที่ 10 ธ.ค. 2026 ร่วงลง 51.7% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $1,143.00 แม้อุปสงค์ AI จะพุ่งแรง โดยเมื่อ 2 พ.ย. 2026 บริษัทรายงานรายได้ Q1 FY2027 โต 136.5% YoY แตะ $1.26 พันล้าน พร้อมประกาศดีลควบรวมแบบแลกหุ้นกับ Marvell มูลค่าราว $115 พันล้าน (4.5 หุ้น MRVL ต่อ 1 หุ้น LITE) อัตราคงที่ดังกล่าวทำให้ LITE ร่วงตาม MRVL และซื้อขายต่ำกว่ามูลค่าดีลแฝง ($662.40 จากราคาปิด MRVL $147.20) ราว 16.6% สะท้อนความเสี่ยงด้านกฎระเบียบและกำหนดปิดดีลในปี 2028",
-               "technical":  "ภาพรวมทางเทคนิคของ LITE ยังเป็นขาลงชัดเจน โดยราคาปิด $552.60 วันที่ 10 ธ.ค. 2026 อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA ซึ่งใช้วัดแนวโน้มราคาเฉลี่ย) ทั้งสามเส้น ได้แก่ EMA 50 ($674.08), EMA 200 ($716.61) และ EMA 100 ($740.78) โดย EMA 50 ตัดลงต่ำกว่าทั้ง EMA 200 และ EMA 100 เรียบร้อย ด้านโมเมนตัมเริ่มเห็นแรงขายชะลอลงในกรอบขาลง: MACD (12/26/9 เครื่องมือวัดทิศทางและแรงส่งแนวโน้ม) ยังติดลบหนักที่ -36.01 แต่ยืนเหนือเส้น Signal (-51.08) โดยมีค่า Histogram เป็นบวกที่ +15.07 ส่วน RSI 14 (มาตรวัดแรงซื้อขาย 0–100 ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 44.19 อยู่ในโซนกลางค่อนลบและยังไม่เข้าเขตขายมากเกินไป ด้านความผันผวน ราคาเกาะอยู่บนเส้นกลางของ Bollinger Bands (20/2 กรอบความผันผวนราคา) ที่ $552.52 และอยู่ในโซนล่างของกรอบรอบ 52 สัปดาห์ ($309.07–$1,143.00) การปรับลง 5.15% วันที่ 10 ธ.ค. เกิดบนวอลุ่ม 3.58 ล้านหุ้น ต่ำกว่าค่าเฉลี่ย 20 วัน (4.32 ล้านหุ้น) ราว 17.3% จึงยังไม่ใช่อาการเทขายตื่นตระหนก แนวรับสำคัญอยู่บริเวณ $552.50 และกรอบล่าง $469.18 ส่วนแนวต้านอยู่ที่กรอบบน $635.86 และ $674.08"
+               "summary":  "Lumentum (LITE) ปิดที่ $632.33 เมื่อ 24 ธ.ค. 2026 ลดลง 1.81% ด้วยปริมาณซื้อขายเบาบาง และต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($1,143) ถึง 44.7% แม้ธุรกิจกำลังเติบโตแรงมากจากรายได้ Q1 FY2027 ที่พุ่ง 136.5% YoY เป็น 1.26 พันล้านดอลลาร์ นำโดยชิปเลเซอร์ สวิตช์ออปติก OCS (เกิน 108 ล้านดอลลาร์) และคำสั่งซื้อ NPO/CPO กว่า 5 พันล้านดอลลาร์ แต่ราคาหุ้นตอนนี้เคลื่อนไหวตามความเสี่ยงกฎระเบียบของดีลที่ Marvell จะเข้าซื้อแบบแลกหุ้นมูลค่า 1.15 แสนล้านดอลลาร์ (4.5 หุ้น MRVL ต่อ 1 หุ้น LITE) หลัง FTC ออกคำขอข้อมูลรอบสองเมื่อ 21 ธ.ค. 2026 และยังต้องรออนุมัติจาก SAMR ของจีน",
+               "technical":  "โครงสร้างแนวโน้มยังต้องระมัดระวัง ราคาปิด $632.33 อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่เอ็กซ์โพเนนเชียล (EMA ซึ่งให้น้ำหนักกับราคาล่าสุดมากกว่า) ทั้งสามเส้น ได้แก่ EMA 50 ที่ $662.20, EMA 200 ที่ $708.80 และ EMA 100 ที่ $721.93 การที่ EMA 50 ตัดต่ำกว่า EMA 200 สะท้อนแรงขายระยะกลางหลังปรับฐานจากฤดูใบไม้ร่วง แม้ EMA 100 ยังอยู่เหนือ EMA 200 เล็กน้อย ด้านโมเมนตัมระยะสั้นเริ่มทรงตัว โดย MACD (12/26/9 ตัววัดแนวโน้มและแรงส่ง) อยู่ที่ 7.2 สูงกว่าเส้นสัญญาณที่ -5.86 ทำให้ฮิสโตแกรมเป็นบวก +13.06 ขณะที่ RSI 14 (มาตรวัดแรงส่ง 0–100 ต่ำกว่า 30 คือขายมากเกินไป เกิน 70 คือซื้อมากเกินไป) อยู่ที่ระดับกลาง 51.31 สำหรับกรอบ Bollinger Bands (20/2 กรอบความผันผวนรอบ 20 วัน) อยู่ที่ $501.03–$701.21 ราคาจึงยืนเหนือเส้นกลางที่ $601.12 ซึ่งทำหน้าที่เป็นแนวรับระยะสั้น ส่วนแนวต้านอยู่ที่ $662 และ $701 เมื่อเทียบกรอบ 52 สัปดาห์ ($317.44–$1,143.00) ราคาอยู่ที่ราว 38% จากจุดต่ำสุด ปริมาณซื้อขาย 1.68 ล้านหุ้นคิดเป็นเพียง 45% ของค่าเฉลี่ย 20 วัน (3.73 ล้านหุ้น) จึงยังขาดแรงยืนยันช่วงก่อนวันหยุด"
            },
     "sources":  [
                     {
-                        "date":  "2026-08-17",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "Lumentum Holdings Inc. Form 10-K (FY2026) and SEC Filings",
-                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0001633978"
+                        "date":  "2026-08-19",
+                        "publisher":  "U.S. SEC (Lumentum Holdings FY2026 Form 10-K)",
+                        "title":  "Lumentum Holdings Inc. Form 10-K for the Fiscal Year Ended June 27, 2026",
+                        "url":  "https://www.sec.gov/Archives/edgar/data/1633978/000162828026057358/lite-20260627.htm"
                     },
                     {
                         "date":  "2026-11-02",
                         "publisher":  "Lumentum Investor Relations",
-                        "title":  "Lumentum Announces Fiscal First Quarter 2027 Financial Results",
-                        "url":  "https://investor.lumentum.com/financial-news-releases"
+                        "title":  "Lumentum Announces First Quarter Fiscal 2027 Financial Results and Combination with Marvell",
+                        "url":  "https://investor.lumentum.com"
                     },
                     {
                         "date":  "2026-11-02",
-                        "publisher":  "Marvell Investor Relations",
-                        "title":  "Marvell and Lumentum to Combine, Creating a Category Leader in AI Connectivity",
-                        "url":  "https://investor.marvell.com/press-releases/news-release-details/marvell-and-lumentum-combine-creating-category-leader-ai-connectivity"
+                        "publisher":  "Marvell Technology Investor Relations",
+                        "title":  "Marvell and Lumentum to Combine to Create AI Connectivity Leader",
+                        "url":  "https://investor.marvell.com"
                     },
                     {
-                        "date":  "2026-12-01",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "Marvell Technology, Inc. Form S-4 Registration Statement (File No. 333-300349)",
-                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0001835632"
+                        "date":  "2026-12-21",
+                        "publisher":  "U.S. SEC EDGAR (CIK 0001633978)",
+                        "title":  "Lumentum Holdings Inc. Merger Proxy and HSR Second Request Filings",
+                        "url":  "https://www.sec.gov/edgar/browse/CIK?CIK=0001633978"
+                    },
+                    {
+                        "date":  "2026-12-23",
+                        "publisher":  "Stock Analysis",
+                        "title":  "Lumentum Holdings (LITE) Stock Forecast \u0026 Analyst Ratings",
+                        "url":  "https://stockanalysis.com/stocks/lite/forecast/"
                     }
                 ],
     "revenueMix":  {
-                       "fiscalYear":  "FY2026",
+                       "fiscalYear":  "FY2026 (ended Jun 27, 2026)",
                        "segments":  [
                                         {
                                             "ai":  "ai",
-                                            "name":  "Components (laser chips, pump lasers \u0026 optical sub-assemblies)",
-                                            "name_th":  "ชิ้นส่วนออปติคัล (ชิปเลเซอร์, ปั๊มเลเซอร์ และโมดูลย่อย)",
+                                            "name":  "Components (laser chips, pump lasers \u0026 optical parts)",
+                                            "name_th":  "ชิ้นส่วนออปติคอล (ชิปเลเซอร์ เลเซอร์ปั๊ม และชิ้นส่วน)",
                                             "pct":  66.5
                                         },
                                         {
                                             "ai":  "ai",
-                                            "name":  "Systems (cloud transceivers, optical circuit switches \u0026 industrial lasers)",
-                                            "name_th":  "ระบบออปติคัล (ทรานซีฟเวอร์คลาวด์, OCS และเลเซอร์อุตสาหกรรม)",
+                                            "name":  "Systems (cloud transceivers, OCS \u0026 network systems)",
+                                            "name_th":  "ระบบออปติคอล (ทรานซีฟเวอร์คลาวด์ OCS และระบบเครือข่าย)",
                                             "pct":  33.5
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/edgar/browse/?CIK=0001633978"
+                       "source":  "https://www.sec.gov/Archives/edgar/data/1633978/000162828026057358/lite-20260627.htm"
                    }
 }

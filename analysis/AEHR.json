@@ -2,85 +2,47 @@
     "ticker":  "AEHR",
     "name":  "Aehr Test Systems",
     "symbol":  "NASDAQ:AEHR",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:29:37Z",
+    "generatedAt":  "2026-12-25T15:23:05Z",
     "costUsd":  null,
+    "durationSec":  56,
+    "tokens":  null,
     "stance":  "bearish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NASDAQ:AEHR",
                        "yahoo":  "AEHR",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:27:08Z",
-                       "price":  44.29,
-                       "open":  45.19,
-                       "high":  48.92,
-                       "low":  44.17,
-                       "volume":  1554100,
-                       "avgVolume20":  2286790,
-                       "changePct":  -5.02,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:22:12Z",
+                       "price":  50.7,
+                       "open":  51.85,
+                       "high":  52.96,
+                       "low":  50.2,
+                       "volume":  771400,
+                       "avgVolume20":  1682125,
+                       "changePct":  -3.69,
                        "historyDays":  501,
-                       "ema50":  59.97,
-                       "ema100":  69.03,
-                       "ema200":  68.05,
+                       "ema50":  56.98,
+                       "ema100":  65.71,
+                       "ema200":  66.36,
                        "bb":  {
-                                  "upper":  59.96,
-                                  "middle":  48.72,
-                                  "lower":  37.47
+                                  "upper":  59.66,
+                                  "middle":  49.59,
+                                  "lower":  39.52
                               },
                        "macd":  {
-                                    "macd":  -3.94,
-                                    "signal":  -4.48,
-                                    "hist":  0.54
+                                    "macd":  -0.47,
+                                    "signal":  -1.7,
+                                    "hist":  1.23
                                 },
-                       "rsi14":  42.36,
+                       "rsi14":  48.81,
                        "high52w":  147.4,
                        "low52w":  19.9,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         102.39
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         95.2
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         98.79
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         91.81
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         94.77
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         96.06
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         84.43
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         69.96
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         72.33
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         66.94
-                                     ],
                                      [
                                          "2026-07-08",
                                          67.89
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          44.29
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         44.78
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         43.27
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         43.36
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         48.63
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         55.01
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         57.04
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         57.82
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         52.06
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         52.64
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         50.7
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          92.11,
-                                          92.23,
-                                          92.49,
-                                          92.46,
-                                          92.56,
-                                          92.69,
-                                          92.37,
-                                          91.49,
-                                          90.74,
-                                          89.81,
                                           88.95,
                                           88.45,
                                           87.82,
@@ -642,125 +634,145 @@
                                           61.91,
                                           61.18,
                                           60.61,
-                                          59.97
+                                          59.97,
+                                          59.37,
+                                          58.74,
+                                          58.14,
+                                          57.76,
+                                          57.66,
+                                          57.63,
+                                          57.64,
+                                          57.42,
+                                          57.23,
+                                          56.98
                                       ]
                    },
     "en":  {
-               "caution":  "High beta and valuation compression remain acute risks even when operations beat expectations. Shares have fallen 70% from August 2026 highs, and Lake Street trimmed its target from $110 to $90 on November 3 despite raising estimates. Customer concentration is still elevated at 70% from the top five accounts in FY2026, meaning any pause in hyperscaler Sonoma or FOX-XP orders could trigger sharp revenue air pockets, while the $60M at-the-market equity facility adds potential dilution overhang.",
+               "caution":  "Despite surging orders, AEHR carries meaningful execution and valuation risk. Forward multiples remain elevated relative to intrinsic value models, and the stock has still dropped 65.6% from its 52-week high of $147.40. Revenue depends heavily on a small cluster of hyperscale AI customers, so any capex pause, program delay, or shift in test strategy could trigger sharp earnings swings. Insiders sold roughly $62.4 million over the past year with no open-market purchases, adding sentiment pressure.",
                "cons":  [
-                            "Stock sits 70% below its $147.40 52-week high in a confirmed bearish trend below all major EMAs.",
-                            "Top five customers still accounted for 70% of FY2026 revenue, creating order-lumpiness risk.",
-                            "Silicon carbide (EV) demand shrank to roughly 10% of FY2026 sales, dragging full-year FY2026 revenue down 15.2%.",
-                            "High volatility and a $60M at-the-market share program leave investors exposed to sharp swings and potential dilution."
+                            "Shares trade 65.6% below their $147.40 52-week high in a bearish trend below all three EMAs.",
+                            "Revenue and backlog rely heavily on a few concentrated hyperscale AI customers.",
+                            "Insiders sold about $62.4 million over the past 12 months with no open-market buys.",
+                            "Valuation models flag elevated multiples and negative near-term free cash flow from reinvestment."
                         ],
-               "fundamental":  "Aehr Test Systems has completed a dramatic pivot from electric-vehicle silicon carbide into AI data-center burn-in. In FY2026 (ended May 29, 2026), revenue dipped 15.2% to $50.0M as SiC fell to roughly 10% of sales, while AI processors surged to 71% and optical/silicon photonics reached 20%. That inflection exploded in Q1 FY2027 (reported November 2, 2026): revenue tripled year-over-year to $33.0M, non-GAAP gross margin expanded to 48.5%, and non-GAAP net income hit $9.4M ($0.28/share). Management is shipping over a dozen Sonoma package-level burn-in systems monthly to a lead hyperscaler and raised FY2027 revenue guidance to $150M on a $109.3M backlog, with non-GAAP net margins targeted at 20% or higher. Top-five customer concentration improved from 93% in FY2024 to 70% in FY2026, though remains elevated.",
-               "headline":  "AEHR plunges 70% off peak despite tripling Q1 AI revenue",
+               "fundamental":  "Aehr Test Systems supplies wafer-level (FOX-XP) and package-level (Sonoma) burn-in and test equipment that screens early-life chip failures before costly final packaging. That niche is shifting rapidly from electric-vehicle silicon carbide toward AI accelerators and optical interconnects. Full-year FY2026 (ended May 29, 2026) revenue fell 15.2% to $50.0 million as silicon carbide dropped to roughly 10% of sales. Momentum inflected sharply in Q1 FY2027 (ended September 25, 2026): revenue tripled year-over-year to $33.0 million, GAAP net income swung to $7.2 million ($0.21 per share), non-GAAP gross margin reached 48.5%, and bookings hit $46.7 million, pushing effective backlog to $109.3 million. Management raised FY2027 revenue guidance to $150 million with non-GAAP net income expected at 20% or more of sales.",
+               "headline":  "AI backlog triples while stock sits 66% off highs",
                "news":  [
-                            "On December 1, 2026, Aehr announced its first production order from OpenLight Photonics for a full FOX-XP multi-wafer burn-in cell and WaferPak contactors to test integrated-laser silicon photonics for AI optical interconnects, with installation slated for Q2 2027.",
-                            "On November 2, 2026, Aehr reported record Q1 FY2027 revenue of $33.0M (+200% YoY), non-GAAP EPS of $0.28, $46.7M in bookings, and a $109.3M effective backlog, while raising full-year FY2027 revenue guidance to $150M.",
-                            "On November 3, 2026, Lake Street Capital Markets lowered its price target on AEHR from $110 to $90 while reiterating a Buy rating, reflecting broader semiconductor multiple compression after the summer rally.",
-                            "During mid-to-late November 2026, AEHR suffered steep high-beta swings—including a drop of more than 17% on November 20—amid broader AI-hardware profit-taking despite no negative company-specific developments.",
-                            "Aehr scheduled CEO Gayn Erickson to present at the 15th Annual NYC Summit on December 15, 2026, focusing on high-volume production burn-in for complex AI processors."
+                            "On December 1, 2026, Aehr announced its first production FOX-XP wafer-level burn-in cell order from OpenLight Photonics for silicon photonics used in AI optical interconnects, scheduled for installation in Q2 2027.",
+                            "On December 15, 2026, CEO Gayn Erickson presented at the 15th Annual NYC Summit, highlighting rising AI processor complexity and test demand following the December 10 conference announcement.",
+                            "On December 22, 2026, AEHR fell roughly 10% amid a broader semiconductor equipment pullback driven by late-cycle sector caution and profit-taking after mid-month rebounds.",
+                            "On November 2, 2026, Aehr reported Q1 FY2027 revenue of $33.0 million (up 200% YoY), $109.3 million effective backlog, and raised full-year FY2027 revenue guidance to $150 million."
                         ],
-               "opportunity":  "Aehr is becoming an essential reliability gatekeeper for high-power AI accelerators and co-packaged optics, where field failures carry steep data-center costs. Beyond its lead hyperscaler\u0027s second-generation AI processor qualification on Sonoma for 2027, Aehr secured a FOX-XP order for a Taiwan OSAT partner and broke into silicon photonics production with OpenLight on December 1, 2026. If Aehr delivers on its $150M FY2027 revenue target while diversifying across its dozen-plus active accounts, the disconnect between rapid earnings growth and the depressed share price narrows materially.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores understate Aehr\u0027s rapid transition and should be revised upward. Most notably, AI revenue exposure looks far too low now that AI processors generated 71% of FY2026 revenue and optical data-center test another 20%, with FY2027 sales guided to triple to $150M. Market growth also merits an upward bump given expanding hyperscaler burn-in adoption and the December 1 OpenLight silicon photonics production win. Keeping bottleneck and pricing power modest remains appropriate, however, because Aehr sells to concentrated hyperscalers with strong negotiating leverage.",
+               "opportunity":  "If Aehr executes on its $109.3 million effective backlog and $150 million FY2027 revenue target, earnings power could expand rapidly as gross margins approach 49% and fixed costs scale. Beyond custom AI ASICs on the Sonoma platform, the OpenLight FOX-XP order opens a recurring wafer-level burn-in runway in silicon photonics as AI data centers shift toward optical interconnects. Any cyclical recovery in silicon carbide EV chips would add incremental upside without displacing AI growth.",
+               "opportunityCheck":  "The page\u0027s AI-opportunity profile looks outdated and too conservative on revenue exposure and market growth. With silicon carbide down to roughly 10% of FY2026 sales, package-level AI burn-in ramping, and FY2027 guidance jumping to $150 million on a $109.3 million backlog, AI is now the primary growth engine rather than a secondary angle. I would raise the exposure and market-growth sub-scores, while keeping bottleneck and pricing power restrained because customer concentration remains very high and hyperscalers retain strong bargaining leverage.",
                "pros":  [
-                            "Q1 FY2027 revenue tripled YoY to a record $33.0M on November 2, 2026, swinging to $7.2M GAAP profit.",
-                            "Management raised FY2027 revenue guidance to $150M, backed by $46.7M in quarterly bookings and a $109.3M backlog.",
-                            "Hyperscaler qualified its second higher-power AI processor on Sonoma systems for 2027 production alongside a $22M WLBI follow-on order.",
-                            "December 1 OpenLight Photonics FOX-XP production order validates wafer-level burn-in for AI optical interconnects."
+                            "Q1 FY2027 revenue surged 200% year-over-year to $33.0 million with a 48.5% non-GAAP gross margin.",
+                            "Effective backlog reached $109.3 million, backing raised FY2027 revenue guidance of $150 million.",
+                            "OpenLight Photonics placed its first production FOX-XP order on December 1, 2026, validating silicon photonics demand.",
+                            "MACD histogram is positive (+1.23) above the Bollinger middle band ($49.59), showing early stabilization."
                         ],
                "risks":  [
-                             "High customer concentration: top five clients generated 70% of FY2026 revenue, with the largest at 26%.",
-                             "Lumpy semiconductor capital-equipment cycles can cause sharp quarterly revenue and margin swings.",
-                             "Extreme share-price volatility and valuation compression during broader AI-hardware selloffs.",
-                             "Potential equity dilution from Aehr\u0027s $60M at-the-market (ATM) stock offering program."
+                             "Loss or delayed ramp of a lead hyperscale AI ASIC customer using Sonoma systems.",
+                             "Execution or delivery bottlenecks while tripling annual revenue to $150 million in FY2027.",
+                             "Broader semiconductor equipment de-rating or AI data center capex slowdown.",
+                             "Dilution or cash-flow strain if working capital needs exceed operating cash generation."
                          ],
-               "summary":  "Aehr Test Systems (NASDAQ: AEHR) closed at $44.29 on December 10, 2026, down 70% from its $147.40 52-week high despite a major operational inflection. On November 2, Aehr reported record Q1 FY2027 revenue of $33.0M (+200% YoY), $109.3M in backlog, and raised FY2027 guidance to $150M on surging AI processor burn-in demand. A December 1 silicon photonics production order from OpenLight further broadened its AI footprint. The selloff reflects sector-wide multiple compression and high-beta profit-taking rather than thesis deterioration, leaving strong fundamentals colliding with a bearish chart.",
-               "technical":  "AEHR\u0027s technical picture as of December 10, 2026 is firmly bearish. Shares closed at $44.29 (-5.02%), sitting well below all three exponential moving averages (EMA — trend-tracking lines that weight recent prices more heavily): EMA 50 at $59.97, EMA 200 at $68.05, and EMA 100 at $69.03. With the 50-day EMA below the 200-day EMA, the intermediate trend remains down. Momentum shows early stabilization but no reversal: RSI 14 (a 0–100 momentum gauge; under 30 is oversold) sits at 42.36 in weak territory, while MACD (a trend-momentum indicator comparing two moving averages) is negative at -3.94 but above its -4.48 signal line, producing a +0.54 positive histogram that signals slowing downside velocity. On volatility, price trades in the lower half of its Bollinger Bands (a 20-day volatility channel), below the $48.72 middle band (initial resistance) and above the $37.47 lower band (near-term support), while major resistance clusters near $59.96–$59.97 (upper band and EMA 50). AEHR sits in the bottom 19% of its $19.90–$147.40 52-week range. Daily volume of 1.55M was 32% below the 2.29M 20-day average, indicating no high-volume capitulation."
+               "summary":  "Aehr Test Systems (AEHR) closed at $50.70 on December 24, 2026, down 3.69% in light volume and 65.6% below its 52-week high of $147.40. Technically, the trend stays bearish below all three EMAs, though positive MACD momentum hints at stabilization near $49.59. Fundamentally, Q1 FY2027 revenue tripled to $33.0 million with a $109.3 million effective backlog, and the December 1 OpenLight Photonics order extends FOX-XP into AI optical interconnects. High customer concentration, insider selling, and valuation debates continue to weigh on sentiment.",
+               "technical":  "AEHR\u0027s technical posture is bearish on a trend basis, with tentative short-term stabilization. At $50.70 on December 24, 2026, shares sit below the EMA 50 ($56.98), EMA 100 ($65.71), and EMA 200 ($66.36) — exponential moving averages that track trend direction — stacked in bearish order. Price sits in the lower quarter of its 52-week range ($19.90 to $147.40), 65.6% off the peak. Volatility bands show price just above the Bollinger middle band ($49.59), between lower support ($39.52) and upper resistance ($59.66), indicating consolidation rather than a breakdown. Momentum is mixed: RSI 14 — a 0–100 momentum gauge where under 30 is oversold and over 70 is overbought — reads a neutral 48.81. MACD 12/26/9 (-0.47) remains below zero but above its signal line (-1.70), giving a positive histogram (+1.23) that signals fading downside pressure. Volume of 771,400 was 54% below the 20-day average (1,682,125), so the holiday-eve 3.69% dip lacked strong conviction. Key support sits at $49.59 and $39.52; resistance sits at $56.98 and $59.66."
            },
     "th":  {
-               "caution":  "ความผันผวนสูงและการปรับลดมูลค่าหุ้น (Valuation Compression) ยังเป็นความเสี่ยงสำคัญแม้ผลประกอบการจะออกมาดีกว่าคาด ราคาหุ้นร่วงลง 70% จากจุดสูงสุดในเดือนสิงหาคม 2026 และเมื่อวันที่ 3 พฤศจิกายน Lake Street ได้ปรับลดราคาเป้าหมายจาก $110 เหลือ $90 แม้จะปรับเพิ่มประมาณการกำไร นอกจากนี้ รายได้จากลูกค้า 5 อันดับแรกในปีงบฯ 2026 ยังสูงถึง 70% หากลูกค้ารายใหญ่ชะลอคำสั่งซื้อเครื่อง Sonoma หรือ FOX-XP รายได้อาจสะดุดรุนแรง อีกทั้งโครงการขายหุ้นเพิ่มทุนแบบ ATM วงเงิน $60M ยังเป็นแรงกดดันด้าน dilution ระยะถัดไป",
+               "caution":  "แม้คำสั่งซื้อจะพุ่งแรง แต่ AEHR ยังมีความเสี่ยงด้านการส่งมอบงานและมูลค่าหุ้นสูง อัตราส่วนราคาต่อกำไรล่วงหน้ายังอยู่ในระดับแพงเมื่อเทียบกับโมเดลมูลค่าที่แท้จริง และหุ้นยังร่วงลง 65.6% จากจุดสูงสุดในรอบ 52 สัปดาห์ที่ $147.40 รายได้พึ่งพาลูกค้า AI ระดับไฮเปอร์สเกลเพียงไม่กี่ราย หากมีการชะลอลงทุนหรือเลื่อนโครงการอาจทำให้ผลประกอบการผันผวนแรง นอกจากนี้ ผู้บริหารและบุคคลภายในขายหุ้นรวมราว $62.4 ล้านในช่วงปีที่ผ่านมาโดยไม่มีรายการซื้อในตลาดเปิด ซึ่งกดดันความเชื่อมั่นของนักลงทุน",
                "cons":  [
-                            "ราคาหุ้นร่วงลง 70% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $147.40 และเคลื่อนไหวต่ำกว่าเส้น EMA หลักทั้งหมด",
-                            "ความเสี่ยงด้านการกระจุกตัวของลูกค้ายังสูง โดยลูกค้า 5 รายแรกคิดเป็น 70% ของรายได้ปีงบฯ 2026",
-                            "ตลาดชิป SiC สำหรับรถยนต์ไฟฟ้าหดตัวเหลือราว 10% ของยอดขายปีงบฯ 2026 ฉุดรายได้ทั้งปีลดลง 15.2%",
-                            "หุ้นมีความผันผวนสูงมาก และมีโครงการขายหุ้นแบบ ATM มูลค่า $60M ที่อาจกดดันด้าน dilution"
+                            "ราคาหุ้นต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ที่ $147.40 ถึง 65.6% และยังอยู่ใต้เส้น EMA ทั้ง 3 เส้น",
+                            "รายได้และงานในมือกระจุกตัวสูงกับลูกค้า AI ระดับไฮเปอร์สเกลเพียงไม่กี่ราย",
+                            "บุคคลภายในขายหุ้นรวมราว $62.4 ล้านในรอบ 12 เดือนที่ผ่านมาโดยไม่มีการซื้อในตลาดเปิด",
+                            "โมเดลประเมินมูลค่ามองว่าราคาหุ้นยังสูง และกระแสเงินสดอิสระระยะสั้นยังติดลบจากการลงทุนขยายงาน"
                         ],
-               "fundamental":  "Aehr Test Systems เปลี่ยนผ่านธุรกิจจากตลาดชิปซิลิคอนคาร์ไบด์ (SiC) สำหรับรถ EV สู่ระบบทดสอบและเบิร์นอินชิป AI อย่างเต็มตัว ในปีงบฯ 2026 (สิ้นสุด 29 พฤษภาคม 2026) รายได้รวมลดลง 15.2% เหลือ $50.0M จากตลาด SiC ที่เหลือเพียงราว 10% แต่กลุ่มชิป AI พุ่งขึ้นเป็น 71% และกลุ่มออปติคัล/ซิลิคอนโฟโตนิกส์อยู่ที่ 20% จุดเปลี่ยนชัดเจนขึ้นในไตรมาส 1 ปีงบฯ 2027 (ประกาศ 2 พฤศจิกายน 2026) รายได้โต 3 เท่า YoY สู่ $33.0M อัตรากำไรขั้นต้น Non-GAAP พุ่งเป็น 48.5% และกำไรสุทธิ Non-GAAP อยู่ที่ $9.4M ($0.28/หุ้น) บริษัทส่งมอบเครื่อง Sonoma มากกว่า 12 เครื่องต่อเดือนให้ลูกค้ารายใหญ่ พร้อมปรับเพิ่มเป้ารายได้ปีงบฯ 2027 เป็น $150M จากแบ็กล็อก $109.3M และตั้งเป้าอัตรากำไรสุทธิ Non-GAAP อย่างน้อย 20% ขณะที่สัดส่วนลูกค้า 5 รายแรกลดลงจาก 93% ในปีงบฯ 2024 เหลือ 70% ในปีงบฯ 2026",
-               "headline":  "AEHR ดิ่ง 70% จากจุดสูงสุด แม้งบไตรมาส 1 รายได้ชิป AI โตพุ่ง 3 เท่า",
+               "fundamental":  "Aehr Test Systems เป็นผู้ผลิตเครื่องทดสอบและเบิร์นอินชิปทั้งระดับเวเฟอร์ (FOX-XP) และระดับแพ็กเกจ (Sonoma) เพื่อคัดกรองชิปที่เสี่ยงเสียก่อนเข้าสู่ขั้นตอนบรรจุภัณฑ์ราคาแพง โดยธุรกิจกำลังเปลี่ยนผ่านจากชิปซิลิคอนคาร์ไบด์ในรถยนต์ไฟฟ้าไปสู่ชิป AI และโฟโตนิกส์มากขึ้น ในปีบัญชี FY2026 (สิ้นสุด 29 พ.ค. 2026) รายได้ลดลง 15.2% เหลือ $50.0 ล้าน เพราะสัดส่วนซิลิคอนคาร์ไบด์หดเหลือราว 10% แต่ใน Q1 FY2027 (สิ้นสุด 25 ก.ย. 2026) รายได้โตก้าวกระโดด 200% YoY แตะ $33.0 ล้าน พลิกมามีกำไรสุทธิ GAAP $7.2 ล้าน ($0.21 ต่อหุ้น) อัตรากำไรขั้นต้น Non-GAAP อยู่ที่ 48.5% คำสั่งซื้อใหม่พุ่งเป็น $46.7 ล้าน ดันงานในมือที่มีผลรวมแตะ $109.3 ล้าน พร้อมปรับเป้า FY2027 ขึ้นเป็น $150 ล้าน และคาดกำไรสุทธิ Non-GAAP ไม่ต่ำกว่า 20% ของรายได้",
+               "headline":  "งานในมือ AI พุ่งทะลุร้อยล้าน แต่หุ้นยังร่วง 66% จากจุดสูงสุด",
                "news":  [
-                            "วันที่ 1 ธันวาคม 2026 Aehr ประกาศรับคำสั่งซื้อเชิงพาณิชย์ครั้งแรกจาก OpenLight Photonics สำหรับระบบทดสอบและเบิร์นอินระดับเวเฟอร์ FOX-XP และ WaferPak เพื่อทดสอบชิปซิลิคอนโฟโตนิกส์สำหรับระบบเชื่อมต่อแสงในศูนย์ข้อมูล AI โดยมีกำหนดติดตั้งในไตรมาส 2 ปี 2027",
-                            "วันที่ 2 พฤศจิกายน 2026 Aehr รายงานงบไตรมาส 1 ปีงบฯ 2027 ทำสถิติรายได้สูงสุดที่ $33.0M (+200% YoY) กำไร Non-GAAP $0.28 ต่อหุ้น ยอดจอง $46.7M แบ็กล็อก $109.3M พร้อมปรับเพิ่มเป้ารายได้ทั้งปีงบฯ 2027 เป็น $150M",
-                            "วันที่ 3 พฤศจิกายน 2026 Lake Street Capital Markets ปรับลดราคาเป้าหมายหุ้น AEHR จาก $110 เหลือ $90 แต่ยังคงคำแนะนำซื้อ สะท้อนการปรับลดระดับพีอีของหุ้นกลุ่มเซมิคอนดักเตอร์หลังราคาพุ่งแรงช่วงกลางปี",
-                            "ช่วงกลางถึงปลายเดือนพฤศจิกายน 2026 หุ้น AEHR เผชิญแรงเทขายผันผวนสูง รวมถึงร่วงลงกว่า 17% ในวันที่ 20 พฤศจิกายน ตามแรงขายทำกำไรในกลุ่มฮาร์ดแวร์ AI แม้ไม่มีข่าวลบเฉพาะตัวของบริษัท",
-                            "Aehr กำหนดให้ซีอีโอ Gayn Erickson เข้าร่วมงาน 15th Annual NYC Summit วันที่ 15 ธันวาคม 2026 เพื่อนำเสนอแนวโน้มระบบเบิร์นอินชิป AI ปริมาณสูงแก่นักลงทุนสถาบัน"
+                            "วันที่ 1 ธ.ค. 2026 Aehr ได้รับคำสั่งซื้อเครื่อง FOX-XP ระดับการผลิตจริงเครื่องแรกจาก OpenLight Photonics สำหรับทดสอบซิลิคอนโฟโตนิกส์ในระบบเชื่อมต่อแสงสำหรับ AI โดยมีกำหนดติดตั้งในไตรมาส 2 ปี 2027",
+                            "วันที่ 15 ธ.ค. 2026 CEO Gayn Erickson เข้าร่วมงาน 15th Annual NYC Summit เพื่อนำเสนอความต้องการด้านการทดสอบชิป AI ที่ซับซ้อนมากขึ้น หลังประกาศกำหนดการเมื่อวันที่ 10 ธ.ค. 2026",
+                            "วันที่ 22 ธ.ค. 2026 หุ้น AEHR ร่วงลงราว 10% ท่ามกลางแรงขายกลุ่มอุปกรณ์เซมิคอนดักเตอร์ จากความกังวลวัฏจักรช่วงปลายและการขายทำกำไรหลังรีบาวด์กลางเดือน",
+                            "วันที่ 2 พ.ย. 2026 บริษัทประกาศรายได้ Q1 FY2027 ที่ $33.0 ล้าน (โต 200% YoY) งานในมือที่มีผล $109.3 ล้าน และปรับเพิ่มคาดการณ์รายได้ทั้งปี FY2027 เป็น $150 ล้าน"
                         ],
-               "opportunity":  "Aehr กำลังก้าวขึ้นเป็นผู้คุมมาตรฐานความเสถียรที่ขาดไม่ได้สำหรับชิป AI กำลังไฟสูงและระบบออปติคัลในศูนย์ข้อมูล ซึ่งความเสียหายหลังติดตั้งมีต้นทุนมหาศาล นอกจากลูกค้ารายใหญ่จะรับรองชิป AI รุ่นที่สองบนระบบ Sonoma สำหรับปี 2027 แล้ว บริษัทยังได้คำสั่งซื้อ FOX-XP จากพันธมิตร OSAT ในไต้หวัน และเปิดตลาดซิลิคอนโฟโตนิกส์กับ OpenLight เมื่อวันที่ 1 ธันวาคม 2026 หากบริษัททำรายได้ปีงบฯ 2027 ได้ตามเป้า $150M พร้อมกระจายฐานลูกค้าเกินสิบราย ช่องว่างระหว่างกำไรที่โตแรงกับราคาหุ้นที่ร่วงลงจะแคบลงอย่างมีนัยสำคัญ",
-               "opportunityCheck":  "คะแนนโอกาสด้าน AI บนหน้าเว็บยังประเมินการเปลี่ยนผ่านของ Aehr ต่ำเกินไป โดยเฉพาะหมวดสัดส่วนรายได้ AI ที่ควรปรับขึ้นอย่างมาก เนื่องจากชิป AI สร้างรายได้ถึง 71% ของปีงบฯ 2026 และกลุ่มออปติคัลดาดาเซ็นเตอร์อีก 20% พร้อมเป้ารายได้ปีงบฯ 2027 ที่โต 3 เท่าสู่ $150M หมวดการเติบโตของตลาดก็ควรขยับขึ้นตามดีมานด์เบิร์นอินชิป AI และออเดอร์ OpenLight เมื่อ 1 ธันวาคม ส่วนหมวดคอขวดและอำนาจตั้งราคาที่อยู่ระดับกลางนั้นเหมาะสมแล้ว เพราะลูกค้ายังกระจุกตัวในกลุ่มไฮเปอร์สเกลเลอร์ที่มีอำนาจต่อรองสูง",
+               "opportunity":  "หาก Aehr ส่งมอบงานในมือที่มีผล $109.3 ล้านได้ตามแผนและทำรายได้ FY2027 แตะเป้า $150 ล้าน ความสามารถในการทำกำไรจะเร่งตัวขึ้นมากจากอัตรากำไรขั้นต้นที่เข้าใกล้ 49% และการประหยัดต่อขนาด นอกจากชิป AI ASIC บนแพลตฟอร์ม Sonoma แล้ว คำสั่งซื้อ FOX-XP จาก OpenLight ยังเปิดโอกาสเติบโตในตลาดซิลิคอนโฟโตนิกส์เมื่อดาต้าเซ็นเตอร์ AI หันมาใช้การส่งข้อมูลด้วยแสง และหากตลาดซิลิคอนคาร์ไบด์ใน EV ฟื้นตัว ก็จะเป็นแรงหนุนเพิ่มเติมโดยไม่กระทบฝั่ง AI",
+               "opportunityCheck":  "คะแนนโอกาส AI บนหน้าเว็บดูล้าสมัยและประเมินต่ำเกินไปในด้านสัดส่วนรายได้และการเติบโตของตลาด เพราะสัดส่วนซิลิคอนคาร์ไบด์ลดเหลือเพียงราว 10% ของรายได้ FY2026 ขณะที่ระบบเบิร์นอิน AI ระดับแพ็กเกจกำลังขยายตัวแรง และบริษัทปรับเป้ารายได้ FY2027 เป็น $150 ล้านจากงานในมือ $109.3 ล้าน ผมจะปรับเพิ่มคะแนนด้านสัดส่วนรายได้และการเติบโตของตลาด แต่ยังคงระมัดระวังคะแนนด้านคอขวดและอำนาจตั้งราคา เพราะลูกค้ายังกระจุกตัวสูงและผู้ให้บริการไฮเปอร์สเกลมีอำนาจต่อรองมาก",
                "pros":  [
-                            "รายได้ไตรมาส 1 ปีงบฯ 2027 พุ่ง 200% YoY สู่สถิติใหม่ $33.0M เมื่อวันที่ 2 พฤศจิกายน 2026 และพลิกมีกำไร GAAP $7.2M",
-                            "ปรับเพิ่มเป้ารายได้ปีงบฯ 2027 เป็น $150M หนุนด้วยยอดจองไตรมาสเดียว $46.7M และแบ็กล็อก $109.3M",
-                            "ลูกค้ารายใหญ่รับรองชิป AI รุ่นที่สองบนเครื่อง Sonoma สำหรับผลิตปี 2027 พร้อมออเดอร์ต่อเนื่องระบบ WLBI มูลค่า $22M",
-                            "คำสั่งซื้อระบบ FOX-XP จาก OpenLight Photonics เมื่อ 1 ธันวาคม 2026 ยืนยันศักยภาพตลาดซิลิคอนโฟโตนิกส์สำหรับ AI"
+                            "รายได้ Q1 FY2027 โต 200% YoY แตะ $33.0 ล้าน พร้อมอัตรากำไรขั้นต้น Non-GAAP 48.5%",
+                            "งานในมือที่มีผลพุ่งแตะ $109.3 ล้าน รองรับการปรับเพิ่มเป้ารายได้ FY2027 เป็น $150 ล้าน",
+                            "OpenLight Photonics สั่งซื้อเครื่อง FOX-XP ระดับการผลิตจริงเมื่อ 1 ธ.ค. 2026 ยืนยันดีมานด์ซิลิคอนโฟโตนิกส์",
+                            "ฮิสโตแกรม MACD เป็นบวก (+1.23) และราคายืนเหนือเส้นกลาง Bollinger ($49.59) สะท้อนแรงทรงตัวระยะสั้น"
                         ],
                "risks":  [
-                             "การกระจุกตัวของลูกค้าสูง: ลูกค้า 5 อันดับแรกคิดเป็น 70% ของรายได้ปีงบฯ 2026 โดยรายใหญ่สุดอยู่ที่ 26%",
-                             "ลักษณะธุรกิจเครื่องจักรเซมิคอนดักเตอร์ที่มีรอบคำสั่งซื้อไม่สม่ำเสมอ ทำให้รายได้และอัตรากำไรรายไตรมาสผันผวนแรง",
-                             "ความผันผวนของราคาหุ้นสูงมากและการปรับลดมูลค่าหุ้นเมื่อตลาดเทขายกลุ่มฮาร์ดแวร์ AI",
-                             "ความเสี่ยงด้าน dilution จากโครงการเสนอขายหุ้นเพิ่มทุนแบบ ATM มูลค่า $60M"
+                             "การสูญเสียหรือความล่าช้าในการขยายกำลังผลิตของลูกค้า AI ASIC รายใหญ่ที่ใช้ระบบ Sonoma",
+                             "ความเสี่ยงด้านการบริหารซัพพลายเชนและส่งมอบงานขณะที่รายได้ต้องโตถึง 3 เท่าเป็น $150 ล้านใน FY2027",
+                             "แรงกดดันด้านมูลค่าหุ้นของกลุ่มอุปกรณ์เซมิคอนดักเตอร์หรือการชะลอลงทุนดาต้าเซ็นเตอร์ AI",
+                             "ความเสี่ยงด้านเงินทุนหมุนเวียนหรือการออกหุ้นเพิ่มทุน หากกระแสเงินสดจากการดำเนินงานไม่พอรองรับการเติบโต"
                          ],
-               "summary":  "หุ้น Aehr Test Systems (NASDAQ: AEHR) ปิดที่ $44.29 เมื่อวันที่ 10 ธันวาคม 2026 ร่วงลง 70% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $147.40 สวนทางพื้นฐานที่พลิกฟื้นแรง โดยเมื่อ 2 พฤศจิกายน บริษัทงบไตรมาส 1 ปีงบฯ 2027 รายได้พุ่ง 200% YoY สู่ $33.0M แบ็กล็อก $109.3M และปรับเป้ารายได้ทั้งปีเป็น $150M จากดีมานด์เบิร์นอินชิป AI พร้อมรับออเดอร์ซิลิคอนโฟโตนิกส์จาก OpenLight วันที่ 1 ธันวาคม การปรับฐานเกิดจากการลดพีอีทั้งกลุ่มและการขายทำกำไร ทำให้พื้นฐานแข็งแกร่งสวนทางกับกราฟขาลง",
-               "technical":  "ภาพทางเทคนิคของ AEHR ณ วันที่ 10 ธันวาคม 2026 ยังเป็นขาลงชัดเจน ราคาปิดที่ $44.29 (-5.02%) อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่เอ็กซ์โปเนนเชียล (EMA — เส้นค่าเฉลี่ยราคาที่ให้น้ำหนักวันล่าสุดมากเพื่อดูแนวโน้ม) ทั้งสามเส้น ได้แก่ EMA 50 ที่ $59.97, EMA 200 ที่ $68.05 และ EMA 100 ที่ $69.03 โดย EMA 50 ตัดต่ำกว่า EMA 200 ยืนยันแนวโน้มขาลงระยะกลาง ด้านโมเมนตัมเริ่มชะลอแรงลงแต่ยังไม่กลับตัว ค่า RSI 14 (มาตรวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 42.36 อยู่ในโซนอ่อนแรง ส่วน MACD (ตัวชี้วัดโมเมนตัมจากส่วนต่างค่าเฉลี่ยสองเส้น) ยังติดลบที่ -3.94 แต่ตัดเหนือเส้น Signal ที่ -4.48 จนค่า Histogram เป็นบวก +0.54 บ่งชี้แรงขายเริ่มแผ่ว ด้านความผันผวน ราคาอยู่ในครึ่งล่างของกรอบ Bollinger Bands (กรอบความผันผวน 20 วัน) ต่ำกว่าเส้นกลาง $48.72 (แนวต้านแรก) และเหนือขอบล่าง $37.47 (แนวรับระยะสั้น) โดยมีแนวต้านสำคัญแถว $59.96–$59.97 ราคาอยู่ช่วงล่างสุด 19% ของกรอบ 52 สัปดาห์ ($19.90–$147.40) ปริมาณซื้อขาย 1.55 ล้านหุ้นต่ำกว่าค่าเฉลี่ย 20 วัน (2.29 ล้านหุ้น) ถึง 32% จึงยังไม่ใช่แรงเทขายล้างพอร์ต"
+               "summary":  "Aehr Test Systems (AEHR) ปิดที่ $50.70 ณ วันที่ 24 ธ.ค. 2026 ลดลง 3.69% ด้วยวอลุ่มเบาบาง และอยู่ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($147.40) ถึง 65.6% ในทางเทคนิคแนวโน้มยังเป็นขาลงใต้เส้น EMA ทั้งสามเส้น แม้ MACD จะเริ่มเป็นบวกใกล้แนวรับ $49.59 ส่วนปัจจัยพื้นฐานแข็งแกร่งขึ้นมาก โดยรายได้ Q1 FY2027 โต 3 เท่าแตะ $33.0 ล้าน พร้อมงานในมือ $109.3 ล้าน และคำสั่งซื้อจาก OpenLight Photonics เมื่อ 1 ธ.ค. 2026 อย่างไรก็ตาม ความกระจุกตัวของลูกค้า การขายหุ้นของผู้บริหาร และมูลค่าหุ้นยังเป็นตัวกดดันสำคัญ",
+               "technical":  "ภาพรวมทางเทคนิคของ AEHR ยังเป็นขาลงในเชิงแนวโน้ม แต่เริ่มเห็นสัญญาณทรงตัวระยะสั้น ราคาปิด $50.70 ณ วันที่ 24 ธ.ค. 2026 อยู่ต่ำกว่าเส้น EMA 50 ($56.98), EMA 100 ($65.71) และ EMA 200 ($66.36) ซึ่งเป็นเส้นค่าเฉลี่ยเคลื่อนที่ชี้ทิศทางแนวโน้ม โดยเรียงตัวในรูปแบบขาลงชัดเจน ราคาอยู่ในโซน 25% ล่างของกรอบ 52 สัปดาห์ ($19.90–$147.40) ห่างจากจุดสูงสุด 65.6% เมื่อเทียบกับ Bollinger Bands ราคาอยู่เหนือเส้นกลาง ($49.59) เล็กน้อย ระหว่างแนวรับกรอบล่าง ($39.52) และแนวต้านกรอบบน ($59.66) สะท้อนการแกว่งตัวออกข้างมากกว่าการหลุดแนวรับ ด้านโมเมนตัม RSI 14 — ดัชนีวัดแรงซื้อขายช่วง 0–100 ที่ต่ำกว่า 30 คือขายมากเกินไป — อยู่ที่ระดับกลาง 48.81 ขณะที่ MACD 12/26/9 (-0.47) แม้ยังต่ำกว่าศูนย์แต่อยู่เหนือเส้น Signal (-1.70) ทำให้ฮิสโตแกรมเป็นบวก (+1.23) บ่งชี้ว่าแรงขายเริ่มชะลอ วอลุ่มวันที่ 24 ธ.ค. อยู่ที่ 771,400 หุ้น ต่ำกว่าค่าเฉลี่ย 20 วัน (1,682,125 หุ้น) ถึง 54% แสดงว่าการย่อตัว 3.69% ในช่วงวันหยุดยังขาดแรงขายยืนยัน แนวรับสำคัญอยู่ที่ $49.59 และ $39.52 แนวต้านอยู่ที่ $56.98 และ $59.66"
            },
     "sources":  [
                     {
-                        "date":  "2026-11-02",
+                        "date":  "2026-12-01",
                         "publisher":  "Aehr Test Systems",
-                        "title":  "Aehr Test Systems Reports Record First Quarter Fiscal 2027 Revenue of $33.0 Million",
-                        "url":  "https://www.aehr.com"
+                        "title":  "Aehr Test Systems Receives First FOX-XP Production Wafer-Level Burn-In Order from OpenLight Photonics",
+                        "url":  "https://www.aehr.com/"
+                    },
+                    {
+                        "date":  "2026-11-02",
+                        "publisher":  "SEC / Aehr Test Systems",
+                        "title":  "Aehr Test Systems Reports Q1 Fiscal 2027 Financial Results and FY2026 Form 10-K",
+                        "url":  "https://www.sec.gov/"
                     },
                     {
                         "date":  "2026-12-01",
-                        "publisher":  "Nasdaq",
-                        "title":  "Aehr Test Systems Receives First FOX-XP Production Wafer-Level Burn-In Order from OpenLight Photonics",
-                        "url":  "https://www.nasdaq.com/market-activity/stocks/aehr"
+                        "publisher":  "Silicon Semiconductor",
+                        "title":  "Aehr and OpenLight Photonics FOX-XP Silicon Photonics Order Coverage",
+                        "url":  "https://siliconsemiconductor.net/"
                     },
                     {
-                        "date":  "2026-07-27",
-                        "publisher":  "SEC EDGAR",
-                        "title":  "Aehr Test Systems Form 10-K (FY2026) and Form 10-Q (Q1 FY2027) Filings (CIK 0001040470)",
-                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0001040470"
+                        "date":  "2026-12-22",
+                        "publisher":  "Seeking Alpha",
+                        "title":  "AEHR Pullback and Semiconductor Sector Volatility Coverage",
+                        "url":  "https://seekingalpha.com/"
                     },
                     {
-                        "date":  "2026-11-03",
-                        "publisher":  "Stock Analysis",
-                        "title":  "Aehr Test Systems (AEHR) Stock Forecast \u0026 Analyst Price Targets",
-                        "url":  "https://stockanalysis.com/stocks/aehr/forecast"
+                        "date":  "2026-12-22",
+                        "publisher":  "GuruFocus",
+                        "title":  "Aehr Test Systems Valuation Metrics and Insider Selling Summary",
+                        "url":  "https://www.gurufocus.com/"
+                    },
+                    {
+                        "date":  "2026-12-22",
+                        "publisher":  "MarketBeat",
+                        "title":  "Aehr Test Systems Analyst Ratings and Price Movement Summary",
+                        "url":  "https://www.marketbeat.com/"
                     }
                 ],
     "revenueMix":  {
                        "fiscalYear":  "FY2026",
                        "segments":  [
                                         {
-                                            "ai":  "ai",
-                                            "name":  "AI Processors \u0026 Accelerators Test/Burn-In",
-                                            "name_th":  "ระบบทดสอบและเบิร์นอินชิป AI และโปรเซสเซอร์",
-                                            "pct":  71
+                                            "ai":  "partly",
+                                            "name":  "Other wafer-level test (AI, photonics \u0026 legacy)",
+                                            "name_th":  "ระบบทดสอบระดับเวเฟอร์อื่นๆ (AI, โฟโตนิกส์ และอื่นๆ)",
+                                            "pct":  53
                                         },
                                         {
-                                            "ai":  "partly",
-                                            "name":  "Optical \u0026 Silicon Photonics Test/Burn-In",
-                                            "name_th":  "ระบบทดสอบอุปกรณ์ออปติคัลและซิลิคอนโฟโตนิกส์",
-                                            "pct":  20
+                                            "ai":  "ai",
+                                            "name":  "Package-level burn-in (Sonoma/Tahoe) \u0026 other",
+                                            "name_th":  "ระบบเบิร์นอินระดับแพ็กเกจ (Sonoma/Tahoe) และอื่นๆ",
+                                            "pct":  37
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Silicon Carbide (EV/Power) \u0026 Other",
-                                            "name_th":  "ชิปซิลิคอนคาร์ไบด์ (EV/พลังงาน) และอื่นๆ",
-                                            "pct":  9
+                                            "name":  "Silicon carbide (EV/power) wafer-level test",
+                                            "name_th":  "ระบบทดสอบระดับเวเฟอร์สำหรับซิลิคอนคาร์ไบด์ (EV/พลังงาน)",
+                                            "pct":  10
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/edgar/browse/?CIK=0001040470"
+                       "source":  "https://www.sec.gov/"
                    }
 }

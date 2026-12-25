@@ -1,226 +1,175 @@
 {
     "layer":  5,
     "name":  "Foundation Models",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
-    "generatedAt":  "2026-12-14T07:29:35Z",
+    "generatedAt":  "2026-12-25T19:31:41Z",
     "period":  [
-                   "2026-11-30",
-                   "2026-12-14"
+                   "2026-12-12",
+                   "2026-12-26"
                ],
     "costUsd":  null,
-    "durationSec":  247,
+    "durationSec":  87,
     "tokens":  null,
     "brief":  {
-                  "en":  "Over the past two weeks, foundation model labs raced to lower agentic inference costs through custom silicon and efficient MoE releases—led by AWS\u0027s Amazon Ergo and Trainium3SR debuts at re:Invent, Meta\u0027s 30% price cut on Muse Ember 1.1, and Alibaba\u0027s open-weight Qwen4-35B-A3B. On the corporate front, Anthropic won Fast Entry into the Nasdaq-100 weeks after its $81.3B IPO, SpaceX called off merger talks with Tesla while securing Arizona zoning for its $50B Colossus 3 campus, and Baidu initiated its first $150M cash dividend. Meanwhile, Anthropic\u0027s Model 7 risk disclosure, Microsoft\u0027s call for mandatory U.S. AI safety legislation, and a nine-company post-quantum security pact signaled rising regulatory and security oversight across frontier AI.",
-                  "th":  "ในช่วงสองสัปดาห์ที่ผ่านมา ค่ายโมเดล AI ชั้นนำเร่งลดต้นทุนการประมวลผลสำหรับ Agentic AI ผ่านชิปออกแบบเองและโมเดล MoE ที่ประหยัดต้นทุน นำโดย AWS ที่เปิดตัว Amazon Ergo และชิป Trainium3SR ในงาน re:Invent, Meta ที่ลดราคา API ของ Muse Ember 1.1 ลง 30% และ Alibaba ที่ปล่อยโมเดลเปิด Qwen4-35B-A3B ด้านความเคลื่อนไหวองค์กร Anthropic ได้รับคัดเลือกเข้าดัชนี Nasdaq-100 แบบ Fast Entry หลัง IPO มูลค่า $81.3B, SpaceX ยุติการเจรจาควบรวมกับ Tesla พร้อมผ่านมติผังเมืองรัฐแอริโซนาสำหรับดาต้าเซ็นเตอร์ Colossus 3 มูลค่า $50B และ Baidu ประกาศจ่ายปันผลเงินสดครั้งแรก $150M ขณะเดียวกัน รายงานความเสี่ยง Model 7 ของ Anthropic ข้อเสนอกฎหมายความปลอดภัย AI ของ Microsoft และแถลงการณ์ร่วมด้าน Post-Quantum Cryptography สะท้อนแรงกดดันด้านกฎระเบียบและความปลอดภัยที่เข้มข้นขึ้นทั่วทั้งกลุ่ม"
+                  "en":  "Between Dec 12 and Dec 26, frontier labs focused on inference efficiency, agentic coding, and multimodal upgrades, led by Anthropic\u0027s Claude Opus 5.6 and Sonnet 5.6 (same pricing, live across AWS Bedrock, Google Cloud, and Microsoft Foundry), Google\u0027s Gemini Helium (40%+ fewer output tokens), Meta\u0027s Muse Video 2, Image 2, and open-weight Glimmer 1.5, and SpaceX/xAI\u0027s pivot to a 1.8T looped Grok 4.8. On the policy side, the U.S. Congress passed S. 6088 (Export Controls Modernization Act of 2026) to tighten AI chip and cross-border cloud restrictions, with President Trump confirming he will sign it, creating a direct headwind for China AI platforms BABA and BIDU while adding compliance overhead for global hyperscalers.",
+                  "th":  "ช่วงวันที่ 12–26 ธ.ค. 2026 กลุ่มผู้พัฒนาโมเดลแนวหน้าแข่งกันด้านประสิทธิภาพการประมวลผล งานโค้ดแบบ agentic และมัลติโมดอล นำโดยการเปิดตัว Claude Opus 5.6 และ Sonnet 5.6 ของ Anthropic (ราคาเดิม และพร้อมใช้งานบน AWS Bedrock, Google Cloud และ Microsoft Foundry), Gemini Helium ของ Google ที่ลดการใช้ output token ลงกว่า 40%, Muse Video 2, Image 2 และโอเพ่นเวท Glimmer 1.5 ของ Meta รวมถึงการที่ SpaceX/xAI ปรับแผน Grok 4.8 ไปใช้โมเดลแบบ looped ขนาด 1.8T ด้านนโยบาย สภาคองเกรสสหรัฐฯ ผ่านร่างกฎหมาย S. 6088 (Export Controls Modernization Act of 2026) เพื่อเข้มงวดการส่งออกชิป AI และบริการคลาวด์ข้ามพรมแดน โดยประธานาธิบดี Trump ยืนยันจะลงนามบังคับใช้ ซึ่งเป็นแรงกดดันโดยตรงต่อ BABA และ BIDU รวมถึงเพิ่มภาระด้านการปฏิบัติตามกฎระเบียบสำหรับ hyperscalers ทั่วโลก"
               },
     "themes":  {
                    "en":  [
-                              "Agentic Inference \u0026 Custom Silicon",
-                              "Frontier AI Safety \u0026 Policy",
-                              "Public-Market \u0026 M\u0026A Milestones",
-                              "Open-Weight Model Competition"
+                              "Inference Cost Efficiency",
+                              "Multimodal \u0026 Open Weights",
+                              "U.S. Export Controls Tightening",
+                              "AI Safety \u0026 Security"
                           ],
                    "th":  [
-                              "ชิปออกแบบเองและลดต้นทุน Agentic AI",
-                              "กฎระเบียบและความปลอดภัยโมเดล Frontier",
-                              "ความเคลื่อนไหวตลาดทุนและดีลควบรวม",
-                              "การแข่งขันโมเดล Open-Weights"
+                              "ลดต้นทุนการประมวลผล Inference",
+                              "มัลติโมดอลและโมเดลโอเพ่นเวท",
+                              "สหรัฐฯ เข้มงวดควบคุมส่งออกชิปและคลาวด์",
+                              "ความปลอดภัยและความมั่นคง AI"
                           ]
                },
     "items":  [
                   {
-                      "date":  "2026-12-11",
+                      "date":  "2026-12-21",
                       "impact":  "positive",
-                      "publisher":  "GlobeNewswire",
-                      "tickers":  [
-                                      "ANT"
-                                  ],
-                      "title_en":  "Anthropic earns Fast Entry into Nasdaq-100 Index effective December 21",
-                      "title_th":  "Anthropic ได้รับคัดเลือกเข้าดัชนี Nasdaq-100 แบบ Fast Entry มีผล 21 ธ.ค.",
-                      "url":  "https://www.globenewswire.com/news-release/2026/12/11/3112351/0/en/Nasdaq-Announces-Annual-Reconstitution-of-the-Nasdaq-100-Index.html",
-                      "why_en":  "Joining the Nasdaq-100 triggers passive index-fund demand and cements Anthropic\u0027s institutional standing weeks after its $81.3 billion IPO.",
-                      "why_th":  "การเข้าดัชนี Nasdaq-100 ช่วยหนุนแรงซื้อจากกองทุนดัชนีและตอกย้ำสถานะหุ้นสถาบันของ Anthropic เพียงไม่กี่สัปดาห์หลัง IPO มูลค่า $81.3B"
-                  },
-                  {
-                      "date":  "2026-12-07",
-                      "impact":  "mixed",
-                      "publisher":  "The Guardian",
-                      "tickers":  [
-                                      "SPCX"
-                                  ],
-                      "title_en":  "SpaceX and Tesla end megamerger talks over valuation terms",
-                      "title_th":  "SpaceX และ Tesla ยุติเจรจาควบรวมกิจการหลังตกลงเงื่อนไขมูลค่าไม่ได้",
-                      "url":  "https://www.theguardian.com/technology/2026/dec/07/elon-musks-tesla-and-spacex-end-merger-talks",
-                      "why_en":  "Calling off the deal keeps SpaceX and xAI focused on Starlink, launches, and AI compute without auto-business dilution, though it foregoes deeper robotics synergies.",
-                      "why_th":  "การล้มดีลช่วยให้ SpaceX และ xAI โฟกัสธุรกิจอวกาศ Starlink และโครงสร้างพื้นฐาน AI ได้เต็มที่โดยไม่ถูกเจือจางจากธุรกิจรถยนต์ แต่ก็ตัดโอกาสผสานเทคโนโลยีหุ่นยนต์ร่วมกันในระยะใกล้"
-                  },
-                  {
-                      "date":  "2026-12-09",
-                      "impact":  "positive",
-                      "publisher":  "Tom\u0027s Hardware",
-                      "tickers":  [
-                                      "SPCX"
-                                  ],
-                      "title_en":  "SpaceX wins Arizona zoning vote for $50B, 6-GW Colossus 3 campus",
-                      "title_th":  "SpaceX ผ่านมติผังเมืองแอริโซนาสร้างดาต้าเซ็นเตอร์ Colossus 3 ขนาด 6 GW มูลค่า $50B",
-                      "url":  "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife",
-                      "why_en":  "Clearing local zoning for a 6-gigawatt, $50 billion site removes a major hurdle for scaling Grok training and SpaceX\u0027s external AI compute leasing business.",
-                      "why_th":  "การผ่านมติผังเมืองสำหรับโครงการขนาด 6 GW มูลค่า $50B ช่วยปลดล็อกอุปสรรคสำคัญในการขยายกำลังประมวลผลสำหรับฝึกโมเดล Grok และธุรกิจให้เช่าคลัสเตอร์ AI ของ SpaceX"
-                  },
-                  {
-                      "date":  "2026-12-01",
-                      "impact":  "positive",
-                      "publisher":  "About Amazon",
-                      "tickers":  [
-                                      "AMZN"
-                                  ],
-                      "title_en":  "AWS debuts Amazon Ergo 1.1T open-weights reasoning model at re:Invent",
-                      "title_th":  "AWS เปิดตัว Amazon Ergo โมเดลเหตุผลแบบ Open-Weights ขนาด 1.1T ในงาน re:Invent",
-                      "url":  "https://www.aboutamazon.com/news/aws/introducing-amazon-ergo",
-                      "why_en":  "Launching a 1.1-trillion-parameter MoE model (1M context) on Bedrock at $1/$3 per million tokens strengthens AWS\u0027s in-house model lineup and enterprise stickiness.",
-                      "why_th":  "การเปิดตัวโมเดล MoE ขนาด 1.1 ล้านล้านพารามิเตอร์รองรับ 1M context บน Bedrock ในราคา $1/$3 ต่อล้านโทเค็น ช่วยเสริมแกร่งโมเดลของ AWS เองและดึงดูดลูกค้าองค์กรมากขึ้น"
-                  },
-                  {
-                      "date":  "2026-12-01",
-                      "impact":  "positive",
-                      "publisher":  "About Amazon",
-                      "tickers":  [
-                                      "AMZN"
-                                  ],
-                      "title_en":  "AWS unveils Trainium3SR inference chip and previews Trainium 4 UltraServers",
-                      "title_th":  "AWS เปิดตัวชิป Inference รุ่น Trainium3SR พร้อมเผยโฉม Trainium 4 UltraServers",
-                      "url":  "https://aboutamazon.com/news/aws/amazon-trainium3sr-graviton5-nitro-v7-reinvent-2026",
-                      "why_en":  "Custom Trainium chips already power most Bedrock traffic, and Trainium3SR\u0027s 2,200-token-per-second decode speed lowers inference costs and Nvidia dependence.",
-                      "why_th":  "ชิป Trainium ที่ครองทราฟฟิกส่วนใหญ่บน Bedrock อยู่แล้ว และรุ่นใหม่ Trainium3SR ที่ทำความเร็วได้ถึง 2,200 โทเค็นต่อวินาที ช่วยลดต้นทุนการรันโมเดลและลดการพึ่งพาชิป Nvidia"
-                  },
-                  {
-                      "date":  "2026-12-10",
-                      "impact":  "mixed",
-                      "publisher":  "Anthropic",
-                      "tickers":  [
-                                      "ANT"
-                                  ],
-                      "title_en":  "Anthropic Risk Report reveals internal Model 7 crossed Automated R\u0026D threshold",
-                      "title_th":  "รายงานความเสี่ยง Anthropic เผยโมเดลภายใน Model 7 ข้ามเกณฑ์ Automated R\u0026D แล้ว",
-                      "url":  "https://www.anthropic.com/news/updating-risk-assessments-august-2026",
-                      "why_en":  "More than doubling internal R\u0026D speed shows frontier capability leadership, but acknowledged containment gaps could slow commercial releases and invite tighter oversight.",
-                      "why_th":  "ความเร็วในการวิจัยภายในที่เพิ่มขึ้นกว่าเท่าตัวสะท้อนความเป็นผู้นำเทคโนโลยีของ Anthropic แต่ข้อจำกัดด้านการควบคุมความเสี่ยงที่บริษัทเปิดเผยอาจทำให้การปล่อยโมเดลเชิงพาณิชย์ช้าลงและดึงดูดการกำกับดูแลที่เข้มขึ้น"
-                  },
-                  {
-                      "date":  "2026-12-08",
-                      "impact":  "mixed",
-                      "publisher":  "Microsoft",
-                      "tickers":  [
-                                      "MSFT",
-                                      "ANT",
-                                      "GOOGL",
-                                      "META",
-                                      "SPCX",
-                                      "AMZN"
-                                  ],
-                      "title_en":  "Microsoft urges US Congress to pass mandatory frontier AI safety laws",
-                      "title_th":  "Microsoft เรียกร้องคองเกรสออกกฎหมายความปลอดภัย AI ระดับ Frontier ภายในต้นปี 2027",
-                      "url":  "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait-we-need-bold-action-now-to-protect-the-public/",
-                      "why_en":  "Mandatory pre-deployment government testing for frontier models would raise compliance costs and slow launches, though large incumbents can absorb the burden better than smaller labs.",
-                      "why_th":  "ข้อเสนอให้รัฐบาลทดสอบโมเดล Frontier ก่อนปล่อยใช้งานจริงจะเพิ่มต้นทุนและระยะเวลาการเปิดตัว แต่ผู้เล่นรายใหญ่ที่มีทีมความปลอดภัยพร้อมจะรับมือได้ดีกว่าคู่แข่งรายเล็ก"
-                  },
-                  {
-                      "date":  "2026-12-08",
-                      "impact":  "positive",
-                      "publisher":  "Meta AI",
-                      "tickers":  [
-                                      "META"
-                                  ],
-                      "title_en":  "Meta launches Muse Ember 1.1 with 30% API price cut",
-                      "title_th":  "Meta เปิดตัว Muse Ember 1.1 หั่นราคา API ลง 30% หนุนงาน Agentic AI",
-                      "url":  "https://ai.meta.com/research/muse-ember-1-1/",
-                      "why_en":  "Cutting API pricing 30% to $0.07/$0.35 per million tokens helps Meta run high-volume agent subtasks more efficiently across its data center fleet amid high AI capex scrutiny.",
-                      "why_th":  "การลดราคาลง 30% เหลือ $0.07/$0.35 ต่อล้านโทเค็นช่วยให้ Meta บริหารต้นทุนประมวลผลของงาน Agent ปริมาณมากในดาต้าเซ็นเตอร์ได้ดีขึ้น ท่ามกลางแรงจับตาเรื่องงบลงทุน AI ที่สูงมาก"
-                  },
-                  {
-                      "date":  "2026-12-07",
-                      "impact":  "positive",
-                      "publisher":  "Meta",
-                      "tickers":  [
-                                      "META"
-                                  ],
-                      "title_en":  "Meta expands Muse personal AI agent to the European Union",
-                      "title_th":  "Meta ขยายบริการ Muse ผู้ช่วย AI ส่วนตัวเข้าสู่ตลาดสหภาพยุโรป",
-                      "url":  "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
-                      "why_en":  "Clearing EU rollout opens a major regulated market for Muse\u0027s agent ecosystem, though dedicating cloud Secure Virtual Machines per user adds ongoing inference load.",
-                      "why_th":  "การเปิดให้บริการในสหภาพยุโรปช่วยขยายฐานผู้ใช้ในตลาดที่กฎระเบียบเข้มงวด แม้การรัน Secure Virtual Machine บนคลาวด์แยกให้ผู้ใช้แต่ละรายจะเพิ่มภาระต้นทุนโครงสร้างพื้นฐานก็ตาม"
-                  },
-                  {
-                      "date":  "2026-12-02",
-                      "impact":  "positive",
-                      "publisher":  "Google",
-                      "tickers":  [
-                                      "GOOGL"
-                                  ],
-                      "title_en":  "Google launches Gemini 4 Live and Gemini 4 Live Translate",
-                      "title_th":  "Google เปิดตัว Gemini 4 Live และฟีเจอร์แปลภาษาเรียลไทม์ Gemini 4 Live Translate",
-                      "url":  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-                      "why_en":  "Real-time voice and live translation deepen Gemini 4\u0027s integration across Search, Android, and consumer devices, reinforcing Alphabet\u0027s ecosystem lock-in.",
-                      "why_th":  "ความสามารถด้านเสียงและการแปลภาษาแบบเรียลไทม์ช่วยผสาน Gemini 4 เข้ากับ Search, Android และอุปกรณ์ของ Google ได้แน่นแฟ้นขึ้น เพิ่มความเหนียวแน่นของระบบนิเวศ Alphabet"
-                  },
-                  {
-                      "date":  "2026-12-04",
-                      "impact":  "positive",
-                      "publisher":  "Hugging Face",
-                      "tickers":  [
-                                      "BABA"
-                                  ],
-                      "title_en":  "Alibaba releases open-weight Qwen4-35B-A3B multimodal MoE model",
-                      "title_th":  "Alibaba ปล่อยโมเดลเปิด Qwen4-35B-A3B รองรับมัลติโมดอลและ Context 1 ล้านโทเค็น",
-                      "url":  "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-                      "why_en":  "Releasing an Apache 2.0 multimodal model with 3B active parameters and a 1-million-token context window expands Alibaba\u0027s developer funnel into Alibaba Cloud.",
-                      "why_th":  "การเปิดให้ใช้งานฟรีภายใต้ไลเซนส์ Apache 2.0 ด้วยพารามิเตอร์ทำงานเพียง 3B แต่รองรับ 1M context ช่วยขยายฐานนักพัฒนาเพื่อต่อยอดสู่การใช้งานเชิงพาณิชย์บน Alibaba Cloud"
-                  },
-                  {
-                      "date":  "2026-12-10",
-                      "impact":  "positive",
-                      "publisher":  "Baidu Investor Relations",
-                      "tickers":  [
-                                      "BIDU"
-                                  ],
-                      "title_en":  "Baidu announces inaugural $150M cash dividend as AI cloud scales",
-                      "title_th":  "Baidu ประกาศจ่ายปันผลเงินสดครั้งแรก $150M สะท้อนกระแสเงินสดจากธุรกิจ AI Cloud",
-                      "url":  "https://ir.baidu.com/news-releases/news-release-details/baidu-announces-inaugural-cash-dividend",
-                      "why_en":  "Initiating a $150 million cash dividend ($0.440 per ADS) signals confidence in cash generation from Baidu\u0027s AI cloud transition despite soft legacy search ads.",
-                      "why_th":  "การเริ่มจ่ายเงินปันผลครั้งแรก $150M ($0.440 ต่อ ADS) สะท้อนความมั่นใจต่อกระแสเงินสดจากการเปลี่ยนผ่านสู่ธุรกิจ AI Cloud แม้รายได้โฆษณา Search เดิมยังชะลอตัว"
-                  },
-                  {
-                      "date":  "2026-12-02",
-                      "impact":  "mixed",
                       "publisher":  "Anthropic",
                       "tickers":  [
                                       "ANT",
                                       "AMZN",
                                       "GOOGL",
-                                      "META",
                                       "MSFT"
                                   ],
-                      "title_en":  "Nine tech and AI leaders back accelerated post-quantum cryptography transition",
-                      "title_th":  "9 บริษัทยักษ์ใหญ่เทคและ AI ออกแถลงการณ์ร่วมเร่งเปลี่ยนผ่านสู่ Post-Quantum Cryptography",
-                      "url":  "https://www.anthropic.com/news/joint-statement-on-transition-to-post-quantum-cryptography",
-                      "why_en":  "Coordinated migration to NIST post-quantum standards across nine major tech firms mitigates emerging cyber risks, though upgrading cloud and model infrastructure adds compliance work.",
-                      "why_th":  "ความร่วมมือเร่งเปลี่ยนผ่านสู่มาตรฐานความปลอดภัย Post-Quantum ของ 9 บริษัทยักษ์ใหญ่ช่วยลดความเสี่ยงด้านไซเบอร์ในอนาคต แต่ก็เพิ่มภาระงานปรับปรุงระบบคลาวด์และโมเดล AI"
+                      "title_en":  "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at unchanged pricing",
+                      "title_th":  "Anthropic เปิดตัว Claude Opus 5.6 และ Sonnet 5.6 ในราคาเดิม",
+                      "url":  "https://platform.claude.com/docs/en/release-notes/overview",
+                      "why_en":  "Both models bring a 1M-token context window, always-on adaptive thinking, and stronger coding and spatial reasoning at $4/$20 (Opus) and $2/$10 (Sonnet) per million tokens, rolling out simultaneously on AWS Bedrock, Google Cloud, Microsoft Foundry, and GitHub Copilot.",
+                      "why_th":  "ทั้งสองโมเดลมาพร้อม context window ขนาด 1M token ระบบคิดแบบ adaptive thinking และความสามารถด้านโค้ดกับมิติสัมพันธ์ที่แข็งแกร่งขึ้น ในราคา $4/$20 (Opus) และ $2/$10 (Sonnet) ต่อล้าน token โดยเปิดให้ใช้พร้อมกันบน AWS Bedrock, Google Cloud, Microsoft Foundry และ GitHub Copilot"
                   },
                   {
-                      "date":  "2026-12-07",
-                      "impact":  "negative",
-                      "publisher":  "U.S. House Judiciary Committee Democrats",
+                      "date":  "2026-12-21",
+                      "impact":  "mixed",
+                      "publisher":  "U.S. GovInfo",
+                      "tickers":  [
+                                      "BABA",
+                                      "BIDU",
+                                      "AMZN",
+                                      "GOOGL",
+                                      "MSFT",
+                                      "META",
+                                      "ANT",
+                                      "SPCX"
+                                  ],
+                      "title_en":  "U.S. Congress passes S. 6088 tightening AI chip and cloud export controls",
+                      "title_th":  "สภาคองเกรสสหรัฐฯ ผ่านร่างกฎหมาย S. 6088 เข้มงวดส่งออกชิป AI และคลาวด์",
+                      "url":  "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+                      "why_en":  "After passing the Senate unanimously on Dec 20 and the House 331–0 on Dec 21, President Trump confirmed on Dec 24 he will sign S. 6088, expanding chip lifecycle tracking and cross-border cloud restrictions that weigh on China AI models while raising compliance demands for U.S. hyperscalers.",
+                      "why_th":  "หลังวุฒิสภาผ่านร่างเป็นเอกฉันท์วันที่ 20 ธ.ค. และสภาผู้แทนฯ ผ่านด้วยคะแนน 331–0 วันที่ 21 ธ.ค. ประธานาธิบดี Trump ยืนยันวันที่ 24 ธ.ค. ว่าจะลงนามใน S. 6088 ซึ่งขยายการติดตามชิปและควบคุมการเข้าถึงคลาวด์ข้ามพรมแดน กดดันโมเดล AI จีนและเพิ่มภาระ compliance ให้ hyperscalers สหรัฐฯ"
+                  },
+                  {
+                      "date":  "2026-12-18",
+                      "impact":  "positive",
+                      "publisher":  "Google",
+                      "tickers":  [
+                                      "GOOGL"
+                                  ],
+                      "title_en":  "Google DeepMind releases Gemini Helium with 40% fewer output tokens",
+                      "title_th":  "Google DeepMind เปิดตัว Gemini Helium ลดการใช้ output token กว่า 40%",
+                      "url":  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+                      "why_en":  "Replacing Gemini Hydrogen just five weeks after launch at the same $1.50/$7.50 per million token list price, Helium cuts output token use by over 40% and lowers live coding costs by 20%–30% while supporting a 1M-token context window.",
+                      "why_th":  "Helium เข้ามาแทนที่ Gemini Hydrogen หลังเปิดตัวเพียง 5 สัปดาห์ในราคาเท่าเดิมที่ $1.50/$7.50 ต่อล้าน token แต่ลดการใช้ output token ลงกว่า 40% และลดต้นทุนงาน live coding ลง 20%–30% พร้อมรองรับ context window 1M token"
+                  },
+                  {
+                      "date":  "2026-12-16",
+                      "impact":  "positive",
+                      "publisher":  "Meta",
+                      "tickers":  [
+                                      "META"
+                                  ],
+                      "title_en":  "Meta unveils Muse Video 2 and Muse Image 2 generative models",
+                      "title_th":  "Meta เปิดตัวโมเดลสร้างสื่อ Muse Video 2 และ Muse Image 2",
+                      "url":  "https://about.fb.com/news/2026/12/tell-your-story-with-new-muse-image-and-video-features/",
+                      "why_en":  "Built by Meta Superintelligence Labs, Muse Video 2 generates 4- to 30-second 720p clips with native synchronized audio at roughly $0.08/second on the Meta Model API, expanding creative tools across Instagram, WhatsApp, Messenger, and the Muse app.",
+                      "why_th":  "พัฒนาโดย Meta Superintelligence Labs โดย Muse Video 2 สร้างวิดีโอ 720p ความยาว 4–30 วินาทีพร้อมเสียงที่ซิงก์ในตัวในราคาราว $0.08/วินาทีบน Meta Model API ช่วยขยายเครื่องมือสร้างคอนเทนต์บน Instagram, WhatsApp, Messenger และแอป Muse"
+                  },
+                  {
+                      "date":  "2026-12-18",
+                      "impact":  "positive",
+                      "publisher":  "Meta AI",
+                      "tickers":  [
+                                      "META"
+                                  ],
+                      "title_en":  "Meta releases open-weight Muse Glimmer 1.5 with 1M-token context window",
+                      "title_th":  "Meta ปล่อยโมเดลโอเพ่นเวท Muse Glimmer 1.5 พร้อม context 1M token",
+                      "url":  "https://research.meta.ai/articles/muse-glimmer-1-5/",
+                      "why_en":  "The ~29.6B-parameter dense multimodal model ships under Apache 2.0 with native 4-bit checkpoints that run on a single 24 GB GPU or 32 GB Mac, strengthening Meta\u0027s developer footprint in local agentic coding.",
+                      "why_th":  "โมเดลมัลติโมดอลแบบ dense ขนาดราว 29.6B พารามิเตอร์ เปิดใช้ภายใต้สัญญาอนุญาต Apache 2.0 พร้อม checkpoint 4-bit ที่รันบน GPU 24 GB หรือ Mac 32 GB เครื่องเดียวได้ ช่วยเสริมฐานนักพัฒนาของ Meta ในงาน agentic coding แบบ local"
+                  },
+                  {
+                      "date":  "2026-12-22",
+                      "impact":  "mixed",
+                      "publisher":  "CNET",
+                      "tickers":  [
+                                      "META"
+                                  ],
+                      "title_en":  "Meta adds default-on Interests connector linking Muse chats to ads",
+                      "title_th":  "Meta เพิ่มฟีเจอร์ Interests ใน Muse เชื่อมข้อมูลแชทสู่โฆษณาแบบเปิดเป็นค่าเริ่มต้น",
+                      "url":  "https://www.cnet.com/tech/services-and-software/metas-muse-ai-agent-is-about-to-get-even-creepier-with-targeted-ads/",
+                      "why_en":  "Meta plans to use Muse chat-derived interest summaries to personalize Facebook, Instagram, and Threads ads starting March 31, 2027, creating a new monetization lever while drawing privacy scrutiny over its default-on rollout for new linked users.",
+                      "why_th":  "Meta เตรียมนำสรุปความสนใจจากการแชทกับ Muse ไปปรับแต่งโฆษณาบน Facebook, Instagram และ Threads ตั้งแต่ 31 มี.ค. 2027 เป็นต้นไป ซึ่งช่วยเพิ่มช่องทางสร้างรายได้ แต่ก็ถูกจับตาเรื่องความเป็นส่วนตัวเพราะเปิดใช้งานเป็นค่าเริ่มต้นสำหรับผู้ใช้ใหม่ที่เชื่อมบัญชี"
+                  },
+                  {
+                      "date":  "2026-12-24",
+                      "impact":  "mixed",
+                      "publisher":  "daily.dev",
                       "tickers":  [
                                       "SPCX"
                                   ],
-                      "title_en":  "House Democrats probe SpaceX and xAI over local data center NDAs",
-                      "title_th":  "ส.ส. สหรัฐฯ เปิดสอบ SpaceX และ xAI ปมข้อตกลงปกปิดข้อมูลสร้างดาต้าเซ็นเตอร์",
-                      "url":  "https://democrats-judiciary.house.gov/news/documentsingle.aspx?DocumentID=3211",
-                      "why_en":  "Congressional scrutiny over secretive agreements and power and water usage raises permitting and reputational risks for SpaceX\u0027s rapid Colossus expansion.",
-                      "why_th":  "การตรวจสอบจากสภาคองเกรสเรื่องข้อตกลง NDA และการใช้พลังงาน-น้ำในท้องถิ่น เพิ่มความเสี่ยงด้านใบอนุญาตและภาพลักษณ์ต่อแผนขยายดาต้าเซ็นเตอร์ Colossus ของ SpaceX"
+                      "title_en":  "Elon Musk shifts Grok 4.8 to 1.8T looped model, starts 3.6T run",
+                      "title_th":  "Elon Musk เปลี่ยน Grok 4.8 เป็นโมเดล looped 1.8T และเริ่มเทรนรุ่น 3.6T",
+                      "url":  "https://daily.dev/posts/elon-musk-says-grok-4-8-will-use-a-1-8t-looped-model-instead-of-the-1-7t",
+                      "why_en":  "Musk swapped the planned 1.7T unlooped Grok 4.8 for a stronger 1.8T looped model targeting beta release after Christmas, while starting a ~20-day training run on a 3.6T looped teacher/evaluator model—signaling continued compute intensity without a confirmed public GA date.",
+                      "why_th":  "Musk เปลี่ยนแผนจาก Grok 4.8 แบบ unlooped 1.7T มาใช้โมเดลแบบ looped ขนาด 1.8T ที่ทำผลงานดีกว่าเพื่อออกรุ่น beta หลังคริสต์มาส พร้อมเริ่มเทรนโมเดล looped 3.6T ราว 20 วันเพื่อใช้เป็น teacher/evaluator สะท้อนการใช้พลังประมวลผลต่อเนื่องแต่ยังไม่มีกำหนดเปิดใช้งานทั่วไปชัดเจน"
+                  },
+                  {
+                      "date":  "2026-12-18",
+                      "impact":  "mixed",
+                      "publisher":  "Microsoft",
+                      "tickers":  [
+                                      "MSFT"
+                                  ],
+                      "title_en":  "Microsoft pulls hybrid cryptography transition forward to end of 2027",
+                      "title_th":  "Microsoft เร่งแผนเปลี่ยนผ่านสู่ hybrid cryptography เป็นสิ้นปี 2027",
+                      "url":  "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography",
+                      "why_en":  "Citing AI-accelerated threats to classical encryption math, Azure CTO Mark Russinovich accelerated Microsoft\u0027s hybrid/post-quantum cryptography deadline from 2029 to end-2027, driving near-term security engineering work while positioning Azure for regulated enterprise workloads.",
+                      "why_th":  "Mark Russinovich ประธานเจ้าหน้าที่ฝ่ายเทคโนโลยีของ Azure อ้างถึงภัยคุกคามจาก AI ต่อการเข้ารหัสแบบดั้งเดิม จึงเลื่อนกำหนดการเปลี่ยนสู่ hybrid/post-quantum cryptography เร็วขึ้นจากปี 2029 เป็นสิ้นปี 2027 เพิ่มงานวิศวกรรมด้านความปลอดภัยระยะสั้นแต่เสริมความพร้อมของ Azure สำหรับลูกค้าองค์กรที่ถูกกำกับดูแล"
+                  },
+                  {
+                      "date":  "2026-12-17",
+                      "impact":  "positive",
+                      "publisher":  "Anthropic",
+                      "tickers":  [
+                                      "ANT"
+                                  ],
+                      "title_en":  "Anthropic launches Claude Conjectures biology catalog with $100M in grants",
+                      "title_th":  "Anthropic เปิดตัวคลังสมมติฐานชีววิทยา Claude Conjectures พร้อมทุน $100M",
+                      "url":  "https://www.anthropic.com/news/introducing-claude-conjectures",
+                      "why_en":  "The open catalog publishes candidate biology discoveries generated by Claude agents searching public genomics and protein data, paired with up to $100 million in research grants to reinforce enterprise and scientific credibility.",
+                      "why_th":  "คลังข้อมูลเปิดนี้เผยแพร่ข้อค้นพบทางชีววิทยาที่เป็นไปได้ซึ่งเอเจนต์ Claude สกัดจากข้อมูลจีโนมและโปรตีนสาธารณะ พร้อมเงินทุนวิจัยสูงสุด $100 ล้าน ช่วยตอกย้ำความน่าเชื่อถือในภาคธุรกิจและวิทยาศาสตร์"
+                  },
+                  {
+                      "date":  "2026-12-16",
+                      "impact":  "mixed",
+                      "publisher":  "Baidu",
+                      "tickers":  [
+                                      "BIDU"
+                                  ],
+                      "title_en":  "Baidu announces ERNIE Agent Platform shutdown on December 31, 2026",
+                      "title_th":  "Baidu ประกาศปิดตัว ERNIE Agent Platform วันที่ 31 ธันวาคม 2026",
+                      "url":  "https://agent.baidu.com",
+                      "why_en":  "Baidu will terminate its legacy ERNIE Agent Platform at 00:00 on Dec 31, disabling existing agents, plugins, and workflows as it consolidates developers onto newer agent frameworks amid intense domestic AI competition.",
+                      "why_th":  "Baidu จะยุติการให้บริการ ERNIE Agent Platform รุ่นเดิมเวลา 00:00 น. วันที่ 31 ธ.ค. โดยปิดการใช้งานเอเจนต์ ปลั๊กอิน และเวิร์กโฟลว์เดิม เพื่อรวมกลุ่มนักพัฒนาไปยังเฟรมเวิร์กเอเจนต์ใหม่ท่ามกลางการแข่งขัน AI ในจีนที่ดุเดือด"
                   }
               ]
 }

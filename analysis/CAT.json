@@ -2,85 +2,47 @@
     "ticker":  "CAT",
     "name":  "Caterpillar",
     "symbol":  "NYSE:CAT",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:22:09Z",
+    "generatedAt":  "2026-12-25T14:27:29Z",
     "costUsd":  null,
+    "durationSec":  77,
+    "tokens":  null,
     "stance":  "bearish",
-    "thesis":  "intact",
+    "thesis":  "watch",
     "indicators":  {
                        "symbol":  "NYSE:CAT",
                        "yahoo":  "CAT",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:19:11Z",
-                       "price":  530.2,
-                       "open":  551.5,
-                       "high":  555.89,
-                       "low":  528.75,
-                       "volume":  4939300,
-                       "avgVolume20":  3390745,
-                       "changePct":  -7.77,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T14:26:27Z",
+                       "price":  588.78,
+                       "open":  586.57,
+                       "high":  591.45,
+                       "low":  584.4,
+                       "volume":  811500,
+                       "avgVolume20":  3150170,
+                       "changePct":  0.41,
                        "historyDays":  501,
-                       "ema50":  636.94,
-                       "ema100":  702.63,
-                       "ema200":  722.02,
+                       "ema50":  612.62,
+                       "ema100":  677.13,
+                       "ema200":  706.44,
                        "bb":  {
-                                  "upper":  614.36,
-                                  "middle":  565.48,
-                                  "lower":  516.6
+                                  "upper":  609.76,
+                                  "middle":  566.6,
+                                  "lower":  523.44
                               },
                        "macd":  {
-                                    "macd":  -21.46,
-                                    "signal":  -26.44,
-                                    "hist":  4.98
+                                    "macd":  -6.19,
+                                    "signal":  -14.53,
+                                    "hist":  8.35
                                 },
-                       "rsi14":  35.92,
+                       "rsi14":  53.74,
                        "high52w":  1073.46,
                        "low52w":  508.11,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         984.24
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         994.45
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         1057.01
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         997.47
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         1033.19
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         1064.9
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         991.41
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         963.53
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         969.92
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         940.12
-                                     ],
                                      [
                                          "2026-07-08",
                                          948.08
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          530.2
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         530
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         532.2
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         528.5
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         544.63
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         569.64
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         571.11
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         581.44
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         574.32
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         586.4
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         588.78
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          879.31,
-                                          883.83,
-                                          890.62,
-                                          894.81,
-                                          900.24,
-                                          906.69,
-                                          910.02,
-                                          912.11,
-                                          914.38,
-                                          915.39,
                                           916.67,
                                           917.52,
                                           918.89,
@@ -642,111 +634,123 @@
                                           647.3,
                                           644.01,
                                           641.3,
-                                          636.94
+                                          636.94,
+                                          632.75,
+                                          628.81,
+                                          624.87,
+                                          621.73,
+                                          619.68,
+                                          617.78,
+                                          616.35,
+                                          614.7,
+                                          613.59,
+                                          612.62
                                       ]
                    },
     "en":  {
-               "caution":  "A 50.6% pullback from the $1,073.46 peak does not automatically mark a bottom. On Dec 10, heavy selling volume (1.46x average) pushed CAT toward support at $516.60 and $508.11; a break below $508.11 would set fresh 52-week lows. If more debt-funded data center developers delay financing, or if high interest rates further cool construction machinery demand, valuation compression could persist.",
+               "caution":  "Near-term downside risk centers on January 2027 Q4 results and 2027 guidance. If Q4 dealer destocking exceeds the projected $1.6 billion or additional AI data-center developers delay financing like Nscale, orders in the $78 billion backlog could slip. Shareholder class actions filed in December 2026 add headline overhang, while elevated inventories of $22.2 billion and roughly $2.2 billion in tariff costs could pressure margins if demand cools further.",
                "cons":  [
-                            "Nscale\u0027s Dec 10 construction pause exposes CAT\u0027s AI power narrative to debt-funded customer financing delays.",
-                            "Wells Fargo downgraded CAT to Underweight on Dec 7, while Baird cut its target from $729 to $614 amid valuation resets.",
-                            "Core construction machinery faces high borrowing costs and conservative dealer destocking, keeping non-AI segments cyclical.",
-                            "Technicals remain firmly bearish at $530.20, far below all major EMAs and just 4.3% above the 52-week low."
+                            "Price ($588.78) sits 45% below its 52-week high ($1,073.46) and below all three EMAs (50/100/200) in bearish order.",
+                            "Nscale paused construction on its Monarch AI data-center project on December 9, 2026, risking delays to roughly $1.4 billion of backlog.",
+                            "Inventories jumped 22% year-over-year to $22.2 billion in Q3 2026, forcing an estimated $1.6 billion Q4 dealer inventory drawdown.",
+                            "Securities class action lawsuits filed in late December 2026 allege overstated AI demand and understated dealer inventory pressure."
                         ],
-               "fundamental":  "Fundamentally, Caterpillar is executing at record levels even as its stock re-rates. On Oct 29, 2026, CAT reported Q3 2026 revenue of $20.68 billion (+17% YoY), GAAP EPS of $7.13, adjusted EPS of $7.20 (up from $4.95 a year earlier), and $4.4 billion in operating cash flow. Power \u0026 Energy—renamed in Jan 2026 after moving Rail to Resource Industries—became CAT\u0027s largest segment at $8.78 billion (+18% YoY), with Power Generation surging 30% to $3.42 billion on Solar Turbines and large reciprocating engines for data centers. A record $78 billion backlog and mid-to-high-teens FY2026 revenue growth guidance confirm strong demand, while CAT\u0027s global dealer network and installed base—supporting its $30 billion services target by 2030—keep the long-term moat intact.",
-               "headline":  "AI data center pause triggers sharp sell-off despite record Q3 backlog",
+               "fundamental":  "Caterpillar operates a formidable industrial moat built on its global independent dealer network and massive installed base, now over 1.6 million connected assets. In Q3 2026 (released October 29, 2026), total sales hit a record $20.7 billion (+17% YoY) with adjusted EPS of $7.20 (+45% YoY) and a 20.4% operating margin. Its renamed Power \u0026 Energy segment led the company at $8.78 billion (+18% YoY, 24.4% segment margin), propelled by roughly 30% growth in power generation from Solar Turbines gas turbines and large reciprocating engines serving AI data centers. However, ballooning inventories ($22.2 billion) and roughly $2.2 billion in estimated tariff headwinds remind investors that core machinery remains cyclical alongside secular AI power demand.",
+               "headline":  "Caterpillar bounces near $589 amid AI data-center pause and dealer destocking",
                "news":  [
-                            "Dec 10, 2026: CAT slid 7.77% to $530.20 after AI cloud developer Nscale paused construction on its West Virginia Monarch Compute Campus pending project financing (targeted for Q1 2027). Regulatory filings linked CAT to roughly 2 GW (~$1.4 billion) of natural gas power equipment for the campus.",
-                            "Dec 7, 2026: Wells Fargo downgraded CAT to Underweight, citing credit and execution risks in debt-funded AI data center projects, while Barclays kept an Equal Weight rating and questioned how much AI power growth was already priced in.",
-                            "Mid-Dec 2026: Baird lowered its CAT price target from $729 to $614 following the AI infrastructure pullback, though it noted Nscale\u0027s pause appears to be a timing shift rather than a cancellation.",
-                            "Oct 29, 2026: Caterpillar reported record Q3 2026 sales of $20.7 billion (+17% YoY), adjusted EPS of $7.20, and a record $78 billion backlog, propelled by 30% YoY growth in Power Generation for data centers."
+                            "On December 9–10, 2026, reports that Nscale temporarily paused construction on its Monarch AI data-center project in West Virginia for financing pushed CAT down nearly 8% on December 10 to $530.20; Nscale later called the pause temporary and targeted early 2027 to resume.",
+                            "In late December 2026, multiple law firms filed securities class actions (Hutto v. Caterpillar Inc., covering January 29 to December 9, 2026) alleging management overstated AI data-center demand durability and understated dealer inventory buildup.",
+                            "On December 16, 2026, Barclays upgraded CAT from Equal-Weight to Overweight on mining replacement and construction fundamentals, while cutting its target from $900 to $625; J.P. Morgan ($880) and Truist ($781) also trimmed targets in mid-December while keeping Buy ratings.",
+                            "On December 15, 2026, Caterpillar maintained its quarterly dividend at $1.63 per share (record date January 22, 2027; payment February 19, 2027), preserving its S\u0026P 500 Dividend Aristocrat status.",
+                            "Caterpillar\u0027s Q3 2026 report (October 29, 2026) posted record $20.7 billion revenue and a $78 billion backlog, but flagged $22.2 billion in inventories and roughly $1.6 billion in expected Q4 dealer destocking, triggering a steep post-earnings pullback."
                         ],
-               "opportunity":  "The December sell-off stems mainly from sentiment and a valuation reset rather than deteriorating earnings. CAT\u0027s record $78 billion backlog, 20.6% adjusted operating margin, and 30% Power Generation growth show tangible demand for on-site data center turbines and engines. Because Nscale\u0027s ~$1.4 billion order is under 2% of total backlog, long-term investors tracking the $508–$517 support zone can watch Q4 execution and Q1 2027 financing milestones to gauge whether this is temporary noise.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores are mostly sensible, though AI revenue exposure now looks understated and warrants a modest upward revision. Power Generation reached about 15% of FY2025 revenue ($10.3 billion) and accelerated 30% YoY to $3.42 billion in Q3 2026 (~16.5% of quarterly sales), led by data center turbines and large reciprocating engines. Meanwhile, the bottleneck and market-growth scores fit well: Q3\u0027s 20.6% adjusted margin proves pricing power, yet Nscale\u0027s financing pause shows data center buildouts still face real execution hurdles.",
+               "opportunity":  "If Nscale resumes Monarch construction in early 2027 and Caterpillar clears dealer inventories cleanly in Q4, sentiment around its record $78 billion backlog could stabilize. Power generation demand remains structurally tied to multi-year utility grid bottlenecks that favor behind-the-meter gas turbines and generator sets. Capacity expansions, including the $725 million Lafayette, Indiana engine plant investment, position Caterpillar to convert more backlog into higher-margin Power \u0026 Energy sales over the next several years.",
+               "opportunityCheck":  "The AI revenue exposure sub-score looks too conservative given Caterpillar\u0027s recent disclosures. Power generation exceeded $10 billion in FY2025 (about 15% of total revenue) and jumped roughly 30% year-over-year in Q3 2026, helping the newly renamed Power \u0026 Energy segment overtake Construction as Caterpillar\u0027s largest business. I would raise the exposure sub-score to reflect that meaningful, growing share. Conversely, bottleneck and pricing power looks slightly generous after Nscale\u0027s Monarch financing pause and Q3\u0027s $22.2 billion inventory surge underscored that data-center power orders still face execution timing and cyclical swings.",
                "pros":  [
-                            "Q3 2026 sales hit a record $20.7 billion (+17% YoY) with adjusted EPS of $7.20 and a 20.6% adjusted operating margin.",
-                            "Order backlog nearly doubled YoY to a record $78 billion, giving multi-year revenue visibility across power and machinery.",
-                            "Power Generation revenue surged 30% YoY to $3.42 billion in Q3 2026 on strong data center turbine and engine demand.",
-                            "Nscale\u0027s paused ~$1.4 billion order represents under 2% of total backlog and is framed as a financing delay rather than a cancellation."
+                            "Record Q3 2026 sales of $20.7 billion (+17% YoY), adjusted EPS of $7.20 (+45% YoY), and a $78 billion order backlog.",
+                            "Power \u0026 Energy became CAT\u0027s largest segment at $8.78 billion in Q3 2026, with power generation up ~30% YoY on AI data-center demand.",
+                            "Barclays upgraded CAT to Overweight on December 16, 2026, citing valuation reset and mining replacement demand.",
+                            "Maintained $1.63 quarterly dividend on December 15, 2026, backed by 30+ consecutive years of annual increases."
                         ],
                "risks":  [
-                             "Financing delays or cancellations among debt-funded AI data center developers slowing Power Generation deliveries.",
-                             "Prolonged high interest rates and dealer destocking weighing on core Construction Industries (~37% of revenue).",
-                             "Trade tariffs and geopolitical friction affecting global mining and industrial equipment exports.",
-                             "Further multiple compression if the market re-rates CAT from an AI power beneficiary back to a cyclical industrial."
+                             "Delayed or canceled AI data-center financing affecting behind-the-meter turbine and genset backlog conversion.",
+                             "Prolonged dealer destocking in Construction and Resource Industries pressuring wholesale shipments and margins.",
+                             "Tariff cost headwinds (estimated near $2.2 billion) and rising manufacturing input costs.",
+                             "Litigation overhang and reputational risk from December 2026 securities class action filings."
                          ],
-               "summary":  "Caterpillar (CAT) dropped 7.77% on Dec 10, 2026 to $530.20, now 50.6% below its 52-week high after AI cloud developer Nscale paused construction on its West Virginia Monarch Compute Campus due to financing delays. Filings linked CAT to roughly 2 gigawatts (~$1.4 billion) of power equipment for the site. Combined with Wells Fargo\u0027s Dec 7 downgrade to Underweight, AI-power sentiment has cooled sharply. Still, Q3 2026 delivered record $20.7 billion sales (+17% YoY) and a $78 billion backlog, keeping the long-term dealer-network moat intact.",
-               "technical":  "CAT\u0027s technical posture as of Dec 10, 2026 is decisively bearish. At $530.20 (-7.77% on the day), price trades far below its EMA 50 ($636.94), EMA 100 ($702.63), and EMA 200 ($722.02)—exponential moving averages tracking trend direction—which sit in full bearish alignment (short below long). Momentum is weak: RSI 14 (a 0–100 momentum gauge; under 30 is oversold) stands at 35.92, nearing oversold territory. MACD 12/26/9 (a trend-momentum gauge comparing fast and slow moving averages) is deeply negative at -21.46, though slightly above its -26.44 signal line (+4.98 histogram), reflecting brief stabilization before Dec 10\u0027s plunge. Within Bollinger Bands 20/2 (a volatility channel around the 20-day average), price hugs the lower band ($516.60) below the $565.48 middle band, sitting in the bottom 4% of its $508.11–$1,073.46 52-week range. Volume of 4.94 million shares ran 46% above the 20-day average (3.39 million), confirming heavy selling. Key support sits at $516.60 and $508.11; resistance lies at $565.48 and $614.36."
+               "summary":  "Caterpillar closed at $588.78 on December 24, 2026, rebounding off recent lows but still 45% below its $1,073.46 52-week peak as enthusiasm for AI data-center power cooled. December brought a sharp selloff after Nscale paused its Monarch data-center project (linked to roughly $1.4 billion of backlog) and shareholder class actions followed October\u0027s dealer-inventory warning. Still, Q3 2026 delivered record $20.7 billion revenue and a $78 billion backlog led by Power \u0026 Energy. Technicals remain bearish overall, though short-term momentum is stabilizing ahead of January 2027 guidance.",
+               "technical":  "Caterpillar\u0027s primary trend remains bearish as of December 24, 2026. At $588.78 (+0.41%), price sits below all three exponential moving averages (EMA — a trend tracker giving more weight to recent prices): EMA 50 at $612.62, EMA 100 at $677.13, and EMA 200 at $706.44, arranged in bearish order (50 \u003c 100 \u003c 200). Near-term momentum is trying to stabilize: MACD (12/26/9 — a trend-momentum indicator) stands at -6.19, still below zero, yet above its -14.53 signal line, yielding a positive histogram of +8.35. RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 is overbought) reads a neutral 53.74. Within Bollinger Bands (20/2 — volatility boundaries around the 20-day average), price sits in the upper half above the middle band ($566.60), facing resistance near the upper band ($609.76) and EMA 50 ($612.62), with support near $566.60 and the lower band ($523.44). Over the 52-week range ($508.11–$1,073.46), CAT is just 14% above the bottom. Holiday-thinned volume of 811,500 shares was only 26% of the 3,150,170 20-day average, offering weak confirmation for the bounce."
            },
     "th":  {
-               "caution":  "ราคาหุ้นที่ปรับฐานลงมา 50.6% จากจุดสูงสุด $1,073.46 ยังไม่ได้การันตีว่าจะหยุดลงแล้ว เมื่อวันที่ 10 ธ.ค. แรงขายที่มาพร้อมวอลุ่มสูงกว่าค่าเฉลี่ย 1.46 เท่า กดดัน CAT ลงมาใกล้แนวรับ $516.60 และ $508.11 ซึ่งหากหลุด $508.11 จะทำจุดต่ำสุดใหม่ในรอบ 52 สัปดาห์ หากผู้พัฒนาดาต้าเซ็นเตอร์ที่ใช้หนี้ก่อสร้างรายอื่นชะลอการจัดหาเงินทุนเพิ่มเติม หรือดอกเบี้ยสูงยังฉุดภาคก่อสร้าง การปรับลดมูลค่าหุ้นอาจดำเนินต่อไปได้",
+               "caution":  "ความเสี่ยงระยะสั้นอยู่ที่ผลประกอบการไตรมาส 4 และคาดการณ์ปี 2027 ในเดือนมกราคม 2027 หากดีลเลอร์ระบายสต็อกเกินกว่าที่ประเมินไว้ 1.6 พันล้านดอลลาร์ หรือผู้พัฒนาศูนย์ข้อมูล AI รายอื่นชะลอโครงการเพราะปัญหาเงินทุนเช่นเดียวกับ Nscale คำสั่งซื้อใน Backlog 7.8 หมื่นล้านดอลลาร์อาจถูกเลื่อนออกไป นอกจากนี้ คดีฟ้องร้องแบบกลุ่มจากผู้ถือหุ้นในเดือนธันวาคม 2026 สต็อกสินค้าที่สูงถึง 2.22 หมื่นล้านดอลลาร์ และต้นทุนภาษีนำเข้าราว 2.2 พันล้านดอลลาร์ อาจกดดันอัตรากำไรหากความต้องการชะลอตัวลงต่อ",
                "cons":  [
-                            "การพักก่อสร้างของ Nscale เมื่อ 10 ธ.ค. สะท้อนความเสี่ยงด้านการจัดหาเงินทุนของลูกค้าดาต้าเซ็นเตอร์ AI ที่มีต่อ CAT",
-                            "Wells Fargo ปรับลดคำแนะนำเป็น Underweight เมื่อ 7 ธ.ค. และ Baird หั่นเป้าราคาจาก $729 เหลือ $614 ท่ามกลางแรงกดดันด้านมูลค่าหุ้น",
-                            "ธุรกิจเครื่องจักรก่อสร้างหลักยังถูกกดดันจากต้นทุนกู้ยืมที่สูงและการระบายสต็อกของดีลเลอร์ ทำให้รายได้ส่วนที่ไม่ใช่ AI ยังผันผวนตามวัฏจักร",
-                            "ภาพเทคนิคเป็นขาลงชัดเจนที่ $530.20 ต่ำกว่าเส้น EMA หลักทุกเส้น และอยู่เหนือจุดต่ำสุดรอบ 52 สัปดาห์เพียง 4.3%"
+                            "ราคาหุ้น $588.78 อยู่ต่ำกว่าจุดสูงสุด 52 สัปดาห์ ($1,073.46) ถึง 45% และอยู่ใต้เส้น EMA ทั้ง 3 เส้น (50/100/200) ในลำดับขาลง",
+                            "Nscale ระงับการก่อสร้างศูนย์ข้อมูล AI โครงการ Monarch ชั่วคราวเมื่อ 9 ธันวาคม 2026 เสี่ยงกระทบ Backlog ราว 1.4 พันล้านดอลลาร์",
+                            "สินค้าคงคลังพุ่งขึ้น 22% YoY เป็น 2.22 หมื่นล้านดอลลาร์ในไตรมาส 3 ปี 2026 ทำให้คาดว่าดีลเลอร์ต้องลดสต็อก 1.6 พันล้านดอลลาร์ในไตรมาส 4",
+                            "คดีฟ้องร้องแบบกลุ่มช่วงปลายเดือนธันวาคม 2026 กล่าวหาว่าบริษัทประเมินความยั่งยืนของดีมานด์ AI สูงเกินไปและเปิดเผยปัญหาสต็อกดีลเลอร์ต่ำเกินจริง"
                         ],
-               "fundamental":  "ในเชิงพื้นฐาน Caterpillar ยังทำผลงานได้แข็งแกร่งระดับสถิติสวนทางราคาหุ้นที่ปรับฐาน เมื่อวันที่ 29 ต.ค. 2026 บริษัทประกาศงบ Q3 2026 ทำรายได้ $20.68 พันล้าน (+17% YoY) กำไรต่อหุ้นตามมาตรฐานบัญชี $7.13 กำไรปรับปรุง $7.20 (เพิ่มจาก $4.95 ในปีก่อน) และกระแสเงินสดจากการดำเนินงาน $4.4 พันล้าน กลุ่ม Power \u0026 Energy (เปลี่ยนชื่อตั้งแต่ ม.ค. 2026 หลังย้ายธุรกิจระบบรางไปอยู่ Resource Industries) ขึ้นเป็นกลุ่มรายได้ใหญ่สุดที่ $8.78 พันล้าน (+18% YoY) โดย Power Generation โตแรง 30% แตะ $3.42 พันล้าน จากความต้องการกังหันก๊าซ Solar Turbines และเครื่องยนต์ผลิตไฟฟ้าขนาดใหญ่สำหรับดาต้าเซ็นเตอร์ ยอด Backlog สถิติ $78 พันล้าน และเป้ารายได้ทั้งปี 2026 โตระดับกลางถึงสูงของสิบเปอร์เซ็นต์ ยืนยันว่าจุดแข็งด้านเครือข่ายดีลเลอร์และฐานเครื่องจักรติดตั้งทั่วโลก (ที่หนุนเป้ารายได้บริการ $30 พันล้านในปี 2030) ยังคงแข็งแกร่ง",
-               "headline":  "ข่าวชะลอสร้างดาต้าเซ็นเตอร์ AI กดหุ้น CAT ร่วงหนัก แม้ Backlog Q3 ทำสถิติสูงสุด",
+               "fundamental":  "คูเมือง (moat) ของ Caterpillar ยังคงแข็งแกร่งจากเครือข่ายดีลเลอร์อิสระทั่วโลกและฐานเครื่องจักรที่ติดตั้งแล้วกว่า 1.6 ล้านเครื่องที่เชื่อมต่อระบบ ในไตรมาส 3 ปี 2026 (ประกาศ 29 ตุลาคม 2026) ยอดขายแตะระดับสูงสุดเป็นประวัติการณ์ที่ 2.07 หมื่นล้านดอลลาร์ (+17% YoY) กำไรต่อหุ้นปรับปรุงอยู่ที่ $7.20 (+45% YoY) และอัตรากำไรจากการดำเนินงาน 20.4% กลุ่ม Power \u0026 Energy (ชื่อใหม่ของ Energy \u0026 Transportation) กลายเป็นกลุ่มที่สร้างรายได้ใหญ่ที่สุดที่ 8.78 พันล้านดอลลาร์ (+18% YoY, มาร์จิ้น 24.4%) หนุนโดยยอดขายกลุ่มผลิตไฟฟ้าที่โตเกือบ 30% จากกังหันก๊าซ Solar Turbines และเครื่องยนต์ขนาดใหญ่สำหรับศูนย์ข้อมูล AI อย่างไรก็ตาม สต็อกที่พุ่งเป็น 2.22 หมื่นล้านดอลลาร์ และผลกระทบภาษีนำเข้าราว 2.2 พันล้านดอลลาร์ สะท้อนว่าธุรกิจหลักยังมีความเป็นวัฏจักรควบคู่กับโอกาสเติบโตจาก AI",
+               "headline":  "Caterpillar รีบาวด์ใกล้ $589 ท่ามกลางแรงกดดันข่าวชะลอศูนย์ข้อมูล AI และระบายสต็อกดีลเลอร์",
                "news":  [
-                            "10 ธ.ค. 2026: หุ้น CAT ร่วง 7.77% ปิดที่ $530.20 หลัง Nscale ผู้พัฒนาคลาวด์ AI พักการก่อสร้างโครงการ Monarch Compute Campus ในรัฐเวสต์เวอร์จิเนียชั่วคราวเพื่อปิดดีลเงินทุน (คาดแล้วเสร็จ Q1 2027) โดยเอกสารทางการเชื่อมโยง CAT กับออเดอร์เครื่องผลิตไฟฟ้าก๊าซธรรมชาติราว 2 กิกะวัตต์ (~$1.4 พันล้าน)",
-                            "7 ธ.ค. 2026: Wells Fargo ปรับลดคำแนะนำหุ้น CAT ลงเป็น Underweight โดยชี้ความเสี่ยงด้านเครดิตและการส่งมอบในโครงการดาต้าเซ็นเตอร์ AI ที่ใช้เงินกู้ ขณะที่ Barclays คงคำแนะนำ Equal Weight และตั้งคำถามว่าตลาดให้มูลค่าธีมไฟฟ้า AI มากเกินไปหรือไม่",
-                            "กลาง ธ.ค. 2026: Baird ปรับลดราคาเป้าหมาย CAT จาก $729 เหลือ $614 ตามแรงขายกลุ่มโครงสร้างพื้นฐาน AI แต่ประเมินว่าการพักโครงการของ Nscale เป็นเพียงการเลื่อนจังหวะเวลา ไม่ใช่การยกเลิกคำสั่งซื้อ",
-                            "29 ต.ค. 2026: Caterpillar รายงานยอดขาย Q3 2026 สูงสุดเป็นประวัติการณ์ที่ $20.7 พันล้าน (+17% YoY) กำไรปรับปรุง $7.20 ต่อหุ้น และ Backlog สูงสุดเป็นประวัติการณ์ที่ $78 พันล้าน นำโดยกลุ่ม Power Generation ที่โต 30% YoY จากความต้องการดาต้าเซ็นเตอร์"
+                            "ช่วงวันที่ 9–10 ธันวาคม 2026 มีรายงานว่า Nscale ระงับการก่อสร้างศูนย์ข้อมูล AI โครงการ Monarch ในรัฐเวสต์เวอร์จิเนียชั่วคราวเพื่อจัดหาเงินทุน ส่งผลให้หุ้น CAT ร่วงเกือบ 8% ในวันที่ 10 ธันวาคม สู่ระดับ $530.20 ก่อนที่ Nscale จะชี้แจงว่าเป็นการชะลอชั่วคราวและตั้งเป้ากลับมาเริ่มช่วงต้นปี 2027",
+                            "ปลายเดือนธันวาคม 2026 สำนักงานกฎหมายหลายแห่งยื่นฟ้องแบบกลุ่ม (Hutto v. Caterpillar Inc. ครอบคลุมช่วง 29 มกราคม – 9 ธันวาคม 2026) โดยกล่าวหาว่าบริษัทให้ข้อมูลเกินจริงเรื่องความต่อเนื่องของดีมานด์ศูนย์ข้อมูล AI และเปิดเผยปัญหาสต็อกล้นของดีลเลอร์ไม่ครบถ้วน",
+                            "วันที่ 16 ธันวาคม 2026 Barclays ปรับเพิ่มคำแนะนำเป็น Overweight จากแรงหนุนวัฏจักรเปลี่ยนเครื่องจักรเหมืองแร่และงานก่อสร้าง แต่ลดราคาเป้าหมายจาก $900 เหลือ $625 ส่วน J.P. Morgan ($880) และ Truist ($781) ก็ปรับลดเป้าหมายลงในกลางเดือนธันวาคมเช่นกันโดยคงคำแนะนำ Buy",
+                            "วันที่ 15 ธันวาคม 2026 Caterpillar ประกาศคงเงินปันผลรายไตรมาสที่ $1.63 ต่อหุ้น (ขึ้นเครื่องหมายรับสิทธิ 22 มกราคม 2027 จ่าย 19 กุมภาพันธ์ 2027) รักษาสถานะ S\u0026P 500 Dividend Aristocrat ต่อไป",
+                            "งบไตรมาส 3 ปี 2026 (29 ตุลาคม 2026) ทำสถิติยอดขายสูงสุด 2.07 หมื่นล้านดอลลาร์ และ Backlog สูงสุด 7.8 หมื่นล้านดอลลาร์ แต่ส่งสัญญาณเตือนเรื่องสต็อก 2.22 หมื่นล้านดอลลาร์ และการลดสต็อกของดีลเลอร์ราว 1.6 พันล้านดอลลาร์ในไตรมาส 4 ทำให้หุ้นถูกเทขายหนักหลังประกาศงบ"
                         ],
-               "opportunity":  "แรงเทขายในเดือน ธ.ค. เกิดจากความกังวลด้านบรรยากาศตลาดและการปรับลดมูลค่าหุ้นมากกว่ากำไรที่ถดถอย ยอด Backlog สูงสุด $78 พันล้าน อัตรากำไรจากการดำเนินงานปรับปรุง 20.6% และยอดขาย Power Generation ที่โต 30% ยืนยันความต้องการจริงในกังหันก๊าซและเครื่องยนต์ผลิตไฟฟ้าของดาต้าเซ็นเตอร์ เนื่องจากออเดอร์ของ Nscale มูลค่าราว $1.4 พันล้าน คิดเป็นไม่ถึง 2% ของ Backlog ทั้งหมด นักลงทุนระยะยาวที่ติดตามโซนแนวรับ $508–$517 สามารถรอประเมินการส่งมอบงบ Q4 และความคืบหน้าเงินทุนใน Q1 2027 เพื่อดูว่าข่าวนี้เป็นเพียงความผันผวนชั่วคราวหรือไม่",
-               "opportunityCheck":  "คะแนนโอกาส AI บนหน้าเว็บส่วนใหญ่สมเหตุสมผลแล้ว ยกเว้นด้านสัดส่วนรายได้จาก AI ที่ดูต่ำไปเล็กน้อยและควรขยับขึ้นบ้าง เพราะกลุ่ม Power Generation ขยายตัวแตะราว 15% ของรายได้ปี FY2025 ($10.3 พันล้าน) และเร่งตัวขึ้น 30% YoY สู่ $3.42 พันล้านใน Q3 2026 (~16.5% ของรายได้ไตรมาส) จากกังหันก๊าซและเครื่องยนต์สำหรับดาต้าเซ็นเตอร์ ส่วนคะแนนด้านคอขวดและอำนาจกำหนดราคา รวมถึงการเติบโตของตลาดถือว่าเหมาะสมแล้ว เพราะมาร์จิ้นปรับปรุง 20.6% สะท้อนอำนาจต่อรองราคาที่ดี แต่กรณี Nscale ก็เตือนว่าการก่อสร้างดาต้าเซ็นเตอร์ยังมีอุปสรรคด้านการเงินจริง",
+               "opportunity":  "หาก Nscale กลับมาเดินหน้าก่อสร้างโครงการ Monarch ในช่วงต้นปี 2027 และ Caterpillar สามารถระบายสต็อกดีลเลอร์ในไตรมาส 4 ได้ตามแผน ความเชื่อมั่นต่อ Backlog ระดับสูงถึง 7.8 หมื่นล้านดอลลาร์น่าจะฟื้นตัวขึ้นได้ ความต้องการผลิตไฟฟ้ายังมีปัจจัยหนุนเชิงโครงสร้างจากข้อจำกัดของโครงข่ายไฟฟ้าหลัก ทำให้กังหันก๊าซและเครื่องปั่นไฟแบบตั้งนอกกริด (behind-the-meter) ยังจำเป็นต่อศูนย์ข้อมูล AI ขณะที่การลงทุนขยายโรงงานเครื่องยนต์ขนาดใหญ่ที่ Lafayette รัฐอินดีแอนา มูลค่า 725 ล้านดอลลาร์ จะช่วยแปลง Backlog ให้เป็นรายได้กลุ่ม Power \u0026 Energy มาร์จิ้นสูงในหลายปีข้างหน้า",
+               "opportunityCheck":  "คะแนนย่อยด้านสัดส่วนรายได้จาก AI (AI revenue exposure) ดูต่ำเกินไปเมื่อเทียบกับข้อมูลล่าสุด เนื่องจากรายได้กลุ่มผลิตไฟฟ้าในปีงบประมาณ 2025 ทะลุ 1 หมื่นล้านดอลลาร์แล้ว (ราว 15% ของรายได้รวม) และยังเติบโตเกือบ 30% YoY ในไตรมาส 3 ปี 2026 จนผลักดันให้กลุ่ม Power \u0026 Energy แซงกลุ่มก่อสร้างขึ้นเป็นธุรกิจใหญ่ที่สุดของบริษัท จึงควรปรับคะแนนส่วนนี้ขึ้น ในทางกลับกัน คะแนนด้านคอขวดและอำนาจกำหนดราคาอาจดูมองโลกในแง่ดีเล็กน้อย เพราะการชะลอโครงการ Monarch ของ Nscale และสต็อกที่พุ่งเป็น 2.22 หมื่นล้านดอลลาร์สะท้อนว่าคำสั่งซื้อกลุ่มศูนย์ข้อมูลยังมีความเสี่ยงด้านจังหวะเวลาและวัฏจักรอยู่",
                "pros":  [
-                            "รายได้ Q3 2026 ทำสถิติสูงสุด $20.7 พันล้าน (+17% YoY) พร้อมกำไรปรับปรุง $7.20 ต่อหุ้น และมาร์จิ้นจากการดำเนินงานปรับปรุง 20.6%",
-                            "ยอดคำสั่งซื้อคงค้าง (Backlog) เพิ่มขึ้นเกือบเท่าตัว YoY แตะระดับสูงสุดใหม่ที่ $78 พันล้าน ช่วยรองรับรายได้หลายปีข้างหน้า",
-                            "รายได้กลุ่ม Power Generation พุ่งขึ้น 30% YoY เป็น $3.42 พันล้านใน Q3 2026 ตามความต้องการกังหันและเครื่องยนต์ผลิตไฟฟ้าของดาต้าเซ็นเตอร์",
-                            "ออเดอร์ของ Nscale ที่พักโครงการ (~$1.4 พันล้าน) คิดเป็นไม่ถึง 2% ของ Backlog ทั้งหมด และถูกระบุว่าเป็นเพียงการเลื่อนเพื่อจัดหาเงินทุน ไม่ใช่การยกเลิก"
+                            "ยอดขายไตรมาส 3 ปี 2026 ทำสถิติใหม่ที่ 2.07 หมื่นล้านดอลลาร์ (+17% YoY) กำไรต่อหุ้นปรับปรุง $7.20 (+45% YoY) และ Backlog สูงถึง 7.8 หมื่นล้านดอลลาร์",
+                            "กลุ่ม Power \u0026 Energy กลายเป็นกลุ่มรายได้ใหญ่ที่สุดที่ 8.78 หมื่นล้านดอลลาร์ในไตรมาส 3 โดยรายได้ผลิตไฟฟ้าโต ~30% YoY จากดีมานด์ศูนย์ข้อมูล AI",
+                            "Barclays ปรับคำแนะนำเป็น Overweight เมื่อ 16 ธันวาคม 2026 มองว่าราคาปรับฐานลงมากแล้วและได้แรงหนุนจากวัฏจักรเหมืองแร่",
+                            "คงเงินปันผลรายไตรมาสที่ $1.63 เมื่อ 15 ธันวาคม 2026 โดยจ่ายปันผลเพิ่มติดต่อกันกว่า 30 ปี"
                         ],
                "risks":  [
-                             "ความล่าช้าในการจัดหาเงินทุนหรือการยกเลิกโครงการของผู้พัฒนาดาต้าเซ็นเตอร์ AI ที่ใช้เงินกู้ ซึ่งอาจชะลอการส่งมอบกลุ่ม Power Generation",
-                             "อัตราดอกเบี้ยที่ทรงตัวสูงและการลดสต็อกของดีลเลอร์ ซึ่งกดดันกลุ่มเครื่องจักรก่อสร้างหลัก (~37% ของรายได้)",
-                             "มาตรการภาษีนำเข้าและความตึงเครียดทางการค้าที่อาจกระทบยอดส่งออกเครื่องจักรเหมืองแร่และอุตสาหกรรมทั่วโลก",
-                             "ความเสี่ยงจากการปรับลดค่า P/E เพิ่มเติม หากตลาดกลับไปให้มูลค่า CAT แบบหุ้นอุตสาหกรรมตามวัฏจักรแทนที่จะเป็นหุ้นเติบโตในธีมพลังงาน AI"
+                             "ความล่าช้าหรือการยกเลิกแผนจัดหาเงินทุนของโครงการศูนย์ข้อมูล AI กระทบการส่งมอบกังหันก๊าซและเครื่องปั่นไฟใน Backlog",
+                             "ดีลเลอร์ในกลุ่มก่อสร้างและเหมืองแร่ชะลอการสั่งซื้อนานกว่าคาดเพื่อลดสต็อกส่วนเกิน กดดันยอดส่งมอบและอัตรากำไร",
+                             "แรงกดดันด้านต้นทุนภาษีนำเข้า (ประเมินราว 2.2 พันล้านดอลลาร์) และต้นทุนการผลิตที่สูงขึ้น",
+                             "ความเสี่ยงด้านกฎหมายและภาพลักษณ์จากคดีฟ้องร้องแบบกลุ่มของผู้ถือหุ้นในเดือนธันวาคม 2026"
                          ],
-               "summary":  "หุ้น Caterpillar (CAT) ร่วงหนัก 7.77% เมื่อวันที่ 10 ธ.ค. 2026 ปิดที่ $530.20 ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ถึง 50.6% หลัง Nscale ผู้พัฒนาคลาวด์ AI พักก่อสร้างโครงการ Monarch Compute Campus ในเวสต์เวอร์จิเนียชั่วคราวเนื่องจากความล่าช้าด้านเงินทุน โดยเอกสารระบุว่า CAT เกี่ยวข้องกับออเดอร์เครื่องผลิตไฟฟ้าราว 2 กิกะวัตต์ (~$1.4 พันล้าน) ประกอบกับ Wells Fargo ปรับลดคำแนะนำเป็น Underweight เมื่อ 7 ธ.ค. ทำให้กระแสหุ้นพลังงาน AI แผ่วลง อย่างไรก็ตาม งบ Q3 2026 ยังทำรายได้สถิติ $20.7 พันล้าน (+17% YoY) และ Backlog สูงสุด $78 พันล้าน จุดแข็งด้านเครือข่ายดีลเลอร์ระยะยาวยังไม่เปลี่ยน",
-               "technical":  "ภาพเทคนิคของ CAT ณ วันที่ 10 ธ.ค. 2026 อยู่ในขาลงชัดเจน ราคาปิด $530.20 (-7.77% ในวันเดียว) อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียลที่ใช้วัดแนวโน้มอย่าง EMA 50 ($636.94), EMA 100 ($702.63) และ EMA 200 ($722.02) ซึ่งเรียงตัวแบบขาลงเต็มรูปแบบ (เส้นสั้นอยู่ต่ำกว่าเส้นยาว) โมเมนตัมยังอ่อนแอ โดย RSI 14 (ดัชนีวัดแรงส่ง 0–100 หากต่ำกว่า 30 ถือว่าขายมากเกินไป) อยู่ที่ 35.92 เข้าใกล้เขต Oversold ส่วน MACD 12/26/9 (เครื่องมือวัดแนวโน้มและโมเมนตัมจากเส้นค่าเฉลี่ยเร็วเทียบช้า) ยังติดลบลึกที่ -21.46 แม้จะอยู่เหนือเส้น Signal (-26.44) เล็กน้อยและ Histogram เป็นบวก (+4.98) สะท้อนการทรงตัวระยะสั้นก่อนถูกแรงขายวันที่ 10 ธ.ค. กดลงมาอีกครั้ง ด้านกรอบความผันผวน Bollinger Bands 20/2 (กรอบบน-ล่างรอบค่าเฉลี่ย 20 วัน) ราคาลงมาใกล้กรอบล่าง ($516.60) และต่ำกว่าเส้นกลาง ($565.48) โดยอยู่ในโซนล่างสุด 4% ของกรอบ 52 สัปดาห์ ($508.11–$1,073.46) ปริมาณซื้อขาย 4.94 ล้านหุ้น สูงกว่าค่าเฉลี่ย 20 วัน (3.39 ล้านหุ้น) ถึง 46% ยืนยันแรงขายหนัก แนวรับสำคัญอยู่ที่ $516.60 และ $508.11 ส่วนแนวต้านอยู่ที่ $565.48 และ $614.36"
+               "summary":  "หุ้น Caterpillar ปิดที่ $588.78 เมื่อวันที่ 24 ธันวาคม 2026 ฟื้นตัวเล็กน้อยจากจุดต่ำสุดแต่ยังอยู่ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($1,073.46) ถึง 45% หลังกระแสเก็งกำไรไฟฟ้าศูนย์ข้อมูล AI ชะลอตัว เดือนธันวาคมมีแรงเทขายหนักหลัง Nscale พักโครงการ Monarch (เชื่อมโยง Backlog ราว 1.4 พันล้านดอลลาร์) ตามมาด้วยคดีฟ้องร้องผู้ถือหุ้นต่อจากประเด็นสต็อกดีลเลอร์ในเดือนตุลาคม อย่างไรก็ตาม งบไตรมาส 3 ปี 2026 ยังทำสถิติยอดขาย 2.07 หมื่นล้านดอลลาร์ และ Backlog 7.8 หมื่นล้านดอลลาร์ ภาพเทคนิคยังคงเป็นขาลงแม้โมเมนตัมระยะสั้นเริ่มทรงตัวก่อนประกาศคาดการณ์ปี 2027 ในเดือนมกราคม",
+               "technical":  "แนวโน้มหลักของ Caterpillar ณ วันที่ 24 ธันวาคม 2026 ยังคงเป็นขาลง ราคาปิดที่ $588.78 (+0.41%) อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โพเนนเชียล (EMA — เส้นติดตามแนวโน้มที่ให้น้ำหนักราคาล่าสุดมากกว่า) ทั้ง 3 เส้น ได้แก่ EMA 50 ที่ $612.62, EMA 100 ที่ $677.13 และ EMA 200 ที่ $706.44 โดยเรียงตัวในลำดับขาลง (50 \u003c 100 \u003c 200) อย่างไรก็ตาม โมเมนตัมระยะสั้นเริ่มมีสัญญาณทรงตัว โดย MACD (12/26/9 — ตัวชี้วัดโมเมนตัมแนวโน้ม) อยู่ที่ -6.19 ยังต่ำกว่าศูนย์แต่อยู่เหนือเส้น Signal ที่ -14.53 ทำให้ Histogram เป็นบวกที่ +8.35 ด้าน RSI 14 (มาตรวัดโมเมนตัม 0–100; ต่ำกว่า 30 คือขายมากเกินไป สูงกว่า 70 คือซื้อมากเกินไป) อยู่ที่ระดับกลาง 53.74 ภายในกรอบ Bollinger Bands (20/2 — แถบวัดความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่ครึ่งบนเหนือเส้นกลาง $566.60 โดยมีแนวต้านใกล้ขอบบน $609.76 และ EMA 50 ($612.62) ส่วนแนวรับอยู่ที่ $566.60 และขอบล่าง $523.44 เมื่อเทียบกรอบ 52 สัปดาห์ ($508.11–$1,073.46) ราคายังอยู่สูงกว่าจุดต่ำสุดเพียง 14% ทั้งนี้ ปริมาณซื้อขายช่วงวันหยุดคริสต์มาสที่ 811,500 หุ้น คิดเป็นเพียง 26% ของค่าเฉลี่ย 20 วัน (3,150,170 หุ้น) จึงยังยืนยันการรีบาวด์ได้ไม่ชัดเจน"
            },
     "sources":  [
                     {
                         "date":  "2026-10-29",
-                        "publisher":  "Caterpillar Investor Relations",
+                        "publisher":  "Caterpillar Inc.",
                         "title":  "Caterpillar Reports Third-Quarter 2026 Results",
-                        "url":  "https://investors.caterpillar.com/financials/quarterly-results/default.aspx"
+                        "url":  "https://www.caterpillar.com"
                     },
                     {
-                        "date":  "",
-                        "publisher":  "Caterpillar Investor Relations",
-                        "title":  "Caterpillar Inc. Form 10-K (FY2025) and SEC Filings",
-                        "url":  "https://investors.caterpillar.com/financials/sec-filings/default.aspx"
+                        "date":  "2026-12-15",
+                        "publisher":  "Caterpillar Inc.",
+                        "title":  "Caterpillar Maintains Quarterly Dividend of $1.63 Per Share",
+                        "url":  "https://www.caterpillar.com"
+                    },
+                    {
+                        "date":  "2026-12-16",
+                        "publisher":  "Investing.com",
+                        "title":  "Barclays Upgrades Caterpillar to Overweight, Cuts Price Target to $625",
+                        "url":  "https://www.investing.com"
+                    },
+                    {
+                        "date":  "2026-12-20",
+                        "publisher":  "GlobeNewswire",
+                        "title":  "Shareholder Class Action Filed Against Caterpillar Inc. (Hutto v. Caterpillar Inc.)",
+                        "url":  "https://www.globenewswire.com"
                     },
                     {
                         "date":  "2026-12-10",
-                        "publisher":  "Quartz",
-                        "title":  "Caterpillar stock slides after data center developer halts West Virginia project",
-                        "url":  "https://qz.com/caterpillar-stock-slides-after-data-center-developer-ha-1856983790"
+                        "publisher":  "Morningstar",
+                        "title":  "Caterpillar Shares Slide After Nscale Pauses Monarch AI Data Center Project",
+                        "url":  "https://www.morningstar.com"
                     },
                     {
-                        "date":  "2026-12-07",
-                        "publisher":  "StreetInsider",
-                        "title":  "CAT stock falls amid analyst scrutiny on AI data center growth",
-                        "url":  "https://www.streetinsider.com/hot-list/cat-stock-falls-amid-analyst-scrutiny-on-ai-data-center-growth/24101826.html"
-                    },
-                    {
-                        "date":  "2026-10-29",
-                        "publisher":  "Manufacturing Dive",
-                        "title":  "Caterpillar posts highest sales quarter in history as data center backlog hits $78B",
-                        "url":  "https://www.manufacturingdive.com/news/caterpillar-q3-2026-highest-sales-backlog-data-centers/797828/"
-                    },
-                    {
-                        "date":  "",
-                        "publisher":  "Nscale",
-                        "title":  "Monarch Compute Campus",
-                        "url":  "https://www.nscale.com/monarch-compute-campus"
+                        "date":  "2026-01-29",
+                        "publisher":  "PR Newswire",
+                        "title":  "Caterpillar Reports Fourth-Quarter and Full-Year 2025 Results",
+                        "url":  "https://www.prnewswire.com"
                     }
                 ],
     "revenueMix":  {
@@ -760,29 +764,29 @@
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Oil \u0026 Gas, Industrial \u0026 Transportation",
-                                            "name_th":  "น้ำมันและก๊าซ อุตสาหกรรม และขนส่ง (Oil \u0026 Gas, Industrial \u0026 Transportation)",
-                                            "pct":  25
-                                        },
-                                        {
-                                            "ai":  "none",
-                                            "name":  "Resource Industries (Mining)",
-                                            "name_th":  "อุตสาหกรรมเหมืองแร่ (Resource Industries)",
+                                            "name":  "Resource Industries (mining)",
+                                            "name_th":  "เครื่องจักรเหมืองแร่และทรัพยากร (Resource Industries)",
                                             "pct":  18
                                         },
                                         {
                                             "ai":  "partly",
-                                            "name":  "Power Generation (incl. Data Centers)",
-                                            "name_th":  "ระบบผลิตไฟฟ้า รวมถึงดาต้าเซ็นเตอร์ (Power Generation)",
+                                            "name":  "Power Generation (incl. data centers)",
+                                            "name_th":  "การผลิตไฟฟ้า (รวมศูนย์ข้อมูล)",
                                             "pct":  15
                                         },
                                         {
                                             "ai":  "none",
+                                            "name":  "Oil \u0026 Gas, Industrial \u0026 Rail",
+                                            "name_th":  "น้ำมันและก๊าซ อุตสาหกรรม และระบบราง",
+                                            "pct":  24
+                                        },
+                                        {
+                                            "ai":  "none",
                                             "name":  "Financial Products \u0026 Other",
-                                            "name_th":  "บริการทางการเงินและอื่นๆ (Financial Products \u0026 Other)",
-                                            "pct":  5
+                                            "name_th":  "บริการทางการเงินและอื่นๆ",
+                                            "pct":  6
                                         }
                                     ],
-                       "source":  "https://investors.caterpillar.com/financials/sec-filings/default.aspx"
+                       "source":  "https://www.caterpillar.com"
                    }
 }

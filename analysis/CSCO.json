@@ -2,85 +2,47 @@
     "ticker":  "CSCO",
     "name":  "Cisco Systems",
     "symbol":  "NASDAQ:CSCO",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T09:05:07Z",
+    "generatedAt":  "2026-12-25T15:14:33Z",
     "costUsd":  null,
+    "durationSec":  76,
+    "tokens":  null,
     "stance":  "bullish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NASDAQ:CSCO",
                        "yahoo":  "CSCO",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T09:02:07Z",
-                       "price":  116.08,
-                       "open":  119.5,
-                       "high":  121.24,
-                       "low":  115.89,
-                       "volume":  27832200,
-                       "avgVolume20":  24956165,
-                       "changePct":  -3.72,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:13:20Z",
+                       "price":  133.23,
+                       "open":  131.88,
+                       "high":  133.97,
+                       "low":  131.36,
+                       "volume":  9262000,
+                       "avgVolume20":  31201480,
+                       "changePct":  1.63,
                        "historyDays":  501,
-                       "ema50":  105.24,
-                       "ema100":  106.06,
-                       "ema200":  101.91,
+                       "ema50":  112.22,
+                       "ema100":  109.7,
+                       "ema200":  104.2,
                        "bb":  {
-                                  "upper":  119.05,
-                                  "middle":  101.79,
-                                  "lower":  84.54
+                                  "upper":  139.49,
+                                  "middle":  116.95,
+                                  "lower":  94.4
                               },
                        "macd":  {
-                                    "macd":  3.55,
-                                    "signal":  0.78,
-                                    "hist":  2.77
+                                    "macd":  7.76,
+                                    "signal":  6.07,
+                                    "hist":  1.69
                                 },
-                       "rsi14":  64.57,
-                       "high52w":  130.37,
+                       "rsi14":  76.47,
+                       "high52w":  133.97,
                        "low52w":  72.8,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         121.15
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         119.73
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         118.97
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         113.77
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         117.7
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         117.46
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         117.01
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         112.69
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         113.98
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         111.79
-                                     ],
                                      [
                                          "2026-07-08",
                                          113.82
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          116.08
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         117.58
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         119.01
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         118.44
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         120.15
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         125.22
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         130.97
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         131.5
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         130.62
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         131.09
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         133.23
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          109.14,
-                                          109.56,
-                                          109.93,
-                                          110.08,
-                                          110.38,
-                                          110.65,
-                                          110.9,
-                                          110.97,
-                                          111.09,
-                                          111.12,
                                           111.22,
                                           111.5,
                                           111.89,
@@ -642,107 +634,123 @@
                                           103.62,
                                           104.15,
                                           104.79,
-                                          105.24
+                                          105.24,
+                                          105.72,
+                                          106.24,
+                                          106.72,
+                                          107.25,
+                                          107.95,
+                                          108.85,
+                                          109.74,
+                                          110.56,
+                                          111.37,
+                                          112.22
                                       ]
                    },
     "en":  {
-               "caution":  "Rapid hyperscaler AI hardware shipments are a double-edged sword for profitability: Q1 FY2027 Non-GAAP gross margin compressed to 65.6% (product gross margin 63.7%), and CFO Mark Patterson flagged ongoing mix pressure at the December 9 Barclays conference. Meanwhile, non-networking segments—Security (+7%), Collaboration (+8%), Observability (+2%), and Services (+1%)—remain sluggish, leaving growth heavily concentrated in lumpy hyperscaler orders. After a rapid rebound from late November, elevated volume on December 10\u0027s 3.72% pullback highlights short-term profit-taking risk.",
+               "caution":  "Chasing a parabolic rally carries near-term pullback risk. CSCO trades near 20x–24x forward earnings after surging roughly 73% in 2026, leaving less cushion if AI shipments or enterprise budgets slip. More importantly, Q1 FY2027 non-GAAP gross margin compressed 250 basis points to 65.6% as lower-margin hyperscaler hardware and component costs weighed on mix. With RSI 14 at 76.47 and thin holiday volume, volatility could rise as normal liquidity returns.",
                "cons":  [
-                            "Q1 FY2027 Non-GAAP gross margin slipped to 65.6% as lower-margin AI hardware grew in the revenue mix.",
-                            "Hyperscaler AI orders remain lumpy and concentrated, while competition from Arista and white-box switches stays intense.",
-                            "Non-networking segments grew modestly in Q1 FY2027—Security +7%, Collaboration +8%, Observability +2%, and Services +1%.",
-                            "December 10\u0027s 3.72% drop on above-average volume shows short-term profit-taking near the $119.05 upper Bollinger Band."
+                            "Q1 FY2027 non-GAAP gross margin fell 250 basis points year-over-year to 65.6% (GAAP 63.7%) due to hyperscaler hardware mix and component costs.",
+                            "RSI 14 sits at 76.47, well inside overbought territory, after a steep December surge that pushed the price roughly 19% above its 50-day EMA.",
+                            "Morgan Stanley downgraded CSCO to Equal-Weight on November 5, 2026, flagging valuation risk and potential demand pull-forward ahead of price hikes.",
+                            "Holiday trading volume on December 24 was only 9.26 million shares versus the 20-day average of 31.20 million, leaving breakout conviction untested."
                         ],
-               "fundamental":  "Cisco\u0027s core business is inflecting from a mature enterprise networking franchise into a major AI data-center Ethernet supplier via Silicon One chips and Acacia optics. In FY2026 (ended July 25, 2026), revenue rose 12% to $63.3 billion, with hyperscaler AI orders hitting $9.3 billion and AI revenue reaching ~$4 billion. Momentum accelerated in Q1 FY2027 (reported November 12, 2026): total revenue jumped 24% year-over-year to $18.5 billion, Networking surged 43% to $11.13 billion, Non-GAAP EPS rose 40% to $1.40, and record Non-GAAP operating margin reached 37.8%. Management raised FY2027 revenue guidance to $74.8–$75.8 billion and hyperscaler AI revenue to $9 billion, reinforcing its moat even as Security (+7%) and Services (+1%) grow far more slowly.",
-               "headline":  "AI Networking Surge Lifts Cisco, Pullback Tests Upper Band",
+               "fundamental":  "Cisco\u0027s core business—enterprise switching, routing, security, and Splunk software—has entered what CEO Chuck Robbins called a multi-year networking supercycle tied to agentic AI. In FY2026 (ended July 25, 2026), total revenue reached $63.33 billion, led by $34.67 billion in Networking (+22.5% YoY), $15.03 billion in Services, $8.23 billion in Security, $4.30 billion in Collaboration, and $1.10 billion in Observability. Hyperscaler AI infrastructure delivered roughly $4 billion of FY2026 revenue and $9.3 billion in orders. Momentum accelerated sharply in Q1 FY2027 (ended October 24, 2026): Networking surged 43% YoY, non-GAAP operating margin reached 37.8%, and non-GAAP EPS rose 40% to $1.40. Crucially, the enterprise moat—Cisco\u0027s vast installed base and channel network—remains intact, with non-hyperscaler orders rising 14% YoY alongside strong firewall and Splunk bundling.",
+               "headline":  "Cisco hits record highs on AI supercycle, though momentum looks stretched",
                "news":  [
-                            "On November 12, 2026, Cisco reported record Q1 FY2027 revenue of $18.5 billion (+24% YoY) and Non-GAAP EPS of $1.40 (+40% YoY), raising FY2027 revenue guidance to $74.8–$75.8 billion and hyperscaler AI revenue to $9 billion. Despite the beat, shares initially dipped over 6% on November 13 on gross margin compression (65.6% Non-GAAP).",
-                            "On November 17, 2026, HSBC upgraded CSCO from Hold to Buy with a $133 price target (up from $120), while DZ Bank upgraded the stock to Buy with a $125 target following the raised AI outlook.",
-                            "In early December 2026 (December 3–7), CSCO rallied sharply after U.S. NSA advisories urged organizations to accelerate transitions to post-quantum cryptography, boosting expectations for enterprise networking and security hardware upgrades.",
-                            "At the Barclays Global Technology Conference on December 9, 2026, CFO Mark Patterson reiterated that Cisco sees no slowdown in hyperscaler AI demand after securing 18 design wins over five quarters, while acknowledging hardware mix pressure on gross margins.",
-                            "On December 10, 2026, CSCO fell 3.72% to $116.08 alongside broader tech and AI de-risking, cooling off after a sharp early-December rebound from late-November lows near $90.64."
+                            "On December 24, 2026, Cisco closed at an all-time high of $133.23 (intraday high $133.97), pushing its market cap past $525 billion and capping a roughly 73% gain for 2026.",
+                            "On December 15, 2026, Cisco held its virtual Annual Meeting of Stockholders, electing ten board members and securing advisory approval for executive compensation; around the same period it backed a Canadian agentic-AI research consortium.",
+                            "At the Barclays Global Technology Conference on December 9, 2026, CFO Mark Patterson outlined five multi-year growth drivers—hyperscale AI, sovereign cloud, enterprise AI, campus refreshes, and post-quantum cryptography—and reaffirmed non-GAAP operating margin guidance of at least 36%.",
+                            "On November 12, 2026, Cisco reported record Q1 FY2027 revenue of $18.5 billion (+24% YoY) and raised full-year FY2027 guidance to $74.8–$75.8 billion while lifting its hyperscaler AI infrastructure revenue target to $9 billion.",
+                            "On November 5, 2026, Morgan Stanley downgraded CSCO from Overweight to Equal-Weight and trimmed its target from $135 to $120, citing valuation after the rally and potential gross-margin pressure from hyperscaler hardware mix."
                         ],
-               "opportunity":  "Cisco\u0027s 18 hyperscaler design wins over five quarters show its Silicon One Ethernet architecture is winning durable multi-year AI fabric slots alongside NVIDIA Spectrum-X and AMD partnerships. Scaling hyperscaler AI revenue from $1 billion to $4 billion in FY2026 and a guided $9 billion in FY2027 provides multi-year earnings leverage. Additionally, early-December NSA post-quantum cryptography advisories could spur an enterprise hardware and security refresh cycle across Cisco\u0027s vast installed base, adding a second tailwind beyond cloud builders.",
-               "opportunityCheck":  "The page\u0027s AI revenue exposure score looks too low now. It was anchored to FY2025\u0027s 5% share, whereas hyperscaler AI revenue reached roughly $4 billion (6%) in FY2026 and is guided to $9 billion (~12% of revenue) in FY2027 after Q1 Networking surged 43% year-over-year. Market position also merits a modest upward bump given 18 hyperscaler design wins over five quarters. However, bottleneck and pricing power should remain conservative because AI hardware mix diluted Q1 Non-GAAP gross margin to 65.6%.",
+               "opportunity":  "Cisco offers broader, more diversified AI-infrastructure exposure than pure-play peers. Its Silicon One chips and Acacia optics win hyperscaler Ethernet cluster orders, while its entrenched enterprise channel positions it for campus refreshes, sovereign cloud builds, and enterprise AI data centers. CFO Mark Patterson highlighted five multi-year drivers at Barclays\u0027 December 9, 2026 conference, including post-quantum cryptography and security upgrades, reinforcing recurring cash flow from Services and Splunk software.",
+               "opportunityCheck":  "The page\u0027s sub-scores look slightly too conservative on AI revenue exposure. With hyperscaler AI infrastructure revenue reaching roughly $4 billion in FY2026 and management guiding to $9 billion in FY2027 on the back of $9.3 billion in FY2026 orders, AI is becoming a meaningful share of Cisco\u0027s top line—I would nudge exposure higher. Market growth and position remain well aligned with Cisco\u0027s Ethernet switching scale. Bottleneck and pricing power rightly stays modest given Q1 FY2027 gross margin compression.",
                "pros":  [
-                            "Q1 FY2027 revenue surged 24% YoY to $18.5B—its fastest growth in over 15 years—with Networking up 43% to $11.13B.",
-                            "Management raised FY2027 hyperscaler AI infrastructure revenue guidance from $7.5B to $9.0B, more than double FY2026\u0027s ~$4B.",
-                            "Cisco secured 18 hyperscaler design wins over five quarters across Silicon One and Acacia optics, signaling multi-year demand.",
-                            "Record Non-GAAP operating margin of 37.8% in Q1 FY2027 shows strong operating leverage despite product-mix headwinds."
+                            "Q1 FY2027 revenue rose 24% year-over-year to $18.5 billion and non-GAAP EPS jumped 40% to $1.40, Cisco\u0027s fastest growth in over 15 years.",
+                            "Management raised FY2027 hyperscaler AI infrastructure revenue guidance to $9 billion, more than double FY2026\u0027s roughly $4 billion, backed by $9.3 billion in FY2026 AI orders.",
+                            "Full-year FY2027 guidance moved up to $74.8–$75.8 billion in revenue and $5.47–$5.53 in non-GAAP EPS, supported by a $46.2 billion remaining performance obligation.",
+                            "All three EMAs are stacked in a bullish uptrend, with enterprise networking orders growing 14% even excluding hyperscalers."
                         ],
                "risks":  [
-                             "Sustained gross margin dilution if lower-margin hyperscaler AI hardware continues outpacing higher-margin software and services.",
-                             "Potential capex digestion or order lumpiness among a small group of hyperscale cloud customers.",
-                             "Intense Ethernet AI-fabric competition from Arista Networks, Broadcom-based white-box switches, and NVIDIA Spectrum-X.",
-                             "Slow enterprise IT procurement cycles weighing on campus networking, Security, and Splunk observability growth."
+                             "Gross margin dilution from a rising share of lower-margin hyperscaler AI hardware and higher memory/component costs.",
+                             "Competition in AI Ethernet switching and optics from Arista Networks and Nvidia\u0027s proprietary networking stack.",
+                             "Cyclical digestion or pull-forward risk if hyperscalers or enterprises slow orders after heavy FY2026–FY2027 spending.",
+                             "Valuation and mean-reversion risk after a ~73% rally in 2026 with RSI 14 elevated at 76.47."
                          ],
-               "summary":  "Cisco Systems (NASDAQ:CSCO) closed at $116.08 on December 10, 2026, pulling back 3.72% after a sharp early-December rally. Fundamentals accelerated strongly in Q1 FY2027 (reported November 12, 2026), with revenue jumping 24% year-over-year to $18.5 billion and management raising FY2027 hyperscaler AI infrastructure revenue guidance from $7.5 billion to $9.0 billion. While higher AI hardware mix trimmed Non-GAAP gross margin to 65.6%, technicals remain bullish above all major moving averages, and the enterprise-plus-hyperscaler networking moat stays firmly intact.",
-               "technical":  "As of December 10, 2026, CSCO trades at $116.08—well above its 50-day ($105.24), 100-day ($106.06), and 200-day ($101.91) EMAs (exponential moving averages, which track short-, medium-, and long-term trend direction). Notably, the 50-day EMA still sits slightly below the 100-day EMA after late November\u0027s dip near $90.64, though both remain above the 200-day EMA. Momentum is firmly positive: MACD (12/26/9, a trend-momentum gauge) stands at 3.55 versus its 0.78 signal line with a +2.77 histogram, while RSI 14 (a 0–100 momentum gauge; above 70 is overbought) cooled to a healthy 64.57. Price sits in the upper quartile (75%) of its $72.80–$130.37 52-week range and just beneath the upper Bollinger Band (20/2, a volatility envelope) at $119.05 after touching $121.24 intraday. Volume reached 27.83 million shares—11.5% above the 20-day average of 24.96 million—signaling profit-taking near $119–$121 resistance, with support clustered at $105.24–$106.06 and $101.80."
+               "summary":  "Cisco Systems (NASDAQ: CSCO) closed at $133.23 on December 24, 2026, just below its fresh 52-week high of $133.97 after a rally of over 40% in December. The move builds on record Q1 FY2027 results (November 12, 2026), when revenue jumped 24% year-over-year to $18.5 billion and management doubled its FY2027 hyperscaler AI infrastructure target to $9 billion. Long-term fundamentals remain intact, but an overbought RSI 14 of 76.47, thin holiday volume, and margin pressure warrant patience.",
+               "technical":  "As of December 24, 2026, CSCO closed at $133.23 (+1.63%), sitting just 0.55% below its fresh 52-week high of $133.97 (52-week low: $72.80). The trend is firmly bullish: price trades well above the 50-, 100-, and 200-day EMAs (exponential moving averages that track recent trend direction), which are stacked cleanly at $112.22, $109.70, and $104.20 respectively. Momentum is strong but stretched. MACD (a trend-momentum crossover gauge) sits at 7.76 above its 6.07 signal line, leaving a positive histogram of 1.69. However, RSI 14 (a 0–100 momentum gauge; above 70 is overbought) has climbed to 76.47. On Bollinger Bands (a volatility envelope around the 20-day average), price trades near the upper band of $139.49, far above the middle band of $116.95 and lower band of $94.40. Christmas Eve volume of 9.26 million shares was just 30% of the 31.20 million 20-day average, typical for a shortened holiday session. Key support lies at $116.95 and $112.22; near-term resistance sits at $133.97 and $139.49."
            },
     "th":  {
-               "caution":  "การส่งมอบฮาร์ดแวร์ AI ให้กลุ่ม Hyperscaler ที่โตเร็วมีสองด้านต่อความสามารถในการทำกำไร โดยอัตรากำไรขั้นต้น Non-GAAP ใน Q1 FY2027 ลดลงเหลือ 65.6% (อัตรากำไรสินค้า 63.7%) และ CFO Mark Patterson ยอมรับในงาน Barclays วันที่ 9 ธ.ค. ว่าสัดส่วนสินค้ายังคงกดดันมาร์จิ้น ขณะที่ธุรกิจนอกเหนือจากเครือข่ายเติบโตช้า (Security +7%, Services +1%) ทำให้การเติบโตพึ่งพาคำสั่งซื้อ Hyperscaler ที่ผันผวนเป็นรอบ ๆ และแรงขายทำกำไรวันที่ 10 ธ.ค. พร้อมวอลุ่มสูงขึ้นสะท้อนความเสี่ยงระยะสั้นหลังหุ้นรีบาวด์แรง",
+               "caution":  "การไล่ราคาหลังหุ้นพุ่งแรงมีความเสี่ยงย่อตัวระยะสั้น ปัจจุบัน CSCO ซื้อขายแถว 20–24 เท่าของกำไรคาดการณ์หลังปรับขึ้นราว 73% ในปี 2026 ทำให้เหลือกันชนน้อยลงหากยอดส่งมอบ AI หรือการใช้จ่ายองค์กรชะลอตัว ที่สำคัญกว่านั้น อัตรากำไรขั้นต้น non-GAAP ใน Q1 FY2027 ลดลง 250 bps มาอยู่ที่ 65.6% จากสัดส่วนฮาร์ดแวร์ไฮเปอร์สเกลเลอร์และต้นทุนชิ้นส่วน เมื่อรวมกับ RSI 14 ที่ 76.47 และปริมาณซื้อขายช่วงวันหยุดที่บาง ความผันผวนอาจเพิ่มขึ้นเมื่อสภาพคล่องกลับสู่ปกติ",
                "cons":  [
-                            "อัตรากำไรขั้นต้น Non-GAAP ไตรมาส Q1 FY2027 ลดลงเหลือ 65.6% จากสัดส่วนฮาร์ดแวร์ AI ที่มาร์จิ้นต่ำกว่าซอฟต์แวร์",
-                            "คำสั่งซื้อ AI จากกลุ่ม Hyperscaler มีความผันผวนเป็นรายไตรมาส และต้องแข่งขันสูงกับ Arista รวมถึงสวิตช์ White-box",
-                            "ธุรกิจนอกเหนือจาก Networking โตช้าใน Q1 FY2027 โดย Security +7%, Collaboration +8%, Observability +2% และ Services +1%",
-                            "ราคาหุ้นวันที่ 10 ธ.ค. ปรับลง 3.72% พร้อมวอลุ่มสูงกว่าค่าเฉลี่ย สะท้อนแรงขายทำกำไรใกล้แนวต้าน Bollinger Band บนที่ $119.05"
+                            "อัตรากำไรขั้นต้น non-GAAP ไตรมาส Q1 FY2027 ลดลง 250 bps YoY เหลือ 65.6% (GAAP 63.7%) จากสัดส่วนฮาร์ดแวร์ไฮเปอร์สเกลเลอร์และต้นทุนชิ้นส่วน",
+                            "RSI 14 อยู่ที่ 76.47 ซึ่งอยู่ในโซนซื้อมากเกินไปอย่างชัดเจน หลังราคาพุ่งแรงในเดือนธันวาคมจนอยู่เหนือ EMA 50 ราว 19%",
+                            "Morgan Stanley ปรับลดคำแนะนำ CSCO เป็น Equal-Weight เมื่อวันที่ 5 พ.ย. 2026 โดยเตือนเรื่องมูลค่าหุ้นและโอกาสที่ลูกค้าจะเร่งสั่งซื้อล่วงหน้าก่อนปรับราคา",
+                            "ปริมาณซื้อขายวันที่ 24 ธ.ค. มีเพียง 9.26 ล้านหุ้น เทียบกับค่าเฉลี่ย 20 วันที่ 31.20 ล้านหุ้น ทำให้การยืนยันการทะลุแนวต้านยังไม่แข็งแรงเต็มที่"
                         ],
-               "fundamental":  "ธุรกิจหลักของ Cisco กำลังเปลี่ยนผ่านจากผู้ผลิตอุปกรณ์เครือข่ายองค์กรแบบดั้งเดิม สู่ผู้จัดหาโครงสร้างพื้นฐาน Ethernet สำหรับศูนย์ข้อมูล AI รายสำคัญผ่านชิป Silicon One และเทคโนโลยีออปติก Acacia ในปีงบประมาณ FY2026 (สิ้นสุด 25 ก.ค. 2026) รายได้โต 12% แตะ $63.3 พันล้าน โดยมียอดสั่งซื้อ AI จากกลุ่ม Hyperscaler สูงถึง $9.3 พันล้านและรับรู้รายได้ราว $4 พันล้าน แรงส่งยิ่งเร่งตัวใน Q1 FY2027 (ประกาศ 12 พ.ย. 2026) ด้วยรายได้พุ่ง 24% YoY แตะ $18.5 พันล้าน กลุ่ม Networking โต 43% แตะ $11.13 พันล้าน Non-GAAP EPS โต 40% ที่ $1.40 และอัตรากำไรจากการดำเนินงาน Non-GAAP ทำสถิติใหม่ 37.8% ผู้บริหารปรับเพิ่มเป้ารายได้ทั้งปีเป็น $74.8–$75.8 พันล้านและรายได้ AI เป็น $9 พันล้าน ตอกย้ำความแข็งแกร่งของคูเมืองธุรกิจ แม้ Security (+7%) และ Services (+1%) จะยังโตช้ากว่ามาก",
-               "headline":  "เครือข่าย AI หนุน Cisco โตแรง หุ้นพักฐานทดสอบแนวต้านกรอบบน",
+               "fundamental":  "ธุรกิจหลักของ Cisco ทั้งสวิตช์ เราเตอร์ ระบบความปลอดภัย และซอฟต์แวร์ Splunk กำลังเข้าสู่สิ่งที่ซีอีโอ Chuck Robbins เรียกว่าวัฏจักรใหญ่ของการอัปเกรดเครือข่ายหลายปีสำหรับยุค agentic AI ในปีงบประมาณ FY2026 (สิ้นสุด 25 ก.ค. 2026) รายได้รวมอยู่ที่ 63.33 พันล้านดอลลาร์ นำโดย Networking 34.67 พันล้าน (+22.5% YoY), Services 15.03 พันล้าน, Security 8.23 พันล้าน, Collaboration 4.30 พันล้าน และ Observability 1.10 พันล้าน โดยโครงสร้างพื้นฐาน AI สำหรับไฮเปอร์สเกลเลอร์สร้างรายได้ราว 4 พันล้านดอลลาร์และคำสั่งซื้อ 9.3 พันล้านดอลลาร์ โมเมนตัมเร่งขึ้นอีกใน Q1 FY2027 (สิ้นสุด 24 ต.ค. 2026) เมื่อ Networking โต 43% YoY อัตรากำไรจากการดำเนินงาน non-GAAP แตะ 37.8% และ EPS non-GAAP โต 40% เป็น $1.40 ขณะที่คูเมืองธุรกิจหลักอย่างฐานลูกค้าองค์กรและช่องทางจัดจำหน่ายยังแข็งแกร่ง โดยคำสั่งซื้อนอกกลุ่มไฮเปอร์สเกลเลอร์ยังโต 14% YoY",
+               "headline":  "Cisco ทำสถิติสูงสุดใหม่รับกระแส AI แต่โมเมนตัมระยะสั้นเริ่มตึงตัว",
                "news":  [
-                            "วันที่ 12 พ.ย. 2026 Cisco รายงานรายได้ Q1 FY2027 สูงเป็นประวัติการณ์ที่ $18.5 พันล้าน (+24% YoY) และ Non-GAAP EPS ที่ $1.40 (+40% YoY) พร้อมปรับเพิ่มเป้ารายได้ FY2027 เป็น $74.8–$75.8 พันล้านและรายได้ AI จาก Hyperscaler เป็น $9 พันล้าน แต่หุ้นร่วงกว่า 6% ในวันที่ 13 พ.ย. จากความกังวลเรื่องอัตรากำไรขั้นต้นที่ลดลงเหลือ 65.6%",
-                            "วันที่ 17 พ.ย. 2026 HSBC ปรับคำแนะนำหุ้น CSCO จาก Hold เป็น Buy พร้อมขยับราคาเป้าหมายจาก $120 เป็น $133 ขณะที่ DZ Bank ปรับเพิ่มเป็น Buy ที่เป้าหมาย $125 รับแนวโน้มคำสั่งซื้อ AI ที่แข็งแกร่งขึ้น",
-                            "ช่วงต้นเดือนธ.ค. 2026 (3–7 ธ.ค.) หุ้น CSCO พุ่งขึ้นแรงหลังหน่วยงาน NSA ของสหรัฐฯ ออกคำแนะนำให้องค์กรเร่งเปลี่ยนผ่านสู่การเข้ารหัสหลังยุคควอนตัม (Post-Quantum Cryptography) หนุนความคาดหวังรอบการอัปเกรดอุปกรณ์เครือข่ายและความปลอดภัยไซเบอร์",
-                            "ในงาน Barclays Global Technology Conference วันที่ 9 ธ.ค. 2026 CFO Mark Patterson ย้ำว่ายังไม่เห็นสัญญาณชะลอตัวจากกลุ่ม Hyperscaler หลังคว้างานออกแบบ (design wins) 18 โครงการใน 5 ไตรมาสที่ผ่านมา แต่ยอมรับว่าสัดส่วนฮาร์ดแวร์ยังกดดันอัตรากำไรขั้นต้น",
-                            "วันที่ 10 ธ.ค. 2026 หุ้น CSCO ปรับตัวลง 3.72% ปิดที่ $116.08 ตามแรงขายลดความเสี่ยงในหุ้นกลุ่มเทคโนโลยีและ AI หลังหุ้นพุ่งขึ้นต่อเนื่องจากจุดต่ำสุดปลายเดือนพ.ย. แถว $90.64"
+                            "วันที่ 24 ธ.ค. 2026 หุ้น Cisco ปิดที่ระดับสูงสุดเป็นประวัติการณ์ $133.23 (จุดสูงสุดระหว่างวัน $133.97) ดันมูลค่าตลาดทะลุ 525 พันล้านดอลลาร์ และรวมทั้งปี 2026 พุ่งขึ้นราว 73%",
+                            "วันที่ 15 ธ.ค. 2026 Cisco จัดประชุมผู้ถือหุ้นประจำปีแบบออนไลน์ เลือกตั้งกรรมการ 10 คนและอนุมัติค่าตอบแทนผู้บริหารเชิงให้คำปรึกษา พร้อมประกาศสนับสนุนโครงการวิจัย agentic AI ในแคนาดา",
+                            "ในงาน Barclays Global Technology Conference วันที่ 9 ธ.ค. 2026 ซีเอฟโอ Mark Patterson ชี้ 5 ปัจจัยเติบโตระยะยาว ได้แก่ ไฮเปอร์สเกล AI, sovereign cloud, AI องค์กร, การอัปเกรดเครือข่ายแคมปัส และ post-quantum cryptography พร้อมคงเป้ามาร์จินดำเนินงาน non-GAAP อย่างน้อย 36%",
+                            "วันที่ 12 พ.ย. 2026 Cisco รายงานรายได้ Q1 FY2027 สูงสุดเป็นประวัติการณ์ที่ 18.5 พันล้านดอลลาร์ (+24% YoY) และปรับเพิ่มเป้ารายได้ทั้งปี FY2027 เป็น 74.8–75.8 พันล้านดอลลาร์ รวมถึงเพิ่มเป้ารายได้โครงสร้างพื้นฐาน AI ไฮเปอร์สเกลเลอร์เป็น 9 พันล้านดอลลาร์",
+                            "วันที่ 5 พ.ย. 2026 Morgan Stanley ปรับลดคำแนะนำหุ้น CSCO จาก Overweight เป็น Equal-Weight และลดราคาเป้าหมายจาก $135 เหลือ $120 จากความกังวลด้านมูลค่าหุ้นและแรงกดดันต่ออัตรากำไรขั้นต้นจากสัดส่วนฮาร์ดแวร์ไฮเปอร์สเกลเลอร์"
                         ],
-               "opportunity":  "การคว้างานออกแบบจากกลุ่ม Hyperscaler ถึง 18 โครงการในรอบ 5 ไตรมาส พิสูจน์ว่าสถาปัตยกรรม Ethernet บนชิป Silicon One ของ Cisco กำลังยึดพื้นที่สำคัญในระบบเครือข่าย AI ระยะยาวควบคู่กับพันธมิตรอย่าง NVIDIA Spectrum-X และ AMD การขยายรายได้ AI จาก $1 พันล้านเป็น $4 พันล้านใน FY2026 และเป้า $9 พันล้านใน FY2027 ช่วยหนุนการเติบโตของกำไรต่อเนื่อง นอกจากนี้ คำแนะนำด้าน Post-Quantum Cryptography จาก NSA ในต้นเดือนธ.ค. ยังอาจจุดชนวนรอบอัปเกรดฮาร์ดแวร์ในฐานลูกค้าองค์กรขนาดใหญ่ของ Cisco เพิ่มแรงหนุนอีกทางหนึ่ง",
-               "opportunityCheck":  "คะแนนสัดส่วนรายได้ AI บนหน้าเพจดูต่ำเกินไปเมื่อเทียบกับข้อมูลล่าสุด เพราะอิงสัดส่วน 5% จากปี FY2025 ขณะที่รายได้ AI จาก Hyperscaler แตะราว $4 พันล้าน (6%) ใน FY2026 และตั้งเป้าเพิ่มเป็น $9 พันล้าน (ราว 12% ของรายได้รวม) ใน FY2027 หลังธุรกิจ Networking โต 43% YoY ในไตรมาสล่าสุด ด้านตำแหน่งทางการตลาดก็ควรขยับขึ้นเล็กน้อยจากการคว้า 18 design wins ใน 5 ไตรมาส แต่คะแนนอำนาจตั้งราคาและคอขวดควรคงไว้แบบระมัดระวัง เพราะสัดส่วนฮาร์ดแวร์ AI กดดันอัตรากำไรขั้นต้น Non-GAAP ลงเหลือ 65.6%",
+               "opportunity":  "Cisco ให้การเข้าถึงกระแสโครงสร้างพื้นฐาน AI ที่หลากหลายกว่าคู่แข่งเฉพาะทาง ชิป Silicon One และออปติกส์ Acacia ช่วยคว้าคำสั่งซื้อคลัสเตอร์ Ethernet จากไฮเปอร์สเกลเลอร์ ขณะที่ฐานลูกค้าและช่องทางองค์กรที่แข็งแกร่งช่วยรองรับรอบอัปเกรดแคมปัส โครงการ sovereign cloud และศูนย์ข้อมูล AI องค์กร ซีเอฟโอ Mark Patterson เน้นย้ำ 5 แรงขับเคลื่อนระยะยาวในงาน Barclays วันที่ 9 ธ.ค. 2026 รวมถึง post-quantum cryptography และระบบความปลอดภัย ซึ่งช่วยเสริมกระแสเงินสดประจำจากบริการและ Splunk",
+               "opportunityCheck":  "คะแนนย่อยบนหน้าเว็บบางส่วนดูระมัดระวังเกินไปเล็กน้อยในด้านสัดส่วนรายได้จาก AI เมื่อรายได้โครงสร้างพื้นฐาน AI สำหรับไฮเปอร์สเกลเลอร์แตะราว 4 พันล้านดอลลาร์ใน FY2026 และผู้บริหารปรับเป้าเป็น 9 พันล้านดอลลาร์ใน FY2027 บนฐานคำสั่งซื้อ 9.3 พันล้านดอลลาร์ AI กำลังกลายเป็นส่วนสำคัญของรายได้ Cisco จึงควรขยับคะแนนด้านการรับรู้รายได้ AI ขึ้นเล็กน้อย ส่วนการเติบโตของตลาดและตำแหน่งแข่งขันยังสอดคล้องดีกับขนาดธุรกิจสวิตช์ Ethernet ของบริษัท ขณะที่อำนาจการตั้งราคาควรคงอยู่ในระดับปานกลางต่อไปตามมาร์จิน Q1 FY2027 ที่อ่อนตัวลง",
                "pros":  [
-                            "รายได้ Q1 FY2027 พุ่ง 24% YoY แตะ $18.5 พันล้าน โตเร็วสุดในรอบกว่า 15 ปี นำโดยกลุ่ม Networking ที่โตถึง 43% แตะ $11.13 พันล้าน",
-                            "ผู้บริหารปรับเพิ่มเป้ารายได้โครงสร้างพื้นฐาน AI จาก Hyperscaler ปี FY2027 จาก $7.5 พันล้านเป็น $9.0 พันล้าน โตกว่าเท่าตัวจาก FY2026",
-                            "Cisco คว้างานออกแบบ (design wins) จาก Hyperscaler รวม 18 โครงการใน 5 ไตรมาส ผ่านชิป Silicon One และออปติก Acacia สะท้อนดีมานด์ระยะยาว",
-                            "อัตรากำไรจากการดำเนินงาน Non-GAAP ทำสถิติสูงสุดที่ 37.8% ใน Q1 FY2027 สะท้อนประสิทธิภาพการคุมต้นทุนแม้สัดส่วนฮาร์ดแวร์เพิ่มขึ้น"
+                            "รายได้ Q1 FY2027 พุ่ง 24% YoY เป็น 18.5 พันล้านดอลลาร์ และ EPS non-GAAP โต 40% เป็น $1.40 สูงสุดในรอบกว่า 15 ปี",
+                            "ผู้บริหารปรับเป้ารายได้โครงสร้างพื้นฐาน AI ไฮเปอร์สเกลเลอร์ปี FY2027 เป็น 9 พันล้านดอลลาร์ เพิ่มขึ้นกว่าสองเท่าจากราว 4 พันล้านใน FY2026 บนฐานคำสั่งซื้อ AI 9.3 พันล้านดอลลาร์",
+                            "ปรับเพิ่มเป้า FY2027 เป็นรายได้ 74.8–75.8 พันล้านดอลลาร์ และ EPS non-GAAP $5.47–$5.53 หนุนด้วยภาระผูกพันรอรับรู้รายได้ (RPO) 46.2 พันล้านดอลลาร์",
+                            "เส้น EMA ทั้งสามเรียงตัวเป็นขาขึ้นชัดเจน ขณะที่คำสั่งซื้อเครือข่ายองค์กรนอกกลุ่มไฮเปอร์สเกลเลอร์ยังโต 14% YoY"
                         ],
                "risks":  [
-                             "แรงกดดันต่ออัตรากำไรขั้นต้นอย่างต่อเนื่อง หากยอดขายฮาร์ดแวร์ AI ที่มาร์จิ้นต่ำกว่ายังโตเร็วกว่าธุรกิจซอฟต์แวร์และบริการ",
-                             "ความเสี่ยงที่กลุ่ม Hyperscaler รายใหญ่จะชะลอการลงทุนชั่วคราว หรือคำสั่งซื้อกระจุกตัวและผันผวนสูงในบางไตรมาส",
-                             "การแข่งขันรุนแรงในตลาดสวิตช์ Ethernet สำหรับ AI จาก Arista Networks, สวิตช์ White-box ที่ใช้ชิป Broadcom และ NVIDIA Spectrum-X",
-                             "รอบการจัดซื้อไอทีของภาคองค์กรที่ยังระมัดระวัง อาจถ่วงการเติบโตของกลุ่มเครือข่ายองค์กร Security และซอฟต์แวร์ Splunk"
+                             "อัตรากำไรขั้นต้นถูกกดดันจากสัดส่วนฮาร์ดแวร์ AI ไฮเปอร์สเกลเลอร์ที่มีมาร์จินต่ำกว่าและต้นทุนหน่วยความจำ/ชิ้นส่วนที่สูงขึ้น",
+                             "การแข่งขันด้านสวิตช์ AI Ethernet และออปติกส์จาก Arista Networks และระบบเครือข่ายเฉพาะของ Nvidia",
+                             "ความเสี่ยงที่ลูกค้าไฮเปอร์สเกลเลอร์หรือองค์กรจะชะลอคำสั่งซื้อหลังเร่งลงทุนหนักใน FY2026–FY2027",
+                             "ความเสี่ยงด้านมูลค่าหุ้นและการย่อตัวกลับเข้าค่าเฉลี่ย หลังราคาพุ่งราว 73% ในปี 2026 และ RSI 14 สูงถึง 76.47"
                          ],
-               "summary":  "หุ้น Cisco Systems (NASDAQ:CSCO) ปิดที่ $116.08 เมื่อวันที่ 10 ธ.ค. 2026 ปรับลดลง 3.72% หลังพุ่งแรงช่วงต้นเดือน ปัจจัยพื้นฐานเร่งตัวชัดเจนในงบ Q1 FY2027 (ประกาศ 12 พ.ย. 2026) โดยรายได้โต 24% YoY แตะ $18.5 พันล้าน และผู้บริหารปรับเพิ่มเป้ารายได้โครงสร้างพื้นฐาน AI จากกลุ่ม Hyperscaler ปี FY2027 จาก $7.5 พันล้านเป็น $9.0 พันล้าน แม้สัดส่วนฮาร์ดแวร์ AI จะกดดันอัตรากำไรขั้นต้น Non-GAAP ลงเหลือ 65.6% แต่ภาพรวมทางเทคนิคยังเป็นขาขึ้นเหนือเส้นค่าเฉลี่ยหลักทั้งหมด และคูเมืองธุรกิจยังคงแข็งแกร่ง",
-               "technical":  "ณ วันที่ 10 ธ.ค. 2026 หุ้น CSCO ปิดที่ $116.08 ยืนเหนือเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล EMA (เครื่องมือวัดแนวโน้มระยะสั้น กลาง และยาว) ทั้ง 3 เส้น ได้แก่ EMA 50 ($105.24), EMA 100 ($106.06) และ EMA 200 ($101.91) แม้เส้น EMA 50 จะยังอยู่ต่ำกว่า EMA 100 เล็กน้อยจากจังหวะย่อตัวปลายเดือนพ.ย. แถว $90.64 แต่ทั้งสองเส้นยังยืนเหนือ EMA 200 โมเมนตัมยังแข็งแกร่ง โดย MACD (12/26/9 ตัววัดแรงส่งแนวโน้ม) อยู่ที่ 3.55 สูงกว่าเส้นสัญญาณ 0.78 พร้อมฮิสโตแกรมบวก +2.77 ขณะที่ RSI 14 (มาตรวัดโมเมนตัม 0–100; เกิน 70 คือซื้อมากเกินไป) ลดความร้อนแรงลงมาอยู่โซนแข็งแรงที่ 64.57 ราคาอยู่ช่วงบน (75%) ของกรอบ 52 สัปดาห์ ($72.80–$130.37) และจ่อใต้ขอบบนของ Bollinger Band (20/2 กรอบความผันผวนราคา) ที่ $119.05 หลังขึ้นไปแตะ $121.24 ระหว่างวัน ปริมาณซื้อขายอยู่ที่ 27.83 ล้านหุ้น สูงกว่าค่าเฉลี่ย 20 วัน (24.96 ล้านหุ้น) ราว 11.5% สะท้อนแรงขายทำกำไรบริเวณแนวต้าน $119–$121 โดยมีแนวรับหลักแถว $105.24–$106.06 และ $101.80"
+               "summary":  "Cisco Systems (NASDAQ: CSCO) ปิดที่ $133.23 เมื่อวันที่ 24 ธ.ค. 2026 ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ใหม่ที่ $133.97 เพียงเล็กน้อย หลังพุ่งขึ้นกว่า 40% ในเดือนธันวาคม แรงหนุนหลักมาจากงบ Q1 FY2027 (12 พ.ย. 2026) ที่รายได้โต 24% YoY แตะ 18.5 พันล้านดอลลาร์ และผู้บริหารปรับเพิ่มเป้ารายได้โครงสร้างพื้นฐาน AI ไฮเปอร์สเกลเลอร์ปี FY2027 เป็น 9 พันล้านดอลลาร์ ปัจจัยพื้นฐานระยะยาวยังแข็งแกร่ง แต่ RSI 14 ที่ 76.47 ปริมาณซื้อขายวันหยุดที่บาง และแรงกดดันต่อมาร์จินชวนให้ระมัดระวังระยะสั้น",
+               "technical":  "ณ วันที่ 24 ธ.ค. 2026 CSCO ปิดที่ $133.23 (+1.63%) ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ใหม่ที่ $133.97 เพียง 0.55% (จุดต่ำสุด 52 สัปดาห์ $72.80) แนวโน้มยังเป็นขาขึ้นแข็งแกร่ง โดยราคาอยู่เหนือเส้น EMA 50, 100 และ 200 วัน (เส้นค่าเฉลี่ยเคลื่อนที่ที่ตามทิศทางแนวโน้ม) ซึ่งเรียงตัวชัดเจนที่ $112.22, $109.70 และ $104.20 ตามลำดับ ด้านโมเมนตัม MACD (ตัวชี้วัดแนวโน้มและจังหวะตัดกัน) อยู่ที่ 7.76 เหนือเส้น signal ที่ 6.07 และมีฮิสโตแกรมเป็นบวก 1.69 อย่างไรก็ตาม RSI 14 (มาตรวัดโมเมนตัม 0–100; เกิน 70 คือซื้อมากเกินไป) ขึ้นมาอยู่ที่ 76.47 แล้ว สำหรับ Bollinger Bands (กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่ใกล้กรอบบน $139.49 และห่างจากเส้นกลาง $116.95 กับกรอบล่าง $94.40 มาก ปริมาณซื้อขายวันก่อนคริสต์มาสอยู่ที่ 9.26 ล้านหุ้น หรือเพียง 30% ของค่าเฉลี่ย 20 วันที่ 31.20 ล้านหุ้น สอดคล้องกับการเปิดซื้อขายครึ่งวัน แนวรับสำคัญอยู่ที่ $116.95 และ $112.22 แนวต้านระยะสั้นอยู่ที่ $133.97 และ $139.49"
            },
     "sources":  [
                     {
                         "date":  "2026-11-12",
                         "publisher":  "Cisco Newsroom",
                         "title":  "Cisco Reports First Quarter Earnings (Q1 FY2027)",
-                        "url":  "https://newsroom.cisco.com/c/dam/r/newsroom/en/us/assets/documents/fy2027/q1/cisco-reports-first-quarter-earnings.pdf"
+                        "url":  "https://newsroom.cisco.com/c/dam/r/newsroom/en/us/assets/documents/fy27/q1/q1-2027-earnings-press-release.pdf"
                     },
                     {
                         "date":  "2026-08-12",
                         "publisher":  "Cisco Investor Relations",
                         "title":  "Cisco Reports Fourth Quarter and Fiscal Year 2026 Earnings",
-                        "url":  "https://investor.cisco.com/news/news-details/2026/CISCO-REPORTS-FOURTH-QUARTER-AND-FISCAL-YEAR-2026-EARNINGS/default.aspx"
+                        "url":  "https://investor.cisco.com"
+                    },
+                    {
+                        "date":  "2026-09-01",
+                        "publisher":  "U.S. SEC (EDGAR)",
+                        "title":  "Cisco Systems Form 10-K (Fiscal Year Ended July 25, 2026)",
+                        "url":  "https://www.sec.gov"
                     },
                     {
                         "date":  "2026-12-09",
                         "publisher":  "Investing.com",
-                        "title":  "Cisco at Barclays Tech Conference: AI, Security, and Margins Lift Outlook",
-                        "url":  "https://www.investing.com/news/stock-market-news/cisco-at-barclays-tech-conference-ai-security-and-margins-lift-outlook-93CH-3323041"
+                        "title":  "Cisco at Barclays 24th Annual Global Technology Conference",
+                        "url":  "https://www.investing.com"
                     },
                     {
-                        "date":  "2026-12-07",
-                        "publisher":  "Barchart",
-                        "title":  "How the NSA and AI Panic Are Creating a Rally for Cisco Stock Today",
-                        "url":  "https://www.barchart.com/story/news/31792613/how-the-nsa-and-ai-panic-are-creating-a-rally-for-cisco-stock-today"
+                        "date":  "2026-11-05",
+                        "publisher":  "GuruFocus",
+                        "title":  "Morgan Stanley Downgrades Cisco to Equal-Weight, Lowers PT to $120",
+                        "url":  "https://www.gurufocus.com"
                     },
                     {
-                        "date":  "2026-11-12",
-                        "publisher":  "MarketBeat",
-                        "title":  "Cisco Systems (CSCO) Q1 2027 Earnings Results \u0026 Call Transcript",
-                        "url":  "https://www.marketbeat.com/stocks/NASDAQ/CSCO/earnings/"
+                        "date":  "2026-12-24",
+                        "publisher":  "TradingNews",
+                        "title":  "Cisco Stock Hits All-Time High Above $133 on Christmas Eve 2026",
+                        "url":  "https://www.tradingnews.com"
                     }
                 ],
     "revenueMix":  {
@@ -751,20 +759,20 @@
                                         {
                                             "ai":  "ai",
                                             "name":  "AI infrastructure (hyperscalers)",
-                                            "name_th":  "โครงสร้างพื้นฐาน AI (กลุ่ม Hyperscaler)",
+                                            "name_th":  "โครงสร้างพื้นฐาน AI (ไฮเปอร์สเกลเลอร์)",
                                             "pct":  6
                                         },
                                         {
                                             "ai":  "partly",
                                             "name":  "Other networking",
-                                            "name_th":  "เครือข่ายส่วนอื่น ๆ",
-                                            "pct":  48
+                                            "name_th":  "ระบบเครือข่ายอื่น ๆ",
+                                            "pct":  49
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "Services",
-                                            "name_th":  "บริการและการสนับสนุน",
-                                            "pct":  24
+                                            "name_th":  "บริการ",
+                                            "pct":  23
                                         },
                                         {
                                             "ai":  "none",
@@ -775,10 +783,10 @@
                                         {
                                             "ai":  "none",
                                             "name":  "Collaboration \u0026 observability",
-                                            "name_th":  "ระบบสื่อสารองค์กรและ Observability",
+                                            "name_th":  "การทำงานร่วมกันและการตรวจสอบระบบ",
                                             "pct":  9
                                         }
                                     ],
-                       "source":  "https://investor.cisco.com/news/news-details/2026/CISCO-REPORTS-FOURTH-QUARTER-AND-FISCAL-YEAR-2026-EARNINGS/default.aspx"
+                       "source":  "https://www.sec.gov"
                    }
 }

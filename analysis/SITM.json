@@ -2,85 +2,47 @@
     "ticker":  "SITM",
     "name":  "SiTime",
     "symbol":  "NASDAQ:SITM",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:18:56Z",
+    "generatedAt":  "2026-12-25T15:03:23Z",
     "costUsd":  null,
-    "stance":  "bearish",
+    "durationSec":  81,
+    "tokens":  null,
+    "stance":  "neutral",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NASDAQ:SITM",
                        "yahoo":  "SITM",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:16:24Z",
-                       "price":  135.91,
-                       "open":  139,
-                       "high":  143.24,
-                       "low":  134.85,
-                       "volume":  1211400,
-                       "avgVolume20":  1780360,
-                       "changePct":  -4.08,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:02:07Z",
+                       "price":  158.39,
+                       "open":  160.95,
+                       "high":  162.47,
+                       "low":  157.14,
+                       "volume":  423500,
+                       "avgVolume20":  1525855,
+                       "changePct":  -1.95,
                        "historyDays":  501,
-                       "ema50":  156.71,
-                       "ema100":  170.7,
-                       "ema200":  169.38,
+                       "ema50":  157.73,
+                       "ema100":  168.66,
+                       "ema200":  168.32,
                        "bb":  {
-                                  "upper":  160.45,
-                                  "middle":  140.64,
-                                  "lower":  120.83
+                                  "upper":  178.14,
+                                  "middle":  151.05,
+                                  "lower":  123.96
                               },
                        "macd":  {
-                                    "macd":  -4.78,
-                                    "signal":  -5.76,
-                                    "hist":  0.98
+                                    "macd":  4.25,
+                                    "signal":  1.75,
+                                    "hist":  2.5
                                 },
-                       "rsi14":  45.69,
+                       "rsi14":  52.48,
                        "high52w":  300.6,
                        "low52w":  101.74,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         235.63
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         230.82
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         225.23
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         224.06
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         236.82
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         248.52
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         234.61
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         200.55
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         205.15
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         197.4
-                                     ],
                                      [
                                          "2026-07-08",
                                          204.04
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          135.91
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         147.71
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         141.07
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         139.23
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         155.24
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         176.8
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         175.14
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         172.34
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         163
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         161.54
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         158.39
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          215.26,
-                                          215.87,
-                                          216.24,
-                                          216.54,
-                                          217.34,
-                                          218.56,
-                                          219.19,
-                                          218.46,
-                                          217.94,
-                                          217.13,
                                           216.62,
                                           216.6,
                                           216.33,
@@ -642,129 +634,155 @@
                                           159.21,
                                           158.2,
                                           157.56,
-                                          156.71
+                                          156.71,
+                                          156.36,
+                                          155.76,
+                                          155.11,
+                                          155.11,
+                                          155.96,
+                                          156.72,
+                                          157.33,
+                                          157.55,
+                                          157.71,
+                                          157.73
                                       ]
                    },
     "en":  {
-               "caution":  "Shares remain in a confirmed downtrend below all three key EMAs, and the 4.08% drop on December 10, 2026 shows sellers still control post-split trading. Funding the July 2026 Renesas deal added $1.35 billion in 0% convertible notes due 2031, introducing balance-sheet leverage and potential future share dilution. Integration of TPD\u0027s older product lines and customer concentration in mobile modems ($42.7 million from one consumer customer in Q3) also warrant monitoring.",
+               "caution":  "Even with rapid growth, SiTime carries real risks. The gap between Q3 2026 GAAP net income ($4.4M) and Non-GAAP net income ($130.3M) highlights heavy acquisition-related and non-cash costs after buying Renesas’ timing unit. Its $1.35B zero-coupon convertible notes due 2031 add balance-sheet complexity, and executives have recorded steady insider sales through December 2026 with little insider buying. With the stock sitting ~47% off its 52-week high and still sensitive to tech sell-offs—such as the ~7% drop on Dec 22, 2026—sentiment could swing sharply ahead of Q4 earnings in early February 2027.",
                "cons":  [
-                            "Shares trade at $135.91, down 54.8% from the $300.60 52-week high and below EMA 50, 100 and 200.",
-                            "The Renesas acquisition added $1.35 billion in convertible notes due 2031 and diluted GAAP gross margin to 51.6%.",
-                            "A single consumer modem customer generated $42.7 million in Q3 2026, creating customer-concentration risk.",
-                            "Broader AI-chip multiple compression weighed on shares during post-split trading in early December 2026."
+                            "Broader trend remains below key long-term resistance, with price under both EMA 100 ($168.66) and EMA 200 ($168.32).",
+                            "Wide gap between Q3 2026 GAAP net income ($4.4M) and Non-GAAP net income ($130.3M) reflects heavy acquisition and accounting charges.",
+                            "High sensitivity to tech pullbacks showed in the ~7% drop on Dec 22, 2026, and steady insider selling persisted into mid-December.",
+                            "Executing the integration of Renesas’ Timing Products Division and managing $1.35B in convertible notes adds execution risk."
                         ],
-               "fundamental":  "SiTime designs MEMS-based silicon oscillators and precision clocks that synchronize high-speed AI accelerators, Ethernet switches and optical interconnects. In Q3 2026 (reported November 4), revenue jumped 257% year-over-year to $298.7 million—putting the company past a $1 billion annualized run-rate—combining $212.4 million in core revenue (+154%) with $86.3 million from the Renesas Timing Products Division acquired on July 1, 2026. Core Communications, Enterprise and Datacenter sales rose 202% to $127.3 million, while non-GAAP gross margin reached 70.7% and non-GAAP EPS hit $4.01. Management guided Q4 2026 revenue to $331–$341 million. The November 17 launch of FemtoClock 4 and VersaClock 8 extends its AI data-center reach into 224G Ethernet and PCIe 7, keeping the long-term timing moat intact.",
-               "headline":  "SiTime fundamentals surge past $1B run-rate, but shares lag in post-split downtrend",
+               "fundamental":  "SiTime builds silicon MEMS precision timing chips—oscillators, clocks, and resonators—that synchronize data-center, telecom, automotive, and consumer electronics, replacing legacy quartz crystals. The July 1, 2026 close of the Renesas Timing Products Division (TPD) acquisition (~$1.5B cash plus ~3.56M shares, funded largely with $1.35B of 0% convertible notes due 2031) reshaped the company. In Q3 2026 (reported Nov 4, 2026), net revenue surged 257% YoY to $298.7M, including $86.3M from TPD, pushing SiTime past a $1B annualized run rate. Core Communications, Enterprise, and Data Center (CED) revenue jumped 202% YoY to $127.3M, while Non-GAAP gross margin reached 70.7% (GAAP: 51.6%). Management guided Q4 2026 revenue to $331M–$341M with ~70% Non-GAAP gross margin, cementing SiTime’s deeper role in AI infrastructure.",
+               "headline":  "Post-split consolidation as AI demand and TPD push revenue past $1B run rate",
                "news":  [
-                            "December 7, 2026: SiTime began split-adjusted trading following its 3-for-1 forward stock split (record date December 3, distribution December 4), though shares pulled back alongside a broader AI-semiconductor selloff.",
-                            "November 23, 2026: SiTime announced management participation at the UBS Global Technology and AI Conference on December 1–2, 2026 to update institutional investors on post-acquisition execution.",
-                            "November 17, 2026: SiTime launched two immediately available data-center clock families—FemtoClock 4 for 224G SerDes Ethernet switches and VersaClock 8 for PCIe 7 compute trays—targeting a $2 billion five-year market opportunity.",
-                            "November 4, 2026: SiTime reported Q3 2026 revenue of $298.7 million (+257% YoY) and non-GAAP EPS of $4.01, guided Q4 revenue to $331–$341 million, and drew subsequent upgrades from Raymond James and Seaport Research alongside a Weiss Ratings downgrade."
+                            "SiTime completed a 3-for-1 forward stock split after the close on Dec 4, 2026, with split-adjusted trading starting Dec 7, 2026; some data feeds briefly showed a glitchy ~69% drop, while the true split-adjusted pullback was ~8.2%.",
+                            "Wall Street firms reset price targets arithmetically for the split in December 2026 while keeping bullish ratings, including Stifel adjusting to $250 on Dec 21, Barclays at $283, Morgan Stanley at $213, and consensus averaging ~$232–$233.",
+                            "Shares fell nearly 7% on Dec 22, 2026 during a broader technology and semiconductor sell-off ahead of holiday-thinned trading.",
+                            "Insiders executed routine open-market stock sales through mid-December 2026 in the $136–$151 split-adjusted range, continuing a year-long pattern of net selling.",
+                            "On Nov 4, 2026, SiTime reported Q3 2026 revenue of $298.7M (+257% YoY) in its first full quarter consolidating Renesas’ TPD, alongside Q4 revenue guidance of $331M–$341M."
                         ],
-               "opportunity":  "Long-term AI infrastructure investors see a rare disconnect between accelerating fundamentals and a compressed chart. With Q4 2026 revenue guided to $331–$341 million, ~70% non-GAAP gross margins, and roughly two-thirds of revenue now tied to Communications, Enterprise and Datacenter, SiTime has scaled into a core timing supplier for 224G Ethernet and PCIe 7 AI fabrics. If shares hold support near the $120.83 lower Bollinger Band and reclaim the $140.64 middle band, technical sentiment could begin catching up to earnings power.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity profile understates SiTime\u0027s actual AI revenue exposure and should be revised upward. After consolidating Renesas\u0027s Timing Products Division (over 80% CED) and growing core CED 202% year-over-year in Q3 2026, Communications, Enterprise and Datacenter now accounts for roughly two-thirds of revenue—far above the old FY2025 split. Market growth also deserves a modest lift given the new $2 billion five-year data-center clock opportunity in 224G Ethernet and PCIe 7. Position, bottleneck and optionality look broadly fair, as quartz alternatives and post-merger integration still temper pricing power.",
+               "opportunity":  "The combination of SiTime’s MEMS timing technology and Renesas’ TPD portfolio creates a much larger, higher-margin platform aligned with AI data-center buildouts. Over 80% of TPD’s $86.3M quarterly revenue comes from communications, enterprise, and data centers, lifting combined CED exposure well past two-thirds of total sales. If management sustains Q4 2026 guidance ($331M–$341M revenue and ~70% Non-GAAP gross margin) and extracts cross-selling synergies across high-speed optical networking and AI servers, SiTime could defend a strong niche as data-center synchronization requirements tighten.",
+               "opportunityCheck":  "The page’s AI-opportunity profile looks too conservative after the Renesas TPD deal closed on July 1, 2026. I would raise the AI revenue exposure score materially: the page still uses an outdated FY2025 split, whereas Q3 2026 core CED ($127.3M) plus TPD ($86.3M, over 80% CED) pushes communications, enterprise, and data-center exposure well above two-thirds of total revenue. I would also nudge the market position score slightly higher because adding TPD broadens SiTime’s precision-timing footprint across hyperscale infrastructure. The other sub-scores still look reasonable given quartz and analog competition.",
                "pros":  [
-                            "Q3 2026 revenue surged 257% YoY to $298.7 million, with Q4 guided higher to $331–$341 million.",
-                            "Non-GAAP gross margin reached 70.7% in Q3 2026, confirming strong pricing power in precision timing.",
-                            "New FemtoClock 4 and VersaClock 8 chips launched November 17 target a $2 billion AI data-center clock market.",
-                            "Renesas TPD integration lifted data-center and communications exposure to roughly 66% of total revenue."
+                            "Q3 2026 revenue surged 257% YoY to $298.7M, pushing SiTime past a $1B annualized run rate with Q4 guidance of $331M–$341M.",
+                            "AI data-center demand lifted core CED revenue 202% YoY to $127.3M while TPD added $86.3M (\u003e80% CED) in its first full quarter.",
+                            "Non-GAAP gross margin expanded to 70.7% in Q3 2026, showing stronger product mix and scale benefits.",
+                            "Short-term momentum is improving, with MACD (4.25) above its signal line (1.75) and price holding just above EMA 50 ($157.73).",
+                            "Following the Dec 7 split reset, Wall Street consensus remains bullish with an average analyst target around $232–$233."
                         ],
                "risks":  [
-                             "Sustained technical weakness below EMA 50 ($156.71) and EMA 200 ($169.38) if AI-hardware multiples compress further.",
-                             "Execution and margin-integration risk from absorbing Renesas\u0027s Timing Products Division alongside $1.35 billion in convertible debt.",
-                             "Any pause in hyperscaler AI capex or 224G/PCIe 7 ramp schedules directly impacts the 66% CED revenue base.",
-                             "Customer concentration in Mobile, IoT and Consumer, where one modem buyer drove $42.7 million in Q3 2026."
+                             "Integration execution and potential margin drag from combining Renesas’ TPD operations with SiTime’s core business.",
+                             "Customer or hyperscaler capex slowdown affecting AI data-center and optical-networking timing demand.",
+                             "Persistent GAAP vs. Non-GAAP earnings divergence ($4.4M vs. $130.3M in Q3 2026) and $1.35B convertible-note overhang due 2031.",
+                             "Valuation sensitivity during tech-sector drawdowns and ongoing executive insider selling."
                          ],
-               "summary":  "SiTime (NASDAQ:SITM) closed at $135.91 on December 10, 2026, down 4.08% in its first week of 3-for-1 split-adjusted trading, sitting well below all three major moving averages despite explosive fundamentals. Q3 2026 revenue jumped 257% YoY to $298.7 million following the Renesas timing acquisition, with Q4 guided to $331–$341 million and two new AI data-center clock families launched on November 17. The technical trend remains bearish, but the long-term MEMS and precision-timing moat thesis is intact.",
-               "technical":  "Across 501 trading days, SITM\u0027s technical structure is firmly bearish. At $135.91 on December 10, 2026, price sits below all three exponential moving averages (EMA—trend-following average prices): EMA 50 at $156.71, EMA 200 at $169.38 and EMA 100 at $170.70. With EMA 50 below EMA 200, the medium- and long-term trend slopes downward. Momentum shows early stabilization but remains weak: MACD (12/26/9—a trend-momentum gauge) sits negative at -4.78, though above its -5.76 signal line for a positive +0.98 histogram, signaling easing downside pressure. RSI 14 (a 0–100 momentum gauge; under 30 is oversold) reads 45.69, staying in neutral-weak territory below 50. Volatility and range positioning confirm overhead supply: price sits in the lower half of the Bollinger Bands (20/2—a volatility channel) below the $140.64 middle band, and 54.8% below the $300.60 52-week high (17% above the $101.74 low). December 10 volume of 1.21 million shares was 32% below the 1.78 million 20-day average, pointing to soft buying rather than capitulation. Key support lies at $120.83 and $101.74; resistance stands at $140.64, $156.71 and $169.38–$170.70."
+               "summary":  "SiTime (SITM) closed at $158.39 on Dec 24, 2026 (-1.95%), roughly three weeks after its 3-for-1 stock split took effect on Dec 7. Fundamentals accelerated dramatically in 2026: Q3 revenue jumped 257% YoY to $298.7M following the July 1 Renesas timing acquisition, with Q4 guided to $331M–$341M. Technically, posture is neutral—short-term momentum is turning positive above EMA 50 ($157.73), but shares remain below EMA 100 ($168.66) and EMA 200 ($168.32) and 47% off the 52-week high ($300.60). Key watchpoints are GAAP profitability gaps, TPD integration, and ongoing insider sales.",
+               "technical":  "As of Dec 24, 2026 (501 trading days of history), SITM sits in a neutral, consolidating posture at $158.39 (-1.95% on the day). Looking at the trend via exponential moving averages (EMAs — trend lines weighting recent prices), price sits barely above EMA 50 ($157.73) as near-term support, yet remains roughly $10 below overhead resistance at EMA 200 ($168.32) and EMA 100 ($168.66), showing the medium-term downtrend is not yet broken. Short-term momentum is improving: MACD 12/26/9 (a momentum crossover gauge) is positive at 4.25, above its signal line of 1.75 with a +2.50 histogram. Meanwhile, RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 is overbought) is neutral at 52.48. Volatility and range positioning remain mixed. In Bollinger Bands 20/2 (a price envelope around the 20-day average), price sits in the upper half above the middle band ($151.05) but well under the upper band ($178.14); the lower band sits at $123.96. Across its 52-week range ($101.74–$300.60), SITM trades about 28.5% above the low and 47.3% below the high. Dec 24 volume of 423,500 shares was only 28% of the 20-day average (1,525,855), offering weak conviction during holiday-thinned trading."
            },
     "th":  {
-               "caution":  "ราคาหุ้นยังอยู่ในแนวโน้มขาลงใต้เส้น EMA หลักทั้งสามเส้น และการร่วงลง 4.08% เมื่อวันที่ 10 ธ.ค. 2026 สะท้อนว่าแรงขายยังคุมตลาดหลังแตกพาร์ นอกจากนี้ การเข้าซื้อธุรกิจจาก Renesas ในเดือน ก.ค. 2026 ทำให้บริษัทมีหนี้หุ้นกู้แปลงสภาพดอกเบี้ย 0% ครบกำหนดปี 2031 สูงถึง $1.35 พันล้าน เพิ่มภาระหนี้และความเสี่ยงด้าน Dilution ในอนาคต รวมถึงความเสี่ยงในการควบรวมสายผลิตภัณฑ์เดิมของ TPD และการพึ่งพาลูกค้าโมเด็มรายใหญ่หนึ่งรายในกลุ่มมือถือ ($42.7 ล้านใน Q3)",
+               "caution":  "แม้การเติบโตจะร้อนแรง แต่ SiTime ยังมีความเสี่ยงสำคัญที่ต้องจับตา ช่องว่างระหว่างกำไรสุทธิ GAAP ($4.4M) กับ Non-GAAP ($130.3M) ใน Q3 2026 สะท้อนต้นทุนและรายการบัญชีจำนวนมากจากการควบรวมธุรกิจ TPD ของ Renesas อีกทั้งยังมีหุ้นกู้แปลงสภาพดอกเบี้ย 0% มูลค่า $1.35B ที่ครบกำหนดปี 2031 ขณะเดียวกันผู้บริหารและกรรมการยังทยอยขายหุ้นต่อเนื่องถึงกลางเดือนธันวาคม 2026 โดยแทบไม่มีการซื้อคืน นอกจากนี้ หุ้นยังต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ราว 47% และอ่อนไหวต่อแรงขายกลุ่มเทคโนโลยี เช่น การร่วงเกือบ 7% เมื่อวันที่ 22 ธ.ค. 2026 ก่อนประกาศงบ Q4 ช่วงต้นเดือน ก.พ. 2027",
                "cons":  [
-                            "ราคาหุ้นที่ $135.91 ร่วงลง 54.8% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $300.60 และยังอยู่ใต้เส้น EMA 50, 100 และ 200",
-                            "ดีลซื้อธุรกิจจาก Renesas เพิ่มหนี้หุ้นกู้แปลงสภาพ $1.35 พันล้าน ครบกำหนดปี 2031 และกดอัตรากำไรขั้นต้น GAAP เหลือ 51.6%",
-                            "ลูกค้าโมเด็มกลุ่มผู้บริโภครายใหญ่เพียงรายเดียวสร้างรายได้ถึง $42.7 ล้านใน Q3 2026 เกิดความเสี่ยงการกระจุกตัวของลูกค้า",
-                            "แรงกดดันด้านมูลค่าหุ้นกลุ่มชิป AI ฉุดราคาหุ้นปรับฐานต่อในช่วงการซื้อขายหลังแตกพาร์ต้นเดือน ธ.ค. 2026"
+                            "แนวโน้มระยะกลางยังอยู่ใต้แนวต้านสำคัญ โดยราคาต่ำกว่าทั้ง EMA 100 ($168.66) และ EMA 200 ($168.32)",
+                            "กำไรสุทธิ Q3 2026 แบบ GAAP ($4.4M) ต่างจาก Non-GAAP ($130.3M) มากจากค่าใช้จ่ายและบัญชีหลังควบรวมกิจการ",
+                            "หุ้นยังผันผวนตามแรงขายกลุ่มเทค เห็นได้จากการร่วงเกือบ 7% เมื่อ 22 ธ.ค. 2026 และมีแรงขายจากผู้บริหารต่อเนื่อง",
+                            "ความท้าทายในการผสานธุรกิจ Renesas TPD และการบริหารภาระหุ้นกู้แปลงสภาพ $1.35B ยังต้องติดตามการลงมือทำจริง"
                         ],
-               "fundamental":  "SiTime ออกแบบชิปสร้างสัญญาณนาฬิกา (oscillators และ clocks) ที่ใช้เทคโนโลยี MEMS ซึ่งทำหน้าที่คุมจังหวะการทำงานของชิปเร่งประมวลผล AI สวิตช์อีเทอร์เน็ต และระบบเชื่อมต่อความเร็วสูงในดาต้าเซ็นเตอร์ ใน Q3 2026 (ประกาศ 4 พ.ย.) รายได้พุ่ง 257% YoY แตะ $298.7 ล้าน ดันรายได้ต่อปีทะลุระดับ $1 พันล้าน จากรายได้ธุรกิจหลัก $212.4 ล้าน (+154%) บวกกับรายได้จาก Timing Products Division (TPD) ที่ซื้อมาจาก Renesas เมื่อ 1 ก.ค. 2026 อีก $86.3 ล้าน โดยกลุ่ม CED หลักโตแรง 202% แตะ $127.3 ล้าน อัตรากำไรขั้นต้น Non-GAAP สูงถึง 70.7% และ Non-GAAP EPS อยู่ที่ $4.01 ผู้บริหารคาดการณ์รายได้ Q4 2026 ที่ $331–$341 ล้าน พร้อมเปิดตัว FemtoClock 4 และ VersaClock 8 เมื่อ 17 พ.ย. เพื่อเจาะตลาด 224G Ethernet และ PCIe 7 ทำให้ความได้เปรียบเชิงเทคโนโลยีระยะยาวยังแข็งแกร่ง",
-               "headline":  "พื้นฐาน SiTime โตทะลุพันล้านดอลลาร์ แต่กราฟราคายังซึมในขาลงหลังแตกพาร์",
+               "fundamental":  "SiTime ผลิตชิปจับเวลาความแม่นยำสูงแบบ MEMS (oscillator, clock และ resonator) เพื่อซิงโครไนซ์การทำงานของดาต้าเซ็นเตอร์ โทรคมนาคม ยานยนต์ และอุปกรณ์อิเล็กทรอนิกส์ แทนผลึกควอตซ์แบบเดิม การปิดดีลซื้อธุรกิจ Timing Products Division (TPD) ของ Renesas เมื่อวันที่ 1 ก.ค. 2026 (เงินสดราว $1.5B บวกหุ้น ~3.56M หุ้น โดยใช้เงินจากหุ้นกู้แปลงสภาพดอกเบี้ย 0% ครบกำหนดปี 2031 มูลค่า $1.35B) ได้เปลี่ยนขนาดของบริษัทไปอย่างสิ้นเชิง ใน Q3 2026 (ประกาศ 4 พ.ย. 2026) รายได้รวมพุ่ง 257% YoY แตะ $298.7M (รวม TPD $86.3M) ทำให้บริษัทมีรายได้ต่อปี (run rate) เกิน $1B รายได้หลักกลุ่ม CED โต 202% YoY เป็น $127.3M อัตรากำไรขั้นต้น Non-GAAP อยู่ที่ 70.7% (GAAP: 51.6%) และบริษัทคาดรายได้ Q4 2026 ที่ $331M–$341M พร้อมอัตรากำไรขั้นต้น Non-GAAP ราว 70%",
+               "headline":  "หุ้นพักตัวหลังแตกพาร์ 3 ต่อ 1 ขณะที่ AI และ TPD ดันรายได้ต่อปีทะลุ $1B",
                "news":  [
-                            "7 ธ.ค. 2026: หุ้น SITM เริ่มซื้อขายที่ราคาหลังแตกพาร์ 3-for-1 อย่างเป็นทางการ (Record Date 3 ธ.ค. และจัดสรรหุ้น 4 ธ.ค.) แต่ราคายังปรับตัวลดลงตามแรงขายในกลุ่มเซมิคอนดักเตอร์ AI ภาพรวม",
-                            "23 พ.ย. 2026: SiTime ประกาศตารางผู้บริหารเข้าร่วมงาน UBS Global Technology and AI Conference วันที่ 1–2 ธ.ค. 2026 เพื่ออัปเดตความคืบหน้าการควบรวมธุรกิจต่อนักลงทุนสถาบัน",
-                            "17 พ.ย. 2026: SiTime เปิดตัวชิปนาฬิกาสำหรับดาต้าเซ็นเตอร์ 2 ตระกูลใหม่ที่พร้อมผลิตทันที ได้แก่ FemtoClock 4 (รองรับสวิตช์ 224G SerDes Ethernet) และ VersaClock 8 (รองรับ PCIe 7) เจาะตลาดมูลค่า $2 พันล้านใน 5 ปีข้างหน้า",
-                            "4 พ.ย. 2026: SiTime รายงานรายได้ Q3 2026 ที่ $298.7 ล้าน (+257% YoY) และ Non-GAAP EPS ที่ $4.01 พร้อมคาดการณ์รายได้ Q4 ที่ $331–$341 ล้าน ส่งผลให้ Raymond James และ Seaport Research ปรับเพิ่มคำแนะนำ ขณะที่ Weiss Ratings ปรับลดลง"
+                            "SiTime ดำเนินการแตกพาร์หุ้นแบบ 3-for-1 หลังปิดตลาดวันที่ 4 ธ.ค. 2026 และเริ่มซื้อขายราคาปรับแตกพาร์วันที่ 7 ธ.ค. 2026 โดยบางระบบแสดงตัวเลขร่วง ~69% จากความคลาดเคลื่อนของข้อมูล ขณะที่การปรับลงจริงหลังปรับฐานอยู่ที่ราว 8.2%",
+                            "นักวิเคราะห์วอลล์สตรีทปรับลดราคาเป้าหมายเชิงตัวเลขตามสัดส่วนแตกพาร์ในเดือน ธ.ค. 2026 แต่ยังคงมุมมองเชิงบวก เช่น Stifel ปรับเป็น $250 (21 ธ.ค.), Barclays $283, Morgan Stanley $213 และค่าเฉลี่ยตลาดราว $232–$233",
+                            "ราคาหุ้นร่วงเกือบ 7% เมื่อวันที่ 22 ธ.ค. 2026 ตามแรงขายหุ้นกลุ่มเทคโนโลยีและเซมิคอนดักเตอร์ก่อนเข้าสู่ช่วงวันหยุดปลายปี",
+                            "ผู้บริหารและกรรมการหลายรายขายหุ้นในตลาดเปิดต่อเนื่องถึงกลางเดือน ธ.ค. 2026 ที่ระดับราคาหลังแตกพาร์ $136–$151 สอดคล้องกับแนวโน้มการขายสุทธิในช่วงปีที่ผ่านมา",
+                            "เมื่อวันที่ 4 พ.ย. 2026 SiTime รายงานรายได้ Q3 2026 ที่ $298.7M (+257% YoY) จากการรวมงบ Renesas TPD เต็มไตรมาสแรก พร้อมให้คาดการณ์รายได้ Q4 ที่ $331M–$341M"
                         ],
-               "opportunity":  "สำหรับนักลงทุนสายโครงสร้างพื้นฐาน AI ระยะยาว ช่วงนี้เกิดช่องว่างชัดเจนระหว่างพื้นฐานที่เร่งตัวแรงกับกราฟราคาที่ถูกกดดัน ด้วยแนวโน้มรายได้ Q4 2026 ที่ $331–$341 ล้าน อัตรากำไรขั้นต้น Non-GAAP ราว 70% และสัดส่วนรายได้กลุ่มสื่อสาร-ดาต้าเซ็นเตอร์ที่ขยับขึ้นมาถึงราวสองในสาม SiTime ก้าวขึ้นเป็นผู้ผลิตชิป Timing หลักของระบบ 224G Ethernet และ PCIe 7 หากราคายืนแนวรับแถวขอบล่าง Bollinger Bands ที่ $120.83 และกลับมายืนเหนือเส้นกลาง $140.64 ได้ โมเมนตัมทางเทคนิคอาจเริ่มฟื้นตัวตามกำไร",
-               "opportunityCheck":  "คะแนนโอกาสด้าน AI บนหน้าเว็บยังประเมินสัดส่วนรายได้ AI ของ SiTime ต่ำเกินไปและควรปรับเพิ่ม หลังควบรวม Renesas TPD (ซึ่งมีสัดส่วน CED กว่า 80%) และกลุ่ม CED หลักโตถึง 202% YoY ใน Q3 2026 ทำให้รายได้กลุ่มสื่อสาร องค์กร และดาต้าเซ็นเตอร์พุ่งขึ้นเป็นราวสองในสามของรายได้ทั้งหมด สูงกว่าโครงสร้างปี FY2025 เดิมอย่างมาก ขณะที่คะแนนการเติบโตของตลาดก็ควรขยับขึ้นเล็กน้อยจากตลาดชิปนาฬิกาดาต้าเซ็นเตอร์มูลค่า $2 พันล้านใน 5 ปี ส่วนด้านตำแหน่งตลาด อำนาจต่อรอง และโอกาสต่อยอดถือว่าสมเหตุสมผลแล้ว เพราะยังมีการแข่งขันจากคริสตัลควอตซ์และภาระควบรวมธุรกิจ",
+               "opportunity":  "การผสานเทคโนโลยี MEMS timing ของ SiTime เข้ากับพอร์ตสินค้า TPD ของ Renesas ทำให้เกิดแพลตฟอร์มขนาดใหญ่และอัตรากำไรสูงขึ้นที่สอดรับโดยตรงกับการสร้างดาต้าเซ็นเตอร์ AI โดยรายได้ TPD กว่า 80% มาจากกลุ่มสื่อสาร องค์กร และดาต้าเซ็นเตอร์ ทำให้สัดส่วนรายได้กลุ่ม CED รวมพุ่งเกินสองในสามของบริษัท หากผู้บริหารทำได้ตามเป้า Q4 2026 (รายได้ $331M–$341M และอัตรากำไรขั้นต้น Non-GAAP ราว 70%) และสร้างยอดขายข้ามกลุ่มในระบบเครือข่ายความเร็วสูงและเซิร์ฟเวอร์ AI ได้สำเร็จ SiTime จะยิ่งมีตำแหน่งแข่งขันที่แข็งแกร่งขึ้น",
+               "opportunityCheck":  "มุมมองคะแนนโอกาส AI บนหน้าเพจดูระมัดระวังเกินไปหลังปิดดีล Renesas TPD เมื่อวันที่ 1 ก.ค. 2026 สิ่งที่ควรปรับเพิ่มชัดเจนคือคะแนนสัดส่วนรายได้จาก AI เพราะหน้าเพจยังอ้างอิงโครงสร้างปี FY2025 ที่ล้าสมัย ขณะที่ใน Q3 2026 รายได้หลักกลุ่ม CED ($127.3M) รวมกับ TPD ($86.3M ซึ่งกว่า 80% เป็นกลุ่ม CED) ดันสัดส่วนรายได้กลุ่มสื่อสาร องค์กร และดาต้าเซ็นเตอร์ขึ้นไปเกินสองในสามของทั้งหมด นอกจากนี้ควรขยับคะแนนตำแหน่งในตลาดขึ้นเล็กน้อยจากฐานลูกค้าดาต้าเซ็นเตอร์ที่กว้างขึ้น ส่วนคะแนนด้านอื่นยังเหมาะสมเมื่อเทียบกับการแข่งขันจากผู้ผลิตควอตซ์และอนาล็อก",
                "pros":  [
-                            "รายได้ Q3 2026 พุ่งแรง 257% YoY แตะ $298.7 ล้าน และคาดการณ์ Q4 โตต่อเนื่องสู่ $331–$341 ล้าน",
-                            "อัตรากำไรขั้นต้น Non-GAAP ใน Q3 2026 สูงถึง 70.7% สะท้อนอำนาจการตั้งราคาในตลาดชิป Timing ความแม่นยำสูง",
-                            "เปิดตัว FemtoClock 4 และ VersaClock 8 เมื่อ 17 พ.ย. เจาะตลาดชิปนาฬิกาดาต้าเซ็นเตอร์ AI มูลค่า $2 พันล้าน",
-                            "การควบรวม Renesas TPD ดันสัดส่วนรายได้กลุ่มสื่อสาร องค์กร และดาต้าเซ็นเตอร์ขึ้นเป็นราว 66% ของรายได้รวม"
+                            "รายได้ Q3 2026 พุ่ง 257% YoY แตะ $298.7M ดันรายได้ต่อปีทะลุ $1B พร้อมคาดการณ์ Q4 ที่ $331M–$341M",
+                            "ความต้องการดาต้าเซ็นเตอร์ AI หนุนรายได้หลักกลุ่ม CED โต 202% YoY เป็น $127.3M และ TPD เสริมอีก $86.3M (กว่า 80% เป็น CED)",
+                            "อัตรากำไรขั้นต้น Non-GAAP ขยายตัวสู่ 70.7% ใน Q3 2026 สะท้อนสัดส่วนสินค้าและการประหยัดต่อขนาดที่ดีขึ้น",
+                            "โมเมนตัมระยะสั้นเริ่มฟื้น โดย MACD (4.25) อยู่เหนือเส้น signal (1.75) และราคายืนเหนือ EMA 50 ($157.73) เล็กน้อย",
+                            "หลังปรับแตกพาร์เมื่อวันที่ 7 ธ.ค. นักวิเคราะห์ส่วนใหญ่ยังให้มุมมองเชิงบวก โดยมีราคาเป้าหมายเฉลี่ยราว $232–$233"
                         ],
                "risks":  [
-                             "แนวโน้มทางเทคนิคที่ยังอ่อนแอใต้ EMA 50 ($156.71) และ EMA 200 ($169.38) หากตลาดยังลดมูลค่าหุ้นฮาร์ดแวร์ AI ต่อเนื่อง",
-                             "ความเสี่ยงด้านการควบรวมและบริหารอัตรากำไรของ Renesas TPD ควบคู่กับภาระหนี้หุ้นกู้แปลงสภาพ $1.35 พันล้าน",
-                             "หากผู้ให้บริการคลาวด์รายใหญ่ชะลอการลงทุน AI หรือเลื่อนการอัปเกรด 224G/PCIe 7 จะกระทบฐานรายได้กลุ่ม CED 66% โดยตรง",
-                             "ความเสี่ยงจากการกระจุกตัวของลูกค้าในกลุ่มมือถือ IoT และผู้บริโภค ที่มีลูกค้าโมเด็มรายเดียวถึง $42.7 ล้านใน Q3 2026"
+                             "ความเสี่ยงด้านการผสานธุรกิจ Renesas TPD และการรักษาระดับอัตรากำไรหลังควบรวม",
+                             "การชะลอตัวของการลงทุนดาต้าเซ็นเตอร์หรือเครือข่าย AI จากลูกค้ารายใหญ่ (hyperscalers)",
+                             "ส่วนต่างกำไร GAAP กับ Non-GAAP ที่กว้างมาก ($4.4M vs. $130.3M ใน Q3 2026) และภาระหุ้นกู้แปลงสภาพ $1.35B ครบกำหนดปี 2031",
+                             "ความอ่อนไหวของราคาหุ้นในช่วงกลุ่มเทคปรับฐาน รวมถึงแรงขายหุ้นจากผู้บริหารอย่างต่อเนื่อง"
                          ],
-               "summary":  "หุ้น SiTime (NASDAQ:SITM) ปิดตลาดวันที่ 10 ธ.ค. 2026 ที่ $135.91 ลดลง 4.08% ในสัปดาห์แรกหลังเริ่มซื้อขายแบบแตกพาร์ 3-for-1 โดยราคายังเคลื่อนไหวต่ำกว่าเส้นค่าเฉลี่ยหลักทั้งสามเส้นสวนทางกับพื้นฐานที่โตก้าวกระโดด รายได้ Q3 2026 พุ่ง 257% YoY แตะ $298.7 ล้านหลังปิดดีลซื้อธุรกิจ Timing จาก Renesas พร้อมคาดการณ์รายได้ Q4 ที่ $331–$341 ล้าน และเปิดตัวชิปนาฬิกาดาต้าเซ็นเตอร์ AI ใหม่ 2 ตระกูลเมื่อ 17 พ.ย. ภาพเทคนิคยังเป็นขาลง แต่ความได้เปรียบเชิงเทคโนโลยีระยะยาวยังคงเดิม",
-               "technical":  "จากข้อมูลย้อนหลัง 501 วันทำการ โครงสร้างทางเทคนิคของ SITM ยังเป็นขาลงชัดเจน ณ วันที่ 10 ธ.ค. 2026 ราคาที่ $135.91 อยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียล (EMA—เส้นชี้ทิศทางแนวโน้ม) ทั้งสามเส้น ได้แก่ EMA 50 ($156.71), EMA 200 ($169.38) และ EMA 100 ($170.70) โดย EMA 50 ตัดลงต่ำกว่า EMA 200 ยืนยันแนวโน้มขาลงระยะกลางถึงยาว ด้านโมเมนตัมเริ่มชะลอแรงขายแต่ยังไม่แข็งแรง ค่า MACD (12/26/9—ตัววัดแรงส่งแนวโน้ม) ยังติดลบที่ -4.78 แต่อยู่เหนือเส้น Signal (-5.76) ทำให้ Histogram เป็นบวก +0.98 ส่วน RSI 14 (มาตรวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 45.69 อยู่ในโซนอ่อนแอกว่ากลางระดับ 50 ด้านกรอบความผันผวน ราคาอยู่ในครึ่งล่างของ Bollinger Bands (20/2—กรอบความผันผวนราคา) ต่ำกว่าเส้นกลาง $140.64 และอยู่ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ ($300.60) ถึง 54.8% ปริมาณซื้อขายวันที่ 10 ธ.ค. อยู่ที่ 1.21 ล้านหุ้น ต่ำกว่าค่าเฉลี่ย 20 วัน (1.78 ล้านหุ้น) ราว 32% บ่งชี้แรงซื้อที่ยังเบาบางมากกว่าแรงเทขายตื่นตระหนก แนวรับสำคัญอยู่ที่ $120.83 และ $101.74 ส่วนแนวต้านอยู่ที่ $140.64, $156.71 และ $169.38–$170.70"
+               "summary":  "SiTime (SITM) ปิดที่ $158.39 เมื่อวันที่ 24 ธ.ค. 2026 (-1.95%) ราวสามสัปดาห์หลังเริ่มซื้อขายราคาปรับแตกพาร์ 3-for-1 เมื่อ 7 ธ.ค. ปัจจัยพื้นฐานเร่งตัวแรงในปี 2026 โดยรายได้ Q3 พุ่ง 257% YoY เป็น $298.7M หลังควบรวมธุรกิจชิปจับเวลาจาก Renesas เมื่อ 1 ก.ค. และคาดรายได้ Q4 ที่ $331M–$341M ทางเทคนิคยังเป็นกลาง (neutral) โมเมนตัมระยะสั้นเริ่มฟื้นเหนือ EMA 50 ($157.73) แต่ราคายังต่ำกว่า EMA 100 ($168.66), EMA 200 ($168.32) และจุดสูงสุด 52 สัปดาห์ ($300.60) ราว 47% โดยต้องติดตามช่องว่างกำไร GAAP การรวมธุรกิจ TPD และแรงขายจากผู้บริหาร",
+               "technical":  "ณ วันที่ 24 ธ.ค. 2026 (มีข้อมูลย้อนหลัง 501 วันทำการ) SITM อยู่ในภาวะเป็นกลางและแกว่งตัวพักฐานที่ $158.39 (-1.95%) เมื่อดูแนวโน้มจากเส้นค่าเฉลี่ยเคลื่อนที่แบบ EMA (เส้นแนวโน้มที่ให้น้ำหนักราคาล่าสุดมากกว่า) ราคาเพิ่งยืนเหนือ EMA 50 ($157.73) เล็กน้อยเป็นแนวรับระยะสั้น แต่ยังต่ำกว่าแนวต้านสำคัญอย่าง EMA 200 ($168.32) และ EMA 100 ($168.66) ราว $10 แสดงว่าแนวโน้มขาลงระยะกลางยังไม่ถูกทำลาย โมเมนตัมระยะสั้นเริ่มดีขึ้นโดย MACD 12/26/9 (เครื่องมือวัดจังหวะตัดกันของโมเมนตัม) อยู่ที่ 4.25 สูงกว่าเส้น signal ที่ 1.75 และมีฮิสโตแกรม +2.50 ส่วน RSI 14 (มาตรวัดโมเมนตัม 0–100; ต่ำกว่า 30 คือขายมากเกินไป เกิน 70 คือซื้อมากเกินไป) อยู่ที่ระดับกลาง 52.48 ด้านความผันผวนใน Bollinger Bands 20/2 (กรอบราคาเบี่ยงเบนรอบค่าเฉลี่ย 20 วัน) ราคาอยู่ครึ่งบนเหนือเส้นกลาง ($151.05) แต่ยังห่างจากขอบบน ($178.14) โดยมีขอบล่างที่ $123.96 ในกรอบ 52 สัปดาห์ ($101.74–$300.60) ราคาอยู่สูงกว่าจุดต่ำสุดราว 28.5% และต่ำกว่าจุดสูงสุด 47.3% ปริมาณซื้อขายวันที่ 24 ธ.ค. อยู่ที่ 423,500 หุ้น หรือเพียง 28% ของค่าเฉลี่ย 20 วัน (1,525,855 หุ้น) จึงยังขาดแรงยืนยันชัดเจนช่วงวันหยุด"
            },
     "sources":  [
                     {
                         "date":  "2026-11-04",
                         "publisher":  "SiTime Investor Relations",
-                        "title":  "SiTime Reports Third Quarter 2026 Financial Results",
-                        "url":  "https://investor.sitime.com/news-releases/news-release-details/sitime-reports-third-quarter-2026-financial-results"
+                        "title":  "SiTime Reports Third Quarter 2026 Financial Results and Announces 3-for-1 Stock Split",
+                        "url":  "https://investor.sitime.com"
                     },
                     {
-                        "date":  "2026-11-17",
-                        "publisher":  "Business Wire",
-                        "title":  "SiTime Addresses $2 Billion Opportunity in Data Center Bandwidth Upgrades with Two New Clock Families",
-                        "url":  "https://www.businesswire.com/news/home/20261117222922/en/"
-                    },
-                    {
-                        "date":  "2026-11-23",
-                        "publisher":  "Business Wire",
-                        "title":  "SiTime to Participate at Upcoming Investor Conferences",
-                        "url":  "https://www.businesswire.com/news/home/20261123307567/en/SiTime-to-Participate-at-Upcoming-Investor-Conferences"
+                        "date":  "2026-12-04",
+                        "publisher":  "U.S. SEC EDGAR",
+                        "title":  "SiTime Corporation SEC Filings (CIK 0001774940) — 8-K/10-Q/10-K",
+                        "url":  "https://www.sec.gov/edgar/browse/clik?CIK=0001774940"
                     },
                     {
                         "date":  "2026-07-01",
-                        "publisher":  "SiTime Investor Relations",
-                        "title":  "SiTime Completes Acquisition of Renesas\u0027 Timing Business",
-                        "url":  "https://investor.sitime.com/news-events/press-releases/detail/857/sitime-completes-acquisition-of-renesas-timing-business"
+                        "publisher":  "Renesas Electronics",
+                        "title":  "Renesas Electronics Timing Products Division Transaction Information",
+                        "url":  "https://www.renesas.com"
+                    },
+                    {
+                        "date":  "2026-12-21",
+                        "publisher":  "Stock Analysis",
+                        "title":  "SiTime (SITM) Stock Forecast \u0026 Analyst Price Targets (Post-Split December 2026)",
+                        "url":  "https://stockanalysis.com"
+                    },
+                    {
+                        "date":  "2026-12-22",
+                        "publisher":  "Seeking Alpha",
+                        "title":  "SiTime Coverage \u0026 December 2026 Market Move Commentary",
+                        "url":  "https://seekingalpha.com"
                     },
                     {
                         "date":  "2026-11-04",
-                        "publisher":  "Nasdaq",
-                        "title":  "SiTime Reports Third Quarter 2026 Financial Results",
-                        "url":  "https://www.nasdaq.com/press-releases/sitime-reports-third-quarter-2026-financial-results-2026-11-04"
+                        "publisher":  "Investing.com",
+                        "title":  "SiTime Q3 2026 Earnings Coverage and Q4 2026 Guidance",
+                        "url":  "https://www.investing.com"
                     }
                 ],
     "revenueMix":  {
-                       "fiscalYear":  "Q3 2026 (post-Renesas)",
+                       "fiscalYear":  "Q3 2026 (post-Renesas TPD)",
                        "segments":  [
                                         {
                                             "ai":  "partly",
-                                            "name":  "Communications, Enterprise \u0026 Data Center",
-                                            "name_th":  "สื่อสาร องค์กร และดาต้าเซ็นเตอร์ (CED)",
-                                            "pct":  66
+                                            "name":  "Core Communications, Enterprise \u0026 Data Center (CED)",
+                                            "name_th":  "ธุรกิจหลักด้านการสื่อสาร องค์กร และดาต้าเซ็นเตอร์ (CED)",
+                                            "pct":  43
+                                        },
+                                        {
+                                            "ai":  "partly",
+                                            "name":  "Acquired Renesas Timing Products Division (TPD)",
+                                            "name_th":  "ธุรกิจชิปจับเวลาที่ซื้อจาก Renesas (TPD)",
+                                            "pct":  29
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Industrial, Automotive \u0026 Aerospace",
-                                            "name_th":  "อุตสาหกรรม ยานยนต์ และอากาศยาน",
-                                            "pct":  17
+                                            "name":  "Core Mobile, IoT \u0026 Consumer",
+                                            "name_th":  "ธุรกิจหลักด้านมือถือ IoT และสินค้าผู้บริโภค",
+                                            "pct":  16
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Mobile, IoT \u0026 Consumer",
-                                            "name_th":  "มือถือ IoT และอุปกรณ์ผู้บริโภค",
-                                            "pct":  17
+                                            "name":  "Core Automotive, Industrial \u0026 Aerospace/Defense",
+                                            "name_th":  "ธุรกิจหลักด้านยานยนต์ อุตสาหกรรม และอวกาศ/กลาโหม",
+                                            "pct":  12
                                         }
                                     ],
-                       "source":  "https://investor.sitime.com/news-releases/news-release-details/sitime-reports-third-quarter-2026-financial-results"
+                       "source":  "https://investor.sitime.com"
                    }
 }

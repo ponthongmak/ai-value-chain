@@ -2,85 +2,47 @@
     "ticker":  "VRT",
     "name":  "Vertiv",
     "symbol":  "NYSE:VRT",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:09:05Z",
+    "generatedAt":  "2026-12-25T15:20:56Z",
     "costUsd":  null,
+    "durationSec":  50,
+    "tokens":  null,
     "stance":  "bearish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NYSE:VRT",
                        "yahoo":  "VRT",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T08:06:18Z",
-                       "price":  170.46,
-                       "open":  180.4,
-                       "high":  185.05,
-                       "low":  170.1,
-                       "volume":  6015300,
-                       "avgVolume20":  6276365,
-                       "changePct":  -7.87,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:20:09Z",
+                       "price":  185.55,
+                       "open":  186.25,
+                       "high":  187.36,
+                       "low":  184.62,
+                       "volume":  1373700,
+                       "avgVolume20":  5208800,
+                       "changePct":  -0.76,
                        "historyDays":  501,
-                       "ema50":  206.35,
-                       "ema100":  227.72,
-                       "ema200":  235.83,
+                       "ema50":  198.66,
+                       "ema100":  219.56,
+                       "ema200":  230.62,
                        "bb":  {
-                                  "upper":  212.02,
-                                  "middle":  187.41,
-                                  "lower":  162.8
+                                  "upper":  206.81,
+                                  "middle":  185.1,
+                                  "lower":  163.38
                               },
                        "macd":  {
-                                    "macd":  -7.35,
-                                    "signal":  -7.43,
-                                    "hist":  0.08
+                                    "macd":  -2.91,
+                                    "signal":  -4.86,
+                                    "hist":  1.95
                                 },
-                       "rsi14":  40.99,
+                       "rsi14":  48.69,
                        "high52w":  379.93,
-                       "low52w":  147.82,
+                       "low52w":  158.77,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         318.32
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         316.43
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         325.57
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         303.95
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         306.97
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         334.82
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         311.42
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         300.53
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         318.47
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         305.58
-                                     ],
                                      [
                                          "2026-07-08",
                                          317.81
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          170.46
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         172.29
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         170.58
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         168.22
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         181.13
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         190.33
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         191.81
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         195.08
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         181.71
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         186.97
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         185.55
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          311.48,
-                                          311.68,
-                                          312.22,
-                                          311.9,
-                                          311.7,
-                                          312.61,
-                                          312.56,
-                                          312.09,
-                                          312.34,
-                                          312.08,
                                           312.3,
                                           312.76,
                                           313,
@@ -642,119 +634,123 @@
                                           209.96,
                                           208.74,
                                           207.81,
-                                          206.35
+                                          206.35,
+                                          205.01,
+                                          203.66,
+                                          202.27,
+                                          201.44,
+                                          201.01,
+                                          200.65,
+                                          200.43,
+                                          199.69,
+                                          199.2,
+                                          198.66
                                       ]
                    },
     "en":  {
-               "caution":  "Technicals remain firmly bearish, with VRT sitting 17% below its EMA 50 and still above oversold territory (RSI 14 at 40.99), leaving room for further downside toward $162.80 or $147.82. Because Vertiv supplies early-stage power and cooling gear, financing delays at leveraged neocloud operators like Nscale can push out order deliveries and trigger sharp valuation resets even when hyperscaler demand holds up.",
+               "caution":  "Do not mistake a positive MACD histogram for a confirmed uptrend while price stays below all three EMAs. Liquidity on 24 December 2026 was just 1.37 million shares, roughly one-quarter of the 20-day average, so holiday trading can distort moves. Any renewed break below the lower Bollinger Band at USD 163.38 would put the 52-week low of USD 158.77 back in play. In addition, reduced quarterly order disclosure makes near-term demand inflection points harder to verify until full-year filings arrive.",
                "cons":  [
-                            "Shares fell 7.87% on Dec 10, 2026 to $170.46, now 55% below the $379.93 52-week high.",
-                            "Nscale paused its West Virginia AI campus on Dec 9, 2026 amid project financing delays, amplifying neocloud buildout fears.",
-                            "BMO ($279), Jefferies ($210), and JPMorgan ($233) all trimmed price targets between Dec 4 and Dec 7, 2026.",
-                            "Bearish moving-average stack (price below EMA 50/100/200) keeps near-term momentum fragile."
+                            "Shares sit 51.2% below the USD 379.93 52-week high and remain below EMA 50, EMA 100 and EMA 200.",
+                            "Baird downgraded VRT to Hold on 22–23 November 2026 and cut its target from USD 320 to USD 200, citing a sentiment \"buyers\u0027 strike.\"",
+                            "Management stopped providing precise quarterly order intake and backlog dollar totals, reducing short-term visibility into demand swings.",
+                            "Heavy ~85% FY2025 revenue concentration in data centers exposes the stock to hyperscaler capex timing and project delays."
                         ],
-               "fundamental":  "Vertiv sits at the physical bottleneck of AI data centers, supplying integrated power distribution (UPS, switchgear, PowerBar busways), liquid cooling, and global field service. Per its FY2025 Form 10-K, data centers reached 85% of total $10.23B revenue. Operating momentum remains exceptional: Q3 2026 net sales jumped 61.2% YoY to $4.313B (+55% organic), organic orders more than doubled, and adjusted operating margin expanded to 25.2%. Management raised FY2026 guidance to $14.45B–$14.85B in sales and $2.6B–$2.8B in adjusted free cash flow. Strategic moves—closing the $1.45B UtilityInnovation Group microgrid deal (Oct 27), partnering with Solenis on liquid-cooling fluid chemistry (Nov 19), and expanding UAE PowerBar capacity by 120% (Dec 8)—deepen its integrated moat.",
-               "headline":  "Fundamentals surge, but neocloud financing jitters drive sharp technical reset",
+               "fundamental":  "Vertiv sits at the physical core of AI data centers, pairing power distribution (UPS, switchgear, busway) with thermal and liquid-cooling systems and a global service network. In Q3 2026 (reported 28 October 2026), net sales surged 61% year-over-year to USD 4.313 billion (55% organic), adjusted operating margin expanded 290 bps to 25.2%, and adjusted diluted EPS rose 78% to USD 2.21. Organic orders grew more than 100%, backing raised FY2026 guidance of USD 14.65–14.7 billion in sales and USD 7.15 adjusted EPS at the midpoint. In November–December 2026, Vertiv raised its annual dividend 60% to USD 0.40 per share, expanded its 800 VDC power portfolio, partnered with Solenis on liquid cooling, and opened a second Ras Al Khaimah, UAE plant boosting regional power-bar capacity by 120%.",
+               "headline":  "Strong AI earnings and dividend hike clash with bearish chart",
                "news":  [
-                            "Dec 9–10, 2026: British neocloud Nscale paused construction on its 8-GW West Virginia Monarch Compute Campus pending financing (targeted to resume Q1 2027), alongside a Nvidia filing flagging neocloud funding delays; VRT fell 7.87% on Dec 10.",
-                            "Dec 8, 2026: Vertiv opened its second Ras Al Khaimah, UAE manufacturing facility (inaugurated Dec 7), expanding regional PowerBar modular busbar capacity by 120% to serve EMEA AI and hyperscale data centers.",
-                            "Dec 4–7, 2026: Wall Street banks cut targets on AI capex caution—BMO Capital trimmed its target to $279 from $331 (Outperform) and Jefferies to $210 from $265 (Hold) on Dec 4, followed by JPMorgan trimming to $233 from $240 (Neutral) on Dec 7.",
-                            "Nov 19, 2026: Vertiv and Solenis announced a global partnership integrating Vertiv\u0027s thermal hardware and Next Predict service with Solenis\u0027s OnGuard monitoring and fluid chemistry for high-density AI liquid cooling.",
-                            "Nov 13, 2026: Vertiv\u0027s Board approved a 60% increase in its regular annual cash dividend from $0.25 to $0.40 per share ($0.10 quarterly, payable Dec 17, 2026), citing strong free cash flow."
+                            "8 December 2026: Vertiv inaugurated its second manufacturing facility in Ras Al Khaimah, UAE, expanding regional production capacity for modular PowerBar busbar systems by 120% to serve Middle East and global AI data center demand.",
+                            "22–24 November 2026: Robert W. Baird downgraded Vertiv to Hold and slashed its target from USD 320 to USD 200 citing AI capex sentiment risks, while Evercore ISI trimmed its target from USD 325 to USD 275 (keeping Buy) and Bernstein reaffirmed Buy at USD 376.",
+                            "17–19 November 2026: Vertiv expanded its 800 VDC power architecture portfolio across racks, compute pods and data halls, and announced a partnership with Solenis to advance liquid-cooling management for high-density AI facilities.",
+                            "13 November 2026: The board approved a 60% increase in the regular annual cash dividend from USD 0.25 to USD 0.40 per share (USD 0.10 quarterly), paid on 17 December 2026.",
+                            "28 October 2026 (context): Q3 2026 net sales jumped 61% year-over-year to USD 4.313 billion with organic orders up over 100%, lifting full-year 2026 guidance to roughly USD 14.65–14.7 billion in revenue and USD 7.15 adjusted diluted EPS at the midpoint."
                         ],
-               "opportunity":  "The sharp disconnect between a 55% stock drawdown and 61% Q3 revenue growth has compressed valuation while Vertiv\u0027s multi-year backlog, 25.2% operating margin, and $2.6B–$2.8B FY2026 free cash flow outlook remain intact. Expansion into behind-the-meter microgrids (UIG), liquid-cooling chemistry services (Solenis), and 120% higher EMEA busbar capacity positions Vertiv to compound recurring service revenue once neocloud financing jitters subside and technical support stabilizes.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity profile is largely on target, with two modest upward adjustments warranted. First, AI revenue exposure deserves a slight bump: FY2025 Form 10-K filings confirm data centers grew to 85% of revenue (above the page\u0027s 80% estimate), and Q3 2026 organic orders more than doubled. Second, optionality merits a nudge higher after closing the UtilityInnovation Group microgrid acquisition (Oct 27, 2026) and partnering with Solenis on liquid-cooling fluid services (Nov 19, 2026), expanding grid-edge power and recurring lifecycle revenue. Bottleneck and pricing power look well calibrated given 25.2% Q3 margins balanced against customer-side financing delays.",
+               "opportunity":  "The long-term moat thesis remains intact because high-density AI racks pushing toward 400 kW and beyond make integrated power conversion and liquid cooling harder to decouple. Vertiv\u0027s 800 VDC architecture, Solenis cooling partnership, and expanded UAE busbar capacity reinforce its pricing power and global delivery footprint. Trading roughly 51% below its 52-week high while full-year 2026 revenue is guided to grow about 43%, the stock offers a sharp gap between market sentiment and reported execution if resistance near EMA 50 (USD 198.66) is reclaimed on strong volume.",
+               "opportunityCheck":  "The page\u0027s AI-opportunity profile is slightly too conservative on exposure and bottleneck power. FY2025 disclosures show data centers already represent roughly 85% of net sales rather than 80%, and Q3 2026\u0027s 61% revenue surge with 25.2% adjusted operating margins reflects strong real-world AI exposure. I would nudge exposure and bottleneck/pricing power modestly higher as rack densities push toward 800 VDC and liquid cooling, while keeping optionality steady because heavy data-center concentration limits non-AI diversification.",
                "pros":  [
-                            "Q3 2026 sales surged 61.2% YoY to $4.313B with organic orders up over 100% and 25.2% adjusted operating margin.",
-                            "Raised FY2026 guidance to $14.45B–$14.85B in sales, $7.10–$7.20 adjusted EPS, and $2.6B–$2.8B free cash flow.",
-                            "Board raised the annual dividend 60% to $0.40/share on Nov 13, 2026, signaling balance-sheet confidence.",
-                            "UAE factory opening (Dec 8) boosts regional PowerBar capacity 120%, while Solenis partnership (Nov 19) strengthens liquid cooling."
+                            "Q3 2026 net sales surged 61% year-over-year to USD 4.313 billion with adjusted operating margin expanding 290 bps to 25.2%.",
+                            "Organic orders grew over 100% year-over-year, supporting raised FY2026 sales guidance of USD 14.65–14.7 billion and USD 7.15 adjusted EPS.",
+                            "The board hiked the annual dividend 60% to USD 0.40 per share on 13 November 2026, signaling strong free cash flow confidence.",
+                            "New 800 VDC architectures, a Solenis liquid-cooling partnership, and a second UAE plant (+120% busbar capacity) widen the moat."
                         ],
                "risks":  [
-                             "Project financing and power-grid bottlenecks among smaller neocloud customers could delay data center equipment shipments.",
-                             "High revenue concentration in data centers (85% of FY2025 sales) leaves earnings exposed to any hyperscaler AI capex digestion.",
-                             "Integration and earn-out execution risk from the $1.45B upfront UtilityInnovation Group acquisition (plus up to $1.15B earn-out).",
-                             "High stock volatility and technical downtrend can amplify drawdowns during broader AI sentiment swings."
+                             "Hyperscaler or neocloud capex pauses, financing bottlenecks, or local permitting delays slowing data center buildouts.",
+                             "Loss of granular quarterly order and backlog disclosures hiding early cyclical slowdowns.",
+                             "Supply-chain timing shifts causing delivery slippages between quarters, as seen with USD 100–150 million shifted from Q2 to Q3 2026.",
+                             "High-beta sensitivity to broad AI/tech equity rotations and multiple compression."
                          ],
-               "summary":  "Vertiv (VRT) dropped 7.87% to $170.46 on Dec 10, 2026—now 55% below its 52-week high—after Nscale paused its West Virginia AI data center over financing delays and three banks (BMO, Jefferies, JPMorgan) trimmed targets on Dec 4–7. Yet operational fundamentals remain strong: Q3 2026 sales jumped 61% YoY to $4.31B, organic orders doubled, management raised FY2026 guidance, hiked the dividend 60% (Nov 13), partnered with Solenis on liquid cooling (Nov 19), and opened a UAE PowerBar plant (Dec 8). Technicals are bearish, but the long-term moat thesis remains intact.",
-               "technical":  "VRT closed at $170.46 on Dec 10, 2026 (down 7.87%), firmly in a bearish trend. Price trades well below all three Exponential Moving Averages (EMAs, which track average trend prices): EMA 50 ($206.35), EMA 100 ($227.72), and EMA 200 ($235.83), stacked in bearish order (50 \u003c 100 \u003c 200). On Bollinger Bands (a 20-day volatility channel), price sits near the lower band ($162.80) and well under the $187.41 midline, showing persistent selling pressure. Momentum is weak: MACD (12/26/9, a trend-momentum gauge) is deeply negative at -7.35, barely above its -7.43 signal line (+0.08 histogram), indicating an aborted stabilization attempt. RSI 14 (a 0–100 momentum gauge; under 30 is oversold) sits at 40.99—bearish but not yet washed out. At $170.46, VRT sits in the bottom 10% of its $147.82–$379.93 52-week range. Volume of 6.02M shares matched the 6.28M 20-day average, showing steady selling rather than capitulation. Key support sits at $162.80 and $147.82; overhead resistance lies at $187.41 and $206.35."
+               "summary":  "As of 24 December 2026, Vertiv (NYSE:VRT) closed at USD 185.55 (-0.76%), sitting 51.2% below its 52-week high of USD 379.93 and below all three major moving averages. Despite the chart weakness—driven by a broad AI-infrastructure risk-off rotation, Baird\u0027s late-November downgrade to Hold, and frustration over fewer quarterly order disclosures—fundamentals remain strong. Q3 2026 sales jumped 61% year-over-year to USD 4.313 billion with organic orders up over 100%, followed by a 60% dividend hike, 800 VDC product launches, a Solenis cooling partnership, and a new UAE plant.",
+               "technical":  "Trend is bearish: VRT at USD 185.55 sits beneath EMA 50 (USD 198.66), EMA 100 (USD 219.56) and EMA 200 (USD 230.62) — exponential moving averages that smooth recent prices — lined up in classic bearish order (short below medium below long), roughly 19.5% under EMA 200. Momentum is stabilizing but not yet bullish: MACD 12/26/9 (a trend-momentum difference between fast and slow averages) sits below zero at -2.91, yet it has crossed above its signal line (-4.86) with a positive histogram (+1.95), showing easing selling pressure. RSI 14 (a 0–100 momentum gauge; under 30 is oversold, over 70 overbought) is neutral at 48.69. Price rests directly on the middle Bollinger Band 20/2 (a 20-day volatility envelope) at USD 185.10, between lower support at USD 163.38 and upper resistance at USD 206.81, and sits just 12.1% above the 52-week low (USD 158.77) versus 51.2% below the high (USD 379.93). Volume was only 1,373,700 shares versus the 20-day average of 5,208,800 (26%), reflecting thin pre-holiday trading that gives no strong breakout or breakdown confirmation."
            },
     "th":  {
-               "caution":  "ภาพเทคนิคยังเป็นขาลงชัดเจน โดยราคาอยู่ต่ำกว่า EMA 50 ถึง 17% และ RSI 14 ที่ 40.99 ยังไม่เข้าเขตขายมากเกินไป ทำให้มีโอกาสอ่อนตัวต่อสู่แนวรับ $162.80 หรือ $147.82 นอกจากนี้ Vertiv เป็นผู้ส่งมอบระบบไฟและระบายความร้อนในระยะต้นของการก่อสร้าง หากกลุ่ม neocloud ที่มีภาระหนี้อย่าง Nscale ติดขัดด้านเงินทุน การส่งมอบงานอาจล่าช้าและกดดันมูลค่าหุ้นได้แม้ดีมานด์จากไฮเปอร์สเกลเลอร์ยังแข็งแกร่ง",
+               "caution":  "ไม่ควรตีความ MACD histogram ที่เป็นบวกว่าเป็นขาขึ้นที่ยืนยันแล้ว ตราบใดที่ราคายังอยู่ใต้ EMA ทั้งสามเส้น ปริมาณการซื้อขายวันที่ 24 ธ.ค. 2026 อยู่ที่เพียง 1.37 ล้านหุ้น หรือราวหนึ่งในสี่ของค่าเฉลี่ย 20 วัน ซึ่งเบาบางมากช่วงก่อนวันหยุดและอาจทำให้สัญญาณราคาคลาดเคลื่อนได้ หากราคาหลุดกรอบล่าง Bollinger Band ที่ 163.38 USD จะเปิดความเสี่ยงกลับไปทดสอบจุดต่ำสุดรอบ 52 สัปดาห์ที่ 158.77 USD อีกทั้งการลดการเปิดเผยตัวเลขคำสั่งซื้อรายไตรมาสทำให้จับจังหวะการชะลอตัวระยะสั้นได้ยากขึ้น",
                "cons":  [
-                            "ราคาหุ้นร่วง 7.87% ในวันที่ 10 ธ.ค. 2026 สู่ $170.46 ลดลงแล้ว 55% จากจุดสูงสุดรอบ 52 สัปดาห์ที่ $379.93",
-                            "Nscale ระงับการก่อสร้างศูนย์ข้อมูล AI ใน West Virginia ชั่วคราวเมื่อ 9 ธ.ค. 2026 จากความล่าช้าด้านเงินทุน กดดันความเชื่อมั่นกลุ่ม neocloud",
-                            "BMO ($279), Jefferies ($210) และ JPMorgan ($233) ต่างปรับลดราคาเป้าหมายระหว่างวันที่ 4–7 ธ.ค. 2026",
-                            "เส้นค่าเฉลี่ยเรียงตัวขาลงสมบูรณ์ (ราคาต่ำกว่า EMA 50/100/200) ทำให้โมเมนตัมระยะสั้นยังเปราะบาง"
+                            "ราคาต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ที่ 379.93 USD อยู่ถึง 51.2% และยังคงอยู่ใต้ EMA 50, EMA 100 และ EMA 200",
+                            "Baird ปรับลดคำแนะนำเป็น Hold เมื่อวันที่ 22–23 พ.ย. 2026 พร้อมหั่นเป้าหมายจาก 320 เป็น 200 USD จากแรงกดดันด้านบรรยากาศการลงทุน",
+                            "ฝ่ายบริหารหยุดเปิดเผยตัวเลขคำสั่งซื้อและ backlog รายไตรมาสแบบละเอียด ทำให้ความโปร่งใสในการติดตามอุปสงค์ระยะสั้นลดลง",
+                            "รายได้ FY2025 พึ่งพา Data centers สูงถึง ~85% จึงอ่อนไหวต่อจังหวะการลงทุน capex และความล่าช้าของโครงการ hyperscaler"
                         ],
-               "fundamental":  "Vertiv ยืนอยู่ในจุดคอขวดสำคัญของโครงสร้างพื้นฐานศูนย์ข้อมูล AI ทั้งระบบจ่ายไฟครบวงจร (UPS, switchgear, PowerBar busway) ระบบระบายความร้อนด้วยของเหลว และเครือข่ายบริการภาคสนามทั่วโลก โดยรายงาน 10-K ปี FY2025 ระบุว่าศูนย์ข้อมูลคิดเป็น 85% ของรายได้รวม $10.23B ผลประกอบการไตรมาส 3 ปี 2026 แข็งแกร่งมาก ยอดขายโต 61.2% YoY แตะ $4.313B (ออร์แกนิก +55%) ยอดสั่งซื้อออร์แกนิกโตกว่า 100% และอัตรากำไรจากการดำเนินงานปรับปรุงเพิ่มเป็น 25.2% ผู้บริหารปรับเพิ่มคาดการณ์ FY2026 ทั้งรายได้ ($14.45B–$14.85B) และกระแสเงินสดอิสระ ($2.6B–$2.8B) พร้อมเสริมคูเมืองด้วยการปิดดีลซื้อ UtilityInnovation Group ($1.45B วันที่ 27 ต.ค.) จับมือ Solenis ด้านเคมีของเหลวระบายความร้อน (19 พ.ย.) และขยายกำลังผลิต PowerBar ใน UAE เพิ่ม 120% (8 ธ.ค.)",
-               "headline":  "งบแกร่งเกินคาด แต่กังวลเงินทุน neocloud กดราคาหุ้นร่วงหนัก",
+               "fundamental":  "Vertiv เป็นหัวใจเชิงกายภาพของศูนย์ข้อมูล AI โดยผสานระบบไฟฟ้า (UPS, switchgear, busway) เข้ากับระบบระบายความร้อนและ liquid cooling พร้อมเครือข่ายบริการทั่วโลก ในไตรมาส Q3 2026 (รายงาน 28 ต.ค. 2026) ยอดขายสุทธิพุ่ง 61% YoY เป็น 4.313 พันล้าน USD (เติบโต organic 55%) อัตรากำไรจากการดำเนินงานปรับปรุงขยายตัว 290 bps เป็น 25.2% และ Adjusted Diluted EPS โต 78% เป็น 2.21 USD คำสั่งซื้อแบบ organic โตมากกว่า 100% หนุนให้ปรับเพิ่มคาดการณ์ FY2026 เป็นรายได้ 14.65–14.7 พันล้าน USD และ Adjusted EPS 7.15 USD ที่ค่ากลาง ช่วง พ.ย.–ธ.ค. 2026 บริษัทยังขึ้นปันผลประจำปี 60% เป็น 0.40 USD/หุ้น ขยายระบบไฟ 800 VDC จับมือ Solenis ด้าน liquid cooling และเปิดโรงงานแห่งที่สองใน UAE เพิ่มกำลังผลิต busbar ภูมิภาคอีก 120%",
+               "headline":  "งบ AI แกร่งและขึ้นปันผล แต่กราฟราคายังเป็นขาลง",
                "news":  [
-                            "9–10 ธ.ค. 2026: Nscale ผู้ให้บริการ neocloud จากอังกฤษประกาศพักการก่อสร้าง Monarch Compute Campus ขนาด 8 GW ใน West Virginia เพื่อรอปิดดีลเงินทุน (คาดกลับมาทำต่อ Q1 2027) ประกอบกับเอกสารของ Nvidia เตือนปัญหาเงินทุนของกลุ่ม neocloud ส่งผลให้หุ้น VRT ร่วง 7.87% ในวันที่ 10 ธ.ค.",
-                            "8 ธ.ค. 2026: Vertiv เปิดโรงงานผลิตแห่งที่สองในเมือง Ras Al Khaimah สหรัฐอาหรับเอมิเรตส์ (ทำพิธีเปิด 7 ธ.ค.) ขยายกำลังการผลิตรางจ่ายไฟ PowerBar ในภูมิภาคเพิ่ม 120% รองรับศูนย์ข้อมูล AI ในยุโรป ตะวันออกกลาง และแอฟริกา",
-                            "4–7 ธ.ค. 2026: โบรกเกอร์ชั้นนำปรับลดราคาเป้าหมายจากความระมัดระวังด้านงบลงทุน AI ได้แก่ BMO Capital ลดจาก $331 เหลือ $279 (Outperform) และ Jefferies ลดจาก $265 เหลือ $210 (Hold) วันที่ 4 ธ.ค. ตามด้วย JPMorgan ลดจาก $240 เหลือ $233 (Neutral) วันที่ 7 ธ.ค.",
-                            "19 พ.ย. 2026: Vertiv จับมือ Solenis พัฒนาโซลูชันดูแลระบบระบายความร้อนด้วยของเหลวแบบครบวงจร โดยผสานอุปกรณ์และบริการ Next Predict ของ Vertiv เข้ากับระบบตรวจวัด OnGuard และเคมีภัณฑ์ของ Solenis สำหรับศูนย์ข้อมูล AI ความหนาแน่นสูง",
-                            "13 พ.ย. 2026: คณะกรรมการ Vertiv อนุมัติปรับขึ้นเงินปันผลประจำปี 60% จาก $0.25 เป็น $0.40 ต่อหุ้น (จ่ายไตรมาสละ $0.10 กำหนดจ่าย 17 ธ.ค. 2026) สะท้อนความมั่นใจต่อกระแสเงินสดอิสระที่แข็งแกร่ง"
+                            "8 ธ.ค. 2026: Vertiv เปิดโรงงานผลิตแห่งที่สองใน Ras Al Khaimah สหรัฐอาหรับเอมิเรตส์ ขยายกำลังการผลิตระบบ PowerBar modular busbar ในภูมิภาคอีก 120% รองรับความต้องการศูนย์ข้อมูล AI ในตะวันออกกลางและทั่วโลก",
+                            "22–24 พ.ย. 2026: Robert W. Baird ปรับลดคำแนะนำเป็น Hold และลดเป้าหมายจาก 320 เป็น 200 USD จากความกังวลด้านบรรยากาศการลงทุน AI ขณะที่ Evercore ISI ปรับลดเป้าหมายจาก 325 เป็น 275 USD (คง Buy) และ Bernstein คงคำแนะนำ Buy ที่ 376 USD",
+                            "17–19 พ.ย. 2026: Vertiv ขยายพอร์ตระบบไฟฟ้า 800 VDC ครอบคลุมระดับ rack, compute pod และ data hall พร้อมประกาศความร่วมมือกับ Solenis เพื่อพัฒนาการจัดการ liquid cooling สำหรับศูนย์ข้อมูล AI ความหนาแน่นสูง",
+                            "13 พ.ย. 2026: บอร์ดอนุมัติเพิ่มเงินปันผลเงินสดประจำปี 60% จาก 0.25 เป็น 0.40 USD ต่อหุ้น (0.10 USD ต่อไตรมาส) โดยจ่ายเมื่อวันที่ 17 ธ.ค. 2026",
+                            "28 ต.ค. 2026 (บริบทงบ): ยอดขาย Q3 2026 พุ่ง 61% YoY แตะ 4.313 พันล้าน USD และคำสั่งซื้อ organic โตเกิน 100% ส่งผลให้บริษัทปรับเพิ่มคาดการณ์ทั้งปี 2026 เป็นรายได้ราว 14.65–14.7 พันล้าน USD และ Adjusted EPS 7.15 USD ที่ค่ากลาง"
                         ],
-               "opportunity":  "ช่องว่างที่กว้างระหว่างราคาหุ้นที่ปรับฐานลง 55% กับยอดขายไตรมาส 3 ที่โต 61% ช่วยลดความตึงตัวของมูลค่าหุ้น ขณะที่ backlog ระยะยาว อัตรากำไร 25.2% และกระแสเงินสดอิสระปี FY2026 ระดับ $2.6B–$2.8B ยังคงแข็งแกร่ง การรุกสู่ไมโครกริดผ่าน UIG บริการดูแลของเหลวร่วมกับ Solenis และการเพิ่มกำลังผลิต PowerBar 120% ใน UAE จะช่วยต่อยอดรายได้บริการประจำเมื่อความกังวลเรื่องเงินทุน neocloud คลี่คลายและกราฟเริ่มสร้างฐานได้",
-               "opportunityCheck":  "คะแนนโอกาส AI บนหน้าเว็บโดยรวมเหมาะสมดี แต่ควรขยับขึ้นเล็กน้อยในสองด้าน ด้านแรกคือสัดส่วนรายได้จาก AI เพราะรายงาน 10-K ปี FY2025 ชี้ว่าศูนย์ข้อมูลขยับขึ้นเป็น 85% ของรายได้ (สูงกว่าที่หน้าเว็บประเมินไว้ 80%) และยอดสั่งซื้อไตรมาส 3 โตกว่าเท่าตัว ด้านที่สองคือโอกาสต่อยอดธุรกิจ หลังปิดดีลซื้อ UtilityInnovation Group ด้านไมโครกริด (27 ต.ค. 2026) และจับมือ Solenis ด้านการจัดการของเหลวระบายความร้อน (19 พ.ย. 2026) ซึ่งขยายรายได้บริการระยะยาว ส่วนด้านคอขวดและอำนาจตั้งราคาถือว่าเหมาะสมแล้ว เพราะแม้อัตรากำไร Q3 จะสูงถึง 25.2% แต่ความล่าช้าด้านเงินทุนฝั่งลูกค้ายังกระทบจังหวะส่งมอบได้",
+               "opportunity":  "สมมติฐานความได้เปรียบระยะยาวยังคงแข็งแรง เพราะเมื่อตู้แร็ก AI มีความหนาแน่นพลังงานมุ่งสู่ระดับ 400 kW ขึ้นไป การผสานระบบจ่ายไฟกับ liquid cooling ยิ่งแยกออกจากกันได้ยาก สถาปัตยกรรม 800 VDC ความร่วมมือกับ Solenis และกำลังผลิตใหม่ใน UAE ช่วยตอกย้ำอำนาจกำหนดราคาและขีดความสามารถในการส่งมอบทั่วโลก การที่ราคาหุ้นปรับลงมาราว 51% จากจุดสูงสุดทั้งที่รายได้ปี 2026 คาดโต ~43% สร้างช่องว่างชัดเจนระหว่างอารมณ์ตลาดกับผลการดำเนินงานจริง หากราคากลับไปยืนเหนือแนวต้าน EMA 50 (198.66 USD) ได้พร้อมวอลุ่มหนาแน่น",
+               "opportunityCheck":  "คะแนนโอกาส AI บนหน้าเพจดูอนุรักษนิยมเกินไปเล็กน้อยในด้านสัดส่วนรายได้ AI และอำนาจคอขวด/การกำหนดราคา เพราะรายงาน FY2025 ระบุว่า Data centers คิดเป็นราว 85% ของรายได้สุทธิแล้ว ไม่ใช่ 80% และงบ Q3 2026 ที่ยอดขายโต 61% พร้อมอัตรากำไรจากการดำเนินงานปรับปรุง 25.2% สะท้อนแรงขับเคลื่อนจาก AI อย่างชัดเจน ฉันจะปรับเพิ่มคะแนนด้าน exposure และ bottleneck/pricing power เล็กน้อยตามเทรนด์ 800 VDC และ liquid cooling ส่วน optionality คงเดิมได้เพราะรายได้ยังกระจุกตัวสูงในศูนย์ข้อมูล",
                "pros":  [
-                            "ยอดขาย Q3 2026 พุ่ง 61.2% YoY แตะ $4.313B ยอดสั่งซื้อออร์แกนิกโตกว่า 100% และอัตรากำไรจากการดำเนินงานปรับปรุงอยู่ที่ 25.2%",
-                            "ปรับเพิ่มเป้าปี FY2026 เป็นรายได้ $14.45B–$14.85B, Adjusted EPS $7.10–$7.20 และกระแสเงินสดอิสระ $2.6B–$2.8B",
-                            "ขึ้นเงินปันผลประจำปี 60% เป็น $0.40 ต่อหุ้นเมื่อ 13 พ.ย. 2026 สะท้อนความแข็งแกร่งของกระแสเงินสดและงบดุล",
-                            "เปิดโรงงาน UAE (8 ธ.ค.) เพิ่มกำลังผลิต PowerBar 120% และจับมือ Solenis (19 พ.ย.) เสริมแกร่งระบบระบายความร้อนด้วยของเหลว"
+                            "ยอดขาย Q3 2026 โต 61% YoY แตะ 4.313 พันล้าน USD พร้อมอัตรากำไรจากการดำเนินงานปรับปรุงขยายตัว 290 bps เป็น 25.2%",
+                            "คำสั่งซื้อแบบ organic โตเกิน 100% YoY หนุนคาดการณ์รายได้ FY2026 ที่ 14.65–14.7 พันล้าน USD และ Adjusted EPS 7.15 USD",
+                            "บอร์ดปรับขึ้นปันผลประจำปี 60% เป็น 0.40 USD/หุ้น เมื่อ 13 พ.ย. 2026 สะท้อนความมั่นใจในกระแสเงินสดอิสระ",
+                            "ระบบไฟ 800 VDC ความร่วมมือ liquid cooling กับ Solenis และโรงงานใหม่ใน UAE (+120% กำลังผลิต busbar) ช่วยขยายความได้เปรียบเชิงแข่งขัน"
                         ],
                "risks":  [
-                             "ข้อจำกัดด้านเงินทุนและการขอไฟฟ้าของกลุ่ม neocloud รายย่อยอาจทำให้กำหนดส่งมอบอุปกรณ์ศูนย์ข้อมูลเลื่อนออกไป",
-                             "รายได้กระจุกตัวในศูนย์ข้อมูลสูงถึง 85% (FY2025) ทำให้กำไรอ่อนไหวหากไฮเปอร์สเกลเลอร์ชะลองบลงทุน AI",
-                             "ความเสี่ยงด้านการควบรวมและเงื่อนไข earn-out จากดีลซื้อ UtilityInnovation Group มูลค่าเริ่มต้น $1.45B (รวม earn-out สูงสุดอีก $1.15B)",
-                             "ค่าความผันผวนของหุ้นสูงและแนวโน้มกราฟขาลงอาจขยายแรงเหวี่ยงขาลงยามตลาดกังวลกลุ่ม AI"
+                             "การชะลอตัวของงบ capex จาก hyperscaler/neocloud ปัญหาต้นทุนการเงิน หรือความล่าช้าด้านใบอนุญาตก่อสร้างศูนย์ข้อมูล",
+                             "การลดการเปิดเผยตัวเลขคำสั่งซื้อและ backlog รายไตรมาสอาจบดบังสัญญาณชะลอตัวช่วงต้นของวัฏจักร",
+                             "ความคลาดเคลื่อนของเวลาส่งมอบในห่วงโซ่อุปทาน ดังเห็นจากยอด 100–150 ล้าน USD ที่เลื่อนจาก Q2 มา Q3 2026",
+                             "ความผันผวนสูง (high beta) ตามการหมุนกลุ่มหุ้น AI/เทคโนโลยีและการหดตัวของค่า P/E"
                          ],
-               "summary":  "หุ้น Vertiv (VRT) ร่วง 7.87% ปิดที่ $170.46 เมื่อ 10 ธ.ค. 2026 ลดลง 55% จากจุดสูงสุดรอบ 52 สัปดาห์ หลัง Nscale พักก่อสร้างศูนย์ข้อมูล AI ใน West Virginia จากปัญหาเงินทุน และโบรกเกอร์ 3 แห่ง (BMO, Jefferies, JPMorgan) หั่นเป้าระหว่าง 4–7 ธ.ค. แต่พื้นฐานยังแกร่งมาก โดยยอดขาย Q3 2026 โต 61% แตะ $4.31B ออร์เดอร์โตกว่าเท่าตัว ปรับเพิ่มเป้าทั้งปี ขึ้นปันผล 60% (13 พ.ย.) จับมือ Solenis (19 พ.ย.) และเปิดโรงงานใหม่ใน UAE (8 ธ.ค.) เทคนิคยังเป็นขาลง แต่มุมมองคูเมืองระยะยาวยังไม่เปลี่ยน",
-               "technical":  "VRT ปิดที่ $170.46 เมื่อ 10 ธ.ค. 2026 (-7.87%) อยู่ในแนวโน้มขาลงชัดเจน ราคาอยู่ต่ำกว่าเส้นค่าเฉลี่ยเคลื่อนที่เอ็กซ์โพเนนเชียล (EMA ซึ่งสะท้อนแนวโน้มราคาเฉลี่ย) ทั้ง 3 เส้น ได้แก่ EMA 50 ($206.35), EMA 100 ($227.72) และ EMA 200 ($235.83) โดยเส้นเรียงตัวขาลงสมบูรณ์ (50 \u003c 100 \u003c 200) ด้าน Bollinger Bands (กรอบความผันผวน 20 วัน) ราคาลงมาใกล้ขอบล่างที่ $162.80 และต่ำกว่าเส้นกลางที่ $187.41 สะท้อนแรงขายต่อเนื่อง ส่วนโมเมนตัมยังอ่อนแรง โดย MACD (ตัวชี้วัดทิศทางและแรงส่ง 12/26/9) ติดลบลึกที่ -7.35 เหนือเส้น Signal (-7.43) เพียงเล็กน้อย (ฮิสโตแกรม +0.08) บ่งชี้ว่าการพยายามทรงตัวก่อนหน้ายังไม่สำเร็จ ขณะที่ RSI 14 (มาตรวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 40.99 คืออ่อนแรงแต่ยังไม่เข้าเขต oversold ปัจจุบันราคาอยู่ช่วงล่าง 10% ของกรอบ 52 สัปดาห์ ($147.82–$379.93) ปริมาณซื้อขาย 6.02 ล้านหุ้นใกล้เคียงค่าเฉลี่ย 20 วันที่ 6.28 ล้านหุ้น เป็นแรงขายสม่ำเสมอไม่ใช่แรงเทขายล้างพอร์ต แนวรับสำคัญอยู่ที่ $162.80 และ $147.82 ส่วนแนวต้านอยู่ที่ $187.41 และ $206.35"
+               "summary":  "ณ วันที่ 24 ธ.ค. 2026 หุ้น Vertiv (NYSE:VRT) ปิดที่ 185.55 USD (-0.76%) ต่ำกว่าจุดสูงสุดรอบ 52 สัปดาห์ที่ 379.93 USD อยู่ 51.2% และอยู่ใต้เส้นค่าเฉลี่ยเคลื่อนที่หลักทั้งสามเส้น แม้กราฟจะอ่อนแอจากแรงขายกลุ่มโครงสร้างพื้นฐาน AI การปรับลดคำแนะนำของ Baird เป็น Hold ช่วงปลาย พ.ย. และความไม่พอใจเรื่องการลดการเปิดเผยตัวเลขคำสั่งซื้อ แต่ปัจจัยพื้นฐานยังแข็งแกร่ง ยอดขาย Q3 2026 พุ่ง 61% YoY แตะ 4.313 พันล้าน USD คำสั่งซื้อ organic โตเกิน 100% พร้อมขึ้นปันผล 60% เปิดตัวระบบ 800 VDC ร่วมมือ Solenis และเปิดโรงงานใหม่ใน UAE",
+               "technical":  "แนวโน้มหลักเป็นขาลง ราคา 185.55 USD อยู่ใต้เส้น EMA 50 (198.66 USD), EMA 100 (219.56 USD) และ EMA 200 (230.62 USD) ซึ่งเป็นเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โปเนนเชียลที่ช่วยกรองความผันผวนราคา โดยเรียงตัวแบบขาลงชัดเจน (สั้นอยู่ใต้กลางและยาว) และต่ำกว่า EMA 200 ราว 19.5% ด้านโมเมนตัมเริ่มทรงตัวแต่ยังไม่กลับเป็นขาขึ้น MACD 12/26/9 (ตัวชี้วัดส่วนต่างระหว่างค่าเฉลี่ยเร็วและช้า) ยังติดลบที่ -2.91 แต่ตัดขึ้นเหนือเส้น signal (-4.86) พร้อม histogram บวก (+1.95) แสดงว่าแรงขายชะลอลง RSI 14 (ดัชนีโมเมนตัม 0–100; ต่ำกว่า 30 คือขายมากเกินไป สูงกว่า 70 คือซื้อมากเกินไป) อยู่ที่ 48.69 ในโซนเป็นกลาง ราคาอยู่พอดีกับเส้นกลางของ Bollinger Bands 20/2 (กรอบความผันผวน 20 วัน) ที่ 185.10 USD ระหว่างแนวรับล่าง 163.38 USD และแนวต้านบน 206.81 USD และอยู่สูงกว่าจุดต่ำสุดรอบ 52 สัปดาห์ (158.77 USD) เพียง 12.1% เทียบกับต่ำกว่าจุดสูงสุด (379.93 USD) อยู่ 51.2% ปริมาณซื้อขายอยู่ที่ 1,373,700 หุ้น เทียบค่าเฉลี่ย 20 วัน 5,208,800 หุ้น (26%) สะท้อนสภาพคล่องบางช่วงก่อนวันหยุด จึงยังไม่ยืนยันการกลับตัวหรือหลุดกรอบ"
            },
     "sources":  [
                     {
                         "date":  "2026-10-28",
-                        "publisher":  "PR Newswire (Vertiv)",
-                        "title":  "Vertiv Reports Strong Third Quarter 2026 with Net Sales Growth of 61%, Organic Orders Growth Over 100%, and Raises Full-Year 2026 Guidance",
-                        "url":  "https://www.prnewswire.com/news-releases/vertiv-reports-strong-third-quarter-2026-with-net-sales-growth-of-61-organic-orders-growth-over-100-and-diluted-eps-growth-of-91-adjusted-diluted-eps-growth-of-78-raises-full-year-2026-guidance-across-all-key-metrics-302927231.html"
-                    },
-                    {
-                        "date":  "2026-02-13",
-                        "publisher":  "U.S. SEC (Vertiv Holdings Co.)",
-                        "title":  "Vertiv Holdings Co. Form 10-K for the Fiscal Year Ended December 31, 2025",
-                        "url":  "https://www.sec.gov/Archives/edgar/data/0001674101/000167410126000008/vrt-20251231.htm"
+                        "publisher":  "Vertiv Investor Relations",
+                        "title":  "Vertiv Reports Third Quarter 2026 Financial Results and Raises Full-Year Guidance",
+                        "url":  "https://investors.vertiv.com"
                     },
                     {
                         "date":  "2026-11-13",
-                        "publisher":  "PR Newswire (Vertiv)",
-                        "title":  "Vertiv Declares Quarterly Dividend (60% Annual Dividend Increase to $0.40/Share)",
-                        "url":  "https://www.prnewswire.com/news-releases/vertiv-declares-quarterly-dividend-302938565.html"
+                        "publisher":  "Vertiv",
+                        "title":  "Vertiv Announces 60% Increase in Annual Cash Dividend to $0.40 Per Share",
+                        "url":  "https://www.vertiv.com/en-us/about/news-and-events/"
                     },
                     {
-                        "date":  "2026-11-19",
-                        "publisher":  "Solenis",
-                        "title":  "Solenis and Vertiv Partner to Advance Liquid Cooling Management for AI Data Centers",
-                        "url":  "https://www.solenis.com/en/resources/news/solenis-and-vertiv-partner-to-advance-liquid-cooling-management-for-ai-data-centers/"
+                        "date":  "2026-11-17",
+                        "publisher":  "PR Newswire",
+                        "title":  "Vertiv Expands 800 VDC Power Architecture Portfolio for High-Density AI Data Centers",
+                        "url":  "https://www.prnewswire.com"
                     },
                     {
                         "date":  "2026-12-08",
-                        "publisher":  "PR Newswire (Vertiv)",
-                        "title":  "Vertiv Expands UAE Power Manufacturing Capacity to Support Growing AI and Digital Infrastructure Demand",
-                        "url":  "https://www.prnewswire.com/news-releases/vertiv-expands-uae-power-manufacturing-capacity-to-support-growing-ai-and-digital-infrastructure-demand-302975986.html"
+                        "publisher":  "Vertiv",
+                        "title":  "Vertiv Inaugurates Second Manufacturing Facility in Ras Al Khaimah, UAE",
+                        "url":  "https://www.vertiv.com/en-us/about/news-and-events/"
                     },
                     {
-                        "date":  "2026-12-10",
-                        "publisher":  "TechCrunch",
-                        "title":  "Nscale\u0027s Anthropic Data Center On Hold as Nvidia\u0027s Austerity Bites",
-                        "url":  "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+                        "date":  "2026-11-23",
+                        "publisher":  "TIKR / Analyst Coverage",
+                        "title":  "Baird Downgrades Vertiv to Neutral, Cuts Target to $200 on AI Sentiment Wall of Worry",
+                        "url":  "https://www.tikr.com"
                     },
                     {
-                        "date":  "2026-12-10",
-                        "publisher":  "GuruFocus",
-                        "title":  "Vertiv Stock Drops as JPMorgan Trims Target to $233 on AI Capex Doubts",
-                        "url":  "https://www.gurufocus.com/news/2928373/vertiv-stocks-drop-876-as-jpmorgan-trims-target-to-233-on-ai-capex-doubts"
+                        "date":  "2026-10-28",
+                        "publisher":  "Investing.com",
+                        "title":  "Vertiv Q3 2026 Earnings Beat Estimates as Organic Orders Grow Over 100%",
+                        "url":  "https://www.investing.com"
                     }
                 ],
     "revenueMix":  {
@@ -763,22 +759,22 @@
                                         {
                                             "ai":  "ai",
                                             "name":  "Data centers",
-                                            "name_th":  "ศูนย์ข้อมูล (Data Centers)",
+                                            "name_th":  "ศูนย์ข้อมูล (Data centers)",
                                             "pct":  85
                                         },
                                         {
                                             "ai":  "none",
-                                            "name":  "Communications networks",
-                                            "name_th":  "เครือข่ายโทรคมนาคม",
+                                            "name":  "Communication networks",
+                                            "name_th":  "เครือข่ายสื่อสาร (Communication networks)",
                                             "pct":  10
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "Commercial \u0026 industrial",
-                                            "name_th":  "พาณิชย์และอุตสาหกรรม",
+                                            "name_th":  "พาณิชยกรรมและอุตสาหกรรม (Commercial \u0026 industrial)",
                                             "pct":  5
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/Archives/edgar/data/0001674101/000167410126000008/vrt-20251231.htm"
+                       "source":  "https://investors.vertiv.com"
                    }
 }

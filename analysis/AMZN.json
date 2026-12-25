@@ -2,85 +2,47 @@
     "ticker":  "AMZN",
     "name":  "Amazon",
     "symbol":  "NASDAQ:AMZN",
-    "model":  "gemini-4-neon-medium",
+    "model":  "gemini-helium-medium",
     "provider":  "antigravity",
     "account":  "Antigravity (Google)",
     "effort":  "high",
-    "generatedAt":  "2026-12-11T08:02:50Z",
+    "generatedAt":  "2026-12-25T15:08:33Z",
     "costUsd":  null,
-    "stance":  "neutral",
+    "durationSec":  91,
+    "tokens":  null,
+    "stance":  "bullish",
     "thesis":  "intact",
     "indicators":  {
                        "symbol":  "NASDAQ:AMZN",
                        "yahoo":  "AMZN",
                        "currency":  "USD",
-                       "asOf":  "2026-12-10",
-                       "fetchedAt":  "2026-12-11T07:59:30Z",
-                       "price":  249.89,
-                       "open":  254.77,
-                       "high":  258.53,
-                       "low":  249.19,
-                       "volume":  35268900,
-                       "avgVolume20":  42757295,
-                       "changePct":  -2.97,
+                       "asOf":  "2026-12-24",
+                       "fetchedAt":  "2026-12-25T15:07:06Z",
+                       "price":  274.21,
+                       "open":  274.66,
+                       "high":  275.6,
+                       "low":  273.15,
+                       "volume":  13949800,
+                       "avgVolume20":  40123795,
+                       "changePct":  0.35,
                        "historyDays":  501,
-                       "ema50":  256.36,
-                       "ema100":  254.54,
-                       "ema200":  248.81,
+                       "ema50":  258.57,
+                       "ema100":  256,
+                       "ema200":  250.05,
                        "bb":  {
-                                  "upper":  269.55,
-                                  "middle":  257.35,
-                                  "lower":  245.16
+                                  "upper":  274.81,
+                                  "middle":  259.69,
+                                  "lower":  244.57
                               },
                        "macd":  {
-                                    "macd":  -0.45,
-                                    "signal":  0.06,
-                                    "hist":  -0.51
+                                    "macd":  3.68,
+                                    "signal":  1.36,
+                                    "hist":  2.32
                                 },
-                       "rsi14":  44.55,
+                       "rsi14":  63.69,
                        "high52w":  287.2,
                        "low52w":  196,
                        "spark":  [
-                                     [
-                                         "2026-06-23",
-                                         234.11
-                                     ],
-                                     [
-                                         "2026-06-24",
-                                         234.27
-                                     ],
-                                     [
-                                         "2026-06-25",
-                                         227.01
-                                     ],
-                                     [
-                                         "2026-06-26",
-                                         232.69
-                                     ],
-                                     [
-                                         "2026-06-29",
-                                         240.14
-                                     ],
-                                     [
-                                         "2026-06-30",
-                                         238.34
-                                     ],
-                                     [
-                                         "2026-07-01",
-                                         241.7
-                                     ],
-                                     [
-                                         "2026-07-02",
-                                         242.67
-                                     ],
-                                     [
-                                         "2026-07-06",
-                                         244.16
-                                     ],
-                                     [
-                                         "2026-07-07",
-                                         245.98
-                                     ],
                                      [
                                          "2026-07-08",
                                          243.62
@@ -520,19 +482,49 @@
                                      [
                                          "2026-12-10",
                                          249.89
+                                     ],
+                                     [
+                                         "2026-12-11",
+                                         252.39
+                                     ],
+                                     [
+                                         "2026-12-14",
+                                         253.28
+                                     ],
+                                     [
+                                         "2026-12-15",
+                                         250.87
+                                     ],
+                                     [
+                                         "2026-12-16",
+                                         250.29
+                                     ],
+                                     [
+                                         "2026-12-17",
+                                         259.43
+                                     ],
+                                     [
+                                         "2026-12-18",
+                                         264.38
+                                     ],
+                                     [
+                                         "2026-12-21",
+                                         269.62
+                                     ],
+                                     [
+                                         "2026-12-22",
+                                         272.83
+                                     ],
+                                     [
+                                         "2026-12-23",
+                                         273.24
+                                     ],
+                                     [
+                                         "2026-12-24",
+                                         274.21
                                      ]
                                  ],
                        "sparkEma50":  [
-                                          248.31,
-                                          247.76,
-                                          246.94,
-                                          246.39,
-                                          246.14,
-                                          245.84,
-                                          245.67,
-                                          245.56,
-                                          245.5,
-                                          245.52,
                                           245.44,
                                           245.51,
                                           245.5,
@@ -642,147 +634,153 @@
                                           256.47,
                                           256.59,
                                           256.62,
-                                          256.36
+                                          256.36,
+                                          256.2,
+                                          256.09,
+                                          255.89,
+                                          255.67,
+                                          255.81,
+                                          256.15,
+                                          256.68,
+                                          257.31,
+                                          257.94,
+                                          258.57
                                       ]
                    },
     "en":  {
-               "caution":  "Amazon\u0027s aggressive AI build-out has pushed projected 2026 capital expenditures to about $220 billion, driving trailing 12-month free cash flow to negative $42.4 billion and prompting a $13 billion convertible note sale on December 1–4, 2026. If enterprise AI monetization slows or higher interest rates following the December 9 Federal Reserve hike persist, heavy depreciation and debt-servicing costs could weigh on valuation multiples and keep the shares under pressure near the $248.81 200-day EMA.",
+               "caution":  "Near-term positioning is stretched right beneath the upper Bollinger Band at $274.81 on thin Christmas Eve volume, leaving the stock vulnerable to a routine pullback toward the $258.57–$259.69 support zone. Longer term, monitor free cash flow burn from the $220 billion 2026 capex budget, volatile mark-to-market swings from the Anthropic stake, and ongoing FTC antitrust litigation and new U.S. cloud export controls.",
                "cons":  [
-                            "Projected 2026 capex of ~$220 billion pushed trailing 12-month free cash flow to negative $42.4 billion in Q3 2026.",
-                            "Amazon issued $13 billion in 0.75% convertible senior notes on December 4, 2026, adding debt to fund AI infrastructure.",
-                            "A 25 bps Federal Reserve rate hike on December 9, 2026 triggered a 2.97% pullback, pressuring rate-sensitive tech valuations.",
-                            "Shares trade below both the 50-day ($256.36) and 100-day ($254.54) EMAs with negative MACD momentum."
+                            "Aggressive AI data-center spending pushed 2026 cash capex guidance to about $220 billion and trailing free cash flow to negative $42.4 billion.",
+                            "FTC antitrust proceedings intensified in late December 2026 as regulators moved to strike Amazon\u0027s \"customer trust\" defense over Buy Box pricing.",
+                            "The stock sits just $0.60 below its $274.81 upper Bollinger Band on thin holiday volume, signaling stretched near-term entry risk.",
+                            "Bipartisan U.S. export-control legislation passed December 20–21, 2026 tightens remote cloud access rules for advanced AI chips."
                         ],
-               "fundamental":  "Amazon\u0027s core AI value-chain thesis centers on AWS\u0027s scale, custom silicon, and multi-model Bedrock platform. In Q3 2026 (reported October 29, 2026), total revenue rose 12% year-over-year to $201.9 billion and operating income jumped 61% to a record $28.1 billion (13.9% margin). AWS was the standout engine, accelerating 39.3% to $46.0 billion ($184 billion annualized run rate) with a 38.7% operating margin, generating 63% of total operating profit and a $578 billion backlog. At AWS re:Invent (November 30–December 4, 2026), Amazon launched the Trainium3SR inference chip, advanced Trainium4, and released the open-weights Ergo model. However, rapid data-center expansion (~$220 billion expected 2026 capex) turned trailing free cash flow negative at -$42.4 billion.",
-               "headline":  "AWS AI growth surges, but $220B capex tests 200-day support",
+               "fundamental":  "Amazon pairs a cash-generating retail and advertising engine with AWS, the world\u0027s largest cloud platform. In Q3 2026 (reported October 29), AWS revenue accelerated 39.3% year-over-year to $46.0 billion ($184 billion annualized run rate) with a 38.7% operating margin, supplying roughly 63% of total operating income ($28.1 billion). At re:Invent 2026, AWS deepened its vertical AI stack with custom Trainium3SR inference silicon, a Trainium4 roadmap preview, and the open-weight 1.1T-parameter Ergo model, reducing reliance on third-party GPUs. That scale is funded by massive outlays: 2026 cash capex is guided near $220 billion, driving trailing 12-month free cash flow to negative $42.4 billion, while post-IPO gains on Amazon\u0027s roughly 14.5% Anthropic stake add large non-cash accounting swings to net income.",
+               "headline":  "Bullish trend meets upper band after re:Invent AI push",
                "news":  [
-                            "At AWS re:Invent (November 30–December 4, 2026), Amazon unveiled the Trainium3SR AI inference chip, reported Trainium4 ahead of schedule, and launched the open-weights Amazon Ergo model alongside enterprise AI agent governance tools.",
-                            "On December 4, 2026, Amazon closed a $13.0 billion offering of 0.75% convertible senior notes due 2030 (priced December 1 at a $341.23 initial conversion price), using $1.385 billion for capped calls to limit dilution up to $524.96.",
-                            "On December 7, 2026, TD Cowen raised its AMZN price target from $340 to $360 while reiterating a Buy rating, citing accelerating AWS AI demand and 2027 margin expansion.",
-                            "On December 10, 2026, AMZN fell 2.97% to $249.89 following the Federal Reserve\u0027s December 9 quarter-point rate hike and hawkish 2027 outlook, alongside ongoing investor scrutiny of hyperscaler AI spending."
+                            "At AWS re:Invent 2026 (November 30–December 4), AWS unveiled Trainium3SR inference chips, previewed Trainium4 (targeted for H2 2027), and launched Amazon Ergo, a 1.1-trillion-parameter open-weight agentic model.",
+                            "On December 21, 2026, Amazon partnered with AI assistant Instinct—its first authorized third-party AI shopping integration—allowing product discovery via messaging while keeping checkout and ads on Amazon.",
+                            "Following Anthropic\u0027s November 2026 Nasdaq IPO at $83, a December rally past $155 lifted the paper value of Amazon\u0027s ~14.5% outright stake toward $300 billion (unrealized, lockup-subject gains).",
+                            "Wall Street firms reaffirmed bullish calls in December 2026: TD Cowen ($360 on Dec 7), J.P. Morgan ($365 on Dec 11), Wells Fargo ($360 on Dec 14), and BofA ($317 on Dec 21).",
+                            "In late December 2026, the FTC asked the court to dismiss Amazon\u0027s \"customer trust\" Buy Box defense, while Congress passed the Export Controls Modernization Act (Dec 20–21) tightening cloud AI chip access rules."
                         ],
-               "opportunity":  "Long-term holders benefit from AWS\u0027s accelerating cloud and AI momentum: revenue grew 39.3% in Q3 2026 to a $184 billion run rate with a $578 billion backlog, while Bedrock token volume jumped roughly 17x year-over-year. Custom silicon like Trainium3SR and upcoming Trainium4 chips can lower inference costs and improve cloud margins over time. If shares hold support around the 200-day EMA ($248.81) and lower Bollinger Band ($245.16), the pullback reflects macro and capex indigestion rather than moat erosion.",
-               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores are largely reasonable, though AI revenue exposure now looks slightly understated. While AWS represented 18% of FY2025 revenue, its 39.3% surge in Q3 2026 lifted it to nearly 23% of quarterly sales and 63% of operating profit, backed by a $578 billion backlog and 17x Bedrock token growth. Nudging AI revenue exposure higher is warranted. Conversely, bottleneck and pricing power should stay modest, as Amazon still relies on third-party GPUs alongside Trainium and must spend heavily to defend share.",
+               "opportunity":  "AWS\u0027s shift from 18% of FY2025 revenue to over 20% trailing twelve months—and 22.8% of Q3 2026 alone—shows AI demand is compounding faster than legacy retail. If Trainium3SR and Trainium4 lower inference costs and Ergo plus Bedrock keep enterprise agent workloads sticky on AWS, margins can expand as capex normalizes after 2027. A sustained break above $274.81 would bring the $287.20 52-week high into view.",
+               "opportunityCheck":  "The page\u0027s AI-opportunity sub-scores are broadly sensible, though two warrant upward revisions after this quarter. AI revenue exposure looks slightly too low: AWS jumped from 18% of FY2025 sales to 20% on a trailing twelve-month basis and 22.8% in Q3 2026 alone, growing 39.3% year-over-year. Bottleneck and pricing power also deserves a modest bump because custom Trainium3SR silicon, Annapurna Labs SRAM accelerators, and enterprise governance tools on Bedrock reduce GPU dependency and strengthen unit economics. Market growth, position, and optionality remain well calibrated.",
                "pros":  [
-                            "AWS revenue accelerated 39.3% YoY to $46.0 billion in Q3 2026 ($184 billion run rate), generating 63% of total operating income.",
-                            "AWS backlog reached $578 billion and Amazon Bedrock token volume surged roughly 17x YoY, confirming strong enterprise AI adoption.",
-                            "AWS re:Invent (Nov 30–Dec 4, 2026) expanded custom silicon with Trainium3SR, faster Trainium4 timelines, and the open-weights Ergo model.",
-                            "TD Cowen raised its target to $360 on December 7, 2026, highlighting AWS growth and operating margin expansion (13.9% in Q3 2026)."
+                            "AWS accelerated 39.3% year-over-year to $46.0 billion in Q3 2026 with a 38.7% operating margin, generating roughly 63% of Amazon\u0027s operating profit.",
+                            "AWS re:Invent 2026 (Nov 30–Dec 4) strengthened Amazon\u0027s custom AI stack with Trainium3SR inference silicon, a Trainium4 preview, and open-weight model Ergo.",
+                            "Amazon\u0027s ~14.5% Anthropic stake surged in paper value toward $300 billion after Anthropic\u0027s November 2026 IPO rally past $155 per share.",
+                            "Analysts at Wells Fargo, TD Cowen, and J.P. Morgan maintained bullish ratings in December 2026 with targets of $360–$365."
                         ],
                "risks":  [
-                             "Sustained negative free cash flow (-$42.4B TTM) and rising debt if ~$220B annual AI capex outpaces near-term cloud monetization.",
-                             "Intense hyperscaler competition from Microsoft Azure and Google Cloud pressuring AI infrastructure pricing and margins.",
-                             "Higher-for-longer interest rates dampening both e-commerce consumer spending and mega-cap tech valuation multiples.",
-                             "Execution risk scaling custom Trainium3SR and Trainium4 silicon at volume relative to Nvidia\u0027s GPU ecosystem."
+                             "Sustained $220B+ annual AI capex keeps free cash flow negative if enterprise AI monetization lags depreciation.",
+                             "FTC antitrust litigation could force changes to marketplace pricing rules, Buy Box mechanics, or third-party seller fees.",
+                             "New U.S. export controls (passed Dec 20–21, 2026) add compliance burdens on AWS remote AI compute offerings globally.",
+                             "Volatility in Anthropic\u0027s post-IPO share price creates large unrealized earnings swings on Amazon\u0027s income statement."
                          ],
-               "summary":  "Amazon (AMZN) fell 2.97% to $249.89 on December 10, 2026, testing its 200-day EMA support ($248.81) after the Federal Reserve\u0027s December 9 rate hike and Amazon\u0027s $13 billion convertible note sale on December 4. Operationally, the long-term moat remains intact: Q3 2026 AWS revenue surged 39.3% to $46.0 billion with a $578 billion backlog, and AWS re:Invent (Nov 30–Dec 4) showcased Trainium3SR and Amazon Ergo. Near-term tension centers on negative $42.4 billion trailing free cash flow from ~$220 billion in projected 2026 AI capex.",
-               "technical":  "AMZN closed at $249.89 on December 10, 2026, down 2.97% on the day, leaving the technical picture neutral. The long-term trend structure stays constructive because the exponential moving averages (EMAs, which track average price trends with more weight on recent days) remain in bullish order: EMA 50 ($256.36) sits above EMA 100 ($254.54) and EMA 200 ($248.81). However, price has slipped below both EMA 50 and EMA 100 and now tests key support at EMA 200 ($248.81). Short-term momentum is weak: MACD (a trend-momentum gauge) stands at -0.45 below its 0.06 signal line with a negative -0.51 histogram, while RSI 14 (a 0–100 momentum gauge; under 30 is oversold) sits at 44.55, showing mild bearishness without oversold exhaustion. Within the 20-day Bollinger Bands (a volatility channel), price sits below the $257.35 middle band toward lower-band support at $245.16, and roughly 59% up its 52-week range ($196.00–$287.20). Notably, December 10 volume of 35.3 million shares was 17.5% below the 20-day average (42.8 million), suggesting controlled selling rather than capitulation. Resistance clusters at $254.54–$257.35."
+               "summary":  "Amazon trades at $274.21 (as of December 24, 2026), firmly in an uptrend above all three key moving averages and within 4.5% of its $287.20 52-week high. Recent catalysts reinforced the cloud moat: AWS re:Invent 2026 unveiled Trainium3SR chips and open-weight model Ergo, Amazon inked its first external AI shopping deal with Instinct on December 21, and Anthropic\u0027s post-IPO rally boosted unrealized investment value. However, $220 billion in 2026 capex pushes trailing free cash flow negative, while FTC antitrust scrutiny and tight near-term Bollinger Band resistance warrant discipline.",
+               "technical":  "AMZN displays a firmly bullish trend as of December 24, 2026, closing at $274.21 (+0.35%). Price trades cleanly above its exponentially weighted moving averages (EMA — trend lines giving more weight to recent prices), stacked in classic bullish order: price ($274.21) above EMA 50 ($258.57), EMA 100 ($256.00), and EMA 200 ($250.05). Momentum confirms the move: MACD 12/26/9 (a trend-momentum gauge comparing fast and slow averages) sits at 3.68, well above its 1.36 signal line, producing a positive histogram of +2.32. RSI 14 (a 0–100 momentum oscillator; above 70 is overbought) reads 63.69, signaling healthy upside strength without yet hitting overbought extremes. On volatility and positioning, the stock is pressing against the upper Bollinger Band (20-day volatility envelope) at $274.81, with the middle band at $259.69 and lower band at $244.57, placing AMZN at 85.8% of its 52-week range ($196.00–$287.20). Key near-term resistance sits at $274.81–$275.60 and $287.20; support lies near $258.57–$259.69. Volume was 13.95M shares versus a 20-day average of 40.12M (0.35x), reflecting the shortened Christmas Eve session rather than clear distribution, though any breakout needs heavier volume confirmation."
            },
     "th":  {
-               "caution":  "การลงทุนโครงสร้างพื้นฐาน AI เชิงรุกทำให้งบลงทุน (Capex) ปี 2026 คาดว่าจะสูงถึงราว $220 พันล้าน กดดันกระแสเงินสดอิสระย้อนหลัง 12 เดือนติดลบ $42.4 พันล้าน และนำไปสู่การออกหุ้นกู้แปลงสภาพ $13 พันล้านเมื่อวันที่ 1–4 ธ.ค. 2026 หากการสร้างรายได้จาก AI ชะลอตัว หรือดอกเบี้ยยังคงสูงหลัง Fed ปรับขึ้นดอกเบี้ยเมื่อวันที่ 9 ธ.ค. ภาระค่าเสื่อมและต้นทุนทางการเงินอาจกดดันระดับมูลค่าหุ้นและแนวรับ EMA 200 ที่ $248.81",
+               "caution":  "ในระยะสั้นราคาหุ้นอยู่ตึงตัวชิดขอบบนของ Bollinger Bands ที่ $274.81 บนปริมาณการซื้อขายที่เบาบางในวันก่อนคริสต์มาส จึงมีความเสี่ยงที่จะย่อตัวพักฐานลงมาทดสอบแนวรับแถว $258.57–$259.69 ในระยะยาวต้องติดตามกระแสเงินสดอิสระที่ติดลบจากงบลงทุน $220 พันล้านดอลลาร์ ความผันผวนของกำไรทางบัญชีจากหุ้น Anthropic รวมถึงคดีผูกขาดของ FTC และกฎหมายควบคุมการส่งออกชิป AI ฉบับใหม่",
                "cons":  [
-                            "งบลงทุนปี 2026 คาดว่าจะสูงถึงราว $220 พันล้าน กดดันกระแสเงินสดอิสระย้อนหลัง 12 เดือนติดลบ $42.4 พันล้านใน Q3 2026",
-                            "Amazon ออกหุ้นกู้แปลงสภาพดอกเบี้ย 0.75% มูลค่า $13 พันล้านเมื่อวันที่ 4 ธ.ค. 2026 เพิ่มภาระหนี้เพื่อรองรับการสร้างดาต้าเซ็นเตอร์ AI",
-                            "การขึ้นดอกเบี้ย 0.25% ของ Fed เมื่อวันที่ 9 ธ.ค. 2026 กดดันหุ้นร่วง 2.97% และสร้างแรงกดดันต่อหุ้นเทคโนโลยีขนาดใหญ่",
-                            "ราคาหุ้นหลุดต่ำกว่าเส้น EMA 50 ($256.36) และ EMA 100 ($254.54) พร้อมสัญญาณ MACD ที่ยังเป็นลบ"
+                            "การลงทุนโครงสร้างพื้นฐาน AI เชิงรุกดันงบลงทุนปี 2026 แตะราว $220 พันล้านดอลลาร์ และทำให้กระแสเงินสดอิสระย้อนหลัง 12 เดือนติดลบ $42.4 พันล้านดอลลาร์",
+                            "คดีต่อต้านการผูกขาดของ FTC ร้อนแรงขึ้นในปลายเดือนธันวาคม 2026 โดยหน่วยงานรัฐยื่นขอให้ศาลปัดตกข้ออ้างเรื่อง \"ความเชื่อมั่นลูกค้า\" ในฟีเจอร์ Buy Box",
+                            "ราคาหุ้นอยู่ต่ำกว่าขอบบนของ Bollinger Bands ($274.81) เพียง $0.60 บนปริมาณซื้อขายเบาบางช่วงวันหยุด บ่งชี้ถึงความเสี่ยงหากไล่ราคาในระยะสั้น",
+                            "กฎหมายควบคุมการส่งออกฉบับใหม่ของสหรัฐฯ ที่ผ่านสภาเมื่อ 20–21 ธันวาคม 2026 เข้มงวดการเข้าถึงชิป AI ขั้นสูงผ่านบริการคลาวด์จากต่างประเทศมากขึ้น"
                         ],
-               "fundamental":  "จุดแข็งของ Amazon ในห่วงโซ่คุณค่า AI อยู่ที่ขนาดของ AWS ชิปที่พัฒนาเอง และแพลตฟอร์ม Bedrock ในงบ Q3 2026 (ประกาศ 29 ต.ค. 2026) รายได้รวมโต 12% YoY แตะ $201.9 พันล้าน และกำไรจากการดำเนินงานพุ่ง 61% สู่ระดับสูงสุดเป็นประวัติการณ์ที่ $28.1 พันล้าน (มาร์จิ้น 13.9%) โดยมี AWS เป็นแรงขับเคลื่อนหลัก รายได้โตเร่งตัว 39.3% แตะ $46.0 พันล้าน (อัตราต่อปี $184 พันล้าน) มาร์จิ้น 38.7% สร้างสัดส่วนถึง 63% ของกำไรดำเนินงานรวม และมี Backlog สูงถึง $578 พันล้าน ในงาน AWS re:Invent (30 พ.ย.–4 ธ.ค. 2026) บริษัทยังเปิดตัวชิป Trainium3SR เร่งแผน Trainium4 และปล่อยโมเดล Ergo แต่การลงทุนดาต้าเซ็นเตอร์ราว $220 พันล้านในปี 2026 ทำให้กระแสเงินสดอิสระย้อนหลังติดลบ $42.4 พันล้าน",
-               "headline":  "AWS โตแรงรับกระแส AI แต่ Capex $220 พันล้านกดราคาทดสอบ EMA 200",
+               "fundamental":  "Amazon ผสานธุรกิจค้าปลีกและโฆษณาที่สร้างกระแสเงินสดแข็งแกร่งเข้ากับ AWS ซึ่งเป็นแพลตฟอร์มคลาวด์ที่ใหญ่ที่สุดในโลก ในไตรมาส 3/2026 (ประกาศ 29 ตุลาคม) รายได้ AWS เร่งตัวขึ้น 39.3% จากปีก่อนแตะ $46.0 พันล้านดอลลาร์ (run rate $184 พันล้านดอลลาร์ต่อปี) พร้อมอัตรากำไรจากการดำเนินงาน 38.7% หรือคิดเป็นราว 63% ของกำไรจากการดำเนินงานรวม ($28.1 พันล้านดอลลาร์) ด้านงาน re:Invent 2026 AWS เสริมความแกร่งของชิปและโมเดลตนเองด้วย Trainium3SR, ตัวอย่าง Trainium4 และโมเดล open-weight อย่าง Ergo ขนาด 1.1 ล้านล้านพารามิเตอร์ เพื่อลดการพึ่งพา GPU จากภายนอก ทว่าการขยายตัวนี้แลกมาด้วยงบลงทุนเงินสดทั้งปี 2026 ที่คาดไว้ราว $220 พันล้านดอลลาร์ ทำให้กระแสเงินสดอิสระติดลบ $42.4 พันล้านดอลลาร์ ขณะที่การถือหุ้น Anthropic ราว 14.5% หลัง IPO สร้างกำไรทางบัญชีที่ยังไม่ได้รับรู้มหาศาลและเพิ่มความผันผวนให้กับกำไรสุทธิ",
+               "headline":  "เทรนด์ขาขึ้นชิดขอบบน หลังงาน re:Invent หนุนชิปและโมเดล AI",
                "news":  [
-                            "ในงาน AWS re:Invent (30 พ.ย.–4 ธ.ค. 2026) Amazon เปิดตัวชิปประมวลผล AI รุ่น Trainium3SR เผยแผน Trainium4 เร็วกว่ากำหนด และเปิดตัวโมเดลแบบเปิด Amazon Ergo พร้อมเครื่องมือกำกับดูแล AI Agent ระดับองค์กร",
-                            "วันที่ 4 ธ.ค. 2026 Amazon ปิดการขายหุ้นกู้แปลงสภาพมูลค่า $13.0 พันล้าน ดอกเบี้ย 0.75% ครบกำหนดปี 2030 (กำหนดราคา 1 ธ.ค. ที่ราคาแปลงสภาพ $341.23) โดยกันเงิน $1.385 พันล้านทำธุรกรรม Capped Call เพื่อลดผลกระทบ Dilution ถึงระดับ $524.96",
-                            "วันที่ 7 ธ.ค. 2026 TD Cowen ปรับเพิ่มราคาเป้าหมาย AMZN จาก $340 เป็น $360 พร้อมคงคำแนะนำซื้อ โดยมองว่าความต้องการ AWS AI จะเร่งตัวและช่วยขยายอัตรากำไรในปี 2027",
-                            "วันที่ 10 ธ.ค. 2026 หุ้น AMZN ปรับลง 2.97% ปิดที่ $249.89 หลัง Fed ปรับขึ้นดอกเบี้ย 0.25% เมื่อวันที่ 9 ธ.ค. พร้อมส่งสัญญาณเข้มงวดในปี 2027 ท่ามกลางความกังวลเรื่องงบลงทุน AI ของกลุ่มคลาวด์ขนาดใหญ่"
+                            "ในงาน AWS re:Invent 2026 (30 พ.ย.–4 ธ.ค.) AWS เปิดตัวชิปประมวลผล inference รุ่นใหม่ Trainium3SR แสดงโรดแมป Trainium4 (เป้าครึ่งหลังปี 2027) และเปิดตัว Amazon Ergo โมเดล agentic แบบ open-weight ขนาด 1.1 ล้านล้านพารามิเตอร์",
+                            "วันที่ 21 ธันวาคม 2026 Amazon ประกาศจับมือกับ AI assistant ชื่อ Instinct ซึ่งเป็นดีลช้อปปิ้งผ่าน AI ภายนอกอย่างเป็นทางการครั้งแรก โดยเปิดให้ค้นหาสินค้าผ่านแชตแต่ยังคงการชำระเงินและโฆษณาไว้บนแพลตฟอร์ม Amazon",
+                            "หลัง Anthropic เข้า IPO ในตลาด Nasdaq เมื่อเดือนพฤศจิกายน 2026 ที่ราคา $83 การปรับขึ้นทะลุ $155 ในเดือนธันวาคมดันมูลค่าหุ้นราว 14.5% ที่ Amazon ถือทางตรงพุ่งเข้าใกล้ $300 พันล้านดอลลาร์ (กำไรที่ยังไม่เกิดขึ้นจริงและติด lockup)",
+                            "นักวิเคราะห์วอลล์สตรีทยังคงมุมมองบวกในเดือนธันวาคม 2026 ได้แก่ TD Cowen ($360 วันที่ 7 ธ.ค.), J.P. Morgan ($365 วันที่ 11 ธ.ค.), Wells Fargo ($360 วันที่ 14 ธ.ค.) และ BofA ($317 วันที่ 21 ธ.ค.)",
+                            "ปลายเดือนธันวาคม 2026 FTC ยื่นขอให้ศาลยกเลิกข้ออ้างด้าน \"ความเชื่อมั่นลูกค้า\" ในคดี Buy Box ขณะที่สภาคองเกรสผ่านกฎหมาย Export Controls Modernization Act (20–21 ธ.ค.) เพื่อเข้มงวดการเข้าถึงชิป AI ผ่านคลาวด์"
                         ],
-               "opportunity":  "ผู้ถือหุ้นระยะยาวยังได้แรงหนุนจากการเร่งตัวของ AWS ที่รายได้ Q3 2026 โต 39.3% สู่ระดับ $184 พันล้านต่อปี มี Backlog หนาแน่น $578 พันล้าน และปริมาณการใช้งาน Token บน Bedrock พุ่งขึ้นราว 17 เท่า YoY ขณะที่ชิปที่ออกแบบเองอย่าง Trainium3SR และ Trainium4 ช่วยลดต้นทุนประมวลผลและหนุนมาร์จิ้นในระยะยาว หากราคาประคองตัวเหนือแนวรับ EMA 200 ($248.81) และขอบล่าง Bollinger Band ($245.16) การย่อตัวรอบนี้สะท้อนปัจจัยมหภาคและงบลงทุนมากกว่าการเสียความได้เปรียบเชิงแข่งขัน",
-               "opportunityCheck":  "คะแนนโอกาส AI ของหน้านี้โดยรวมสมเหตุสมผล แต่สัดส่วนรายได้จาก AI (AI revenue exposure) ดูต่ำไปเล็กน้อย แม้ AWS จะคิดเป็น 18% ของรายได้ปี FY2025 แต่การโตแรง 39.3% ใน Q3 2026 ดันสัดส่วนขึ้นใกล้ 23% ของรายได้ไตรมาสและ 63% ของกำไรดำเนินงาน พร้อม Backlog $578 พันล้านและปริมาณ Token บน Bedrock โต 17 เท่า จึงควรขยับคะแนนด้านนี้ขึ้นเล็กน้อย ส่วนคะแนนอำนาจต่อรองและคอขวดควรคงไว้ระดับปานกลางเพราะยังต้องพึ่งพา GPU ภายนอกควบคู่ชิป Trainium และทุ่มงบลงทุนสูงเพื่อรักษาส่วนแบ่งตลาด",
+               "opportunity":  "สัดส่วนรายได้ของ AWS ที่ขยับจาก 18% ในปี FY2025 ขึ้นเป็นมากกว่า 20% ในรอบ 12 เดือนล่าสุด และแตะ 22.8% ในไตรมาส 3/2026 สะท้อนว่าดีมานด์ AI เติบโตเร็วกว่าธุรกิจค้าปลีกดั้งเดิม หาก Trainium3SR และ Trainium4 ช่วยลดต้นทุนการประมวลผล และโมเดล Ergo ร่วมกับ Bedrock ดึงงาน AI agent ขององค์กรให้อยู่บน AWS ได้ต่อเนื่อง อัตรากำไรมีโอกาสขยายตัวเมื่อรอบงบลงทุนเริ่มชะลอหลังปี 2027 ทั้งนี้หากราคาทะลุแนวต้าน $274.81 ได้อย่างแข็งแกร่งจะมีเป้าหมายถัดไปที่จุดสูงสุดรอบ 52 สัปดาห์บริเวณ $287.20",
+               "opportunityCheck":  "คะแนนย่อยโอกาส AI บนหน้าเว็บโดยรวมถือว่าสมเหตุสมผล แต่มีสองด้านที่ควรปรับเพิ่มขึ้นหลังผลประกอบการล่าสุด ด้านสัดส่วนรายได้จาก AI ดูต่ำไปเล็กน้อย เพราะ AWS ขยับจาก 18% ในปี FY2025 ขึ้นมาเป็น 20% ในรอบ 12 เดือนย้อนหลัง และแตะ 22.8% ในไตรมาส 3/2026 เพียงไตรมาสเดียวด้วยอัตราเติบโต 39.3% ส่วนด้านคอขวดและอำนาจกำหนดราคาก็ควรขยับขึ้นเช่นกัน จากความก้าวหน้าของชิป Trainium3SR ที่ใช้หน่วยความจำ SRAM จาก Annapurna Labs และเครื่องมือกำกับดูแลบน Bedrock ที่ช่วยลดการพึ่งพา GPU ภายนอก ขณะที่การเติบโตของตลาด ตำแหน่งผู้นำ และทางเลือกการเติบโตในอนาคตยังเหมาะสมดีแล้ว",
                "pros":  [
-                            "รายได้ AWS ไตรมาส 3 ปี 2026 โตเร่งตัว 39.3% YoY แตะ $46.0 พันล้าน (อัตราต่อปี $184 พันล้าน) สร้างกำไรดำเนินงานถึง 63% ของบริษัท",
-                            "Backlog ของ AWS พุ่งแตะ $578 พันล้าน และปริมาณ Token บน Amazon Bedrock โตราว 17 เท่า YoY สะท้อนความต้องการ AI องค์กรที่แข็งแกร่ง",
-                            "งาน AWS re:Invent (30 พ.ย.–4 ธ.ค. 2026) เสริมแกร่งชิปเองด้วย Trainium3SR แผน Trainium4 ที่เร็วขึ้น และโมเดลแบบเปิด Amazon Ergo",
-                            "TD Cowen ปรับเพิ่มราคาเป้าหมายเป็น $360 เมื่อวันที่ 7 ธ.ค. 2026 ชูจุดเด่นการเติบโตของ AWS และอัตรากำไรดำเนินงานที่ขยายตัวเป็น 13.9% ใน Q3 2026"
+                            "AWS เร่งตัว 39.3% จากปีก่อนแตะ $46.0 พันล้านดอลลาร์ในไตรมาส 3/2026 ด้วยอัตรากำไร 38.7% สร้างกำไรจากการดำเนินงานราว 63% ของทั้งบริษัท",
+                            "งาน AWS re:Invent 2026 (30 พ.ย.–4 ธ.ค.) เสริมแกร่งระบบนิเวศ AI ของตนเองด้วยชิป Trainium3SR ตัวอย่าง Trainium4 และโมเดล open-weight อย่าง Ergo",
+                            "มูลค่าหุ้น Anthropic ราว 14.5% ที่ Amazon ถือทางตรงพุ่งเข้าใกล้ $300 พันล้านดอลลาร์หลังราคาหุ้น Anthropic พุ่งทะลุ $155 หลัง IPO เดือนพฤศจิกายน 2026",
+                            "นักวิเคราะห์จาก Wells Fargo, TD Cowen และ J.P. Morgan คงคำแนะนำซื้อในเดือนธันวาคม 2026 พร้อมให้ราคาเป้าหมายที่ $360–$365"
                         ],
                "risks":  [
-                             "กระแสเงินสดอิสระติดลบต่อเนื่อง (-$42.4 พันล้าน TTM) และหนี้สินที่เพิ่มขึ้น หากงบลงทุน AI ราว $220 พันล้านต่อปีสร้างผลตอบแทนช้ากว่าคาด",
-                             "การแข่งขันดุเดือดจาก Microsoft Azure และ Google Cloud ที่อาจกดดันราคาและอัตรากำไรของโครงสร้างพื้นฐาน AI",
-                             "อัตราดอกเบี้ยที่สูงนานกว่าคาด ซึ่งอาจกระทบทั้งกำลังซื้อฝั่งอีคอมเมิร์ซและระดับ P/E ของหุ้นเทคโนโลยีขนาดใหญ่",
-                             "ความเสี่ยงด้านการผลิตและขยายการใช้งานชิป Trainium3SR และ Trainium4 ในระดับสเกลใหญ่เมื่อเทียบกับระบบนิเวศ GPU ของ Nvidia"
+                             "งบลงทุน AI ระดับ $220 พันล้านดอลลาร์ต่อปีอาจกดดันกระแสเงินสดอิสระให้ติดลบยาวนาน หากรายได้ AI องค์กรโตไม่ทันค่าเสื่อมราคา",
+                             "คดีผูกขาดของ FTC อาจนำไปสู่คำสั่งปรับเปลี่ยนกฎราคา การจัดอันดับ Buy Box หรือค่าธรรมเนียมผู้ขายภายนอก",
+                             "กฎหมายควบคุมการส่งออกฉบับใหม่ของสหรัฐฯ (20–21 ธ.ค. 2026) เพิ่มภาระการปฏิบัติตามกฎสำหรับบริการคลาวด์ AI ของ AWS ทั่วโลก",
+                             "ความผันผวนของราคาหุ้น Anthropic หลัง IPO สร้างความแกว่งตัวขนาดใหญ่ในกำไรที่ยังไม่เกิดขึ้นจริงบนงบกำไรขาดทุนของ Amazon"
                          ],
-               "summary":  "หุ้น Amazon (AMZN) ร่วง 2.97% ปิดที่ $249.89 เมื่อวันที่ 10 ธ.ค. 2026 ลงมาทดสอบแนวรับเส้น EMA 200 ($248.81) หลัง Fed ปรับขึ้นดอกเบี้ยเมื่อวันที่ 9 ธ.ค. และบริษัทปิดขายหุ้นกู้แปลงสภาพ $13 พันล้านเมื่อวันที่ 4 ธ.ค. อย่างไรก็ดี ความแข็งแกร่งระยะยาวยังไม่เปลี่ยน โดย Q3 2026 รายได้ AWS พุ่ง 39.3% แตะ $46.0 พันล้าน มี Backlog $578 พันล้าน และงาน AWS re:Invent (30 พ.ย.–4 ธ.ค.) เปิดตัว Trainium3SR กับโมเดล Ergo แต่ระยะสั้นตลาดยังจับตากระแสเงินสดอิสระที่ติดลบ $42.4 พันล้านจากงบลงทุน AI ราว $220 พันล้านในปี 2026",
-               "technical":  "AMZN ปิดที่ $249.89 ในวันที่ 10 ธ.ค. 2026 ลดลง 2.97% ทำให้ภาพรวมทางเทคนิคอยู่ในภาวะเป็นกลาง (Neutral) โครงสร้างแนวโน้มระยะยาวยังดูดีเพราะเส้นค่าเฉลี่ยเคลื่อนที่ EMA (เส้นค่าเฉลี่ยราคาที่ให้น้ำหนักวันล่าสุดมากกว่า) ยังเรียงตัวขาขึ้น โดย EMA 50 ($256.36) อยู่เหนือ EMA 100 ($254.54) และ EMA 200 ($248.81) แต่ระยะสั้นราคาหลุดต่ำกว่า EMA 50 และ EMA 100 ลงมาทดสอบแนวรับสำคัญที่ EMA 200 ($248.81) ด้านโมเมนตัมอ่อนแรงลง โดย MACD (ตัวชี้วัดทิศทางและแรงส่ง) อยู่ที่ -0.45 ต่ำกว่าเส้น Signal ที่ 0.06 และมี Histogram ติดลบ -0.51 ส่วน RSI 14 (มาตรวัดแรงซื้อขาย 0–100; ต่ำกว่า 30 คือขายมากเกินไป) อยู่ที่ 44.55 สะท้อนแรงขายอ่อนๆ แต่ยังไม่ถึงเขตขายมากเกินไป ในกรอบ Bollinger Bands 20 วัน (กรอบวัดความผันผวน) ราคาอยู่ต่ำกว่าเส้นกลาง $257.35 และขยับเข้าหาแนวรับขอบล่าง $245.16 ขณะที่อยู่ราว 59% ของกรอบ 52 สัปดาห์ ($196.00–$287.20) จุดที่น่าสังเกตคือปริมาณซื้อขายวันที่ 10 ธ.ค. ที่ 35.3 ล้านหุ้น ต่ำกว่าค่าเฉลี่ย 20 วัน (42.8 ล้านหุ้น) ราว 17.5% บ่งชี้ว่ายังไม่ใช่แรงเทขายตื่นตระหนก โดยมีแนวต้านสำคัญที่ $254.54–$257.35"
+               "summary":  "หุ้น Amazon ปิดที่ $274.21 (ณ วันที่ 24 ธันวาคม 2026) ยังคงอยู่ในเทรนด์ขาขึ้นเหนือเส้นค่าเฉลี่ยหลักทั้งสามเส้นและอยู่ห่างจากจุดสูงสุดรอบ 52 สัปดาห์ ($287.20) เพียง 4.5% ปัจจัยบวกล่าสุดตอกย้ำคูเมืองด้านคลาวด์ ทั้งการเปิดตัวชิป Trainium3SR และโมเดล Ergo ในงาน re:Invent 2026 ดีลแรกกับ AI assistant อย่าง Instinct เมื่อ 21 ธันวาคม และมูลค่าหุ้น Anthropic ที่พุ่งสูงหลัง IPO อย่างไรก็ตาม งบลงทุนปี 2026 ราว $220 พันล้านดอลลาร์กดดันกระแสเงินสดอิสระติดลบ ขณะที่แรงกดดันจากคดี FTC และแนวต้านขอบบนของ Bollinger Bands ยังต้องระมัดระวัง",
+               "technical":  "โครงสร้างเทคนิคของ AMZN ณ วันที่ 24 ธันวาคม 2026 ยังคงเป็นขาขึ้นชัดเจน ปิดที่ $274.21 (+0.35%) ราคาซื้อขายยืนเหนือเส้นค่าเฉลี่ยเคลื่อนที่แบบเอ็กซ์โพเนนเชียล (EMA — เส้นแนวโน้มที่ให้น้ำหนักกับราคาล่าสุดมากกว่า) เรียงตัวตามลำดับขาขึ้นสมบูรณ์ คือ ราคา ($274.21) เหนือ EMA 50 ($258.57), EMA 100 ($256.00) และ EMA 200 ($250.05) ด้านโมเมนตัม MACD 12/26/9 (เครื่องมือวัดแรงส่งเปรียบเทียบค่าเฉลี่ยเร็วและช้า) อยู่ที่ 3.68 สูงกว่าเส้น signal ที่ 1.36 โดยมีค่า histogram เป็นบวกที่ +2.32 ยืนยันแรงส่งขาขึ้น ส่วน RSI 14 (ดัชนีวัดโมเมนตัมช่วง 0–100; เกิน 70 ถือว่าซื้อมากเกินไป) อยู่ที่ 63.69 แสดงถึงความแข็งแกร่งที่ยังไม่ถึงเขต overbought ในด้านความผันผวน ราคาชนใกล้ขอบบนของ Bollinger Bands (กรอบความผันผวนรอบค่าเฉลี่ย 20 วัน) ที่ $274.81 โดยมีเส้นกลางที่ $259.69 และขอบล่างที่ $244.57 และอยู่ที่ระดับ 85.8% ของกรอบ 52 สัปดาห์ ($196.00–$287.20) แนวต้านสำคัญระยะสั้นอยู่ที่ $274.81–$275.60 และ $287.20 ส่วนแนวรับอยู่บริเวณ $258.57–$259.69 ปริมาณซื้อขายอยู่ที่ 13.95 ล้านหุ้น เทียบกับค่าเฉลี่ย 20 วันที่ 40.12 ล้านหุ้น (0.35 เท่า) ซึ่งเป็นผลจากการปิดทำการครึ่งวันในวันคริสต์มาสอีฟมากกว่าแรงขาย แต่การทะลุแนวต้านยังคงต้องอาศัยวอลุ่มที่หนาแน่นขึ้นมายืนยัน"
            },
     "sources":  [
                     {
-                        "date":  "2026-12-01",
-                        "publisher":  "About Amazon",
-                        "title":  "AWS re:Invent 2026: AI innovations, AWS news and launches",
-                        "url":  "https://www.aboutamazon.com/news/aws/aws-reinvent-2026-ai-innovations-news-launches"
+                        "date":  "2026-10-30",
+                        "publisher":  "U.S. SEC (EDGAR)",
+                        "title":  "Amazon.com, Inc. Form 10-Q for the Quarterly Period Ended September 30, 2026",
+                        "url":  "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm"
+                    },
+                    {
+                        "date":  "2026-10-29",
+                        "publisher":  "Amazon Investor Relations",
+                        "title":  "Amazon.com Announces Third Quarter 2026 Results",
+                        "url":  "https://ir.aboutamazon.com/quarterly-results/2026/q3-2026/default.aspx"
                     },
                     {
                         "date":  "2026-12-02",
                         "publisher":  "About Amazon",
                         "title":  "Amazon unveils Trainium3SR, a faster AI inference chip, plus new Trainium, Graviton, and Nitro advancements",
-                        "url":  "https://www.aboutamazon.com/news/aws/amazon-trainium3sr-trainium-graviton-nitro-advancements"
+                        "url":  "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
                     },
                     {
-                        "date":  "2026-12-04",
-                        "publisher":  "Nasdaq",
-                        "title":  "Amazon.com, Inc. Completes Offering of $13,000,000,000 of 0.75% Convertible Senior Notes due 2030",
-                        "url":  "https://www.nasdaq.com/articles/amazoncom-inc-completes-offering-of-$13000000000-of-075-convertible-senior-notes-due-2030"
-                    },
-                    {
-                        "date":  "2026-12-07",
-                        "publisher":  "Investing.com",
-                        "title":  "Amazon stock price target raised to $360 by TD Cowen on AWS AI growth",
-                        "url":  "https://www.investing.com/news/stock-market-news/amazon-stock-price-target-raised-to-360-by-td-cowen-on-aws-ai-growth-432SI-4318721"
-                    },
-                    {
-                        "date":  "2026-10-29",
+                        "date":  "2026-12-02",
                         "publisher":  "About Amazon",
-                        "title":  "Amazon.com Announces Third Quarter Results",
-                        "url":  "https://www.aboutamazon.com/news/company-news/amazon-com-announces-third-quarter-results-2"
+                        "title":  "Introducing Amazon Ergo: A fast, cost-effective open-weights model",
+                        "url":  "https://www.aboutamazon.com/amazon-ergo"
                     },
                     {
-                        "date":  "",
-                        "publisher":  "U.S. SEC EDGAR",
-                        "title":  "Amazon.com, Inc. Form 10-K (FY2025) \u0026 SEC Filings",
-                        "url":  "https://www.sec.gov/edgar/browse/?CIK=0001018724"
+                        "date":  "2026-12-21",
+                        "publisher":  "About Amazon",
+                        "title":  "Amazon and Instinct partner to bring Alexa for Shopping product recommendations to messaging",
+                        "url":  "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
                     }
                 ],
     "revenueMix":  {
-                       "fiscalYear":  "FY2025",
+                       "fiscalYear":  "TTM Sep 2026",
                        "segments":  [
                                         {
                                             "ai":  "none",
                                             "name":  "Online stores",
                                             "name_th":  "ร้านค้าออนไลน์",
-                                            "pct":  37.6
+                                            "pct":  36
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "Third-party seller services",
-                                            "name_th":  "บริการผู้ขายบุคคลที่สาม",
-                                            "pct":  24
+                                            "name_th":  "บริการผู้ขายภายนอก",
+                                            "pct":  23
                                         },
                                         {
                                             "ai":  "ai",
-                                            "name":  "AWS (Cloud \u0026 AI)",
-                                            "name_th":  "AWS (คลาวด์และ AI)",
-                                            "pct":  18
+                                            "name":  "AWS",
+                                            "name_th":  "AWS คลาวด์",
+                                            "pct":  20
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "Advertising services",
                                             "name_th":  "บริการโฆษณา",
-                                            "pct":  9.6
+                                            "pct":  10
                                         },
                                         {
                                             "ai":  "none",
                                             "name":  "Subscriptions, physical stores \u0026 other",
                                             "name_th":  "สมาชิก ร้านค้าปลีก และอื่นๆ",
-                                            "pct":  10.8
+                                            "pct":  11
                                         }
                                     ],
-                       "source":  "https://www.sec.gov/edgar/browse/?CIK=0001018724"
+                       "source":  "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm"
                    }
 }
